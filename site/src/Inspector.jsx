@@ -1,0 +1,402 @@
+import React, { useState, useEffect, useRef } from 'react'
+import { X, ArrowUpRight, ArrowLeft, ChevronRight, FileText, AlertCircle, GitFork } from 'lucide-react'
+import {
+  people,
+  links,
+  other,
+  kind,
+  relation,
+  subtitle,
+  statusLabel,
+  groups,
+  groupFor,
+  explanation,
+  graph,
+  catalog,
+  requests,
+  queue,
+  events,
+  documents,
+  sourceTitle,
+  citation,
+  sourceRows,
+  pageLocators,
+  archiveURL,
+  readable,
+} from './model'
+import { Cameo } from './Tree'
+
+function Out({ href, children, className }) {
+  return (
+    <a className={className} href={href} target="_blank" rel="noreferrer">
+      {children}
+      <ArrowUpRight size={14} />
+    </a>
+  )
+}
+export function Grade({ status }) {
+  return (
+    <span className="grade" style={{ '--grade': groups[groupFor(status)].color }}>
+      <i />
+      {statusLabel(status)}
+    </span>
+  )
+}
+
+function References({ rows }) {
+  return (
+    <div className="refs">
+      {rows.map(({ source, locator }, i) => {
+        const r = citation(source, locator)
+        return (
+          <Out key={i} href={r.image ? archiveURL(r.image) : readable(r.text)}>
+            <FileText size={14} />
+            <span>
+              {sourceTitle(source)}
+              {r.label ? ' · ' + r.label : ''}
+            </span>
+          </Out>
+        )
+      })}
+    </div>
+  )
+}
+
+function Document({ doc }) {
+  const { id, locators } = doc
+  const main = citation(id, locators[0])
+  const source = catalog[id]
+  const ext = source.file.split('.').pop().toUpperCase()
+  const scans = locators.flatMap((value) => pageLocators(id, value))
+  return (
+    <article className="document">
+      <div className="doc-head">
+        <FileText size={18} />
+        <div>
+          <h4>{sourceTitle(id)}</h4>
+          <code>{id}</code>
+        </div>
+      </div>
+      {main.image && (
+        <Out className="preview" href={archiveURL(main.image)}>
+          <img src={archiveURL(main.image)} alt={main.label} loading="lazy" />
+        </Out>
+      )}
+      <p>{source.status}</p>
+      {main.image ? (
+        <div className="pages">
+          {[...new Set(scans)].map((n) => {
+            const r = citation(id, n)
+            return (
+              <React.Fragment key={n}>
+                <Out href={archiveURL(r.image)}>{r.label}</Out>
+                {scans.length > 1 && id === 'family-history' && <Out href={readable(r.text)}>Text {n}</Out>}
+              </React.Fragment>
+            )
+          })}
+        </div>
+      ) : (
+        locators.length > 0 && <p className="locator">{locators.join(' · ')}</p>
+      )}
+      <div className="doc-links">
+        <Out href={archiveURL(main.file) + main.fragment}>
+          {ext === 'PDF' ? 'Open PDF' : ext === 'MD' ? 'Raw notes' : 'Raw ' + ext}
+        </Out>
+        <Out href={readable(main.text)}>Read text</Out>
+        {main.text !== main.file && <Out href={archiveURL(main.text)}>Markdown</Out>}
+        {main.url && <Out href={main.url}>Online source</Out>}
+      </div>
+    </article>
+  )
+}
+function PersonSummary({ p, open, showEdge }) {
+  const connected = links(p.id)
+  return (
+    <>
+      <h3>Overview</h3>
+      <p>{p.note || 'Known from the relationships below. Further biographical details are still needed.'}</p>
+      {!!p.aliases.length && <p className="note">Also recorded as {p.aliases.join(' · ')}</p>}
+      {['Parent', 'Spouse', 'Child', 'Possible match'].map((group) => {
+        const rows = connected.filter((c) => kind(c, p.id) === group)
+        if (!rows.length) return null
+        return (
+          <section key={group}>
+            <h3>
+              {
+                {
+                  Parent: 'Parents',
+                  Spouse: 'Marriage',
+                  Child: 'Children',
+                  'Possible match': 'Possible matches',
+                }[group]
+              }{' '}
+              <span>{rows.length}</span>
+            </h3>
+            {rows.map((c) => {
+              const target = other(c, p.id)
+              return (
+                <div className="rel-card" key={c.id}>
+                  <button className="rel-title" onClick={() => open(target)}>
+                    <Cameo id={target} size={33} />
+                    <strong>{people[target].name}</strong>
+                    <ChevronRight size={16} />
+                  </button>
+                  <button className="inspect-link" onClick={() => showEdge([c])}>
+                    <Grade status={c.status} />
+                    <span>{c.id} · Inspect link</span>
+                    <ChevronRight size={13} />
+                  </button>
+                  <p>{c.reason}</p>
+                  {c.gap && <p className="note">{c.gap}</p>}
+                  <References rows={c.evidence.slice(0, 1)} />
+                </div>
+              )
+            })}
+          </section>
+        )
+      })}
+    </>
+  )
+}
+function EdgeSummary({ c }) {
+  return (
+    <>
+      <div className="assess">
+        <Grade status={c.status} />
+        <span>{c.id}</span>
+      </div>
+      <p className="note">{explanation[c.status]}</p>
+      <h3>Supporting evidence</h3>
+      <p>{c.reason}</p>
+      <References rows={c.evidence} />
+      {c.counterevidence.length > 0 && (
+        <>
+          <h3>Competing evidence</h3>
+          <References rows={c.counterevidence} />
+        </>
+      )}
+      {c.gap && (
+        <div className="gap">
+          <AlertCircle size={18} />
+          <div>
+            <strong>What remains open</strong>
+            <p>{c.gap}</p>
+          </div>
+        </div>
+      )}
+      {c.question && (
+        <Out
+          className="text-link"
+          href={readable('research/investigations/' + c.question.toLowerCase() + '.md')}
+        >
+          {c.question} · {queue.find((q) => q.id === c.question)?.title}
+        </Out>
+      )}
+    </>
+  )
+}
+function Details({ p, c }) {
+  const q = c && queue.find((q) => q.id === c.question)
+  const ids = c ? [c.id] : links(p.id).map((r) => r.id)
+  const originals = requests.filter((r) => r.claims.some((id) => ids.includes(id)) && r.status === 'missing')
+  const timeline = p
+    ? events(p.id)
+    : graph.events.filter((e) => e.participants.includes(c.subject) && e.participants.includes(c.object))
+  return (
+    <>
+      {p && (
+        <>
+          <h3>Archive profile</h3>
+          <p>
+            {p.name} · <code>{p.id}</code>
+          </p>
+          <Out className="text-link" href={readable('people/' + p.profile)}>
+            Full profile
+          </Out>
+          {p.report_page && (
+            <Out
+              className="text-link"
+              href={archiveURL('reports/current/houghton-tree-and-bonds.pdf#page=' + (p.report_page + 1))}
+            >
+              Illustrated report · p. {p.report_page}
+            </Out>
+          )}
+        </>
+      )}
+      {c && (
+        <>
+          <h3>Relationship</h3>
+          <p>
+            {relation(c)} · <code>{c.id}</code>
+          </p>
+          <Out className="text-link" href={readable('research/investigations/claims/' + c.id + '.md')}>
+            Open case file
+          </Out>
+        </>
+      )}
+      {q && (
+        <>
+          <h3>
+            {q.id} · {q.title}
+          </h3>
+          <p>{q.action}</p>
+          <p className="note">{q.why}</p>
+        </>
+      )}
+      {!!timeline.length && (
+        <section>
+          <h3>{p ? 'Timeline' : 'Shared records'}</h3>
+          {timeline.map((e) => (
+            <article key={e.id} className="event">
+              <strong>
+                {e.when} · {e.where}
+              </strong>
+              <p>
+                {e.kind} · {e.description}
+              </p>
+              <References rows={e.sources} />
+            </article>
+          ))}
+        </section>
+      )}
+      {!!originals.length && (
+        <>
+          <h3>Originals to find</h3>
+          {originals.map((r) => (
+            <p className="original" key={r.id}>
+              {r.record}
+            </p>
+          ))}
+        </>
+      )}
+      <Out className="text-link" href={readable('research/grading.md')}>
+        How evidence is graded
+      </Out>
+    </>
+  )
+}
+export default function Inspector({ selection, open, move, showEdge, back, close, canBack }) {
+  const [tab, setTab] = useState('Evidence')
+  const scroll = useRef(null)
+  const p = selection.type === 'person' ? people[selection.id] : null
+  const c = p ? null : selection.records.find((r) => r.id === selection.id)
+  const docs = documents(
+    p ? [...links(p.id).flatMap(sourceRows), ...events(p.id).flatMap((e) => e.sources)] : sourceRows(c),
+  )
+  useEffect(() => {
+    scroll.current.scrollTop = 0
+  }, [tab, selection.id])
+  const sub = p ? subtitle(p.id).filter(Boolean) : []
+  return (
+    <aside className="inspector" aria-label="Evidence inspector">
+      <div className="panel-heading">
+        {canBack && (
+          <button aria-label="Previous selection" onClick={back}>
+            <ArrowLeft size={18} />
+          </button>
+        )}
+        <span>{p ? 'Person profile' : relation(c)}</span>
+        <button className="close" aria-label="Close inspector" onClick={close}>
+          <X size={20} />
+        </button>
+      </div>
+      {p ? (
+        <div className="person-heading">
+          <Cameo id={p.id} size={65} />
+          <div>
+            <h2>{p.name}</h2>
+            <div className="meta">{sub.join(' · ')}</div>
+          </div>
+          <button
+            className="focus"
+            onClick={() => move(p.id)}
+            title="Show this family group"
+            aria-label="Show this family group"
+          >
+            <GitFork size={18} />
+          </button>
+        </div>
+      ) : (
+        <div className="edge-heading">
+          {selection.branches?.length > 1 && (
+            <label className="child-picker">
+              Child
+              <select
+                value={c.object}
+                onChange={(e) => {
+                  const records = selection.branches.find((rs) => rs[0].object === e.target.value)
+                  showEdge(records, records.find((r) => r.subject === c.subject).id, selection.branches)
+                }}
+              >
+                {selection.branches.map(([r]) => (
+                  <option key={r.id} value={r.object}>
+                    {people[r.object].name}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
+          {selection.records.length > 1 && (
+            <div className="parents-tabs">
+              {selection.records.map((r) => (
+                <button
+                  key={r.id}
+                  aria-pressed={r.id === c.id}
+                  onClick={() => showEdge(selection.records, r.id, selection.branches)}
+                >
+                  {people[r.subject].name}
+                </button>
+              ))}
+            </div>
+          )}
+          {[c.subject, c.object].map((id, i) => (
+            <React.Fragment key={id}>
+              {i > 0 && (
+                <div className="connector">
+                  {
+                    {
+                      parent_of: 'Parent of',
+                      married_to: 'Married to',
+                      possibly_same_as: 'Possibly the same person as',
+                    }[c.relation]
+                  }
+                </div>
+              )}
+              <button className="edge-name" onClick={() => open(id)}>
+                <Cameo id={id} size={37} />
+                <span>
+                  {people[id].name}
+                  <small>{subtitle(id).join(' ')}</small>
+                </span>
+                <ChevronRight size={18} />
+              </button>
+            </React.Fragment>
+          ))}
+        </div>
+      )}
+      <div className="tabs">
+        {['Evidence', 'Documents', 'Details'].map((t) => (
+          <button key={t} aria-pressed={tab === t} onClick={() => setTab(t)}>
+            {t}
+            {t === 'Documents' && <span>{docs.length}</span>}
+          </button>
+        ))}
+      </div>
+      <div className="panel-body" ref={scroll}>
+        {tab === 'Evidence' && (p ? <PersonSummary {...{ p, open, showEdge }} /> : <EdgeSummary c={c} />)}
+        {tab === 'Documents' && (
+          <>
+            <p className="note">
+              Sources for {p ? 'this person’s events and relationships' : 'this specific link'}, including
+              conflicting readings.
+            </p>
+            {docs.map((d) => (
+              <Document key={d.id} doc={d} />
+            ))}
+          </>
+        )}
+        {tab === 'Details' && <Details p={p} c={c} />}
+      </div>
+    </aside>
+  )
+}

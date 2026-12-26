@@ -1,0 +1,121 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import { viteSingleFile } from 'vite-plugin-singlefile'
+import { readFileSync, readdirSync, mkdirSync, writeFileSync, copyFileSync, existsSync } from 'node:fs'
+import { dirname, resolve, extname, posix } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import MarkdownIt from 'markdown-it'
+import { allRows, citation, catalog, graph, pageLocators } from './src/model.js'
+const root = fileURLToPath(new URL('../', import.meta.url))
+
+// Serve and export only the public evidence used in this graph.
+const files = new Map()
+function add(path) {
+  if (!path || files.has(path)) return
+  const disk = resolve(root, path)
+  if (
+    !disk.startsWith(root) ||
+    !existsSync(disk) ||
+    (path !== 'INTERESTING_FACTS.md' && !/^(research|sources|people|reports)\//.test(path))
+  )
+    throw Error('Invalid archive path: ' + path)
+  files.set(path, disk)
+}
+for (const row of allRows) {
+  for (const locator of pageLocators(row.source, row.locator)) {
+    const { file, text, image } = citation(row.source, locator)
+    ;[file, text, image, catalog[row.source].markdown].forEach(add)
+  }
+}
+graph.people.forEach((p) => add('people/' + p.profile))
+graph.claims.forEach((c) => add('research/investigations/claims/' + c.id + '.md'))
+add('INTERESTING_FACTS.md')
+for (const [page] of readFileSync(resolve(root, 'INTERESTING_FACTS.md'), 'utf8').matchAll(
+  /sources\/family\/pages\/printed-\d+\.md/g,
+)) {
+  add(page)
+  add(page.replace('.md', '.jpg'))
+}
+for (const c of graph.claims)
+  if (c.question) add('research/investigations/' + c.question.toLowerCase() + '.md')
+add('research/questions.md')
+add('research/grading.md')
+add('reports/current/houghton-tree-and-bonds.pdf')
+const git = 'https://github.com/samhoughton123/houghton-family-tree/blob/main/'
+function render(path) {
+  const md = new MarkdownIt({ html: false, linkify: false })
+  const link = md.renderer.rules.link_open
+  md.renderer.rules.link_open = (tokens, i, opts, env, self) => {
+    const href = tokens[i].attrGet('href')
+    if (!/^(https?:|#)/i.test(href)) {
+      const [file, anchor] = href.split('#')
+      const target = posix.normalize(posix.join(posix.dirname(path), file))
+      const relative = files.has(target)
+        ? file + (target.endsWith('.md') && !anchor ? '.html' : '')
+        : git + target
+      tokens[i].attrSet(
+        'href',
+        (anchor && file.endsWith('.md') ? git + target : relative) + (anchor ? '#' + anchor : ''),
+      )
+    }
+    return link ? link(tokens, i, opts, env, self) : self.renderToken(tokens, i, opts)
+  }
+  const body = md.render(readFileSync(files.get(path), 'utf8'))
+  return (
+    '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Houghton · Archive document</title><style>body{margin:3rem auto;padding:0 22px;max-width:920px;background:#fbfaf6;color:#263934;font:16px/1.6 system-ui;overflow-wrap:anywhere}h1,h2{font-family:Georgia,serif;line-height:1.2}a{color:#206452}pre{white-space:pre-wrap;background:white;padding:16px;border:1px solid #ddd}table{display:block;overflow:auto;border-collapse:collapse}td,th{border:1px solid #ddd;padding:6px}img{max-width:100%}nav{font-size:13px;letter-spacing:.06em}</style><nav>HOUGHTON &nbsp; / &nbsp; FAMILY ARCHIVE</nav>' +
+    body +
+    '</html>'
+  )
+}
+function bundledNotices() {
+  const lock = JSON.parse(readFileSync(resolve(root, 'site/package-lock.json'), 'utf8'))
+  const notices = []
+  for (const [folder, info] of Object.entries(lock.packages)) {
+    if (!folder || info.dev) continue
+    const dir = resolve(root, 'site', folder)
+    const license = readdirSync(dir).find((name) => /^license/i.test(name))
+    if (license)
+      notices.push(folder.slice(13) + ' ' + info.version + '\n' + readFileSync(resolve(dir, license), 'utf8'))
+  }
+  return notices.join('\n\n')
+}
+
+function archive() {
+  return {
+    name: 'family-archive',
+    configureServer(server) {
+      server.middlewares.use('/archive/', (req, res) => {
+        const name = req.url.split('?')[0].slice(1)
+        const path = name.replace(/\.md\.html$/, '.md')
+        if (!files.has(path)) {
+          res.statusCode = 404
+          res.end('Archive file not included')
+          return
+        }
+        res.setHeader(
+          'Content-Type',
+          name !== path
+            ? 'text/html; charset=utf-8'
+            : { '.jpg': 'image/jpeg', '.pdf': 'application/pdf', '.json': 'application/json' }[
+                extname(path)
+              ] || 'text/plain; charset=utf-8',
+        )
+        res.end(name !== path ? render(path) : readFileSync(files.get(path)))
+      })
+    },
+    writeBundle(opts) {
+      writeFileSync(resolve(opts.dir, 'THIRD-PARTY-NOTICES.txt'), bundledNotices())
+      for (const [path, disk] of files) {
+        const target = resolve(opts.dir, 'archive', path)
+        mkdirSync(dirname(target), { recursive: true })
+        copyFileSync(disk, target)
+        if (path.endsWith('.md')) writeFileSync(target + '.html', render(path))
+      }
+    },
+  }
+}
+export default defineConfig({
+  base: './',
+  plugins: [react(), viteSingleFile(), archive()],
+  server: { fs: { allow: [fileURLToPath(new URL('.', import.meta.url)), resolve(root, 'data')] } },
+})

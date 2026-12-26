@@ -183,6 +183,7 @@ def validate():
         labels={re.sub(r'[^\w -]','',v.lower()).replace(' ','-') for v in re.findall(r'^#+ (.+)$',md,re.M)}
         return labels | set(re.findall(r'<a id="([^"]+)">',md))
     for path in ROOT.rglob('*.md'):
+        if path.is_relative_to(ROOT/'site/node_modules') or path.is_relative_to(ROOT/'site/dist'):continue
         s=re.sub('(?s)~~~~.*?~~~~|\x60\x60\x60.*?\x60\x60\x60','',path.read_text(encoding='utf-8'))
         for link in re.findall(r'\]\(([^ )\n]+)\)',s):
             if link.startswith(('http:','https:','mailto:','#')):continue

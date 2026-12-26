@@ -47,3 +47,9 @@ Collected six stories including the Bell Inn, the family’s brewing and innkeep
 [Handover](../sessions/2026-12-26-04.md) · [People](../people/README.md)
 
 Renamed 92 profiles to use known names and distinguishing context. Kept existing graph IDs and grades. The [Ann Harbourne profile](../people/ann-harbourne.md) retains the Harbone transcription as a variant.
+
+## 26 December 2026 · Interactive evidence viewer
+
+[Handover](../sessions/2026-12-26-05.md) · [Local tree and instructions](../site/README.md)
+
+Added a React Flow view of the existing graph. People and individual lines now open evidence, cited files and research details. No research grades changed.

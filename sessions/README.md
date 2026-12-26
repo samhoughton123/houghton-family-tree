@@ -2,7 +2,8 @@
 
 [Next steps](../NEXT_STEPS.md) · [Template](TEMPLATE.md) · [Log](../research/log.md)
 
-- **Latest** · [26 December 2026 · Full names for person files](2026-12-26-04.md)
+- **Latest** · [26 December 2026 · Interactive family tree](2026-12-26-05.md)
+- [26 December 2026 · Full names for person files](2026-12-26-04.md)
 - [26 December 2026 · Family stories](2026-12-26-03.md)
 - [26 December 2026 · Salford Priors search review and research workflow](2026-12-26-02.md)
 - [26 December 2026 · Archive completeness](2026-12-26.md)
