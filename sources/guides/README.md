@@ -13,14 +13,21 @@
 | [Lambeth Palace Library · Marriage Records](lpl-marriage-guide.md) | [`lpl-marriage-guide`](lpl-marriage-guide.txt) | Context |
 | [Midland Ancestors · B408D · Worcestershire Marriage Licences](ma-b408d.md) | [`ma-b408d`](ma-b408d.txt) | Context |
 | [Midland Ancestors · Coughton parish images · WARP1125D](ma-coughton-warp1125d.md) | [`ma-coughton-warp1125d`](ma-coughton-warp1125d.txt) | Context |
+| [Midland Ancestors · WARP606D · Great Alne image set](ma-great-alne-606.md) | [`ma-great-alne-606`](ma-great-alne-606.txt) | Context |
+| [Midland Ancestors · WARP666D · Kinwarton image set](ma-kinwarton-666.md) | [`ma-kinwarton-666`](ma-kinwarton-666.txt) | Context |
 | [Midland Ancestors · Coventry apprentice index dates](midland-ancestors-apprentices.md) | [`midland-ancestors-apprentices`](midland-ancestors-apprentices.txt) | Context |
 | [Midland Ancestors · Worcestershire wills index dates](midland-ancestors-wills-dates.md) | [`midland-ancestors-wills-dates`](midland-ancestors-wills-dates.txt) | Context |
 | [Midland Ancestors • B409D location list](midland-b409d-coverage.md) | [`midland-b409d-coverage`](midland-b409d-coverage.txt) | [C031](../../research/claims.md#c031), [C032](../../research/claims.md#c032) |
 | [Midland Ancestors • Hartlebury St James, 1724–54](midland-hartlebury-1724-1754.md) | [`midland-hartlebury-1724-1754`](midland-hartlebury-1724-1754.txt) | [C027](../../research/claims.md#c027), [C169](../../research/claims.md#c169) |
 | [Midland Ancestors • Hartlebury St James transcript listing](midland-hartlebury-m182d.md) | [`midland-hartlebury-m182d`](midland-hartlebury-m182d.txt) | Context |
 | [Midland Ancestors • William Houton and the Hartlebury names](midland-houton-1693.md) | [`midland-houton-1693`](midland-houton-1693.txt) | [C027](../../research/claims.md#c027), [C169](../../research/claims.md#c169) |
+| [Midland Ancestors · Margaret Houghton and related Worcestershire index leads](midland-kinlet-licences.md) | [`midland-kinlet-licences`](midland-kinlet-licences.txt) | Context |
 | [Salford Priors · WARP1264D parish register images](midland-salford.md) | [`midland-salford`](midland-salford.txt) | Context |
 | [Midland Ancestors • Thos in Worcestershire marriages, 1751–73](midland-thos-1751-1773.md) | [`midland-thos-1751-1773`](midland-thos-1751-1773.txt) | Context |
+| [Coughton register volumes including DR0034/01](midland-warp1125d.md) | [`midland-warp1125d`](midland-warp1125d.txt) | Context |
+| [Spernall register volumes](midland-warp1187d.md) | [`midland-warp1187d`](midland-warp1187d.txt) | Context |
+| [Studley register volumes](midland-warp1189d.md) | [`midland-warp1189d`](midland-warp1189d.txt) | Context |
+| [Wootton Wawen register volumes](midland-warp1230d.md) | [`midland-warp1230d`](midland-warp1230d.txt) | Context |
 | [Midland Ancestors • Worcestershire marriage names in 1723](midland-worbmb-1723.md) | [`midland-worbmb-1723`](midland-worbmb-1723.txt) | [C031](../../research/claims.md#c031), [C032](../../research/claims.md#c032), [E021](../../research/events.md#e021) |
 | [Worcestershire • parish register guide](parishlists.md) | [`parishlists`](parishlists.pdf) | Context |
 | [Salford and Coughton • catalogue checks](salford-archive-checks.md) | [`salford-archive-checks`](salford-archive-checks.txt) | Context |

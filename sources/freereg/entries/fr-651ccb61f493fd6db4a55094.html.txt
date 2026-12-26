@@ -1,0 +1,88 @@
+<html><head><meta charset="utf-8"><title>FreeREG · william abell mary houghton marriage worcestershire bradley · 1767-10-15</title></head><body>
+<table>
+<caption>Marriage entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Worcestershire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Bradley</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>St John the Baptist</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Marriage date</td>
+<td>15 Oct 1767</td>
+</tr>
+<tr>
+<td>Groom forename</td>
+<td>William</td>
+</tr>
+<tr>
+<td>Groom surname</td>
+<td>ABELL</td>
+</tr>
+<tr>
+<td>Groom parish</td>
+<td>Stock and Bradley</td>
+</tr>
+<tr>
+<td>Bride forename</td>
+<td>Mary</td>
+</tr>
+<tr>
+<td>Bride surname</td>
+<td>HOUGHTON</td>
+</tr>
+<tr>
+<td>Bride parish</td>
+<td>Stock and Bradley</td>
+</tr>
+<tr>
+<td>Witness1</td>
+<td>Sarah ABELL</td>
+</tr>
+<tr>
+<td>Witness2</td>
+<td>Edward ABELL</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>By Banns. All made a mark.</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Sue Tulloch</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>Sue Tulloch</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>19</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

@@ -889,5 +889,69 @@
     "subject": "tho-houton-1730",
     "relation": "possibly_same_as",
     "object": "thomas-arrow"
+  },
+  {
+    "claim": "C170",
+    "date": "2026-12-26",
+    "session": "2026-12-26-14.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "fr-685ae06086557483f7e5fae0",
+      "fr-685ae06186557483f7e5fb1e"
+    ],
+    "reason": "The burial identifies Elizabeth as wife of Richard Howton of Samborne and gives his trade as tailor. The entry records the marriage relationship without a wedding date. It cannot establish a maiden name such as Bates.",
+    "subject": "richard-tailor",
+    "relation": "married_to",
+    "object": "elizabeth-samborne"
+  },
+  {
+    "claim": "C171",
+    "date": "2026-12-26",
+    "session": "2026-12-26-14.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "fr-685c0021865574d145dcd5b7",
+      "fr-685c0060865574d145dce7d5",
+      "waas-cathedral-ba10624"
+    ],
+    "reason": "Both transcriptions name the spouses, parishes and date. They reproduce one wedding. Confirm in BA10624. The original licence and marital status are outstanding. No parent or child is assigned.",
+    "subject": "richard-sambourn-1735",
+    "relation": "married_to",
+    "object": "elizabeth-perkins"
+  },
+  {
+    "claim": "C172",
+    "date": "2026-12-26",
+    "session": "2026-12-26-14.md",
+    "from": null,
+    "to": "weak",
+    "sources": [
+      "fr-685ae06086557483f7e5fae0",
+      "fr-685ae06186557483f7e5fb1e",
+      "fr-685c0021865574d145dcd5b7",
+      "fr-685c0060865574d145dce7d5",
+      "waas-cathedral-ba10624"
+    ],
+    "reason": "The place, given name and timing fit a possible remarriage eleven months after the tailor lost his wife. His son Richard also died in 1734. Neither age, trade nor widower status occurs in the marriage transcripts. Another adult could be the groom. A bachelor description would count against the match.",
+    "subject": "richard-tailor",
+    "relation": "possibly_same_as",
+    "object": "richard-sambourn-1735"
+  },
+  {
+    "claim": "C173",
+    "date": "2026-12-26",
+    "session": "2026-12-26-14.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "fr-056",
+      "wcro-oversley-check"
+    ],
+    "reason": "The 1787 Bidford marriage names George Houton and Elenor ? Dutton. The county index gives Eleanor. The identities of the similarly named parents and the elderly 1841 couple remain to be verified. No relationship to Thomas has been assumed.",
+    "subject": "george-houton-1787",
+    "relation": "married_to",
+    "object": "eleanor-dutton"
   }
 ]

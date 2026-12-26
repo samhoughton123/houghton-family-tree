@@ -22,7 +22,7 @@ The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-056](../sources/freereg/entries/fr-056.md)
 
-**Open point**  Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple. Search both Bidford marriage registers because the overlapping years contain separate entries.
+**Open point**  Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple. Search both Bidford marriage registers because the overlapping years contain separate entries. George and Eleanor’s separate marriage is recorded as C173.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -92,9 +92,9 @@ The 1797-10-29 Bidford baptism names Thomas and Mary Houghton as parents of Robe
 
 The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Joseph, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md) · [hunimex-bidford-1800-1812 · 18 Oct 1801](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-**Open point**  The mother is recorded as Mary. Her maiden surname remains unverified.
+**Open point**  The mother is recorded as Mary. Her maiden surname remains unverified. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -102,9 +102,9 @@ The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Jose
 
 The 1803-10-09 Bidford baptism names Thomas and Mary Houghton as parents of Richard, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333586557483f7a214f9](../sources/freereg/entries/fr-685a333586557483f7a214f9.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333586557483f7a214f9](../sources/freereg/entries/fr-685a333586557483f7a214f9.md) · [hunimex-bidford-1800-1812 · 9 Oct 1803](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-**Open point**  The mother is recorded as Mary. Her maiden surname remains unverified.
+**Open point**  The mother is recorded as Mary. Her maiden surname remains unverified. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -112,9 +112,9 @@ The 1803-10-09 Bidford baptism names Thomas and Mary Houghton as parents of Rich
 
 The 1806-01-19 Bidford baptism names Thomas and Mary Houghton as parents of Mary, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333886557483f7a21762](../sources/freereg/entries/fr-685a333886557483f7a21762.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333886557483f7a21762](../sources/freereg/entries/fr-685a333886557483f7a21762.md) · [hunimex-bidford-1800-1812 · 19 Jan 1806](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-**Open point**  The mother is recorded as Mary. Her maiden surname remains unverified.
+**Open point**  The mother is recorded as Mary. Her maiden surname remains unverified. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -122,9 +122,9 @@ The 1806-01-19 Bidford baptism names Thomas and Mary Houghton as parents of Mary
 
 The 1809-04-23 Bidford baptism names Thomas and Mary Houghton as parents of Nanny, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-055](../sources/freereg/entries/fr-055.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-055](../sources/freereg/entries/fr-055.md) · [hunimex-bidford-1800-1812 · 23 April 1809](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-**Open point**  The mother is recorded as Mary. Her maiden surname remains unverified.
+**Open point**  The mother is recorded as Mary. Her maiden surname remains unverified. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](../research/questions.md#q2)
 

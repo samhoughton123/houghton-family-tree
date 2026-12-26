@@ -1,0 +1,14 @@
+File	Leaf	Surname	Forename	Year	Event	Parish
+C	6382	COLBERT?	John	1720	Baptism	Great Alne
+C	6875	COLLET	John	1720	Baptism	Kinwarton
+C	10725	CROWLEY	Edward	1720	Baptism	Kinwarton
+D	745	DARLING	Mary	1720	Baptism	Great Alne
+D	745	DARLING	Mary	1720	Baptism	Kinwarton
+F	1879	FFLETCHER	Ann	1720	Baptism	Great Alne
+F	1879	FFLETCHER	Ann	1720	Baptism	Kinwarton
+G	3354	GODFREY	Sarah	1720	Baptism	Kinwarton
+G	3369	GODFRY	Sarah	1720	Baptism	Great Alne
+S	2829	SHAKLE	Elizabeth	1720	Baptism	Great Alne
+S	2829	SHAKLE	Elizabeth	1720	Baptism	Kinwarton
+Y	51	YARDLEY	Mary	1720	Baptism	Great Alne
+Y	51	YARDLEY	Mary	1720	Baptism	Kinwarton

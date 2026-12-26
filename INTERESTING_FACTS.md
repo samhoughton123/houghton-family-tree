@@ -117,6 +117,16 @@ When [Thomas Houghton](people/thomas-houghton-arrow-groom-1756.md) married [Ann 
 
 **Read the evidence** · [1756 wedding](sources/freereg/entries/fr-001.md) · [1760 wedding](sources/freereg/entries/fr-5ed233e8f493fdb0aab103ae.md) · [Witness comparison](research/investigations/arrow-witnesses.md)
 
+## A tailor in Samborne
+
+**1724 to 1734 · Studley · Record transcription · F010**
+
+The Studley burial register gives [Richard Howton](people/richard-howton-samborne-tailor.md) an occupation in four entries over ten years. The clerk’s word for his trade was “Tayler”. The entries record the deaths of Ann, John, [Elizabeth](people/elizabeth-howton-samborne-1734.md) and Richard. The last identifies the younger Richard’s mother as already deceased.
+
+**Worth checking.** In 1735 a [Richard Houghton of Sambourn](people/richard-houghton-sambourn-1735.md) married [Eliz Perkins](people/elizabeth-perkins-arrow-1735.md) of Arrow by licence. No source yet identifies the groom as the tailor or proves either man was an ancestor.
+
+**Read the evidence** · [Elizabeth, 1734](sources/freereg/entries/fr-685ae06086557483f7e5fae0.md) · [Her son](sources/freereg/entries/fr-685ae06186557483f7e5fb1e.md) · [Marriage, 1735](sources/freereg/entries/fr-685c0021865574d145dcd5b7.md) · [Compare the two men](research/investigations/sambourn-arrow.md)
+
 ## Add a story
 
 Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
@@ -124,7 +134,7 @@ Give each new story the next unused F-number and a short heading. Insert it abov
 ~~~~text
 ## A short title
 
-**Year or period · Place · Source type · F010**
+**Year or period · Place · Source type · F011**
 
 Tell the story in a few sentences. Link each person to their profile if one exists.
 

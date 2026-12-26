@@ -1,5 +1,7 @@
 # Which Ann married Thomas at Arrow?
 
+[Richard and Elizabeth of Oversley](sambourn-arrow.md) · [Ann, Elisha and probate](salford-probate.md)
+
 26 December 2026 · [Marriage C025](claims/C025.md) · [Mother C023](claims/C023.md) · [Groom’s origins](q4.md) · [1759 baptism](q1.md)
 
 **Thomas Houghton married Ann Harbone at Arrow on 27 June 1756.** The witnesses may have married each other there in 1760. They give us a way of recognising the couple’s circle. The bride’s parents and the identity of the mother in Salford Priors remain separate questions.

@@ -4,6 +4,10 @@
 
 **St Matthew’s visit** · [Print the checklist](reports/salford/st-matthew-visit.pdf). **Priority 1** is the 1759 baptism in DR0399/2 and 1787 marriage in /4 on microfilm. **Priority 2** is /38 for receipts, /253 and /254 for contributors. [Other local households](research/investigations/tenants-and-rates.md) give possible comparisons. No payment by Thomas has been verified.
 
+**The two generations of Thomas** · [New evidence](research/investigations/adult-thomas.md) places an 1831 census with names and occupations at Bidford, HR071/43. It could separate the local households. The Studley census and burial ages disagree if both are exact. [George and Eleanor](research/investigations/george-eleanor.md) form a separate couple in 1787. [Mary Darling in 1720](research/investigations/derling-family.md) is a candidate for the 1748 bride.
+
+**Earlier generations** · [A licensed 1735 wedding](research/investigations/sambourn-arrow.md) connects Sambourn and Arrow. The groom may be the widowed tailor. [The Ludlow register](research/investigations/kinlet-kin.md) excludes two earlier Richards by burial. The bond holder’s identity and William’s father remain separate. No descent from these families is established.
+
 **Which Ann?** [The witnesses at Arrow](research/investigations/arrow-witnesses.md) may themselves have married in 1760. A different wedding in Bidford that year gives Anne Harburn, baptised in 1733/34, a competing identity as Ann Daniel. [Elisha’s probate search](research/investigations/salford-probate.md) could settle the bride’s identity. The 1759 baptism remains essential for maternity.
 
 [Hartlebury school accounts](research/investigations/hartlebury.md) give a possible family there an occupation to test. [John Lissimore’s father](research/investigations/spragg-heirs.md) gives the Spragg inheritance search a named relative. Neither establishes descent.

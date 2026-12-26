@@ -24,9 +24,9 @@ No claim entered in this graph.
 
 Separate Richard, kept for comparison. Age fits but no move has been established.
 
-[fr-016](../sources/freereg/entries/fr-016.md) · [fr-075](../sources/freereg/entries/fr-075.md)
+[fr-016](../sources/freereg/entries/fr-016.md) · [fr-075](../sources/freereg/entries/fr-075.md) · [ludlow-richards-1584-1691 · Printed pp. 316–17, other men excluded only](../sources/printed/parishes/ludlow-richards-1584-1691.md)
 
-**Open point**  No shared residence or direct family evidence.
+**Open point**  No shared residence or direct family evidence. The 1618 and 1619 Ludlow burials concern earlier men. Neither burial identifies the later father at Kinlet.
 
 [Investigation Q6](../research/questions.md#q6)
 

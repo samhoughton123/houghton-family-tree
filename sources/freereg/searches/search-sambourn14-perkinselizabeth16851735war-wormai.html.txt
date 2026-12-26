@@ -1,0 +1,485 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name ELIZABETH Last Name PERKINS Exact Match? Yes Start Year 1685 End Year 1735 Record Type Marriage Counties Warwickshire or Worcestershire Include Family Members Yes We found 17 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5db0386bf493fd6ce0cb349c/james-more-elizabeth-perkins-marriage-warwickshire-knowle-1693-07-16">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James MORE
+                <br/>
+                Elizabeth PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Jul 1693
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Knowle : St John, St Lawrence and St Anne :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/686abc4cb18f7c7913125d9b/elizabeth-perkins-samuel-randle-marriage-warwickshire-coventry-1694-11-12">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth PERKINS
+                <br/>
+                Samuel RANDLE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Nov 1694
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f50c5bcf493fd893ef70937/edward-hollier-elizabeth-perkins-marriage-warwickshire-kingsbury-1695-11-14">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HOLLIER
+                <br/>
+                Elizabeth PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Nov 1695
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kingsbury : SS Peter and Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fbaa66bf493fd26bf2c5ebd/richard-shinten-elizabeth-perkins-marriage-worcestershire-oldswinford-1703-09-09">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard SHINTEN
+                <br/>
+                Elizabeth PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Sep 1703
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63e0205af493fd048a679aca/joseph-brierley-elizabeth-perkins-marriage-warwickshire-monks-kirby-1706-08-15">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph BRIERLEY
+                <br/>
+                Elizabeth PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Aug 1706
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63927f4af493fd16b381d30b/thomas-clark-elizabeth-perkins-marriage-warwickshire-ryton-upon-dunsmore-1710-10-23">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas CLARK
+                <br/>
+                Elizabeth PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Oct 1710
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ryton Upon Dunsmore : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/686f856ab18f7c2ae8ea3075/elizabeth-perkins-john-clarke-marriage-warwickshire-coventry-1713-12-05">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth PERKINS
+                <br/>
+                John CLARKE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Dec 1713
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3a7a86557483f7a4d946/patrick-lumbard-elizabeth-perkins-marriage-warwickshire-birmingham-1717-05-19">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Patrick LUMBARD
+                <br/>
+                Elizabeth PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 May 1717
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3c3186557483f7a571ae/patrick-lumbard-elizabeth-perkins-marriage-warwickshire-birmingham-1717-05-19">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Patrick LUMBARD
+                <br/>
+                Elizabeth PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 May 1717
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68741251b18f7ce5729aaf46/eliz-perkins-joseph-jephcot-marriage-warwickshire-coventry-1717-10-08">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Eliz PERKINS
+                <br/>
+                Joseph JEPHCOT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Oct 1717
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ad4e586557483f7e15bc6/richard-laxton-elizabeth-perkins-marriage-warwickshire-southam-1718-11-25">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard LAXTON
+                <br/>
+                Elizabeth PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Nov 1718
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Southam : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68756bc0b18f7c44e3a66082/eliz-perkins-thos-hinkes-marriage-warwickshire-coventry-1719-01-24">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Eliz PERKINS
+                <br/>
+                Thos HINKES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Jan 1718/19
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6706378cb18f7c58f7be7284/john-stanton-elizabeth-perkins-marriage-worcestershire-church-lench-1727-04-20">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John STANTON
+                <br/>
+                Elizabeth PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Apr 1727
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b6a22865574d145a11139/john-stanton-elizabeth-perkins-marriage-worcestershire-church-lench-1727-04-20">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John STANTON
+                <br/>
+                Elizabeth PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Apr 1727
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62d14d91f493fd6ffc4e4867/thomas-coley-elizabeth-perkins-marriage-warwickshire-warwick-1728-04-21">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas COLEY
+                <br/>
+                Elizabeth PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Apr 1728
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64e4c585f493fd2688396757/thomas-coley-elizabeth-perkins-marriage-warwickshire-warwick-1728-04-21">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas COLEY
+                <br/>
+                Elizabeth PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Apr 1728
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/649d2b5df493fdd6f64a21e8/thomas-harris-elizabeth-perkins-marriage-worcestershire-castlemorton-1733-10-01">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HARRIS
+                <br/>
+                Elizabeth PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Oct 1733
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Castlemorton : St Gregory :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -1,0 +1,4 @@
+<html><head><meta charset="utf-8"><title>Bidford · HR071/18 · Workhouse accounts (first gathering torn out) · 1818-1829</title></head><body>
+<table><tr><td>DocRefNo</td><td>HR071/18</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Workhouse accounts (first gathering torn out)</a></td></tr><tr><td>Date</td><td>1818-1829</td></tr><tr><td>Description</td><td>Includes a Church Rate levy for 1830 at end of accounts.</td></tr></table>
+<table><tr><td>Code</td><td>Set</td></tr><tr><td><a>NA477</a></td><td>/Bidford-on-Avon/Warwickshire/England</td></tr></table>
+</body></html>

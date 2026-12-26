@@ -1,0 +1,655 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name GEORGE Last Name HOUGHTON Exact Match? Yes Start Year 1700 End Year 1805 Record Type All Counties Warwickshire or Worcestershire or Gloucestershire Include Family Members Yes Include Witnesses Yes We found 25 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685aeff586557483f7ec9389/eugenia-houghton-eugenia-houghton-baptism-warwickshire-warwick-1716-02-21">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Eugenia HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Feb 1715/16
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aeffa86557483f7ec95ba/george-houghton-george-houghton-baptism-warwickshire-warwick-1718-04-24">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Apr 1718
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aeffd86557483f7ec96c9/elizabeth-houghton-elizabeth-houghton-baptism-warwickshire-warwick-1719-04-13">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            13 Apr 1719
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685af00486557483f7ec9970/penelope-houghton-penelope-houghton-baptism-warwickshire-warwick-1722-03-04">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Penelope HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            04 Mar 1721/22
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685af00b86557483f7ec9ce7/henry-houghton-henry-houghton-baptism-warwickshire-warwick-1725-01-24">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Jan 1724/25
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/626ffb21f493fdde765a2bf8/henry-houghton-burial-warwickshire-warwick-1727-03-02">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            02 Mar 1726/27
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685af01c86557483f7eca349/jane-houghton-jane-houghton-baptism-warwickshire-warwick-1731-05-02">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jane HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 May 1731
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf81c865574d145d9cd6c/george-houghton-sarah-vincent-marriage-worcestershire-shipston-on-stour-1737-10-04">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+                <br/>
+                Sarah VINCENT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            4 Oct 1737
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Shipston-on-Stour : St Edmund :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685afdfd86557483f7f24f94/george-houghton-burial-warwickshire-warwick-1746-01-02">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            02 Jan 1745/46
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/626ffb46f493fdde765a3905/george-houghton-burial-warwickshire-warwick-1746-01-02">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            02 Jan 1745/46
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62768f5ef493fd3f58288dd9/george-houghton-burial-warwickshire-warwick-1763-11-09">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Nov 1763
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a2af493fd3b402c6906/thomas-houghton-baptism-warwickshire-bidford-on-avon-1789-10-25">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Oct 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68ec2f98b18f7c8eb1934e1c/george-houghton-baptism-worcestershire-tardebigge-1792-08-19">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 Aug 1792
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Tardebigge : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a33f493fd3b402c6b57/robert-houghton-baptism-warwickshire-bidford-on-avon-1793-06-09">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Jun 1793
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b36a1865574d145886acb/george-houghton-baptism-worcestershire-badsey-1795-09-06">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            6 Sep 1795
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63d2a8c1f493fd0caf7a60ab/george-houghton-baptism-warwickshire-warwick-1797-12-28">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Dec 1797
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acc8586557483f7de31d6/george-houghton-baptism-warwickshire-solihull-1800-07-27">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Jul 1800
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b37ab865574d14588bd78/george-houghton-burial-worcestershire-badsey-1801-06-19">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 Jun 1801
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b36a5865574d145886c3d/george-houghton-baptism-worcestershire-badsey-1801-08-02">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            2 Aug 1801
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae56386557483f7e7ec72/william-houghton-william-houghton-baptism-warwickshire-tanworth-in-arden-1803-03-13">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            13 Mar 1803
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b5cb0865574d145997e2c/ann-houghton-burial-worcestershire-bromsgrove-1803-03-17">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            17 Mar 1803
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bromsgrove : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b599c865574d145986041/mary-ann-houghton-baptism-worcestershire-bromsgrove-1803-09-25">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Sep 1803
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bromsgrove : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b59d4865574d1459894fe/mary-ann-houghton-baptism-worcestershire-bromsgrove-1803-09-25">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Sep 1803
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bromsgrove : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae56886557483f7e7ef43/hannah-houghton-hannah-houghton-baptism-warwickshire-tanworth-in-arden-1805-03-24">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Mar 1805
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6a099384b18f7c80cabb66f5/william-edkins-elizabeth-cranmer-marriage-warwickshire-solihull-1805-12-26">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William EDKINS
+                <br/>
+                Elizabeth CRANMER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Dec 1805
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

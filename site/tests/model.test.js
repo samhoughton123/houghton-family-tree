@@ -132,3 +132,15 @@ test('The Arrow groom has distinct Bayton and Salford baptism candidates', () =>
   assert.notEqual(claims.C027.subject, claims.C169.subject)
   assert.ok(searchPeople('Dofin').some((p) => p.id === 'rachel-dofin-1729'))
 })
+
+test('Sambourn spouses and the two 1787 weddings stay separate', () => {
+  assert.notEqual(claims.C170.subject, claims.C171.subject)
+  assert.notEqual(claims.C170.object, claims.C171.object)
+  assert.equal(claims.C172.relation, 'possibly_same_as')
+  assert.equal(claims.C172.status, 'weak')
+  assert.notEqual(claims.C173.subject, claims.C019.subject)
+  assert.notEqual(claims.C173.object, claims.C019.object)
+  for (const id of ['C170', 'C171', 'C172', 'C173']) {
+    assert.ok(full.edges.some((e) => e.data.records.some((c) => c.id === id)))
+  }
+})

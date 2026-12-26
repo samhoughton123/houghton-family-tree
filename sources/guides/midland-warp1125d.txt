@@ -1,0 +1,7 @@
+Product | Place
+WARP1125D | Coughton
+DR0034/01 | Baptisms, Marriages, Burials (1673 – 1736) *
+DR0278/01 | Baptisms, Marriages, Burials (1737 – 1807)
+DR0278/05 | Banns, Marriages (1769 – 1793)
+DR0278/06 | Banns, Marriages (1794 – 1896)
+DR0034/02 | Marriages (1754 – 1768)

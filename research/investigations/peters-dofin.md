@@ -1,5 +1,7 @@
 # Ann Peters and the different Thomas Houghtons
 
+[Compare the tailor with Richard of Sambourn in the 1735 marriage](sambourn-arrow.md). The Coughton baptism of John in 1726 could also explain the Studley burial of a son in 1728. A child who died in 1728 cannot have been the 1729 groom.
+
 [Salford Priors child](../../people/thomas-houghton-salford-priors-child-1759.md) · [Q1, the baptism](q1.md) · [Q4, the earlier groom](q4.md) · [Originals still needed](../../sources/originals.md)
 
 **Ann Peters belongs to a proposed earlier family.** No evidence examined connects her as wife to the Thomas reportedly baptised in 1759. There are three different questions.

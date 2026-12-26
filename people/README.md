@@ -116,3 +116,9 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [John Houton](john-houton-salford-1729.md) | `john-houton-1729` | Marriage index, 1729. Check spouse and date. The baptism of John in 1704 is a separate entry. |
 | [Rachel Dofin](rachel-dofin-salford-1729.md) | `rachel-dofin-1729` | Marriage index, 1729. A family account gives 1728. Check both years before identifying her husband. |
 | [Tho. Houton](tho-houton-salford-1730.md) | `tho-houton-1730` | Baptism index, 1730. Compare the 1729 burial. The Bayton baptism of Thomas has its own record. |
+| [Richard Howton](richard-howton-samborne-tailor.md) | `richard-tailor` | Samborne tailor in the Studley burials, 1724–34. The 1735 groom may be another Richard. |
+| [Elizabeth Howton](elizabeth-howton-samborne-1734.md) | `elizabeth-samborne` | Wife of the tailor. Buried 20 May 1734. Her surname before marriage is unknown. |
+| [Richard Houghton](richard-houghton-sambourn-1735.md) | `richard-sambourn-1735` | Of Sambourn at the Worcester Cathedral wedding. No occupation given. Relationship to the Salford or Kinlet families unknown. |
+| [Eliz Perkins](elizabeth-perkins-arrow-1735.md) | `elizabeth-perkins` | Of Arrow at marriage on 16 April 1735. The transcript omits marital status. Keep separate from Elizabeth buried in 1734. |
+| [George Houton](george-houton-bidford-1787.md) | `george-houton-1787` | Bidford groom. Possible older man at Bidford in 1841. No proof he was Thomas’s brother. |
+| [Eleanor Dutton](eleanor-dutton-bidford-1787.md) | `eleanor-dutton` | The county index gives Eleanor. FreeREG reads Elenor ? at the Bidford marriage. Do not confuse the wife of William Houghton. |

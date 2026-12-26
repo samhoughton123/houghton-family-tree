@@ -1,0 +1,30 @@
+Book 10 Folio 4 Page 1 | 81
+Book 10 Folio 4 Page 1 | 82
+Book 10 Folio 5 Page 3 | 80
+Book 10 Folio 5 Page 3 | 70
+Book 10 Folio 5 Page 3 | 78
+Book 10 Folio 5 Page 3 | 75
+Book 10 Folio 5 Page 3 | 73
+Book 10 Folio 6 Page 5 | 75
+Book 10 Folio 7 Page 7 | 80
+Book 10 Folio 8 Page 8 | 76
+Book 10 Folio 8 Page 9 | 65
+Book 10 Folio 9 Page 11 | 72
+Book 10 Folio 9 Page 11 | 73
+Book 10 Folio 10 Page 12 | 73
+Book 10 Folio 10 Page 13 | 73
+Book 10 Folio 10 Page 13 | 72
+Book 10 Folio 11 Page 14 | 66
+Book 10 Folio 12 Page 16 | 65
+Book 10 Folio 12 Page 16 | 70
+Book 10 Folio 12 Page 16 | 65
+Book 10 Folio 13 Page 18 | 70
+Book 10 Folio 14 Page 21 | 68
+Book 10 Folio 14 Page 21 | 70
+
+Selected lines, book 10 folio 5 page 3
+,,Thomas Haughton,80,,,WAR,
+,,Mary Haughton,,70,,WAR,
+Tomms Town,1,Elizabeth Hay,,78,Independent,Not in county,
+Tomms Town,1,Elizabeth Huins,,75,Ag Lab,WAR,
+Tomms Town,1,Mariah Harman,,73,Ag Lab,WAR,

@@ -10,9 +10,9 @@ Baptised 1801-10-18 at St Laurence, Bidford on Avon. The transcript names Thomas
 
 The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Joseph, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md) · [hunimex-bidford-1800-1812 · 18 Oct 1801](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-**Open point**  The father’s name is recorded. His birthplace is unknown.
+**Open point**  The father’s name is recorded. His birthplace is unknown. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -20,9 +20,9 @@ The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Jose
 
 The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Joseph, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md) · [hunimex-bidford-1800-1812 · 18 Oct 1801](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-**Open point**  The mother is recorded as Mary. Her maiden surname remains unverified.
+**Open point**  The mother is recorded as Mary. Her maiden surname remains unverified. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](../research/questions.md#q2)
 

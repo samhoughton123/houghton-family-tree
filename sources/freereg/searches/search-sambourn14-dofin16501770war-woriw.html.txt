@@ -1,0 +1,184 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name DOFIN Exact Match? Yes Start Year 1650 End Year 1770 Record Type All Counties Warwickshire or Worcestershire Include Family Members Yes Include Witnesses Yes We found 6 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685a18cb86557483f794a577/isabell-dofin-burial-warwickshire-alcester-1662-07-30">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Isabell DOFIN
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            30 Jul 1662
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e60afc1f493fd0c0c62bd1c/thomas-paris-anne-dofin-marriage-worcestershire-northfield-1713-01-06">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PARIS
+                <br/>
+                Anne DOFIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Jan 1712/13
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e60afdbf493fd0c0c62be49/john-dofin-catherine-fisher-marriage-worcestershire-northfield-1724-10-05">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John DOFIN
+                <br/>
+                Catherine FISHER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Oct 1724
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37786557483f7d9f39b/john-sheldon-mary-dofin-marriage-warwickshire-salford-priors-1724-10-26">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SHELDON
+                <br/>
+                Mary DOFIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Oct 1724
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc28c865574d145c617a1/mary-dofin-mary-dofin-baptism-worcestershire-northfield-1725-01-17">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary DOFIN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Jan 1724/25
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5bf31030f493fd86cb17df88/edward-abell-ann-dofin-marriage-worcestershire-beoley-1761-07-12">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward ABELL
+                <br/>
+                Ann DOFIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Jul 1761
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

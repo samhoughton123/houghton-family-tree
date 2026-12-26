@@ -1,0 +1,226 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name RICHARD Last Name HOUGHTON Exact Match? Yes Start Year 1728 End Year 1759 Record Type Baptism Counties Warwickshire or Worcestershire Include Family Members Yes We found 8 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685b6eca865574d145a2f8b4/thomas-houghton-thomas-houghton-baptism-worcestershire-cofton-hackett-1732-04-20">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Apr 1732
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cofton Hackett : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e986557483f797cc8f/ann-houghton-baptism-warwickshire-arrow-1736-02-25">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Feb 1735/36
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218e86557483f797a2e0/an-houghton-an-houghton-baptism-warwickshire-arrow-1736-02-28">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                An HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Feb 1735/36
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218f86557483f797a34a/richard-houghton-richard-houghton-baptism-warwickshire-arrow-1737-06-24">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Jun 1737
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e986557483f797cd01/richard-houghton-baptism-warwickshire-arrow-1737-06-24">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Jun 1737
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b6ece865574d145a2fa6a/-ln-houghton-ln-houghton-baptism-worcestershire-cofton-hackett-1740-02-17">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                *ln* HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Feb 1739/40
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cofton Hackett : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b6ed5865574d145a2fcff/sarah-houghton-sarah-houghton-baptism-worcestershire-cofton-hackett-1749-08-13">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            13 Aug 1749
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cofton Hackett : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69a566cdb18f7c0d5c2570a0/martha-houghton-baptism-warwickshire-napton-on-the-hill-1750-12-09">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Martha HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Dec 1750
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Napton on the Hill : St Lawrence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

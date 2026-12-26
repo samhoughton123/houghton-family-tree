@@ -1,0 +1,76 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name BURFORD Exact Match? Yes Start Year 1820 End Year 1846 Record Type Baptism County Warwickshire Place Bidford on Avon Include Family Members Yes We found 2 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685a336786557483f7a23003/william-burford-william-burford-baptism-warwickshire-bidford-on-avon-1827-10-14">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William BURFORD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Oct 1827
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a337286557483f7a2351c/harriet-burford-harriet-burford-baptism-warwickshire-bidford-on-avon-1831-04-10">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Harriet BURFORD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Apr 1831
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

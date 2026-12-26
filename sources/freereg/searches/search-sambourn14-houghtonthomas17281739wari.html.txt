@@ -1,0 +1,126 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name THOMAS Last Name HOUGHTON Exact Match? Yes Start Year 1728 End Year 1739 Record Type All County Warwickshire Include Family Members Yes We found 4 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/63176157f493fd3ff282645c/tho-houghton-burial-warwickshire-arrow-1734-09-02">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Tho HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            02 Sep 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22b486557483f798316a/thomas-houghton-burial-warwickshire-arrow-1734-09-08">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            08 Sep 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63176157f493fd3ff282649a/thomas-houghton-burial-warwickshire-arrow-1736-08-13">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Aug 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22b486557483f79831a0/thomas-houghton-burial-warwickshire-arrow-1736-08-13">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Aug 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

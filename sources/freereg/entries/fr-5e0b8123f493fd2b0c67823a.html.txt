@@ -1,0 +1,72 @@
+<html><head><meta charset="utf-8"><title>FreeREG · Thomas Hauten Baptism · Wellesbourne · 1756-03-28</title></head><body>
+<table>
+<caption>Baptism entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Wellesbourne</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>St Peter</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Baptism date</td>
+<td>28 Mar 1756</td>
+</tr>
+<tr>
+<td>Person forename</td>
+<td>Thomas</td>
+</tr>
+<tr>
+<td>Person sex</td>
+<td>M</td>
+</tr>
+<tr>
+<td>Father forename</td>
+<td>Thomas</td>
+</tr>
+<tr>
+<td>Father surname</td>
+<td>HAUTEN</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Mother's name not recorded</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Amanda Williams</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>Amanda Williams</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>579</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

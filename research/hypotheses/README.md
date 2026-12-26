@@ -53,3 +53,9 @@ Two [Bidford baptisms before October 1825](../investigations/charles-elizabeth.m
 Test [Anne Harburn of Bidford](../investigations/arrow-witnesses.md) against three weddings in 1751, 1756 and 1760. A daughter’s married name, named grandchildren, a spouse’s burial or two families having children at the same time could separate them. [Elisha’s possible estate](../investigations/salford-probate.md) needs a grant first. Keep the [Hartlebury baptism](../investigations/hartlebury.md) distinct from both 1730 candidates.
 
 [John Lissimore’s marriage](../investigations/spragg-heirs.md) names Peter. Mary could be his mother, a relative or another household member. Test each against the pedigree certificates and the occupiers in the deeds. A different Peter or different trade could change the identification.
+
+## Namesakes across parishes
+
+[The tailor may have remarried in 1735](../investigations/sambourn-arrow.md). Verify occupation and status before linking two couples called Richard and Elizabeth. The names on the [1736 burial](../investigations/sambourn-arrow.md#the-conflicting-grandfather) conflict. Keep that child separate. Test the [Church Lench connection and earlier Richards](../investigations/kinlet-kin.md) using full documents and named kin.
+
+[George and Eleanor](../investigations/george-eleanor.md) have overlapping baptisms with Thomas and Mary. The [1831 return](../investigations/adult-thomas.md) might distinguish these families. Check its naming rules. A shared trade or same street would not establish brotherhood. A [different Charles at Alcester](../investigations/alcester-session.md) could account for some Bidford records. Compare the marriage, children and community before making a parent claim.

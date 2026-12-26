@@ -103,3 +103,9 @@ The [Coughton court references](investigations/coughton-licence-1748.md), [Sprag
 [Handover](../sessions/2026-12-26-13.md) · [Three possible brides](investigations/arrow-witnesses.md) · [Worcester probate](investigations/salford-probate.md) · [School accounts](investigations/hartlebury.md) · [Spragg descendants](investigations/spragg-heirs.md)
 
 The 1756 witnesses’ names occur together in 1760. Bidford entries 39 and 40 share witnesses. Added comparisons to C023, C025–27, C055 and C169 and preserved alternatives without changing a grade. No proof of the mother at Salford Priors or the groom’s origin.
+
+## 26 December 2026 · Which Richard, which Elizabeth and which Thomas?
+
+[Handover](../sessions/2026-12-26-14.md) · [Sambourn](investigations/sambourn-arrow.md) · [George and Eleanor](investigations/george-eleanor.md) · [1831 and 1841](investigations/adult-thomas.md) · [Ludlow](investigations/kinlet-kin.md) · [Mary Darling](investigations/derling-family.md) · [Alcester](investigations/alcester-session.md)
+
+Recorded the tailor’s marriage relationship and the 1735 Cathedral wedding separately. The groom’s identity is weak. George and Eleanor’s marriage is a comparison for 1787. Four Bidford baptisms agree across two readings. The early Richard and Margaret proposals remain outside the established family line.

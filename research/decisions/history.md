@@ -4,6 +4,38 @@
 
 The baseline records the assessments in revision c7c570d. The original tree and investigation log preserve the context for judgments that predate this ledger.
 
+## 2026-12-26 · [C173](../investigations/claims/C173.md)
+
+**new → recorded** · [Handover](../../sessions/2026-12-26-14.md)
+
+The 1787 Bidford marriage names George Houton and Elenor ? Dutton. The county index gives Eleanor. The identities of the similarly named parents and the elderly 1841 couple remain to be verified. No relationship to Thomas has been assumed.
+
+[fr-056](../../sources/freereg/entries/fr-056.md) · [wcro-oversley-check](../../sources/archives/warwickshire/wcro-oversley-check.md)
+
+## 2026-12-26 · [C172](../investigations/claims/C172.md)
+
+**new → weak** · [Handover](../../sessions/2026-12-26-14.md)
+
+The place, given name and timing fit a possible remarriage eleven months after the tailor lost his wife. His son Richard also died in 1734. Neither age, trade nor widower status occurs in the marriage transcripts. Another adult could be the groom. A bachelor description would count against the match.
+
+[fr-685ae06086557483f7e5fae0](../../sources/freereg/entries/fr-685ae06086557483f7e5fae0.md) · [fr-685ae06186557483f7e5fb1e](../../sources/freereg/entries/fr-685ae06186557483f7e5fb1e.md) · [fr-685c0021865574d145dcd5b7](../../sources/freereg/entries/fr-685c0021865574d145dcd5b7.md) · [fr-685c0060865574d145dce7d5](../../sources/freereg/entries/fr-685c0060865574d145dce7d5.md) · [waas-cathedral-ba10624](../../sources/archives/worcestershire/waas-cathedral-ba10624.md)
+
+## 2026-12-26 · [C171](../investigations/claims/C171.md)
+
+**new → recorded** · [Handover](../../sessions/2026-12-26-14.md)
+
+Both transcriptions name the spouses, parishes and date. They reproduce one wedding. Confirm in BA10624. The original licence and marital status are outstanding. No parent or child is assigned.
+
+[fr-685c0021865574d145dcd5b7](../../sources/freereg/entries/fr-685c0021865574d145dcd5b7.md) · [fr-685c0060865574d145dce7d5](../../sources/freereg/entries/fr-685c0060865574d145dce7d5.md) · [waas-cathedral-ba10624](../../sources/archives/worcestershire/waas-cathedral-ba10624.md)
+
+## 2026-12-26 · [C170](../investigations/claims/C170.md)
+
+**new → recorded** · [Handover](../../sessions/2026-12-26-14.md)
+
+The burial identifies Elizabeth as wife of Richard Howton of Samborne and gives his trade as tailor. The entry records the marriage relationship without a wedding date. It cannot establish a maiden name such as Bates.
+
+[fr-685ae06086557483f7e5fae0](../../sources/freereg/entries/fr-685ae06086557483f7e5fae0.md) · [fr-685ae06186557483f7e5fb1e](../../sources/freereg/entries/fr-685ae06186557483f7e5fb1e.md)
+
 ## 2026-12-26 · [C169](../investigations/claims/C169.md)
 
 **new → unproven** · [Handover](../../sessions/2026-12-26-12.md)

@@ -1,0 +1,96 @@
+<html><head><meta charset="utf-8"><title>FreeREG · edward morrow elizabeth durling marriage warwickshire alcester · 1754-07-01</title></head><body>
+<table>
+<caption>Marriage entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Alcester</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>St Nicholas</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Register entry number</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Marriage date</td>
+<td>01 Jul 1754</td>
+</tr>
+<tr>
+<td>Groom forename</td>
+<td>Edward</td>
+</tr>
+<tr>
+<td>Groom surname</td>
+<td>MORROW</td>
+</tr>
+<tr>
+<td>Groom parish</td>
+<td>Alcester</td>
+</tr>
+<tr>
+<td>Groom condition</td>
+<td>bachelor</td>
+</tr>
+<tr>
+<td>Bride forename</td>
+<td>Elizabeth</td>
+</tr>
+<tr>
+<td>Bride surname</td>
+<td>DURLING</td>
+</tr>
+<tr>
+<td>Bride condition</td>
+<td>widow</td>
+</tr>
+<tr>
+<td>Witness1</td>
+<td>Stephen HIAM</td>
+</tr>
+<tr>
+<td>Witness2</td>
+<td>John BROMLY</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Banns (No 2)called 2 9 &amp; 10 Jun 1754 Both signed with mark groom sojourner p 1 of first Marriage Register</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Kenneth Davies</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>JenniferLawson</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>1</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

@@ -1,0 +1,524 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name GEORGE Last Name HOUGHTON Exact Match? Yes Start Year 1750 End Year 1852 Record Type All County Warwickshire Place Bidford on Avon Include Family Members Yes Include Witnesses Yes We found 9 Exact Results and 10 Uncertain Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/60585a2af493fd3b402c6906/thomas-houghton-baptism-warwickshire-bidford-on-avon-1789-10-25">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Oct 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a33f493fd3b402c6b57/robert-houghton-baptism-warwickshire-bidford-on-avon-1793-06-09">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Jun 1793
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a335d86557483f7a22b19/george-houghton-george-houghton-baptism-warwickshire-bidford-on-avon-1823-06-15">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Jun 1823
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a336686557483f7a22f10/george-houghton-george-houghton-baptism-warwickshire-bidford-on-avon-1827-02-04">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            4 Feb 1827
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a337586557483f7a23695/george-houghton-george-houghton-baptism-warwickshire-bidford-on-avon-1832-01-22">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Jan 1832
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60197eb1f493fde760cb9cdc/george-houghton-lydia-harris-marriage-warwickshire-bidford-on-avon-1833-09-16">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+                <br/>
+                Lydia HARRIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Sep 1833
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e03f493fd3ce52b7c39/george-houghton-burial-warwickshire-bidford-on-avon-1841-05-16">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 May 1841
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e38f493fd3ce52b7f9c/george-houghton-burial-warwickshire-bidford-on-avon-1849-04-27">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            27 Apr 1849
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a32c386557483f7a1ce5b/charlotte-houghton-charlotte-houghton-baptism-warwickshire-bidford-on-avon-1851-09-28">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charlotte HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Sep 1851
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea33fbf493fd3ce52a5f62/richard-popplewell-mary-padget-marriage-warwickshire-bidford-on-avon-1759-05-24">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard POPPLEWELL
+                <br/>
+                Mary PADGET
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 May 1759
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea341bf493fd3ce52a61d3/william-osborn-mary-osborn-marriage-warwickshire-bidford-on-avon-1773-02-09">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William OSBORN
+                <br/>
+                Mary OSBORN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Feb 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6002d2d9f493fd6b7a7b624a/john-nichols-mary-bolton-marriage-warwickshire-bidford-on-avon-1789-03-07">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John NICHOLS
+                <br/>
+                Mary BOLTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Mar 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6002d2e1f493fd6b7a7b62fe/john-cox-elizabeth-hodges-marriage-warwickshire-bidford-on-avon-1793-01-24">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John COX
+                <br/>
+                Elizabeth HODGES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Jan 1793
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6002d2ebf493fd6b7a7b63ff/thomas-wilkes-jane-turner-marriage-warwickshire-bidford-on-avon-1801-01-22">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas WILKES
+                <br/>
+                Jane TURNER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Jan 1801
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60070beaf493fd5e971f1562/daniel-smith-ann-wilkes-marriage-warwickshire-bidford-on-avon-1807-12-23">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Daniel SMITH
+                <br/>
+                Ann WILKES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Dec 1807
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60197ea7f493fde760cb9acd/thomas-quiney-esther-beechey-marriage-warwickshire-bidford-on-avon-1826-04-20">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas QUINEY
+                <br/>
+                Esther BEECHEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Apr 1826
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60269332f493fd42875911fb/william-thomborough-louisa-wilks-marriage-warwickshire-bidford-on-avon-1845-05-20">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William THOMBOROUGH
+                <br/>
+                Louisa WILKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 May 1845
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6057695cf493fd2c2dc64f01/william-hutton-mary-webb-marriage-warwickshire-bidford-on-avon-1846-09-08">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HUTTON
+                <br/>
+                Mary WEBB
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Sep 1846
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/606a0021f493fd748473414e/-burial-warwickshire-bidford-on-avon-1784-09-12">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                * *
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            12 Sep 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

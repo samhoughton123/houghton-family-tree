@@ -56,6 +56,7 @@ export default function Salford({ close, inspect, child }) {
               <h3>Thomas Howton &amp; Mary Derling</h3>
               <p>Thomas gave his parish as <b>Salford</b> and Mary’s was <b>Bidford</b>. They <a href="https://www.freereg.org.uk/search_records/64d9d7dcf493fd1c4c799bd7/thomas-howton-mary-derling-marriage-warwickshire-coughton-1748-10-26" target="_blank" rel="noreferrer">married by licence</a> at St Peter’s. Three index entries describe one wedding.</p>
               <p>The <Source path="sources/family/pages/printed-01.md">family book, p. 1</Source> names Thomas and Mary. It gives no surname for the mother. The eleven years between the wedding and baptism are untraced.</p>
+              <p><Source path="research/investigations/derling-family.md">Mary Darling in 1720</Source> could be the bride. The same name appears at Great Alne and Kinwarton. Check for a shared entry. A Mary Houghton burial in 1748 needs an exact date.</p>
               <div className="case-links"><Link id="C163" inspect={inspect}>Marriage</Link><Link id="C165" inspect={inspect}>Mary’s identity</Link></div>
             </section>
             <section>
@@ -63,6 +64,7 @@ export default function Salford({ close, inspect, child }) {
               <h3>Thomas Houghton &amp; Ann Harbourne</h3>
               <p>The <a href="https://www.freereg.org.uk/search_records/5ed233dff493fdb0aab10317/thomas-houghton-ann-harbone-marriage-warwickshire-arrow-1756-06-27" target="_blank" rel="noreferrer">Holy Trinity transcription</a> spells her name <b>Ann Harbone</b>. The date fits a child born three years later. The entry gives no link to Salford Priors.</p>
               <p>The <Source path="sources/family/thomas-profile.md#page-1">family profile</Source> assigns a son Thomas to this couple. The <Source path="sources/family/testimony.md#ann-harbourne">family recollection</Source> supports the marriage. The book names Mary as mother.</p>
+              <p><Source path="research/investigations/arrow-witnesses.md">Compare three possible brides</Source>. Richard Harbon witnessed Ann’s 1760 Bidford wedding to John Daniel. The 1733/34 baptism could belong to her. The two witnesses at Arrow in 1756 may have married each other in 1760.</p>
               <div className="case-links"><Link id="C025" inspect={inspect}>Marriage</Link><Link id="C023" inspect={inspect}>Motherhood</Link></div>
             </section>
           </div>
@@ -77,7 +79,7 @@ export default function Salford({ close, inspect, child }) {
             <section>
               <h3>Why the spelling and places matter</h3>
               <p>Bidford transcriptions use <Source path="sources/freereg/entries/fr-054.md">Houton in 1788</Source> and <Source path="sources/freereg/entries/fr-000.md">Houghton in 1799</Source>. Howton is a plausible variant. Spelling alone cannot identify a family.</p>
-              <p>If “Salford” meant Salford Priors, the 1748 couple connects the reported baptism parish with the later family’s home. The <Link id="C020" inspect={inspect}>child-to-adult link</Link> is weak. A possible 1842 burial at 85 suggests birth around <span style={{whiteSpace:"nowrap"}}>1756–57</span>.</p>
+              <p>If “Salford” meant Salford Priors, the 1748 couple connects the reported baptism parish with the later family’s home. The <Link id="C020" inspect={inspect}>child-to-adult link</Link> is weak. A possible 1842 burial at 85 suggests birth around <span style={{whiteSpace:"nowrap"}}>1756–57</span>. <Source path="research/investigations/adult-thomas.md">Compare the 1831 return and age evidence</Source>.</p>
             </section>
             <section>
               <h3>What “by licence” means</h3>

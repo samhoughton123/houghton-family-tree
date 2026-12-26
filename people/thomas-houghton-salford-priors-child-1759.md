@@ -70,11 +70,11 @@ No claim entered in this graph.
 
 The book joins the Bidford father to Salford Priors. A Studley resident buried back at Bidford in 1842 fits the reported move, but age 85 suggests birth about 1756–57. A child baptised in November 1759 could have been older than an infant. The 1841 age of 80 can include a birth in 1759 if rounded down. Only the county is given.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-000](../sources/freereg/entries/fr-000.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-000](../sources/freereg/entries/fr-000.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [wcro-hr071-43 · 1831 comparison still required](../sources/archives/warwickshire/wcro-hr071-43.md) · [wap-1124-ages · 1841 age comparison](../sources/census/wap-1124-ages.md)
 
 **Compare** [fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md)
 
-**Open point**  The burial gives no origin. Neither a late baptism nor an inaccurate burial age has been demonstrated. A direct link to the Salford household is missing.
+**Open point**  The burial gives no origin. Neither a late baptism nor an inaccurate burial age has been demonstrated. A direct link to the Salford household is missing. The 1831 Bidford return names people and occupations. Read its instructions before using any absence. Ages on the Studley census page do not consistently end in zero or five.
 
 [Investigation Q2](../research/questions.md#q2)
 

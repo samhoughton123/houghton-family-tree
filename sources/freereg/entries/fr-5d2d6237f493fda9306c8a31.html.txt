@@ -1,0 +1,68 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Richard Houghton Baptism Shropshire Ludlow 1588 05 22</title></head><body>
+<table>
+<caption>Baptism entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Shropshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Ludlow</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>St Laurence</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Phillimore's Transcript</a></td>
+</tr>
+<tr>
+<td>Register entry number</td>
+<td>99</td>
+</tr>
+<tr>
+<td>Baptism date</td>
+<td>22 May 1588</td>
+</tr>
+<tr>
+<td>Person forename</td>
+<td>Richard</td>
+</tr>
+<tr>
+<td>Person sex</td>
+<td>M</td>
+</tr>
+<tr>
+<td>Father forename</td>
+<td>Thomas</td>
+</tr>
+<tr>
+<td>Father surname</td>
+<td>HOUGHTON</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Diane Brookes</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>41</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

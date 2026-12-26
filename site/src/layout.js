@@ -38,6 +38,9 @@ function wholeTree() {
     'thomas-bayton-child-elizabeth',
     'thomas-bayton-child-william',
   )
+  // Record-role comparisons. Neither household is joined to the ancestral line.
+  row(3, -6.5, 'elizabeth-samborne', 'richard-tailor', 'richard-sambourn-1735', 'elizabeth-perkins')
+  row(8, -5.32, 'george-houton-1787', 'eleanor-dutton')
   // The Salford Priors baptism is an alternative to the Bayton child.
   row(4, -5.32, 'john-houton-1729', 'rachel-dofin-1729')
   place('tho-houton-1730', -4.14, 5)

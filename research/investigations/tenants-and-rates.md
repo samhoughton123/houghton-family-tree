@@ -1,5 +1,7 @@
 # Which Houghton was the tenant?
 
+[Bidford named census and 1830 church levy](adult-thomas.md) · [HR071/43](../../sources/archives/warwickshire/wcro-hr071-43.md) · [HR071/18](../../sources/archives/warwickshire/wcro-hr071-18.md). These are separate from the St Matthew’s visit.
+
 26 December 2026 · Salford Priors, Dunnington, Bidford and Studley · Open
 
 **No document examined here names the Thomas baptised in 1759 as a tenant or as someone who paid the church.** There is a younger candidate for the Thomas who occupied a Tower Hill cottage. A separate census entry places Joseph Houghton in Dunnington in 1841. These findings give us two households to look for in the rate books.

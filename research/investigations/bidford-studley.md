@@ -1,5 +1,7 @@
 # Did the Bidford parents move to Studley?
 
+[1831 Bidford census locator and age comparisons](adult-thomas.md) · [Another couple at Bidford](george-eleanor.md)
+
 **26 December 2026** · [Thomas and Mary](q2.md) · [Salford Priors](q1.md) · [Decision history](../decisions/history.md)
 
 The strongest new clue is a burial **at Bidford for someone living at Studley**. The location fits the family account especially well. The age makes the proposed 1759 baptism less secure.

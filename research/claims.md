@@ -260,7 +260,7 @@ The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-056](../sources/freereg/entries/fr-056.md)
 
-Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple. Search both Bidford marriage registers because the overlapping years contain separate entries.
+Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple. Search both Bidford marriage registers because the overlapping years contain separate entries. George and Eleanor’s separate marriage is recorded as C173.
 
 [Investigation Q2](questions.md#q2)
 
@@ -272,11 +272,11 @@ Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriti
 
 The book joins the Bidford father to Salford Priors. A Studley resident buried back at Bidford in 1842 fits the reported move, but age 85 suggests birth about 1756–57. A child baptised in November 1759 could have been older than an infant. The 1841 age of 80 can include a birth in 1759 if rounded down. Only the county is given.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-000](../sources/freereg/entries/fr-000.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-000](../sources/freereg/entries/fr-000.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [wcro-hr071-43 · 1831 comparison still required](../sources/archives/warwickshire/wcro-hr071-43.md) · [wap-1124-ages · 1841 age comparison](../sources/census/wap-1124-ages.md)
 
 **Compare** [fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md)
 
-The burial gives no origin. Neither a late baptism nor an inaccurate burial age has been demonstrated. A direct link to the Salford household is missing.
+The burial gives no origin. Neither a late baptism nor an inaccurate burial age has been demonstrated. A direct link to the Salford household is missing. The 1831 Bidford return names people and occupations. Read its instructions before using any absence. Ages on the Studley census page do not consistently end in zero or five.
 
 [Investigation Q2](questions.md#q2)
 
@@ -384,9 +384,9 @@ Age fits the 1756 wedding.
 
 [fr-002](../sources/freereg/entries/fr-002.md) · [fr-001](../sources/freereg/entries/fr-001.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
-**Compare** [thomas-profile · 2](../sources/family/thomas-profile.md#page-2) · [wcro-salford-early · H p. 12282, alternative Salford baptism](../sources/archives/warwickshire/wcro-salford-early.md) · [midland-houton-1693 · Additional age-compatible candidate at Hartlebury](../sources/guides/midland-houton-1693.md) · [midland-hartlebury-1724-1754 · Alternative baptism, 1729](../sources/guides/midland-hartlebury-1724-1754.md)
+**Compare** [thomas-profile · 2](../sources/family/thomas-profile.md#page-2) · [wcro-salford-early · H p. 12282, alternative Salford baptism](../sources/archives/warwickshire/wcro-salford-early.md) · [midland-houton-1693 · Additional age-compatible candidate at Hartlebury](../sources/guides/midland-houton-1693.md) · [midland-hartlebury-1724-1754 · Alternative baptism, 1729](../sources/guides/midland-hartlebury-1724-1754.md) · [wcro-oversley-check · H p. 12191, Wootton Wawen](../sources/archives/warwickshire/wcro-oversley-check.md)
 
-No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment. Compare the 1730 Salford Priors baptism of Tho. Houton in C169. Neither baptism identifies the groom. Compare a third baptism in Hartlebury, 1729. Neither a parent nor a link to Arrow is supplied in the Hartlebury name index.
+No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment. Compare the 1730 Salford Priors baptism of Tho. Houton in C169. Neither baptism identifies the groom. Compare a third baptism in Hartlebury, 1729. Neither a parent nor a link to Arrow is supplied in the Hartlebury name index. The 1734 Wootton Wawen baptism is a further age-compatible alternative.
 
 [Investigation Q4](questions.md#q4)
 
@@ -652,9 +652,9 @@ Inspect the surviving register and contemporary copy.
 
 Separate Richard, kept for comparison. A 1634 legal transaction more likely concerns an adult than an infant.
 
-[arc-k15-5930 · K15/5939](../sources/archives/herefordshire/arc-k15-5930.md) · [fr-075](../sources/freereg/entries/fr-075.md)
+[arc-k15-5930 · K15/5939](../sources/archives/herefordshire/arc-k15-5930.md) · [fr-075](../sources/freereg/entries/fr-075.md) · [ludlow-richards-1584-1691 · Printed pp. 316–17, other men excluded only](../sources/printed/parishes/ludlow-richards-1584-1691.md)
 
-No shared residence or direct family evidence. Later Kinlet entries name Richard and Joan Horton. Do not merge them with the couple in 1659/60.
+No shared residence or direct family evidence. Later Kinlet entries name Richard and Joan Horton. Do not merge them with the couple in 1659/60. Two Ludlow burials in 1618 and 1619 remove those namesakes. Excluding them supplies no link between the bond and the Kinlet baptism.
 
 [Investigation Q6](questions.md#q6)
 
@@ -666,9 +666,9 @@ No shared residence or direct family evidence. Later Kinlet entries name Richard
 
 Separate Richard, kept for comparison. Age fits but no move has been established.
 
-[fr-016](../sources/freereg/entries/fr-016.md) · [fr-075](../sources/freereg/entries/fr-075.md)
+[fr-016](../sources/freereg/entries/fr-016.md) · [fr-075](../sources/freereg/entries/fr-075.md) · [ludlow-richards-1584-1691 · Printed pp. 316–17, other men excluded only](../sources/printed/parishes/ludlow-richards-1584-1691.md)
 
-No shared residence or direct family evidence.
+No shared residence or direct family evidence. The 1618 and 1619 Ludlow burials concern earlier men. Neither burial identifies the later father at Kinlet.
 
 [Investigation Q6](questions.md#q6)
 
@@ -680,9 +680,9 @@ No shared residence or direct family evidence.
 
 Separate Richard, kept for comparison. Age fits but no move has been established.
 
-[fr-017](../sources/freereg/entries/fr-017.md) · [fr-075](../sources/freereg/entries/fr-075.md)
+[fr-017](../sources/freereg/entries/fr-017.md) · [fr-075](../sources/freereg/entries/fr-075.md) · [ludlow-richards-1584-1691 · Printed pp. 316–17, other men excluded only](../sources/printed/parishes/ludlow-richards-1584-1691.md)
 
-No shared residence or direct family evidence.
+No shared residence or direct family evidence. The 1618 and 1619 Ludlow burials concern earlier men. Neither burial identifies the later father at Kinlet.
 
 [Investigation Q6](questions.md#q6)
 
@@ -1676,9 +1676,9 @@ The mother is recorded as Mary. Her maiden surname remains unverified.
 
 The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Joseph, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md) · [hunimex-bidford-1800-1812 · 18 Oct 1801](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-The father’s name is recorded. His birthplace is unknown.
+The father’s name is recorded. His birthplace is unknown. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](questions.md#q2)
 
@@ -1690,9 +1690,9 @@ The father’s name is recorded. His birthplace is unknown.
 
 The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Joseph, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md) · [hunimex-bidford-1800-1812 · 18 Oct 1801](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-The mother is recorded as Mary. Her maiden surname remains unverified.
+The mother is recorded as Mary. Her maiden surname remains unverified. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](questions.md#q2)
 
@@ -1704,9 +1704,9 @@ The mother is recorded as Mary. Her maiden surname remains unverified.
 
 The 1803-10-09 Bidford baptism names Thomas and Mary Houghton as parents of Richard, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333586557483f7a214f9](../sources/freereg/entries/fr-685a333586557483f7a214f9.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333586557483f7a214f9](../sources/freereg/entries/fr-685a333586557483f7a214f9.md) · [hunimex-bidford-1800-1812 · 9 Oct 1803](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-The father’s name is recorded. His birthplace is unknown.
+The father’s name is recorded. His birthplace is unknown. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](questions.md#q2)
 
@@ -1718,9 +1718,9 @@ The father’s name is recorded. His birthplace is unknown.
 
 The 1803-10-09 Bidford baptism names Thomas and Mary Houghton as parents of Richard, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333586557483f7a214f9](../sources/freereg/entries/fr-685a333586557483f7a214f9.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333586557483f7a214f9](../sources/freereg/entries/fr-685a333586557483f7a214f9.md) · [hunimex-bidford-1800-1812 · 9 Oct 1803](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-The mother is recorded as Mary. Her maiden surname remains unverified.
+The mother is recorded as Mary. Her maiden surname remains unverified. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](questions.md#q2)
 
@@ -1732,9 +1732,9 @@ The mother is recorded as Mary. Her maiden surname remains unverified.
 
 The 1806-01-19 Bidford baptism names Thomas and Mary Houghton as parents of Mary, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333886557483f7a21762](../sources/freereg/entries/fr-685a333886557483f7a21762.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333886557483f7a21762](../sources/freereg/entries/fr-685a333886557483f7a21762.md) · [hunimex-bidford-1800-1812 · 19 Jan 1806](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-The father’s name is recorded. His birthplace is unknown.
+The father’s name is recorded. His birthplace is unknown. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](questions.md#q2)
 
@@ -1746,9 +1746,9 @@ The father’s name is recorded. His birthplace is unknown.
 
 The 1806-01-19 Bidford baptism names Thomas and Mary Houghton as parents of Mary, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333886557483f7a21762](../sources/freereg/entries/fr-685a333886557483f7a21762.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333886557483f7a21762](../sources/freereg/entries/fr-685a333886557483f7a21762.md) · [hunimex-bidford-1800-1812 · 19 Jan 1806](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-The mother is recorded as Mary. Her maiden surname remains unverified.
+The mother is recorded as Mary. Her maiden surname remains unverified. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](questions.md#q2)
 
@@ -1760,9 +1760,9 @@ The mother is recorded as Mary. Her maiden surname remains unverified.
 
 The 1809-04-23 Bidford baptism names Thomas and Mary Houghton as parents of Nanny, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-055](../sources/freereg/entries/fr-055.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-055](../sources/freereg/entries/fr-055.md) · [hunimex-bidford-1800-1812 · 23 April 1809](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-The father’s name is recorded. His birthplace is unknown.
+The father’s name is recorded. His birthplace is unknown. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](questions.md#q2)
 
@@ -1774,9 +1774,9 @@ The father’s name is recorded. His birthplace is unknown.
 
 The 1809-04-23 Bidford baptism names Thomas and Mary Houghton as parents of Nanny, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-055](../sources/freereg/entries/fr-055.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-055](../sources/freereg/entries/fr-055.md) · [hunimex-bidford-1800-1812 · 23 April 1809](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-The mother is recorded as Mary. Her maiden surname remains unverified.
+The mother is recorded as Mary. Her maiden surname remains unverified. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](questions.md#q2)
 
@@ -2030,9 +2030,9 @@ Identification with the 1891 groom is a separate question. His reported age diff
 
 A Thomas of Studley was buried at Bidford in February 1842. The family book points to a Studley household and a possible 1842 death. The district index fits the quarter. Other Bidford Thomas burials in 1827–36 were children. The 1841 Tomms Town group includes Thomas Haughton aged 80. If rounded down, an age of 84 could fit the following February’s burial.
 
-[fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md) · [bmd-thomas-alcester](../sources/civil/bmd-thomas-alcester.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-5fea6dadf493fd3ce52b7765](../sources/freereg/entries/fr-5fea6dadf493fd3ce52b7765.md) · [fr-5fea6dcef493fd3ce52b7915](../sources/freereg/entries/fr-5fea6dcef493fd3ce52b7915.md) · [fr-5fea6ddaf493fd3ce52b79fa](../sources/freereg/entries/fr-5fea6ddaf493fd3ce52b79fa.md) · [fr-5fea6dddf493fd3ce52b7a33](../sources/freereg/entries/fr-5fea6dddf493fd3ce52b7a33.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [wap-1124-comparison · Younger namesake comparison](../sources/census/wap-1124-comparison.md) · [bmd-thomas-alcester-1869-70 · Younger namesake comparison](../sources/civil/bmd-thomas-alcester-1869-70.md) · [fr-685a336686557483f7a22f10 · Younger namesake comparison](../sources/freereg/entries/fr-685a336686557483f7a22f10.md)
+[fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md) · [bmd-thomas-alcester](../sources/civil/bmd-thomas-alcester.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-5fea6dadf493fd3ce52b7765](../sources/freereg/entries/fr-5fea6dadf493fd3ce52b7765.md) · [fr-5fea6dcef493fd3ce52b7915](../sources/freereg/entries/fr-5fea6dcef493fd3ce52b7915.md) · [fr-5fea6ddaf493fd3ce52b79fa](../sources/freereg/entries/fr-5fea6ddaf493fd3ce52b79fa.md) · [fr-5fea6dddf493fd3ce52b7a33](../sources/freereg/entries/fr-5fea6dddf493fd3ce52b7a33.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [wap-1124-comparison · Younger namesake comparison](../sources/census/wap-1124-comparison.md) · [bmd-thomas-alcester-1869-70 · Younger namesake comparison](../sources/civil/bmd-thomas-alcester-1869-70.md) · [fr-685a336686557483f7a22f10 · Younger namesake comparison](../sources/freereg/entries/fr-685a336686557483f7a22f10.md) · [wap-1124-ages](../sources/census/wap-1124-ages.md) · [genuki-census-1841-date](../sources/census/genuki-census-1841-date.md)
 
-Verify household boundaries and obtain the death informant. Neither source names Charles as his child. Compare the younger household through George’s marriage and both later Thomas burials.
+Verify household boundaries and obtain the death informant. Neither source names Charles as his child. Compare the younger household through George’s marriage and both later Thomas burials. Conditional on normal census rounding and an accurate burial age, the widest birth window is 7 June 1756 to 12 February 1757. That would require a delayed baptism in 1759.
 
 [Investigation Q2](questions.md#q2)
 
@@ -2138,11 +2138,11 @@ The marriage says Salford. Confirm which parish and trace the couple for eleven 
 
 The 1748 bride married a Thomas Howton of Salford. The family book gives the 1759 parents as Thomas and Mary.
 
-[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1)
+[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [wcro-darling-alne · D p. 745, candidate only](../sources/archives/warwickshire/wcro-darling-alne.md) · [wcro-alne-1720 · Repeated names across two parish listings](../sources/archives/warwickshire/wcro-alne-1720.md)
 
-**Compare** [fr-001](../sources/freereg/entries/fr-001.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
+**Compare** [fr-001](../sources/freereg/entries/fr-001.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) · [wcro-bmb-h · H p. 12184, 1748 Mary burial, exact date and identity unknown](../sources/archives/warwickshire/wcro-bmb-h.md)
 
-The original 1759 entry is missing. Even a reading of Mary would leave her maiden name unknown. Test residence, intervening births, burials and remarriage. If the 1748 groom was a different man, recheck the proposed connection through Bayton to William, Margaret and Richard.
+The original 1759 entry is missing. Even a reading of Mary would leave her maiden name unknown. Test residence, intervening births, burials and remarriage. If the 1748 groom was a different man, recheck the proposed connection through Bayton to William, Margaret and Richard. Compare Mary Darling in 1720, recorded under Great Alne and Kinwarton. Establish the date and identity of Mary Houghton buried in Salford Priors in 1748. Only a burial after 26 October of the actual bride would exclude her as the 1759 mother.
 
 [Investigation Q1](questions.md#q1)
 
@@ -2156,7 +2156,7 @@ The earlier family proposal names this pair. Both names appear in the Salford Pr
 
 [wcro-salford-early · H p. 12281 and D p. 3242](../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../sources/archives/warwickshire/wcro-dr0399-2.md)
 
-These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them.
+These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them. The John buried at Studley in October 1728 cannot be the groom in 1729. Compare a John Howton baptism in Coughton in 1726 before assigning the burial to an earlier John.
 
 [Investigation Q4](questions.md#q4)
 
@@ -2198,8 +2198,64 @@ A Salford Priors baptism in 1730 gives a second plausible age for the 1756 Arrow
 
 [wcro-salford-early · H p. 12282](../sources/archives/warwickshire/wcro-salford-early.md) · [fr-001](../sources/freereg/entries/fr-001.md)
 
-**Compare** [fr-002](../sources/freereg/entries/fr-002.md) · [midland-houton-1693 · Additional age-compatible candidate at Hartlebury](../sources/guides/midland-houton-1693.md) · [midland-hartlebury-1724-1754 · Alternative baptism, 1729](../sources/guides/midland-hartlebury-1724-1754.md)
+**Compare** [fr-002](../sources/freereg/entries/fr-002.md) · [midland-houton-1693 · Additional age-compatible candidate at Hartlebury](../sources/guides/midland-houton-1693.md) · [midland-hartlebury-1724-1754 · Alternative baptism, 1729](../sources/guides/midland-hartlebury-1724-1754.md) · [wcro-oversley-check · H p. 12191, Wootton Wawen](../sources/archives/warwickshire/wcro-oversley-check.md)
 
-No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility. Compare a third baptism in Hartlebury, 1729. Neither a parent nor a link to Arrow is supplied in the Hartlebury name index.
+No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility. Compare a third baptism in Hartlebury, 1729. Neither a parent nor a link to Arrow is supplied in the Hartlebury name index. The 1734 Wootton Wawen baptism is a further age-compatible alternative.
 
 [Investigation Q4](questions.md#q4)
+
+## C170
+
+[Relationship file](investigations/claims/C170.md)
+
+[Richard Howton](../people/richard-howton-samborne-tailor.md) (`richard-tailor`) married [Elizabeth Howton](../people/elizabeth-howton-samborne-1734.md) (`elizabeth-samborne`) · **recorded**
+
+The burial identifies Elizabeth as wife of Richard Howton of Samborne and gives his trade as tailor.
+
+[fr-685ae06086557483f7e5fae0](../sources/freereg/entries/fr-685ae06086557483f7e5fae0.md) · [fr-685ae06186557483f7e5fb1e](../sources/freereg/entries/fr-685ae06186557483f7e5fb1e.md)
+
+The entry records the marriage relationship without a wedding date. It cannot establish a maiden name such as Bates.
+
+[Investigation Q4](questions.md#q4)
+
+## C171
+
+[Relationship file](investigations/claims/C171.md)
+
+[Richard Houghton](../people/richard-houghton-sambourn-1735.md) (`richard-sambourn-1735`) married [Eliz Perkins](../people/elizabeth-perkins-arrow-1735.md) (`elizabeth-perkins`) · **recorded**
+
+Both transcriptions name the spouses, parishes and date. They reproduce one wedding.
+
+[fr-685c0021865574d145dcd5b7 · Line 38](../sources/freereg/entries/fr-685c0021865574d145dcd5b7.md) · [fr-685c0060865574d145dce7d5 · Line 464](../sources/freereg/entries/fr-685c0060865574d145dce7d5.md) · [waas-cathedral-ba10624 · Volume 1, microfilm locator](../sources/archives/worcestershire/waas-cathedral-ba10624.md)
+
+Confirm in BA10624. The original licence and marital status are outstanding. No parent or child is assigned.
+
+[Investigation Q4](questions.md#q4)
+
+## C172
+
+[Relationship file](investigations/claims/C172.md)
+
+[Richard Howton](../people/richard-howton-samborne-tailor.md) (`richard-tailor`) may be the same person as [Richard Houghton](../people/richard-houghton-sambourn-1735.md) (`richard-sambourn-1735`) · **weak**
+
+The place, given name and timing fit a possible remarriage eleven months after the tailor lost his wife. His son Richard also died in 1734.
+
+[fr-685ae06086557483f7e5fae0](../sources/freereg/entries/fr-685ae06086557483f7e5fae0.md) · [fr-685ae06186557483f7e5fb1e](../sources/freereg/entries/fr-685ae06186557483f7e5fb1e.md) · [fr-685c0021865574d145dcd5b7 · Line 38](../sources/freereg/entries/fr-685c0021865574d145dcd5b7.md) · [fr-685c0060865574d145dce7d5 · Line 464](../sources/freereg/entries/fr-685c0060865574d145dce7d5.md) · [waas-cathedral-ba10624 · Volume 1, microfilm locator](../sources/archives/worcestershire/waas-cathedral-ba10624.md)
+
+Neither age, trade nor widower status occurs in the marriage transcripts. Another adult could be the groom. A bachelor description would count against the match.
+
+[Investigation Q4](questions.md#q4)
+
+## C173
+
+[Relationship file](investigations/claims/C173.md)
+
+[George Houton](../people/george-houton-bidford-1787.md) (`george-houton-1787`) married [Eleanor Dutton](../people/eleanor-dutton-bidford-1787.md) (`eleanor-dutton`) · **recorded**
+
+The 1787 Bidford marriage names George Houton and Elenor ? Dutton. The county index gives Eleanor.
+
+[fr-056](../sources/freereg/entries/fr-056.md) · [wcro-oversley-check · D p. 4972, Eleanor Dutton](../sources/archives/warwickshire/wcro-oversley-check.md)
+
+The identities of the similarly named parents and the elderly 1841 couple remain to be verified. No relationship to Thomas has been assumed.
+
+[Investigation Q2](questions.md#q2)

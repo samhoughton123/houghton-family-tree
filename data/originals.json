@@ -538,5 +538,39 @@
     ],
     "status": "missing",
     "obtained_as": []
+  },
+  {
+    "id": "WO1735",
+    "question": "Q4",
+    "record": "Worcester Cathedral, 16 April 1735. Compare x985 WORCESTER CATHEDRAL BA10624 volume 1 with the application for the Houghton and Perkins licence. Is Richard a widowed tailor?",
+    "available_in": [
+      "fr-685c0021865574d145dcd5b7",
+      "fr-685c0060865574d145dce7d5",
+      "waas-cathedral-ba10624",
+      "ancestry-63053-locator"
+    ],
+    "claims": [
+      "C170",
+      "C171",
+      "C172"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "BF1831",
+    "question": "Q2",
+    "record": "Bidford HR071/43, 1831 census. Read instructions and copy all Houghton households and occupations. Compare the 1830 levy and settlement notes.",
+    "available_in": [
+      "wcro-hr071-43",
+      "wcro-hr071-18",
+      "wcro-hr071-13"
+    ],
+    "claims": [
+      "C020",
+      "C157"
+    ],
+    "status": "missing",
+    "obtained_as": []
   }
 ]

@@ -22,7 +22,7 @@ The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-056](../sources/freereg/entries/fr-056.md)
 
-**Open point**  Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple. Search both Bidford marriage registers because the overlapping years contain separate entries.
+**Open point**  Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple. Search both Bidford marriage registers because the overlapping years contain separate entries. George and Eleanor’s separate marriage is recorded as C173.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -92,9 +92,9 @@ The 1797-10-29 Bidford baptism names Thomas and Mary Houghton as parents of Robe
 
 The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Joseph, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md) · [hunimex-bidford-1800-1812 · 18 Oct 1801](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-**Open point**  The father’s name is recorded. His birthplace is unknown.
+**Open point**  The father’s name is recorded. His birthplace is unknown. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -102,9 +102,9 @@ The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Jose
 
 The 1803-10-09 Bidford baptism names Thomas and Mary Houghton as parents of Richard, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333586557483f7a214f9](../sources/freereg/entries/fr-685a333586557483f7a214f9.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333586557483f7a214f9](../sources/freereg/entries/fr-685a333586557483f7a214f9.md) · [hunimex-bidford-1800-1812 · 9 Oct 1803](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-**Open point**  The father’s name is recorded. His birthplace is unknown.
+**Open point**  The father’s name is recorded. His birthplace is unknown. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -112,9 +112,9 @@ The 1803-10-09 Bidford baptism names Thomas and Mary Houghton as parents of Rich
 
 The 1806-01-19 Bidford baptism names Thomas and Mary Houghton as parents of Mary, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333886557483f7a21762](../sources/freereg/entries/fr-685a333886557483f7a21762.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333886557483f7a21762](../sources/freereg/entries/fr-685a333886557483f7a21762.md) · [hunimex-bidford-1800-1812 · 19 Jan 1806](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-**Open point**  The father’s name is recorded. His birthplace is unknown.
+**Open point**  The father’s name is recorded. His birthplace is unknown. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -122,9 +122,9 @@ The 1806-01-19 Bidford baptism names Thomas and Mary Houghton as parents of Mary
 
 The 1809-04-23 Bidford baptism names Thomas and Mary Houghton as parents of Nanny, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-055](../sources/freereg/entries/fr-055.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-055](../sources/freereg/entries/fr-055.md) · [hunimex-bidford-1800-1812 · 23 April 1809](../sources/printed/parishes/hunimex-bidford-1800-1812.md)
 
-**Open point**  The father’s name is recorded. His birthplace is unknown.
+**Open point**  The father’s name is recorded. His birthplace is unknown. Hunimex gives the same parents and date from the same register.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -144,11 +144,11 @@ Child named in the family compilation. Two Thomas and Mary pairs share a dwellin
 
 The book joins the Bidford father to Salford Priors. A Studley resident buried back at Bidford in 1842 fits the reported move, but age 85 suggests birth about 1756–57. A child baptised in November 1759 could have been older than an infant. The 1841 age of 80 can include a birth in 1759 if rounded down. Only the county is given.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-000](../sources/freereg/entries/fr-000.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-000](../sources/freereg/entries/fr-000.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [wcro-hr071-43 · 1831 comparison still required](../sources/archives/warwickshire/wcro-hr071-43.md) · [wap-1124-ages · 1841 age comparison](../sources/census/wap-1124-ages.md)
 
 **Compare** [fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md)
 
-**Open point**  The burial gives no origin. Neither a late baptism nor an inaccurate burial age has been demonstrated. A direct link to the Salford household is missing.
+**Open point**  The burial gives no origin. Neither a late baptism nor an inaccurate burial age has been demonstrated. A direct link to the Salford household is missing. The 1831 Bidford return names people and occupations. Read its instructions before using any absence. Ages on the Studley census page do not consistently end in zero or five.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -156,9 +156,9 @@ The book joins the Bidford father to Salford Priors. A Studley resident buried b
 
 A Thomas of Studley was buried at Bidford in February 1842. The family book points to a Studley household and a possible 1842 death. The district index fits the quarter. Other Bidford Thomas burials in 1827–36 were children. The 1841 Tomms Town group includes Thomas Haughton aged 80. If rounded down, an age of 84 could fit the following February’s burial.
 
-[fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md) · [bmd-thomas-alcester](../sources/civil/bmd-thomas-alcester.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-5fea6dadf493fd3ce52b7765](../sources/freereg/entries/fr-5fea6dadf493fd3ce52b7765.md) · [fr-5fea6dcef493fd3ce52b7915](../sources/freereg/entries/fr-5fea6dcef493fd3ce52b7915.md) · [fr-5fea6ddaf493fd3ce52b79fa](../sources/freereg/entries/fr-5fea6ddaf493fd3ce52b79fa.md) · [fr-5fea6dddf493fd3ce52b7a33](../sources/freereg/entries/fr-5fea6dddf493fd3ce52b7a33.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [wap-1124-comparison · Younger namesake comparison](../sources/census/wap-1124-comparison.md) · [bmd-thomas-alcester-1869-70 · Younger namesake comparison](../sources/civil/bmd-thomas-alcester-1869-70.md) · [fr-685a336686557483f7a22f10 · Younger namesake comparison](../sources/freereg/entries/fr-685a336686557483f7a22f10.md)
+[fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md) · [bmd-thomas-alcester](../sources/civil/bmd-thomas-alcester.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-5fea6dadf493fd3ce52b7765](../sources/freereg/entries/fr-5fea6dadf493fd3ce52b7765.md) · [fr-5fea6dcef493fd3ce52b7915](../sources/freereg/entries/fr-5fea6dcef493fd3ce52b7915.md) · [fr-5fea6ddaf493fd3ce52b79fa](../sources/freereg/entries/fr-5fea6ddaf493fd3ce52b79fa.md) · [fr-5fea6dddf493fd3ce52b7a33](../sources/freereg/entries/fr-5fea6dddf493fd3ce52b7a33.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [wap-1124-comparison · Younger namesake comparison](../sources/census/wap-1124-comparison.md) · [bmd-thomas-alcester-1869-70 · Younger namesake comparison](../sources/civil/bmd-thomas-alcester-1869-70.md) · [fr-685a336686557483f7a22f10 · Younger namesake comparison](../sources/freereg/entries/fr-685a336686557483f7a22f10.md) · [wap-1124-ages](../sources/census/wap-1124-ages.md) · [genuki-census-1841-date](../sources/census/genuki-census-1841-date.md)
 
-**Open point**  Verify household boundaries and obtain the death informant. Neither source names Charles as his child. Compare the younger household through George’s marriage and both later Thomas burials.
+**Open point**  Verify household boundaries and obtain the death informant. Neither source names Charles as his child. Compare the younger household through George’s marriage and both later Thomas burials. Conditional on normal census rounding and an accurate burial age, the widest birth window is 7 June 1756 to 12 February 1757. That would require a delayed baptism in 1759.
 
 [Investigation Q2](../research/questions.md#q2)
 

@@ -1,0 +1,461 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOWTON Exact Match? Yes Start Year 1700 End Year 1755 Record Type All County Warwickshire Place Coughton Include Family Members Yes Include Witnesses Yes We found 10 Exact Results and 6 Uncertain Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/64d9d7caf493fd1c4c79994a/john-hunt-elizabeth-howton-marriage-warwickshire-coughton-1738-10-01">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HUNT
+                <br/>
+                Elizabeth HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Oct 1738
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6426908ff493fd6e93a95118/john-hunt-elizabeth-howton-marriage-warwickshire-coughton-1738-10-10">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HUNT
+                <br/>
+                Elizabeth HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Oct 1738
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64269095f493fd6e93a95235/thomas-maris-sarah-howton-marriage-warwickshire-coughton-1744-04-15">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas MARIS
+                <br/>
+                Sarah HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Apr 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7d3f493fd1c4c799a6c/thomas-maris-sarah-howton-marriage-warwickshire-coughton-1744-04-15">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas MARIS
+                <br/>
+                Sarah HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Apr 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591e86557483f7af3040/thos-maris-sarah-howton-marriage-warwickshire-coughton-1744-04-15">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos MARIS
+                <br/>
+                Sarah HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Apr 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64269095f493fd6e93a9524d/henry-howton-ann-bates-marriage-warwickshire-coughton-1744-08-15">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HOWTON
+                <br/>
+                Ann BATES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Aug 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7d3f493fd1c4c799a84/henry-howton-ann-bates-marriage-warwickshire-coughton-1744-08-15">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HOWTON
+                <br/>
+                Ann BATES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Aug 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6426909bf493fd6e93a953a0/thomas-howton-mary-derling-marriage-warwickshire-coughton-1748-10-26">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOWTON
+                <br/>
+                Mary DERLING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Oct 1748
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7dcf493fd1c4c799bd7/thomas-howton-mary-derling-marriage-warwickshire-coughton-1748-10-26">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOWTON
+                <br/>
+                Mary DERLING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Oct 1748
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a592086557483f7af30fe/thos-howton-mary-derling-marriage-warwickshire-coughton-1748-10-26">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos HOWTON
+                <br/>
+                Mary DERLING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Oct 1748
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591c86557483f7af2fa7/henry-perkes-mary-marriage-warwickshire-coughton-1727-08-06">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry PERKES
+                <br/>
+                Mary ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Aug 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591d86557483f7af2fd4/thos-read-sarah-marriage-warwickshire-coughton-1733-09-03">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos READ
+                <br/>
+                Sarah ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Sep 1733
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591d86557483f7af2ffb/joseph-fulford-marriage-warwickshire-coughton-1740-02-03">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph FULFORD
+                <br/>
+                ? ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Feb 1739/40
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591e86557483f7af3043/-jane-harrison-marriage-warwickshire-coughton-1744-">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                ? ?
+                <br/>
+                Jane HARRISON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            * * 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591f86557483f7af3072/-elizh-bagshawe-marriage-warwickshire-coughton-1746-">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                ? ?
+                <br/>
+                Elizh BAGSHAWE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            * * 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a592086557483f7af30c9/-hale-marriage-warwickshire-coughton-1747-10-">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                ? ?
+                <br/>
+                ? HALE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            * Oct 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

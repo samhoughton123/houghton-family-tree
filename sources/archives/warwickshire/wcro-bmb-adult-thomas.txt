@@ -1,0 +1,10 @@
+5033	HAUTEN	Thos	1756	Baptism	Wellesbourne
+12282	HOUTON	Thomas	1756	Baptism	Hillmorton
+11985	HORTON	Nancy	1823	Marriage	Aston Cantlow
+11985	HORTON	Nancy	1823	Banns	Aston Cantlow
+12281	HOUTON	Mary	1825	Baptism	Dunchurch
+12281	HOUTON	Nancy	1826	Marriage	Dunchurch
+12281	HOUTON	Nancy	1826	Banns	Dunchurch
+12179	HOUGHTON	John	1828	Banns	Dunchurch
+12179	HOUGHTON	John	1828	Marriage	Dunchurch
+12185	HOUGHTON	Mary	1828	Burial	Dunchurch

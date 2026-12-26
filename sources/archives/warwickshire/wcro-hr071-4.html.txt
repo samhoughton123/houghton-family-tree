@@ -1,0 +1,4 @@
+<html><head><meta charset="utf-8"><title>Bidford · HR071/4 · Poor Rate levy book · 1793-1795</title></head><body>
+<table><tr><td>DocRefNo</td><td>HR071/4</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Poor Rate levy book</a></td></tr><tr><td>Date</td><td>1793-1795</td></tr></table>
+<table><tr><td>Code</td><td>Set</td></tr><tr><td><a>NA477</a></td><td>/Bidford-on-Avon/Warwickshire/England</td></tr></table>
+</body></html>

@@ -1,0 +1,10 @@
+File	Leaf	Surname	Forename	Year	Event	Parish
+T	2994	TIBBS	William	1804	Baptism	Alcester
+T	2994	TIBBS	Richard Archer	1809	Baptism	Alcester
+H	12162	HOUGHTON	Benjamin	1819	Baptism	Bidford-on-Avon
+H	12163	HOUGHTON	Charles	1819	Marriage	Alcester Part 2
+H	12174	HOUGHTON	Hannah	1819	Baptism	Bidford-on-Avon
+H	12174	HOUGHTON	Harriet	1819	Baptism	Bidford-on-Avon
+H	12178	HOUGHTON	Job	1819	Marriage	Bidford-on-Avon
+H	12184	HOUGHTON	Mary	1819	Baptism	Bidford-on-Avon
+T	2993	TIBBS	Hannah	1819	Marriage	Alcester Part 2

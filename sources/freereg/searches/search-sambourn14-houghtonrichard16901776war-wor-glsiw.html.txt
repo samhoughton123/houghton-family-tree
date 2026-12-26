@@ -1,0 +1,615 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name RICHARD Last Name HOUGHTON Exact Match? Yes Start Year 1690 End Year 1776 Record Type All Counties Warwickshire or Worcestershire or Gloucestershire Include Family Members Yes Include Witnesses Yes We found 23 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685b6eca865574d145a2f8b4/thomas-houghton-thomas-houghton-baptism-worcestershire-cofton-hackett-1732-04-20">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Apr 1732
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cofton Hackett : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685c0021865574d145dcd5b7/richard-houghton-eliz-perkins-marriage-worcestershire-worcester-1735-04-16">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+                <br/>
+                Eliz PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Apr 1735
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Worcester : Cathedral :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685c0060865574d145dce7d5/richard-houghton-eliz-perkins-marriage-worcestershire-worcester-1735-04-16">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+                <br/>
+                Eliz PERKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Apr 1735
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Worcester : Cathedral :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e986557483f797cc8f/ann-houghton-baptism-warwickshire-arrow-1736-02-25">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Feb 1735/36
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218e86557483f797a2e0/an-houghton-an-houghton-baptism-warwickshire-arrow-1736-02-28">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                An HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Feb 1735/36
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e986557483f797cd01/richard-houghton-baptism-warwickshire-arrow-1737-06-24">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Jun 1737
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218f86557483f797a34a/richard-houghton-richard-houghton-baptism-warwickshire-arrow-1737-06-24">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Jun 1737
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b6ece865574d145a2fa6a/-ln-houghton-ln-houghton-baptism-worcestershire-cofton-hackett-1740-02-17">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                *ln* HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Feb 1739/40
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cofton Hackett : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d45c380f493fd616c9d7411/richard-houghton-martha-cox-marriage-worcestershire-alvechurch-1747-08-">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+                <br/>
+                Martha COX
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            Aug 1747
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Alvechurch : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b6ed5865574d145a2fcff/sarah-houghton-sarah-houghton-baptism-worcestershire-cofton-hackett-1749-08-13">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            13 Aug 1749
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cofton Hackett : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69a566cdb18f7c0d5c2570a0/martha-houghton-baptism-warwickshire-napton-on-the-hill-1750-12-09">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Martha HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Dec 1750
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Napton on the Hill : St Lawrence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22bc86557483f79833f3/elizabeth-houghton-burial-warwickshire-arrow-1753-02-18">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Feb 1753
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6317615ff493fd3ff282672d/elizabeth-houghton-burial-warwickshire-arrow-1753-02-18">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Feb 1753
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d45b967f493fd616c9d067f/martha-houghton-burial-worcestershire-alvechurch-1754-06-22">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Martha HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            22 Jun 1754
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Alvechurch : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b3391865574d1458723d8/joseph-houghton-hannah-horton-marriage-worcestershire-alvechurch-1755-02-06">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HOUGHTON
+                <br/>
+                Hannah HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Feb 1755
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Alvechurch : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ebf92f493fd8d98f23ee6/richard-houghton-mary-royal-marriage-worcestershire-yardley-1755-04-03">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+                <br/>
+                Mary ROYAL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Apr 1755
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Yardley : St Edburgha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed233ddf493fdb0aab102ec/richard-houghton-elizabeth-barfort-marriage-warwickshire-arrow-1755-07-20">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+                <br/>
+                Elizabeth BARFORT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Jul 1755
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed233e7f493fdb0aab103a6/richard-houghton-lydia-reeves-marriage-warwickshire-arrow-1759-10-18">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+                <br/>
+                Lydia REEVES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Oct 1759
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/635d0a32f493fdcf71455251/thomas-houghton-baptism-warwickshire-fenny-compton-1766-05-01">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 May 1766
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fenny Compton : St Peter and St Clare :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/635d0a33f493fdcf714552a5/joseph-houghton-baptism-warwickshire-fenny-compton-1767-06-09">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Jun 1767
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fenny Compton : St Peter and St Clare :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae6e886557483f7e8a7c6/joseph-houghton-joseph-houghton-baptism-warwickshire-tanworth-in-arden-1769-01-01">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 Jan 1769
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63372c83f493fd2e6fa1d692/richard-houghton-burial-warwickshire-arrow-1771-01-15">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            15 Jan 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22bf86557483f79834d9/richard-houghton-burial-warwickshire-arrow-1771-01-15">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            15 Jan 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

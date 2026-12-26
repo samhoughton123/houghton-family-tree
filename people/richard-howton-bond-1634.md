@@ -24,9 +24,9 @@ No claim entered in this graph.
 
 Separate Richard, kept for comparison. A 1634 legal transaction more likely concerns an adult than an infant.
 
-[arc-k15-5930 · K15/5939](../sources/archives/herefordshire/arc-k15-5930.md) · [fr-075](../sources/freereg/entries/fr-075.md)
+[arc-k15-5930 · K15/5939](../sources/archives/herefordshire/arc-k15-5930.md) · [fr-075](../sources/freereg/entries/fr-075.md) · [ludlow-richards-1584-1691 · Printed pp. 316–17, other men excluded only](../sources/printed/parishes/ludlow-richards-1584-1691.md)
 
-**Open point**  No shared residence or direct family evidence. Later Kinlet entries name Richard and Joan Horton. Do not merge them with the couple in 1659/60.
+**Open point**  No shared residence or direct family evidence. Later Kinlet entries name Richard and Joan Horton. Do not merge them with the couple in 1659/60. Two Ludlow burials in 1618 and 1619 remove those namesakes. Excluding them supplies no link between the bond and the Kinlet baptism.
 
 [Investigation Q6](../research/questions.md#q6)
 

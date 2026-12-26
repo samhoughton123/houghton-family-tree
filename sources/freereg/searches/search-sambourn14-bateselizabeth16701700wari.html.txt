@@ -1,0 +1,482 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name ELIZABETH Last Name BATES Exact Match? Yes Start Year 1670 End Year 1700 Record Type All County Warwickshire Include Family Members Yes We found 18 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/67e294f4b18f7c40f6e82c93/edward-bates-edward-bates-baptism-warwickshire-coventry-1670-02-24">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward BATES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Feb 1669/70
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67e29506b18f7c40f6e831f8/esau-bates-esau-bates-baptism-warwickshire-coventry-1671-07-10">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Esau BATES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Jul 1671
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67e29506b18f7c40f6e831ff/jacob-bates-jacob-bates-baptism-warwickshire-coventry-1671-07-10">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jacob BATES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Jul 1671
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67e29513b18f7c40f6e836a0/elizabeth-bates-elizabeth-bates-baptism-warwickshire-coventry-1672-09-11">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth BATES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Sep 1672
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68862f78b18f7cee5f40c2fc/elizabeth-bates-burial-warwickshire-coventry-1673-07-16">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth BATES
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Jul 1673
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67e5446fb18f7c1dfe1dabe2/anne-bates-anne-bates-baptism-warwickshire-coventry-1677-05-19">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne BATES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 May 1677
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3eb086557483f7a62f2c/elizabeth-bates-baptism-warwickshire-brinklow-1678-02-24">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth BATES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Feb 1677/78
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Brinklow : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5dc2b0a1f493fd660a533756/elizabeth-bates-baptism-warwickshire-wellesbourne-1678-03-24">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth BATES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Mar 1677/78
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wellesbourne : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/686abc33b18f7c7913125837/elizabeth-bates-richard-brockhurst-marriage-warwickshire-coventry-1682-05-17">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth BATES
+                <br/>
+                Richard BROCKHURST
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 May 1682
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c8648faf493fdcdb3b6a658/elizabeth-bates-baptism-warwickshire-tysoe-1682-09-23">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth BATES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            23 Sep 1682
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tysoe : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a99dc86557483f7c8b146/eliz-bates-baptism-warwickshire-leamington-priors-1683-06-18">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Eliz BATES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Jun 1683
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Leamington Priors : All Saints :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3eb586557483f7a63165/samuel-bates-baptism-warwickshire-brinklow-1686-10-03">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel BATES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            03 Oct 1686
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Brinklow : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68ff8177b18f7c6d22f247f8/elizabeth-bates-baptism-warwickshire-coventry-1687-03-29">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth BATES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Mar 1687
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69cd0bdbb18f7c443a195cfd/william-bates-baptism-warwickshire-napton-on-the-hill-1688-06-14">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William BATES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Jun 1688
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Napton on the Hill : St Lawrence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5db0388bf493fd6ce0cb3727/samuel-tayler-elizabeth-bates-marriage-warwickshire-knowle-1693-04-17">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel TAYLER
+                <br/>
+                Elizabeth BATES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Apr 1693
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Knowle : St John, St Lawrence and St Anne :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68935dd0b18f7c9f2f782aa4/elizabeth-bates-burial-warwickshire-coventry-1694-04-08">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth BATES
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            08 Apr 1694
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/66f02276b18f7ce9b3309ecb/richard-turner-elizabeth-bates-marriage-warwickshire-ansley-1697-11-05">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard TURNER
+                <br/>
+                Elizabeth BATES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Nov 1697
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ansley : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d6d3483f493fd056e2e7949/ann-bates-baptism-warwickshire-wolfhampcote-1699-03-">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann BATES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            * Mar 1698/9
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wolfhampcote : St Peter :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

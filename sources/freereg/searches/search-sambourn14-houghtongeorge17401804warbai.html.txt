@@ -1,0 +1,151 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name GEORGE Last Name HOUGHTON Exact Match? Yes Start Year 1740 End Year 1804 Record Type Baptism County Warwickshire Include Family Members Yes We found 5 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/60585a2af493fd3b402c6906/thomas-houghton-baptism-warwickshire-bidford-on-avon-1789-10-25">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Oct 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a33f493fd3b402c6b57/robert-houghton-baptism-warwickshire-bidford-on-avon-1793-06-09">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Jun 1793
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63d2a8c1f493fd0caf7a60ab/george-houghton-baptism-warwickshire-warwick-1797-12-28">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Dec 1797
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acc8586557483f7de31d6/george-houghton-baptism-warwickshire-solihull-1800-07-27">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Jul 1800
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae56386557483f7e7ec72/william-houghton-william-houghton-baptism-warwickshire-tanworth-in-arden-1803-03-13">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            13 Mar 1803
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

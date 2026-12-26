@@ -4,8 +4,13 @@
 
 | Text | Preserved file | Cited by |
 |---|---|---|
+| [Chelmarsh · the Walls of Sutton and Margaret Horton](chelmarsh-wall-horton.md) | [`chelmarsh-wall-horton`](chelmarsh-wall-horton.pdf) | Context |
+| [Bidford St Laurence · six Houghton baptisms, 1801–12](hunimex-bidford-1800-1812.md) | [`hunimex-bidford-1800-1812`](hunimex-bidford-1800-1812.txt) | [C130](../../../research/claims.md#c130), [C131](../../../research/claims.md#c131), [C132](../../../research/claims.md#c132), [C133](../../../research/claims.md#c133), [C134](../../../research/claims.md#c134), [C135](../../../research/claims.md#c135), [C136](../../../research/claims.md#c136), [C137](../../../research/claims.md#c137) |
+| [Worcestershire · Howton and related marriage searches, including a groom from Salford](lench-howton-marriages.md) | [`lench-howton-marriages`](lench-howton-marriages.pdf) | Context |
 | [Ludlow · two Pitt marriages on 12 April 1716](ludlow-pitt-1716.md) | [`ludlow-pitt-1716`](ludlow-pitt-1716.pdf) | Context |
+| [Ludlow · comparing Richards and a daughter of Mr Thomas Haughton](ludlow-richards-1584-1691.md) | [`ludlow-richards-1584-1691`](ludlow-richards-1584-1691.pdf) | [C046](../../../research/claims.md#c046), [C047](../../../research/claims.md#c047), [C048](../../../research/claims.md#c048) |
 | [Neen Sollars · Howton households and churchwardens](neen-howton-1733-1760.md) | [`neen-howton-1733-1760`](neen-howton-1733-1760.pdf) | Context |
+| [Neen Savage · Haughton and Horton households and an account book described in 1915](neen-savage-haughtons.md) | [`neen-savage-haughtons`](neen-savage-haughtons.pdf) | Context |
 | [Kinlet](parish-kin.md) | [`parish-kin`](parish-kin.html.txt) | Context |
 | [LudlowPart1](parish-lud.md) | [`parish-lud`](parish-lud.html.txt) | Context |
 | [Bitterley](parish-mrbitterley.md) | [`parish-mrbitterley`](parish-mrbitterley.html.txt) | Context |

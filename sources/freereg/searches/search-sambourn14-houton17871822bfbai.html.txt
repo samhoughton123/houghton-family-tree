@@ -1,0 +1,51 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOUTON Exact Match? Yes Start Year 1787 End Year 1822 Record Type Baptism County Warwickshire Place Bidford on Avon Include Family Members Yes We found 1 Result</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/60585a27f493fd3b402c680e/john-houton-baptism-warwickshire-bidford-on-avon-1788-05-18">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 May 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

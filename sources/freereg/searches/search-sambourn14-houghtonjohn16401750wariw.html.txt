@@ -1,0 +1,480 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name JOHN Last Name HOUGHTON Exact Match? Yes Start Year 1640 End Year 1750 Record Type All County Warwickshire Include Family Members Yes Include Witnesses Yes We found 18 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5e4fb644f493fda95cabf896/john-houghton-mary-reading-marriage-warwickshire-arrow-1702-10-09">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+                <br/>
+                Mary READING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Oct 1702
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/637f5fb9f493fdd383cd56eb/john-houghton-mary-reading-marriage-warwickshire-arrow-1702-10-09">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+                <br/>
+                Mary READING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Oct 1702
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218986557483f797a06a/william-houghton-william-houghton-baptism-warwickshire-arrow-1718-06-18">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Jun 1718
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e486557483f797c934/mary-houghton-baptism-warwickshire-arrow-1720-10-20">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Oct 1720
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e186557483f797c76c/mary-houghton-baptism-warwickshire-arrow-1720-10-20">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Oct 1720
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218a86557483f797a0fe/mary-houghton-mary-houghton-baptism-warwickshire-arrow-1720-10-20">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Oct 1720
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e586557483f797c9ae/joseph-houghton-baptism-warwickshire-arrow-1724-09-26">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Sep 1724
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218a86557483f797a158/joseph-houghton-joseph-houghton-baptism-warwickshire-arrow-1724-09-26">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Sep 1724
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e186557483f797c7cc/joseph-houghton-baptism-warwickshire-arrow-1724-09-26">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Sep 1724
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22ad86557483f7982fb1/mary-houghton-burial-warwickshire-arrow-1726-09-30">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            30 Sep 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63176150f493fd3ff2826253/mary-houghton-burial-warwickshire-arrow-1726-09-30">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            30 Sep 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e586557483f797ca3b/ann-houghton-baptism-warwickshire-arrow-1727-10-21">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Oct 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218b86557483f797a1e7/an-houghton-an-houghton-baptism-warwickshire-arrow-1727-10-21">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                An HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Oct 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e386557483f797c854/ann-houghton-baptism-warwickshire-arrow-1727-10-21">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Oct 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63176153f493fd3ff2826334/ann-houghton-burial-warwickshire-arrow-1729-04-06">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Apr 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22b086557483f7983073/annn-houghton-burial-warwickshire-arrow-1729-04-06">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Annn HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Apr 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63176153f493fd3ff2826348/john-houghton-burial-warwickshire-arrow-1729-04-16">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Apr 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22b086557483f7983082/john-houghton-burial-warwickshire-arrow-1729-04-16">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Apr 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

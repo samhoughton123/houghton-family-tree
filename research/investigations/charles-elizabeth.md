@@ -1,5 +1,7 @@
 # Which Charles and Elizabeth were Edward’s parents?
 
+[The Easter 1819 court reference](alcester-session.md) places a Charles Houghton and Hannah Tibbs together before their June wedding. It does not identify Charles’s parents.
+
 [Family history, printed page 52](../../sources/family/pages/printed-52.md) · [Marriage claim C016](claims/C016.md) · [Bidford](q2.md)
 
 **The October 1825 wedding needs its own check.** The book calls the bride Elizabeth Maling and identifies Robert Houghton as witness at Stratford. Two baptisms naming Charles and Elizabeth at Bidford predate that month. The entries can support the children’s parentage without confirming the reported wedding date, the mother’s birth surname or that all the parents are the same people.

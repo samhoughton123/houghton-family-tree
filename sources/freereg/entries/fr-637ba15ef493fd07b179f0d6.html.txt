@@ -1,0 +1,80 @@
+<html><head><meta charset="utf-8"><title>FreeREG • mary woodfull burial warwickshire arrow 1705 12 30</title></head><body>
+<table>
+<caption>Burial entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Arrow</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>Holy Trinity</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Burial date</td>
+<td>30 Dec 1705</td>
+</tr>
+<tr>
+<td>Burial person forename</td>
+<td>Mary</td>
+</tr>
+<tr>
+<td>Relationship</td>
+<td>dau of</td>
+</tr>
+<tr>
+<td>Male relative forename</td>
+<td>Francis</td>
+</tr>
+<tr>
+<td>Female relative forename</td>
+<td>Frances</td>
+</tr>
+<tr>
+<td>Relative surname</td>
+<td>WOODFULL</td>
+</tr>
+<tr>
+<td>Burial person surname</td>
+<td>WOODFULL</td>
+</tr>
+<tr>
+<td>Burial person abode</td>
+<td>Oversley</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Frances his wife; affidavit for Sarah and Mary WOODFULL Januar 4</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Gillian Lane</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>341</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

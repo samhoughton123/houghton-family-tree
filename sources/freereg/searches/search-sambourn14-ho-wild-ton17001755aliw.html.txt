@@ -1,0 +1,380 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HO*TON Exact Match? Yes Start Year 1700 End Year 1755 Record Type All County Warwickshire Place Alcester Include Family Members Yes Include Witnesses Yes We found 14 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685a1a9e86557483f79511f8/richard-hortton-frances-parr-marriage-warwickshire-alcester-1704-06-04">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HORTTON
+                <br/>
+                Frances PARR
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jun 1704
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a15e786557483f793abee/mary-horton-baptism-warwickshire-alcester-1705-04-22">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Apr 1705
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a15eb86557483f793ad80/richard-horton-baptism-warwickshire-alcester-1706-11-10">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Nov 1706
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a15f186557483f793b02b/thomas-horton-baptism-warwickshire-alcester-1709-04-10">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Apr 1709
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a192086557483f794bbb2/richard-hortton-burial-warwickshire-alcester-1711-04-27">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HORTTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            27 Apr 1711
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a192086557483f794bbca/mary-hortton-burial-warwickshire-alcester-1711-07-07">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HORTTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 Jul 1711
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a160986557483f793baf9/edward-holtone-baptism-warwickshire-alcester-1721-02-15">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HOLTONE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Feb 1720/1
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a194586557483f794c2ee/elizabeth-hortton-burial-warwickshire-alcester-1726-10-31">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HORTTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            31 Oct 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a161786557483f793c16d/richard-holton-baptism-warwickshire-alcester-1726-11-20">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOLTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Nov 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a195086557483f794c51d/john-horton-burial-warwickshire-alcester-1729-03-30">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            30 Mar 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a195186557483f794c597/catharine-holton-burial-warwickshire-alcester-1729-05-15">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Catharine HOLTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            15 May 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a196586557483f794cb2c/ann-horton-burial-warwickshire-alcester-1739-03-16">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Mar 1738/9
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a196586557483f794cb59/mary-houghton-burial-warwickshire-alcester-1739-05-03">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            3 May 1739
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1ab786557483f795173f/samuel-houghton-anne-belcher-marriage-warwickshire-alcester-1753-07-25">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel HOUGHTON
+                <br/>
+                Anne BELCHER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Jul 1753
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas : Unspecified
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

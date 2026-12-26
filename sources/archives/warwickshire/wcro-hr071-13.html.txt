@@ -1,0 +1,4 @@
+<html><head><meta charset="utf-8"><title>Bidford · HR071/13 · Account Book · 1815-1830</title></head><body>
+<table><tr><td>DocRefNo</td><td>HR071/13</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Account Book</a></td></tr><tr><td>Date</td><td>1815-1830</td></tr><tr><td>Description</td><td>Contains memoranda re appointment of the parish surgeon, 1818-1831, at front of volume, and miscellaneous notes re settlement, receipts, etc. at back.</td></tr></table>
+<table><tr><td>Code</td><td>Set</td></tr><tr><td><a>NA477</a></td><td>/Bidford-on-Avon/Warwickshire/England</td></tr></table>
+</body></html>

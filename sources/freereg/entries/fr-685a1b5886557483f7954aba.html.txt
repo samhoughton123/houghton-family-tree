@@ -1,0 +1,100 @@
+<html><head><meta charset="utf-8"><title>FreeREG · thomas dolphin susannah davis marriage warwickshire alcester · 1814-02-20</title></head><body>
+<table>
+<caption>Marriage entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Alcester</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>St Nicholas</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Register entry number</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Marriage date</td>
+<td>20 Feb 1814</td>
+</tr>
+<tr>
+<td>Groom forename</td>
+<td>Thomas</td>
+</tr>
+<tr>
+<td>Groom surname</td>
+<td>DOLPHIN</td>
+</tr>
+<tr>
+<td>Groom parish</td>
+<td>Alcester</td>
+</tr>
+<tr>
+<td>Groom condition</td>
+<td>bachelor</td>
+</tr>
+<tr>
+<td>Bride forename</td>
+<td>Susannah</td>
+</tr>
+<tr>
+<td>Bride surname</td>
+<td>DAVIS</td>
+</tr>
+<tr>
+<td>Bride parish</td>
+<td>Alcester</td>
+</tr>
+<tr>
+<td>Bride condition</td>
+<td>widow</td>
+</tr>
+<tr>
+<td>Witness1</td>
+<td>Joseph KNIGHT</td>
+</tr>
+<tr>
+<td>Witness2</td>
+<td>Edmund SCAMBLER</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>by banns bride signed but groom signed by mark p 4 of Fourth Marriage Register</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Kenneth Davies</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>JenniferLawson</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>693</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

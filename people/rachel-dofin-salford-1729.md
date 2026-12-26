@@ -16,7 +16,7 @@ The earlier family proposal names this pair. Both names appear in the Salford Pr
 
 [wcro-salford-early · H p. 12281 and D p. 3242](../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../sources/archives/warwickshire/wcro-dr0399-2.md)
 
-**Open point**  These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them.
+**Open point**  These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them. The John buried at Studley in October 1728 cannot be the groom in 1729. Compare a John Howton baptism in Coughton in 1726 before assigning the burial to an earlier John.
 
 [Investigation Q4](../research/questions.md#q4)
 

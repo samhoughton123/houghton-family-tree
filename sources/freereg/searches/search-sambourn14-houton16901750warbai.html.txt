@@ -1,0 +1,126 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOUTON Exact Match? Yes Start Year 1690 End Year 1750 Record Type Baptism County Warwickshire Include Family Members Yes We found 4 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5e04be36f493fdc7b1ab7d33/sarrah-houton-baptism-warwickshire-henley-in-arden-1740-06-22">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarrah HOUTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Jun 1740
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6989f886b18f7c125b546922/william-ho-u_-ton-baptism-warwickshire-hillmorton-1744-07-26">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HO[U_]TON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Jul 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6989f889b18f7c125b546a2c/elizabeth-houton-baptism-warwickshire-hillmorton-1747-05-03">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOUTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            03 May 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6989f88ab18f7c125b546aba/john-houton-baptism-warwickshire-hillmorton-1749-06-25">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Jun 1749
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

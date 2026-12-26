@@ -1,0 +1,72 @@
+<html><head><meta charset="utf-8"><title>FreeREG • anne woodfull baptism warwickshire arrow 1700 06 02</title></head><body>
+<table>
+<caption>Baptism entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Arrow</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>Holy Trinity</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Baptism date</td>
+<td>02 Jun 1700</td>
+</tr>
+<tr>
+<td>Person forename</td>
+<td>Anne</td>
+</tr>
+<tr>
+<td>Person sex</td>
+<td>F</td>
+</tr>
+<tr>
+<td>Father forename</td>
+<td>Francis</td>
+</tr>
+<tr>
+<td>Father surname</td>
+<td>WOODFULL</td>
+</tr>
+<tr>
+<td>Mother forename</td>
+<td>Frances</td>
+</tr>
+<tr>
+<td>Image file name</td>
+<td>Arrow_Holy_Trinity_GR_1653-1714_10.jpg</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Barrie Robinson</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>361</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

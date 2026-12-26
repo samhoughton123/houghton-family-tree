@@ -913,6 +913,54 @@
       "note": "Baptism index, 1730. Compare the 1729 burial. The Bayton baptism of Thomas has its own record.",
       "aliases": [],
       "report_page": null
+    },
+    {
+      "id": "richard-tailor",
+      "name": "Richard Howton",
+      "profile": "richard-howton-samborne-tailor.md",
+      "note": "Samborne tailor in the Studley burials, 1724–34. The 1735 groom may be another Richard.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "elizabeth-samborne",
+      "name": "Elizabeth Howton",
+      "profile": "elizabeth-howton-samborne-1734.md",
+      "note": "Wife of the tailor. Buried 20 May 1734. Her surname before marriage is unknown.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "richard-sambourn-1735",
+      "name": "Richard Houghton",
+      "profile": "richard-houghton-sambourn-1735.md",
+      "note": "Of Sambourn at the Worcester Cathedral wedding. No occupation given. Relationship to the Salford or Kinlet families unknown.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "elizabeth-perkins",
+      "name": "Eliz Perkins",
+      "profile": "elizabeth-perkins-arrow-1735.md",
+      "note": "Of Arrow at marriage on 16 April 1735. The transcript omits marital status. Keep separate from Elizabeth buried in 1734.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "george-houton-1787",
+      "name": "George Houton",
+      "profile": "george-houton-bidford-1787.md",
+      "note": "Bidford groom. Possible older man at Bidford in 1841. No proof he was Thomas’s brother.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "eleanor-dutton",
+      "name": "Eleanor Dutton",
+      "profile": "eleanor-dutton-bidford-1787.md",
+      "note": "The county index gives Eleanor. FreeREG reads Elenor ? at the Bidford marriage. Do not confuse the wife of William Houghton.",
+      "aliases": [],
+      "report_page": null
     }
   ],
   "claims": [
@@ -1538,7 +1586,7 @@
           "locator": ""
         }
       ],
-      "gap": "Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple. Search both Bidford marriage registers because the overlapping years contain separate entries.",
+      "gap": "Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple. Search both Bidford marriage registers because the overlapping years contain separate entries. George and Eleanor’s separate marriage is recorded as C173.",
       "question": "Q2"
     },
     {
@@ -1568,6 +1616,14 @@
         {
           "source": "wap-1124",
           "locator": ""
+        },
+        {
+          "source": "wcro-hr071-43",
+          "locator": "1831 comparison still required"
+        },
+        {
+          "source": "wap-1124-ages",
+          "locator": "1841 age comparison"
         }
       ],
       "counterevidence": [
@@ -1576,7 +1632,7 @@
           "locator": ""
         }
       ],
-      "gap": "The burial gives no origin. Neither a late baptism nor an inaccurate burial age has been demonstrated. A direct link to the Salford household is missing.",
+      "gap": "The burial gives no origin. Neither a late baptism nor an inaccurate burial age has been demonstrated. A direct link to the Salford household is missing. The 1831 Bidford return names people and occupations. Read its instructions before using any absence. Ages on the Studley census page do not consistently end in zero or five.",
       "question": "Q2"
     },
     {
@@ -1771,9 +1827,13 @@
         {
           "source": "midland-hartlebury-1724-1754",
           "locator": "Alternative baptism, 1729"
+        },
+        {
+          "source": "wcro-oversley-check",
+          "locator": "H p. 12191, Wootton Wawen"
         }
       ],
-      "gap": "No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment. Compare the 1730 Salford Priors baptism of Tho. Houton in C169. Neither baptism identifies the groom. Compare a third baptism in Hartlebury, 1729. Neither a parent nor a link to Arrow is supplied in the Hartlebury name index.",
+      "gap": "No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment. Compare the 1730 Salford Priors baptism of Tho. Houton in C169. Neither baptism identifies the groom. Compare a third baptism in Hartlebury, 1729. Neither a parent nor a link to Arrow is supplied in the Hartlebury name index. The 1734 Wootton Wawen baptism is a further age-compatible alternative.",
       "question": "Q4"
     },
     {
@@ -2245,10 +2305,14 @@
         {
           "source": "fr-075",
           "locator": ""
+        },
+        {
+          "source": "ludlow-richards-1584-1691",
+          "locator": "Printed pp. 316–17, other men excluded only"
         }
       ],
       "counterevidence": [],
-      "gap": "No shared residence or direct family evidence. Later Kinlet entries name Richard and Joan Horton. Do not merge them with the couple in 1659/60.",
+      "gap": "No shared residence or direct family evidence. Later Kinlet entries name Richard and Joan Horton. Do not merge them with the couple in 1659/60. Two Ludlow burials in 1618 and 1619 remove those namesakes. Excluding them supplies no link between the bond and the Kinlet baptism.",
       "question": "Q6"
     },
     {
@@ -2266,10 +2330,14 @@
         {
           "source": "fr-075",
           "locator": ""
+        },
+        {
+          "source": "ludlow-richards-1584-1691",
+          "locator": "Printed pp. 316–17, other men excluded only"
         }
       ],
       "counterevidence": [],
-      "gap": "No shared residence or direct family evidence.",
+      "gap": "No shared residence or direct family evidence. The 1618 and 1619 Ludlow burials concern earlier men. Neither burial identifies the later father at Kinlet.",
       "question": "Q6"
     },
     {
@@ -2287,10 +2355,14 @@
         {
           "source": "fr-075",
           "locator": ""
+        },
+        {
+          "source": "ludlow-richards-1584-1691",
+          "locator": "Printed pp. 316–17, other men excluded only"
         }
       ],
       "counterevidence": [],
-      "gap": "No shared residence or direct family evidence.",
+      "gap": "No shared residence or direct family evidence. The 1618 and 1619 Ludlow burials concern earlier men. Neither burial identifies the later father at Kinlet.",
       "question": "Q6"
     },
     {
@@ -4094,10 +4166,14 @@
         {
           "source": "fr-685a333386557483f7a213a5",
           "locator": ""
+        },
+        {
+          "source": "hunimex-bidford-1800-1812",
+          "locator": "18 Oct 1801"
         }
       ],
       "counterevidence": [],
-      "gap": "The father’s name is recorded. His birthplace is unknown.",
+      "gap": "The father’s name is recorded. His birthplace is unknown. Hunimex gives the same parents and date from the same register.",
       "question": "Q2"
     },
     {
@@ -4115,10 +4191,14 @@
         {
           "source": "fr-685a333386557483f7a213a5",
           "locator": ""
+        },
+        {
+          "source": "hunimex-bidford-1800-1812",
+          "locator": "18 Oct 1801"
         }
       ],
       "counterevidence": [],
-      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified.",
+      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified. Hunimex gives the same parents and date from the same register.",
       "question": "Q2"
     },
     {
@@ -4136,10 +4216,14 @@
         {
           "source": "fr-685a333586557483f7a214f9",
           "locator": ""
+        },
+        {
+          "source": "hunimex-bidford-1800-1812",
+          "locator": "9 Oct 1803"
         }
       ],
       "counterevidence": [],
-      "gap": "The father’s name is recorded. His birthplace is unknown.",
+      "gap": "The father’s name is recorded. His birthplace is unknown. Hunimex gives the same parents and date from the same register.",
       "question": "Q2"
     },
     {
@@ -4157,10 +4241,14 @@
         {
           "source": "fr-685a333586557483f7a214f9",
           "locator": ""
+        },
+        {
+          "source": "hunimex-bidford-1800-1812",
+          "locator": "9 Oct 1803"
         }
       ],
       "counterevidence": [],
-      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified.",
+      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified. Hunimex gives the same parents and date from the same register.",
       "question": "Q2"
     },
     {
@@ -4178,10 +4266,14 @@
         {
           "source": "fr-685a333886557483f7a21762",
           "locator": ""
+        },
+        {
+          "source": "hunimex-bidford-1800-1812",
+          "locator": "19 Jan 1806"
         }
       ],
       "counterevidence": [],
-      "gap": "The father’s name is recorded. His birthplace is unknown.",
+      "gap": "The father’s name is recorded. His birthplace is unknown. Hunimex gives the same parents and date from the same register.",
       "question": "Q2"
     },
     {
@@ -4199,10 +4291,14 @@
         {
           "source": "fr-685a333886557483f7a21762",
           "locator": ""
+        },
+        {
+          "source": "hunimex-bidford-1800-1812",
+          "locator": "19 Jan 1806"
         }
       ],
       "counterevidence": [],
-      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified.",
+      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified. Hunimex gives the same parents and date from the same register.",
       "question": "Q2"
     },
     {
@@ -4220,10 +4316,14 @@
         {
           "source": "fr-055",
           "locator": ""
+        },
+        {
+          "source": "hunimex-bidford-1800-1812",
+          "locator": "23 April 1809"
         }
       ],
       "counterevidence": [],
-      "gap": "The father’s name is recorded. His birthplace is unknown.",
+      "gap": "The father’s name is recorded. His birthplace is unknown. Hunimex gives the same parents and date from the same register.",
       "question": "Q2"
     },
     {
@@ -4241,10 +4341,14 @@
         {
           "source": "fr-055",
           "locator": ""
+        },
+        {
+          "source": "hunimex-bidford-1800-1812",
+          "locator": "23 April 1809"
         }
       ],
       "counterevidence": [],
-      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified.",
+      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified. Hunimex gives the same parents and date from the same register.",
       "question": "Q2"
     },
     {
@@ -4769,10 +4873,18 @@
         {
           "source": "fr-685a336686557483f7a22f10",
           "locator": "Younger namesake comparison"
+        },
+        {
+          "source": "wap-1124-ages",
+          "locator": ""
+        },
+        {
+          "source": "genuki-census-1841-date",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Verify household boundaries and obtain the death informant. Neither source names Charles as his child. Compare the younger household through George’s marriage and both later Thomas burials.",
+      "gap": "Verify household boundaries and obtain the death informant. Neither source names Charles as his child. Compare the younger household through George’s marriage and both later Thomas burials. Conditional on normal census rounding and an accurate burial age, the widest birth window is 7 June 1756 to 12 February 1757. That would require a delayed baptism in 1759.",
       "question": "Q2"
     },
     {
@@ -5003,6 +5115,14 @@
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "wcro-darling-alne",
+          "locator": "D p. 745, candidate only"
+        },
+        {
+          "source": "wcro-alne-1720",
+          "locator": "Repeated names across two parish listings"
         }
       ],
       "counterevidence": [
@@ -5013,9 +5133,13 @@
         {
           "source": "thomas-profile",
           "locator": "1"
+        },
+        {
+          "source": "wcro-bmb-h",
+          "locator": "H p. 12184, 1748 Mary burial, exact date and identity unknown"
         }
       ],
-      "gap": "The original 1759 entry is missing. Even a reading of Mary would leave her maiden name unknown. Test residence, intervening births, burials and remarriage. If the 1748 groom was a different man, recheck the proposed connection through Bayton to William, Margaret and Richard.",
+      "gap": "The original 1759 entry is missing. Even a reading of Mary would leave her maiden name unknown. Test residence, intervening births, burials and remarriage. If the 1748 groom was a different man, recheck the proposed connection through Bayton to William, Margaret and Richard. Compare Mary Darling in 1720, recorded under Great Alne and Kinwarton. Establish the date and identity of Mary Houghton buried in Salford Priors in 1748. Only a burial after 26 October of the actual bride would exclude her as the 1759 mother.",
       "question": "Q1"
     },
     {
@@ -5036,7 +5160,7 @@
         }
       ],
       "counterevidence": [],
-      "gap": "These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them.",
+      "gap": "These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them. The John buried at Studley in October 1728 cannot be the groom in 1729. Compare a John Howton baptism in Coughton in 1726 before assigning the burial to an earlier John.",
       "question": "Q4"
     },
     {
@@ -5118,10 +5242,114 @@
         {
           "source": "midland-hartlebury-1724-1754",
           "locator": "Alternative baptism, 1729"
+        },
+        {
+          "source": "wcro-oversley-check",
+          "locator": "H p. 12191, Wootton Wawen"
         }
       ],
-      "gap": "No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility. Compare a third baptism in Hartlebury, 1729. Neither a parent nor a link to Arrow is supplied in the Hartlebury name index.",
+      "gap": "No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility. Compare a third baptism in Hartlebury, 1729. Neither a parent nor a link to Arrow is supplied in the Hartlebury name index. The 1734 Wootton Wawen baptism is a further age-compatible alternative.",
       "question": "Q4"
+    },
+    {
+      "id": "C170",
+      "subject": "richard-tailor",
+      "relation": "married_to",
+      "object": "elizabeth-samborne",
+      "status": "recorded",
+      "reason": "The burial identifies Elizabeth as wife of Richard Howton of Samborne and gives his trade as tailor.",
+      "gap": "The entry records the marriage relationship without a wedding date. It cannot establish a maiden name such as Bates.",
+      "evidence": [
+        {
+          "source": "fr-685ae06086557483f7e5fae0",
+          "locator": ""
+        },
+        {
+          "source": "fr-685ae06186557483f7e5fb1e",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q4"
+    },
+    {
+      "id": "C171",
+      "subject": "richard-sambourn-1735",
+      "relation": "married_to",
+      "object": "elizabeth-perkins",
+      "status": "recorded",
+      "reason": "Both transcriptions name the spouses, parishes and date. They reproduce one wedding.",
+      "gap": "Confirm in BA10624. The original licence and marital status are outstanding. No parent or child is assigned.",
+      "evidence": [
+        {
+          "source": "fr-685c0021865574d145dcd5b7",
+          "locator": "Line 38"
+        },
+        {
+          "source": "fr-685c0060865574d145dce7d5",
+          "locator": "Line 464"
+        },
+        {
+          "source": "waas-cathedral-ba10624",
+          "locator": "Volume 1, microfilm locator"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q4"
+    },
+    {
+      "id": "C172",
+      "subject": "richard-tailor",
+      "relation": "possibly_same_as",
+      "object": "richard-sambourn-1735",
+      "status": "weak",
+      "reason": "The place, given name and timing fit a possible remarriage eleven months after the tailor lost his wife. His son Richard also died in 1734.",
+      "gap": "Neither age, trade nor widower status occurs in the marriage transcripts. Another adult could be the groom. A bachelor description would count against the match.",
+      "evidence": [
+        {
+          "source": "fr-685ae06086557483f7e5fae0",
+          "locator": ""
+        },
+        {
+          "source": "fr-685ae06186557483f7e5fb1e",
+          "locator": ""
+        },
+        {
+          "source": "fr-685c0021865574d145dcd5b7",
+          "locator": "Line 38"
+        },
+        {
+          "source": "fr-685c0060865574d145dce7d5",
+          "locator": "Line 464"
+        },
+        {
+          "source": "waas-cathedral-ba10624",
+          "locator": "Volume 1, microfilm locator"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q4"
+    },
+    {
+      "id": "C173",
+      "subject": "george-houton-1787",
+      "relation": "married_to",
+      "object": "eleanor-dutton",
+      "status": "recorded",
+      "reason": "The 1787 Bidford marriage names George Houton and Elenor ? Dutton. The county index gives Eleanor.",
+      "gap": "The identities of the similarly named parents and the elderly 1841 couple remain to be verified. No relationship to Thomas has been assumed.",
+      "evidence": [
+        {
+          "source": "fr-056",
+          "locator": ""
+        },
+        {
+          "source": "wcro-oversley-check",
+          "locator": "D p. 4972, Eleanor Dutton"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q2"
     }
   ],
   "events": [
@@ -6985,6 +7213,73 @@
         {
           "source": "wcro-salford-early",
           "locator": "H p. 12282"
+        }
+      ]
+    },
+    {
+      "id": "E102",
+      "when": "1734-05-20",
+      "kind": "burial",
+      "where": "Studley, Warwickshire",
+      "participants": [
+        "richard-tailor",
+        "elizabeth-samborne"
+      ],
+      "description": "Elizabeth was recorded as the wife of Richard Howton, tailor of Samborne. Their son Richard’s burial later that year calls her deceased.",
+      "sources": [
+        {
+          "source": "fr-685ae06086557483f7e5fae0",
+          "locator": ""
+        },
+        {
+          "source": "fr-685ae06186557483f7e5fb1e",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E103",
+      "when": "1735-04-16",
+      "kind": "marriage",
+      "where": "Worcester Cathedral",
+      "participants": [
+        "richard-sambourn-1735",
+        "elizabeth-perkins"
+      ],
+      "description": "Licensed marriage of Richard Houghton of Sambourn and Eliz Perkins of Arrow. Two readings of one event.",
+      "sources": [
+        {
+          "source": "fr-685c0021865574d145dcd5b7",
+          "locator": "Line 38"
+        },
+        {
+          "source": "fr-685c0060865574d145dce7d5",
+          "locator": "Line 464"
+        },
+        {
+          "source": "waas-cathedral-ba10624",
+          "locator": "Volume 1, microfilm locator"
+        }
+      ]
+    },
+    {
+      "id": "E104",
+      "when": "1787-03-13",
+      "kind": "marriage",
+      "where": "St Laurence, Bidford-on-Avon",
+      "participants": [
+        "george-houton-1787",
+        "eleanor-dutton"
+      ],
+      "description": "George Houton and Eleanor Dutton of Bidford both marked X. A distinct couple from Thomas and Mary.",
+      "sources": [
+        {
+          "source": "fr-056",
+          "locator": ""
+        },
+        {
+          "source": "wcro-oversley-check",
+          "locator": "D p. 4972, Eleanor Dutton"
         }
       ]
     }

@@ -1,0 +1,101 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOWTON Exact Match? Yes Start Year 1690 End Year 1750 Record Type Baptism County Warwickshire Include Family Members Yes We found 3 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685adf8d86557483f7e5b667/mary-howton-baptism-warwickshire-studley-1738-12-27">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOWTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Dec 1738
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685adf9186557483f7e5b7d1/harry-howton-baptism-warwickshire-studley-1741-08-05">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Harry HOWTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Aug 1741
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685adf9386557483f7e5b88f/harry-howton-baptism-warwickshire-studley-1742-11-29">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Harry HOWTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Nov 1742
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>
