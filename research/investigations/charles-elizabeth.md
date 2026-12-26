@@ -1,5 +1,7 @@
 # Which Charles and Elizabeth were Edward’s parents?
 
+[Charles and Hannah, consecutive baptisms and the competing household](tibbs-family.md)
+
 [The Easter 1819 court reference](alcester-session.md) places a Charles Houghton and Hannah Tibbs together before their June wedding. It does not identify Charles’s parents.
 
 [Family history, printed page 52](../../sources/family/pages/printed-52.md) · [Marriage claim C016](claims/C016.md) · [Bidford](q2.md)

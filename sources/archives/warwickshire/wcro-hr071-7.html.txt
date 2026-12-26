@@ -1,0 +1,4 @@
+<html><head><meta charset="utf-8"><title>Bidford · HR071/7 · Poor Rate Levy Book · 1821-1827</title></head><body>
+<table><tr><td>DocRefNo</td><td>HR071/7</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Poor Rate Levy Book</a></td></tr><tr><td>Date</td><td>1821-1827</td></tr><tr><td>Description</td><td>Includes Highway Rate levies for 1824-1826 at end of book.</td></tr></table>
+<table><tr><td>Code</td><td>Set</td></tr><tr><td><a>NA477</a></td><td>/Bidford-on-Avon/Warwickshire/England</td></tr></table>
+</body></html>

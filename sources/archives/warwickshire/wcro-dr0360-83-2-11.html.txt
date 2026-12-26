@@ -1,0 +1,4 @@
+<html><head><meta charset="utf-8"><title>Alcester · DR0360/83/2-11 · Settlement examinations · 1770-1846</title></head><body>
+<table><tr><td>DocRefNo</td><td>DR0360/83/2-11</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Settlement examinations</a></td></tr><tr><td>Date</td><td>1770-1846</td></tr></table>
+<table><tr><td>Code</td><td>Set</td></tr><tr><td><a>NA447</a></td><td>/Alcester/Warwickshire/England</td></tr></table>
+</body></html>

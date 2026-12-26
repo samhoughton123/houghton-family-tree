@@ -969,6 +969,38 @@
       "note": "Daughter in the 1742 Salford Priors court roll description. The 1737 baptism fits. The identity of the 1759 bride needs a separate check.",
       "aliases": [],
       "report_page": null
+    },
+    {
+      "id": "charles-1819",
+      "name": "Charles Houghton",
+      "profile": "charles-houghton-alcester-1819.md",
+      "note": "Bachelor of Bidford at marriage to Hannah Tibbs. Compare with the father in Elizabeth’s household. The baptisms overlap.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "hannah-tibbs",
+      "name": "Hannah Tibbs",
+      "profile": "hannah-tibbs.md",
+      "note": "Of Alcester at marriage in 1819. The Easter court list names Hannah and Charles. It gives no name for the child.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "henry-1820",
+      "name": "Henry Houghton",
+      "profile": "henry-houghton-bidford-1820.md",
+      "note": "Baptised after Louisa, daughter of William and Eleanor, on 6 February 1820. Identity with the child in the 1819 order and the seven-year-old buried in 1826 needs evidence.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "george-1823",
+      "name": "George Houghton",
+      "profile": "george-houghton-bidford-1823.md",
+      "note": "Baptised at Bidford in 1823 to Charles and Hannah. The Great Alne census entry needs separate proof.",
+      "aliases": [],
+      "report_page": null
     }
   ],
   "claims": [
@@ -1482,7 +1514,7 @@
           "locator": "Chronology or namesake comparison only"
         }
       ],
-      "gap": "Inspect Stratford marriages from 1819 to 1826 for both signatures and witness Robert. Maryann and Emma were baptised before October 1825. A second pair, Charles and Hannah, appears in 1823. These records do not identify the bride.",
+      "gap": "Inspect Stratford marriages from 1819 to 1826 for both signatures and witness Robert. Maryann and Emma were baptised before October 1825. A second pair, Charles and Hannah, appears in 1823. These records do not identify the bride. Check I033 page 40 for any named spouse. Charles and Elizabeth share an index page with other people. Their memorial years may challenge the reported 1866 death. The identity of the husband of Hannah Tibbs is tested separately in C181.",
       "question": ""
     },
     {
@@ -1984,7 +2016,7 @@
           "locator": ""
         }
       ],
-      "gap": "Baptisms give no maiden name. The 1723 groom is indexed as Henginton.",
+      "gap": "Baptisms give no maiden name. The 1723 groom is indexed as Henginton. Jane Hooton in the county marriage index in 1739 is a possible later bride. The index gives no parish, spouse or condition. Check it separately.",
       "question": "Q4"
     },
     {
@@ -5221,10 +5253,14 @@
         {
           "source": "wcro-dr0399-2",
           "locator": ""
+        },
+        {
+          "source": "family-john-circa-1700",
+          "locator": "2013 proposal only"
         }
       ],
       "counterevidence": [],
-      "gap": "These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them. The John buried at Studley in October 1728 cannot be the groom in 1729. Compare a John Howton baptism in Coughton in 1726 before assigning the burial to an earlier John.",
+      "gap": "These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them. The John buried at Studley in October 1728 cannot be the groom in 1729. Compare a John Howton baptism in Coughton in 1726 before assigning the burial to an earlier John. George was unusual among indexed baptisms in both periods. The two George entries still need named parents. The 2013 account explicitly treated repeated names as a guess.",
       "question": "Q4"
     },
     {
@@ -5246,10 +5282,14 @@
         {
           "source": "wcro-salford-households",
           "locator": "Compare all eleven baptisms before assigning any children"
+        },
+        {
+          "source": "family-john-circa-1700",
+          "locator": "2013 proposal only"
         }
       ],
       "counterevidence": [],
-      "gap": "No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism.",
+      "gap": "No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism. George was unusual among indexed baptisms in both periods. The two George entries still need named parents. The 2013 account explicitly treated repeated names as a guess.",
       "question": "Q4"
     },
     {
@@ -5271,10 +5311,14 @@
         {
           "source": "wcro-salford-households",
           "locator": "Compare all eleven baptisms before assigning any children"
+        },
+        {
+          "source": "family-john-circa-1700",
+          "locator": "2013 proposal only"
         }
       ],
       "counterevidence": [],
-      "gap": "No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism.",
+      "gap": "No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism. George was unusual among indexed baptisms in both periods. The two George entries still need named parents. The 2013 account explicitly treated repeated names as a guess.",
       "question": "Q4"
     },
     {
@@ -5472,6 +5516,153 @@
       ],
       "counterevidence": [],
       "question": "Q1"
+    },
+    {
+      "id": "C176",
+      "subject": "charles-1819",
+      "relation": "married_to",
+      "object": "hannah-tibbs",
+      "status": "recorded",
+      "reason": "The Alcester marriage transcript records Charles Houghton of Bidford and Hannah Tibbs of Alcester.",
+      "gap": "The earlier order names the same pair, but gives no child’s name. Confirm the date of birth independently.",
+      "evidence": [
+        {
+          "source": "fr-685a1b5e86557483f7954ccb",
+          "locator": "Marriage 84, p. 28"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q2"
+    },
+    {
+      "id": "C177",
+      "subject": "charles-1819",
+      "relation": "parent_of",
+      "object": "henry-1820",
+      "status": "likely",
+      "reason": "The February 1820 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place.",
+      "gap": "The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.",
+      "evidence": [
+        {
+          "source": "fr-685a335686557483f7a22737",
+          "locator": "Baptism 281"
+        },
+        {
+          "source": "fr-685a1b5e86557483f7954ccb",
+          "locator": "Marriage 84, p. 28"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q2"
+    },
+    {
+      "id": "C178",
+      "subject": "hannah-tibbs",
+      "relation": "parent_of",
+      "object": "henry-1820",
+      "status": "likely",
+      "reason": "The February 1820 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place.",
+      "gap": "The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.",
+      "evidence": [
+        {
+          "source": "fr-685a335686557483f7a22737",
+          "locator": "Baptism 281"
+        },
+        {
+          "source": "fr-685a1b5e86557483f7954ccb",
+          "locator": "Marriage 84, p. 28"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q2"
+    },
+    {
+      "id": "C179",
+      "subject": "charles-1819",
+      "relation": "parent_of",
+      "object": "george-1823",
+      "status": "likely",
+      "reason": "The June 1823 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place.",
+      "gap": "The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.",
+      "evidence": [
+        {
+          "source": "fr-685a335d86557483f7a22b19",
+          "locator": "Baptism 418"
+        },
+        {
+          "source": "fr-685a1b5e86557483f7954ccb",
+          "locator": "Marriage 84, p. 28"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q2"
+    },
+    {
+      "id": "C180",
+      "subject": "hannah-tibbs",
+      "relation": "parent_of",
+      "object": "george-1823",
+      "status": "likely",
+      "reason": "The June 1823 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place.",
+      "gap": "The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.",
+      "evidence": [
+        {
+          "source": "fr-685a335d86557483f7a22b19",
+          "locator": "Baptism 418"
+        },
+        {
+          "source": "fr-685a1b5e86557483f7954ccb",
+          "locator": "Marriage 84, p. 28"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q2"
+    },
+    {
+      "id": "C181",
+      "subject": "charles-1819",
+      "relation": "possibly_same_as",
+      "object": "charles",
+      "status": "unproven",
+      "reason": "The 1819 groom came from Bidford. His name, parish and a William Houghton witness fit the family of Thomas and Mary.",
+      "gap": "Maryann and Emma with mother Elizabeth were baptised on either side of George with mother Hannah. Compare original marriages, marital status, settlement and the 1819 order before merging the two fathers.",
+      "evidence": [
+        {
+          "source": "fr-685a1b5e86557483f7954ccb",
+          "locator": "Marriage 84, p. 28"
+        },
+        {
+          "source": "warks-tibbs-order-1819",
+          "locator": "Alcester, Easter Sessions no. 461"
+        },
+        {
+          "source": "fr-000",
+          "locator": "1799 baptism"
+        },
+        {
+          "source": "fr-685a335686557483f7a22732",
+          "locator": "Baptism 280, preceding entry"
+        },
+        {
+          "source": "fr-685a335686557483f7a22737",
+          "locator": "Baptism 281"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "fr-685a335b86557483f7a22a7f",
+          "locator": "Maryann, 1822"
+        },
+        {
+          "source": "fr-685a335d86557483f7a22b19",
+          "locator": "Baptism 418"
+        },
+        {
+          "source": "fr-685a336186557483f7a22cbd",
+          "locator": "Emma, 1825"
+        }
+      ],
+      "question": "Q2"
     }
   ],
   "events": [
@@ -7420,6 +7611,63 @@
         {
           "source": "wcro-angel-1742",
           "locator": "CR2028/box 22/4/1a-b, part b"
+        }
+      ]
+    },
+    {
+      "id": "E106",
+      "when": "1819-06-07",
+      "kind": "marriage",
+      "where": "St Nicholas, Alcester, Warwickshire",
+      "participants": [
+        "charles-1819",
+        "hannah-tibbs"
+      ],
+      "description": "Charles was a bachelor of Bidford. Hannah was a spinster of Alcester. Witnesses include William and Elizabeth Houghton.",
+      "sources": [
+        {
+          "source": "fr-685a1b5e86557483f7954ccb",
+          "locator": "Marriage 84, p. 28"
+        }
+      ]
+    },
+    {
+      "id": "E107",
+      "when": "1820-02-06",
+      "kind": "baptism",
+      "where": "St Laurence, Bidford-on-Avon",
+      "participants": [
+        "charles-1819",
+        "hannah-tibbs",
+        "henry-1820"
+      ],
+      "description": "Henry, son of Charles and Hannah, labouring household at Bidford. Louisa, daughter of William and Eleanor Houghton, immediately precedes him.",
+      "sources": [
+        {
+          "source": "fr-685a335686557483f7a22737",
+          "locator": "Baptism 281"
+        },
+        {
+          "source": "fr-685a335686557483f7a22732",
+          "locator": "Baptism 280, preceding entry"
+        }
+      ]
+    },
+    {
+      "id": "E108",
+      "when": "1823-06-15",
+      "kind": "baptism",
+      "where": "St Laurence, Bidford-on-Avon",
+      "participants": [
+        "charles-1819",
+        "hannah-tibbs",
+        "george-1823"
+      ],
+      "description": "George, son of Charles and Hannah Houghton. His father was a labourer of Bidford.",
+      "sources": [
+        {
+          "source": "fr-685a335d86557483f7a22b19",
+          "locator": "Baptism 418"
         }
       ]
     }

@@ -1,0 +1,7 @@
+Year | Event | Given | Surname | PDF leaf
+1761 | Baptism | Sarah | CHAMBERLAINE | C 2357
+1761 | Baptism | Nancy | PHILLIPS | P 4115
+1762 | Baptism | Anthony | COLE | C 6472
+1762 | Baptism | Joseph | DYKES | D 5156
+1762 | Baptism | John | HARRIS | H 3526
+1762 | Baptism | John | QUINEY | Q 117

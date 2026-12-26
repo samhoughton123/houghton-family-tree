@@ -1,0 +1,5 @@
+PDF leaf	Place	Date range	Listed count
+1	Alcester	1706 – 1837	84
+6	Bidford	1710 – 1830	60
+53	Stratford On Avon	1719 – 1824	86
+64	Yardley	1660 – 1837	3534

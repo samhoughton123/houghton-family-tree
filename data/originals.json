@@ -56,10 +56,14 @@
   {
     "id": "SP1759-BT",
     "question": "Q1",
-    "record": "Salford Priors bishop’s transcript for 1759, survival unknown",
+    "record": "St Matthew’s 1759 diocesan return. At The Hive check the place and year index for 1759 and the return sent in 1760. Film 32 stops in 1700. Survival unconfirmed.",
     "available_in": [
       "family-history",
-      "search-salfreg"
+      "search-salfreg",
+      "bt",
+      "waas-bt-online",
+      "ancestry-worcester-collections",
+      "wcro-salford-years"
     ],
     "claims": [
       "C021",
@@ -480,12 +484,16 @@
   {
     "id": "SP1696",
     "question": "Q4",
-    "record": "St Matthew’s DR0399/1 and /2. Compare John in 1695 and 1704. Identify the 1696 Peters and 1693 Bates spouses, the 1697 burial and the earlier 1667–70 marriages.",
+    "record": "St Matthew’s DR0399/1 and /2. Compare John in 1695 and 1704. Identify the 1696 Peters and 1693 Bates spouses, the 1697 burial and the earlier 1667–70 marriages. Compare the Worcester returns for 1693 and 1695–97 on film 32, historic bundle 179. Seek 1704 separately.",
     "available_in": [
       "wcro-salford-early",
       "wcro-dr0399-1",
       "wcro-dr0399-2",
-      "fr-685ac30f86557483f7d973b9"
+      "fr-685ac30f86557483f7d973b9",
+      "worcester-diocese-bundles",
+      "bt",
+      "wcro-salford-early-variants",
+      "family-john-circa-1700"
     ],
     "claims": [
       "C166"
@@ -607,6 +615,93 @@
       "C023",
       "C174",
       "C175"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "AC1819",
+    "question": "Q2",
+    "record": "Alcester orders DR0360/84/5–13, bonds DR0360/86/1–31 and QS0050/5 for Tibbs and Houghton. Seek child’s name, birth date and any address.",
+    "available_in": [
+      "warks-tibbs-order-1819",
+      "wcro-dr0360-84-5-13",
+      "wcro-dr0360-86-1-31",
+      "wcro-qs0050-5"
+    ],
+    "claims": [
+      "C176",
+      "C177",
+      "C178",
+      "C181"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "BI033",
+    "question": "Q2",
+    "record": "Bidford inscriptions I033 pp. 10 and 40. Read each memorial number and inscription. Compare dates for Elizabeth, Charles, William, Eleanor and Louisa.",
+    "available_in": [
+      "hunt-mi-bidford-houghton",
+      "mi-bidford-charles",
+      "ma-i033d"
+    ],
+    "claims": [
+      "C016",
+      "C181"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "SP1670",
+    "question": "Q4",
+    "record": "Warwickshire hearth-tax name cards CR1741/13/1-131 part 26. Compare Salford and Bidford with the returns of 1662, 1670 and 1674.",
+    "available_in": [
+      "wcro-hearth-index-1662-1674",
+      "wcro-qs0011-2",
+      "wcro-qs0011-14",
+      "wcro-qs0011-54"
+    ],
+    "claims": [
+      "C166"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "BI1747",
+    "question": "Q1",
+    "record": "Read the front index and holdings at CR1998/A70, especially pp. 1, 16, 105, 205, 255 and 283. Seek Derling, Darling, Howton and variants.",
+    "available_in": [
+      "wcro-thorp-a70",
+      "wcro-thorp-a71",
+      "wcro-thorp-a72",
+      "wcro-thorp-a73"
+    ],
+    "claims": [
+      "C163",
+      "C164",
+      "C165"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "DU1747",
+    "question": "Q1",
+    "record": "Birmingham L/acc./311064. Check all seven pages of the October 1747 Dunnington survey and whether a map survives. Compare MS 3192/2/227 and KEEN 114.",
+    "available_in": [
+      "brl-311064",
+      "brl-3192-2-227",
+      "brl-keen-114",
+      "wcro-dunnington-hibbett"
+    ],
+    "claims": [
+      "C021",
+      "C023",
+      "C164"
     ],
     "status": "missing",
     "obtained_as": []

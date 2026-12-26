@@ -123,3 +123,7 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [George Houton](george-houton-bidford-1787.md) | `george-houton-1787` | Bidford groom. Possible older man at Bidford in 1841. No proof he was Thomas’s brother. |
 | [Eleanor Dutton](eleanor-dutton-bidford-1787.md) | `eleanor-dutton` | The county index gives Eleanor. FreeREG reads Elenor ? at the Bidford marriage. Do not confuse the wife of William Houghton. |
 | [Anne Angel](anne-angel-salford-1742.md) | `anne-angel-1742` | Daughter in the 1742 Salford Priors court roll description. The 1737 baptism fits. The identity of the 1759 bride needs a separate check. |
+| [Charles Houghton](charles-houghton-alcester-1819.md) | `charles-1819` | Bachelor of Bidford at marriage to Hannah Tibbs. Compare with the father in Elizabeth’s household. The baptisms overlap. |
+| [Hannah Tibbs](hannah-tibbs.md) | `hannah-tibbs` | Of Alcester at marriage in 1819. The Easter court list names Hannah and Charles. It gives no name for the child. |
+| [Henry Houghton](henry-houghton-bidford-1820.md) | `henry-1820` | Baptised after Louisa, daughter of William and Eleanor, on 6 February 1820. Identity with the child in the 1819 order and the seven-year-old buried in 1826 needs evidence. |
+| [George Houghton](george-houghton-bidford-1823.md) | `george-1823` | Baptised at Bidford in 1823 to Charles and Hannah. The Great Alne census entry needs separate proof. |

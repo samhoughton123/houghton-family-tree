@@ -1,0 +1,6 @@
+Houghton given name	I033 page
+Charles	40
+Eleanor	10
+Elizabeth	40
+Louisa	10
+William	10

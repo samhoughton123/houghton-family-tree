@@ -2,7 +2,8 @@
 
 [Next steps](../NEXT_STEPS.md) · [Template](TEMPLATE.md) · [Log](../research/log.md)
 
-- **Latest** · [26 December 2026 · The Angel court record, Ann and the two parish books](2026-12-26-15.md)
+- **Latest** · [26 December 2026 · Two Charles households and the proposed parents of John](2026-12-26-16.md)
+- [26 December 2026 · The Angel court record, Ann and the two parish books](2026-12-26-15.md)
 - [2026-12-26 · Sambourn, Bidford and the earlier Richards](2026-12-26-14.md)
 - [2026-12-26 · Which Ann married at Arrow?](2026-12-26-13.md)
 - [2026-12-26 · Salford register comparisons and visit plan](2026-12-26-12.md)

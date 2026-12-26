@@ -4,6 +4,54 @@
 
 The baseline records the assessments in revision c7c570d. The original tree and investigation log preserve the context for judgments that predate this ledger.
 
+## 2026-12-26 · [C181](../investigations/claims/C181.md)
+
+**new → unproven** · [Handover](../../sessions/2026-12-26-16.md)
+
+The 1819 groom came from Bidford. His name, parish and a William Houghton witness fit the family of Thomas and Mary. Maryann and Emma with mother Elizabeth were baptised on either side of George with mother Hannah. Compare original marriages, marital status, settlement and the 1819 order before merging the two fathers.
+
+[fr-685a1b5e86557483f7954ccb](../../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md) · [warks-tibbs-order-1819](../../sources/archives/warwickshire/warks-tibbs-order-1819.md) · [fr-000](../../sources/freereg/entries/fr-000.md) · [fr-685a335686557483f7a22732](../../sources/freereg/entries/fr-685a335686557483f7a22732.md) · [fr-685a335686557483f7a22737](../../sources/freereg/entries/fr-685a335686557483f7a22737.md) · [fr-685a335b86557483f7a22a7f](../../sources/freereg/entries/fr-685a335b86557483f7a22a7f.md) · [fr-685a335d86557483f7a22b19](../../sources/freereg/entries/fr-685a335d86557483f7a22b19.md) · [fr-685a336186557483f7a22cbd](../../sources/freereg/entries/fr-685a336186557483f7a22cbd.md)
+
+## 2026-12-26 · [C180](../investigations/claims/C180.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-16.md)
+
+The June 1823 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place. The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.
+
+[fr-685a335d86557483f7a22b19](../../sources/freereg/entries/fr-685a335d86557483f7a22b19.md) · [fr-685a1b5e86557483f7954ccb](../../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md)
+
+## 2026-12-26 · [C179](../investigations/claims/C179.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-16.md)
+
+The June 1823 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place. The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.
+
+[fr-685a335d86557483f7a22b19](../../sources/freereg/entries/fr-685a335d86557483f7a22b19.md) · [fr-685a1b5e86557483f7954ccb](../../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md)
+
+## 2026-12-26 · [C178](../investigations/claims/C178.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-16.md)
+
+The February 1820 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place. The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.
+
+[fr-685a335686557483f7a22737](../../sources/freereg/entries/fr-685a335686557483f7a22737.md) · [fr-685a1b5e86557483f7954ccb](../../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md)
+
+## 2026-12-26 · [C177](../investigations/claims/C177.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-16.md)
+
+The February 1820 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place. The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.
+
+[fr-685a335686557483f7a22737](../../sources/freereg/entries/fr-685a335686557483f7a22737.md) · [fr-685a1b5e86557483f7954ccb](../../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md)
+
+## 2026-12-26 · [C176](../investigations/claims/C176.md)
+
+**new → recorded** · [Handover](../../sessions/2026-12-26-16.md)
+
+The Alcester marriage transcript records Charles Houghton of Bidford and Hannah Tibbs of Alcester. The earlier order names the same pair, but gives no child’s name. Confirm the date of birth independently.
+
+[fr-685a1b5e86557483f7954ccb](../../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md)
+
 ## 2026-12-26 · [C175](../investigations/claims/C175.md)
 
 **new → likely** · [Handover](../../sessions/2026-12-26-15.md)

@@ -987,5 +987,100 @@
     "subject": "angel",
     "relation": "parent_of",
     "object": "anne-angel-1742"
+  },
+  {
+    "claim": "C176",
+    "date": "2026-12-26",
+    "session": "2026-12-26-16.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "fr-685a1b5e86557483f7954ccb"
+    ],
+    "reason": "The Alcester marriage transcript records Charles Houghton of Bidford and Hannah Tibbs of Alcester. The earlier order names the same pair, but gives no child’s name. Confirm the date of birth independently.",
+    "subject": "charles-1819",
+    "relation": "married_to",
+    "object": "hannah-tibbs"
+  },
+  {
+    "claim": "C177",
+    "date": "2026-12-26",
+    "session": "2026-12-26-16.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-685a335686557483f7a22737",
+      "fr-685a1b5e86557483f7954ccb"
+    ],
+    "reason": "The February 1820 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place. The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.",
+    "subject": "charles-1819",
+    "relation": "parent_of",
+    "object": "henry-1820"
+  },
+  {
+    "claim": "C178",
+    "date": "2026-12-26",
+    "session": "2026-12-26-16.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-685a335686557483f7a22737",
+      "fr-685a1b5e86557483f7954ccb"
+    ],
+    "reason": "The February 1820 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place. The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.",
+    "subject": "hannah-tibbs",
+    "relation": "parent_of",
+    "object": "henry-1820"
+  },
+  {
+    "claim": "C179",
+    "date": "2026-12-26",
+    "session": "2026-12-26-16.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-685a335d86557483f7a22b19",
+      "fr-685a1b5e86557483f7954ccb"
+    ],
+    "reason": "The June 1823 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place. The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.",
+    "subject": "charles-1819",
+    "relation": "parent_of",
+    "object": "george-1823"
+  },
+  {
+    "claim": "C180",
+    "date": "2026-12-26",
+    "session": "2026-12-26-16.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-685a335d86557483f7a22b19",
+      "fr-685a1b5e86557483f7954ccb"
+    ],
+    "reason": "The June 1823 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place. The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.",
+    "subject": "hannah-tibbs",
+    "relation": "parent_of",
+    "object": "george-1823"
+  },
+  {
+    "claim": "C181",
+    "date": "2026-12-26",
+    "session": "2026-12-26-16.md",
+    "from": null,
+    "to": "unproven",
+    "sources": [
+      "fr-685a1b5e86557483f7954ccb",
+      "warks-tibbs-order-1819",
+      "fr-000",
+      "fr-685a335686557483f7a22732",
+      "fr-685a335686557483f7a22737",
+      "fr-685a335b86557483f7a22a7f",
+      "fr-685a335d86557483f7a22b19",
+      "fr-685a336186557483f7a22cbd"
+    ],
+    "reason": "The 1819 groom came from Bidford. His name, parish and a William Houghton witness fit the family of Thomas and Mary. Maryann and Emma with mother Elizabeth were baptised on either side of George with mother Hannah. Compare original marriages, marital status, settlement and the 1819 order before merging the two fathers.",
+    "subject": "charles-1819",
+    "relation": "possibly_same_as",
+    "object": "charles"
   }
 ]

@@ -9,6 +9,8 @@
 | [FreeBMD · marriage alternatives · Bromsgrove 1846 Q3](bmd-1846-bromsgrove.md) | [`bmd-1846-bromsgrove`](bmd-1846-bromsgrove.txt) | Context |
 | [FreeBMD · marriage alternatives · Droitwich 1848 Q4](bmd-1848-droitwich.md) | [`bmd-1848-droitwich`](bmd-1848-droitwich.txt) | Context |
 | [FreeBMD · Alcester · 1838 Q2 · 16/217](bmd-alcester-1838-217.md) | [`bmd-alcester-1838-217`](bmd-alcester-1838-217.txt) | Context |
+| [FreeBMD · Alcester · marriages · 1841 Q3 · 16/247](bmd-alcester-1841-247.md) | [`bmd-alcester-1841-247`](bmd-alcester-1841-247.txt) | Context |
+| [FreeBMD · Alcester · Charles deaths · 1838](bmd-alcester-charles-deaths-1838.md) | [`bmd-alcester-charles-deaths-1838`](bmd-alcester-charles-deaths-1838.txt) | Context |
 | [FreeBMD • type=Deaths · surname=Houghton · start=1837 · end=1855 · sq=1 · eq=4 · districtid=396](bmd-alcester-deaths.md) | [`bmd-alcester-deaths`](bmd-alcester-deaths.txt) | [C158](../../research/claims.md#c158), [E075](../../research/events.md#e075), [E077](../../research/events.md#e077) |
 | [FreeBMD • Mary Houghton, Alcester deaths 1858](bmd-alcester-mary-1858.md) | [`bmd-alcester-mary-1858`](bmd-alcester-mary-1858.txt) | [C108](../../research/claims.md#c108), [C109](../../research/claims.md#c109) |
 | [FreeBMD · Thomas B\*r\* · Alcester · 1838–40](bmd-alcester-thomas-b-1838.md) | [`bmd-alcester-thomas-b-1838`](bmd-alcester-thomas-b-1838.txt) | Context |

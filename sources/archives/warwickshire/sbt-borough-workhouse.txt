@@ -1,0 +1,6 @@
+Surname field	Rows displayed	Surnames displayed, repeats removed
+Ho	9	Thornley, Horson, Hobbins, Howard, Thomas
+Ha	6	Harris, Hawkins, Buckingham, Hallsop
+Tib	0	—
+Me	0	—
+Mal	0	—

@@ -1,0 +1,3 @@
+Field	Details
+Fields	Enquiry details and document references if known. Supporting documents are optional.
+Accuracy	The archive advises checking references directly. An enquiry should explicitly distinguish known wedding details, proposed jurisdiction and unknown licence date.

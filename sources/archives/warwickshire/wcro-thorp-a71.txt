@@ -1,0 +1,4 @@
+Field	Details
+DocRefNo	CR1998/A71
+Date	1746
+Selected details	Thomas Thorp’s Coughton reference book differs slightly from A70 pp. 1–15. The corresponding map is M29.

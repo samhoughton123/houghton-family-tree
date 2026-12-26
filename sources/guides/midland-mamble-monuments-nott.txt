@@ -1,0 +1,10 @@
+WORBMB file letter	PDF leaf	Mamble monumental inscription	Year
+N	1051	NOTT John	1773
+N	1060	NOTT Sarah	1775
+N	1041	NOTT Edward	1777 and 1808
+N	1047	NOTT James	1806
+N	1042	NOTT Eliz.	1812
+B	3889	BLOUNT Appolonia	1749
+T	1169	THROCKMORTON Appolonia	1749
+T	1169	THROCKMORTON Robt.	undated
+B	3891	BLOUNT Edward	1758, 1760 and 1765

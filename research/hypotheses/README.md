@@ -65,3 +65,7 @@ Test [Anne Harburn of Bidford](../investigations/arrow-witnesses.md) against thr
 - **Anne Angel.** The child in the [1742 court record](../investigations/lench-salford.md) may belong to the 1736 couple. A second Thomas and Hannah in the same period, a different residence and succession, or the burial of the baptised child before the grant could change the assessment. Test the 1759 bride separately.
 - **Ann Harbone.** [Three Ann entries under similar surnames](../investigations/salford-neighbours.md) may describe more than one household. Trace burial ages and named parents. A household headed by Thomas Hubran should be distinguished from the Arrow Houghton groom. For the possible father of the Bidford bride, [an unaged burial in 1724](../investigations/weethley.md) could refer to either of two Elishas.
 - **Thomas in 1696.** The [T or L reading](../investigations/mamble-1696.md) may mark a different family. Compare both register sequences and the annual return with unambiguous names in the same hands. Resolve the adult independently using wills.
+
+## Charles and the two mothers
+
+[The 1819 husband](../investigations/tibbs-family.md) and the Charles baptised in 1799 might coincide. The 1822, 1823 and 1825 baptisms alternate mothers Elizabeth, Hannah and Elizabeth. Seek birth dates and the marital condition at the second wedding before attributing the sequence to remarriage. In the earlier line [Jane in 1739](../investigations/pitt-family.md) needs a parish and a description as a widow.

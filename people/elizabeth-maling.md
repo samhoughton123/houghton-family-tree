@@ -22,7 +22,7 @@ The book places the wedding at Stratford in October 1825, with Robert as witness
 
 **Compare** [fr-685a335b86557483f7a22a7f · Chronology or namesake comparison only](../sources/freereg/entries/fr-685a335b86557483f7a22a7f.md) · [fr-685a336186557483f7a22cbd · Chronology or namesake comparison only](../sources/freereg/entries/fr-685a336186557483f7a22cbd.md)
 
-**Open point**  Inspect Stratford marriages from 1819 to 1826 for both signatures and witness Robert. Maryann and Emma were baptised before October 1825. A second pair, Charles and Hannah, appears in 1823. These records do not identify the bride.
+**Open point**  Inspect Stratford marriages from 1819 to 1826 for both signatures and witness Robert. Maryann and Emma were baptised before October 1825. A second pair, Charles and Hannah, appears in 1823. These records do not identify the bride. Check I033 page 40 for any named spouse. Charles and Elizabeth share an index page with other people. Their memorial years may challenge the reported 1866 death. The identity of the husband of Hannah Tibbs is tested separately in C181.
 
 ## Children
 

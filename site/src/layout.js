@@ -88,6 +88,9 @@ function wholeTree() {
   row(10, -8.85, 'jesse-father', 'eliza-edkins')
   row(11, -8.05, 'jesse', 'emily')
   place('stephen', 4.96, 10)
+  row(9, -11.22, 'hannah-tibbs', 'charles-1819')
+  row(10, -11.22, 'henry-1820', 'george-1823')
+
   // Keep future additions reachable until their lanes are curated.
   Object.keys(people)
     .filter((id) => !positions[id])

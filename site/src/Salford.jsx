@@ -87,6 +87,7 @@ export default function Salford({ close, inspect, child }) {
               <p>Look for ages, occupations, addresses, previous marriages and the person who guaranteed the bond. A guarantor could be a friend or relative. The <Source path="sources/guides/worcester-marriage-licences.md">archive guide</Source> explains why these papers often outlast the licence.</p>
             </section>
           </div>
+          <p><b>Who died before 1759?</b> At Salford Priors the <Source path="sources/archives/warwickshire/wcro-bmb-h.md">index lists burials</Source> for Mary Houghton in 1748 and Ann Houghton in 1757. Look for the day and a named spouse in DR0399/2. Neither woman has been identified. <Source path="research/investigations/coughton-followup.md">Mary’s timeline</Source> · <Source path="research/investigations/salford-names.md">Earlier Salford families</Source></p>
           <div className="case-impact"><b>What could change?</b> If Mary Derling was the mother, we must check whether the 1748 and 1756 grooms were different men or one man who remarried. Reassess the <Link id="C027" inspect={inspect}>Bayton link</Link> before tracing back through William, Margaret or Richard. Ann Peters belongs to a separate, earlier hypothesis.</div>
           <h3 className="case-next">The two records we need most</h3>
           <div className="case-tasks">

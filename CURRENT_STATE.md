@@ -2,6 +2,10 @@
 
 **26 December 2026** · [Family line](README.md) · [Next steps](NEXT_STEPS.md) · [Document audit](research/document-audit.md)
 
+**Two Charles households** · [Charles and Hannah](research/investigations/tibbs-family.md) now appear separately in the tree. Their George in 1823 falls between Maryann and Emma with parents Charles and Elizabeth. [Jane Hooton in 1739](research/investigations/pitt-family.md) could be a widow returning to the marriage register. Her identity is open.
+
+**Before Thomas** · [The 1690s returns](research/investigations/diocesan-returns.md) offer a second reading of the two proposed marriages. [George](research/investigations/salford-names.md) was an unusual repeated name. [Mary’s burial year and the Coughton licence](research/investigations/coughton-followup.md) could change which marriage fits the family.
+
 **St Matthew’s visit** · [Print the checklist](reports/salford/st-matthew-visit.pdf). **Priority 1** is the 1759 baptism in DR0399/2 and 1787 marriage in /4 on microfilm. **Priority 2** is /38 for receipts, /253 and /254 for contributors. [Other local households](research/investigations/tenants-and-rates.md) give possible comparisons. No payment by Thomas has been verified.
 
 **New family and land evidence** · [A 1742 court record](research/investigations/lench-salford.md) names Thomas and Hannah Angel and daughter Anne. It probably concerns the 1736 Houghton marriage. [Compare three 1759 baptisms](research/investigations/salford-neighbours.md) at St Matthew’s. The [Elisha Harborn candidates](research/investigations/weethley.md) and [two Nancy marriages](research/investigations/nancey.md) remain separate. [For 1696](research/investigations/mamble-1696.md), check both Bayton and Mamble volumes and seek the return in Hereford. No earlier ancestor has been added.

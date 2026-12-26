@@ -32,7 +32,7 @@ The first name and locality fit. The 1723 county index lists Thos Haughton but l
 
 **Compare** [fr-006](../sources/freereg/entries/fr-006.md)
 
-**Open point**  Baptisms give no maiden name. The 1723 groom is indexed as Henginton.
+**Open point**  Baptisms give no maiden name. The 1723 groom is indexed as Henginton. Jane Hooton in the county marriage index in 1739 is a possible later bride. The index gives no parish, spouse or condition. Check it separately.
 
 [Investigation Q4](../research/questions.md#q4)
 

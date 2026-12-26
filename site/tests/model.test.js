@@ -160,3 +160,11 @@ test('The Angel grant identifies a daughter without resolving the 1759 maternity
     assert.ok(!c.evidence.some((row) => row.source === 'wcro-salford-hubourn'))
   }
 })
+
+test('The Alcester marriage and the identity of its groom have distinct grades', () => {
+  assert.equal(claims.C176.status, 'recorded')
+  assert.equal(claims.C016.status, 'reported')
+  assert.equal(claims.C181.status, 'unproven')
+  assert.equal(claims.C181.subject, 'charles-1819')
+  assert.equal(claims.C181.object, 'charles')
+})

@@ -115,3 +115,9 @@ Recorded the tailor’s marriage relationship and the 1735 Cathedral wedding sep
 [Handover](../sessions/2026-12-26-15.md) · [Manor and Church Lench](investigations/lench-salford.md) · [St Matthew’s neighbours](investigations/salford-neighbours.md) · [Elisha](investigations/weethley.md) · [Nancey](investigations/nancey.md) · [Mamble and Pennell](investigations/mamble-1696.md)
 
 Added Anne Angel and two likely parental identities. The grant names both parents, but the catalogue does not specify Hannah’s maiden name. Disentangled two Elishas, a child buried at Church Lench and three Ann baptisms. Corrected the Bradley marriage caveat. Linked the 1669 parish union to the search for the 1696 entry. The three Houghton wills still take priority over the Pennell wills.
+
+## 26 December 2026 · Charles, Jane and the Salford generations
+
+[Handover](../sessions/2026-12-26-16.md) · [Tibbs](investigations/tibbs-family.md) · [Pitt](investigations/pitt-family.md) · [Salford](investigations/salford-names.md) · [Coughton](investigations/coughton-followup.md) · [Diocesan copies](investigations/diocesan-returns.md)
+
+Added the Charles and Hannah household with its overlapping chronology. Tested the names in the older family argument against 499 baptism rows. Located historic coverage for 1693–97 and a possible later Jane marriage. No change to the asserted direct descent.

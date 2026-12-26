@@ -40,7 +40,7 @@ The book places the wedding at Stratford in October 1825, with Robert as witness
 
 **Compare** [fr-685a335b86557483f7a22a7f · Chronology or namesake comparison only](../sources/freereg/entries/fr-685a335b86557483f7a22a7f.md) · [fr-685a336186557483f7a22cbd · Chronology or namesake comparison only](../sources/freereg/entries/fr-685a336186557483f7a22cbd.md)
 
-**Open point**  Inspect Stratford marriages from 1819 to 1826 for both signatures and witness Robert. Maryann and Emma were baptised before October 1825. A second pair, Charles and Hannah, appears in 1823. These records do not identify the bride.
+**Open point**  Inspect Stratford marriages from 1819 to 1826 for both signatures and witness Robert. Maryann and Emma were baptised before October 1825. A second pair, Charles and Hannah, appears in 1823. These records do not identify the bride. Check I033 page 40 for any named spouse. Charles and Elizabeth share an index page with other people. Their memorial years may challenge the reported 1866 death. The identity of the husband of Hannah Tibbs is tested separately in C181.
 
 ## Children
 
@@ -102,7 +102,17 @@ Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census 
 
 ## Possible identity matches
 
-No claim entered in this graph.
+### [Charles Houghton](charles-houghton-alcester-1819.md) · unproven · [C181](../research/investigations/claims/C181.md)
+
+The 1819 groom came from Bidford. His name, parish and a William Houghton witness fit the family of Thomas and Mary.
+
+[fr-685a1b5e86557483f7954ccb · Marriage 84, p. 28](../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md) · [warks-tibbs-order-1819 · Alcester, Easter Sessions no. 461](../sources/archives/warwickshire/warks-tibbs-order-1819.md) · [fr-000 · 1799 baptism](../sources/freereg/entries/fr-000.md) · [fr-685a335686557483f7a22732 · Baptism 280, preceding entry](../sources/freereg/entries/fr-685a335686557483f7a22732.md) · [fr-685a335686557483f7a22737 · Baptism 281](../sources/freereg/entries/fr-685a335686557483f7a22737.md)
+
+**Compare** [fr-685a335b86557483f7a22a7f · Maryann, 1822](../sources/freereg/entries/fr-685a335b86557483f7a22a7f.md) · [fr-685a335d86557483f7a22b19 · Baptism 418](../sources/freereg/entries/fr-685a335d86557483f7a22b19.md) · [fr-685a336186557483f7a22cbd · Emma, 1825](../sources/freereg/entries/fr-685a336186557483f7a22cbd.md)
+
+**Open point**  Maryann and Emma with mother Elizabeth were baptised on either side of George with mother Hannah. Compare original marriages, marital status, settlement and the 1819 order before merging the two fathers.
+
+[Investigation Q2](../research/questions.md#q2)
 
 ## Events
 

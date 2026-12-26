@@ -1,0 +1,5 @@
+Field | Catalogue detail
+Branch | Warwickshire Quarter Sessions, Taxation and Payments, Hearth Tax and Stove Returns, Assessment Books
+1670 | 8 Bitford, 9 Alcester
+1673 | 34 Bidford, 36 Alcester
+1674 | 46 Alcester, 48 Bidford

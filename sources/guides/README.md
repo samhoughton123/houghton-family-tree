@@ -5,6 +5,8 @@
 | Text | Preserved file | Cited by |
 |---|---|---|
 | [Genea-Musings · release notice for Ancestry collection 63053](ancestry-63053-locator.md) | [`ancestry-63053-locator`](ancestry-63053-locator.txt) | Context |
+| [Warwickshire • Ancestry collection numbers](ancestry-warwick-collections.md) | [`ancestry-warwick-collections`](ancestry-warwick-collections.txt) | Context |
+| [Worcestershire • collection numbers and titles](ancestry-worcester-collections.md) | [`ancestry-worcester-collections`](ancestry-worcester-collections.txt) | Context |
 | [Worcester BMSGH · Alderminster, St Mary and Holy Cross](bmsgh-alderminster.md) | [`bmsgh-alderminster`](bmsgh-alderminster.txt) | Context |
 | [Worcester BMSGH • Bayton transcript films](bmsgh-bayton-bt.md) | [`bmsgh-bayton-bt`](bmsgh-bayton-bt.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
 | [Worcester BMSGH · Church Lench, All Saints](bmsgh-church-lench.md) | [`bmsgh-church-lench`](bmsgh-church-lench.txt) | Context |
@@ -16,6 +18,8 @@
 | [Worcester BMSGH • Mamble manorial records](guide-mamble-manor.md) | [`guide-mamble-manor`](guide-mamble-manor.txt) | Context |
 | [Worcester BMSGH • source S50](guide-worcs-s50.md) | [`guide-worcs-s50`](guide-worcs-s50.txt) | Context |
 | [Worcester BMSGH • Hartlebury St James register copies](hartlebury-register-guide.md) | [`hartlebury-register-guide`](hartlebury-register-guide.txt) | Context |
+| [Hearth Tax Digital • outstanding county returns](hearth-tax-digital-plans.md) | [`hearth-tax-digital-plans`](hearth-tax-digital-plans.txt) | Context |
+| [Warwickshire • published return and card index](hearth-warwick-1670.md) | [`hearth-warwick-1670`](hearth-warwick-1670.txt) | Context |
 | [Lambeth Palace Library · Marriage Records](lpl-marriage-guide.md) | [`lpl-marriage-guide`](lpl-marriage-guide.txt) | Context |
 | [Midland Ancestors · B408D · Worcestershire Marriage Licences](ma-b408d.md) | [`ma-b408d`](ma-b408d.txt) | Context |
 | [Midland Ancestors · Coughton parish images · WARP1125D](ma-coughton-warp1125d.md) | [`ma-coughton-warp1125d`](ma-coughton-warp1125d.txt) | Context |
@@ -25,11 +29,14 @@
 | [Midland Ancestors · Worcestershire wills index dates](midland-ancestors-wills-dates.md) | [`midland-ancestors-wills-dates`](midland-ancestors-wills-dates.txt) | Context |
 | [Midland Ancestors • B409D location list](midland-b409d-coverage.md) | [`midland-b409d-coverage`](midland-b409d-coverage.txt) | [C031](../../research/claims.md#c031), [C032](../../research/claims.md#c032) |
 | [Worcestershire Marriage Index 1660–1837 · route to the unresolved 1693/94 entry](midland-b409d-finding.md) | [`midland-b409d-finding`](midland-b409d-finding.txt) | Context |
+| [Midland Ancestors · B409D · Stratford, Alcester, Bidford and Yardley coverage](midland-b409d-stratford.md) | [`midland-b409d-stratford`](midland-b409d-stratford.txt) | Context |
 | [Midland Ancestors • Hartlebury St James, 1724–54](midland-hartlebury-1724-1754.md) | [`midland-hartlebury-1724-1754`](midland-hartlebury-1724-1754.txt) | [C027](../../research/claims.md#c027), [C169](../../research/claims.md#c169) |
 | [Midland Ancestors • Hartlebury St James transcript listing](midland-hartlebury-m182d.md) | [`midland-hartlebury-m182d`](midland-hartlebury-m182d.txt) | Context |
 | [Midland Ancestors • William Houton and the Hartlebury names](midland-houton-1693.md) | [`midland-houton-1693`](midland-houton-1693.txt) | [C027](../../research/claims.md#c027), [C169](../../research/claims.md#c169) |
+| [Midland Ancestors · Jane Hooton in 1739 and Jane Pitt in five marriage years](midland-jane-hooton-1739.md) | [`midland-jane-hooton-1739`](midland-jane-hooton-1739.txt) | Context |
 | [Midland Ancestors · Margaret Houghton and related Worcestershire index leads](midland-kinlet-licences.md) | [`midland-kinlet-licences`](midland-kinlet-licences.txt) | Context |
 | [Worcestershire • checking L and T surnames around 1696](midland-lt-1696.md) | [`midland-lt-1696`](midland-lt-1696.txt) | Context |
+| [Midland Ancestors · Mamble monument names for Nott, Blount and Throckmorton](midland-mamble-monuments-nott.md) | [`midland-mamble-monuments-nott`](midland-mamble-monuments-nott.txt) | Context |
 | [Salford Priors · WARP1264D parish register images](midland-salford.md) | [`midland-salford`](midland-salford.txt) | Context |
 | [Midland Ancestors • Thos in Worcestershire marriages, 1751–73](midland-thos-1751-1773.md) | [`midland-thos-1751-1773`](midland-thos-1751-1773.txt) | Context |
 | [Coughton register volumes including DR0034/01](midland-warp1125d.md) | [`midland-warp1125d`](midland-warp1125d.txt) | Context |
@@ -40,8 +47,12 @@
 | [Worcestershire • parish register guide](parishlists.md) | [`parishlists`](parishlists.pdf) | Context |
 | [Salford and Coughton • catalogue checks](salford-archive-checks.md) | [`salford-archive-checks`](salford-archive-checks.txt) | Context |
 | [Victoria County History • Bayton and the 1669 union](vch-bayton-registers.md) | [`vch-bayton-registers`](vch-bayton-registers.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
+| [Victoria County History · the 1683 inscription at Bayton](vch-bayton-tayler-bell.md) | [`vch-bayton-tayler-bell`](vch-bayton-tayler-bell.txt) | Context |
+| [Victoria County History · Kidderminster St Mary and All Saints](vch-kidderminster-book-v.md) | [`vch-kidderminster-book-v`](vch-kidderminster-book-v.txt) | Context |
 | [Victoria County History • Mamble registers](vch-mamble-registers.md) | [`vch-mamble-registers`](vch-mamble-registers.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
 | [Dunnington Heath · Victoria County History of Warwickshire, vol. 3 (1945), pp. 155–165](vch-salford-heath.md) | [`vch-salford-heath`](vch-salford-heath.txt) | Context |
+| [Victoria County History · the Blounts of Sodington and Coughton](vch-sodington-blount-1746.md) | [`vch-sodington-blount-1746`](vch-sodington-blount-1746.txt) | Context |
+| [Worcestershire Archives • how to find the diocesan returns online](waas-bt-online.md) | [`waas-bt-online`](waas-bt-online.txt) | Context |
 | [Worcestershire Archives · Marriage Licences index 1853–1916](waas-marriage-1853-1916.md) | [`waas-marriage-1853-1916`](waas-marriage-1853-1916.txt) | Context |
 | [Worcestershire • wills on microfilm](wills.md) | [`wills`](wills.pdf) | Context |
 | [Greenbank wills guide](willscollectedbygreenbank.md) | [`willscollectedbygreenbank`](willscollectedbygreenbank.pdf) | Context |

@@ -1,5 +1,7 @@
 # Could the Arrow groom have been baptised at Salford Priors?
 
+[Which names were unusual?](salford-names.md) · [Copies for the 1690s](diocesan-returns.md)
+
 [Warwick visit pack](../../reports/salford/st-matthew-visit.pdf) · [Saved index evidence](../../sources/archives/warwickshire/wcro-salford-early.md) · [Bayton comparison](q4.md) · [Earlier family hypotheses](peters-dofin.md)
 
 **Two baptism candidates for the 1756 Arrow groom warrant a direct comparison here.** One is Thomas Houghton, baptised in [Bayton on 23 February 1729/30](../../sources/freereg/entries/fr-002.md), son of Thomas and Jane. The other is **Tho. Houton**, listed in the [Salford Priors baptism index for 1730](../../sources/archives/warwickshire/wcro-salford-early.md), H p. 12282. The second entry supplies no parents. The two locations and similar dates require separate checks. Neither record identifies the groom.

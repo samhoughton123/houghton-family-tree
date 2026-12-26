@@ -1,0 +1,4 @@
+Collection | Description
+2416 | Baptisms, Marriages and Burials from 1535 to 1812
+2445 | Marriages and Banns from 1754
+2446 | Baptisms from 1813

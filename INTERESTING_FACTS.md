@@ -147,6 +147,26 @@ The manor granted Thomas Angel, his wife Hannah and [Anne](people/anne-angel-sal
 
 **Read the evidence** · [Manor catalogue, part b](sources/archives/warwickshire/wcro-angel-1742.md) · [1736 marriage](sources/freereg/entries/fr-hannah-1736.md) · [1737 baptism](sources/freereg/entries/fr-685ac36886557483f7d9ee10.md) · [Compare the records](research/investigations/lench-salford.md)
 
+## Two Houghton families at the font
+
+**6 February 1820 · Bidford · Register transcription · F013**
+
+Louisa, daughter of William and Eleanor Houghton, has number 280. Henry, son of [Charles Houghton](people/charles-houghton-alcester-1819.md) and [Hannah Tibbs](people/hannah-tibbs.md), comes immediately after her at 281. Both fathers were labourers. A William Houghton witnessed Charles’s wedding eight months earlier.
+
+**Worth checking.** Was Louisa’s father the witness? There was more than one William locally.
+
+**Read the evidence** · [Louisa](sources/freereg/entries/fr-685a335686557483f7a22732.md) · [Henry](sources/freereg/entries/fr-685a335686557483f7a22737.md) · [Compare the households](research/investigations/tibbs-family.md)
+
+## A parish book and some jam pots
+
+**1899 · Weethley · Printed register survey · F014**
+
+The diocesan survey described the first Weethley register as “Most dilapidated, used for covering jam pots, etc.” On the same printed page, Salford Priors volume two was rated “Excellent”.
+
+**Worth checking.** The survey cannot tell us which entries went missing. Look for a surviving diocesan copy before using an absence to rule out a family.
+
+**Read the evidence** · [Survey, saved page 8, printed page 5](sources/archives/worcestershire/worcester-digest-alcester.md) · [Elisha at Weethley](research/investigations/weethley.md)
+
 ## Add a story
 
 Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
@@ -154,7 +174,7 @@ Give each new story the next unused F-number and a short heading. Insert it abov
 ~~~~text
 ## A short title
 
-**Year or period · Place · Source type · F013**
+**Year or period · Place · Source type · F015**
 
 Tell the story in a few sentences. Link each person to their profile if one exists.
 

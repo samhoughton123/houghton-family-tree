@@ -1,0 +1,7 @@
+Field	Product information
+Code	WARP1098D
+Listed price	£22.00
+Coverage	DR0009/12 Banns (1823 – 1879)
+Coverage	DR0009/11 Marriages (1813 – 1837)
+Coverage	DR0734/01 Marriages (1837 – 1915)
+Coverage	DR0009/09 Burials (1813 – 1894)

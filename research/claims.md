@@ -218,7 +218,7 @@ The book places the wedding at Stratford in October 1825, with Robert as witness
 
 **Compare** [fr-685a335b86557483f7a22a7f · Chronology or namesake comparison only](../sources/freereg/entries/fr-685a335b86557483f7a22a7f.md) · [fr-685a336186557483f7a22cbd · Chronology or namesake comparison only](../sources/freereg/entries/fr-685a336186557483f7a22cbd.md)
 
-Inspect Stratford marriages from 1819 to 1826 for both signatures and witness Robert. Maryann and Emma were baptised before October 1825. A second pair, Charles and Hannah, appears in 1823. These records do not identify the bride.
+Inspect Stratford marriages from 1819 to 1826 for both signatures and witness Robert. Maryann and Emma were baptised before October 1825. A second pair, Charles and Hannah, appears in 1823. These records do not identify the bride. Check I033 page 40 for any named spouse. Charles and Elizabeth share an index page with other people. Their memorial years may challenge the reported 1866 death. The identity of the husband of Hannah Tibbs is tested separately in C181.
 
 ## C017
 
@@ -456,7 +456,7 @@ The first name and locality fit. The 1723 county index lists Thos Haughton but l
 
 **Compare** [fr-006](../sources/freereg/entries/fr-006.md)
 
-Baptisms give no maiden name. The 1723 groom is indexed as Henginton.
+Baptisms give no maiden name. The 1723 groom is indexed as Henginton. Jane Hooton in the county marriage index in 1739 is a possible later bride. The index gives no parish, spouse or condition. Check it separately.
 
 [Investigation Q4](questions.md#q4)
 
@@ -2156,9 +2156,9 @@ The original 1759 entry is missing. Even a reading of Mary would leave her maide
 
 The earlier family proposal names this pair. Both names appear in the Salford Priors marriage index for 1729, a year later than reported.
 
-[wcro-salford-early · H p. 12281 and D p. 3242](../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../sources/archives/warwickshire/wcro-dr0399-2.md)
+[wcro-salford-early · H p. 12281 and D p. 3242](../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../sources/archives/warwickshire/wcro-dr0399-2.md) · [family-john-circa-1700 · 2013 proposal only](../sources/family/family-john-circa-1700.md)
 
-These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them. The John buried at Studley in October 1728 cannot be the groom in 1729. Compare a John Howton baptism in Coughton in 1726 before assigning the burial to an earlier John.
+These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them. The John buried at Studley in October 1728 cannot be the groom in 1729. Compare a John Howton baptism in Coughton in 1726 before assigning the burial to an earlier John. George was unusual among indexed baptisms in both periods. The two George entries still need named parents. The 2013 account explicitly treated repeated names as a guess.
 
 [Investigation Q4](questions.md#q4)
 
@@ -2170,9 +2170,9 @@ These are individual names with other possible partners. Check the marriage and 
 
 The family proposal names John and Rachel as possible parents of Thomas. A 1730 Houton baptism follows their separate marriage index lines at the same church.
 
-[wcro-salford-early · H p. 12281, H p. 12282 and D p. 3237](../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../sources/archives/warwickshire/wcro-dr0399-2.md) · [wcro-salford-households · Compare all eleven baptisms before assigning any children](../sources/archives/warwickshire/wcro-salford-households.md)
+[wcro-salford-early · H p. 12281, H p. 12282 and D p. 3237](../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../sources/archives/warwickshire/wcro-dr0399-2.md) · [wcro-salford-households · Compare all eleven baptisms before assigning any children](../sources/archives/warwickshire/wcro-salford-households.md) · [family-john-circa-1700 · 2013 proposal only](../sources/family/family-john-circa-1700.md)
 
-No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism.
+No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism. George was unusual among indexed baptisms in both periods. The two George entries still need named parents. The 2013 account explicitly treated repeated names as a guess.
 
 [Investigation Q4](questions.md#q4)
 
@@ -2184,9 +2184,9 @@ No parent is named in this index. Read the actual baptism and distinguish the 17
 
 The family proposal names John and Rachel as possible parents of Thomas. A 1730 Houton baptism follows their separate marriage index lines at the same church.
 
-[wcro-salford-early · D p. 3242, H p. 12282 and D p. 3237](../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../sources/archives/warwickshire/wcro-dr0399-2.md) · [wcro-salford-households · Compare all eleven baptisms before assigning any children](../sources/archives/warwickshire/wcro-salford-households.md)
+[wcro-salford-early · D p. 3242, H p. 12282 and D p. 3237](../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../sources/archives/warwickshire/wcro-dr0399-2.md) · [wcro-salford-households · Compare all eleven baptisms before assigning any children](../sources/archives/warwickshire/wcro-salford-households.md) · [family-john-circa-1700 · 2013 proposal only](../sources/family/family-john-circa-1700.md)
 
-No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism.
+No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism. George was unusual among indexed baptisms in both periods. The two George entries still need named parents. The 2013 account explicitly treated repeated names as a guess.
 
 [Investigation Q4](questions.md#q4)
 
@@ -2289,3 +2289,89 @@ Part (b) explicitly names Anne as daughter of Thomas and Hannah Angel at Salford
 The catalogue gives no maiden name or age. The baptism omits the mother. Verify the marriage couple against the court copy and later transfer before treating the households as identical.
 
 [Investigation Q1](questions.md#q1)
+
+## C176
+
+[Relationship file](investigations/claims/C176.md)
+
+[Charles Houghton](../people/charles-houghton-alcester-1819.md) (`charles-1819`) married [Hannah Tibbs](../people/hannah-tibbs.md) (`hannah-tibbs`) · **recorded**
+
+The Alcester marriage transcript records Charles Houghton of Bidford and Hannah Tibbs of Alcester.
+
+[fr-685a1b5e86557483f7954ccb · Marriage 84, p. 28](../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md)
+
+The earlier order names the same pair, but gives no child’s name. Confirm the date of birth independently.
+
+[Investigation Q2](questions.md#q2)
+
+## C177
+
+[Relationship file](investigations/claims/C177.md)
+
+[Charles Houghton](../people/charles-houghton-alcester-1819.md) (`charles-1819`) is a parent of [Henry Houghton](../people/henry-houghton-bidford-1820.md) (`henry-1820`) · **likely**
+
+The February 1820 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place.
+
+[fr-685a335686557483f7a22737 · Baptism 281](../sources/freereg/entries/fr-685a335686557483f7a22737.md) · [fr-685a1b5e86557483f7954ccb · Marriage 84, p. 28](../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md)
+
+The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.
+
+[Investigation Q2](questions.md#q2)
+
+## C178
+
+[Relationship file](investigations/claims/C178.md)
+
+[Hannah Tibbs](../people/hannah-tibbs.md) (`hannah-tibbs`) is a parent of [Henry Houghton](../people/henry-houghton-bidford-1820.md) (`henry-1820`) · **likely**
+
+The February 1820 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place.
+
+[fr-685a335686557483f7a22737 · Baptism 281](../sources/freereg/entries/fr-685a335686557483f7a22737.md) · [fr-685a1b5e86557483f7954ccb · Marriage 84, p. 28](../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md)
+
+The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.
+
+[Investigation Q2](questions.md#q2)
+
+## C179
+
+[Relationship file](investigations/claims/C179.md)
+
+[Charles Houghton](../people/charles-houghton-alcester-1819.md) (`charles-1819`) is a parent of [George Houghton](../people/george-houghton-bidford-1823.md) (`george-1823`) · **likely**
+
+The June 1823 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place.
+
+[fr-685a335d86557483f7a22b19 · Baptism 418](../sources/freereg/entries/fr-685a335d86557483f7a22b19.md) · [fr-685a1b5e86557483f7954ccb · Marriage 84, p. 28](../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md)
+
+The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.
+
+[Investigation Q2](questions.md#q2)
+
+## C180
+
+[Relationship file](investigations/claims/C180.md)
+
+[Hannah Tibbs](../people/hannah-tibbs.md) (`hannah-tibbs`) is a parent of [George Houghton](../people/george-houghton-bidford-1823.md) (`george-1823`) · **likely**
+
+The June 1823 Bidford baptism names Charles and Hannah Houghton. Residence, names and timing fit the 1819 marriage. Both baptisms give the same occupation and place.
+
+[fr-685a335d86557483f7a22b19 · Baptism 418](../sources/freereg/entries/fr-685a335d86557483f7a22b19.md) · [fr-685a1b5e86557483f7954ccb · Marriage 84, p. 28](../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md)
+
+The transcript supplies no maiden name. The names identify a household without establishing that Charles also fathered Elizabeth’s children.
+
+[Investigation Q2](questions.md#q2)
+
+## C181
+
+[Relationship file](investigations/claims/C181.md)
+
+[Charles Houghton](../people/charles-houghton-alcester-1819.md) (`charles-1819`) may be the same person as [Charles Houghton](../people/charles-houghton-1799.md) (`charles`) · **unproven**
+
+The 1819 groom came from Bidford. His name, parish and a William Houghton witness fit the family of Thomas and Mary.
+
+[fr-685a1b5e86557483f7954ccb · Marriage 84, p. 28](../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md) · [warks-tibbs-order-1819 · Alcester, Easter Sessions no. 461](../sources/archives/warwickshire/warks-tibbs-order-1819.md) · [fr-000 · 1799 baptism](../sources/freereg/entries/fr-000.md) · [fr-685a335686557483f7a22732 · Baptism 280, preceding entry](../sources/freereg/entries/fr-685a335686557483f7a22732.md) · [fr-685a335686557483f7a22737 · Baptism 281](../sources/freereg/entries/fr-685a335686557483f7a22737.md)
+
+**Compare** [fr-685a335b86557483f7a22a7f · Maryann, 1822](../sources/freereg/entries/fr-685a335b86557483f7a22a7f.md) · [fr-685a335d86557483f7a22b19 · Baptism 418](../sources/freereg/entries/fr-685a335d86557483f7a22b19.md) · [fr-685a336186557483f7a22cbd · Emma, 1825](../sources/freereg/entries/fr-685a336186557483f7a22cbd.md)
+
+Maryann and Emma with mother Elizabeth were baptised on either side of George with mother Hannah. Compare original marriages, marital status, settlement and the 1819 order before merging the two fathers.
+
+[Investigation Q2](questions.md#q2)

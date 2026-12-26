@@ -1,0 +1,8 @@
+Year | Event | Given | Surname | PDF leaf
+1702 | Baptism | Georg | BOLTON | B 9334
+1708 | Baptism | George | HOUGHTON | H 12171
+1734 | Baptism | George | RUTTER | R 5488
+1736 | Baptism | George | WILLIS | W 7688
+1739 | Baptism | George | GOULD | G 4390
+1744 | Baptism | George | MILWARD | M 5744
+1746 | Baptism | George | HOUGHTON | H 12171

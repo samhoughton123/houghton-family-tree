@@ -1,5 +1,7 @@
 # Charles Houghton and Hannah Tibbs before the 1819 wedding
 
+[Charles and Hannah, consecutive baptisms and the competing household](tibbs-family.md)
+
 26 December 2026 · [Charles and Elizabeth](charles-elizabeth.md) · [Salford candidates](salford-1730.md)
 
 **A court transcription names the same pair in Alcester before their wedding.** This strengthens the case for investigating Charles and Hannah as a household in their own right. It gives no child’s name or details identifying Charles’s parents. It does not place him in the Charles and Elizabeth household.

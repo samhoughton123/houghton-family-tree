@@ -1,0 +1,8 @@
+Leaf | Parish | Name | Year | Event
+H 11959 | Shipston-on-Stour | George Horton | 1699 | Baptism
+H 12171 | Salford Priors | George Houghton | 1708 | Baptism
+H 12171 | Warwick, St Nicholas Part 1 | George Houghton | 1718 | Baptism
+H 12171 | Shipston-on-Stour | George Houghton | 1737 | Marriage
+H 12171 | Salford Priors | George Houghton | 1746 | Baptism
+H 12592 | Alderminster | George Howton | 1774 | Marriage
+H 12281 | Bidford-on-Avon | George Houton | 1787 | Marriage

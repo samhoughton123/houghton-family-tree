@@ -1,0 +1,9 @@
+Year | Event | Given | Surname | PDF leaf
+1720 | Baptism | John | HUBAND | H 12646
+1724 | Baptism | Tho. | HUBAND | H 12650
+1726 | Marriage | Tho. | HUBAND | H 12650
+1728 | Baptism | Hibit | HUBAND | H 12645
+1728 | Burial | Hibbis | HUBAND | H 12645
+1733 | Marriage | Tho. | HUBAND | H 12650
+1741 | Burial | John | HUBAND | H 12646
+1742 | Baptism | John | HUBAND | H 12646
