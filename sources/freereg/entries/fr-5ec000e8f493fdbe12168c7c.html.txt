@@ -1,0 +1,100 @@
+<html><head><meta charset="utf-8"><title>FreeREG • george wedgberrow mary houghton marriage · Studley · 1796-03-29</title></head><body>
+<table>
+<caption>Marriage entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Studley</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>Nativity of the Blessed Virgin Mary</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Register entry number</td>
+<td>21</td>
+</tr>
+<tr>
+<td>Marriage date</td>
+<td>29 Mar 1796</td>
+</tr>
+<tr>
+<td>Groom forename</td>
+<td>George</td>
+</tr>
+<tr>
+<td>Groom surname</td>
+<td>WEDGBERROW</td>
+</tr>
+<tr>
+<td>Groom parish</td>
+<td>Inkberrow in the County of Worcester</td>
+</tr>
+<tr>
+<td>Groom condition</td>
+<td>widower</td>
+</tr>
+<tr>
+<td>Bride forename</td>
+<td>Mary</td>
+</tr>
+<tr>
+<td>Bride surname</td>
+<td>HOUGHTON</td>
+</tr>
+<tr>
+<td>Bride parish</td>
+<td>Studley</td>
+</tr>
+<tr>
+<td>Bride condition</td>
+<td>spinster</td>
+</tr>
+<tr>
+<td>Witness1</td>
+<td>John WHEELER</td>
+</tr>
+<tr>
+<td>Witness2</td>
+<td>Mary MITCHELL</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>By Licence. Bride &amp; Groom signed with mark</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Derek Huband</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>Derek Huband</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>21</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

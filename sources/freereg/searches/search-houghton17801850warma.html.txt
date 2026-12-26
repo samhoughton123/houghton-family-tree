@@ -1,0 +1,1700 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOUGHTON Exact Match? Yes Start Year 1780 End Year 1850 Record Type Marriage County Warwickshire We found 62 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/624c4cdaf493fd0c4f61b89e/edward-houghton-elizabeth-manton-marriage-warwickshire-tanworth-in-arden-1781-10-29">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Edward HOUGHTON
+                <br/>
+                Elizabeth MANTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Oct 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3bba86557483f7a54a89/william-houghton-sarah-weaver-marriage-warwickshire-birmingham-1784-03-02">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William HOUGHTON
+                <br/>
+                Sarah WEAVER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Mar 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3d3186557483f7a5be9b/william-houghton-sarah-weaver-marriage-warwickshire-birmingham-1784-03-02">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William HOUGHTON
+                <br/>
+                Sarah WEAVER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Mar 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/695a8fe3b18f7c10d2257f9f/judith-flavel-samuel-houghton-marriage-warwickshire-hillmorton-1784-05-28">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Judith FLAVEL
+                <br/>
+                Samuel HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 May 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1b4186557483f79541bc/samuel-richards-rachael-houghton-marriage-warwickshire-alcester-1786-04-18">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Samuel RICHARDS
+                <br/>
+                Rachael HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Apr 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ad7d986557483f7e29b2a/george-cross-mary-houghton-marriage-warwickshire-walsgrave-on-sowe-1791-12-24">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George CROSS
+                <br/>
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Dec 1791
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Walsgrave on Sowe : St Mary : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62345678f493fd8590ff7391/thomas-houghton-elizabeth-horton-marriage-warwickshire-tanworth-in-arden-1793-10-16">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+                <br/>
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Oct 1793
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ec000e8f493fdbe12168c7c/george-wedgberrow-mary-houghton-marriage-warwickshire-studley-1796-03-29">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George WEDGBERROW
+                <br/>
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Mar 1796
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64088304f493fd283611fd50/thomas-clay-sarah-houghton-marriage-warwickshire-coughton-1797-07-23">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas CLAY
+                <br/>
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Jul 1797
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63971c29f493fd3ad0cd6d2c/samuel-houghton-ann-wills-marriage-warwickshire-warwick-1799-03-22">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Samuel HOUGHTON
+                <br/>
+                Ann WILLS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Mar 1799
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f23ddf2f493fda4322690ae/john-dayson-anne-houghton-marriage-warwickshire-arrow-1802-10-17">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John DAYSON
+                <br/>
+                Anne HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Oct 1802
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60070bd8f493fd5e971f1456/james-houghton-ann-wolaton-marriage-warwickshire-bidford-on-avon-1802-11-13">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                James HOUGHTON
+                <br/>
+                Ann WOLATON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Nov 1802
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f23ddf4f493fda4322690df/thomas-lunnon-elizabeth-houghton-marriage-warwickshire-arrow-1803-11-03">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas LUNNON
+                <br/>
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Nov 1803
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eb9e438f493fd5f999765fa/henry-houghton-mary-perks-marriage-warwickshire-over-whitacre-1804-12-27">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Henry HOUGHTON
+                <br/>
+                Mary PERKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Dec 1804
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Over Whitacre : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a2ae786557483f79dd936/joseph-houghton-mary-matthews-marriage-warwickshire-barford-1805-07-02">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joseph HOUGHTON
+                <br/>
+                Mary MATTHEWS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Jul 1805
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Barford : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/695a8ff2b18f7c10d2258406/elizabeth-houghton-william-clark-marriage-warwickshire-hillmorton-1808-02-08">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HOUGHTON
+                <br/>
+                William CLARK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Feb 1808
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f23ddf9f493fda432269162/thomas-houghton-elizabeth-hill-marriage-warwickshire-arrow-1809-05-22">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+                <br/>
+                Elizabeth HILL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 May 1809
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ade4c86557483f7e547aa/mary-houghton-john-howard-marriage-warwickshire-stratford-upon-avon-1809-07-31">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+                <br/>
+                John HOWARD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Jul 1809
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63afee1df493fd7a70811123/clemant-houghton-ann-worcester-marriage-warwickshire-warwick-1812-04-13">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Clemant HOUGHTON
+                <br/>
+                Ann WORCESTER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Apr 1812
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/695a8ff5b18f7c10d22584dd/jane-houghton-thomas-pittom-marriage-warwickshire-hillmorton-1812-10-14">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Jane HOUGHTON
+                <br/>
+                Thomas PITTOM
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Oct 1812
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60070bf5f493fd5e971f163b/john-houghton-esther-marshall-marriage-warwickshire-bidford-on-avon-1812-10-19">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HOUGHTON
+                <br/>
+                Esther MARSHALL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Oct 1812
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ec00116f493fdbe12168fdd/william-dyer-alice-houghton-marriage-warwickshire-studley-1813-10-04">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William DYER
+                <br/>
+                Alice HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Oct 1813
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60197e9af493fde760cb98ab/thomas-houghton-elizabeth-wilkes-marriage-warwickshire-bidford-on-avon-1814-04-11">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+                <br/>
+                Elizabeth WILKES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Apr 1814
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a9dbf86557483f7ca84be/william-houghton-hanah-manton-marriage-warwickshire-leamington-priors-1816-07-08">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William HOUGHTON
+                <br/>
+                Hanah MANTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Jul 1816
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Leamington Priors : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60197e9cf493fde760cb991a/george-sollis-elizabeth-houghton-marriage-warwickshire-bidford-on-avon-1816-10-12">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George SOLLIS
+                <br/>
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Oct 1816
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60197e9df493fde760cb9932/edward-houghton-martha-elvings-marriage-warwickshire-bidford-on-avon-1816-11-14">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Edward HOUGHTON
+                <br/>
+                Martha ELVINGS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Nov 1816
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ad7ec86557483f7e2a036/james-houghton-elizabeth-gilbert-marriage-warwickshire-walsgrave-on-sowe-1816-12-08">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                James HOUGHTON
+                <br/>
+                Elizabeth GILBERT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Dec 1816
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Walsgrave on Sowe : St Mary : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1b5e86557483f7954ccb/charles-houghton-hannah-tibbs-marriage-warwickshire-alcester-1819-06-07">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Charles HOUGHTON
+                <br/>
+                Hannah TIBBS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Jun 1819
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60197ea0f493fde760cb99b9/job-houghton-mary-falknor-marriage-warwickshire-bidford-on-avon-1819-11-08">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Job HOUGHTON
+                <br/>
+                Mary FALKNOR
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Nov 1819
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acee986557483f7deba09/benjamin-houghton-charlotte-farr-marriage-warwickshire-solihull-1822-08-19">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Benjamin HOUGHTON
+                <br/>
+                Charlotte FARR
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Aug 1822
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acf4286557483f7ded5b6/benjamin-houghton-charlotte-farr-marriage-warwickshire-solihull-1822-08-19">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Benjamin HOUGHTON
+                <br/>
+                Charlotte FARR
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Aug 1822
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/622c5beef493fd51190b5be3/william-shewell-hannah-houghton-marriage-warwickshire-tanworth-in-arden-1823-11-29">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William SHEWELL
+                <br/>
+                Hannah HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Nov 1823
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6239e598f493fd09be7e8862/wm-shewell-hannah-houghton-marriage-warwickshire-tanworth-in-arden-1823-11-29">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Wm SHEWELL
+                <br/>
+                Hannah HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Nov 1823
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60197ea5f493fde760cb9a72/richard-houghton-elizabeth-ward-marriage-warwickshire-bidford-on-avon-1824-01-29">View 34</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Richard HOUGHTON
+                <br/>
+                Elizabeth WARD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Jan 1824
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aceef86557483f7debb26/henry-houghton-ann-middleton-marriage-warwickshire-solihull-1825-04-04">View 35</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Henry HOUGHTON
+                <br/>
+                Ann MIDDLETON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Apr 1825
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acf4486557483f7ded6d0/henry-houghton-ann-middleton-marriage-warwickshire-solihull-1825-04-04">View 36</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Henry HOUGHTON
+                <br/>
+                Ann MIDDLETON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Apr 1825
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60197ea6f493fde760cb9ab7/joseph-houghton-ann-pool-marriage-warwickshire-bidford-on-avon-1825-11-28">View 37</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joseph HOUGHTON
+                <br/>
+                Ann POOL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Nov 1825
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acef286557483f7debbc5/edward-houghton-mary-whateley-marriage-warwickshire-solihull-1826-09-04">View 38</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Edward HOUGHTON
+                <br/>
+                Mary WHATELEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Sep 1826
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acf4586557483f7ded777/edward-houghton-mary-whateley-marriage-warwickshire-solihull-1826-09-07">View 39</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Edward HOUGHTON
+                <br/>
+                Mary WHATELEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Sep 1826
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acf4586557483f7ded79e/benjamin-hughes-sarah-houghton-marriage-warwickshire-solihull-1826-11-22">View 40</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Benjamin HUGHES
+                <br/>
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Nov 1826
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61fc056cf493fd22374b56ec/joseph-houghton-hannah-wilson-marriage-warwickshire-coventry-1829-11-01">View 41</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joseph HOUGHTON
+                <br/>
+                Hannah WILSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Nov 1829
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acef986557483f7debdc4/william-field-phobe-houghton-marriage-warwickshire-solihull-1832-01-23">View 42</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William FIELD
+                <br/>
+                Phobe HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Jan 1832
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acf4986557483f7ded985/william-field-phoebe-houghton-marriage-warwickshire-solihull-1832-01-23">View 43</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William FIELD
+                <br/>
+                Phoebe HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Jan 1832
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60197eb1f493fde760cb9cdc/george-houghton-lydia-harris-marriage-warwickshire-bidford-on-avon-1833-09-16">View 44</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George HOUGHTON
+                <br/>
+                Lydia HARRIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Sep 1833
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62445e99f493fd702b186162/george-houghton-louisa-lowe-marriage-warwickshire-coventry-1835-10-11">View 45</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George HOUGHTON
+                <br/>
+                Louisa LOWE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Oct 1835
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/622c5bf3f493fd51190b5dc9/john-houghton-sarah-bayliss-marriage-warwickshire-tanworth-in-arden-1835-10-14">View 46</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HOUGHTON
+                <br/>
+                Sarah BAYLISS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Oct 1835
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60197ec0f493fde760cb9d7a/charles-houghton-ann-palmer-marriage-warwickshire-bidford-on-avon-1836-08-30">View 47</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Charles HOUGHTON
+                <br/>
+                Ann PALMER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Aug 1836
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a9e7e86557483f7cac114/thomas-houghton-hannah-haycox-marriage-warwickshire-leamington-priors-1837-12-25">View 48</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+                <br/>
+                Hannah HAYCOX
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Dec 1837
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Leamington Priors : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60269326f493fd4287590fcb/george-burbage-ann-houghton-marriage-warwickshire-bidford-on-avon-1838-04-07">View 49</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George BURBAGE
+                <br/>
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Apr 1838
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60269326f493fd4287590fd5/thomas-edkins-elizabeth-houghton-marriage-warwickshire-bidford-on-avon-1838-07-16">View 50</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas EDKINS
+                <br/>
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Jul 1838
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68627921b18f7cb234fef90a/mary-houghton-timothy-latham-marriage-warwickshire-aston-1839-02-24">View 51</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+                <br/>
+                Timothy LATHAM
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Feb 1839
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Aston : Ss Peter and Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60269329f493fd4287591039/job-houghton-charlotte-mealing-marriage-warwickshire-bidford-on-avon-1840-01-27">View 52</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Job HOUGHTON
+                <br/>
+                Charlotte MEALING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Jan 1840
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6026932cf493fd42875910d7/william-james-mary-houghton-marriage-warwickshire-bidford-on-avon-1841-10-10">View 53</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William JAMES
+                <br/>
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Oct 1841
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ad52186557483f7e16dad/william-fletcher-eliza-houghton-marriage-warwickshire-southam-1843-03-07">View 54</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William FLETCHER
+                <br/>
+                Eliza HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Mar 1843
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Southam : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/616a9118f493fd642f90e9f9/charles-taylor-ann-houghton-marriage-warwickshire-studley-1844-07-10">View 55</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Charles TAYLOR
+                <br/>
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Jul 1844
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6057695bf493fd2c2dc64ecf/william-houghton-eliza-edkins-marriage-warwickshire-bidford-on-avon-1846-02-23">View 56</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William HOUGHTON
+                <br/>
+                Eliza EDKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Feb 1846
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62273311f493fdabbff204bd/robert-bradshaw-esther-houghton-marriage-warwickshire-tanworth-in-arden-1847-10-12">View 57</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Robert BRADSHAW
+                <br/>
+                Esther HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Oct 1847
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6057695ff493fd2c2dc64f89/thomas-dodd-emma-houghton-marriage-warwickshire-bidford-on-avon-1847-11-23">View 58</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas DODD
+                <br/>
+                Emma HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Nov 1847
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576960f493fd2c2dc64fdf/henry-houghton-jane-watson-marriage-warwickshire-bidford-on-avon-1848-11-09">View 59</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Henry HOUGHTON
+                <br/>
+                Jane WATSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Nov 1848
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/618e712df493fd7de9b7717c/james-houghton-elizabeth-chambers-marriage-warwickshire-leamington-priors-1849-10-16">View 60</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                James HOUGHTON
+                <br/>
+                Elizabeth CHAMBERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Oct 1849
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Leamington Priors : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/616a911cf493fd642f90ec23/george-houghton-ann-hemming-marriage-warwickshire-studley-1850-01-28">View 61</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George HOUGHTON
+                <br/>
+                Ann HEMMING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Jan 1850
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576963f493fd2c2dc650c7/john-nr-uby-sarah-houghton-marriage-warwickshire-bidford-on-avon-1850-12-28">View 62</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John [NR]UBY
+                <br/>
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Dec 1850
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

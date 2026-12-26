@@ -1,0 +1,34 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Stratford",
+    "Civil Parish": "Arrow",
+    "Piece": "1126",
+    "Enumeration District": "11",
+    "Folio": "5",
+    "Page": "6",
+    "House Number": "",
+    "House or Street Name": "Oversley"
+  },
+  "rows": [
+    [
+      "HOUGHTON",
+      "Thomas",
+      "M",
+      "57",
+      "Needlemaker",
+      "Warwickshire",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ]
+}

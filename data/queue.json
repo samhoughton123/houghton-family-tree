@@ -3,18 +3,18 @@
     "id": "Q1",
     "title": "Salford Priors maternity",
     "impact": "Critical",
-    "status": "open",
-    "action": "Find St Matthew’s Salford Priors baptism register and any bishop’s transcript covering 19 November 1759. Record call numbers, coverage, parent names, page and adjacent entries.",
+    "status": "blocked",
+    "action": "Compare the whole St Matthew’s baptism opening for 19 November 1759 with entries from 1756–62. Check the Worcester bound place index for Salford Priors, 1759, then obtain the BA reference and film.",
     "why": "This is the first disputed parentage in the line back from Bidford.",
-    "blocker": ""
+    "blocker": "No original opening accessible. The online bishop’s transcript guide requires the on-site parish and year index for 1759. Resume when the image, index or a reference becomes available."
   },
   {
     "id": "Q2",
     "title": "Bidford family identity",
     "impact": "Critical",
     "status": "open",
-    "action": "Locate the reported Spragg or Sprage marriage around 1787 and trace the Bidford father back through settlement records.",
-    "why": "Even a clear 1759 baptism cannot by itself identify the adult.",
+    "action": "Verify the Tomms Town group in HO107/1124 book 10 folio 5, pp. 2–3. Follow the younger couple to 1851, compare the Alcester death informants (1842 16/137 and 1844 16/105) and seek the marriage before 1786 as well as in 1787.",
+    "why": "The Studley burial age suggests 1756–57, so the Salford baptism cannot be assumed. Other Houghton households used the same forenames.",
     "blocker": ""
   },
   {

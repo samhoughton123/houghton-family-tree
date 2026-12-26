@@ -1,0 +1,1951 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOUGHTON Exact Match? Yes Start Year 1780 End Year 1846 Record Type Burial County Warwickshire We found 77 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/62eaa7f7f493fd7594950691/edward-houghton-burial-warwickshire-tanworth-in-arden-1783-02-07">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Edward HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 Feb 1783
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6a4fa6fbafae5903a48f640f/mary-houghton-burial-warwickshire-hillmorton-1784-01-25">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 Jan 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6a4fa6fdafae5903a48f6491/john-houghton-burial-warwickshire-hillmorton-1785-08-16">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Aug 1785
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6a4fa701afae5903a48f6548/thomas-houghton-burial-warwickshire-hillmorton-1791-01-29">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            29 Jan 1791
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ad9f186557483f7e38bf2/joseph-houghton-burial-warwickshire-stoke-1791-10-27">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            27 Oct 1791
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stoke : St Michael :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/655b9010f493fd70f9719ee0/sarah-houghton-burial-warwickshire-clifton-upon-dunsmore-1794-05-06">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 May 1794
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Clifton upon Dunsmore : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ad9f686557483f7e38d78/john-houghton-burial-warwickshire-stoke-1797-01-15">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            15 Jan 1797
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stoke : St Michael :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6a4fa709afae5903a48f6670/mary-houghton-burial-warwickshire-hillmorton-1798-05-07">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 May 1798
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/633ec39cf493fd2c29656db4/eliz-houghton-burial-warwickshire-arrow-1798-12-10">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Eliz HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            10 Dec 1798
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22c586557483f79836aa/elizabeth-houghton-burial-warwickshire-arrow-1798-12-11">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Dec 1798
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fb4ffaaf493fd0d9199def1/sarah-houghton-burial-warwickshire-bidford-on-avon-1810-05-10">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            10 May 1810
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6a4fa715afae5903a48f688d/sarah-houghton-burial-warwickshire-hillmorton-1810-10-20">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 Oct 1810
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61eaea96f493fd773c0dc5f7/mary-houghton-burial-warwickshire-tanworth-in-arden-1812-07-29">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            29 Jul 1812
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6d6ff493fd3ce52b7403/elizabeth-houghton-burial-warwickshire-bidford-on-avon-1813-12-20">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 Dec 1813
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6d7ff493fd3ce52b74d1/louisa-houghton-burial-warwickshire-bidford-on-avon-1817-05-03">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Louisa HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            03 May 1817
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/621dba02f493fdfd84b14772/sarah-houghton-burial-warwickshire-tanworth-in-arden-1819-10-06">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Oct 1819
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/621dba03f493fdfd84b147cd/betsy-houghton-burial-warwickshire-tanworth-in-arden-1820-09-06">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Betsy HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Sep 1820
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/621dba03f493fdfd84b147d3/george-houghton-burial-warwickshire-tanworth-in-arden-1820-10-09">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Oct 1820
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/621dba05f493fdfd84b14849/mary-houghton-burial-warwickshire-tanworth-in-arden-1822-03-01">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            01 Mar 1822
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/621dba06f493fdfd84b148de/elizh-houghton-burial-warwickshire-tanworth-in-arden-1823-06-04">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizh HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            04 Jun 1823
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6d9ff493fd3ce52b7679/maryann-houghton-burial-warwickshire-bidford-on-avon-1824-09-30">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Maryann HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            30 Sep 1824
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65fc0e6bf493fd26a38d45f9/jane-houghton-burial-warwickshire-monks-kirby-1825-01-04">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Jane HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            04 Jan 1825
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ad78d86557483f7e28780/hannah-elizabeth-houghton-burial-warwickshire-walsgrave-on-sowe-1825-03-13">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Hannah Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Mar 1825
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Walsgrave on Sowe : St Mary :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6da3f493fd3ce52b76b5/mary-houghton-burial-warwickshire-bidford-on-avon-1825-10-28">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Oct 1825
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a39e886557483f7a4b24f/john-houghton-burial-warwickshire-birmingham-1825-10-29">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            29 Oct 1825
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : Old Meeting House :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6da4f493fd3ce52b76c4/emma-houghton-burial-warwickshire-bidford-on-avon-1826-01-08">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Emma HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            08 Jan 1826
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6da6f493fd3ce52b76e2/benjamin-houghton-burial-warwickshire-bidford-on-avon-1826-05-15">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Benjamin HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            15 May 1826
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6da7f493fd3ce52b76fa/henry-houghton-burial-warwickshire-bidford-on-avon-1826-09-10">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Henry HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            10 Sep 1826
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acce286557483f7de5171/george-houghton-burial-warwickshire-solihull-1826-09-28">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Sep 1826
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/621dba0af493fdfd84b14a71/elizabeth-houghton-burial-warwickshire-tanworth-in-arden-1827-04-11">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Apr 1827
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/621dba0af493fdfd84b14a7d/mary-houghton-burial-warwickshire-tanworth-in-arden-1827-05-13">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 May 1827
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6daff493fd3ce52b7794/john-houghton-burial-warwickshire-bidford-on-avon-1828-04-25">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 Apr 1828
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67be272eb18f7c0ba94e2058/samuel-houghton-burial-warwickshire-hillmorton-1828-05-04">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Samuel HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            04 May 1828
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67f0de8bb18f7ca090d11c49/mary-houghton-burial-warwickshire-dunchurch-1828-11-15">View 34</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            15 Nov 1828
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Dunchurch : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6db1f493fd3ce52b77b6/edward-houghton-burial-warwickshire-bidford-on-avon-1828-12-03">View 35</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Edward HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            03 Dec 1828
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acecc86557483f7deb194/anne-houghton-burial-warwickshire-solihull-1829-10-21">View 36</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Anne HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            21 Oct 1829
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6db6f493fd3ce52b7804/john-houghton-burial-warwickshire-bidford-on-avon-1829-11-12">View 37</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            12 Nov 1829
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acecc86557483f7deb1ab/elizabeth-houghton-burial-warwickshire-solihull-1829-12-23">View 38</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Dec 1829
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acced86557483f7de531f/elizabeth-houghton-burial-warwickshire-solihull-1829-12-23">View 39</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Dec 1829
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/621dba0cf493fdfd84b14b9d/john-houghton-burial-warwickshire-tanworth-in-arden-1830-02-26">View 40</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            26 Feb 1830
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67be2731b18f7c0ba94e20f2/judith-houghton-burial-warwickshire-hillmorton-1831-04-07">View 41</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Judith HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 Apr 1831
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685accf286557483f7de544e/hannah-houghton-burial-warwickshire-solihull-1831-07-29">View 42</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Hannah HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            29 Jul 1831
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acecd86557483f7deb1d8/hannah-houghton-burial-warwickshire-solihull-1831-07-29">View 43</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Hannah HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            29 Jul 1831
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6dcef493fd3ce52b7915/thomas-houghton-burial-warwickshire-bidford-on-avon-1833-01-12">View 44</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            12 Jan 1833
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e8329e8f493fd3eb404d0a0/mary-houghton-burial-warwickshire-studley-1833-05-19">View 45</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 May 1833
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/621dba0ff493fdfd84b14d31/sarah-houghton-burial-warwickshire-tanworth-in-arden-1833-05-20">View 46</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 May 1833
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e8329e9f493fd3eb404d0ac/catherine-houghton-burial-warwickshire-studley-1833-08-13">View 47</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Catherine HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Aug 1833
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6dd6f493fd3ce52b7992/lydia-houghton-burial-warwickshire-bidford-on-avon-1834-12-22">View 48</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Lydia HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            22 Dec 1834
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22d986557483f7983aaf/mary-houghton-burial-warwickshire-arrow-1835-01-11">View 49</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Jan 1835
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685accfd86557483f7de56a0/richard-houghton-burial-warwickshire-solihull-1835-02-13">View 50</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Feb 1835
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6ddaf493fd3ce52b79fa/thomas-houghton-burial-warwickshire-bidford-on-avon-1835-06-23">View 51</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Jun 1835
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6dddf493fd3ce52b7a33/thomas-houghton-burial-warwickshire-bidford-on-avon-1836-03-19">View 52</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 Mar 1836
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/621dba12f493fdfd84b14ee8/hannah-houghton-burial-warwickshire-tanworth-in-arden-1837-03-24">View 53</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Hannah HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            24 Mar 1837
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6de4f493fd3ce52b7a98/william-houghton-burial-warwickshire-bidford-on-avon-1837-05-19">View 54</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 May 1837
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61d790eaf493fd19ad861e9b/joseph-houghton-burial-warwickshire-knowle-1837-06-19">View 55</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 Jun 1837
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Knowle : St John, St Lawrence and St Anne :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6de8f493fd3ce52b7acc/hannah-houghton-burial-warwickshire-bidford-on-avon-1837-11-01">View 56</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Hannah HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            01 Nov 1837
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6de9f493fd3ce52b7ade/helen-houghton-burial-warwickshire-bidford-on-avon-1838-02-09">View 57</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Helen HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Feb 1838
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6debf493fd3ce52b7af3/rhoda-houghton-burial-warwickshire-bidford-on-avon-1838-04-10">View 58</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Rhoda HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            10 Apr 1838
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22dc86557483f7983b1f/charles-houghton-burial-warwickshire-arrow-1838-05-20">View 59</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Charles HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 May 1838
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68c6bffeb18f7cba90bf39bc/elizabeth-houghton-burial-warwickshire-coventry-1839-07-17">View 60</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            17 Jul 1839
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a39fd86557483f7a4b651/john-dugdale-houghton-burial-warwickshire-birmingham-1840-02-05">View 61</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John Dugdale HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            05 Feb 1840
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : Old Meeting House :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acd0a86557483f7de5945/benjamin-houghton-burial-warwickshire-solihull-1840-02-14">View 62</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Benjamin HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            14 Feb 1840
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acd0a86557483f7de5949/alice-houghton-burial-warwickshire-solihull-1840-02-19">View 63</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Alice HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 Feb 1840
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61e6502cf493fd0f5bdcff03/thomas-houghton-burial-warwickshire-lapworth-1840-04-23">View 64</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Apr 1840
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Lapworth : St Mary the Virgin :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a986486557483f7c80351/thomas-houghton-burial-warwickshire-lapworth-1840-04-23">View 65</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Apr 1840
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Lapworth : St Mary the Virgin :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22de86557483f7983b84/elizabeth-houghton-burial-warwickshire-arrow-1841-01-08">View 66</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            08 Jan 1841
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1a1686557483f794f11e/sarah-houghton-burial-warwickshire-alcester-1841-03-30">View 67</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            30 Mar 1841
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e8a014af493fd37500a79df/catherine-houghton-burial-warwickshire-studley-1841-04-21">View 68</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Catherine HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            21 Apr 1841
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e03f493fd3ce52b7c39/george-houghton-burial-warwickshire-bidford-on-avon-1841-05-16">View 69</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 May 1841
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22de86557483f7983b9a/john-houghton-burial-warwickshire-arrow-1842-01-27">View 70</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            27 Jan 1842
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e07f493fd3ce52b7c82/thomas-houghton-burial-warwickshire-bidford-on-avon-1842-02-12">View 71</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            12 Feb 1842
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22df86557483f7983bbe/richard-houghton-burial-warwickshire-arrow-1842-07-08">View 72</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            08 Jul 1842
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e18f493fd3ce52b7d08/martha-houghton-burial-warwickshire-bidford-on-avon-1843-03-16">View 73</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Martha HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Mar 1843
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61a4a214f493fd3a8cd877d0/thomas-houghton-burial-warwickshire-sutton-coldfield-1844-03-24">View 74</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            24 Mar 1844
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Sutton Coldfield : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e8a0164f493fd37500a7bd9/mary-houghton-burial-warwickshire-studley-1844-09-30">View 75</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            30 Sep 1844
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/66cc38a6b18f7c3ac060e454/william-houghton-burial-warwickshire-coventry-1845-06-12">View 76</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            12 Jun 1845
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael and All Angels :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e27f493fd3ce52b7e2f/eleanor-houghton-burial-warwickshire-bidford-on-avon-1845-10-24">View 77</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Eleanor HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            24 Oct 1845
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

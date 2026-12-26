@@ -1,0 +1,404 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name MARY Last Name SPRAGG Exact Match? No Start Year 1770 End Year 1787 Record Type Marriage Counties Warwickshire or Worcestershire or Gloucestershire We found 14 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/6385f84bf493fd56f1d7ec29/samuel-barnet-mary-spires-marriage-warwickshire-coventry-1770-10-11">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Samuel BARNET
+                <br/>
+                Mary SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Oct 1770
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b3587865574d14587dce0/john-dursloe-mary-sprague-marriage-worcestershire-areley-kings-1773-04-12">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John DURSLOE
+                <br/>
+                Mary SPRAGUE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Apr 1773
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Areley Kings : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3d1686557483f7a5b60d/benjiman-butterworth-mary-spark-marriage-warwickshire-birmingham-1777-08-13">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Benjiman BUTTERWORTH
+                <br/>
+                Mary SPARK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Aug 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3b9586557483f7a53e32/benjiman-butterworth-mary-spark-marriage-warwickshire-birmingham-1777-08-13">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Benjiman BUTTERWORTH
+                <br/>
+                Mary SPARK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Aug 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a984786557483f7c7fb67/john-colegrave-mary-sprason-marriage-warwickshire-ladbroke-1777-09-09">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John COLEGRAVE
+                <br/>
+                Mary SPRASON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Sep 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ladbroke : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836d0e28655745105ade100/george-wickins-mary-spruce-marriage-gloucestershire-bourton-on-the-water-1778-09-25">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George WICKINS
+                <br/>
+                Mary SPRUCE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Sep 1778
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Bourton-on-the-Water : St Lawrence :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836caf58655745105ab242e/john-roberts-jnr-mary-sparkes-marriage-gloucestershire-ashleworth-1782-10-17">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John ROBERTS JNR
+                <br/>
+                Mary SPARKES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Oct 1782
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Ashleworth : St Bartholomew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a8b4486557483f7c22bda/moses-spiers-mary-spiers-marriage-warwickshire-hampton-in-arden-1782-11-19">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Moses SPIERS
+                <br/>
+                Mary SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Nov 1782
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683701ad8655745105c673c3/joseph-poulton-mary-sparks-marriage-gloucestershire-nympsfield-1784-02-19">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joseph POULTON
+                <br/>
+                Mary SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Feb 1784
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Nympsfield : St Bartholomew :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ada7286557483f7e3bf51/thomas-bennett-anna-maria-sprigg-marriage-warwickshire-stoke-1784-12-06">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas BENNETT
+                <br/>
+                Anna Maria SPRIGG
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Dec 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stoke : St Michael : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683714728655745105cecb4e/will-m-wall-mary-sparks-marriage-gloucestershire-tetbury-1785-05-29">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Will'm WALL
+                <br/>
+                Mary SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 May 1785
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Tetbury : St Mary the Virgin :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/618d317df493fd64753943b2/john-howell-mary-spragg-marriage-worcestershire-shrawley-1787-05-14">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HOWELL
+                <br/>
+                Mary SPRAGG
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 May 1787
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Shrawley : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/648c0413f493fd6b57da4543/george-caldicott-mary-spires-marriage-warwickshire-warwick-1787-10-08">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George CALDICOTT
+                <br/>
+                Mary SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Oct 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683701ae8655745105c67402/george-parker-mary-sparks-marriage-gloucestershire-nympsfield-1787-12-27">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George PARKER
+                <br/>
+                Mary SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Dec 1787
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Nympsfield : St Bartholomew :  Phillimore's Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

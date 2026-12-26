@@ -10,10 +10,10 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Mark Houghton](mark-houghton.md) | `mark` | Father. Reported twin. |
 | [Sidney Houghton](sidney-houghton.md) | `sidney` | Grandfather. Derby registration, 1943. |
 | [Bert Houghton](bert-houghton.md) | `bert` | Great-grandfather. Assembler. Reported born 1906. |
-| [Robert Monk Houghton](robert-monk-houghton.md) | `robert` | Iron moulder, 1872-1936. |
+| [Robert Monk Houghton](robert-monk-houghton.md) | `robert` | Iron moulder, 1872–1936. The 1891 transcript calls Robert a son but marks him married before the 1892 index entry. Check both originals. |
 | [Edward Houghton](edward-houghton-1839.md) | `edward` | Bidford stonemason, 1839-1914. |
 | [Charles Houghton](charles-houghton-1799.md) | `charles` | Bidford labourer, 1799-1872. |
-| [Thomas Houghton](thomas-houghton-bidford-father-1799.md) | `thomas-bidford` | Father of Charles at Bidford in 1799. The family book places his death tentatively in 1842. |
+| [Thomas Houghton](thomas-houghton-bidford-father-1799.md) | `thomas-bidford` | Father of Charles in 1799. Compare the 1842 Bidford burial of a Studley resident aged 85. His identification with the child reported at Salford Priors in 1759 is weak. |
 | [Thomas Houghton](thomas-houghton-salford-priors-child-1759.md) | `thomas-1759` | Reported baptism at Salford Priors, 19 November 1759. Separate from the adult until traced forward. |
 | [Thomas Houghton](thomas-houghton-arrow-groom-1756.md) | `thomas-arrow` | Groom at Arrow in 1756. Possible father of the 1759 child. |
 | [Thomas Houghton](thomas-houghton-bayton-father-1726-1732.md) | `thomas-bayton` | Father in Bayton baptisms, 1726-32. Profile dates 1697-1760 unverified. |
@@ -47,8 +47,8 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Mary Sprag](mary-sprag.md) | `mary-1771` | Maxstoke baptism. |
 | [Isaac Sprag](isaac-sprag.md) | `isaac` |  |
 | [Ann Docker](ann-docker.md) | `ann-docker` |  |
-| [James Monk](james-monk.md) | `james` | Coachman. |
-| [Elizabeth](elizabeth-wife-of-james-monk.md) | `mrs-monk` | Wife of James in the book. |
+| [James Monk](james-monk.md) | `james` | Omnibus coachman, aged 49 in 1861. His stated birthplace is Kinlet, Shropshire. No link established to the early Houghtons there. |
+| [Elizabeth Monk](elizabeth-wife-of-james-monk.md) | `mrs-monk` | Married surname. James’s wife, aged 52 in 1861, birthplace Weston on Trent, Staffordshire. Jennings is a candidate only. |
 | [Richard Booden](richard-booden.md) | `richard-booden` |  |
 | [Anna](anna-mother-of-florence-booden.md) | `anna` | Mother of Florence in the book. |
 | [Charles William Dowell](charles-william-dowell.md) | `dowell` |  |
@@ -86,20 +86,28 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Robert Malin Houghton](robert-malin-houghton.md) | `charles-child-robert-malin` | Collateral branch of Charles Houghton (charles). |
 | [Elizabeth Houghton](elizabeth-houghton-daughter-of-charles.md) | `charles-child-elizabeth` | Collateral branch of Charles Houghton (charles). |
 | [Charles Houghton](charles-houghton-son-of-charles.md) | `charles-child-charles` | Collateral branch of Charles Houghton (charles). |
-| [John Houghton](john-houghton-bidford-1788.md) | `thomas-bidford-child-john` | Collateral branch of Thomas Houghton (thomas-bidford). |
-| [Edward Houghton](edward-houghton-bidford-family.md) | `thomas-bidford-child-edward` | Collateral branch of Thomas Houghton (thomas-bidford). |
-| [Job Houghton](job-houghton.md) | `thomas-bidford-child-job` | Collateral branch of Thomas Houghton (thomas-bidford). |
-| [William Houghton](william-houghton-bidford-family.md) | `thomas-bidford-child-william` | Collateral branch of Thomas Houghton (thomas-bidford). |
-| [Robert Houghton](robert-houghton.md) | `thomas-bidford-child-robert` | Collateral branch of Thomas Houghton (thomas-bidford). |
-| [Joseph Houghton](joseph-houghton.md) | `thomas-bidford-child-joseph` | Collateral branch of Thomas Houghton (thomas-bidford). |
-| [Richard Houghton](richard-houghton.md) | `thomas-bidford-child-richard` | Collateral branch of Thomas Houghton (thomas-bidford). |
-| [Mary Houghton](mary-houghton-bidford-family.md) | `thomas-bidford-child-mary` | Collateral branch of Thomas Houghton (thomas-bidford). |
-| [Nanny Houghton](nanny-houghton.md) | `thomas-bidford-child-nanny` | Collateral branch of Thomas Houghton (thomas-bidford). |
-| [Thomas Houghton](thomas-houghton-bidford-son.md) | `thomas-bidford-child-thomas` | Collateral branch of Thomas Houghton (thomas-bidford). |
+| [John Houghton](john-houghton-bidford-1788.md) | `thomas-bidford-child-john` | Baptised 1788-05-18 at St Laurence, Bidford on Avon. The transcript names Thos and Mary Houton. |
+| [Edward Houghton](edward-houghton-bidford-family.md) | `thomas-bidford-child-edward` | Baptised 1790-03-21 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton. |
+| [Job Houghton](job-houghton.md) | `thomas-bidford-child-job` | Baptised 1792-02-28 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton. |
+| [William Houghton](william-houghton-bidford-family.md) | `thomas-bidford-child-william` | Baptised 1793-10-10 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton. |
+| [Robert Houghton](robert-houghton.md) | `thomas-bidford-child-robert` | Baptised 1797-10-29 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton. |
+| [Joseph Houghton](joseph-houghton.md) | `thomas-bidford-child-joseph` | Baptised 1801-10-18 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton. |
+| [Richard Houghton](richard-houghton.md) | `thomas-bidford-child-richard` | Baptised 1803-10-09 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton. |
+| [Mary Houghton](mary-houghton-bidford-family.md) | `thomas-bidford-child-mary` | Baptised 1806-01-19 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton. |
+| [Nanny Houghton](nanny-houghton.md) | `thomas-bidford-child-nanny` | Baptised 1809-04-23 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton. |
+| [Thomas Houghton](thomas-houghton-bidford-son.md) | `thomas-bidford-child-thomas` | The book’s reported son. A Thomas Haughton, 45, agricultural labourer, heads the 1841 Studley group. That census does not specify relationships. |
 | [William Houghton](william-houghton-bayton-1726.md) | `thomas-bayton-child-william` | Collateral branch of Thomas Houghton (thomas-bayton). |
 | [John Houghton](john-houghton-bayton-1727.md) | `thomas-bayton-child-john` | Collateral branch of Thomas Houghton (thomas-bayton). |
 | [Elizabeth Houghton](elizabeth-houghton-bayton-1732.md) | `thomas-bayton-child-elizabeth` | Collateral branch of Thomas Houghton (thomas-bayton). |
-| [Jesse Houghton](jesse-houghton.md) | `jesse` | Bell Inn, born about 1851. Distinct from the later Jesse. |
-| [Stephen Houghton](stephen-houghton.md) | `stephen` | Groom at the Bell Inn in the book. |
+| [Jesse Houghton](jesse-houghton.md) | `jesse` | Named at the Bell Inn in 1884. Licensed victualler there in 1891 with his wife Emily. Compare the F in the 1851 baptism transcript. |
+| [Stephen Houghton](stephen-houghton.md) | `stephen` | Baptised at Bidford in 1837. The 1891 groom at the Bell Inn is a candidate with a conflicting age. |
 | [Emily Hendly](emily-hendly.md) | `emily` | Innkeeper. |
 | [William Houghton](william-houghton-husband-of-eliza-edkins.md) | `jesse-father` | Husband of Eliza Edkins, born circa 1826. |
+| [Thomas Houghton](thomas-houghton-studley-burial-1842.md) | `thomas-1842` | Of Studley. Buried at Bidford on 12 February 1842, aged 85. No birthplace or relatives in the transcript. |
+| [Mary Houghton](mary-houghton-littlewood-green-burial-1844.md) | `mary-1844` | Of Littlewood Green. Buried at Studley on 30 September 1844, aged 83. No husband or maiden name in the transcript. |
+| [Esther Marshall](esther-marshall.md) | `esther-marshall` | Bride at Bidford, 1812. Ruth Marshall and Thomas Houghton witnessed the marriage. |
+| [Mary Falknor](mary-falknor.md) | `mary-falknor` | Bride at Bidford, 1819. Elizabeth Falknor was a witness. |
+| [Elizabeth Ward](elizabeth-ward.md) | `elizabeth-ward` | Bride at Bidford, 1824. The family book reports Salford Priors as her birthplace. |
+| [Eliza Edkins](eliza-edkins.md) | `eliza-edkins` | Bride at Bidford, 1846. The marriage transcript names her father as William Edkins, mason. |
+| [Robert Monk](robert-monk-pocket-book-maker.md) | `robert-monk` | Pocket book maker, 23, son of James in 1861. Distinct from his sister Elizabeth’s later son Robert Monk Houghton. |
+| [Elizabeth Jennings](elizabeth-jennings-handsworth-1836.md) | `elizabeth-jennings` | Bride of James Monk at Handsworth in 1836. Her identity with the coachman’s wife is unconfirmed. |

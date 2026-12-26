@@ -2,8 +2,8 @@
 
 [Queue](../../NEXT_STEPS.md) · [All relationships](claims/README.md) · [Alternatives](../hypotheses/README.md) · [Previous searches](../negative-results/README.md)
 
-- [Q1 · Salford Priors maternity](q1.md) · open · 6 claims
-- [Q2 · Bidford family identity](q2.md) · open · 5 claims
+- [Q1 · Salford Priors maternity](q1.md) · blocked · 6 claims
+- [Q2 · Bidford family identity](q2.md) · open · 38 claims
 - [Q5 · Three Bayton estates](q5.md) · open · 7 claims
 - [Q3 · Civil registrations](q3.md) · open · 8 claims
 - [Q4 · Bayton to Arrow](q4.md) · open · 5 claims

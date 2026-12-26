@@ -25,3 +25,11 @@ These are alternatives to test. The graph stores assessments on individual claim
 | [The two Richards were the same man](../investigations/claims/C046.md) | A deed names relatives or land independently tied to Kinlet. | A securely identified death of the bond party before William’s conception. |
 
 If only the father appears in 1759, leave the proposed mothers disputed. Record the outcome for each claim independently.
+
+## Testing the 1840s household
+
+[Compare the two burials](../investigations/bidford-studley.md) with these possibilities.
+
+- If the man aged 85 is Charles’s father, the 1759 baptism could be delayed or his age inaccurate. A matching informant, address and occupation would support the first identification. A birthplace or named parents are still needed for the second.
+- He may instead be another Thomas with links to both places. The [1841 return](../investigations/census-households.md) fits both birth periods if ages were rounded. Compare the two adult Thomases with the death informant and 1851 survivors.
+- If the woman buried in 1844 is the mother of Charles, her age points towards 1760–61. This conflicts with 70 in 1841 even allowing for rounding. Test an older bride and earlier wedding alongside the Maxstoke candidate. A different husband or a surviving Mary in 1851 would argue against the identification.

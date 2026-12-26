@@ -1,0 +1,96 @@
+{
+  "location": {
+    "Census": "1861",
+    "County": "Warwickshire (WAR)",
+    "District": "Ladywood",
+    "Civil Parish": "Birmingham",
+    "Ecclesiastical Parish": "St Barnabas",
+    "Piece": "2130",
+    "Enumeration District": "15",
+    "Folio": "57",
+    "Page": "6",
+    "Schedule": "26",
+    "House Number": "6",
+    "House or Street Name": "Hse 25 Crt Grosvenor St W"
+  },
+  "rows": [
+    [
+      "MONK",
+      "James",
+      "Head",
+      "M",
+      "M",
+      "49",
+      "Coachman(Omnibus)",
+      "Shropshire",
+      "Kinlet",
+      "",
+      ""
+    ],
+    [
+      "MONK",
+      "Elizabeth",
+      "Wife",
+      "M",
+      "F",
+      "52",
+      "",
+      "Staffordshire",
+      "Weston On Trent",
+      "",
+      ""
+    ],
+    [
+      "MONK",
+      "Robert",
+      "Son",
+      "U",
+      "M",
+      "23",
+      "Pocket Book Maker",
+      "Warwickshire",
+      "Birmingham",
+      "",
+      ""
+    ],
+    [
+      "MONK",
+      "Elizabeth",
+      "Dau",
+      "U",
+      "F",
+      "20",
+      "Stay Maker",
+      "Warwickshire",
+      "Birmingham",
+      "",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "Edward",
+      "Lodger",
+      "U",
+      "M",
+      "21",
+      "Stone Cutter",
+      "Warwickshire",
+      "Bidford",
+      "",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Relationship",
+    "Marital Status",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Birth Place",
+    "Disability",
+    "Notes"
+  ]
+}

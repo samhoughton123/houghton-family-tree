@@ -250,5 +250,133 @@
     ],
     "status": "missing",
     "obtained_as": []
+  },
+  {
+    "id": "ST1841",
+    "question": "Q2",
+    "record": "Original census image, Studley, HO107/1124 book 10 folio 5 pages 2–3, Tomms Town. Compare the household break and ages.",
+    "claims": [
+      "C019",
+      "C020",
+      "C055",
+      "C138",
+      "C139",
+      "C157",
+      "C158"
+    ],
+    "available_in": [
+      "family-history",
+      "fr-685adf9b86557483f7e5bd1d",
+      "cen-1841-studley",
+      "wap-1124"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "TH1842",
+    "question": "Q2",
+    "record": "Alcester death, Thomas Houghton, Q1 1842, 16/137 and Bidford burial 703",
+    "claims": [
+      "C020",
+      "C157"
+    ],
+    "available_in": [
+      "bmd-thomas-alcester",
+      "fr-5fea6e07f493fd3ce52b7c82"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "MH1844",
+    "question": "Q2",
+    "record": "Alcester death, Mary Houghton, Q3 1844, 16/105 and Studley burial 344",
+    "claims": [
+      "C055",
+      "C158"
+    ],
+    "available_in": [
+      "bmd-alcester-deaths",
+      "fr-5e8a0164f493fd37500a7bd9"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "JH1830",
+    "question": "Q2",
+    "record": "Draft feoffment, John Houghton of Salford Priors, Tower Hill, Bidford, WCRO CR1596/box 97/64",
+    "claims": [
+      "C120",
+      "C121",
+      "C150"
+    ],
+    "available_in": [
+      "wcro-cr1596-box-97-64"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "JE1851",
+    "question": "Q2",
+    "record": "Bidford baptism entry 24 of 11 May 1851. Check sex field and parents for Jesse.",
+    "claims": [
+      "C147",
+      "C155"
+    ],
+    "available_in": [
+      "fr-685a32c186557483f7a1cdb8"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "JE1886",
+    "question": "Q2",
+    "record": "Alcester marriage Q2 1886 6d/909. Verify pairing and fathers for Jesse and Emily.",
+    "claims": [
+      "C148"
+    ],
+    "available_in": [
+      "bmd-bell-page"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "MONK1840",
+    "question": "Q3",
+    "record": "Birth or baptism of Elizabeth Monk or Munk, Birmingham around 1840, naming both parents and ideally mother’s maiden name",
+    "claims": [
+      "C049",
+      "C050",
+      "C160",
+      "C162"
+    ],
+    "available_in": [
+      "cen-1841-munk",
+      "cen-1861-monk-lodger",
+      "fr-monk-jennings"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "TURN1891",
+    "question": "Q3",
+    "record": "Aston original census RG12/2408 folio 110 page 32 and Robert’s 1892 marriage condition",
+    "claims": [
+      "C010",
+      "C011",
+      "C012"
+    ],
+    "available_in": [
+      "cen-1891-turner-street",
+      "bmd-r1892"
+    ],
+    "status": "missing",
+    "obtained_as": []
   }
 ]

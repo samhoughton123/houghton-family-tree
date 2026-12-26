@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Research log](log.md) · [Events](events.md) · [Bonds](bonds.md)
 
-Start with Q1 and Q2 to test the line back from Bidford. Q3 can be investigated independently. For the earlier generations, prioritise the three wills in Q5 before building any pedigree around Richard. All seven questions are open.
+Start with Q2 while Q1 awaits access to test the line back from Bidford. Q3 can be investigated independently. For the earlier generations, prioritise the three wills in Q5 before building any pedigree around Richard. All seven questions are open.
 
 ## Q1
 
@@ -19,6 +19,8 @@ Compare [the family book](../sources/family/pages/printed-01.md), [Thomas’s pr
 ## Q2
 
 [Case file and related claims](investigations/q2.md)
+
+[Compare the 1842 and 1844 burial candidates and the ten baptisms](investigations/bidford-studley.md). Verify the [1841 Tomms Town group](investigations/census-households.md) on the original pages, trace the younger couple in 1851 and compare both death informants.
 
 **Was the Salford child the father of Charles at Bidford?** C017–C020, C055 · [Thomas at Bidford](../people/thomas-houghton-bidford-father-1799.md) · [Mary Spragg](../people/mary-spragg.md)
 

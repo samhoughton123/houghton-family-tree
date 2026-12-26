@@ -4,4 +4,426 @@
 
 The baseline records the assessments in revision c7c570d. The original tree and investigation log preserve the context for judgments that predate this ledger.
 
-No confidence grades have changed since the baseline.
+## 2026-12-26 · [C148](../investigations/claims/C148.md)
+
+**likely → strong** · [Handover](../../sessions/2026-12-26-06.md)
+
+The Bell Inn return explicitly calls Emily the wife of Jesse. Both are Bidford-born, with the occupations and place reported in the book. This supports the joint 1886 civil index page despite the second couple. The census does not give Emily’s maiden name. A certificate would verify the exact marriage and fathers.
+
+[cen-1891-bell-inn](../../sources/census/cen-1891-bell-inn.md) · [bmd-bell-page](../../sources/civil/bmd-bell-page.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C107](../investigations/claims/C107.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+George, 7, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation. The return gives relationships to the head only. George’s middle name is absent. The age 61 table on book page 59 appears to refer to a later census.
+
+[cen-1891-turner-street](../../sources/census/cen-1891-turner-street.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C106](../investigations/claims/C106.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+George, 7, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation. The return gives relationships to the head only. George’s middle name is absent. The age 61 table on book page 59 appears to refer to a later census.
+
+[cen-1891-turner-street](../../sources/census/cen-1891-turner-street.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C105](../investigations/claims/C105.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+Harry, 12, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation. The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.
+
+[cen-1891-turner-street](../../sources/census/cen-1891-turner-street.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C104](../investigations/claims/C104.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+Harry, 12, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation. The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.
+
+[cen-1891-turner-street](../../sources/census/cen-1891-turner-street.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C103](../investigations/claims/C103.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+Fred, 13, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation. The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.
+
+[cen-1891-turner-street](../../sources/census/cen-1891-turner-street.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C102](../investigations/claims/C102.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+Fred, 13, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation. The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.
+
+[cen-1891-turner-street](../../sources/census/cen-1891-turner-street.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C099](../investigations/claims/C099.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+Florence, 21, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation. The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.
+
+[cen-1891-turner-street](../../sources/census/cen-1891-turner-street.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C098](../investigations/claims/C098.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+Florence, 21, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation. The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.
+
+[cen-1891-turner-street](../../sources/census/cen-1891-turner-street.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C162](../investigations/claims/C162.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+Robert appears with both Elizabeths in 1841 and 1861. The latter lists him as son of the head and the older Elizabeth as wife. No direct statement identifying the mother. Check the birth or baptism.
+
+[cen-1841-munk](../../sources/census/cen-1841-munk.md) · [cen-1861-monk-lodger](../../sources/census/cen-1861-monk-lodger.md)
+
+## 2026-12-26 · [C161](../investigations/claims/C161.md)
+
+**new → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+Robert Monk, 23, pocket book maker, is explicitly a son of James in 1861. The earlier Robert Munk is a plausible match, with a small age difference.
+
+[cen-1861-monk-lodger](../../sources/census/cen-1861-monk-lodger.md)
+
+## 2026-12-26 · [C160](../investigations/claims/C160.md)
+
+**new → weak** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1836 Handsworth marriage is of James Monk to Elizabeth Jennings before the apparent children. Names and geography fit. The couple’s daughter later married in the same parish. The marriage names no parents or occupation. Neither census supplies a maiden name. Seek a child’s birth record before adopting Jennings.
+
+[fr-monk-jennings](../../sources/freereg/entries/fr-monk-jennings.md) · [cen-1841-munk](../../sources/census/cen-1841-munk.md) · [cen-1861-monk-lodger](../../sources/census/cen-1861-monk-lodger.md) · [fr-072](../../sources/freereg/entries/fr-072.md)
+
+## 2026-12-26 · [C159](../investigations/claims/C159.md)
+
+**new → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+James Monk is the head and Elizabeth is explicitly his wife on the 1861 return. The earlier Munk group is compatible. Their relationship is explicit. The census does not name the bride’s maiden surname.
+
+[cen-1861-monk-lodger](../../sources/census/cen-1861-monk-lodger.md) · [cen-1841-munk](../../sources/census/cen-1841-munk.md)
+
+## 2026-12-26 · [C050](../investigations/claims/C050.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+The book identifies the mother as Elizabeth. A probable 1841 Munk household includes Elizabeth aged one and Robert aged four. In 1861 James’s wife is Elizabeth and his children include Elizabeth and Robert. Daughter is relative to James as head. The older Elizabeth’s county differs between transcripts. Check for a remarriage or the daughter’s baptism.
+
+[cen-1841-munk](../../sources/census/cen-1841-munk.md) · [cen-1861-monk-lodger](../../sources/census/cen-1861-monk-lodger.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C119](../investigations/claims/C119.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The two repeated census sequences count once and do not state parentage. Seek the baptism.
+
+[cen-1841-houton-p1](../../sources/census/cen-1841-houton-p1.md) · [wap-1126](../../sources/census/wap-1126.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C118](../investigations/claims/C118.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The two repeated census sequences count once and do not state parentage. Seek the baptism.
+
+[cen-1841-houton-p1](../../sources/census/cen-1841-houton-p1.md) · [wap-1126](../../sources/census/wap-1126.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C117](../investigations/claims/C117.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The two repeated census sequences count once and do not state parentage. Seek the baptism.
+
+[cen-1841-houton-p1](../../sources/census/cen-1841-houton-p1.md) · [wap-1126](../../sources/census/wap-1126.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C116](../investigations/claims/C116.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The two repeated census sequences count once and do not state parentage. Seek the baptism.
+
+[cen-1841-houton-p1](../../sources/census/cen-1841-houton-p1.md) · [wap-1126](../../sources/census/wap-1126.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C113](../investigations/claims/C113.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The two repeated census sequences count once and do not state parentage. Seek the baptism.
+
+[cen-1841-houton-p1](../../sources/census/cen-1841-houton-p1.md) · [wap-1126](../../sources/census/wap-1126.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C112](../investigations/claims/C112.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The two repeated census sequences count once and do not state parentage. Seek the baptism.
+
+[cen-1841-houton-p1](../../sources/census/cen-1841-houton-p1.md) · [wap-1126](../../sources/census/wap-1126.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C158](../investigations/claims/C158.md)
+
+**weak → very-weak** · [Handover](../../sessions/2026-12-26-06.md)
+
+The burial is in the right parish, but the new census comparison cuts against this identification. Mary Haughton was listed at Tomms Town as 70 in June 1841. Even if 74, she could only have been about 77–78 in September 1844. The burial gives 83 and Littlewood Green. Seek another Mary and verify the informant before assigning either woman.
+
+[fr-5e8a0164f493fd37500a7bd9](../../sources/freereg/entries/fr-5e8a0164f493fd37500a7bd9.md) · [bmd-alcester-deaths](../../sources/civil/bmd-alcester-deaths.md) · [cen-1841-studley](../../sources/census/cen-1841-studley.md) · [wap-1124](../../sources/census/wap-1124.md)
+
+## 2026-12-26 · [C158](../investigations/claims/C158.md)
+
+**new → weak** · [Handover](../../sessions/2026-12-26-06.md)
+
+The book last places Mary at Studley in 1841. A local burial in 1844 and a same-quarter Alcester index entry fit. Littlewood Green also appears in a separate Houghton baptism. No spouse or maiden name is given. Age 83 conflicts with a 1771 infant baptism and the reported age difference. Identify the household first.
+
+[fr-5e8a0164f493fd37500a7bd9](../../sources/freereg/entries/fr-5e8a0164f493fd37500a7bd9.md) · [bmd-alcester-deaths](../../sources/civil/bmd-alcester-deaths.md) · [family-history](../../sources/family/family-history.md) · [fr-5eaebdc0f493fd32a8ad8c28](../../sources/freereg/entries/fr-5eaebdc0f493fd32a8ad8c28.md) · [fr-058](../../sources/freereg/entries/fr-058.md)
+
+## 2026-12-26 · [C157](../investigations/claims/C157.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+A Thomas of Studley was buried at Bidford in February 1842. The family book points to a Studley household and a possible 1842 death. The district index fits the quarter. Other Bidford Thomas burials in 1827–36 were children. The book may rely on the same death index. Check informant, occupation, address and the 1841 return. No child is named in the burial.
+
+[fr-5fea6e07f493fd3ce52b7c82](../../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md) · [bmd-thomas-alcester](../../sources/civil/bmd-thomas-alcester.md) · [family-history](../../sources/family/family-history.md) · [fr-5fea6dadf493fd3ce52b7765](../../sources/freereg/entries/fr-5fea6dadf493fd3ce52b7765.md) · [fr-5fea6dcef493fd3ce52b7915](../../sources/freereg/entries/fr-5fea6dcef493fd3ce52b7915.md) · [fr-5fea6ddaf493fd3ce52b79fa](../../sources/freereg/entries/fr-5fea6ddaf493fd3ce52b79fa.md) · [fr-5fea6dddf493fd3ce52b7a33](../../sources/freereg/entries/fr-5fea6dddf493fd3ce52b7a33.md)
+
+## 2026-12-26 · [C156](../investigations/claims/C156.md)
+
+**new → strong** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1837 Bidford baptism names Richard and Elizabeth, labourer household. Their 1824 wedding and the reported 1851 census with Stephen aged 14 agree on family and place. Identification with the 1891 groom is a separate question. His reported age differs.
+
+[fr-685a337e86557483f7a23d3d](../../sources/freereg/entries/fr-685a337e86557483f7a23d3d.md) · [fr-60197ea5f493fde760cb9a72](../../sources/freereg/entries/fr-60197ea5f493fde760cb9a72.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C149](../investigations/claims/C149.md)
+
+**reported → strong** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1837 Bidford baptism names Richard and Elizabeth, labourer household. Their 1824 wedding and the reported 1851 census with Stephen aged 14 agree on family and place. Identification with the 1891 groom is a separate question. His reported age differs.
+
+[fr-685a337e86557483f7a23d3d](../../sources/freereg/entries/fr-685a337e86557483f7a23d3d.md) · [fr-60197ea5f493fde760cb9a72](../../sources/freereg/entries/fr-60197ea5f493fde760cb9a72.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C148](../investigations/claims/C148.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+The Alcester marriage index places Jesse Houghton and Emily Hendly on the same page in Q2 1886. The book names the pair and the 1884 summons places Jesse at the Bell Inn. Page 909 also names Lucy Kyte and John Roberts. Obtain the marriage entry to verify the pair.
+
+[bmd-bell-page](../../sources/civil/bmd-bell-page.md) · [family-history](../../sources/family/family-history.md) · [wcro-cr1596-box-145-6-11](../../sources/archives/warwickshire/wcro-cr1596-box-145-6-11.md)
+
+## 2026-12-26 · [C155](../investigations/claims/C155.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+Jesse’s 1851 Bidford baptism names William and Eliza and describes William as a mason. Those details agree with the 1846 wedding and the book’s 1861 household. The transcript marks Jesse F while the family book says son. Inspect entry 24 before resolving that conflict.
+
+[fr-685a32c186557483f7a1cdb8](../../sources/freereg/entries/fr-685a32c186557483f7a1cdb8.md) · [fr-6057695bf493fd2c2dc64ecf](../../sources/freereg/entries/fr-6057695bf493fd2c2dc64ecf.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C147](../investigations/claims/C147.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+Jesse’s 1851 Bidford baptism names William and Eliza and describes William as a mason. Those details agree with the 1846 wedding and the book’s 1861 household. The transcript marks Jesse F while the family book says son. Inspect entry 24 before resolving that conflict.
+
+[fr-685a32c186557483f7a1cdb8](../../sources/freereg/entries/fr-685a32c186557483f7a1cdb8.md) · [fr-6057695bf493fd2c2dc64ecf](../../sources/freereg/entries/fr-6057695bf493fd2c2dc64ecf.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C154](../investigations/claims/C154.md)
+
+**new → reported** · [Handover](../../sessions/2026-12-26-06.md)
+
+The book names Esther Marshall as William’s mother. Her marriage to John is recorded and William’s wedding names John, but neither wedding names William’s mother. Seek the baptism near Long Marston.
+
+[family-history](../../sources/family/family-history.md) · [fr-60070bf5f493fd5e971f163b](../../sources/freereg/entries/fr-60070bf5f493fd5e971f163b.md) · [fr-6057695bf493fd2c2dc64ecf](../../sources/freereg/entries/fr-6057695bf493fd2c2dc64ecf.md)
+
+## 2026-12-26 · [C146](../investigations/claims/C146.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+William the mason named John Houghton, labourer, as his father at his 1846 marriage, consistent with the book. Two local William baptisms name Job and William instead. Find the Long Marston baptism. Several men could share the father’s name.
+
+[fr-6057695bf493fd2c2dc64ecf](../../sources/freereg/entries/fr-6057695bf493fd2c2dc64ecf.md) · [family-history](../../sources/family/family-history.md) · [fr-685a335b86557483f7a22ab8](../../sources/freereg/entries/fr-685a335b86557483f7a22ab8.md) · [fr-685a336186557483f7a22d18](../../sources/freereg/entries/fr-685a336186557483f7a22d18.md)
+
+## 2026-12-26 · [C153](../investigations/claims/C153.md)
+
+**new → strong** · [Handover](../../sessions/2026-12-26-06.md)
+
+William Houghton and Eliza Edkins married at Bidford on 1846-02-23. Both names, parish and year agree with the book. William was a mason. Both fathers are named. His age of 22 implies a slightly earlier birth than the book’s estimate.
+
+[fr-6057695bf493fd2c2dc64ecf](../../sources/freereg/entries/fr-6057695bf493fd2c2dc64ecf.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C152](../investigations/claims/C152.md)
+
+**new → strong** · [Handover](../../sessions/2026-12-26-06.md)
+
+Richard Houghton and Elizabeth Ward married at Bidford on 1824-01-29. Both names, parish and year agree with the book. Witness Joseph Houghton could be Richard’s brother, but the entry gives no relationship.
+
+[fr-60197ea5f493fde760cb9a72](../../sources/freereg/entries/fr-60197ea5f493fde760cb9a72.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C151](../investigations/claims/C151.md)
+
+**new → strong** · [Handover](../../sessions/2026-12-26-06.md)
+
+Job Houghton and Mary Falknor married at Bidford on 1819-11-08. Both names, parish and year agree with the book. The 1840 groom of the same name was aged 26 and named John as his father. He belongs to a later generation.
+
+[fr-60197ea0f493fde760cb99b9](../../sources/freereg/entries/fr-60197ea0f493fde760cb99b9.md) · [family-history](../../sources/family/family-history.md) · [fr-60269329f493fd4287591039](../../sources/freereg/entries/fr-60269329f493fd4287591039.md)
+
+## 2026-12-26 · [C150](../investigations/claims/C150.md)
+
+**new → strong** · [Handover](../../sessions/2026-12-26-06.md)
+
+John Houghton and Esther Marshall married at Bidford on 1812-10-19. Both names, parish and year agree with the book. Thomas Houghton witnessed the wedding with Ruth Marshall. His relationship is unspecified.
+
+[fr-60070bf5f493fd5e971f163b](../../sources/freereg/entries/fr-60070bf5f493fd5e971f163b.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C137](../investigations/claims/C137.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1809-04-23 Bidford baptism names Thomas and Mary Houghton as parents of Nanny, matching the family book. Other local households are distinguishable by parent names. The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[fr-055](../../sources/freereg/entries/fr-055.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C136](../investigations/claims/C136.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1809-04-23 Bidford baptism names Thomas and Mary Houghton as parents of Nanny, matching the family book. Other local households are distinguishable by parent names. The father’s name is recorded. His birthplace is unknown.
+
+[fr-055](../../sources/freereg/entries/fr-055.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C135](../investigations/claims/C135.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1806-01-19 Bidford baptism names Thomas and Mary Houghton as parents of Mary, matching the family book. Other local households are distinguishable by parent names. The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[fr-685a333886557483f7a21762](../../sources/freereg/entries/fr-685a333886557483f7a21762.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C134](../investigations/claims/C134.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1806-01-19 Bidford baptism names Thomas and Mary Houghton as parents of Mary, matching the family book. Other local households are distinguishable by parent names. The father’s name is recorded. His birthplace is unknown.
+
+[fr-685a333886557483f7a21762](../../sources/freereg/entries/fr-685a333886557483f7a21762.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C133](../investigations/claims/C133.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1803-10-09 Bidford baptism names Thomas and Mary Houghton as parents of Richard, matching the family book. Other local households are distinguishable by parent names. The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[fr-685a333586557483f7a214f9](../../sources/freereg/entries/fr-685a333586557483f7a214f9.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C132](../investigations/claims/C132.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1803-10-09 Bidford baptism names Thomas and Mary Houghton as parents of Richard, matching the family book. Other local households are distinguishable by parent names. The father’s name is recorded. His birthplace is unknown.
+
+[fr-685a333586557483f7a214f9](../../sources/freereg/entries/fr-685a333586557483f7a214f9.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C131](../investigations/claims/C131.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Joseph, matching the family book. Other local households are distinguishable by parent names. The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[fr-685a333386557483f7a213a5](../../sources/freereg/entries/fr-685a333386557483f7a213a5.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C130](../investigations/claims/C130.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Joseph, matching the family book. Other local households are distinguishable by parent names. The father’s name is recorded. His birthplace is unknown.
+
+[fr-685a333386557483f7a213a5](../../sources/freereg/entries/fr-685a333386557483f7a213a5.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C129](../investigations/claims/C129.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1797-10-29 Bidford baptism names Thomas and Mary Houghton as parents of Robert, matching the family book. Other local households are distinguishable by parent names. The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[fr-009](../../sources/freereg/entries/fr-009.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C128](../investigations/claims/C128.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1797-10-29 Bidford baptism names Thomas and Mary Houghton as parents of Robert, matching the family book. Other local households are distinguishable by parent names. The father’s name is recorded. His birthplace is unknown.
+
+[fr-009](../../sources/freereg/entries/fr-009.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C127](../investigations/claims/C127.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1793-10-10 Bidford baptism names Thomas and Mary Houghton as parents of William, matching the family book. Other local households are distinguishable by parent names. The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[fr-60585a33f493fd3b402c6b7f](../../sources/freereg/entries/fr-60585a33f493fd3b402c6b7f.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C126](../investigations/claims/C126.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1793-10-10 Bidford baptism names Thomas and Mary Houghton as parents of William, matching the family book. Other local households are distinguishable by parent names. The father’s name is recorded. His birthplace is unknown.
+
+[fr-60585a33f493fd3b402c6b7f](../../sources/freereg/entries/fr-60585a33f493fd3b402c6b7f.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C125](../investigations/claims/C125.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1792-02-28 Bidford baptism names Thomas and Mary Houghton as parents of Job, matching the family book. Other local households are distinguishable by parent names. The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[fr-60585a30f493fd3b402c6a85](../../sources/freereg/entries/fr-60585a30f493fd3b402c6a85.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C124](../investigations/claims/C124.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1792-02-28 Bidford baptism names Thomas and Mary Houghton as parents of Job, matching the family book. Other local households are distinguishable by parent names. The father’s name is recorded. His birthplace is unknown.
+
+[fr-60585a30f493fd3b402c6a85](../../sources/freereg/entries/fr-60585a30f493fd3b402c6a85.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C123](../investigations/claims/C123.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1790-03-21 Bidford baptism names Thomas and Mary Houghton as parents of Edward, matching the family book. Other local households are distinguishable by parent names. The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[fr-60585a2bf493fd3b402c695b](../../sources/freereg/entries/fr-60585a2bf493fd3b402c695b.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C122](../investigations/claims/C122.md)
+
+**reported → recorded** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1790-03-21 Bidford baptism names Thomas and Mary Houghton as parents of Edward, matching the family book. Other local households are distinguishable by parent names. The father’s name is recorded. His birthplace is unknown.
+
+[fr-60585a2bf493fd3b402c695b](../../sources/freereg/entries/fr-60585a2bf493fd3b402c695b.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C121](../investigations/claims/C121.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1788-05-18 Bidford baptism names Thos and Mary Houton as parents of John, matching the family book. Other local households are distinguishable by parent names. The mother is recorded as Mary. Her maiden surname remains unverified. The Houton spelling and identification with the later Houghton family still need checking.
+
+[fr-054](../../sources/freereg/entries/fr-054.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C120](../investigations/claims/C120.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-06.md)
+
+The 1788-05-18 Bidford baptism names Thos and Mary Houton as parents of John, matching the family book. Other local households are distinguishable by parent names. The father’s name is recorded. His birthplace is unknown. The Houton spelling and identification with the later Houghton family still need checking.
+
+[fr-054](../../sources/freereg/entries/fr-054.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C020](../investigations/claims/C020.md)
+
+**likely → weak** · [Handover](../../sessions/2026-12-26-06.md)
+
+The book joins the Bidford father to Salford Priors. A Studley resident buried back at Bidford in 1842 fits the reported move, but age 85 suggests birth about 1756–57. A child baptised in November 1759 could have been older than an infant. The burial gives no origin. Neither a late baptism nor an inaccurate burial age has been demonstrated. A direct link to the Salford household is missing.
+
+[family-history](../../sources/family/family-history.md) · [fr-000](../../sources/freereg/entries/fr-000.md) · [fr-5fea6e07f493fd3ce52b7c82](../../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md)

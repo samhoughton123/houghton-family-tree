@@ -24,11 +24,13 @@ Family history names this parent.
 
 ### [Robert Monk Houghton](robert-monk-houghton.md) · likely · [C010](../research/investigations/claims/C010.md)
 
-The book pairs the couple who share an 1892 marriage index page.
+The book pairs the couple who share an 1892 marriage index page. The 1891 return presents a conflict with the 1892 pairing.
 
 [family-history · 62](../sources/family/family-history.md#printed-page-62) · [bmd-r1892 · 1892 Q2](../sources/civil/bmd-r1892.md)
 
-**Open point**  There are two couples on the index page.
+**Compare** [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md)
+
+**Open point**  Check the M in the census and the groom’s bachelor or widower status. Florence in the 1891 household is listed as daughter, not Robert’s wife.
 
 ## Children
 

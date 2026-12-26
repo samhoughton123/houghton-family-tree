@@ -34,7 +34,7 @@ Separate Richard, kept for comparison. A 1634 legal transaction more likely conc
 
 [arc-k15-5930 · K15/5939](../sources/archives/herefordshire/arc-k15-5930.md) · [fr-075](../sources/freereg/entries/fr-075.md)
 
-**Open point**  No shared residence or direct family evidence.
+**Open point**  No shared residence or direct family evidence. Later Kinlet entries name Richard and Joan Horton. Do not merge them with the couple in 1659/60.
 
 [Investigation Q6](../research/questions.md#q6)
 

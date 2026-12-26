@@ -1,0 +1,134 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOWTON Exact Match? Yes Start Year 1775 End Year 1787 Record Type Marriage Counties Warwickshire or Worcestershire or Gloucestershire We found 4 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/63c5236cf493fd3130b51623/john-izzad-ann-howton-marriage-worcestershire-bricklehampton-1775-06-05">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John IZZAD
+                <br/>
+                Ann HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Jun 1775
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bricklehampton : St Michael and all Angels :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683708118655745105c95dfe/john-whitehead-mary-howton-marriage-gloucestershire-pebworth-1780-02-04">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John WHITEHEAD
+                <br/>
+                Mary HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            4 Feb 1780
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69273d1fb18f7cf20809706c/thomas-howton-sarah-west-marriage-worcestershire-halesowen-1782-03-07">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOWTON
+                <br/>
+                Sarah WEST
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Mar 1782
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6687fc78b18f7c7f3a466dd8/samuel-howton-judith-flavel-marriage-warwickshire-bilton-1783-02-">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Samuel HOWTON
+                <br/>
+                Judith FLAVEL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            Feb 1783
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bilton : St Mark :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -53,3 +53,9 @@ Renamed 92 profiles to use known names and distinguishing context. Kept existing
 [Handover](../sessions/2026-12-26-05.md) · [Local tree and instructions](../site/README.md)
 
 Added a React Flow view of the existing graph. People and individual lines now open evidence, cited files and research details. No research grades changed.
+
+## 26 December 2026 · Bidford and Studley households
+
+[Handover](../sessions/2026-12-26-06.md) · [Evidence table](investigations/bidford-studley.md) · [Decisions](decisions/history.md)
+
+Linked the 1842 burial to the civil index as a candidate, traced a separate 1844 Mary, compared the baptisms and other local households and reopened the child-to-adult link. Added [census comparisons](investigations/census-households.md) for the Haughton and Houton households, the Monk family, Turner Street and the Bell. Recorded 134 new sources, 13 new claims and 38 changes to existing grades. Added the Bell Inn summons, cottage papers and a tentative day book. The Salford mother, Bayton wills and Richard’s identity remain open.

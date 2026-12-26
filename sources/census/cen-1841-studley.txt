@@ -1,0 +1,79 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Alcester",
+    "Civil Parish": "Studley",
+    "Piece": "1124",
+    "Enumeration District": "5",
+    "Folio": "5",
+    "Page": "2",
+    "House Number": "",
+    "House or Street Name": "Tomms Town"
+  },
+  "rows": [
+    [
+      "HAUGHTON",
+      "Thomas",
+      "M",
+      "45",
+      "Ag Lab",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HAUGHTON",
+      "Mary",
+      "F",
+      "45",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HAUGHTON",
+      "George",
+      "M",
+      "13",
+      "Needle Maker",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HAUGHTON",
+      "William",
+      "M",
+      "2",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HAUGHTON",
+      "Thomas",
+      "M",
+      "80",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HAUGHTON",
+      "Mary",
+      "F",
+      "70",
+      "",
+      "Warwickshire",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ]
+}

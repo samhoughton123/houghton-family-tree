@@ -6,11 +6,11 @@ What did the Houghtons do for a living? Where did they meet? Which stories did t
 
 ## The Bell Inn at Salford Priors
 
-**1871–1911 · Family history · F001**
+**1871–1911 · Family history and archive catalogue · F001**
 
 The Bell was already part of [Emily Hendly’s](people/emily-hendly.md) family before [Jesse Houghton](people/jesse-houghton.md) came along. The family book names Emily’s mother, Betsy Hendly, as landlady in 1871 and Emily’s widowed sister Harriet as publican in 1881. It says Emily was keeping the inn when she married Jesse, a stonemason, in 1886.
 
-The book’s account of the **1891 census** puts four people under the same roof. All four gave Bidford as their birthplace.
+The **1891 census** transcription agrees with the book about the four people at the Bell. It gives the barmaid’s name as Mary A and describes Stephen as a widower. All four gave Bidford as their birthplace.
 
 | Name | Age | Place in the household |
 |---|---|---|
@@ -21,11 +21,15 @@ The book’s account of the **1891 census** puts four people under the same roof
 
 By 1911, the book says, Jesse and Emily were back in Bidford and Jesse was working as a market gardener.
 
+**Jesse was already at the Bell in 1884.** A Warwickshire catalogue entry describes a county court summons over a £10 loan. It identifies Jesse at the Bell Inn two years before the marriage index puts him and Emily on the same page. It does not say who held the licence, whether the claim succeeded or how the couple met.
+
+A later agreement names Jesse as a Bidford stonemason arranging to build a cottage beside the Stone Barn. An associated market gardener’s day book spans 1888–1914. The archivist put a question mark after Jesse’s name, so its authorship remains open.
+
 **How might Jesse and Stephen have been related?** The book lists [John](people/john-houghton-bidford-1788.md) and [Richard](people/richard-houghton.md) as brothers. It traces Jesse through John’s son [William](people/william-houghton-husband-of-eliza-edkins.md) and places Stephen among Richard’s children. If those identifications hold, Jesse and Stephen were **first cousins once removed**.
 
 **Worth checking.** The book lists Stephen as 14 in 1851 and 50 in 1891, a difference of only 36 years across four decades. Compare the original census entries before relying on that identification. The 1891 household also leaves the separate question of Thomas’s parents in 1759 open.
 
-**Read the evidence** · [The Bell household, p. 19](sources/family/pages/printed-19.md) · [Stephen at the inn, p. 71](sources/family/pages/printed-71.md) · [The brothers, p. 1](sources/family/pages/printed-01.md) · [William and Jesse, p. 16](sources/family/pages/printed-16.md) · [Richard and Stephen, p. 69](sources/family/pages/printed-69.md)
+**Read the evidence** · [1891 return](sources/census/cen-1891-bell-inn.md) · [1884 summons](sources/archives/warwickshire/wcro-cr1596-box-145-6-11.md) · [Marriage page](sources/civil/bmd-bell-page.md) · [Cottage and plans](sources/archives/warwickshire/wcro-cr2191-4.md) · [Possible day book](sources/archives/warwickshire/wcro-cr2191-3.md) · [The Bell household, p. 19](sources/family/pages/printed-19.md) · [Stephen at the inn, p. 71](sources/family/pages/printed-71.md) · [The brothers, p. 1](sources/family/pages/printed-01.md) · [William and Jesse, p. 16](sources/family/pages/printed-16.md) · [Richard and Stephen, p. 69](sources/family/pages/printed-69.md)
 
 ## Three pubs in one family
 
@@ -65,11 +69,11 @@ Matthew Houghton appears as a police sergeant in the book’s 1901 household tab
 
 The story passed down in the family is that [Edward Houghton](people/edward-houghton-1839.md) walked from Bidford to Birmingham. The book says he lodged with the Monk family, married their daughter [Elizabeth](people/elizabeth-monk.md) and moved into the house next door to her parents.
 
-One part has independent support. A transcription of the register at St Mary’s, Handsworth, records their wedding on **8 July 1861**. Edward was 22 and worked as a stone cutter. Elizabeth was 20. Both gave Handsworth as their abode.
+In the 1861 census, Edward was a lodger in Grosvenor Street West. He was a stone cutter from Bidford, aged 21. Elizabeth was 20 and made stays, a type of corset. Her father James drove an omnibus. A transcription of the register at St Mary’s, Handsworth, records their wedding on **8 July 1861**. Edward was 22 and worked as a stone cutter. Elizabeth was 20. Both gave Handsworth as their abode.
 
-**Worth checking.** The wedding entry gives no account of Edward’s journey. Look for the Monk household in the 1861 census to test the lodging story.
+**Worth checking.** The return supports the lodging story. Neither record says how Edward travelled. Check the next address against a directory or one of the children’s birth certificates.
 
-**Read the evidence** · [The family story, p. 59](sources/family/pages/printed-59.md) · [Marriage entry 257](sources/freereg/entries/fr-072.md)
+**Read the evidence** · [1861 household](sources/census/cen-1861-monk-lodger.md) · [The family story, p. 59](sources/family/pages/printed-59.md) · [Marriage entry 257](sources/freereg/entries/fr-072.md)
 
 ## What was a carriage lamp japanner?
 
@@ -79,9 +83,9 @@ One part has independent support. A transcription of the register at St Mary’s
 
 Her brother [Robert Monk Houghton](people/robert-monk-houghton.md) worked as an iron moulder. The next generation had its own skilled trades. When Robert’s son [Bert](people/bert-houghton.md) married [Ethel Dowell](people/ethel-dowell.md), the book describes Bert as an assembler and Ethel as a French polisher.
 
-**Worth checking.** The civil index places Bert and Ethel’s marriage in Birmingham South in the final quarter of 1930. The occupations come from the family book. Check them against the marriage certificate and look for Florence in the original census returns.
+**Worth checking.** The civil index places Bert and Ethel’s marriage in Birmingham South in the final quarter of 1930. Check Bert and Ethel’s occupations against the marriage certificate. The 1891 transcription at 73 Turner Street confirms Florence and Robert’s trades. It lists Florence as Edward’s daughter. The M against both siblings needs checking, especially given Robert’s proposed marriage to Florence Booden in 1892.
 
-**Read the evidence** · [Florence and Robert, p. 62](sources/family/pages/printed-62.md) · [Bert and Ethel, p. 65](sources/family/pages/printed-65.md) · [1930 marriage index](sources/civil/bmd-mp.md)
+**Read the evidence** · [1891 household](sources/census/cen-1891-turner-street.md) · [Marriage question](research/investigations/claims/C010.md) · [Florence and Robert, p. 62](sources/family/pages/printed-62.md) · [Bert and Ethel, p. 65](sources/family/pages/printed-65.md) · [1930 marriage index](sources/civil/bmd-mp.md)
 
 ## Add a story
 

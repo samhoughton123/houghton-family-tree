@@ -1,0 +1,53 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name JAMES Last Name MONK Exact Match? Yes Start Year 1827 End Year 1842 Record Type Marriage Counties Warwickshire or Staffordshire or Worcestershire We found 1 Result</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5c76b407f493fdbf0597c7a6/james-monk-elizabeth-jennings-marriage-staffordshire-handsworth-1836-02-09">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                James MONK
+                <br/>
+                Elizabeth JENNINGS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Feb 1836
+          </td>
+<td>
+            Staffordshire
+          </td>
+<td>
+            Handsworth : St Mary :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

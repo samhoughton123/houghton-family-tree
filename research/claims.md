@@ -136,11 +136,13 @@ Confirm Bert’s parents from his birth and father from the 1930 marriage.
 
 [Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) married [Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) · **likely**
 
-The book pairs the couple who share an 1892 marriage index page.
+The book pairs the couple who share an 1892 marriage index page. The 1891 return presents a conflict with the 1892 pairing.
 
 [family-history · 62](../sources/family/family-history.md#printed-page-62) · [bmd-r1892 · 1892 Q2](../sources/civil/bmd-r1892.md)
 
-There are two couples on the index page.
+**Compare** [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md)
+
+Check the M in the census and the groom’s bachelor or widower status. Florence in the 1891 household is listed as daughter, not Robert’s wife.
 
 ## C011
 
@@ -148,11 +150,11 @@ There are two couples on the index page.
 
 [Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) · **strong**
 
-Robert is a son in the 1881 household. His name and James Monk’s presence fit.
+Robert is a son in the 1881 household. His name and James Monk’s presence fit. In 1891 Robert, 18, was an iron moulder and son of Edward, a Bidford-born mason. Elizabeth is the wife. A younger Robert at Pritchett Street has different parents.
 
-[family-history · 59](../sources/family/family-history.md#printed-page-59) · [family-history · 62](../sources/family/family-history.md#printed-page-62) · [edward-profile · 2](../sources/family/edward-profile.md#page-2) · [bmd-rb · 1872 Q3](../sources/civil/bmd-rb.md) · [fr-072](../sources/freereg/entries/fr-072.md)
+[family-history · 59](../sources/family/family-history.md#printed-page-59) · [family-history · 62](../sources/family/family-history.md#printed-page-62) · [edward-profile · 2](../sources/family/edward-profile.md#page-2) · [bmd-rb · 1872 Q3](../sources/civil/bmd-rb.md) · [fr-072](../sources/freereg/entries/fr-072.md) · [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md) · [cen-1891-other-robert](../sources/census/cen-1891-other-robert.md)
 
-Verify with full birth entry or baptism.
+Robert is marked M before the proposed 1892 marriage. Check the image and the 1892 marital condition.
 
 ## C012
 
@@ -160,11 +162,11 @@ Verify with full birth entry or baptism.
 
 [Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) · **strong**
 
-Robert is a son in the 1881 household. His name and James Monk’s presence fit.
+Robert is a son in the 1881 household. His name and James Monk’s presence fit. In 1891 Robert, 18, was an iron moulder and son of Edward, a Bidford-born mason. Elizabeth is the wife. A younger Robert at Pritchett Street has different parents.
 
-[family-history · 59](../sources/family/family-history.md#printed-page-59) · [family-history · 62](../sources/family/family-history.md#printed-page-62) · [edward-profile · 2](../sources/family/edward-profile.md#page-2) · [bmd-rb · 1872 Q3](../sources/civil/bmd-rb.md) · [fr-072](../sources/freereg/entries/fr-072.md)
+[family-history · 59](../sources/family/family-history.md#printed-page-59) · [family-history · 62](../sources/family/family-history.md#printed-page-62) · [edward-profile · 2](../sources/family/edward-profile.md#page-2) · [bmd-rb · 1872 Q3](../sources/civil/bmd-rb.md) · [fr-072](../sources/freereg/entries/fr-072.md) · [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md) · [cen-1891-other-robert](../sources/census/cen-1891-other-robert.md)
 
-Verify with full birth entry or baptism.
+Robert is marked M before the proposed 1892 marriage. Check the image and the 1892 marital condition.
 
 ## C013
 
@@ -172,9 +174,9 @@ Verify with full birth entry or baptism.
 
 [Edward Houghton](../people/edward-houghton-1839.md) (`edward`) married [Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) · **strong**
 
-Entry 257 calls Edward a bachelor. The Preston page in 1853 lacks Elizabeth Monk.
+Entry 257 calls Edward a bachelor. The Preston page in 1853 lacks Elizabeth Monk. The census three months before the wedding places Edward, a stone cutter from Bidford, with the coachman and his daughter Elizabeth, 20.
 
-[fr-072](../sources/freereg/entries/fr-072.md) · [family-history · 59](../sources/family/family-history.md#printed-page-59) · [bmd-pres](../sources/civil/bmd-pres.md)
+[fr-072](../sources/freereg/entries/fr-072.md) · [family-history · 59](../sources/family/family-history.md#printed-page-59) · [bmd-pres](../sources/civil/bmd-pres.md) · [cen-1861-monk-lodger](../sources/census/cen-1861-monk-lodger.md)
 
 **Compare** [edward-profile · 1](../sources/family/edward-profile.md#page-1)
 
@@ -186,9 +188,9 @@ Exclude the earlier wedding unless new evidence overturns this.
 
 [Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Edward Houghton](../people/edward-houghton-1839.md) (`edward`) · **strong**
 
-Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade.
+Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade. The 1841 Houton household includes Edward, 3, and the other children. The duplicated sequence counts once.
 
-[fr-071](../sources/freereg/entries/fr-071.md) · [fr-072](../sources/freereg/entries/fr-072.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [family-history · 59](../sources/family/family-history.md#printed-page-59)
+[fr-071](../sources/freereg/entries/fr-071.md) · [fr-072](../sources/freereg/entries/fr-072.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [family-history · 59](../sources/family/family-history.md#printed-page-59) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [cen-1841-houton-p11](../sources/census/cen-1841-houton-p11.md) · [wap-1126](../sources/census/wap-1126.md)
 
 Elizabeth’s maiden name comes from the family history.
 
@@ -198,9 +200,9 @@ Elizabeth’s maiden name comes from the family history.
 
 [Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Edward Houghton](../people/edward-houghton-1839.md) (`edward`) · **strong**
 
-Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade.
+Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade. The 1841 Houton household includes Edward, 3, and the other children. The duplicated sequence counts once.
 
-[fr-071](../sources/freereg/entries/fr-071.md) · [fr-072](../sources/freereg/entries/fr-072.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [family-history · 59](../sources/family/family-history.md#printed-page-59)
+[fr-071](../sources/freereg/entries/fr-071.md) · [fr-072](../sources/freereg/entries/fr-072.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [family-history · 59](../sources/family/family-history.md#printed-page-59) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [cen-1841-houton-p11](../sources/census/cen-1841-houton-p11.md) · [wap-1126](../sources/census/wap-1126.md)
 
 Elizabeth’s maiden name comes from the family history.
 
@@ -210,11 +212,11 @@ Elizabeth’s maiden name comes from the family history.
 
 [Charles Houghton](../people/charles-houghton-1799.md) (`charles`) married [Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) · **reported**
 
-The book places the wedding at Stratford in October 1825, with Robert as witness.
+The book places the wedding at Stratford in October 1825, with Robert as witness. The 1841 Houton household includes Edward, 3, and the other children. The duplicated sequence counts once.
 
-[family-history · 52](../sources/family/family-history.md#printed-page-52) · [family-history · 59](../sources/family/family-history.md#printed-page-59)
+[family-history · 52](../sources/family/family-history.md#printed-page-52) · [family-history · 59](../sources/family/family-history.md#printed-page-59) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [cen-1841-houton-p11](../sources/census/cen-1841-houton-p11.md) · [wap-1126](../sources/census/wap-1126.md)
 
-Check Malin versus Maling. Mary Ann’s reported birth precedes this wedding.
+No relationships or maiden name are given in 1841. Mary Meylin in the same group is a lead only.
 
 ## C017
 
@@ -250,13 +252,13 @@ Mary’s maiden name and Thomas’s birthplace are separate claims.
 
 [Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) married [Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) · **reported**
 
-Book reports 1787. The 1787 Bidford wedding located was George’s.
+The family book dates a Sprage or Spragg wedding to 1787. The baptisms establish a couple named Thomas and Mary but give no maiden name. The 1787 Bidford groom was George.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md)
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-056](../sources/freereg/entries/fr-056.md)
 
-Find a wedding that identifies this bride. Nancey may be from another household.
+Look before April 1786 as well as in 1787. Nancey could belong to a different couple.
 
 [Investigation Q2](questions.md#q2)
 
@@ -264,13 +266,15 @@ Find a wedding that identifies this bride. Nancey may be from another household.
 
 [Relationship file](investigations/claims/C020.md)
 
-[Thomas Houghton](../people/thomas-houghton-salford-priors-child-1759.md) (`thomas-1759`) may be the same person as [Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) · **likely**
+[Thomas Houghton](../people/thomas-houghton-salford-priors-child-1759.md) (`thomas-1759`) may be the same person as [Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) · **weak**
 
-The family history makes this identification.
+The book joins the Bidford father to Salford Priors. A Studley resident buried back at Bidford in 1842 fits the reported move, but age 85 suggests birth about 1756–57. A child baptised in November 1759 could have been older than an infant. The 1841 age of 80 can include a birth in 1759 if rounded down. Only the county is given.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-000](../sources/freereg/entries/fr-000.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-000](../sources/freereg/entries/fr-000.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md)
 
-No independently checked document traces the child to the Bidford family.
+**Compare** [fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md)
+
+The burial gives no origin. Neither a late baptism nor an inaccurate burial age has been demonstrated. A direct link to the Salford household is missing.
 
 [Investigation Q2](questions.md#q2)
 
@@ -430,7 +434,7 @@ Groom transcribed as Henginton of Bayton.
 
 Parish and forenames fit the Bayton parents.
 
-[fr-006](../sources/freereg/entries/fr-006.md) · [fr-002](../sources/freereg/entries/fr-002.md)
+[fr-006](../sources/freereg/entries/fr-006.md) · [fr-002](../sources/freereg/entries/fr-002.md) · [search-henginton16001800wor-sal-hefi · Single indexed match](../sources/freereg/searches/search-henginton16001800wor-sal-hefi.md)
 
 **Compare** [fr-006](../sources/freereg/entries/fr-006.md)
 
@@ -648,7 +652,7 @@ Separate Richard, kept for comparison. A 1634 legal transaction more likely conc
 
 [arc-k15-5930 · K15/5939](../sources/archives/herefordshire/arc-k15-5930.md) · [fr-075](../sources/freereg/entries/fr-075.md)
 
-No shared residence or direct family evidence.
+No shared residence or direct family evidence. Later Kinlet entries name Richard and Joan Horton. Do not merge them with the couple in 1659/60.
 
 [Investigation Q6](questions.md#q6)
 
@@ -686,19 +690,21 @@ No shared residence or direct family evidence.
 
 [James Monk](../people/james-monk.md) (`james`) is a parent of [Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) · **strong**
 
-Father named in the marriage transcript and household.
+Father named in the marriage transcript and household. The 1861 household calls Elizabeth his daughter and places her future husband there as a lodger.
 
-[fr-072](../sources/freereg/entries/fr-072.md) · [family-history · 59](../sources/family/family-history.md#printed-page-59)
+[fr-072](../sources/freereg/entries/fr-072.md) · [family-history · 59](../sources/family/family-history.md#printed-page-59) · [cen-1861-monk-lodger](../sources/census/cen-1861-monk-lodger.md) · [cen-1841-munk](../sources/census/cen-1841-munk.md)
 
 ## C050
 
 [Relationship file](investigations/claims/C050.md)
 
-[Elizabeth](../people/elizabeth-wife-of-james-monk.md) (`mrs-monk`) is a parent of [Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) · **reported**
+[Elizabeth Monk](../people/elizabeth-wife-of-james-monk.md) (`mrs-monk`) is a parent of [Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) · **likely**
 
-Family history names this parent.
+The book identifies the mother as Elizabeth. A probable 1841 Munk household includes Elizabeth aged one and Robert aged four. In 1861 James’s wife is Elizabeth and his children include Elizabeth and Robert.
 
-[family-history · 59](../sources/family/family-history.md#printed-page-59)
+[family-history · 59](../sources/family/family-history.md#printed-page-59) · [cen-1841-munk](../sources/census/cen-1841-munk.md) · [cen-1861-monk-lodger](../sources/census/cen-1861-monk-lodger.md)
+
+Daughter is relative to James as head. The older Elizabeth’s county differs between transcripts. Check for a remarriage or the daughter’s baptism.
 
 ## C051
 
@@ -746,13 +752,13 @@ Family history names this parent.
 
 [Mary Sprag](../people/mary-sprag.md) (`mary-1771`) may be the same person as [Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) · **weak**
 
-Birth date is plausible for the reported wedding.
+The Maxstoke baptism supplies a Mary Sprag but no connection to Bidford. A possible Studley burial at age 83 in 1844 would imply birth around 1760–61. The 1841 age of 70 fits 1771 if rounded. It also fits several earlier years.
 
-[fr-058](../sources/freereg/entries/fr-058.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1)
+[fr-058](../sources/freereg/entries/fr-058.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [cen-1841-studley](../sources/census/cen-1841-studley.md)
 
-**Compare** [fr-051](../sources/freereg/entries/fr-051.md)
+**Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-5e8a0164f493fd37500a7bd9](../sources/freereg/entries/fr-5e8a0164f493fd37500a7bd9.md)
 
-If baptised as a baby she would have been 14 in April 1786.
+The 1844 woman is now a poor match for the census. The marriage and origin remain unknown. An infant baptised in June 1771 would still have been about 14 or 15 at Nancey’s baptism.
 
 [Investigation Q2](questions.md#q2)
 
@@ -1260,25 +1266,25 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C098.md)
 
-[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Florence Houghton](../people/florence-houghton.md) (`edward-child-florence`) · **reported**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Florence Houghton](../people/florence-houghton.md) (`edward-child-florence`) · **recorded**
 
-Child named in the family compilation.
+Florence, 21, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.
 
-[family-history · 59-66](../sources/family/family-history.md#printed-page-59)
+[family-history · 59-66](../sources/family/family-history.md#printed-page-59) · [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md) · [family-history · 59](../sources/family/family-history.md#printed-page-59)
 
-Reported grouping only. Check the individual entry.
+The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.
 
 ## C099
 
 [Relationship file](investigations/claims/C099.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Florence Houghton](../people/florence-houghton.md) (`edward-child-florence`) · **reported**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Florence Houghton](../people/florence-houghton.md) (`edward-child-florence`) · **likely**
 
-Child named in the family compilation.
+Florence, 21, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.
 
-[family-history · 59-66](../sources/family/family-history.md#printed-page-59)
+[family-history · 59-66](../sources/family/family-history.md#printed-page-59) · [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md) · [family-history · 59](../sources/family/family-history.md#printed-page-59)
 
-Reported grouping only. Check the individual entry.
+The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.
 
 ## C100
 
@@ -1308,73 +1314,73 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C102.md)
 
-[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Fred Houghton](../people/fred-houghton.md) (`edward-child-fred`) · **reported**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Fred Houghton](../people/fred-houghton.md) (`edward-child-fred`) · **recorded**
 
-Child named in the family compilation.
+Fred, 13, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.
 
-[family-history · 59-66](../sources/family/family-history.md#printed-page-59)
+[family-history · 59-66](../sources/family/family-history.md#printed-page-59) · [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md) · [family-history · 59](../sources/family/family-history.md#printed-page-59)
 
-Reported grouping only. Check the individual entry.
+The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.
 
 ## C103
 
 [Relationship file](investigations/claims/C103.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Fred Houghton](../people/fred-houghton.md) (`edward-child-fred`) · **reported**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Fred Houghton](../people/fred-houghton.md) (`edward-child-fred`) · **likely**
 
-Child named in the family compilation.
+Fred, 13, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.
 
-[family-history · 59-66](../sources/family/family-history.md#printed-page-59)
+[family-history · 59-66](../sources/family/family-history.md#printed-page-59) · [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md) · [family-history · 59](../sources/family/family-history.md#printed-page-59)
 
-Reported grouping only. Check the individual entry.
+The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.
 
 ## C104
 
 [Relationship file](investigations/claims/C104.md)
 
-[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Harry Houghton](../people/harry-houghton-son-of-edward.md) (`edward-child-harry`) · **reported**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Harry Houghton](../people/harry-houghton-son-of-edward.md) (`edward-child-harry`) · **recorded**
 
-Child named in the family compilation.
+Harry, 12, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.
 
-[family-history · 59-66](../sources/family/family-history.md#printed-page-59)
+[family-history · 59-66](../sources/family/family-history.md#printed-page-59) · [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md) · [family-history · 59](../sources/family/family-history.md#printed-page-59)
 
-Reported grouping only. Check the individual entry.
+The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.
 
 ## C105
 
 [Relationship file](investigations/claims/C105.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Harry Houghton](../people/harry-houghton-son-of-edward.md) (`edward-child-harry`) · **reported**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Harry Houghton](../people/harry-houghton-son-of-edward.md) (`edward-child-harry`) · **likely**
 
-Child named in the family compilation.
+Harry, 12, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.
 
-[family-history · 59-66](../sources/family/family-history.md#printed-page-59)
+[family-history · 59-66](../sources/family/family-history.md#printed-page-59) · [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md) · [family-history · 59](../sources/family/family-history.md#printed-page-59)
 
-Reported grouping only. Check the individual entry.
+The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.
 
 ## C106
 
 [Relationship file](investigations/claims/C106.md)
 
-[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [George Edward Houghton](../people/george-edward-houghton.md) (`edward-child-george-edward`) · **reported**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [George Edward Houghton](../people/george-edward-houghton.md) (`edward-child-george-edward`) · **likely**
 
-Child named in the family compilation.
+George, 7, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.
 
-[family-history · 59-66](../sources/family/family-history.md#printed-page-59) · [bmd-geb](../sources/civil/bmd-geb.md) · [bmd-cdeath](../sources/civil/bmd-cdeath.md)
+[family-history · 59-66](../sources/family/family-history.md#printed-page-59) · [bmd-geb](../sources/civil/bmd-geb.md) · [bmd-cdeath](../sources/civil/bmd-cdeath.md) · [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md) · [family-history · 59](../sources/family/family-history.md#printed-page-59)
 
-Reported grouping only. Check the individual entry.
+The return gives relationships to the head only. George’s middle name is absent. The age 61 table on book page 59 appears to refer to a later census.
 
 ## C107
 
 [Relationship file](investigations/claims/C107.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [George Edward Houghton](../people/george-edward-houghton.md) (`edward-child-george-edward`) · **reported**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [George Edward Houghton](../people/george-edward-houghton.md) (`edward-child-george-edward`) · **likely**
 
-Child named in the family compilation.
+George, 7, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.
 
-[family-history · 59-66](../sources/family/family-history.md#printed-page-59) · [bmd-geb](../sources/civil/bmd-geb.md) · [bmd-cdeath](../sources/civil/bmd-cdeath.md)
+[family-history · 59-66](../sources/family/family-history.md#printed-page-59) · [bmd-geb](../sources/civil/bmd-geb.md) · [bmd-cdeath](../sources/civil/bmd-cdeath.md) · [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md) · [family-history · 59](../sources/family/family-history.md#printed-page-59)
 
-Reported grouping only. Check the individual entry.
+The return gives relationships to the head only. George’s middle name is absent. The age 61 table on book page 59 appears to refer to a later census.
 
 ## C108
 
@@ -1428,25 +1434,25 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C112.md)
 
-[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Martha Houghton](../people/martha-houghton.md) (`charles-child-martha`) · **reported**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Martha Houghton](../people/martha-houghton.md) (`charles-child-martha`) · **likely**
 
-Child named in the family compilation.
+Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)
 
-Reported grouping only. Check the individual entry.
+The two repeated census sequences count once and do not state parentage. Seek the baptism.
 
 ## C113
 
 [Relationship file](investigations/claims/C113.md)
 
-[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Martha Houghton](../people/martha-houghton.md) (`charles-child-martha`) · **reported**
+[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Martha Houghton](../people/martha-houghton.md) (`charles-child-martha`) · **likely**
 
-Child named in the family compilation.
+Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)
 
-Reported grouping only. Check the individual entry.
+The two repeated census sequences count once and do not state parentage. Seek the baptism.
 
 ## C114
 
@@ -1476,265 +1482,301 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C116.md)
 
-[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Elizabeth Houghton](../people/elizabeth-houghton-daughter-of-charles.md) (`charles-child-elizabeth`) · **reported**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Elizabeth Houghton](../people/elizabeth-houghton-daughter-of-charles.md) (`charles-child-elizabeth`) · **likely**
 
-Child named in the family compilation.
+Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)
 
-Reported grouping only. Check the individual entry.
+The two repeated census sequences count once and do not state parentage. Seek the baptism.
 
 ## C117
 
 [Relationship file](investigations/claims/C117.md)
 
-[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Elizabeth Houghton](../people/elizabeth-houghton-daughter-of-charles.md) (`charles-child-elizabeth`) · **reported**
+[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Elizabeth Houghton](../people/elizabeth-houghton-daughter-of-charles.md) (`charles-child-elizabeth`) · **likely**
 
-Child named in the family compilation.
+Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)
 
-Reported grouping only. Check the individual entry.
+The two repeated census sequences count once and do not state parentage. Seek the baptism.
 
 ## C118
 
 [Relationship file](investigations/claims/C118.md)
 
-[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Charles Houghton](../people/charles-houghton-son-of-charles.md) (`charles-child-charles`) · **reported**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Charles Houghton](../people/charles-houghton-son-of-charles.md) (`charles-child-charles`) · **likely**
 
-Child named in the family compilation.
+Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)
 
-Reported grouping only. Check the individual entry.
+The two repeated census sequences count once and do not state parentage. Seek the baptism.
 
 ## C119
 
 [Relationship file](investigations/claims/C119.md)
 
-[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Charles Houghton](../people/charles-houghton-son-of-charles.md) (`charles-child-charles`) · **reported**
+[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Charles Houghton](../people/charles-houghton-son-of-charles.md) (`charles-child-charles`) · **likely**
 
-Child named in the family compilation.
+Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)
 
-Reported grouping only. Check the individual entry.
+The two repeated census sequences count once and do not state parentage. Seek the baptism.
 
 ## C120
 
 [Relationship file](investigations/claims/C120.md)
 
-[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [John Houghton](../people/john-houghton-bidford-1788.md) (`thomas-bidford-child-john`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [John Houghton](../people/john-houghton-bidford-1788.md) (`thomas-bidford-child-john`) · **likely**
 
-Child named in the family compilation.
+The 1788-05-18 Bidford baptism names Thos and Mary Houton as parents of John, matching the family book. Other local households are distinguishable by parent names.
 
 [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md)
 
-Reported grouping only. Check the individual entry.
+The father’s name is recorded. His birthplace is unknown. The Houton spelling and identification with the later Houghton family still need checking.
+
+[Investigation Q2](questions.md#q2)
 
 ## C121
 
 [Relationship file](investigations/claims/C121.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [John Houghton](../people/john-houghton-bidford-1788.md) (`thomas-bidford-child-john`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [John Houghton](../people/john-houghton-bidford-1788.md) (`thomas-bidford-child-john`) · **likely**
 
-Child named in the family compilation.
+The 1788-05-18 Bidford baptism names Thos and Mary Houton as parents of John, matching the family book. Other local households are distinguishable by parent names.
 
 [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md)
 
-Reported grouping only. Check the individual entry.
+The mother is recorded as Mary. Her maiden surname remains unverified. The Houton spelling and identification with the later Houghton family still need checking.
+
+[Investigation Q2](questions.md#q2)
 
 ## C122
 
 [Relationship file](investigations/claims/C122.md)
 
-[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Edward Houghton](../people/edward-houghton-bidford-family.md) (`thomas-bidford-child-edward`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Edward Houghton](../people/edward-houghton-bidford-family.md) (`thomas-bidford-child-edward`) · **recorded**
 
-Child named in the family compilation.
+The 1790-03-21 Bidford baptism names Thomas and Mary Houghton as parents of Edward, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-60585a2bf493fd3b402c695b](../sources/freereg/entries/fr-60585a2bf493fd3b402c695b.md)
 
-Reported grouping only. Check the individual entry.
+The father’s name is recorded. His birthplace is unknown.
+
+[Investigation Q2](questions.md#q2)
 
 ## C123
 
 [Relationship file](investigations/claims/C123.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Edward Houghton](../people/edward-houghton-bidford-family.md) (`thomas-bidford-child-edward`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Edward Houghton](../people/edward-houghton-bidford-family.md) (`thomas-bidford-child-edward`) · **recorded**
 
-Child named in the family compilation.
+The 1790-03-21 Bidford baptism names Thomas and Mary Houghton as parents of Edward, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-60585a2bf493fd3b402c695b](../sources/freereg/entries/fr-60585a2bf493fd3b402c695b.md)
 
-Reported grouping only. Check the individual entry.
+The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[Investigation Q2](questions.md#q2)
 
 ## C124
 
 [Relationship file](investigations/claims/C124.md)
 
-[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Job Houghton](../people/job-houghton.md) (`thomas-bidford-child-job`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Job Houghton](../people/job-houghton.md) (`thomas-bidford-child-job`) · **recorded**
 
-Child named in the family compilation.
+The 1792-02-28 Bidford baptism names Thomas and Mary Houghton as parents of Job, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-60585a30f493fd3b402c6a85](../sources/freereg/entries/fr-60585a30f493fd3b402c6a85.md)
 
-Reported grouping only. Check the individual entry.
+The father’s name is recorded. His birthplace is unknown.
+
+[Investigation Q2](questions.md#q2)
 
 ## C125
 
 [Relationship file](investigations/claims/C125.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Job Houghton](../people/job-houghton.md) (`thomas-bidford-child-job`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Job Houghton](../people/job-houghton.md) (`thomas-bidford-child-job`) · **recorded**
 
-Child named in the family compilation.
+The 1792-02-28 Bidford baptism names Thomas and Mary Houghton as parents of Job, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-60585a30f493fd3b402c6a85](../sources/freereg/entries/fr-60585a30f493fd3b402c6a85.md)
 
-Reported grouping only. Check the individual entry.
+The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[Investigation Q2](questions.md#q2)
 
 ## C126
 
 [Relationship file](investigations/claims/C126.md)
 
-[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [William Houghton](../people/william-houghton-bidford-family.md) (`thomas-bidford-child-william`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [William Houghton](../people/william-houghton-bidford-family.md) (`thomas-bidford-child-william`) · **recorded**
 
-Child named in the family compilation.
+The 1793-10-10 Bidford baptism names Thomas and Mary Houghton as parents of William, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-60585a33f493fd3b402c6b7f](../sources/freereg/entries/fr-60585a33f493fd3b402c6b7f.md)
 
-Reported grouping only. Check the individual entry.
+The father’s name is recorded. His birthplace is unknown.
+
+[Investigation Q2](questions.md#q2)
 
 ## C127
 
 [Relationship file](investigations/claims/C127.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [William Houghton](../people/william-houghton-bidford-family.md) (`thomas-bidford-child-william`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [William Houghton](../people/william-houghton-bidford-family.md) (`thomas-bidford-child-william`) · **recorded**
 
-Child named in the family compilation.
+The 1793-10-10 Bidford baptism names Thomas and Mary Houghton as parents of William, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-60585a33f493fd3b402c6b7f](../sources/freereg/entries/fr-60585a33f493fd3b402c6b7f.md)
 
-Reported grouping only. Check the individual entry.
+The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[Investigation Q2](questions.md#q2)
 
 ## C128
 
 [Relationship file](investigations/claims/C128.md)
 
-[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Robert Houghton](../people/robert-houghton.md) (`thomas-bidford-child-robert`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Robert Houghton](../people/robert-houghton.md) (`thomas-bidford-child-robert`) · **recorded**
 
-Child named in the family compilation.
+The 1797-10-29 Bidford baptism names Thomas and Mary Houghton as parents of Robert, matching the family book. Other local households are distinguishable by parent names.
 
 [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-009](../sources/freereg/entries/fr-009.md)
 
-Reported grouping only. Check the individual entry.
+The father’s name is recorded. His birthplace is unknown.
+
+[Investigation Q2](questions.md#q2)
 
 ## C129
 
 [Relationship file](investigations/claims/C129.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Robert Houghton](../people/robert-houghton.md) (`thomas-bidford-child-robert`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Robert Houghton](../people/robert-houghton.md) (`thomas-bidford-child-robert`) · **recorded**
 
-Child named in the family compilation.
+The 1797-10-29 Bidford baptism names Thomas and Mary Houghton as parents of Robert, matching the family book. Other local households are distinguishable by parent names.
 
 [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-009](../sources/freereg/entries/fr-009.md)
 
-Reported grouping only. Check the individual entry.
+The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[Investigation Q2](questions.md#q2)
 
 ## C130
 
 [Relationship file](investigations/claims/C130.md)
 
-[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Joseph Houghton](../people/joseph-houghton.md) (`thomas-bidford-child-joseph`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Joseph Houghton](../people/joseph-houghton.md) (`thomas-bidford-child-joseph`) · **recorded**
 
-Child named in the family compilation.
+The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Joseph, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md)
 
-Reported grouping only. Check the individual entry.
+The father’s name is recorded. His birthplace is unknown.
+
+[Investigation Q2](questions.md#q2)
 
 ## C131
 
 [Relationship file](investigations/claims/C131.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Joseph Houghton](../people/joseph-houghton.md) (`thomas-bidford-child-joseph`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Joseph Houghton](../people/joseph-houghton.md) (`thomas-bidford-child-joseph`) · **recorded**
 
-Child named in the family compilation.
+The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Joseph, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md)
 
-Reported grouping only. Check the individual entry.
+The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[Investigation Q2](questions.md#q2)
 
 ## C132
 
 [Relationship file](investigations/claims/C132.md)
 
-[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Richard Houghton](../people/richard-houghton.md) (`thomas-bidford-child-richard`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Richard Houghton](../people/richard-houghton.md) (`thomas-bidford-child-richard`) · **recorded**
 
-Child named in the family compilation.
+The 1803-10-09 Bidford baptism names Thomas and Mary Houghton as parents of Richard, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333586557483f7a214f9](../sources/freereg/entries/fr-685a333586557483f7a214f9.md)
 
-Reported grouping only. Check the individual entry.
+The father’s name is recorded. His birthplace is unknown.
+
+[Investigation Q2](questions.md#q2)
 
 ## C133
 
 [Relationship file](investigations/claims/C133.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Richard Houghton](../people/richard-houghton.md) (`thomas-bidford-child-richard`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Richard Houghton](../people/richard-houghton.md) (`thomas-bidford-child-richard`) · **recorded**
 
-Child named in the family compilation.
+The 1803-10-09 Bidford baptism names Thomas and Mary Houghton as parents of Richard, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333586557483f7a214f9](../sources/freereg/entries/fr-685a333586557483f7a214f9.md)
 
-Reported grouping only. Check the individual entry.
+The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[Investigation Q2](questions.md#q2)
 
 ## C134
 
 [Relationship file](investigations/claims/C134.md)
 
-[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Mary Houghton](../people/mary-houghton-bidford-family.md) (`thomas-bidford-child-mary`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Mary Houghton](../people/mary-houghton-bidford-family.md) (`thomas-bidford-child-mary`) · **recorded**
 
-Child named in the family compilation.
+The 1806-01-19 Bidford baptism names Thomas and Mary Houghton as parents of Mary, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333886557483f7a21762](../sources/freereg/entries/fr-685a333886557483f7a21762.md)
 
-Reported grouping only. Check the individual entry.
+The father’s name is recorded. His birthplace is unknown.
+
+[Investigation Q2](questions.md#q2)
 
 ## C135
 
 [Relationship file](investigations/claims/C135.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Mary Houghton](../people/mary-houghton-bidford-family.md) (`thomas-bidford-child-mary`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Mary Houghton](../people/mary-houghton-bidford-family.md) (`thomas-bidford-child-mary`) · **recorded**
 
-Child named in the family compilation.
+The 1806-01-19 Bidford baptism names Thomas and Mary Houghton as parents of Mary, matching the family book. Other local households are distinguishable by parent names.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333886557483f7a21762](../sources/freereg/entries/fr-685a333886557483f7a21762.md)
 
-Reported grouping only. Check the individual entry.
+The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[Investigation Q2](questions.md#q2)
 
 ## C136
 
 [Relationship file](investigations/claims/C136.md)
 
-[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Nanny Houghton](../people/nanny-houghton.md) (`thomas-bidford-child-nanny`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Nanny Houghton](../people/nanny-houghton.md) (`thomas-bidford-child-nanny`) · **recorded**
 
-Child named in the family compilation.
+The 1809-04-23 Bidford baptism names Thomas and Mary Houghton as parents of Nanny, matching the family book. Other local households are distinguishable by parent names.
 
 [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-055](../sources/freereg/entries/fr-055.md)
 
-Reported grouping only. Check the individual entry.
+The father’s name is recorded. His birthplace is unknown.
+
+[Investigation Q2](questions.md#q2)
 
 ## C137
 
 [Relationship file](investigations/claims/C137.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Nanny Houghton](../people/nanny-houghton.md) (`thomas-bidford-child-nanny`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Nanny Houghton](../people/nanny-houghton.md) (`thomas-bidford-child-nanny`) · **recorded**
 
-Child named in the family compilation.
+The 1809-04-23 Bidford baptism names Thomas and Mary Houghton as parents of Nanny, matching the family book. Other local households are distinguishable by parent names.
 
 [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-055](../sources/freereg/entries/fr-055.md)
 
-Reported grouping only. Check the individual entry.
+The mother is recorded as Mary. Her maiden surname remains unverified.
+
+[Investigation Q2](questions.md#q2)
 
 ## C138
 
@@ -1742,11 +1784,13 @@ Reported grouping only. Check the individual entry.
 
 [Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Thomas Houghton](../people/thomas-houghton-bidford-son.md) (`thomas-bidford-child-thomas`) · **reported**
 
-Child named in the family compilation.
+Child named in the family compilation. Two Thomas and Mary pairs share a dwelling. A later George, needlemaker, named his father as Thomas, labourer.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [fr-685adf9b86557483f7e5bd1d](../sources/freereg/entries/fr-685adf9b86557483f7e5bd1d.md) · [fr-616a911cf493fd642f90ec23 · 122](../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md)
 
-Reported grouping only. Check the individual entry.
+The 1841 census does not call the two men father and son. George’s wedding names no grandfather.
+
+[Investigation Q2](questions.md#q2)
 
 ## C139
 
@@ -1754,11 +1798,13 @@ Reported grouping only. Check the individual entry.
 
 [Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Thomas Houghton](../people/thomas-houghton-bidford-son.md) (`thomas-bidford-child-thomas`) · **reported**
 
-Child named in the family compilation.
+Child named in the family compilation. Two Thomas and Mary pairs share a dwelling. A later George, needlemaker, named his father as Thomas, labourer.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [fr-685adf9b86557483f7e5bd1d](../sources/freereg/entries/fr-685adf9b86557483f7e5bd1d.md) · [fr-616a911cf493fd642f90ec23 · 122](../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md)
 
-Reported grouping only. Check the individual entry.
+The 1841 census does not call the two men father and son. George’s wedding names no grandfather.
+
+[Investigation Q2](questions.md#q2)
 
 ## C140
 
@@ -1824,38 +1870,230 @@ Bayton baptism names the parents.
 
 [Relationship file](investigations/claims/C146.md)
 
-[John Houghton](../people/john-houghton-bidford-1788.md) (`thomas-bidford-child-john`) is a parent of [William Houghton](../people/william-houghton-husband-of-eliza-edkins.md) (`jesse-father`) · **reported**
+[John Houghton](../people/john-houghton-bidford-1788.md) (`thomas-bidford-child-john`) is a parent of [William Houghton](../people/william-houghton-husband-of-eliza-edkins.md) (`jesse-father`) · **likely**
 
-Family history traces William to John and Esther.
+William the mason named John Houghton, labourer, as his father at his 1846 marriage, consistent with the book. Two local William baptisms name Job and William instead.
 
-[family-history · 16](../sources/family/family-history.md#printed-page-16)
+[family-history · 16](../sources/family/family-history.md#printed-page-16) · [fr-6057695bf493fd2c2dc64ecf](../sources/freereg/entries/fr-6057695bf493fd2c2dc64ecf.md) · [fr-685a335b86557483f7a22ab8](../sources/freereg/entries/fr-685a335b86557483f7a22ab8.md) · [fr-685a336186557483f7a22d18](../sources/freereg/entries/fr-685a336186557483f7a22d18.md)
+
+Find the Long Marston baptism. Several men could share the father’s name.
+
+[Investigation Q2](questions.md#q2)
 
 ## C147
 
 [Relationship file](investigations/claims/C147.md)
 
-[William Houghton](../people/william-houghton-husband-of-eliza-edkins.md) (`jesse-father`) is a parent of [Jesse Houghton](../people/jesse-houghton.md) (`jesse`) · **reported**
+[William Houghton](../people/william-houghton-husband-of-eliza-edkins.md) (`jesse-father`) is a parent of [Jesse Houghton](../people/jesse-houghton.md) (`jesse`) · **likely**
 
-The book calls Jesse the second son of William and Eliza.
+Jesse’s 1851 Bidford baptism names William and Eliza and describes William as a mason. Those details agree with the 1846 wedding and the book’s 1861 household.
 
-[family-history · 16](../sources/family/family-history.md#printed-page-16) · [family-history · 19](../sources/family/family-history.md#printed-page-19)
+[family-history · 16](../sources/family/family-history.md#printed-page-16) · [family-history · 19](../sources/family/family-history.md#printed-page-19) · [fr-685a32c186557483f7a1cdb8](../sources/freereg/entries/fr-685a32c186557483f7a1cdb8.md) · [fr-6057695bf493fd2c2dc64ecf](../sources/freereg/entries/fr-6057695bf493fd2c2dc64ecf.md)
+
+The transcript marks Jesse F while the family book says son. Inspect entry 24 before resolving that conflict.
+
+[Investigation Q2](questions.md#q2)
 
 ## C148
 
 [Relationship file](investigations/claims/C148.md)
 
-[Jesse Houghton](../people/jesse-houghton.md) (`jesse`) married [Emily Hendly](../people/emily-hendly.md) (`emily`) · **reported**
+[Jesse Houghton](../people/jesse-houghton.md) (`jesse`) married [Emily Hendly](../people/emily-hendly.md) (`emily`) · **strong**
 
-Reported 1886 marriage.
+The Bell Inn return explicitly calls Emily the wife of Jesse. Both are Bidford-born, with the occupations and place reported in the book. This supports the joint 1886 civil index page despite the second couple.
 
-[family-history · 19](../sources/family/family-history.md#printed-page-19)
+[family-history · 19](../sources/family/family-history.md#printed-page-19) · [bmd-bell-page](../sources/civil/bmd-bell-page.md) · [wcro-cr1596-box-145-6-11](../sources/archives/warwickshire/wcro-cr1596-box-145-6-11.md) · [cen-1891-bell-inn](../sources/census/cen-1891-bell-inn.md)
+
+The census does not give Emily’s maiden name. A certificate would verify the exact marriage and fathers.
+
+[Investigation Q2](questions.md#q2)
 
 ## C149
 
 [Relationship file](investigations/claims/C149.md)
 
-[Richard Houghton](../people/richard-houghton.md) (`thomas-bidford-child-richard`) is a parent of [Stephen Houghton](../people/stephen-houghton.md) (`stephen`) · **reported**
+[Richard Houghton](../people/richard-houghton.md) (`thomas-bidford-child-richard`) is a parent of [Stephen Houghton](../people/stephen-houghton.md) (`stephen`) · **strong**
 
-The book places Stephen in Richard’s family.
+The 1837 Bidford baptism names Richard and Elizabeth, labourer household. Their 1824 wedding and the reported 1851 census with Stephen aged 14 agree on family and place. Stephen was 4 in the 1841 group with Richd and Elizabeth.
 
-[family-history · 69-71](../sources/family/family-history.md#printed-page-69)
+[family-history · 69-71](../sources/family/family-history.md#printed-page-69) · [fr-685a337e86557483f7a23d3d](../sources/freereg/entries/fr-685a337e86557483f7a23d3d.md) · [fr-60197ea5f493fde760cb9a72](../sources/freereg/entries/fr-60197ea5f493fde760cb9a72.md) · [family-history · 69](../sources/family/family-history.md#printed-page-69) · [cen-1841-richard](../sources/census/cen-1841-richard.md)
+
+Identification with the 1891 groom is a separate question. His reported age differs.
+
+[Investigation Q2](questions.md#q2)
+
+## C150
+
+[Relationship file](investigations/claims/C150.md)
+
+[John Houghton](../people/john-houghton-bidford-1788.md) (`thomas-bidford-child-john`) married [Esther Marshall](../people/esther-marshall.md) (`esther-marshall`) · **strong**
+
+John Houghton and Esther Marshall married at Bidford on 1812-10-19. Both names, parish and year agree with the book.
+
+[fr-60070bf5f493fd5e971f163b](../sources/freereg/entries/fr-60070bf5f493fd5e971f163b.md) · [family-history · 2](../sources/family/family-history.md#printed-page-2)
+
+Thomas Houghton witnessed the wedding with Ruth Marshall. His relationship is unspecified.
+
+[Investigation Q2](questions.md#q2)
+
+## C151
+
+[Relationship file](investigations/claims/C151.md)
+
+[Job Houghton](../people/job-houghton.md) (`thomas-bidford-child-job`) married [Mary Falknor](../people/mary-falknor.md) (`mary-falknor`) · **strong**
+
+Job Houghton and Mary Falknor married at Bidford on 1819-11-08. Both names, parish and year agree with the book. The 1841 group includes Job and Mary, both 45.
+
+[fr-60197ea0f493fde760cb99b9](../sources/freereg/entries/fr-60197ea0f493fde760cb99b9.md) · [family-history · 29](../sources/family/family-history.md#printed-page-29) · [fr-60269329f493fd4287591039](../sources/freereg/entries/fr-60269329f493fd4287591039.md) · [cen-1841-job](../sources/census/cen-1841-job.md)
+
+The 1840 groom of the same name was aged 26 and named John as his father. He belongs to a later generation.
+
+[Investigation Q2](questions.md#q2)
+
+## C152
+
+[Relationship file](investigations/claims/C152.md)
+
+[Richard Houghton](../people/richard-houghton.md) (`thomas-bidford-child-richard`) married [Elizabeth Ward](../people/elizabeth-ward.md) (`elizabeth-ward`) · **strong**
+
+Richard Houghton and Elizabeth Ward married at Bidford on 1824-01-29. Both names, parish and year agree with the book. Stephen was 4 in the 1841 group with Richd and Elizabeth.
+
+[fr-60197ea5f493fde760cb9a72](../sources/freereg/entries/fr-60197ea5f493fde760cb9a72.md) · [family-history · 69](../sources/family/family-history.md#printed-page-69) · [cen-1841-richard](../sources/census/cen-1841-richard.md)
+
+Witness Joseph Houghton could be Richard’s brother, but the entry gives no relationship.
+
+[Investigation Q2](questions.md#q2)
+
+## C153
+
+[Relationship file](investigations/claims/C153.md)
+
+[William Houghton](../people/william-houghton-husband-of-eliza-edkins.md) (`jesse-father`) married [Eliza Edkins](../people/eliza-edkins.md) (`eliza-edkins`) · **strong**
+
+William Houghton and Eliza Edkins married at Bidford on 1846-02-23. Both names, parish and year agree with the book.
+
+[fr-6057695bf493fd2c2dc64ecf](../sources/freereg/entries/fr-6057695bf493fd2c2dc64ecf.md) · [family-history · 16](../sources/family/family-history.md#printed-page-16)
+
+William was a mason. Both fathers are named. His age of 22 implies a slightly earlier birth than the book’s estimate.
+
+[Investigation Q2](questions.md#q2)
+
+## C154
+
+[Relationship file](investigations/claims/C154.md)
+
+[Esther Marshall](../people/esther-marshall.md) (`esther-marshall`) is a parent of [William Houghton](../people/william-houghton-husband-of-eliza-edkins.md) (`jesse-father`) · **reported**
+
+The book names Esther Marshall as William’s mother. Her marriage to John is recorded and William’s wedding names John, but neither wedding names William’s mother.
+
+[family-history · 16](../sources/family/family-history.md#printed-page-16) · [fr-60070bf5f493fd5e971f163b](../sources/freereg/entries/fr-60070bf5f493fd5e971f163b.md) · [fr-6057695bf493fd2c2dc64ecf](../sources/freereg/entries/fr-6057695bf493fd2c2dc64ecf.md)
+
+Seek the baptism near Long Marston.
+
+[Investigation Q2](questions.md#q2)
+
+## C155
+
+[Relationship file](investigations/claims/C155.md)
+
+[Eliza Edkins](../people/eliza-edkins.md) (`eliza-edkins`) is a parent of [Jesse Houghton](../people/jesse-houghton.md) (`jesse`) · **likely**
+
+Jesse’s 1851 Bidford baptism names William and Eliza and describes William as a mason. Those details agree with the 1846 wedding and the book’s 1861 household.
+
+[fr-685a32c186557483f7a1cdb8](../sources/freereg/entries/fr-685a32c186557483f7a1cdb8.md) · [fr-6057695bf493fd2c2dc64ecf](../sources/freereg/entries/fr-6057695bf493fd2c2dc64ecf.md) · [family-history · 16](../sources/family/family-history.md#printed-page-16) · [family-history · 19](../sources/family/family-history.md#printed-page-19)
+
+The transcript marks Jesse F while the family book says son. Inspect entry 24 before resolving that conflict.
+
+[Investigation Q2](questions.md#q2)
+
+## C156
+
+[Relationship file](investigations/claims/C156.md)
+
+[Elizabeth Ward](../people/elizabeth-ward.md) (`elizabeth-ward`) is a parent of [Stephen Houghton](../people/stephen-houghton.md) (`stephen`) · **strong**
+
+The 1837 Bidford baptism names Richard and Elizabeth, labourer household. Their 1824 wedding and the reported 1851 census with Stephen aged 14 agree on family and place. Stephen was 4 in the 1841 group with Richd and Elizabeth.
+
+[fr-685a337e86557483f7a23d3d](../sources/freereg/entries/fr-685a337e86557483f7a23d3d.md) · [fr-60197ea5f493fde760cb9a72](../sources/freereg/entries/fr-60197ea5f493fde760cb9a72.md) · [family-history · 69](../sources/family/family-history.md#printed-page-69) · [cen-1841-richard](../sources/census/cen-1841-richard.md)
+
+Identification with the 1891 groom is a separate question. His reported age differs.
+
+[Investigation Q2](questions.md#q2)
+
+## C157
+
+[Relationship file](investigations/claims/C157.md)
+
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) may be the same person as [Thomas Houghton](../people/thomas-houghton-studley-burial-1842.md) (`thomas-1842`) · **likely**
+
+A Thomas of Studley was buried at Bidford in February 1842. The family book points to a Studley household and a possible 1842 death. The district index fits the quarter. Other Bidford Thomas burials in 1827–36 were children. The 1841 Tomms Town group includes Thomas Haughton aged 80. If rounded down, an age of 84 could fit the following February’s burial.
+
+[fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md) · [bmd-thomas-alcester](../sources/civil/bmd-thomas-alcester.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-5fea6dadf493fd3ce52b7765](../sources/freereg/entries/fr-5fea6dadf493fd3ce52b7765.md) · [fr-5fea6dcef493fd3ce52b7915](../sources/freereg/entries/fr-5fea6dcef493fd3ce52b7915.md) · [fr-5fea6ddaf493fd3ce52b79fa](../sources/freereg/entries/fr-5fea6ddaf493fd3ce52b79fa.md) · [fr-5fea6dddf493fd3ce52b7a33](../sources/freereg/entries/fr-5fea6dddf493fd3ce52b7a33.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md)
+
+Verify household boundaries and obtain the death informant. Neither source names Charles as his child.
+
+[Investigation Q2](questions.md#q2)
+
+## C158
+
+[Relationship file](investigations/claims/C158.md)
+
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) may be the same person as [Mary Houghton](../people/mary-houghton-littlewood-green-burial-1844.md) (`mary-1844`) · **very-weak**
+
+The burial is in the right parish, but the new census comparison cuts against this identification. Mary Haughton was listed at Tomms Town as 70 in June 1841. Even if 74, she could only have been about 77–78 in September 1844.
+
+[fr-5e8a0164f493fd37500a7bd9](../sources/freereg/entries/fr-5e8a0164f493fd37500a7bd9.md) · [bmd-alcester-deaths](../sources/civil/bmd-alcester-deaths.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-5eaebdc0f493fd32a8ad8c28](../sources/freereg/entries/fr-5eaebdc0f493fd32a8ad8c28.md)
+
+**Compare** [fr-058](../sources/freereg/entries/fr-058.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md)
+
+The burial gives 83 and Littlewood Green. Seek another Mary and verify the informant before assigning either woman.
+
+[Investigation Q2](questions.md#q2)
+
+## C159
+
+[Relationship file](investigations/claims/C159.md)
+
+[James Monk](../people/james-monk.md) (`james`) married [Elizabeth Monk](../people/elizabeth-wife-of-james-monk.md) (`mrs-monk`) · **recorded**
+
+James Monk is the head and Elizabeth is explicitly his wife on the 1861 return. The earlier Munk group is compatible.
+
+[cen-1861-monk-lodger](../sources/census/cen-1861-monk-lodger.md) · [cen-1841-munk](../sources/census/cen-1841-munk.md)
+
+Their relationship is explicit. The census does not name the bride’s maiden surname.
+
+## C160
+
+[Relationship file](investigations/claims/C160.md)
+
+[Elizabeth Jennings](../people/elizabeth-jennings-handsworth-1836.md) (`elizabeth-jennings`) may be the same person as [Elizabeth Monk](../people/elizabeth-wife-of-james-monk.md) (`mrs-monk`) · **weak**
+
+The 1836 Handsworth marriage is of James Monk to Elizabeth Jennings before the apparent children. Names and geography fit. The couple’s daughter later married in the same parish.
+
+[fr-monk-jennings](../sources/freereg/entries/fr-monk-jennings.md) · [cen-1841-munk](../sources/census/cen-1841-munk.md) · [cen-1861-monk-lodger](../sources/census/cen-1861-monk-lodger.md) · [fr-072](../sources/freereg/entries/fr-072.md)
+
+The marriage names no parents or occupation. Neither census supplies a maiden name. Seek a child’s birth record before adopting Jennings.
+
+## C161
+
+[Relationship file](investigations/claims/C161.md)
+
+[James Monk](../people/james-monk.md) (`james`) is a parent of [Robert Monk](../people/robert-monk-pocket-book-maker.md) (`robert-monk`) · **recorded**
+
+Robert Monk, 23, pocket book maker, is explicitly a son of James in 1861.
+
+[cen-1861-monk-lodger](../sources/census/cen-1861-monk-lodger.md)
+
+The earlier Robert Munk is a plausible match, with a small age difference.
+
+## C162
+
+[Relationship file](investigations/claims/C162.md)
+
+[Elizabeth Monk](../people/elizabeth-wife-of-james-monk.md) (`mrs-monk`) is a parent of [Robert Monk](../people/robert-monk-pocket-book-maker.md) (`robert-monk`) · **likely**
+
+Robert appears with both Elizabeths in 1841 and 1861. The latter lists him as son of the head and the older Elizabeth as wife.
+
+[cen-1841-munk](../sources/census/cen-1841-munk.md) · [cen-1861-monk-lodger](../sources/census/cen-1861-monk-lodger.md)
+
+No direct statement identifying the mother. Check the birth or baptism.

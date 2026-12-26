@@ -1,0 +1,496 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HO*TON Exact Match? Yes Start Year 1691 End Year 1728 Record Type All County Worcestershire Place Mamble Include Family Members Yes We found 1 Exact Result and 17 Uncertain Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685bc092865574d145c525c7/william-houghton-william-houghton-baptism-worcestershire-mamble-1694-10-14">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Oct 1694
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e0aaf85f493fd671f87ac28/mary-forman-burial-worcestershire-mamble-1695-05-30">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary FORMAN ?
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            30 May 1695
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e0aaf85f493fd671f87ac3a/arthur-smithbury-burial-worcestershire-mamble-1697-02-19">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Arthur SMITHBURY ?
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 Feb 1696/97
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e0aaf87f493fd671f87ac61/john-clows-burial-worcestershire-mamble-1714-10-18">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John CLOWS ?
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Oct 1714
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e0aaf88f493fd671f87ac84/a-pill-burial-worcestershire-mamble-1716-10-17">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                A* PILL ?
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            17 Oct 1716
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e0aaf8cf493fd671f87ad08/richard-jeffry-burial-worcestershire-mamble-1721-">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Richard JEFFRY ?
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            1721
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e0ab0caf493fd671f87ae42/william-carter-marjory-poslax-marriage-worcestershire-mamble-1715-11-07">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William CARTER
+                <br/>
+                Marjory POSLAX ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Nov 1715
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc091865574d145c5257a/john-lock-john-hart-baptism-worcestershire-mamble-1692-11-16">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John LOCK
+                <br/>
+                John HART ?
+
+              <span>
+                ⓘ
+              </span>
+</td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Nov 1692
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc091865574d145c52592/charles-prentice-charles-prentice-baptism-worcestershire-mamble-1693-08-06">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Charles PRENTICE ?
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            06 Aug 1693
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc092865574d145c525f5/anne-griffen-anne-griffen-baptism-worcestershire-mamble-1694-10-30">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Anne GRIFFEN ?
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Oct 1694
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc093865574d145c52657/elizabeth-hudson-elizabeth-hudson-baptism-worcestershire-mamble-1697-02-18">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HUDSON ??
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Feb 1696/97
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc094865574d145c526a8/hannah-wilkey-hannah-wilkey-baptism-worcestershire-mamble-1709-11-27">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Hannah WILKEY ?
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Nov 1709
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc094865574d145c526bb/thomas-ll-thomas-ll-baptism-worcestershire-mamble-1709-12-27">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas *LL ?
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Dec 1709
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc094865574d145c526da/ann-trostill-ann-trostill-baptism-worcestershire-mamble-1710-03-05">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Ann TROSTILL ?
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Mar 1709/10
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc095865574d145c5274c/thos-holden-thos-holden-baptism-worcestershire-mamble-1715-08-">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thos. HOLDEN ??
+                <br/>
+                Thos. HOLDEN
+
+              <span>
+                ⓘ
+              </span>
+</td>
+<td>
+            Baptism
+          </td>
+<td>
+            Aug 1715
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc095865574d145c52759/n-thomas-n-thomas-baptism-worcestershire-mamble-1715-09-25">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                N* THOMAS ?
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Sep 1715
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc097865574d145c52807/sarah-jileyse-sarah-jileyse-baptism-worcestershire-mamble-1721-04-30">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Sarah JILEYSE ?
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Apr 1721
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc098865574d145c52896/elizabeth-herlon-elizabeth-herlon-baptism-worcestershire-mamble-1723-02-02">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HERLON ?
+                <br/>
+                Elizabeth HERLON
+
+              <span>
+                ⓘ
+              </span>
+</td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Feb 1722/23
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

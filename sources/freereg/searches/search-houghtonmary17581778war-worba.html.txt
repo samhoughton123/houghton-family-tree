@@ -1,0 +1,101 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name MARY Last Name HOUGHTON Exact Match? Yes Start Year 1758 End Year 1778 Record Type Baptism Counties Warwickshire or Worcestershire We found 3 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685b5829865574d14597bc0a/mary-houghton-baptism-worcestershire-bromsgrove-1775-03-07">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            7 Mar 1775
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bromsgrove : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b582e865574d14597bdaa/mary-houghton-baptism-worcestershire-bromsgrove-1775-07-16">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Jul 1775
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bromsgrove : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e180da2f493fd28b0538e6f/mary-houghton-baptism-warwickshire-henley-in-arden-1778-10-11">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Oct 1778
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

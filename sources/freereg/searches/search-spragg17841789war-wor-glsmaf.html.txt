@@ -1,0 +1,1592 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name SPRAGG Exact Match? No Start Year 1784 End Year 1789 Record Type Marriage Counties Warwickshire or Worcestershire or Gloucestershire We found 58 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685a3bb986557483f7a54a66/john-whistance-ann-speers-marriage-warwickshire-birmingham-1784-02-16">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John WHISTANCE
+                <br/>
+                Ann SPEERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Feb 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3d3186557483f7a5be84/john-whistance-ann-speers-marriage-warwickshire-birmingham-1784-02-16">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John WHISTANCE
+                <br/>
+                Ann SPEERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Feb 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683701ad8655745105c673c3/joseph-poulton-mary-sparks-marriage-gloucestershire-nympsfield-1784-02-19">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joseph POULTON
+                <br/>
+                Mary SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Feb 1784
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Nympsfield : St Bartholomew :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a877586557483f7c09a9e/charles-sprawson-mary-garrett-marriage-warwickshire-harbury-1784-05-12">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Charles SPRAWSON
+                <br/>
+                Mary GARRETT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 May 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Harbury : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a8b4686557483f7c22c56/thomas-rose-sarah-spires-marriage-warwickshire-hampton-in-arden-1784-08-08">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas ROSE
+                <br/>
+                Sarah SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            8 Aug 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a579686557483f7ae5da9/thomas-butler-elisabeth-spragg-marriage-warwickshire-coleshill-1784-10-17">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas BUTLER
+                <br/>
+                Elisabeth SPRAGG
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Oct 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coleshill : SS Peter and Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836f76d8655745105c19378/william-parker-elizabeth-sparks-marriage-gloucestershire-leonard-stanley-1784-10-25">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William PARKER
+                <br/>
+                Elizabeth SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Oct 1784
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Leonard Stanley : St Swithin :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68371ce98655745105d333d6/william-sebright-jane-gibble-marriage-gloucestershire-winchcombe-1784-11-08">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William SEBRIGHT
+                <br/>
+                Jane GIBBLE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Nov 1784
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Winchcombe : St Peter :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ada7286557483f7e3bf51/thomas-bennett-anna-maria-sprigg-marriage-warwickshire-stoke-1784-12-06">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas BENNETT
+                <br/>
+                Anna Maria SPRIGG
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Dec 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stoke : St Michael : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6aae59bc7cd33cf8062e3953/joseph-spires-elizabeth-wilkins-marriage-warwickshire-moreton-morrell-1784-12-22">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joseph SPIRES
+                <br/>
+                Elizabeth WILKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Dec 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Moreton Morrell : Holy Cross :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a82cf86557483f7befa3a/thomas-iliffe-martha-spires-marriage-warwickshire-grandborough-1785-03-22">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas ILIFFE
+                <br/>
+                Martha SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Mar 1785
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Grandborough : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836ea438655745105bb75dd/john-oldisworth-susannah-sparkes-marriage-gloucestershire-fairford-1785-05-02">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John OLDISWORTH
+                <br/>
+                Susannah SPARKES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 May 1785
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Fairford : St Mary :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a30c086557483f7a1020c/thomas-clarke-martha-spiers-marriage-warwickshire-berkswell-1785-05-02">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas CLARKE
+                <br/>
+                Martha SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 May 1785
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Berkswell : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a8b4786557483f7c22caa/samuel-spiers-mary-clement-marriage-warwickshire-hampton-in-arden-1785-05-24">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Samuel SPIERS
+                <br/>
+                Mary CLEMENT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 May 1785
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683714728655745105cecb4e/will-m-wall-mary-sparks-marriage-gloucestershire-tetbury-1785-05-29">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Will'm WALL
+                <br/>
+                Mary SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 May 1785
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Tetbury : St Mary the Virgin :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b6a29865574d145a1129b/joseph-spiers-esther-hang-marriage-worcestershire-church-lench-1785-08-15">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joseph SPIERS
+                <br/>
+                Esther HANG
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Aug 1785
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/670637ffb18f7c58f7be74c9/joseph-spiers-esther-haygg-marriage-worcestershire-church-lench-1785-08-15">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joseph SPIERS
+                <br/>
+                Esther HAYGG ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Aug 1785
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a82cf86557483f7befa3f/john-spiers-martha-newitt-marriage-warwickshire-grandborough-1785-10-25">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John SPIERS
+                <br/>
+                Martha NEWITT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Oct 1785
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Grandborough : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836f34c8655745105bf80b5/john-barnes-hannah-spires-marriage-gloucestershire-kemerton-1785-11-14">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John BARNES
+                <br/>
+                Hannah SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Nov 1785
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Kemerton : St Nicholas :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683702ec8655745105c70cdf/james-watkins-elizabeth-sparks-marriage-gloucestershire-olveston-1786-05-28">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                James WATKINS
+                <br/>
+                Elizabeth SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 May 1786
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Olveston : St Mary the Virgin :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/662f4423f493fd1525e936d6/william-spires-ann-gardner-marriage-worcestershire-bredon-s-norton-1786-06-04">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William SPIRES
+                <br/>
+                Ann GARDNER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jun 1786
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bredon's Norton : Chapelry :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aad8386557483f7d06485/john-sprig-sarah-parker-marriage-warwickshire-meriden-1786-06-05">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John SPRIG
+                <br/>
+                Sarah PARKER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            5 Jun 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68371b408655745105d263a1/charles-sparks-hannah-smith-marriage-gloucestershire-uley-1786-07-03">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Charles SPARKS
+                <br/>
+                Hannah SMITH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            3 Jul 1786
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Uley : St Giles :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68371cea8655745105d33422/joseph-sebright-sarah-chandler-marriage-gloucestershire-winchcombe-1786-08-07">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joseph SEBRIGHT
+                <br/>
+                Sarah CHANDLER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Aug 1786
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Winchcombe : St Peter :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f930de1f493fd0760c960c2/william-bustin-abigail-sprigget-marriage-warwickshire-wellesbourne-1786-10-15">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William BUSTIN
+                <br/>
+                Abigail SPRIGGET
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Oct 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wellesbourne : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a984a86557483f7c7fc4b/robert-braine-sarah-sprawson-marriage-warwickshire-ladbroke-1786-11-10">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Robert BRAINE
+                <br/>
+                Sarah SPRAWSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Nov 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ladbroke : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836d7108655745105b0eed2/thomas-sparks-sarah-watts-marriage-gloucestershire-cam-1786-11-17">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas SPARKS
+                <br/>
+                Sarah WATTS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Nov 1786
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Cam : St George :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d98e98df493fd3fb08ce594/thomas-sparks-sarah-watts-marriage-gloucestershire-cam-1786-11-17">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas SPARKS
+                <br/>
+                Sarah WATTS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Nov 1786
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Cam : St George :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e0ca327f493fd4d4ca786a6/thomas-sparks-sarah-watts-marriage-gloucestershire-cam-1786-11-17">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas SPARKS
+                <br/>
+                Sarah WATTS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Nov 1786
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Cam : St George :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60192d68f493fd799152a476/thomas-sparks-sarah-watts-marriage-gloucestershire-cam-1786-11-17">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas SPARKS
+                <br/>
+                Sarah WATTS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Nov 1786
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Cam : St George :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68371ceb8655745105d3345c/john-sebrick-elizabeth-skinner-marriage-gloucestershire-winchcombe-1787-02-28">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John SEBRICK
+                <br/>
+                Elizabeth SKINNER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Feb 1787
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Winchcombe : St Peter :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b3589865574d14587dd97/charles-jackson-hannah-sprague-marriage-worcestershire-areley-kings-1787-03-18">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Charles JACKSON
+                <br/>
+                Hannah SPRAGUE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Mar 1787
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Areley Kings : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68371ceb8655745105d33467/thomas-owen-ann-sebrick-marriage-gloucestershire-winchcombe-1787-03-19">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas OWEN
+                <br/>
+                Ann SEBRICK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Mar 1787
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Winchcombe : St Peter :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/618d317df493fd64753943b2/john-howell-mary-spragg-marriage-worcestershire-shrawley-1787-05-14">View 34</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HOWELL
+                <br/>
+                Mary SPRAGG
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 May 1787
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Shrawley : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b3589865574d14587dda3/thomas-spragg-mary-rawlins-marriage-worcestershire-areley-kings-1787-07-11">View 35</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas SPRAGG
+                <br/>
+                Mary RAWLINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Jul 1787
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Areley Kings : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60802c10f493fd49adcf8a1c/moses-spiers-mary-arnold-marriage-warwickshire-kenilworth-1787-09-16">View 36</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Moses SPIERS
+                <br/>
+                Mary ARNOLD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Sep 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65012b41f493fd5da5e1e3e6/james-heath-elizabeth-sprag-marriage-worcestershire-chaddesley-corbett-1787-09-30">View 37</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                James HEATH
+                <br/>
+                Elizabeth SPRAG
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Sep 1787
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Chaddesley Corbett : St Cassian :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/648c0413f493fd6b57da4543/george-caldicott-mary-spires-marriage-warwickshire-warwick-1787-10-08">View 38</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George CALDICOTT
+                <br/>
+                Mary SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Oct 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6431724df493fd1e1e4da76a/willm-spriggs-mary-hobbs-marriage-gloucestershire-cheltenham-1787-12-22">View 39</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Willm SPRIGGS
+                <br/>
+                Mary HOBBS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Dec 1787
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Cheltenham : St Mary :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836e0318655745105b6059d/richard-spiers-avis-evetts-marriage-gloucestershire-clifford-chambers-1787-12-27">View 40</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Richard SPIERS
+                <br/>
+                Avis EVETTS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Dec 1787
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Clifford Chambers : St Helen :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683701ae8655745105c67402/george-parker-mary-sparks-marriage-gloucestershire-nympsfield-1787-12-27">View 41</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George PARKER
+                <br/>
+                Mary SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Dec 1787
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Nympsfield : St Bartholomew :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d304279f493fde9693ddf9f/geo-pittam-ann-spiers-marriage-warwickshire-hatton-1787-12-31">View 42</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Geo. PITTAM
+                <br/>
+                Ann SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Dec 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hatton : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a882e86557483f7c0ea3c/geo-pittam-ann-spiers-marriage-warwickshire-hatton-1787-12-31">View 43</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Geo. PITTAM
+                <br/>
+                Ann SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Dec 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hatton : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685add8d86557483f7e515df/thomas-hornby-mary-spiers-marriage-warwickshire-stratford-upon-avon-1788-01-10">View 44</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HORNBY
+                <br/>
+                Mary SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Jan 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aa9f886557483f7cefbbb/william-sprag-elizabeth-waters-marriage-warwickshire-maxstoke-1788-01-31">View 45</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William SPRAG
+                <br/>
+                Elizabeth WATERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Jan 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Maxstoke : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6aae59be7cd33cf8062e3996/christopher-rose-elizabeth-sparkes-marriage-warwickshire-moreton-morrell-1788-03-01">View 46</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Christopher ROSE
+                <br/>
+                Elizabeth SPARKES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Mar 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Moreton Morrell : Holy Cross :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836f78a8655745105c19d67/james-spiers-ann-kite-marriage-gloucestershire-long-marston-1788-04-14">View 47</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                James SPIERS
+                <br/>
+                Ann KITE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Apr 1788
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Long Marston : St James :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a7b8486557483f7bbf8c9/joseph-sparks-sarah-lee-marriage-warwickshire-fillongley-1788-04-20">View 48</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joseph SPARKS
+                <br/>
+                Sarah LEE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Apr 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fillongley : St Mary and All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836e0318655745105b605a1/john-spiers-catherine-silvester-marriage-gloucestershire-clifford-chambers-1788-05-15">View 49</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John SPIERS
+                <br/>
+                Catherine SILVESTER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 May 1788
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Clifford Chambers : St Helen :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d8f8ff3f493fd65e2cb1351/benjamin-sparks-ruth-ware-marriage-gloucestershire-kingscote-1789-01-12">View 50</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Benjamin SPARKS
+                <br/>
+                Ruth WARE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Jan 1789
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Kingscote : St John the Evangelist :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a82d086557483f7befa91/john-wadsworth-judith-spiers-marriage-warwickshire-grandborough-1789-02-19">View 51</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John WADSWORTH
+                <br/>
+                Judith SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Feb 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Grandborough : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64317787f493fd1e1e4de339/robert-sparkes-sarah-withen-marriage-gloucestershire-slimbridge-1789-04-28">View 52</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Robert SPARKES
+                <br/>
+                Sarah WITHEN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Apr 1789
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Slimbridge : St John the Evangelist :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aad8486557483f7d06510/edward-ball-catharine-sparks-marriage-warwickshire-meriden-1789-08-02">View 53</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Edward BALL
+                <br/>
+                Catharine SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            2 Aug 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a8b4b86557483f7c22e29/james-spiers-mary-osborn-marriage-warwickshire-hampton-in-arden-1789-10-19">View 54</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                James SPIERS
+                <br/>
+                Mary OSBORN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Oct 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aad8486557483f7d06522/john-sparks-ann-bradford-marriage-warwickshire-meriden-1789-11-06">View 55</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John SPARKS
+                <br/>
+                Ann BRADFORD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            6 Nov 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836dc938655745105b3e2b2/richard-mechen-mary-spires-marriage-gloucestershire-childswickham-1789-11-20">View 56</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Richard MECHEN
+                <br/>
+                Mary SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Nov 1789
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Childswickham : St Mary the Virgin :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836dca68655745105b3ea15/richard-mechen-mary-spires-marriage-gloucestershire-childswickham-1789-11-30">View 57</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Richard MECHEN
+                <br/>
+                Mary SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Nov 1789
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Childswickham : St Mary the Virgin :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/66e6eceab18f7c5a06222bd5/john-everton-susannah-sprague-marriage-worcestershire-cotheridge-1789-12-13">View 58</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John EVERTON
+                <br/>
+                Susannah SPRAGUE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Dec 1789
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cotheridge : St Leonard :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

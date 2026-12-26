@@ -40,6 +40,15 @@ for (const c of graph.claims)
   if (c.question) add('research/investigations/' + c.question.toLowerCase() + '.md')
 add('research/questions.md')
 add('research/grading.md')
+add('research/investigations/bidford-studley.md')
+add('research/investigations/census-households.md')
+add('research/decisions/history.md')
+for (const source of Object.values(catalog)) {
+  if (source.file?.startsWith('sources/census/')) {
+    add(source.file)
+    add(source.markdown)
+  }
+}
 add('reports/current/houghton-tree-and-bonds.pdf')
 const git = 'https://github.com/samhoughton123/houghton-family-tree/blob/main/'
 function render(path) {

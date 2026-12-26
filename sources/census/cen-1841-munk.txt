@@ -1,0 +1,70 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Birmingham",
+    "Civil Parish": "Birmingham",
+    "Piece": "1144",
+    "Enumeration District": "2",
+    "Folio": "26",
+    "Page": "3",
+    "House Number": "",
+    "House or Street Name": "Crt 2 Hse Livery St"
+  },
+  "rows": [
+    [
+      "MUNK",
+      "James",
+      "M",
+      "28",
+      "Male Servant Groom",
+      "Out of County",
+      ""
+    ],
+    [
+      "MUNK",
+      "Elizabeth",
+      "F",
+      "33",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "MUNK",
+      "Robert",
+      "M",
+      "4",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "MUNK",
+      "Elizabeth",
+      "F",
+      "1",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "MUNK",
+      "Mary",
+      "F",
+      "3",
+      "",
+      "Warwickshire",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ]
+}

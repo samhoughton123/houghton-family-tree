@@ -1,0 +1,140 @@
+<html><head><meta charset="utf-8"><title>FreeREG • george houghton ann hemming marriage · Studley · 1850-01-28</title></head><body>
+<table>
+<caption>Marriage entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Studley</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>Nativity of the Blessed Virgin Mary</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Register entry number</td>
+<td>122</td>
+</tr>
+<tr>
+<td>Marriage date</td>
+<td>28 Jan 1850</td>
+</tr>
+<tr>
+<td>Groom forename</td>
+<td>George</td>
+</tr>
+<tr>
+<td>Groom surname</td>
+<td>HOUGHTON</td>
+</tr>
+<tr>
+<td>Groom age</td>
+<td>full age</td>
+</tr>
+<tr>
+<td>Groom parish</td>
+<td>Studley</td>
+</tr>
+<tr>
+<td>Groom condition</td>
+<td>bachelor</td>
+</tr>
+<tr>
+<td>Groom occupation</td>
+<td>Needlemaker</td>
+</tr>
+<tr>
+<td>Bride forename</td>
+<td>Ann</td>
+</tr>
+<tr>
+<td>Bride surname</td>
+<td>HEMMING</td>
+</tr>
+<tr>
+<td>Bride age</td>
+<td>full age</td>
+</tr>
+<tr>
+<td>Bride parish</td>
+<td>Studley</td>
+</tr>
+<tr>
+<td>Bride condition</td>
+<td>spinster</td>
+</tr>
+<tr>
+<td>Bride occupation</td>
+<td>Needlemaker</td>
+</tr>
+<tr>
+<td>Groom father forename</td>
+<td>Thomas</td>
+</tr>
+<tr>
+<td>Groom father surname</td>
+<td>HOUGHTON</td>
+</tr>
+<tr>
+<td>Groom father occupation</td>
+<td>Labourer</td>
+</tr>
+<tr>
+<td>Bride father forename</td>
+<td>Thomas</td>
+</tr>
+<tr>
+<td>Bride father surname</td>
+<td>HEMMING</td>
+</tr>
+<tr>
+<td>Bride father occupation</td>
+<td>Needlemaker</td>
+</tr>
+<tr>
+<td>Witness1</td>
+<td>Jenney CRANER</td>
+</tr>
+<tr>
+<td>Witness2</td>
+<td>Maria HOUGHTON</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>By Banns</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Derek Huband</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>Derek Huband</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>122</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

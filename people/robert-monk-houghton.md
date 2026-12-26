@@ -2,7 +2,7 @@
 
 [All people](README.md) · [Family tree](../README.md) · `robert`
 
-Iron moulder, 1872-1936.
+Iron moulder, 1872–1936. The 1891 transcript calls Robert a son but marks him married before the 1892 index entry. Check both originals.
 
 [Illustrated evidence, printed p. 6](../reports/current/houghton-tree-and-bonds.pdf#page=7)
 
@@ -10,29 +10,31 @@ Iron moulder, 1872-1936.
 
 ### [Edward Houghton](edward-houghton-1839.md) · strong · [C011](../research/investigations/claims/C011.md)
 
-Robert is a son in the 1881 household. His name and James Monk’s presence fit.
+Robert is a son in the 1881 household. His name and James Monk’s presence fit. In 1891 Robert, 18, was an iron moulder and son of Edward, a Bidford-born mason. Elizabeth is the wife. A younger Robert at Pritchett Street has different parents.
 
-[family-history · 59](../sources/family/family-history.md#printed-page-59) · [family-history · 62](../sources/family/family-history.md#printed-page-62) · [edward-profile · 2](../sources/family/edward-profile.md#page-2) · [bmd-rb · 1872 Q3](../sources/civil/bmd-rb.md) · [fr-072](../sources/freereg/entries/fr-072.md)
+[family-history · 59](../sources/family/family-history.md#printed-page-59) · [family-history · 62](../sources/family/family-history.md#printed-page-62) · [edward-profile · 2](../sources/family/edward-profile.md#page-2) · [bmd-rb · 1872 Q3](../sources/civil/bmd-rb.md) · [fr-072](../sources/freereg/entries/fr-072.md) · [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md) · [cen-1891-other-robert](../sources/census/cen-1891-other-robert.md)
 
-**Open point**  Verify with full birth entry or baptism.
+**Open point**  Robert is marked M before the proposed 1892 marriage. Check the image and the 1892 marital condition.
 
 ### [Elizabeth Monk](elizabeth-monk.md) · strong · [C012](../research/investigations/claims/C012.md)
 
-Robert is a son in the 1881 household. His name and James Monk’s presence fit.
+Robert is a son in the 1881 household. His name and James Monk’s presence fit. In 1891 Robert, 18, was an iron moulder and son of Edward, a Bidford-born mason. Elizabeth is the wife. A younger Robert at Pritchett Street has different parents.
 
-[family-history · 59](../sources/family/family-history.md#printed-page-59) · [family-history · 62](../sources/family/family-history.md#printed-page-62) · [edward-profile · 2](../sources/family/edward-profile.md#page-2) · [bmd-rb · 1872 Q3](../sources/civil/bmd-rb.md) · [fr-072](../sources/freereg/entries/fr-072.md)
+[family-history · 59](../sources/family/family-history.md#printed-page-59) · [family-history · 62](../sources/family/family-history.md#printed-page-62) · [edward-profile · 2](../sources/family/edward-profile.md#page-2) · [bmd-rb · 1872 Q3](../sources/civil/bmd-rb.md) · [fr-072](../sources/freereg/entries/fr-072.md) · [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md) · [cen-1891-other-robert](../sources/census/cen-1891-other-robert.md)
 
-**Open point**  Verify with full birth entry or baptism.
+**Open point**  Robert is marked M before the proposed 1892 marriage. Check the image and the 1892 marital condition.
 
 ## Marriage
 
 ### [Florence Anna Maria Booden](florence-anna-maria-booden.md) · likely · [C010](../research/investigations/claims/C010.md)
 
-The book pairs the couple who share an 1892 marriage index page.
+The book pairs the couple who share an 1892 marriage index page. The 1891 return presents a conflict with the 1892 pairing.
 
 [family-history · 62](../sources/family/family-history.md#printed-page-62) · [bmd-r1892 · 1892 Q2](../sources/civil/bmd-r1892.md)
 
-**Open point**  There are two couples on the index page.
+**Compare** [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md)
+
+**Open point**  Check the M in the census and the groom’s bachelor or widower status. Florence in the 1891 household is listed as daughter, not Robert’s wife.
 
 ## Children
 
@@ -137,6 +139,9 @@ No claim entered in this graph.
 
 **1936 Q1 · Birmingham**  Robert M, aged 63, 6d, 377.  
 [bmd-deathrobert1936](../sources/civil/bmd-deathrobert1936.md)
+
+**1891-04-05 · 73 Turner St, Aston**  RG12/2408, folio 110 p. 32. Edward 51, Elizabeth 50, Florence 21, Robert 18, Fred 13, Harry 12 and George 7. Check the M fields for Robert and Florence.  
+[cen-1891-turner-street](../sources/census/cen-1891-turner-street.md)
 
 ## Family stories
 

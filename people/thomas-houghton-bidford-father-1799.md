@@ -2,7 +2,9 @@
 
 [All people](README.md) · [Family tree](../README.md) · `thomas-bidford`
 
-Father of Charles at Bidford in 1799. The family book places his death tentatively in 1842.
+Father of Charles in 1799. Compare the 1842 Bidford burial of a Studley resident aged 85. His identification with the child reported at Salford Priors in 1759 is weak.
+
+Other readings or spellings include Thomas Haughton.
 
 [Illustrated evidence, printed p. 9](../reports/current/houghton-tree-and-bonds.pdf#page=10)
 
@@ -14,13 +16,13 @@ No claim entered in this graph.
 
 ### [Mary Spragg](mary-spragg.md) · reported · [C019](../research/investigations/claims/C019.md)
 
-Book reports 1787. The 1787 Bidford wedding located was George’s.
+The family book dates a Sprage or Spragg wedding to 1787. The baptisms establish a couple named Thomas and Mary but give no maiden name. The 1787 Bidford groom was George.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md)
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-056](../sources/freereg/entries/fr-056.md)
 
-**Open point**  Find a wedding that identifies this bride. Nancey may be from another household.
+**Open point**  Look before April 1786 as well as in 1787. Nancey could belong to a different couple.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -36,95 +38,127 @@ The baptism names Thomas and Mary. The 1851 age and birthplace fit Charles.
 
 [Investigation Q2](../research/questions.md#q2)
 
-### [John Houghton](john-houghton-bidford-1788.md) · reported · [C120](../research/investigations/claims/C120.md)
+### [John Houghton](john-houghton-bidford-1788.md) · likely · [C120](../research/investigations/claims/C120.md)
 
-Child named in the family compilation.
+The 1788-05-18 Bidford baptism names Thos and Mary Houton as parents of John, matching the family book. Other local households are distinguishable by parent names.
 
 [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md)
 
-**Open point**  Reported grouping only. Check the individual entry.
+**Open point**  The father’s name is recorded. His birthplace is unknown. The Houton spelling and identification with the later Houghton family still need checking.
 
-### [Edward Houghton](edward-houghton-bidford-family.md) · reported · [C122](../research/investigations/claims/C122.md)
+[Investigation Q2](../research/questions.md#q2)
 
-Child named in the family compilation.
+### [Edward Houghton](edward-houghton-bidford-family.md) · recorded · [C122](../research/investigations/claims/C122.md)
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+The 1790-03-21 Bidford baptism names Thomas and Mary Houghton as parents of Edward, matching the family book. Other local households are distinguishable by parent names.
 
-**Open point**  Reported grouping only. Check the individual entry.
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-60585a2bf493fd3b402c695b](../sources/freereg/entries/fr-60585a2bf493fd3b402c695b.md)
 
-### [Job Houghton](job-houghton.md) · reported · [C124](../research/investigations/claims/C124.md)
+**Open point**  The father’s name is recorded. His birthplace is unknown.
 
-Child named in the family compilation.
+[Investigation Q2](../research/questions.md#q2)
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+### [Job Houghton](job-houghton.md) · recorded · [C124](../research/investigations/claims/C124.md)
 
-**Open point**  Reported grouping only. Check the individual entry.
+The 1792-02-28 Bidford baptism names Thomas and Mary Houghton as parents of Job, matching the family book. Other local households are distinguishable by parent names.
 
-### [William Houghton](william-houghton-bidford-family.md) · reported · [C126](../research/investigations/claims/C126.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-60585a30f493fd3b402c6a85](../sources/freereg/entries/fr-60585a30f493fd3b402c6a85.md)
 
-Child named in the family compilation.
+**Open point**  The father’s name is recorded. His birthplace is unknown.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[Investigation Q2](../research/questions.md#q2)
 
-**Open point**  Reported grouping only. Check the individual entry.
+### [William Houghton](william-houghton-bidford-family.md) · recorded · [C126](../research/investigations/claims/C126.md)
 
-### [Robert Houghton](robert-houghton.md) · reported · [C128](../research/investigations/claims/C128.md)
+The 1793-10-10 Bidford baptism names Thomas and Mary Houghton as parents of William, matching the family book. Other local households are distinguishable by parent names.
 
-Child named in the family compilation.
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-60585a33f493fd3b402c6b7f](../sources/freereg/entries/fr-60585a33f493fd3b402c6b7f.md)
+
+**Open point**  The father’s name is recorded. His birthplace is unknown.
+
+[Investigation Q2](../research/questions.md#q2)
+
+### [Robert Houghton](robert-houghton.md) · recorded · [C128](../research/investigations/claims/C128.md)
+
+The 1797-10-29 Bidford baptism names Thomas and Mary Houghton as parents of Robert, matching the family book. Other local households are distinguishable by parent names.
 
 [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-009](../sources/freereg/entries/fr-009.md)
 
-**Open point**  Reported grouping only. Check the individual entry.
+**Open point**  The father’s name is recorded. His birthplace is unknown.
 
-### [Joseph Houghton](joseph-houghton.md) · reported · [C130](../research/investigations/claims/C130.md)
+[Investigation Q2](../research/questions.md#q2)
 
-Child named in the family compilation.
+### [Joseph Houghton](joseph-houghton.md) · recorded · [C130](../research/investigations/claims/C130.md)
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Joseph, matching the family book. Other local households are distinguishable by parent names.
 
-**Open point**  Reported grouping only. Check the individual entry.
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md)
 
-### [Richard Houghton](richard-houghton.md) · reported · [C132](../research/investigations/claims/C132.md)
+**Open point**  The father’s name is recorded. His birthplace is unknown.
 
-Child named in the family compilation.
+[Investigation Q2](../research/questions.md#q2)
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+### [Richard Houghton](richard-houghton.md) · recorded · [C132](../research/investigations/claims/C132.md)
 
-**Open point**  Reported grouping only. Check the individual entry.
+The 1803-10-09 Bidford baptism names Thomas and Mary Houghton as parents of Richard, matching the family book. Other local households are distinguishable by parent names.
 
-### [Mary Houghton](mary-houghton-bidford-family.md) · reported · [C134](../research/investigations/claims/C134.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333586557483f7a214f9](../sources/freereg/entries/fr-685a333586557483f7a214f9.md)
 
-Child named in the family compilation.
+**Open point**  The father’s name is recorded. His birthplace is unknown.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[Investigation Q2](../research/questions.md#q2)
 
-**Open point**  Reported grouping only. Check the individual entry.
+### [Mary Houghton](mary-houghton-bidford-family.md) · recorded · [C134](../research/investigations/claims/C134.md)
 
-### [Nanny Houghton](nanny-houghton.md) · reported · [C136](../research/investigations/claims/C136.md)
+The 1806-01-19 Bidford baptism names Thomas and Mary Houghton as parents of Mary, matching the family book. Other local households are distinguishable by parent names.
 
-Child named in the family compilation.
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-685a333886557483f7a21762](../sources/freereg/entries/fr-685a333886557483f7a21762.md)
+
+**Open point**  The father’s name is recorded. His birthplace is unknown.
+
+[Investigation Q2](../research/questions.md#q2)
+
+### [Nanny Houghton](nanny-houghton.md) · recorded · [C136](../research/investigations/claims/C136.md)
+
+The 1809-04-23 Bidford baptism names Thomas and Mary Houghton as parents of Nanny, matching the family book. Other local households are distinguishable by parent names.
 
 [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-055](../sources/freereg/entries/fr-055.md)
 
-**Open point**  Reported grouping only. Check the individual entry.
+**Open point**  The father’s name is recorded. His birthplace is unknown.
+
+[Investigation Q2](../research/questions.md#q2)
 
 ### [Thomas Houghton](thomas-houghton-bidford-son.md) · reported · [C138](../research/investigations/claims/C138.md)
 
-Child named in the family compilation.
+Child named in the family compilation. Two Thomas and Mary pairs share a dwelling. A later George, needlemaker, named his father as Thomas, labourer.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [fr-685adf9b86557483f7e5bd1d](../sources/freereg/entries/fr-685adf9b86557483f7e5bd1d.md) · [fr-616a911cf493fd642f90ec23 · 122](../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md)
 
-**Open point**  Reported grouping only. Check the individual entry.
+**Open point**  The 1841 census does not call the two men father and son. George’s wedding names no grandfather.
+
+[Investigation Q2](../research/questions.md#q2)
 
 ## Possible identity matches
 
-### [Thomas Houghton](thomas-houghton-salford-priors-child-1759.md) · likely · [C020](../research/investigations/claims/C020.md)
+### [Thomas Houghton](thomas-houghton-salford-priors-child-1759.md) · weak · [C020](../research/investigations/claims/C020.md)
 
-The family history makes this identification.
+The book joins the Bidford father to Salford Priors. A Studley resident buried back at Bidford in 1842 fits the reported move, but age 85 suggests birth about 1756–57. A child baptised in November 1759 could have been older than an infant. The 1841 age of 80 can include a birth in 1759 if rounded down. Only the county is given.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-000](../sources/freereg/entries/fr-000.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-000](../sources/freereg/entries/fr-000.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md)
 
-**Open point**  No independently checked document traces the child to the Bidford family.
+**Compare** [fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md)
+
+**Open point**  The burial gives no origin. Neither a late baptism nor an inaccurate burial age has been demonstrated. A direct link to the Salford household is missing.
+
+[Investigation Q2](../research/questions.md#q2)
+
+### [Thomas Houghton](thomas-houghton-studley-burial-1842.md) · likely · [C157](../research/investigations/claims/C157.md)
+
+A Thomas of Studley was buried at Bidford in February 1842. The family book points to a Studley household and a possible 1842 death. The district index fits the quarter. Other Bidford Thomas burials in 1827–36 were children. The 1841 Tomms Town group includes Thomas Haughton aged 80. If rounded down, an age of 84 could fit the following February’s burial.
+
+[fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md) · [bmd-thomas-alcester](../sources/civil/bmd-thomas-alcester.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-5fea6dadf493fd3ce52b7765](../sources/freereg/entries/fr-5fea6dadf493fd3ce52b7765.md) · [fr-5fea6dcef493fd3ce52b7915](../sources/freereg/entries/fr-5fea6dcef493fd3ce52b7915.md) · [fr-5fea6ddaf493fd3ce52b79fa](../sources/freereg/entries/fr-5fea6ddaf493fd3ce52b79fa.md) · [fr-5fea6dddf493fd3ce52b7a33](../sources/freereg/entries/fr-5fea6dddf493fd3ce52b7a33.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md)
+
+**Open point**  Verify household boundaries and obtain the death informant. Neither source names Charles as his child.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -135,3 +169,27 @@ The family history makes this identification.
 
 **1799-08-11 · Bidford**  Charles. Parents Thomas and Mary. No maiden name in entry.  
 [fr-000](../sources/freereg/entries/fr-000.md)
+
+**1790-03-21 · Bidford on Avon**  Edward · Thomas and Mary Houghton. No maiden name supplied.  
+[fr-60585a2bf493fd3b402c695b](../sources/freereg/entries/fr-60585a2bf493fd3b402c695b.md)
+
+**1792-02-28 · Bidford on Avon**  Job · Thomas and Mary Houghton. No maiden name supplied.  
+[fr-60585a30f493fd3b402c6a85](../sources/freereg/entries/fr-60585a30f493fd3b402c6a85.md)
+
+**1793-10-10 · Bidford on Avon**  William · Thomas and Mary Houghton. No maiden name supplied.  
+[fr-60585a33f493fd3b402c6b7f](../sources/freereg/entries/fr-60585a33f493fd3b402c6b7f.md)
+
+**1797-10-29 · Bidford on Avon**  Robert · Thomas and Mary Houghton. No maiden name supplied.  
+[fr-009](../sources/freereg/entries/fr-009.md)
+
+**1801-10-18 · Bidford on Avon**  Joseph · Thomas and Mary Houghton. No maiden name supplied.  
+[fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md)
+
+**1803-10-09 · Bidford on Avon**  Richard · Thomas and Mary Houghton. No maiden name supplied.  
+[fr-685a333586557483f7a214f9](../sources/freereg/entries/fr-685a333586557483f7a214f9.md)
+
+**1806-01-19 · Bidford on Avon**  Mary · Thomas and Mary Houghton. No maiden name supplied.  
+[fr-685a333886557483f7a21762](../sources/freereg/entries/fr-685a333886557483f7a21762.md)
+
+**1841-06-06 · Tomms Town, Studley**  Probable group, Haughton spelling. Thomas 45, Mary 45, George 13, William 2, Thomas 80 and Mary 70. No stated relationships. HO107/1124, book 10, folio 5, pp. 2–3.  
+[cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md)

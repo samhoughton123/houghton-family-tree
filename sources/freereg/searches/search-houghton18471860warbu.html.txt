@@ -1,0 +1,551 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOUGHTON Exact Match? Yes Start Year 1847 End Year 1860 Record Type Burial County Warwickshire We found 21 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5fea6e35f493fd3ce52b7f60/job-houghton-burial-warwickshire-bidford-on-avon-1848-08-08">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Job HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            08 Aug 1848
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e38f493fd3ce52b7f9c/george-houghton-burial-warwickshire-bidford-on-avon-1849-04-27">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            27 Apr 1849
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62bd76cdf493fd5042cf2f40/william-houghton-burial-warwickshire-warwick-1850-06-11">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Jun 1850
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5818c618e93790de6a0c4466/charles-houghton-burial-warwickshire-clifton-upon-dunsmore-1850-09-27">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Charles HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            27 Sep 1850
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Clifton upon Dunsmore : St Mary :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65565612f493fdf5213c6848/charles-houghton-burial-warwickshire-clifton-upon-dunsmore-1850-09-27">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Charles HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            27 Sep 1850
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Clifton upon Dunsmore : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e4ff493fd3ce52b8187/elizabeth-houghton-burial-warwickshire-bidford-on-avon-1853-10-14">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            14 Oct 1853
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e50f493fd3ce52b81a5/emma-houghton-burial-warwickshire-bidford-on-avon-1854-02-06">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Emma HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Feb 1854
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22e886557483f7983daf/elizabeth-houghton-burial-warwickshire-arrow-1856-11-16">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Nov 1856
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61e65033f493fd0f5bdd0228/elizabeth-houghton-burial-warwickshire-lapworth-1857-02-12">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            12 Feb 1857
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Lapworth : St Mary the Virgin :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a987086557483f7c805f6/elizabeth-houghton-burial-warwickshire-lapworth-1857-02-12">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            12 Feb 1857
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Lapworth : St Mary the Virgin :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f228489f493fd23814771d3/emily-houghton-burial-warwickshire-saltley-1857-08-09">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Emily HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            9 Aug 1857
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Saltley : St Saviour :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22e986557483f7983dcf/thomas-houghton-burial-warwickshire-arrow-1857-10-22">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            22 Oct 1857
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e7ef493fd3ce52b834c/william-houghton-burial-warwickshire-bidford-on-avon-1858-01-22">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            22 Jan 1858
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5818c617e93790de6a0c432e/willm-houghton-burial-warwickshire-clifton-upon-dunsmore-1858-01-31">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Willm. HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            31 Jan 1858
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Clifton upon Dunsmore : St Mary :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65565616f493fdf5213c6972/willm-houghton-burial-warwickshire-clifton-upon-dunsmore-1858-01-31">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Willm HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            31 Jan 1858
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Clifton upon Dunsmore : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65565617f493fdf5213c69cd/sally-alice-houghton-burial-warwickshire-clifton-upon-dunsmore-1859-05-20">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Sally Alice HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 May 1859
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Clifton upon Dunsmore : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5818c617e93790de6a0c436c/sally-alice-houghton-burial-warwickshire-clifton-upon-dunsmore-1859-05-20">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Sally Alice HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 May 1859
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Clifton upon Dunsmore : St Mary :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ec35bb9f493fd0cde59a415/thomas-houghton-burial-warwickshire-nether-whitacre-1859-06-25">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 Jun 1859
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Nether Whitacre : St Giles :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ec35bb9f493fd0cde59a418/joseph-houghton-burial-warwickshire-nether-whitacre-1859-07-08">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            08 Jul 1859
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Nether Whitacre : St Giles :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e8bf493fd3ce52b8469/charles-malin-houghton-burial-warwickshire-bidford-on-avon-1860-06-18">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Charles Malin HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Jun 1860
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e8cf493fd3ce52b8471/job-houghton-burial-warwickshire-bidford-on-avon-1860-07-28">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Job HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Jul 1860
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

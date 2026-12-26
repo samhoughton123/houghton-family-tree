@@ -1,0 +1,72 @@
+<html><head><meta charset="utf-8"><title>FreeREG • george houghton burial · Bidford on Avon · 1849-04-27</title></head><body>
+<table>
+<caption>Burial entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Bidford on Avon</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>St Laurence</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Register entry number</td>
+<td>943</td>
+</tr>
+<tr>
+<td>Burial date</td>
+<td>27 Apr 1849</td>
+</tr>
+<tr>
+<td>Burial person forename</td>
+<td>George</td>
+</tr>
+<tr>
+<td>Burial person surname</td>
+<td>HOUGHTON</td>
+</tr>
+<tr>
+<td>Person age</td>
+<td>92</td>
+</tr>
+<tr>
+<td>Burial person abode</td>
+<td>Alcester</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Angela Carroll</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>Jacarinda</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>943</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

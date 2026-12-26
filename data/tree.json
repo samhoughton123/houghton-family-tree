@@ -40,7 +40,7 @@
     {
       "id": "robert",
       "name": "Robert Monk Houghton",
-      "note": "Iron moulder, 1872-1936.",
+      "note": "Iron moulder, 1872–1936. The 1891 transcript calls Robert a son but marks him married before the 1892 index entry. Check both originals.",
       "report_page": 6,
       "aliases": [],
       "profile": "robert-monk-houghton.md"
@@ -50,7 +50,9 @@
       "name": "Edward Houghton",
       "note": "Bidford stonemason, 1839-1914.",
       "report_page": 7,
-      "aliases": [],
+      "aliases": [
+        "Edward Houton"
+      ],
       "profile": "edward-houghton-1839.md"
     },
     {
@@ -58,15 +60,19 @@
       "name": "Charles Houghton",
       "note": "Bidford labourer, 1799-1872.",
       "report_page": 8,
-      "aliases": [],
+      "aliases": [
+        "Charles Houton"
+      ],
       "profile": "charles-houghton-1799.md"
     },
     {
       "id": "thomas-bidford",
       "name": "Thomas Houghton",
-      "note": "Father of Charles at Bidford in 1799. The family book places his death tentatively in 1842.",
+      "note": "Father of Charles in 1799. Compare the 1842 Bidford burial of a Studley resident aged 85. His identification with the child reported at Salford Priors in 1759 is weak.",
       "report_page": 9,
-      "aliases": [],
+      "aliases": [
+        "Thomas Haughton"
+      ],
       "profile": "thomas-houghton-bidford-father-1799.md"
     },
     {
@@ -151,7 +157,9 @@
       "name": "Elizabeth Monk",
       "note": "Aged 20 at marriage, 1861.",
       "report_page": 18,
-      "aliases": [],
+      "aliases": [
+        "Elizabeth Munk"
+      ],
       "profile": "elizabeth-monk.md"
     },
     {
@@ -160,7 +168,8 @@
       "note": "Mother of Edward. Maiden name from book.",
       "report_page": 19,
       "aliases": [
-        "Elizabeth Malin"
+        "Elizabeth Malin",
+        "Elizebeth Houton"
       ],
       "profile": "elizabeth-maling.md"
     },
@@ -170,7 +179,8 @@
       "note": "Bidford mother of Charles. First name in baptism, surname from family history.",
       "report_page": 20,
       "aliases": [
-        "Mary Sprage"
+        "Mary Sprage",
+        "Mary Haughton"
       ],
       "profile": "mary-spragg.md"
     },
@@ -347,17 +357,21 @@
     {
       "id": "james",
       "name": "James Monk",
-      "note": "Coachman.",
+      "note": "Omnibus coachman, aged 49 in 1861. His stated birthplace is Kinlet, Shropshire. No link established to the early Houghtons there.",
       "report_page": null,
-      "aliases": [],
+      "aliases": [
+        "James Munk"
+      ],
       "profile": "james-monk.md"
     },
     {
       "id": "mrs-monk",
-      "name": "Elizabeth",
-      "note": "Wife of James in the book.",
+      "name": "Elizabeth Monk",
+      "note": "Married surname. James’s wife, aged 52 in 1861, birthplace Weston on Trent, Staffordshire. Jennings is a candidate only.",
       "report_page": null,
-      "aliases": [],
+      "aliases": [
+        "Elizabeth Munk"
+      ],
       "profile": "elizabeth-wife-of-james-monk.md"
     },
     {
@@ -659,15 +673,17 @@
     {
       "id": "thomas-bidford-child-john",
       "name": "John Houghton",
-      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "note": "Baptised 1788-05-18 at St Laurence, Bidford on Avon. The transcript names Thos and Mary Houton.",
       "report_page": null,
-      "aliases": [],
+      "aliases": [
+        "John Houton"
+      ],
       "profile": "john-houghton-bidford-1788.md"
     },
     {
       "id": "thomas-bidford-child-edward",
       "name": "Edward Houghton",
-      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "note": "Baptised 1790-03-21 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton.",
       "report_page": null,
       "aliases": [],
       "profile": "edward-houghton-bidford-family.md"
@@ -675,7 +691,7 @@
     {
       "id": "thomas-bidford-child-job",
       "name": "Job Houghton",
-      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "note": "Baptised 1792-02-28 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton.",
       "report_page": null,
       "aliases": [],
       "profile": "job-houghton.md"
@@ -683,7 +699,7 @@
     {
       "id": "thomas-bidford-child-william",
       "name": "William Houghton",
-      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "note": "Baptised 1793-10-10 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton.",
       "report_page": null,
       "aliases": [],
       "profile": "william-houghton-bidford-family.md"
@@ -691,7 +707,7 @@
     {
       "id": "thomas-bidford-child-robert",
       "name": "Robert Houghton",
-      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "note": "Baptised 1797-10-29 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton.",
       "report_page": null,
       "aliases": [],
       "profile": "robert-houghton.md"
@@ -699,7 +715,7 @@
     {
       "id": "thomas-bidford-child-joseph",
       "name": "Joseph Houghton",
-      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "note": "Baptised 1801-10-18 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton.",
       "report_page": null,
       "aliases": [],
       "profile": "joseph-houghton.md"
@@ -707,7 +723,7 @@
     {
       "id": "thomas-bidford-child-richard",
       "name": "Richard Houghton",
-      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "note": "Baptised 1803-10-09 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton.",
       "report_page": null,
       "aliases": [],
       "profile": "richard-houghton.md"
@@ -715,7 +731,7 @@
     {
       "id": "thomas-bidford-child-mary",
       "name": "Mary Houghton",
-      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "note": "Baptised 1806-01-19 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton.",
       "report_page": null,
       "aliases": [],
       "profile": "mary-houghton-bidford-family.md"
@@ -723,7 +739,7 @@
     {
       "id": "thomas-bidford-child-nanny",
       "name": "Nanny Houghton",
-      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "note": "Baptised 1809-04-23 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton.",
       "report_page": null,
       "aliases": [],
       "profile": "nanny-houghton.md"
@@ -731,7 +747,7 @@
     {
       "id": "thomas-bidford-child-thomas",
       "name": "Thomas Houghton",
-      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "note": "The book’s reported son. A Thomas Haughton, 45, agricultural labourer, heads the 1841 Studley group. That census does not specify relationships.",
       "report_page": null,
       "aliases": [],
       "profile": "thomas-houghton-bidford-son.md"
@@ -763,7 +779,7 @@
     {
       "id": "jesse",
       "name": "Jesse Houghton",
-      "note": "Bell Inn, born about 1851. Distinct from the later Jesse.",
+      "note": "Named at the Bell Inn in 1884. Licensed victualler there in 1891 with his wife Emily. Compare the F in the 1851 baptism transcript.",
       "report_page": null,
       "aliases": [],
       "profile": "jesse-houghton.md"
@@ -771,7 +787,7 @@
     {
       "id": "stephen",
       "name": "Stephen Houghton",
-      "note": "Groom at the Bell Inn in the book.",
+      "note": "Baptised at Bidford in 1837. The 1891 groom at the Bell Inn is a candidate with a conflicting age.",
       "report_page": null,
       "aliases": [],
       "profile": "stephen-houghton.md"
@@ -791,6 +807,70 @@
       "report_page": null,
       "aliases": [],
       "profile": "william-houghton-husband-of-eliza-edkins.md"
+    },
+    {
+      "id": "thomas-1842",
+      "name": "Thomas Houghton",
+      "note": "Of Studley. Buried at Bidford on 12 February 1842, aged 85. No birthplace or relatives in the transcript.",
+      "report_page": null,
+      "aliases": [],
+      "profile": "thomas-houghton-studley-burial-1842.md"
+    },
+    {
+      "id": "mary-1844",
+      "name": "Mary Houghton",
+      "note": "Of Littlewood Green. Buried at Studley on 30 September 1844, aged 83. No husband or maiden name in the transcript.",
+      "report_page": null,
+      "aliases": [],
+      "profile": "mary-houghton-littlewood-green-burial-1844.md"
+    },
+    {
+      "id": "esther-marshall",
+      "name": "Esther Marshall",
+      "note": "Bride at Bidford, 1812. Ruth Marshall and Thomas Houghton witnessed the marriage.",
+      "report_page": null,
+      "aliases": [],
+      "profile": "esther-marshall.md"
+    },
+    {
+      "id": "mary-falknor",
+      "name": "Mary Falknor",
+      "note": "Bride at Bidford, 1819. Elizabeth Falknor was a witness.",
+      "report_page": null,
+      "aliases": [],
+      "profile": "mary-falknor.md"
+    },
+    {
+      "id": "elizabeth-ward",
+      "name": "Elizabeth Ward",
+      "note": "Bride at Bidford, 1824. The family book reports Salford Priors as her birthplace.",
+      "report_page": null,
+      "aliases": [],
+      "profile": "elizabeth-ward.md"
+    },
+    {
+      "id": "eliza-edkins",
+      "name": "Eliza Edkins",
+      "note": "Bride at Bidford, 1846. The marriage transcript names her father as William Edkins, mason.",
+      "report_page": null,
+      "aliases": [],
+      "profile": "eliza-edkins.md"
+    },
+    {
+      "id": "robert-monk",
+      "name": "Robert Monk",
+      "note": "Pocket book maker, 23, son of James in 1861. Distinct from his sister Elizabeth’s later son Robert Monk Houghton.",
+      "report_page": null,
+      "aliases": [],
+      "profile": "robert-monk-pocket-book-maker.md"
+    },
+    {
+      "id": "elizabeth-jennings",
+      "name": "Elizabeth Jennings",
+      "note": "Bride of James Monk at Handsworth in 1836. Her identity with the coachman’s wife is unconfirmed.",
+      "report_page": null,
+      "aliases": [],
+      "profile": "elizabeth-jennings-handsworth-1836.md"
     }
   ],
   "claims": [
@@ -1031,7 +1111,7 @@
       "relation": "married_to",
       "object": "florence",
       "status": "likely",
-      "reason": "The book pairs the couple who share an 1892 marriage index page.",
+      "reason": "The book pairs the couple who share an 1892 marriage index page. The 1891 return presents a conflict with the 1892 pairing.",
       "evidence": [
         {
           "source": "family-history",
@@ -1042,8 +1122,13 @@
           "locator": "1892 Q2"
         }
       ],
-      "counterevidence": [],
-      "gap": "There are two couples on the index page.",
+      "counterevidence": [
+        {
+          "source": "cen-1891-turner-street",
+          "locator": ""
+        }
+      ],
+      "gap": "Check the M in the census and the groom’s bachelor or widower status. Florence in the 1891 household is listed as daughter, not Robert’s wife.",
       "question": ""
     },
     {
@@ -1052,7 +1137,7 @@
       "relation": "parent_of",
       "object": "robert",
       "status": "strong",
-      "reason": "Robert is a son in the 1881 household. His name and James Monk’s presence fit.",
+      "reason": "Robert is a son in the 1881 household. His name and James Monk’s presence fit. In 1891 Robert, 18, was an iron moulder and son of Edward, a Bidford-born mason. Elizabeth is the wife. A younger Robert at Pritchett Street has different parents.",
       "evidence": [
         {
           "source": "family-history",
@@ -1073,10 +1158,18 @@
         {
           "source": "fr-072",
           "locator": ""
+        },
+        {
+          "source": "cen-1891-turner-street",
+          "locator": ""
+        },
+        {
+          "source": "cen-1891-other-robert",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Verify with full birth entry or baptism.",
+      "gap": "Robert is marked M before the proposed 1892 marriage. Check the image and the 1892 marital condition.",
       "question": ""
     },
     {
@@ -1085,7 +1178,7 @@
       "relation": "parent_of",
       "object": "robert",
       "status": "strong",
-      "reason": "Robert is a son in the 1881 household. His name and James Monk’s presence fit.",
+      "reason": "Robert is a son in the 1881 household. His name and James Monk’s presence fit. In 1891 Robert, 18, was an iron moulder and son of Edward, a Bidford-born mason. Elizabeth is the wife. A younger Robert at Pritchett Street has different parents.",
       "evidence": [
         {
           "source": "family-history",
@@ -1106,10 +1199,18 @@
         {
           "source": "fr-072",
           "locator": ""
+        },
+        {
+          "source": "cen-1891-turner-street",
+          "locator": ""
+        },
+        {
+          "source": "cen-1891-other-robert",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Verify with full birth entry or baptism.",
+      "gap": "Robert is marked M before the proposed 1892 marriage. Check the image and the 1892 marital condition.",
       "question": ""
     },
     {
@@ -1118,7 +1219,7 @@
       "relation": "married_to",
       "object": "elizabeth-monk",
       "status": "strong",
-      "reason": "Entry 257 calls Edward a bachelor. The Preston page in 1853 lacks Elizabeth Monk.",
+      "reason": "Entry 257 calls Edward a bachelor. The Preston page in 1853 lacks Elizabeth Monk. The census three months before the wedding places Edward, a stone cutter from Bidford, with the coachman and his daughter Elizabeth, 20.",
       "evidence": [
         {
           "source": "fr-072",
@@ -1130,6 +1231,10 @@
         },
         {
           "source": "bmd-pres",
+          "locator": ""
+        },
+        {
+          "source": "cen-1861-monk-lodger",
           "locator": ""
         }
       ],
@@ -1148,7 +1253,7 @@
       "relation": "parent_of",
       "object": "edward",
       "status": "strong",
-      "reason": "Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade.",
+      "reason": "Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade. The 1841 Houton household includes Edward, 3, and the other children. The duplicated sequence counts once.",
       "evidence": [
         {
           "source": "fr-071",
@@ -1165,6 +1270,18 @@
         {
           "source": "family-history",
           "locator": "59"
+        },
+        {
+          "source": "cen-1841-houton-p1",
+          "locator": ""
+        },
+        {
+          "source": "cen-1841-houton-p11",
+          "locator": ""
+        },
+        {
+          "source": "wap-1126",
+          "locator": ""
         }
       ],
       "counterevidence": [],
@@ -1177,7 +1294,7 @@
       "relation": "parent_of",
       "object": "edward",
       "status": "strong",
-      "reason": "Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade.",
+      "reason": "Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade. The 1841 Houton household includes Edward, 3, and the other children. The duplicated sequence counts once.",
       "evidence": [
         {
           "source": "fr-071",
@@ -1194,6 +1311,18 @@
         {
           "source": "family-history",
           "locator": "59"
+        },
+        {
+          "source": "cen-1841-houton-p1",
+          "locator": ""
+        },
+        {
+          "source": "cen-1841-houton-p11",
+          "locator": ""
+        },
+        {
+          "source": "wap-1126",
+          "locator": ""
         }
       ],
       "counterevidence": [],
@@ -1206,7 +1335,7 @@
       "relation": "married_to",
       "object": "elizabeth-malin",
       "status": "reported",
-      "reason": "The book places the wedding at Stratford in October 1825, with Robert as witness.",
+      "reason": "The book places the wedding at Stratford in October 1825, with Robert as witness. The 1841 Houton household includes Edward, 3, and the other children. The duplicated sequence counts once.",
       "evidence": [
         {
           "source": "family-history",
@@ -1215,10 +1344,22 @@
         {
           "source": "family-history",
           "locator": "59"
+        },
+        {
+          "source": "cen-1841-houton-p1",
+          "locator": ""
+        },
+        {
+          "source": "cen-1841-houton-p11",
+          "locator": ""
+        },
+        {
+          "source": "wap-1126",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Check Malin versus Maling. Mary Ann’s reported birth precedes this wedding.",
+      "gap": "No relationships or maiden name are given in 1841. Mary Meylin in the same group is a lead only.",
       "question": ""
     },
     {
@@ -1269,7 +1410,7 @@
       "relation": "married_to",
       "object": "mary-spragg",
       "status": "reported",
-      "reason": "Book reports 1787. The 1787 Bidford wedding located was George’s.",
+      "reason": "The family book dates a Sprage or Spragg wedding to 1787. The baptisms establish a couple named Thomas and Mary but give no maiden name. The 1787 Bidford groom was George.",
       "evidence": [
         {
           "source": "family-history",
@@ -1281,6 +1422,14 @@
         },
         {
           "source": "fr-000",
+          "locator": ""
+        },
+        {
+          "source": "search-houghton17751787war-wor-glsma",
+          "locator": ""
+        },
+        {
+          "source": "search-spraggmary17701787war-wor-glsmaf",
           "locator": ""
         }
       ],
@@ -1294,7 +1443,7 @@
           "locator": ""
         }
       ],
-      "gap": "Find a wedding that identifies this bride. Nancey may be from another household.",
+      "gap": "Look before April 1786 as well as in 1787. Nancey could belong to a different couple.",
       "question": "Q2"
     },
     {
@@ -1302,8 +1451,8 @@
       "subject": "thomas-1759",
       "relation": "possibly_same_as",
       "object": "thomas-bidford",
-      "status": "likely",
-      "reason": "The family history makes this identification.",
+      "status": "weak",
+      "reason": "The book joins the Bidford father to Salford Priors. A Studley resident buried back at Bidford in 1842 fits the reported move, but age 85 suggests birth about 1756–57. A child baptised in November 1759 could have been older than an infant. The 1841 age of 80 can include a birth in 1759 if rounded down. Only the county is given.",
       "evidence": [
         {
           "source": "family-history",
@@ -1316,10 +1465,23 @@
         {
           "source": "fr-000",
           "locator": ""
+        },
+        {
+          "source": "cen-1841-studley",
+          "locator": ""
+        },
+        {
+          "source": "wap-1124",
+          "locator": ""
         }
       ],
-      "counterevidence": [],
-      "gap": "No independently checked document traces the child to the Bidford family.",
+      "counterevidence": [
+        {
+          "source": "fr-5fea6e07f493fd3ce52b7c82",
+          "locator": ""
+        }
+      ],
+      "gap": "The burial gives no origin. Neither a late baptism nor an inaccurate burial age has been demonstrated. A direct link to the Salford household is missing.",
       "question": "Q2"
     },
     {
@@ -1557,6 +1719,10 @@
         {
           "source": "fr-002",
           "locator": ""
+        },
+        {
+          "source": "search-henginton16001800wor-sal-hefi",
+          "locator": "Single indexed match"
         }
       ],
       "counterevidence": [
@@ -1935,7 +2101,7 @@
         }
       ],
       "counterevidence": [],
-      "gap": "No shared residence or direct family evidence.",
+      "gap": "No shared residence or direct family evidence. Later Kinlet entries name Richard and Joan Horton. Do not merge them with the couple in 1659/60.",
       "question": "Q6"
     },
     {
@@ -1986,7 +2152,7 @@
       "relation": "parent_of",
       "object": "elizabeth-monk",
       "status": "strong",
-      "reason": "Father named in the marriage transcript and household.",
+      "reason": "Father named in the marriage transcript and household. The 1861 household calls Elizabeth his daughter and places her future husband there as a lodger.",
       "evidence": [
         {
           "source": "fr-072",
@@ -1995,6 +2161,14 @@
         {
           "source": "family-history",
           "locator": "59"
+        },
+        {
+          "source": "cen-1861-monk-lodger",
+          "locator": ""
+        },
+        {
+          "source": "cen-1841-munk",
+          "locator": ""
         }
       ],
       "counterevidence": [],
@@ -2006,16 +2180,24 @@
       "subject": "mrs-monk",
       "relation": "parent_of",
       "object": "elizabeth-monk",
-      "status": "reported",
-      "reason": "Family history names this parent.",
+      "status": "likely",
+      "reason": "The book identifies the mother as Elizabeth. A probable 1841 Munk household includes Elizabeth aged one and Robert aged four. In 1861 James’s wife is Elizabeth and his children include Elizabeth and Robert.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "59"
+        },
+        {
+          "source": "cen-1841-munk",
+          "locator": ""
+        },
+        {
+          "source": "cen-1861-monk-lodger",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "",
+      "gap": "Daughter is relative to James as head. The older Elizabeth’s county differs between transcripts. Check for a remarriage or the daughter’s baptism.",
       "question": ""
     },
     {
@@ -2092,7 +2274,7 @@
       "relation": "possibly_same_as",
       "object": "mary-spragg",
       "status": "weak",
-      "reason": "Birth date is plausible for the reported wedding.",
+      "reason": "The Maxstoke baptism supplies a Mary Sprag but no connection to Bidford. A possible Studley burial at age 83 in 1844 would imply birth around 1760–61. The 1841 age of 70 fits 1771 if rounded. It also fits several earlier years.",
       "evidence": [
         {
           "source": "fr-058",
@@ -2101,15 +2283,23 @@
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "cen-1841-studley",
+          "locator": ""
         }
       ],
       "counterevidence": [
         {
           "source": "fr-051",
           "locator": ""
+        },
+        {
+          "source": "fr-5e8a0164f493fd37500a7bd9",
+          "locator": ""
         }
       ],
-      "gap": "If baptised as a baby she would have been 14 in April 1786.",
+      "gap": "The 1844 woman is now a poor match for the census. The marriage and origin remain unknown. An infant baptised in June 1771 would still have been about 14 or 15 at Nancey’s baptism.",
       "question": "Q2"
     },
     {
@@ -2903,16 +3093,24 @@
       "subject": "edward",
       "relation": "parent_of",
       "object": "edward-child-florence",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "Florence, 21, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "59-66"
+        },
+        {
+          "source": "cen-1891-turner-street",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.",
       "question": ""
     },
     {
@@ -2920,16 +3118,24 @@
       "subject": "elizabeth-monk",
       "relation": "parent_of",
       "object": "edward-child-florence",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "Florence, 21, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "59-66"
+        },
+        {
+          "source": "cen-1891-turner-street",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.",
       "question": ""
     },
     {
@@ -2971,16 +3177,24 @@
       "subject": "edward",
       "relation": "parent_of",
       "object": "edward-child-fred",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "Fred, 13, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "59-66"
+        },
+        {
+          "source": "cen-1891-turner-street",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.",
       "question": ""
     },
     {
@@ -2988,16 +3202,24 @@
       "subject": "elizabeth-monk",
       "relation": "parent_of",
       "object": "edward-child-fred",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "Fred, 13, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "59-66"
+        },
+        {
+          "source": "cen-1891-turner-street",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.",
       "question": ""
     },
     {
@@ -3005,16 +3227,24 @@
       "subject": "edward",
       "relation": "parent_of",
       "object": "edward-child-harry",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "Harry, 12, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "59-66"
+        },
+        {
+          "source": "cen-1891-turner-street",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.",
       "question": ""
     },
     {
@@ -3022,16 +3252,24 @@
       "subject": "elizabeth-monk",
       "relation": "parent_of",
       "object": "edward-child-harry",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "Harry, 12, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "59-66"
+        },
+        {
+          "source": "cen-1891-turner-street",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The return gives relationships to the head only. The age 61 table on book page 59 appears to refer to a later census.",
       "question": ""
     },
     {
@@ -3039,8 +3277,8 @@
       "subject": "edward",
       "relation": "parent_of",
       "object": "edward-child-george-edward",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "George, 7, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.",
       "evidence": [
         {
           "source": "family-history",
@@ -3053,10 +3291,18 @@
         {
           "source": "bmd-cdeath",
           "locator": ""
+        },
+        {
+          "source": "cen-1891-turner-street",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The return gives relationships to the head only. George’s middle name is absent. The age 61 table on book page 59 appears to refer to a later census.",
       "question": ""
     },
     {
@@ -3064,8 +3310,8 @@
       "subject": "elizabeth-monk",
       "relation": "parent_of",
       "object": "edward-child-george-edward",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "George, 7, appears as a child of Edward in the 1891 Turner Street household. His wife is Elizabeth. The head’s occupation, birthplace and family match the compilation.",
       "evidence": [
         {
           "source": "family-history",
@@ -3078,10 +3324,18 @@
         {
           "source": "bmd-cdeath",
           "locator": ""
+        },
+        {
+          "source": "cen-1891-turner-street",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The return gives relationships to the head only. George’s middle name is absent. The age 61 table on book page 59 appears to refer to a later census.",
       "question": ""
     },
     {
@@ -3157,16 +3411,28 @@
       "subject": "charles",
       "relation": "parent_of",
       "object": "charles-child-martha",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "52-59"
+        },
+        {
+          "source": "cen-1841-houton-p1",
+          "locator": ""
+        },
+        {
+          "source": "wap-1126",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The two repeated census sequences count once and do not state parentage. Seek the baptism.",
       "question": ""
     },
     {
@@ -3174,16 +3440,28 @@
       "subject": "elizabeth-malin",
       "relation": "parent_of",
       "object": "charles-child-martha",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "52-59"
+        },
+        {
+          "source": "cen-1841-houton-p1",
+          "locator": ""
+        },
+        {
+          "source": "wap-1126",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The two repeated census sequences count once and do not state parentage. Seek the baptism.",
       "question": ""
     },
     {
@@ -3225,16 +3503,28 @@
       "subject": "charles",
       "relation": "parent_of",
       "object": "charles-child-elizabeth",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "52-59"
+        },
+        {
+          "source": "cen-1841-houton-p1",
+          "locator": ""
+        },
+        {
+          "source": "wap-1126",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The two repeated census sequences count once and do not state parentage. Seek the baptism.",
       "question": ""
     },
     {
@@ -3242,16 +3532,28 @@
       "subject": "elizabeth-malin",
       "relation": "parent_of",
       "object": "charles-child-elizabeth",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "52-59"
+        },
+        {
+          "source": "cen-1841-houton-p1",
+          "locator": ""
+        },
+        {
+          "source": "wap-1126",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The two repeated census sequences count once and do not state parentage. Seek the baptism.",
       "question": ""
     },
     {
@@ -3259,16 +3561,28 @@
       "subject": "charles",
       "relation": "parent_of",
       "object": "charles-child-charles",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "52-59"
+        },
+        {
+          "source": "cen-1841-houton-p1",
+          "locator": ""
+        },
+        {
+          "source": "wap-1126",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The two repeated census sequences count once and do not state parentage. Seek the baptism.",
       "question": ""
     },
     {
@@ -3276,16 +3590,28 @@
       "subject": "elizabeth-malin",
       "relation": "parent_of",
       "object": "charles-child-charles",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "52-59"
+        },
+        {
+          "source": "cen-1841-houton-p1",
+          "locator": ""
+        },
+        {
+          "source": "wap-1126",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The two repeated census sequences count once and do not state parentage. Seek the baptism.",
       "question": ""
     },
     {
@@ -3293,8 +3619,8 @@
       "subject": "thomas-bidford",
       "relation": "parent_of",
       "object": "thomas-bidford-child-john",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "The 1788-05-18 Bidford baptism names Thos and Mary Houton as parents of John, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
@@ -3306,16 +3632,16 @@
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The father’s name is recorded. His birthplace is unknown. The Houton spelling and identification with the later Houghton family still need checking.",
+      "question": "Q2"
     },
     {
       "id": "C121",
       "subject": "mary-spragg",
       "relation": "parent_of",
       "object": "thomas-bidford-child-john",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "The 1788-05-18 Bidford baptism names Thos and Mary Houton as parents of John, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
@@ -3327,118 +3653,142 @@
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified. The Houton spelling and identification with the later Houghton family still need checking.",
+      "question": "Q2"
     },
     {
       "id": "C122",
       "subject": "thomas-bidford",
       "relation": "parent_of",
       "object": "thomas-bidford-child-edward",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1790-03-21 Bidford baptism names Thomas and Mary Houghton as parents of Edward, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "fr-60585a2bf493fd3b402c695b",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The father’s name is recorded. His birthplace is unknown.",
+      "question": "Q2"
     },
     {
       "id": "C123",
       "subject": "mary-spragg",
       "relation": "parent_of",
       "object": "thomas-bidford-child-edward",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1790-03-21 Bidford baptism names Thomas and Mary Houghton as parents of Edward, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "fr-60585a2bf493fd3b402c695b",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified.",
+      "question": "Q2"
     },
     {
       "id": "C124",
       "subject": "thomas-bidford",
       "relation": "parent_of",
       "object": "thomas-bidford-child-job",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1792-02-28 Bidford baptism names Thomas and Mary Houghton as parents of Job, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "fr-60585a30f493fd3b402c6a85",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The father’s name is recorded. His birthplace is unknown.",
+      "question": "Q2"
     },
     {
       "id": "C125",
       "subject": "mary-spragg",
       "relation": "parent_of",
       "object": "thomas-bidford-child-job",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1792-02-28 Bidford baptism names Thomas and Mary Houghton as parents of Job, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "fr-60585a30f493fd3b402c6a85",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified.",
+      "question": "Q2"
     },
     {
       "id": "C126",
       "subject": "thomas-bidford",
       "relation": "parent_of",
       "object": "thomas-bidford-child-william",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1793-10-10 Bidford baptism names Thomas and Mary Houghton as parents of William, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "fr-60585a33f493fd3b402c6b7f",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The father’s name is recorded. His birthplace is unknown.",
+      "question": "Q2"
     },
     {
       "id": "C127",
       "subject": "mary-spragg",
       "relation": "parent_of",
       "object": "thomas-bidford-child-william",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1793-10-10 Bidford baptism names Thomas and Mary Houghton as parents of William, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "fr-60585a33f493fd3b402c6b7f",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified.",
+      "question": "Q2"
     },
     {
       "id": "C128",
       "subject": "thomas-bidford",
       "relation": "parent_of",
       "object": "thomas-bidford-child-robert",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1797-10-29 Bidford baptism names Thomas and Mary Houghton as parents of Robert, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
@@ -3450,16 +3800,16 @@
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The father’s name is recorded. His birthplace is unknown.",
+      "question": "Q2"
     },
     {
       "id": "C129",
       "subject": "mary-spragg",
       "relation": "parent_of",
       "object": "thomas-bidford-child-robert",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1797-10-29 Bidford baptism names Thomas and Mary Houghton as parents of Robert, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
@@ -3471,118 +3821,142 @@
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified.",
+      "question": "Q2"
     },
     {
       "id": "C130",
       "subject": "thomas-bidford",
       "relation": "parent_of",
       "object": "thomas-bidford-child-joseph",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Joseph, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "fr-685a333386557483f7a213a5",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The father’s name is recorded. His birthplace is unknown.",
+      "question": "Q2"
     },
     {
       "id": "C131",
       "subject": "mary-spragg",
       "relation": "parent_of",
       "object": "thomas-bidford-child-joseph",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1801-10-18 Bidford baptism names Thomas and Mary Houghton as parents of Joseph, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "fr-685a333386557483f7a213a5",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified.",
+      "question": "Q2"
     },
     {
       "id": "C132",
       "subject": "thomas-bidford",
       "relation": "parent_of",
       "object": "thomas-bidford-child-richard",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1803-10-09 Bidford baptism names Thomas and Mary Houghton as parents of Richard, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "fr-685a333586557483f7a214f9",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The father’s name is recorded. His birthplace is unknown.",
+      "question": "Q2"
     },
     {
       "id": "C133",
       "subject": "mary-spragg",
       "relation": "parent_of",
       "object": "thomas-bidford-child-richard",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1803-10-09 Bidford baptism names Thomas and Mary Houghton as parents of Richard, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "fr-685a333586557483f7a214f9",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified.",
+      "question": "Q2"
     },
     {
       "id": "C134",
       "subject": "thomas-bidford",
       "relation": "parent_of",
       "object": "thomas-bidford-child-mary",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1806-01-19 Bidford baptism names Thomas and Mary Houghton as parents of Mary, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "fr-685a333886557483f7a21762",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The father’s name is recorded. His birthplace is unknown.",
+      "question": "Q2"
     },
     {
       "id": "C135",
       "subject": "mary-spragg",
       "relation": "parent_of",
       "object": "thomas-bidford-child-mary",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1806-01-19 Bidford baptism names Thomas and Mary Houghton as parents of Mary, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "fr-685a333886557483f7a21762",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified.",
+      "question": "Q2"
     },
     {
       "id": "C136",
       "subject": "thomas-bidford",
       "relation": "parent_of",
       "object": "thomas-bidford-child-nanny",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1809-04-23 Bidford baptism names Thomas and Mary Houghton as parents of Nanny, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
@@ -3594,16 +3968,16 @@
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The father’s name is recorded. His birthplace is unknown.",
+      "question": "Q2"
     },
     {
       "id": "C137",
       "subject": "mary-spragg",
       "relation": "parent_of",
       "object": "thomas-bidford-child-nanny",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "recorded",
+      "reason": "The 1809-04-23 Bidford baptism names Thomas and Mary Houghton as parents of Nanny, matching the family book. Other local households are distinguishable by parent names.",
       "evidence": [
         {
           "source": "family-history",
@@ -3615,8 +3989,8 @@
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The mother is recorded as Mary. Her maiden surname remains unverified.",
+      "question": "Q2"
     },
     {
       "id": "C138",
@@ -3624,16 +3998,32 @@
       "relation": "parent_of",
       "object": "thomas-bidford-child-thomas",
       "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "reason": "Child named in the family compilation. Two Thomas and Mary pairs share a dwelling. A later George, needlemaker, named his father as Thomas, labourer.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "cen-1841-studley",
+          "locator": ""
+        },
+        {
+          "source": "wap-1124",
+          "locator": ""
+        },
+        {
+          "source": "fr-685adf9b86557483f7e5bd1d",
+          "locator": ""
+        },
+        {
+          "source": "fr-616a911cf493fd642f90ec23",
+          "locator": "122"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The 1841 census does not call the two men father and son. George’s wedding names no grandfather.",
+      "question": "Q2"
     },
     {
       "id": "C139",
@@ -3641,16 +4031,32 @@
       "relation": "parent_of",
       "object": "thomas-bidford-child-thomas",
       "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "reason": "Child named in the family compilation. Two Thomas and Mary pairs share a dwelling. A later George, needlemaker, named his father as Thomas, labourer.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "cen-1841-studley",
+          "locator": ""
+        },
+        {
+          "source": "wap-1124",
+          "locator": ""
+        },
+        {
+          "source": "fr-685adf9b86557483f7e5bd1d",
+          "locator": ""
+        },
+        {
+          "source": "fr-616a911cf493fd642f90ec23",
+          "locator": "122"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
-      "question": ""
+      "gap": "The 1841 census does not call the two men father and son. George’s wedding names no grandfather.",
+      "question": "Q2"
     },
     {
       "id": "C140",
@@ -3759,26 +4165,258 @@
       "subject": "thomas-bidford-child-john",
       "relation": "parent_of",
       "object": "jesse-father",
-      "status": "reported",
-      "reason": "Family history traces William to John and Esther.",
+      "status": "likely",
+      "reason": "William the mason named John Houghton, labourer, as his father at his 1846 marriage, consistent with the book. Two local William baptisms name Job and William instead.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "16"
+        },
+        {
+          "source": "fr-6057695bf493fd2c2dc64ecf",
+          "locator": ""
+        },
+        {
+          "source": "fr-685a335b86557483f7a22ab8",
+          "locator": ""
+        },
+        {
+          "source": "fr-685a336186557483f7a22d18",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "",
-      "question": ""
+      "gap": "Find the Long Marston baptism. Several men could share the father’s name.",
+      "question": "Q2"
     },
     {
       "id": "C147",
       "subject": "jesse-father",
       "relation": "parent_of",
       "object": "jesse",
-      "status": "reported",
-      "reason": "The book calls Jesse the second son of William and Eliza.",
+      "status": "likely",
+      "reason": "Jesse’s 1851 Bidford baptism names William and Eliza and describes William as a mason. Those details agree with the 1846 wedding and the book’s 1861 household.",
       "evidence": [
+        {
+          "source": "family-history",
+          "locator": "16"
+        },
+        {
+          "source": "family-history",
+          "locator": "19"
+        },
+        {
+          "source": "fr-685a32c186557483f7a1cdb8",
+          "locator": ""
+        },
+        {
+          "source": "fr-6057695bf493fd2c2dc64ecf",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "The transcript marks Jesse F while the family book says son. Inspect entry 24 before resolving that conflict.",
+      "question": "Q2"
+    },
+    {
+      "id": "C148",
+      "subject": "jesse",
+      "relation": "married_to",
+      "object": "emily",
+      "status": "strong",
+      "reason": "The Bell Inn return explicitly calls Emily the wife of Jesse. Both are Bidford-born, with the occupations and place reported in the book. This supports the joint 1886 civil index page despite the second couple.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "19"
+        },
+        {
+          "source": "bmd-bell-page",
+          "locator": ""
+        },
+        {
+          "source": "wcro-cr1596-box-145-6-11",
+          "locator": ""
+        },
+        {
+          "source": "cen-1891-bell-inn",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "The census does not give Emily’s maiden name. A certificate would verify the exact marriage and fathers.",
+      "question": "Q2"
+    },
+    {
+      "id": "C149",
+      "subject": "thomas-bidford-child-richard",
+      "relation": "parent_of",
+      "object": "stephen",
+      "status": "strong",
+      "reason": "The 1837 Bidford baptism names Richard and Elizabeth, labourer household. Their 1824 wedding and the reported 1851 census with Stephen aged 14 agree on family and place. Stephen was 4 in the 1841 group with Richd and Elizabeth.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "69-71"
+        },
+        {
+          "source": "fr-685a337e86557483f7a23d3d",
+          "locator": ""
+        },
+        {
+          "source": "fr-60197ea5f493fde760cb9a72",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "69"
+        },
+        {
+          "source": "cen-1841-richard",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Identification with the 1891 groom is a separate question. His reported age differs.",
+      "question": "Q2"
+    },
+    {
+      "id": "C150",
+      "subject": "thomas-bidford-child-john",
+      "relation": "married_to",
+      "object": "esther-marshall",
+      "status": "strong",
+      "reason": "John Houghton and Esther Marshall married at Bidford on 1812-10-19. Both names, parish and year agree with the book.",
+      "evidence": [
+        {
+          "source": "fr-60070bf5f493fd5e971f163b",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "2"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Thomas Houghton witnessed the wedding with Ruth Marshall. His relationship is unspecified.",
+      "question": "Q2"
+    },
+    {
+      "id": "C151",
+      "subject": "thomas-bidford-child-job",
+      "relation": "married_to",
+      "object": "mary-falknor",
+      "status": "strong",
+      "reason": "Job Houghton and Mary Falknor married at Bidford on 1819-11-08. Both names, parish and year agree with the book. The 1841 group includes Job and Mary, both 45.",
+      "evidence": [
+        {
+          "source": "fr-60197ea0f493fde760cb99b9",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "29"
+        },
+        {
+          "source": "fr-60269329f493fd4287591039",
+          "locator": ""
+        },
+        {
+          "source": "cen-1841-job",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "The 1840 groom of the same name was aged 26 and named John as his father. He belongs to a later generation.",
+      "question": "Q2"
+    },
+    {
+      "id": "C152",
+      "subject": "thomas-bidford-child-richard",
+      "relation": "married_to",
+      "object": "elizabeth-ward",
+      "status": "strong",
+      "reason": "Richard Houghton and Elizabeth Ward married at Bidford on 1824-01-29. Both names, parish and year agree with the book. Stephen was 4 in the 1841 group with Richd and Elizabeth.",
+      "evidence": [
+        {
+          "source": "fr-60197ea5f493fde760cb9a72",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "69"
+        },
+        {
+          "source": "cen-1841-richard",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Witness Joseph Houghton could be Richard’s brother, but the entry gives no relationship.",
+      "question": "Q2"
+    },
+    {
+      "id": "C153",
+      "subject": "jesse-father",
+      "relation": "married_to",
+      "object": "eliza-edkins",
+      "status": "strong",
+      "reason": "William Houghton and Eliza Edkins married at Bidford on 1846-02-23. Both names, parish and year agree with the book.",
+      "evidence": [
+        {
+          "source": "fr-6057695bf493fd2c2dc64ecf",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "16"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "William was a mason. Both fathers are named. His age of 22 implies a slightly earlier birth than the book’s estimate.",
+      "question": "Q2"
+    },
+    {
+      "id": "C154",
+      "subject": "esther-marshall",
+      "relation": "parent_of",
+      "object": "jesse-father",
+      "status": "reported",
+      "reason": "The book names Esther Marshall as William’s mother. Her marriage to John is recorded and William’s wedding names John, but neither wedding names William’s mother.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "16"
+        },
+        {
+          "source": "fr-60070bf5f493fd5e971f163b",
+          "locator": ""
+        },
+        {
+          "source": "fr-6057695bf493fd2c2dc64ecf",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Seek the baptism near Long Marston.",
+      "question": "Q2"
+    },
+    {
+      "id": "C155",
+      "subject": "eliza-edkins",
+      "relation": "parent_of",
+      "object": "jesse",
+      "status": "likely",
+      "reason": "Jesse’s 1851 Bidford baptism names William and Eliza and describes William as a mason. Those details agree with the 1846 wedding and the book’s 1861 household.",
+      "evidence": [
+        {
+          "source": "fr-685a32c186557483f7a1cdb8",
+          "locator": ""
+        },
+        {
+          "source": "fr-6057695bf493fd2c2dc64ecf",
+          "locator": ""
+        },
         {
           "source": "family-history",
           "locator": "16"
@@ -3789,41 +4427,215 @@
         }
       ],
       "counterevidence": [],
-      "gap": "",
-      "question": ""
+      "gap": "The transcript marks Jesse F while the family book says son. Inspect entry 24 before resolving that conflict.",
+      "question": "Q2"
     },
     {
-      "id": "C148",
-      "subject": "jesse",
-      "relation": "married_to",
-      "object": "emily",
-      "status": "reported",
-      "reason": "Reported 1886 marriage.",
-      "evidence": [
-        {
-          "source": "family-history",
-          "locator": "19"
-        }
-      ],
-      "counterevidence": [],
-      "gap": "",
-      "question": ""
-    },
-    {
-      "id": "C149",
-      "subject": "thomas-bidford-child-richard",
+      "id": "C156",
+      "subject": "elizabeth-ward",
       "relation": "parent_of",
       "object": "stephen",
-      "status": "reported",
-      "reason": "The book places Stephen in Richard’s family.",
+      "status": "strong",
+      "reason": "The 1837 Bidford baptism names Richard and Elizabeth, labourer household. Their 1824 wedding and the reported 1851 census with Stephen aged 14 agree on family and place. Stephen was 4 in the 1841 group with Richd and Elizabeth.",
       "evidence": [
         {
+          "source": "fr-685a337e86557483f7a23d3d",
+          "locator": ""
+        },
+        {
+          "source": "fr-60197ea5f493fde760cb9a72",
+          "locator": ""
+        },
+        {
           "source": "family-history",
-          "locator": "69-71"
+          "locator": "69"
+        },
+        {
+          "source": "cen-1841-richard",
+          "locator": ""
         }
       ],
       "counterevidence": [],
-      "gap": "",
+      "gap": "Identification with the 1891 groom is a separate question. His reported age differs.",
+      "question": "Q2"
+    },
+    {
+      "id": "C157",
+      "subject": "thomas-bidford",
+      "relation": "possibly_same_as",
+      "object": "thomas-1842",
+      "status": "likely",
+      "reason": "A Thomas of Studley was buried at Bidford in February 1842. The family book points to a Studley household and a possible 1842 death. The district index fits the quarter. Other Bidford Thomas burials in 1827–36 were children. The 1841 Tomms Town group includes Thomas Haughton aged 80. If rounded down, an age of 84 could fit the following February’s burial.",
+      "evidence": [
+        {
+          "source": "fr-5fea6e07f493fd3ce52b7c82",
+          "locator": ""
+        },
+        {
+          "source": "bmd-thomas-alcester",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "1"
+        },
+        {
+          "source": "fr-5fea6dadf493fd3ce52b7765",
+          "locator": ""
+        },
+        {
+          "source": "fr-5fea6dcef493fd3ce52b7915",
+          "locator": ""
+        },
+        {
+          "source": "fr-5fea6ddaf493fd3ce52b79fa",
+          "locator": ""
+        },
+        {
+          "source": "fr-5fea6dddf493fd3ce52b7a33",
+          "locator": ""
+        },
+        {
+          "source": "cen-1841-studley",
+          "locator": ""
+        },
+        {
+          "source": "wap-1124",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Verify household boundaries and obtain the death informant. Neither source names Charles as his child.",
+      "question": "Q2"
+    },
+    {
+      "id": "C158",
+      "subject": "mary-spragg",
+      "relation": "possibly_same_as",
+      "object": "mary-1844",
+      "status": "very-weak",
+      "reason": "The burial is in the right parish, but the new census comparison cuts against this identification. Mary Haughton was listed at Tomms Town as 70 in June 1841. Even if 74, she could only have been about 77–78 in September 1844.",
+      "evidence": [
+        {
+          "source": "fr-5e8a0164f493fd37500a7bd9",
+          "locator": ""
+        },
+        {
+          "source": "bmd-alcester-deaths",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "1"
+        },
+        {
+          "source": "fr-5eaebdc0f493fd32a8ad8c28",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "fr-058",
+          "locator": ""
+        },
+        {
+          "source": "cen-1841-studley",
+          "locator": ""
+        },
+        {
+          "source": "wap-1124",
+          "locator": ""
+        }
+      ],
+      "gap": "The burial gives 83 and Littlewood Green. Seek another Mary and verify the informant before assigning either woman.",
+      "question": "Q2"
+    },
+    {
+      "id": "C159",
+      "subject": "james",
+      "relation": "married_to",
+      "object": "mrs-monk",
+      "status": "recorded",
+      "reason": "James Monk is the head and Elizabeth is explicitly his wife on the 1861 return. The earlier Munk group is compatible.",
+      "evidence": [
+        {
+          "source": "cen-1861-monk-lodger",
+          "locator": ""
+        },
+        {
+          "source": "cen-1841-munk",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Their relationship is explicit. The census does not name the bride’s maiden surname.",
+      "question": ""
+    },
+    {
+      "id": "C160",
+      "subject": "elizabeth-jennings",
+      "relation": "possibly_same_as",
+      "object": "mrs-monk",
+      "status": "weak",
+      "reason": "The 1836 Handsworth marriage is of James Monk to Elizabeth Jennings before the apparent children. Names and geography fit. The couple’s daughter later married in the same parish.",
+      "evidence": [
+        {
+          "source": "fr-monk-jennings",
+          "locator": ""
+        },
+        {
+          "source": "cen-1841-munk",
+          "locator": ""
+        },
+        {
+          "source": "cen-1861-monk-lodger",
+          "locator": ""
+        },
+        {
+          "source": "fr-072",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "The marriage names no parents or occupation. Neither census supplies a maiden name. Seek a child’s birth record before adopting Jennings.",
+      "question": ""
+    },
+    {
+      "id": "C161",
+      "subject": "james",
+      "relation": "parent_of",
+      "object": "robert-monk",
+      "status": "recorded",
+      "reason": "Robert Monk, 23, pocket book maker, is explicitly a son of James in 1861.",
+      "evidence": [
+        {
+          "source": "cen-1861-monk-lodger",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "The earlier Robert Munk is a plausible match, with a small age difference.",
+      "question": ""
+    },
+    {
+      "id": "C162",
+      "subject": "mrs-monk",
+      "relation": "parent_of",
+      "object": "robert-monk",
+      "status": "likely",
+      "reason": "Robert appears with both Elizabeths in 1841 and 1861. The latter lists him as son of the head and the older Elizabeth as wife.",
+      "evidence": [
+        {
+          "source": "cen-1841-munk",
+          "locator": ""
+        },
+        {
+          "source": "cen-1861-monk-lodger",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "No direct statement identifying the mother. Check the birth or baptism.",
       "question": ""
     }
   ],
@@ -4886,6 +5698,542 @@
       "sources": [
         {
           "source": "bmd-bd",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E063",
+      "when": "1790-03-21",
+      "kind": "baptism",
+      "where": "Bidford on Avon",
+      "participants": [
+        "thomas-bidford-child-edward",
+        "thomas-bidford",
+        "mary-spragg"
+      ],
+      "description": "Edward · Thomas and Mary Houghton. No maiden name supplied.",
+      "sources": [
+        {
+          "source": "fr-60585a2bf493fd3b402c695b",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E064",
+      "when": "1792-02-28",
+      "kind": "baptism",
+      "where": "Bidford on Avon",
+      "participants": [
+        "thomas-bidford-child-job",
+        "thomas-bidford",
+        "mary-spragg"
+      ],
+      "description": "Job · Thomas and Mary Houghton. No maiden name supplied.",
+      "sources": [
+        {
+          "source": "fr-60585a30f493fd3b402c6a85",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E065",
+      "when": "1793-10-10",
+      "kind": "baptism",
+      "where": "Bidford on Avon",
+      "participants": [
+        "thomas-bidford-child-william",
+        "thomas-bidford",
+        "mary-spragg"
+      ],
+      "description": "William · Thomas and Mary Houghton. No maiden name supplied.",
+      "sources": [
+        {
+          "source": "fr-60585a33f493fd3b402c6b7f",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E066",
+      "when": "1797-10-29",
+      "kind": "baptism",
+      "where": "Bidford on Avon",
+      "participants": [
+        "thomas-bidford-child-robert",
+        "thomas-bidford",
+        "mary-spragg"
+      ],
+      "description": "Robert · Thomas and Mary Houghton. No maiden name supplied.",
+      "sources": [
+        {
+          "source": "fr-009",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E067",
+      "when": "1801-10-18",
+      "kind": "baptism",
+      "where": "Bidford on Avon",
+      "participants": [
+        "thomas-bidford-child-joseph",
+        "thomas-bidford",
+        "mary-spragg"
+      ],
+      "description": "Joseph · Thomas and Mary Houghton. No maiden name supplied.",
+      "sources": [
+        {
+          "source": "fr-685a333386557483f7a213a5",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E068",
+      "when": "1803-10-09",
+      "kind": "baptism",
+      "where": "Bidford on Avon",
+      "participants": [
+        "thomas-bidford-child-richard",
+        "thomas-bidford",
+        "mary-spragg"
+      ],
+      "description": "Richard · Thomas and Mary Houghton. No maiden name supplied.",
+      "sources": [
+        {
+          "source": "fr-685a333586557483f7a214f9",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E069",
+      "when": "1806-01-19",
+      "kind": "baptism",
+      "where": "Bidford on Avon",
+      "participants": [
+        "thomas-bidford-child-mary",
+        "thomas-bidford",
+        "mary-spragg"
+      ],
+      "description": "Mary · Thomas and Mary Houghton. No maiden name supplied.",
+      "sources": [
+        {
+          "source": "fr-685a333886557483f7a21762",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E070",
+      "when": "1812-10-19",
+      "kind": "marriage",
+      "where": "Bidford on Avon",
+      "participants": [
+        "thomas-bidford-child-john",
+        "esther-marshall"
+      ],
+      "description": "John Houghton and Esther Marshall. Thomas Houghton witnessed the wedding with Ruth Marshall. His relationship is unspecified.",
+      "sources": [
+        {
+          "source": "fr-60070bf5f493fd5e971f163b",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E071",
+      "when": "1819-11-08",
+      "kind": "marriage",
+      "where": "Bidford on Avon",
+      "participants": [
+        "thomas-bidford-child-job",
+        "mary-falknor"
+      ],
+      "description": "Job Houghton and Mary Falknor. The 1840 groom of the same name was aged 26 and named John as his father. He belongs to a later generation.",
+      "sources": [
+        {
+          "source": "fr-60197ea0f493fde760cb99b9",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E072",
+      "when": "1824-01-29",
+      "kind": "marriage",
+      "where": "Bidford on Avon",
+      "participants": [
+        "thomas-bidford-child-richard",
+        "elizabeth-ward"
+      ],
+      "description": "Richard Houghton and Elizabeth Ward. Witness Joseph Houghton could be Richard’s brother, but the entry gives no relationship.",
+      "sources": [
+        {
+          "source": "fr-60197ea5f493fde760cb9a72",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E073",
+      "when": "1846-02-23",
+      "kind": "marriage",
+      "where": "Bidford on Avon",
+      "participants": [
+        "jesse-father",
+        "eliza-edkins"
+      ],
+      "description": "William Houghton and Eliza Edkins. William was a mason. Both fathers are named. His age of 22 implies a slightly earlier birth than the book’s estimate.",
+      "sources": [
+        {
+          "source": "fr-6057695bf493fd2c2dc64ecf",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E074",
+      "when": "1842-02-12",
+      "kind": "burial",
+      "where": "Bidford on Avon",
+      "participants": [
+        "thomas-1842"
+      ],
+      "description": "St Laurence, entry 703. Thomas Houghton of Studley, 85. The date is the burial, not a documented date of death.",
+      "sources": [
+        {
+          "source": "fr-5fea6e07f493fd3ce52b7c82",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E075",
+      "when": "1842 Q1",
+      "kind": "possible death index",
+      "where": "Alcester",
+      "participants": [
+        "thomas-1842"
+      ],
+      "description": "Thomas Houghton, volume 16, page 137. John appears separately on page 127.",
+      "sources": [
+        {
+          "source": "bmd-thomas-alcester",
+          "locator": ""
+        },
+        {
+          "source": "bmd-alcester-deaths",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E076",
+      "when": "1844-09-30",
+      "kind": "burial",
+      "where": "Studley",
+      "participants": [
+        "mary-1844"
+      ],
+      "description": "Entry 344, Mary Houghton of Littlewood Green, 83.",
+      "sources": [
+        {
+          "source": "fr-5e8a0164f493fd37500a7bd9",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E077",
+      "when": "1844 Q3",
+      "kind": "possible death index",
+      "where": "Alcester",
+      "participants": [
+        "mary-1844"
+      ],
+      "description": "Mary Houghton, volume 16, page 105. Distinct from Mary Ann in Q2.",
+      "sources": [
+        {
+          "source": "bmd-alcester-deaths",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E078",
+      "when": "1837-01-22",
+      "kind": "baptism",
+      "where": "Bidford on Avon",
+      "participants": [
+        "stephen",
+        "thomas-bidford-child-richard",
+        "elizabeth-ward"
+      ],
+      "description": "Stephen, parents Richard and Elizabeth. Father a labourer.",
+      "sources": [
+        {
+          "source": "fr-685a337e86557483f7a23d3d",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E079",
+      "when": "1851-05-11",
+      "kind": "baptism",
+      "where": "Bidford on Avon",
+      "participants": [
+        "jesse",
+        "jesse-father",
+        "eliza-edkins"
+      ],
+      "description": "Entry 24, William and Eliza, mason. Check the sex field F against the image.",
+      "sources": [
+        {
+          "source": "fr-685a32c186557483f7a1cdb8",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E080",
+      "when": "1884",
+      "kind": "court summons",
+      "where": "Bell Inn, Salford Priors",
+      "participants": [
+        "jesse"
+      ],
+      "description": "A £10 loan claim names Jesse at the inn. The catalogue gives no outcome.",
+      "sources": [
+        {
+          "source": "wcro-cr1596-box-145-6-11",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E081",
+      "when": "1886 Q2",
+      "kind": "marriage index",
+      "where": "Alcester",
+      "participants": [
+        "jesse",
+        "emily"
+      ],
+      "description": "Jesse Houghton and Emily Hendly indexed on 6d 909 with two other people.",
+      "sources": [
+        {
+          "source": "bmd-bell-page",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "19"
+        }
+      ]
+    },
+    {
+      "id": "E082",
+      "when": "1898–1902",
+      "kind": "building agreement",
+      "where": "Bidford on Avon",
+      "participants": [
+        "jesse"
+      ],
+      "description": "Jesse Houghton, stonemason, and a builder contracted for a cottage by the Stone Barn. The related market gardener’s day book has a tentative attribution.",
+      "sources": [
+        {
+          "source": "wcro-cr2191-4",
+          "locator": ""
+        },
+        {
+          "source": "wcro-cr2191-3",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E083",
+      "when": "1841-06-06",
+      "kind": "census transcription",
+      "where": "Tomms Town, Studley",
+      "participants": [
+        "thomas-bidford",
+        "mary-spragg",
+        "thomas-bidford-child-thomas"
+      ],
+      "description": "Probable group, Haughton spelling. Thomas 45, Mary 45, George 13, William 2, Thomas 80 and Mary 70. No stated relationships. HO107/1124, book 10, folio 5, pp. 2–3.",
+      "sources": [
+        {
+          "source": "cen-1841-studley",
+          "locator": ""
+        },
+        {
+          "source": "wap-1124",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E084",
+      "when": "1841-06-06",
+      "kind": "census transcription",
+      "where": "Bidford on Avon",
+      "participants": [
+        "charles",
+        "elizabeth-malin",
+        "edward",
+        "charles-child-martha",
+        "charles-child-elizabeth",
+        "charles-child-charles"
+      ],
+      "description": "Charles Houton 41 and Elizebeth 42 with Martha 13, Elizebeth 8, Charles 6 and Edward 3. Repeated sequence under HO107/1126. Count once.",
+      "sources": [
+        {
+          "source": "cen-1841-houton-p1",
+          "locator": ""
+        },
+        {
+          "source": "cen-1841-houton-p11",
+          "locator": ""
+        },
+        {
+          "source": "wap-1126",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E085",
+      "when": "1841-06-06",
+      "kind": "census transcription",
+      "where": "Bidford on Avon",
+      "participants": [
+        "thomas-bidford-child-job",
+        "mary-falknor"
+      ],
+      "description": "Job and Mary, both 45, folio 14 p. 20. Compare the 1819 wedding.",
+      "sources": [
+        {
+          "source": "cen-1841-job",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E086",
+      "when": "1841-06-06",
+      "kind": "census transcription",
+      "where": "Bidford on Avon",
+      "participants": [
+        "thomas-bidford-child-richard",
+        "elizabeth-ward",
+        "stephen"
+      ],
+      "description": "Richd and Elizabeth, both 40, with Stephen, 4, on folio 14 p. 21. Compare his 1837 baptism.",
+      "sources": [
+        {
+          "source": "cen-1841-richard",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E087",
+      "when": "1841-06-06",
+      "kind": "census transcription",
+      "where": "Livery St, Birmingham",
+      "participants": [
+        "james",
+        "mrs-monk",
+        "robert-monk",
+        "elizabeth-monk"
+      ],
+      "description": "Likely family under Munk. James 28, groom, Elizabeth 33, Robert 4, Elizabeth 1 and Mary 3. The older Elizabeth’s county differs from 1861.",
+      "sources": [
+        {
+          "source": "cen-1841-munk",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E088",
+      "when": "1861-04-07",
+      "kind": "census transcription",
+      "where": "Grosvenor St West, Birmingham",
+      "participants": [
+        "james",
+        "mrs-monk",
+        "robert-monk",
+        "elizabeth-monk",
+        "edward"
+      ],
+      "description": "RG9/2130, folio 57, page 6. Edward from Bidford lodged with the Monks. James, born in Kinlet, was an omnibus coachman. Elizabeth junior was a stay maker.",
+      "sources": [
+        {
+          "source": "cen-1861-monk-lodger",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E089",
+      "when": "1836-02-09",
+      "kind": "marriage",
+      "where": "Handsworth",
+      "participants": [
+        "elizabeth-jennings"
+      ],
+      "description": "Elizabeth Jennings married a James Monk. Witnesses William Monk and Mary Turner. Link to the Birmingham household is tentative.",
+      "sources": [
+        {
+          "source": "fr-monk-jennings",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E090",
+      "when": "1891-04-05",
+      "kind": "census transcription",
+      "where": "73 Turner St, Aston",
+      "participants": [
+        "edward",
+        "elizabeth-monk",
+        "robert",
+        "edward-child-florence",
+        "edward-child-fred",
+        "edward-child-harry",
+        "edward-child-george-edward"
+      ],
+      "description": "RG12/2408, folio 110 p. 32. Edward 51, Elizabeth 50, Florence 21, Robert 18, Fred 13, Harry 12 and George 7. Check the M fields for Robert and Florence.",
+      "sources": [
+        {
+          "source": "cen-1891-turner-street",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E091",
+      "when": "1891-04-05",
+      "kind": "census transcription",
+      "where": "Bell Inn, Salford",
+      "participants": [
+        "jesse",
+        "emily",
+        "stephen"
+      ],
+      "description": "RG12/2483, folio 47 p. 4. Jesse 39 licensed victualler, Emily 37 wife, Mary A Gardiner 27 barmaid, Stephen Houghton 50 widowed groom. The groom’s identity remains uncertain.",
+      "sources": [
+        {
+          "source": "cen-1891-bell-inn",
           "locator": ""
         }
       ]

@@ -1,0 +1,83 @@
+{
+  "location": {
+    "Census": "1891",
+    "County": "Warwickshire (WAR)",
+    "District": "Alcester",
+    "Civil Parish": "Salford",
+    "Ecclesiastical Parish": "Salford",
+    "Piece": "2483",
+    "Enumeration District": "4",
+    "Folio": "47",
+    "Page": "4",
+    "Schedule": "31",
+    "House Number": "",
+    "House or Street Name": "Bell Inn"
+  },
+  "rows": [
+    [
+      "HOUGHTON",
+      "Jesse",
+      "Head",
+      "M",
+      "M",
+      "39",
+      "Licenced Victualler(Em'er)",
+      "Warwickshire",
+      "Bidford",
+      "",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "Emily",
+      "Wife",
+      "M",
+      "F",
+      "37",
+      "-",
+      "Warwickshire",
+      "Bidford",
+      "",
+      ""
+    ],
+    [
+      "GARDINER",
+      "Mary A",
+      "Asstnt",
+      "S",
+      "F",
+      "27",
+      "Bar-Maid Inn",
+      "Warwickshire",
+      "Bidford",
+      "",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "Stephen",
+      "Servnt",
+      "W",
+      "M",
+      "50",
+      "Groom(Em'ee)",
+      "Warwickshire",
+      "Bidford",
+      "",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Relationship",
+    "Marital Status",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Birth Place",
+    "Disability",
+    "Notes"
+  ]
+}

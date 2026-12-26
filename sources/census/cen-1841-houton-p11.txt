@@ -1,0 +1,88 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Stratford",
+    "Civil Parish": "Bidford",
+    "Piece": "1126",
+    "Enumeration District": "2",
+    "Folio": "28",
+    "Page": "11",
+    "House Number": "",
+    "House or Street Name": "Bidford"
+  },
+  "rows": [
+    [
+      "HOUTON",
+      "Charles",
+      "M",
+      "41",
+      "Ag Lab",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HOUTON",
+      "Elizebeth",
+      "F",
+      "42",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HOUTON",
+      "Martha",
+      "F",
+      "13",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HOUTON",
+      "Elizebeth",
+      "F",
+      "8",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HOUTON",
+      "Charles",
+      "M",
+      "6",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HOUTON",
+      "Edward",
+      "M",
+      "3",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "MEYLIN",
+      "Mary",
+      "F",
+      "48",
+      "",
+      "Warwickshire",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ]
+}

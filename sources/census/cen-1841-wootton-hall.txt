@@ -1,0 +1,34 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Alcester",
+    "Civil Parish": "Wootton Wawen",
+    "Piece": "1124",
+    "Enumeration District": "2",
+    "Folio": "22",
+    "Page": "15",
+    "House Number": "",
+    "House or Street Name": "Wootton Hall"
+  },
+  "rows": [
+    [
+      "HOUGHTON",
+      "Mary",
+      "F",
+      "70",
+      "Charewoman",
+      "Warwickshire",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ]
+}

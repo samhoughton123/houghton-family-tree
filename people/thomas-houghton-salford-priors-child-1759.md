@@ -66,13 +66,15 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-### [Thomas Houghton](thomas-houghton-bidford-father-1799.md) · likely · [C020](../research/investigations/claims/C020.md)
+### [Thomas Houghton](thomas-houghton-bidford-father-1799.md) · weak · [C020](../research/investigations/claims/C020.md)
 
-The family history makes this identification.
+The book joins the Bidford father to Salford Priors. A Studley resident buried back at Bidford in 1842 fits the reported move, but age 85 suggests birth about 1756–57. A child baptised in November 1759 could have been older than an infant. The 1841 age of 80 can include a birth in 1759 if rounded down. Only the county is given.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-000](../sources/freereg/entries/fr-000.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-000](../sources/freereg/entries/fr-000.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md)
 
-**Open point**  No independently checked document traces the child to the Bidford family.
+**Compare** [fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md)
+
+**Open point**  The burial gives no origin. Neither a late baptism nor an inaccurate burial age has been demonstrated. A direct link to the Salford household is missing.
 
 [Investigation Q2](../research/questions.md#q2)
 

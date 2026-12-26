@@ -50,7 +50,7 @@ Bayton baptism names the parents.
 
 Parish and forenames fit the Bayton parents.
 
-[fr-006](../sources/freereg/entries/fr-006.md) · [fr-002](../sources/freereg/entries/fr-002.md)
+[fr-006](../sources/freereg/entries/fr-006.md) · [fr-002](../sources/freereg/entries/fr-002.md) · [search-henginton16001800wor-sal-hefi · Single indexed match](../sources/freereg/searches/search-henginton16001800wor-sal-hefi.md)
 
 **Compare** [fr-006](../sources/freereg/entries/fr-006.md)
 

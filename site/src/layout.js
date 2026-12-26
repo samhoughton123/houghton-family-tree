@@ -63,13 +63,23 @@ function wholeTree() {
     place(focus, -0.6, y)
     if (partner) place(partner, 0.6, y)
   })
-  row(9, 7, 'james', 'mrs-monk')
+  // Keep the two burials distinct from the people they may identify.
+  place('thomas-1842', -1.78, 8)
+  place('mary-1844', 1.76, 8)
+  // Reserve space in the Bidford sibling row for the three documented spouses.
+  row(9, -8.86, 'esther-marshall', 'thomas-bidford-child-john', 'thomas-bidford-child-edward',
+    'thomas-bidford-child-job', 'mary-falknor', 'thomas-bidford-child-william', 'thomas-bidford-child-robert')
+  row(9, 1.64, 'thomas-bidford-child-joseph', 'thomas-bidford-child-richard', 'elizabeth-ward',
+    'thomas-bidford-child-mary', 'thomas-bidford-child-nanny', 'thomas-bidford-child-thomas')
+  row(9, 8.72, 'james', 'mrs-monk')
+  place('robert-monk', 10.15, 10)
+  place('elizabeth-jennings', 11.08, 9)
   row(10, 7, 'richard-booden', 'anna')
   row(11, 7, 'dowell', 'ellen')
   place('sam', -0.6, 15)
-  place('jesse-father', -8.05, 10)
+  row(10, -8.85, 'jesse-father', 'eliza-edkins')
   row(11, -8.05, 'jesse', 'emily')
-  place('stephen', 5.4, 10)
+  place('stephen', 4.96, 10)
   // Keep future additions reachable until their lanes are curated.
   Object.keys(people)
     .filter((id) => !positions[id])
@@ -110,7 +120,10 @@ function family(focus) {
       map[id] = { x: left, y: 0 }
     } else matches.push(id)
   }
-  if (!top.flat().length) row(matches, 0, -1, 320)
+  if (center.includes('thomas-bidford')) {
+    row(['thomas-1759', 'mary-1771'], 0, -1, 348)
+    row(['thomas-1842', ...center, 'mary-1844'], 0, 0, 348)
+  } else if (!top.flat().length) row(matches, 0, -1, 320)
   else if (!below.length) row(matches, 0, 1, 320)
   else
     matches.forEach((id, i) => {
@@ -187,6 +200,9 @@ export function layout(mode, focus) {
   // Separate the horizontal runs of competing parent and identity links.
   for (const { data } of edges) {
     if (data.src.y === data.dst.y || data.bus) continue
+    // Siblings can have different grades for each parent. Give all four
+    // lines a common ordering so the two middle paths do not coincide.
+    const pair = data.kind === 'parent_of' ? parents(data.records[0].object) : []
     const peers = edges
       .map((e) => e.data)
       .filter(
@@ -194,11 +210,14 @@ export function layout(mode, focus) {
           !d.bus &&
           d.src.y === data.src.y &&
           d.dst.y === data.dst.y &&
-          (d.src === data.src || d.dst === data.dst),
+          (d.src === data.src ||
+            d.dst === data.dst ||
+            (pair.length === 2 && d.kind === 'parent_of' && pair.includes(d.records[0].subject) &&
+              pair.every((id) => parents(d.records[0].object).includes(id)))),
       )
       .sort((a, b) => a.src.x - b.src.x || a.dst.x - b.dst.x)
     data.lane = (peers.indexOf(data) - (peers.length - 1) / 2) * Math.min(26, 76 / peers.length)
-    if (mode === 'tree' && data.src.y >= 9 * ROW) data.lane += 31
+    if (mode === 'tree' && data.src.y >= 9 * ROW && peers.length < 4) data.lane += 31
   }
   for (const items of grouped.values()) {
     items.sort((a, b) => a.dst.x - b.dst.x)

@@ -1,0 +1,382 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name MON* Exact Match? Yes Start Year 1790 End Year 1820 Record Type All County Shropshire Place Kinlet Include Family Members Yes We found 14 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/684f680c8655745a790f623f/elenor-monk-baptism-shropshire-kinlet-1791-08-07">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elenor MONK
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            07 Aug 1791
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f680f8655745a790f6466/george-monk-baptism-shropshire-kinlet-1795-08-10">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George MONK
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Aug 1795
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68908655745a790f8f87/george-monk-burial-shropshire-kinlet-1797-04-06">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George MONK
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Apr 1797
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68c28655745a790f9e5b/robert-monks-mary-watmore-marriage-shropshire-kinlet-1797-11-13">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Robert MONKS
+                <br/>
+                Mary WATMORE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Nov 1797
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68128655745a790f65dc/mary-monk-baptism-shropshire-kinlet-1797-12-26">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary MONK
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Dec 1797
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68908655745a790f8f9d/mary-monk-burial-shropshire-kinlet-1797-12-28">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary MONK
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Dec 1797
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68128655745a790f660c/elizabeth-monk-baptism-shropshire-kinlet-1798-04-01">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth MONK
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 Apr 1798
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68c28655745a790f9e62/john-brookes-abigail-monks-marriage-shropshire-kinlet-1798-06-25">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John BROOKES
+                <br/>
+                Abigail MONKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Jun 1798
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68c28655745a790f9e6a/thomas-fenwick-mary-monks-marriage-shropshire-kinlet-1798-07-09">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas FENWICK
+                <br/>
+                Mary MONKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Jul 1798
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68138655745a790f66c8/robert-monk-baptism-shropshire-kinlet-1799-02-17">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Robert MONK
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Feb 1799
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68928655745a790f901b/robert-monk-burial-shropshire-kinlet-1802-05-04">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Robert MONK
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            04 May 1802
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68188655745a790f68c5/john-monk-baptism-shropshire-kinlet-1802-05-16">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John MONK
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 May 1802
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f681c8655745a790f6aa2/william-monk-baptism-shropshire-kinlet-1805-09-15">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William MONK
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Sep 1805
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68208655745a790f6c1f/eleanor-monk-baptism-shropshire-kinlet-1808-05-22">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Eleanor MONK
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 May 1808
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -83,3 +83,23 @@ test('Every citation resolves to an original, text and any referenced scans', ()
         assert.ok(existsSync(new URL('../../' + path, import.meta.url)), path)
     }
 })
+
+test('Census sources stay attached to the right identities and conflicts', () => {
+  for (const [id, source] of [
+    ['C157', 'cen-1841-studley'],
+    ['C158', 'cen-1841-studley'],
+    ['C148', 'cen-1891-bell-inn'],
+    ['C160', 'cen-1861-monk-lodger'],
+  ]) assert.ok(sourceRows(claims[id]).some((row) => row.source === source), id)
+  assert.ok(claims.C010.counterevidence.some((row) => row.source === 'cen-1891-turner-street'))
+  assert.equal(claims.C160.relation, 'possibly_same_as')
+  assert.ok(searchPeople('Jennings').some((p) => p.id === 'elizabeth-jennings'))
+  assert.notEqual(people['robert-monk'].profile, people.robert.profile)
+})
+
+test('Monk sibling lines with different grades can be selected separately', () => {
+  for (const view of [full, layout('family', 'james')]) {
+    const lanes = view.edges.filter((e) => ['C049', 'C050', 'C161', 'C162'].includes(e.id))
+    assert.equal(new Set(lanes.map((e) => e.data.lane)).size, 4)
+  }
+})

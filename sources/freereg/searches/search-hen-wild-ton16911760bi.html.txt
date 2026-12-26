@@ -1,0 +1,337 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HEN*TON Exact Match? Yes Start Year 1691 End Year 1760 Record Type All County Worcestershire Place Bayton Include Family Members Yes We found 0 Exact Results and 12 Uncertain Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5deec851f493fd5933eba417/john-dunne-burial-worcestershire-bayton-1721-06-30">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John DUNNE ?
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            30 Jun 1721
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5deec859f493fd5933eba4a5/elizabeth-boasse-burial-worcestershire-bayton-1727-02-18">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth BOASSE ?
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Feb 1726/27
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5deec85ff493fd5933eba527/anne-greyn-burial-worcestershire-bayton-1730-01-29">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Anne GREYN ?
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            29 Jan 1729/30
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5deec864f493fd5933eba5c7/william-clinton-burial-worcestershire-bayton-1737-11-12">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William CLINTON ?
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            12 Nov 1737
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5deec864f493fd5933eba5ec/sarah-ollarton-burial-worcestershire-bayton-1738-03-14">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Sarah OLLARTON ?
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            14 Mar 1737/38
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5deec9d8f493fd5933ebacf8/-ps-bird-elizabeth-shillone-marriage-worcestershire-bayton-1721-05-">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                *ps BIRD
+                <br/>
+                Elizabeth SHILLONE ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            May 1721
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5deec9ddf493fd5933ebad7d/john-hooper-susanna-juder-marriage-worcestershire-bayton-1754-06-24">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HOOPER
+                <br/>
+                Susanna JUDER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Jun 1754
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5deec9e4f493fd5933ebaded/john-boraston-catherine-akeham-marriage-worcestershire-bayton-1759-07-05">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John BORASTON
+                <br/>
+                Catherine *AKEHAM ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Jul 1759
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5df44297f493fde51579491a/john-chowall-burial-worcestershire-bayton-1698-10-27">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John CHOWALL ?
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            27 Oct 1698
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5df443ddf493fde515794a8c/richard-barker-mary-viraris-marriage-worcestershire-bayton-1703-11-11">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Richard BARKER
+                <br/>
+                Mary VIRARIS ??
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Nov 1703
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b39d5865574d1458a4c38/edward-chowill-edward-chowill-baptism-worcestershire-bayton-1699-02-26">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Edward CHOWILL ?
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Feb 1698/99
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b39d5865574d1458a4c4b/thomas-teyn-thomas-teyn-baptism-worcestershire-bayton-1699-05-11">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thomas TEYN* ?
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 May 1699
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>
