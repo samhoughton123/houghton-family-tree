@@ -1,0 +1,34 @@
+# Jesse Houghton
+
+[All people](README.md) · [Family tree](../README.md) · `jesse`
+
+Bell Inn, born about 1851. Distinct from the later Jesse.
+
+## Parents
+
+### [William Houghton](jesse-father.md) · reported · C147
+
+The book calls Jesse the second son of William and Eliza.
+
+[family-history · 16](../sources/family/family-history.md#printed-page-16) · [family-history · 19](../sources/family/family-history.md#printed-page-19)
+
+## Marriage
+
+### [Emily Hendly](emily.md) · reported · C148
+
+Reported 1886 marriage.
+
+[family-history · 19](../sources/family/family-history.md#printed-page-19)
+
+## Children
+
+No claim entered in this graph.
+
+## Possible identity matches
+
+No claim entered in this graph.
+
+## Events
+
+**1891 · Salford Priors**  Bell Inn. Jesse listed as licensed victualler, Stephen as groom.  
+[family-history · 19](../sources/family/family-history.md#printed-page-19) · [family-history · 71](../sources/family/family-history.md#printed-page-71)

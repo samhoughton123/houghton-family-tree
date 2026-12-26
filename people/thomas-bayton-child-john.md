@@ -1,0 +1,36 @@
+# John Houghton
+
+[All people](README.md) · [Family tree](../README.md) · `thomas-bayton-child-john`
+
+Collateral branch of Thomas Houghton (thomas-bayton).
+
+## Parents
+
+### [Thomas Houghton](thomas-bayton.md) · recorded · C142
+
+Bayton baptism names the parents.
+
+[fr-004](../sources/freereg/entries/fr-004.md)
+
+### [Jane Houghton](jane-bayton.md) · recorded · C143
+
+Bayton baptism names the parents.
+
+[fr-004](../sources/freereg/entries/fr-004.md)
+
+## Marriage
+
+No claim entered in this graph.
+
+## Children
+
+No claim entered in this graph.
+
+## Possible identity matches
+
+No claim entered in this graph.
+
+## Events
+
+**1727-10-28 · Bayton**  John.  
+[fr-004](../sources/freereg/entries/fr-004.md)

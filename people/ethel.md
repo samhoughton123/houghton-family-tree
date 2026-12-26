@@ -1,0 +1,86 @@
+# Ethel Dowell
+
+[All people](README.md) · [Family tree](../README.md) · `ethel`
+
+French polisher.
+
+[Illustrated evidence, printed p. 16](../reports/current/houghton-tree-and-bonds.pdf#page=17)
+
+## Parents
+
+### [Charles William Dowell](dowell.md) · reported · C053
+
+Family history names this parent.
+
+[family-history · 65](../sources/family/family-history.md#printed-page-65)
+
+### [Ellen](ellen.md) · reported · C054
+
+Family history names this parent.
+
+[family-history · 65](../sources/family/family-history.md#printed-page-65)
+
+## Marriage
+
+### [Bert Houghton](bert.md) · strong · C007
+
+Matched spouse surnames and family book.
+
+[bmd-mp · 1930 Q4](../sources/civil/bmd-mp.md) · [family-history · 65](../sources/family/family-history.md#printed-page-65)
+
+**Open point**  Full marriage entry needed for fathers.
+
+[Investigation Q3](../research/questions.md#q3)
+
+## Children
+
+### [Sidney Houghton](sidney.md) · strong · C006
+
+Book identifies the family. Five Dowell birth entries match the children, including brother Bert W.
+
+[family-history · 65](../sources/family/family-history.md#printed-page-65) · [bmd-dow](../sources/civil/bmd-dow.md) · [testimony · Close family](../sources/family/testimony.md#close-family)
+
+**Open point**  Sidney M does not expand the second forename.
+
+[Investigation Q3](../research/questions.md#q3)
+
+### [Margaret Houghton](bert-child-margaret.md) · reported · C065
+
+Child named in the family compilation.
+
+[family-history · 65](../sources/family/family-history.md#printed-page-65) · [bmd-dow](../sources/civil/bmd-dow.md)
+
+**Open point**  Reported grouping only. Check the individual entry.
+
+### [Bert W Houghton](bert-child-bert-w.md) · reported · C067
+
+Child named in the family compilation.
+
+[family-history · 65](../sources/family/family-history.md#printed-page-65) · [bmd-dow](../sources/civil/bmd-dow.md)
+
+**Open point**  Reported grouping only. Check the individual entry.
+
+### [Leslie Houghton](bert-child-leslie.md) · reported · C069
+
+Child named in the family compilation.
+
+[family-history · 65](../sources/family/family-history.md#printed-page-65) · [bmd-dow](../sources/civil/bmd-dow.md)
+
+**Open point**  Reported grouping only. Check the individual entry.
+
+### [Eric Houghton](bert-child-eric.md) · reported · C071
+
+Child named in the family compilation.
+
+[family-history · 65](../sources/family/family-history.md#printed-page-65) · [bmd-dow](../sources/civil/bmd-dow.md)
+
+**Open point**  Reported grouping only. Check the individual entry.
+
+## Possible identity matches
+
+No claim entered in this graph.
+
+## Events
+
+**1930 Q4 · Birmingham South**  6d, 35.  
+[bmd-mp](../sources/civil/bmd-mp.md)

@@ -1,0 +1,25 @@
+# Investigation log
+
+[Family events by date](events.md) · [Current assessment](../README.md) · [Next searches](questions.md) · [Prior reports](../reports/earlier/README.md)
+
+This is a reconstruction of the order of work from the retained conversation and files. Phase numbers preserve the research sequence where exact search dates are unknown. The dates in the event timeline belong to the records.
+
+| Phase | Work and result | Where to resume |
+|---|---|---|
+| 1 · Birmingham and Derby | Started with [Sam’s recollections](../sources/family/testimony.md), including his father’s twin and his grandfather’s brother Burt. Compared [FreeBMD returns](../sources/civil/README.md) for Dowell and Willmoth variants. The name order still needs a certificate. | [Early research update](../reports/earlier/houghton-research-update.md) · [Q3](questions.md#q3) |
+| 2 · Connecting the supplied profiles | Compared [Edward](../sources/family/edward-profile.md) with the [family history](../sources/family/family-history.md). Separated Bert’s 1906 birth lead from Thomas in 1914 and Florence from Ellen. Reviewed [probate calendars](../sources/probate/calendars/README.md). A matching name alone was insufficient. | [Revised tree](../reports/earlier/sam-houghton-revised-tree.md) · [Bert](../people/bert.md) |
+| 3 · Bidford to Bayton | Worked from the Bidford baptism through the [Thomas profile](../sources/family/thomas-profile.md). Checked 1697 against the Mamble surname and tested Jane Pitt against Henginton. The proposed 1760 death competes with an earlier Bayton burial and probate. | [Thomas and Jane](../reports/earlier/thomas-houghton-and-jane-pitt.md) · [Q4](questions.md#q4) |
+| 4 · William and Margaret | Compared [Hereford probate indexes](../sources/archives/probate/README.md) to baptisms and burials. Three wills became priorities. The words “the elder” do not specify a father-son relationship. | [William the elder](../reports/earlier/william-the-elder.md) · [Q5](questions.md#q5) |
+| 5 · Richard and Kinlet | Searched Houghton, Haughton, Howton and Horton and compared [printed parish texts](../sources/printed/parishes/README.md) and the [Kinlet scan](../sources/kinlet/leaves/leaf-036.md). Reassessed Richard’s position when the mother readings conflicted and alternative William burials emerged. | [Richard report](../reports/earlier/richard-of-kinlet.md) · [Follow-up](../reports/earlier/houghton-new-evidence.md) · [Q7](questions.md#q7) |
+| 6 · Bonds and probate | Traced the duplicate K15/5939 catalogue rows and located the separate K15/6332 deed and bond. Looked at neighbouring deeds, [peculiar jurisdictions](../sources/guides/willsfrompeculiarparishes.md) and alternate parishes. The underlying instruments are outstanding. | [Archive follow-up](../reports/earlier/houghton-archive-follow-up.md) · [Both bonds](bonds.md) |
+| 7 · Salford Priors | Compared the book and register coverage. [Hannah Houghton’s 1736 marriage to Thos Angel](../sources/freereg/entries/fr-hannah-1736.md) establishes the local surname. The [coverage table](../sources/freereg/searches/search-salfreg.md) has just 17 baptisms for 1750–59. No independent image of the reported 1759 baptism was recovered. | [Extracts](../reports/earlier/salford-priors-family-extracts.md) · [Q1](questions.md#q1) |
+| 8 · Family correction | Sam relayed his grandfather’s identification of Ann Harbourne. Compared it with the Arrow transcription Harbone. Kept Mary as the competing mother and restored the bonds to the illustrated account. | [Harbourne revision](../reports/earlier/houghton-tree-harbourne.md) · [Illustrated report](../reports/current/houghton-tree-and-bonds.md) |
+| 9 · Repository consolidation | Separated record identities, claims and events. Paired retained sources with Markdown, checked the Kinlet 16 January printed line and indexed the searches. | [Graph](../data/tree.json) · [Capture notes](provenance.md) · [Editing guide](../AGENTS.md) |
+
+## Search limits
+
+[FreeREG search returns](../sources/freereg/searches/README.md) include spelling variants, partial ranges, coverage pages and unrelated records. [Other web captures](../sources/other/web/README.md) include burial, tax, catalogue and civil lookup attempts. [Excluded returns](../data/unavailable.json) include search-engine pages and access errors. A blocked page or a blank search supplies no evidence of absence.
+
+## Next log entry
+
+Append the actual search date, researcher, question and claim IDs, repository or archive, exact query and range, collection coverage, result including negative searches, saved source IDs, interpretation, change to confidence and next action. Record a request as sent only when it has actually been sent.

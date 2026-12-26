@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""Offline research index. Python 3.10+, no network or nonstandard libraries."""
+from pathlib import Path
+import sys, json, hashlib, re, os
+from collections import defaultdict,Counter
+from urllib.parse import unquote
+
+ROOT=Path(__file__).resolve().parents[1]
+def load(name):
+    return json.loads((ROOT/'data'/f'{name}.json').read_text(encoding='utf-8'))
+graph=load('tree')
+catalog=load('sources')
+people={p['id']:p for p in graph['people']}
+claims=graph['claims']
+events=graph['events']
+refs=defaultdict(set)
+for record in claims+events:
+    for section in ('sources','evidence','counterevidence'):
+        for citation in record.get(section,[]):
+            refs[citation['source']].add(record['id'])
+
+def rel(folder,target):
+    return os.path.relpath(target,folder).replace(os.sep,'/')
+def person(pid):
+    return f"[{people[pid]['name']}]({pid}.md)"
+def citations(rows,folder):
+    result=[]
+    for row in rows:
+        k=row['source']; loc=row['locator']; s=catalog[k]
+        dest=s['markdown']
+        if k=='family-history' and loc: dest+='#printed-page-'+loc.split('-')[0]
+        if k in ['edward-profile','thomas-profile'] and loc:dest+='#page-'+loc
+        if k=='kinlet-register' and loc:dest='sources/kinlet/leaves/leaf-'+loc.zfill(3)+'.md'
+        if k=='testimony' and loc:dest+='#'+loc.lower().replace(' ','-')
+        result.append(f"[{k}{' · '+loc if loc else ''}]({rel(folder,dest)})")
+    return ' · '.join(result)
+
+def render():
+    order=list(people)
+    idx=['# People','[Overview](../README.md) · [Questions](../research/questions.md) · [Timeline](../research/events.md)',
+         'Repeated names have separate pages. Select a name to see the evidence for each relationship. The printed report combines some identities that are separate hypotheses here.']
+    listing=['| Person | ID | Context |','|---|---|---|']
+    for pid in order:
+        p=people[pid]
+        listing.append(f"| {person(pid)} | `{pid}` | {p['note']} |")
+        lines=[f"# {p['name']}",f"[All people](README.md) · [Family tree](../README.md) · `{pid}`",p['note']]
+        if p['aliases']:lines.append('Other readings or spellings include '+', '.join(p['aliases'])+'.')
+        if p['report_page']:lines.append(f"[Illustrated evidence, printed p. {p['report_page']}](../reports/current/houghton-tree-and-bonds.pdf#page={p['report_page']+1})")
+        for heading,kind,reverse in [('Parents','parent_of',True),('Marriage','married_to',None),('Children','parent_of',False),('Possible identity matches','possibly_same_as',None)]:
+            lines.append('## '+heading); empty=True
+            for c in claims:
+                if c['relation']!=kind:continue
+                a,b=c['subject'],c['object']
+                if pid not in [a,b] or (reverse is True and pid!=b) or (reverse is False and pid!=a):continue
+                empty=False;other=b if a==pid else a
+                lines.extend([f"### {person(other)} · {c['status']} · {c['id']}",c['reason'],citations(c['evidence'],'people')])
+                if c['counterevidence']:lines.append('**Compare** '+citations(c['counterevidence'],'people'))
+                if c['gap']:lines.append('**Open point**  '+c['gap'])
+                if c['question']:lines.append(f"[Investigation {c['question']}](../research/questions.md#{c['question'].lower()})")
+            if empty:lines.append('No claim entered in this graph.')
+        items=[e for e in events if pid in e['participants']]
+        if items:
+            lines.append('## Events')
+            for e in items:
+                lines.append(f"**{e['when']} · {e['where']}**  {e['description']}  \n{citations(e['sources'],'people')}")
+        yield 'people/'+pid+'.md','\n\n'.join(lines)
+    yield 'people/README.md','\n\n'.join(idx+['\n'.join(listing)])
+    review=['# Relationship claims','','[People](../people/README.md) · [Open questions](questions.md) · [Evidence grades](provenance.md)']
+    for c in claims:
+        def name(k):
+            return f"[{people[k]['name']}](../people/{k}.md) (`{k}`)"
+        action={'parent_of':'is a parent of','married_to':'married','possibly_same_as':'may be the same person as'}[c['relation']]
+        review+=['','## '+c['id'],'',f"{name(c['subject'])} {action} {name(c['object'])} · **{c['status']}**",'',c['reason'],'',citations(c['evidence'],'research')]
+        if c['counterevidence']:review+=['','**Compare** '+citations(c['counterevidence'],'research')]
+        if c['gap']:review+=['',c['gap']]
+        if c['question']:review+=['',f"[Investigation {c['question']}](questions.md#{c['question'].lower()})"]
+    yield 'research/claims.md','\n'.join(review)
+    lines=['# Event chronology','','[Overview](../README.md) · [History of the investigation](log.md)','','Years start in January. Quarters are registrations. Where a row says reported, consult the original before relying on it.','','| When | Place | Event | Evidence |','|---|---|---|---|']
+    for e in sorted(events,key=lambda e:e['when']):
+        lines.append(f"| {e['when']} | {e['where']} | <a id=\"{e['id'].lower()}\"></a>**{e['id']} · {e['kind']}** · {e['description']} | {citations(e['sources'],'research')} |")
+    yield 'research/events.md','\n'.join(lines)
+    groups=defaultdict(list)
+    for sid,s in sorted(catalog.items()):groups[str(Path(s['markdown']).parent)].append(sid)
+    hub=['# Source catalogue','','[Start here](../README.md) · [All source metadata](../data/sources.json) · [Acquisition notes](../research/provenance.md)','','Each group has an index of Markdown, preserved files and claim/event IDs. A search return can contain unrelated people. Unlinked items are retained for context or future review.','']
+    for folder,keys in sorted(groups.items()):
+        lines=['# '+folder.replace('/',' / '),'',f"[Catalogue]({rel(folder,'sources/README.md')}) · [Claim and event IDs]({rel(folder,'data/tree.json')})",'','| Text | Preserved file | Cited by |','|---|---|---|']
+        for k in keys:
+            s=catalog[k]
+            title=s['title'].replace('|','/').replace('[','(').replace(']',')').replace('*','\\*')
+            def link_to(ref):
+                page='research/claims.md' if ref.startswith('C') else 'research/events.md'
+                return f'[{ref}]({rel(folder,page)}#{ref.lower()})'
+            lines.append(f"| [{title}]({Path(s['markdown']).name}) | [`{k}`]({Path(s['file']).name}) | {', '.join(map(link_to,sorted(refs[k]))) or 'Context'} |")
+        if folder=='sources/kinlet':lines[4:4]=['[All 296 leaves](kinlet-register.md) · [Checked 1660 entry](leaves/leaf-036.md)','']
+        if folder=='sources/family':lines[4:4]=['[Page 1](pages/printed-01.md) · [Page 52](pages/printed-52.md) · [Page 59](pages/printed-59.md) · [Page 62](pages/printed-62.md) · [Page 65](pages/printed-65.md)','']
+        yield folder+'/README.md','\n'.join(lines)
+        hub.append(f"- [{folder}]({rel('sources',folder)}/README.md) · {len(keys)} source{'s' if len(keys)!=1 else ''}")
+    yield 'sources/README.md','\n'.join(hub)
+
+def validate():
+    assert len(people)==len(graph['people']) and graph['root'] in people
+    ids=set()
+    for row in claims+events:
+        assert row['id'] not in ids,row['id']
+        ids.add(row['id'])
+    assert set(refs)<=set(catalog),set(refs)-set(catalog)
+    seen=set()
+    for c in claims:
+        a,b=c['subject'],c['object']
+        assert a in people and b in people and a!=b and c['evidence'],c
+        assert c['relation'] in ['parent_of','married_to','possibly_same_as']
+        assert c['status'] in {'first-hand','recorded','strong','reported','likely','disputed','unproven','weak','very-weak'}
+        if c['relation']!='parent_of':a,b=sorted((a,b))
+        triple=(a,c['relation'],b)
+        assert triple not in seen,triple
+        seen.add(triple)
+        if c['question']:assert '\n## '+c['question']+'\n' in (ROOT/'research/questions.md').read_text()
+        if c['relation']=='possibly_same_as':assert c['status'] not in ['recorded','strong']
+    for e in events:assert e['sources'] and set(e['participants'])<=set(people)
+    for k,d in catalog.items():
+        assert k==d['id'] and (ROOT/d['markdown']).is_file(),k
+        assert hashlib.sha256((ROOT/d['file']).read_bytes()).hexdigest()==d['sha256'],k
+    for dest,content in render():
+        assert (ROOT/dest).read_text(encoding='utf-8')==content.strip()+'\n','Regenerate '+dest
+    from functools import lru_cache
+    @lru_cache(None)
+    def anchors(path):
+        md=path.read_text(encoding='utf-8')
+        labels={re.sub(r'[^\w -]','',v.lower()).replace(' ','-') for v in re.findall(r'^#+ (.+)$',md,re.M)}
+        return labels | set(re.findall(r'<a id="([^"]+)">',md))
+    for path in ROOT.rglob('*.md'):
+        s=re.sub('(?s)~~~~.*?~~~~|\x60\x60\x60.*?\x60\x60\x60','',path.read_text(encoding='utf-8'))
+        for link in re.findall(r'\]\(([^ )\n]+)\)',s):
+            if link.startswith(('http:','https:','mailto:','#')):continue
+            target=path.parent/unquote(link.split('#')[0])
+            assert target.exists() and target.resolve().is_relative_to(ROOT),(path,link)
+            if '#' in link and target.suffix=='.md':
+                assert link.split('#',1)[1] in anchors(target),(path,link)
+    print(f"OK: {len(people)} people, {len(claims)} claims, {len(events)} events, {len(catalog)} sources. Generated pages, paths and source hashes verified.")
+if __name__=='__main__':
+    if not __debug__:sys.exit('Run without -O for integrity checks')
+    arg=sys.argv[1:]
+    if arg==['build']:
+        for dest,s in render():
+            (ROOT/dest).parent.mkdir(exist_ok=True,parents=True)
+            (ROOT/dest).write_text(s.strip()+'\n',encoding='utf-8')
+    elif arg==['check']:validate()
+    elif len(arg)==2 and arg[0]=='person' and arg[1] in people:print((ROOT/'people'/(arg[1]+'.md')).read_text())
+    elif len(arg)==2 and arg[0]=='source' and arg[1] in catalog:
+        k=arg[1];print(json.dumps(catalog[k],indent=2,ensure_ascii=False));print('Claims / events:',*sorted(refs[k]))
+    elif len(arg)==2 and arg[0]=='find':
+        for k,p in people.items():
+            if arg[1].lower() in str(p).lower():print(k,p['name'],p['note'])
+    else:sys.exit('Use build, check, person ID, source ID, or find TEXT')

@@ -1,0 +1,4789 @@
+{
+  "version": 1,
+  "root": "sam",
+  "people": [
+    {
+      "id": "sam",
+      "name": "Sam Houghton",
+      "note": "Starting point",
+      "report_page": 2,
+      "aliases": []
+    },
+    {
+      "id": "mark",
+      "name": "Mark Houghton",
+      "note": "Father. Reported twin.",
+      "report_page": 3,
+      "aliases": []
+    },
+    {
+      "id": "sidney",
+      "name": "Sidney Houghton",
+      "note": "Grandfather. Derby registration, 1943.",
+      "report_page": 4,
+      "aliases": [
+        "Michael Sydney Houghton",
+        "Sidney M Houghton"
+      ]
+    },
+    {
+      "id": "bert",
+      "name": "Bert Houghton",
+      "note": "Great-grandfather. Assembler. Reported born 1906.",
+      "report_page": 5,
+      "aliases": []
+    },
+    {
+      "id": "robert",
+      "name": "Robert Monk Houghton",
+      "note": "Iron moulder, 1872-1936.",
+      "report_page": 6,
+      "aliases": []
+    },
+    {
+      "id": "edward",
+      "name": "Edward Houghton",
+      "note": "Bidford stonemason, 1839-1914.",
+      "report_page": 7,
+      "aliases": []
+    },
+    {
+      "id": "charles",
+      "name": "Charles Houghton",
+      "note": "Bidford labourer, 1799-1872.",
+      "report_page": 8,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bidford",
+      "name": "Thomas Houghton",
+      "note": "Father of Charles at Bidford in 1799. The family book places his death tentatively in 1842.",
+      "report_page": 9,
+      "aliases": []
+    },
+    {
+      "id": "thomas-1759",
+      "name": "Thomas Houghton",
+      "note": "Reported baptism at Salford Priors, 19 November 1759. Separate from the adult until traced forward.",
+      "report_page": 9,
+      "aliases": []
+    },
+    {
+      "id": "thomas-arrow",
+      "name": "Thomas Houghton",
+      "note": "Groom at Arrow in 1756. Possible father of the 1759 child.",
+      "report_page": 10,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bayton",
+      "name": "Thomas Houghton",
+      "note": "Father in Bayton baptisms, 1726-32. Profile dates 1697-1760 unverified.",
+      "report_page": 11,
+      "aliases": []
+    },
+    {
+      "id": "william-mamble",
+      "name": "William Houghton",
+      "note": "Father in Mamble, 1694.",
+      "report_page": 12,
+      "aliases": []
+    },
+    {
+      "id": "william-elder",
+      "name": "William Howton",
+      "note": "Bayton burial of William the elder, 1703.",
+      "report_page": 13,
+      "aliases": []
+    },
+    {
+      "id": "richard-kinlet",
+      "name": "Richard Haughton",
+      "note": "Father at Kinlet, January 1659/60.",
+      "report_page": 14,
+      "aliases": [
+        "Rich. Haughton",
+        "Richard Houghton"
+      ]
+    },
+    {
+      "id": "diane",
+      "name": "Diane Willmoth",
+      "note": "Wednesbury marriage, 1964.",
+      "report_page": 15,
+      "aliases": [
+        "Wilmoth"
+      ]
+    },
+    {
+      "id": "ethel",
+      "name": "Ethel Dowell",
+      "note": "French polisher.",
+      "report_page": 16,
+      "aliases": []
+    },
+    {
+      "id": "florence",
+      "name": "Florence Anna Maria Booden",
+      "note": "Wife of Robert in the family history.",
+      "report_page": 17,
+      "aliases": []
+    },
+    {
+      "id": "elizabeth-monk",
+      "name": "Elizabeth Monk",
+      "note": "Aged 20 at marriage, 1861.",
+      "report_page": 18,
+      "aliases": []
+    },
+    {
+      "id": "elizabeth-malin",
+      "name": "Elizabeth Maling",
+      "note": "Mother of Edward. Maiden name from book.",
+      "report_page": 19,
+      "aliases": [
+        "Elizabeth Malin"
+      ]
+    },
+    {
+      "id": "mary-spragg",
+      "name": "Mary Spragg",
+      "note": "Bidford mother of Charles. First name in baptism, surname from family history.",
+      "report_page": 20,
+      "aliases": [
+        "Mary Sprage"
+      ]
+    },
+    {
+      "id": "mary-salford",
+      "name": "Mary Houghton",
+      "note": "Mother named by the book for 1759. Maiden name unknown.",
+      "report_page": 21,
+      "aliases": []
+    },
+    {
+      "id": "ann",
+      "name": "Ann Harbourne",
+      "note": "Arrow bride. Sam’s spelling retained.",
+      "report_page": 22,
+      "aliases": [
+        "Ann Harbone"
+      ]
+    },
+    {
+      "id": "jane-pitt",
+      "name": "Jane Pitt",
+      "note": "Bride at Mamble, 1723.",
+      "report_page": 23,
+      "aliases": []
+    },
+    {
+      "id": "margaret-bayton",
+      "name": "Margaret Houghton",
+      "note": "Executor at Bayton, 1703.",
+      "report_page": 24,
+      "aliases": []
+    },
+    {
+      "id": "thomas-salford",
+      "name": "Thomas Houghton",
+      "note": "Father in the family book’s report of the 1759 baptism.",
+      "report_page": 9,
+      "aliases": []
+    },
+    {
+      "id": "thomas-1730",
+      "name": "Thomas Houghton",
+      "note": "Son baptised 23 February 1729/30 at Bayton.",
+      "report_page": 11,
+      "aliases": []
+    },
+    {
+      "id": "jane-bayton",
+      "name": "Jane Houghton",
+      "note": "Mother in Bayton baptisms. Maiden name unknown.",
+      "report_page": 23,
+      "aliases": []
+    },
+    {
+      "id": "thomas-1696",
+      "name": "Thomas [TL]OUG*N",
+      "note": "Uncertain surname at Mamble, 1696.",
+      "report_page": 11,
+      "aliases": []
+    },
+    {
+      "id": "elizabeth-mamble",
+      "name": "Elizabeth",
+      "note": "Mother in Mamble 1694 baptism.",
+      "report_page": 12,
+      "aliases": []
+    },
+    {
+      "id": "william-1694",
+      "name": "William Houghton",
+      "note": "Son baptised in Mamble, 1694.",
+      "report_page": 12,
+      "aliases": []
+    },
+    {
+      "id": "william-1660",
+      "name": "William Haughton",
+      "note": "Child baptised at Kinlet in 1660.",
+      "report_page": 13,
+      "aliases": []
+    },
+    {
+      "id": "kinlet-mother",
+      "name": "Eliz. or Elianor",
+      "note": "Conflicting transcriptions of one baptism.",
+      "report_page": 14,
+      "aliases": []
+    },
+    {
+      "id": "richard-bond",
+      "name": "Richard Howton",
+      "note": "Party named in bond K15/5939, 1634.",
+      "report_page": 30,
+      "aliases": []
+    },
+    {
+      "id": "margaret-bond",
+      "name": "Margaret Howton",
+      "note": "Named in K15/6332, Bircher, 1688.",
+      "report_page": 30,
+      "aliases": []
+    },
+    {
+      "id": "william-1725",
+      "name": "William Howton",
+      "note": "Estate proved in 1725. Executor Elizabeth.",
+      "report_page": 29,
+      "aliases": []
+    },
+    {
+      "id": "thomas-1732",
+      "name": "Thomas Houghton",
+      "note": "Estate proved in 1732. Executor Jane.",
+      "report_page": 29,
+      "aliases": []
+    },
+    {
+      "id": "richard-1634",
+      "name": "Richard Haughton",
+      "note": "Ludlow child of Richard and Elizabeth.",
+      "report_page": 14,
+      "aliases": []
+    },
+    {
+      "id": "richard-1635",
+      "name": "Richard Howton",
+      "note": "Ludlow child of Richard and Anne.",
+      "report_page": 14,
+      "aliases": []
+    },
+    {
+      "id": "mary-1771",
+      "name": "Mary Sprag",
+      "note": "Maxstoke baptism.",
+      "report_page": 20,
+      "aliases": []
+    },
+    {
+      "id": "isaac",
+      "name": "Isaac Sprag",
+      "note": "",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "ann-docker",
+      "name": "Ann Docker",
+      "note": "",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "james",
+      "name": "James Monk",
+      "note": "Coachman.",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "mrs-monk",
+      "name": "Elizabeth",
+      "note": "Wife of James in the book.",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "richard-booden",
+      "name": "Richard Booden",
+      "note": "",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "anna",
+      "name": "Anna",
+      "note": "Mother of Florence in the book.",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "dowell",
+      "name": "Charles William Dowell",
+      "note": "",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "ellen",
+      "name": "Ellen",
+      "note": "Mother of Ethel in the book.",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "henginton",
+      "name": "Thos. Henginton",
+      "note": "Groom as transcribed in 1723.",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "hannah-1736",
+      "name": "Hannah Houghton",
+      "note": "No established connection to the 1759 family.",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "angel",
+      "name": "Thos Angel",
+      "note": "",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "sidney-child-michael",
+      "name": "Michael Houghton",
+      "note": "Collateral branch of Sidney Houghton (sidney).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "sidney-child-lee",
+      "name": "Lee Houghton",
+      "note": "Collateral branch of Sidney Houghton (sidney).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "bert-child-margaret",
+      "name": "Margaret Houghton",
+      "note": "Collateral branch of Bert Houghton (bert).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "bert-child-bert-w",
+      "name": "Bert W Houghton",
+      "note": "Collateral branch of Bert Houghton (bert).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "bert-child-leslie",
+      "name": "Leslie Houghton",
+      "note": "Collateral branch of Bert Houghton (bert).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "bert-child-eric",
+      "name": "Eric Houghton",
+      "note": "Collateral branch of Bert Houghton (bert).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "robert-child-elsie-maud",
+      "name": "Elsie Maud Houghton",
+      "note": "Collateral branch of Robert Monk Houghton (robert).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "robert-child-florence-elizabeth",
+      "name": "Florence Elizabeth Houghton",
+      "note": "Collateral branch of Robert Monk Houghton (robert).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "robert-child-amy-victoria",
+      "name": "Amy Victoria Houghton",
+      "note": "Collateral branch of Robert Monk Houghton (robert).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "robert-child-william-edward",
+      "name": "William Edward Houghton",
+      "note": "Collateral branch of Robert Monk Houghton (robert).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "robert-child-minnie",
+      "name": "Minnie Houghton",
+      "note": "Collateral branch of Robert Monk Houghton (robert).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "robert-child-harry",
+      "name": "Harry Houghton",
+      "note": "Collateral branch of Robert Monk Houghton (robert).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "robert-child-george",
+      "name": "George Houghton",
+      "note": "Collateral branch of Robert Monk Houghton (robert).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "robert-child-robert-james",
+      "name": "Robert James Houghton",
+      "note": "Collateral branch of Robert Monk Houghton (robert).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "robert-child-thomas",
+      "name": "Thomas Houghton",
+      "note": "Collateral branch of Robert Monk Houghton (robert).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "edward-child-charles",
+      "name": "Charles Houghton",
+      "note": "Collateral branch of Edward Houghton (edward).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "edward-child-james",
+      "name": "James Houghton",
+      "note": "Collateral branch of Edward Houghton (edward).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "edward-child-edward-francis",
+      "name": "Edward Francis Houghton",
+      "note": "Collateral branch of Edward Houghton (edward).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "edward-child-mary-elizabeth",
+      "name": "Mary Elizabeth Houghton",
+      "note": "Collateral branch of Edward Houghton (edward).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "edward-child-florence",
+      "name": "Florence Houghton",
+      "note": "Collateral branch of Edward Houghton (edward).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "edward-child-lizzie-jane",
+      "name": "Lizzie Jane Houghton",
+      "note": "Collateral branch of Edward Houghton (edward).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "edward-child-fred",
+      "name": "Fred Houghton",
+      "note": "Collateral branch of Edward Houghton (edward).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "edward-child-harry",
+      "name": "Harry Houghton",
+      "note": "Collateral branch of Edward Houghton (edward).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "edward-child-george-edward",
+      "name": "George Edward Houghton",
+      "note": "Collateral branch of Edward Houghton (edward).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "charles-child-mary-ann",
+      "name": "Mary Ann Houghton",
+      "note": "Collateral branch of Charles Houghton (charles).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "charles-child-emma",
+      "name": "Emma Houghton",
+      "note": "Collateral branch of Charles Houghton (charles).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "charles-child-martha",
+      "name": "Martha Houghton",
+      "note": "Collateral branch of Charles Houghton (charles).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "charles-child-robert-malin",
+      "name": "Robert Malin Houghton",
+      "note": "Collateral branch of Charles Houghton (charles).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "charles-child-elizabeth",
+      "name": "Elizabeth Houghton",
+      "note": "Collateral branch of Charles Houghton (charles).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "charles-child-charles",
+      "name": "Charles Houghton",
+      "note": "Collateral branch of Charles Houghton (charles).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bidford-child-john",
+      "name": "John Houghton",
+      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bidford-child-edward",
+      "name": "Edward Houghton",
+      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bidford-child-job",
+      "name": "Job Houghton",
+      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bidford-child-william",
+      "name": "William Houghton",
+      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bidford-child-robert",
+      "name": "Robert Houghton",
+      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bidford-child-joseph",
+      "name": "Joseph Houghton",
+      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bidford-child-richard",
+      "name": "Richard Houghton",
+      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bidford-child-mary",
+      "name": "Mary Houghton",
+      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bidford-child-nanny",
+      "name": "Nanny Houghton",
+      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bidford-child-thomas",
+      "name": "Thomas Houghton",
+      "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bayton-child-william",
+      "name": "William Houghton",
+      "note": "Collateral branch of Thomas Houghton (thomas-bayton).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bayton-child-john",
+      "name": "John Houghton",
+      "note": "Collateral branch of Thomas Houghton (thomas-bayton).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "thomas-bayton-child-elizabeth",
+      "name": "Elizabeth Houghton",
+      "note": "Collateral branch of Thomas Houghton (thomas-bayton).",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "jesse",
+      "name": "Jesse Houghton",
+      "note": "Bell Inn, born about 1851. Distinct from the later Jesse.",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "stephen",
+      "name": "Stephen Houghton",
+      "note": "Groom at the Bell Inn in the book.",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "emily",
+      "name": "Emily Hendly",
+      "note": "Innkeeper.",
+      "report_page": null,
+      "aliases": []
+    },
+    {
+      "id": "jesse-father",
+      "name": "William Houghton",
+      "note": "Husband of Eliza Edkins, born circa 1826.",
+      "report_page": null,
+      "aliases": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "subject": "mark",
+      "relation": "parent_of",
+      "object": "sam",
+      "status": "first-hand",
+      "reason": "Sam identifies Mark as his dad.",
+      "evidence": [
+        {
+          "source": "testimony",
+          "locator": "Close family"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Full birth record not examined.",
+      "question": ""
+    },
+    {
+      "id": "C002",
+      "subject": "sidney",
+      "relation": "parent_of",
+      "object": "mark",
+      "status": "strong",
+      "reason": "The book names the three sons. Mark A and Michael J share the Birmingham index page and maternal surname Wilmoth.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-wil",
+          "locator": "1965 Q3"
+        },
+        {
+          "source": "testimony",
+          "locator": "Close family"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "A shared index page cannot supply the father or independently establish twins.",
+      "question": "Q3"
+    },
+    {
+      "id": "C003",
+      "subject": "diane",
+      "relation": "parent_of",
+      "object": "mark",
+      "status": "strong",
+      "reason": "The book names the three sons. Mark A and Michael J share the Birmingham index page and maternal surname Wilmoth.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-wil",
+          "locator": "1965 Q3"
+        },
+        {
+          "source": "testimony",
+          "locator": "Close family"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "A shared index page cannot supply the father or independently establish twins.",
+      "question": "Q3"
+    },
+    {
+      "id": "C004",
+      "subject": "sidney",
+      "relation": "married_to",
+      "object": "diane",
+      "status": "strong",
+      "reason": "Both entries match the couple in the book.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-sm",
+          "locator": "1964 Q3"
+        },
+        {
+          "source": "bmd-wm",
+          "locator": "1964 Q3"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Check the original spellings and full forenames.",
+      "question": "Q3"
+    },
+    {
+      "id": "C005",
+      "subject": "bert",
+      "relation": "parent_of",
+      "object": "sidney",
+      "status": "strong",
+      "reason": "Book identifies the family. Five Dowell birth entries match the children, including brother Bert W.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-dow",
+          "locator": ""
+        },
+        {
+          "source": "testimony",
+          "locator": "Close family"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Sidney M does not expand the second forename.",
+      "question": "Q3"
+    },
+    {
+      "id": "C006",
+      "subject": "ethel",
+      "relation": "parent_of",
+      "object": "sidney",
+      "status": "strong",
+      "reason": "Book identifies the family. Five Dowell birth entries match the children, including brother Bert W.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-dow",
+          "locator": ""
+        },
+        {
+          "source": "testimony",
+          "locator": "Close family"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Sidney M does not expand the second forename.",
+      "question": "Q3"
+    },
+    {
+      "id": "C007",
+      "subject": "bert",
+      "relation": "married_to",
+      "object": "ethel",
+      "status": "strong",
+      "reason": "Matched spouse surnames and family book.",
+      "evidence": [
+        {
+          "source": "bmd-mp",
+          "locator": "1930 Q4"
+        },
+        {
+          "source": "family-history",
+          "locator": "65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Full marriage entry needed for fathers.",
+      "question": "Q3"
+    },
+    {
+      "id": "C008",
+      "subject": "robert",
+      "relation": "parent_of",
+      "object": "bert",
+      "status": "likely",
+      "reason": "Bert appears in the list of their children. The 1914 Booden index entry is for younger brother Thomas.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        },
+        {
+          "source": "bmd-ber",
+          "locator": "1906 Q2"
+        },
+        {
+          "source": "bmd-boo",
+          "locator": "1914 Q2"
+        },
+        {
+          "source": "testimony",
+          "locator": "Robert and Ellen"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "testimony",
+          "locator": "Robert and Ellen"
+        }
+      ],
+      "gap": "Confirm Bert’s parents from his birth and father from the 1930 marriage.",
+      "question": "Q3"
+    },
+    {
+      "id": "C009",
+      "subject": "florence",
+      "relation": "parent_of",
+      "object": "bert",
+      "status": "likely",
+      "reason": "Bert appears in the list of their children. The 1914 Booden index entry is for younger brother Thomas.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        },
+        {
+          "source": "bmd-ber",
+          "locator": "1906 Q2"
+        },
+        {
+          "source": "bmd-boo",
+          "locator": "1914 Q2"
+        },
+        {
+          "source": "testimony",
+          "locator": "Robert and Ellen"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "testimony",
+          "locator": "Robert and Ellen"
+        }
+      ],
+      "gap": "Confirm Bert’s parents from his birth and father from the 1930 marriage.",
+      "question": "Q3"
+    },
+    {
+      "id": "C010",
+      "subject": "robert",
+      "relation": "married_to",
+      "object": "florence",
+      "status": "likely",
+      "reason": "The book pairs the couple who share an 1892 marriage index page.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62"
+        },
+        {
+          "source": "bmd-r1892",
+          "locator": "1892 Q2"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "There are two couples on the index page.",
+      "question": ""
+    },
+    {
+      "id": "C011",
+      "subject": "edward",
+      "relation": "parent_of",
+      "object": "robert",
+      "status": "strong",
+      "reason": "Robert is a son in the 1881 household. His name and James Monk’s presence fit.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59"
+        },
+        {
+          "source": "family-history",
+          "locator": "62"
+        },
+        {
+          "source": "edward-profile",
+          "locator": "2"
+        },
+        {
+          "source": "bmd-rb",
+          "locator": "1872 Q3"
+        },
+        {
+          "source": "fr-072",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Verify with full birth entry or baptism.",
+      "question": ""
+    },
+    {
+      "id": "C012",
+      "subject": "elizabeth-monk",
+      "relation": "parent_of",
+      "object": "robert",
+      "status": "strong",
+      "reason": "Robert is a son in the 1881 household. His name and James Monk’s presence fit.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59"
+        },
+        {
+          "source": "family-history",
+          "locator": "62"
+        },
+        {
+          "source": "edward-profile",
+          "locator": "2"
+        },
+        {
+          "source": "bmd-rb",
+          "locator": "1872 Q3"
+        },
+        {
+          "source": "fr-072",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Verify with full birth entry or baptism.",
+      "question": ""
+    },
+    {
+      "id": "C013",
+      "subject": "edward",
+      "relation": "married_to",
+      "object": "elizabeth-monk",
+      "status": "strong",
+      "reason": "Entry 257 calls Edward a bachelor. The Preston page in 1853 lacks Elizabeth Monk.",
+      "evidence": [
+        {
+          "source": "fr-072",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
+        },
+        {
+          "source": "bmd-pres",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "edward-profile",
+          "locator": "1"
+        }
+      ],
+      "gap": "Exclude the earlier wedding unless new evidence overturns this.",
+      "question": ""
+    },
+    {
+      "id": "C014",
+      "subject": "charles",
+      "relation": "parent_of",
+      "object": "edward",
+      "status": "strong",
+      "reason": "Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade.",
+      "evidence": [
+        {
+          "source": "fr-071",
+          "locator": ""
+        },
+        {
+          "source": "fr-072",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Elizabeth’s maiden name comes from the family history.",
+      "question": ""
+    },
+    {
+      "id": "C015",
+      "subject": "elizabeth-malin",
+      "relation": "parent_of",
+      "object": "edward",
+      "status": "strong",
+      "reason": "Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade.",
+      "evidence": [
+        {
+          "source": "fr-071",
+          "locator": ""
+        },
+        {
+          "source": "fr-072",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Elizabeth’s maiden name comes from the family history.",
+      "question": ""
+    },
+    {
+      "id": "C016",
+      "subject": "charles",
+      "relation": "married_to",
+      "object": "elizabeth-malin",
+      "status": "reported",
+      "reason": "The book places the wedding at Stratford in October 1825, with Robert as witness.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "52"
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Check Malin versus Maling. Mary Ann’s reported birth precedes this wedding.",
+      "question": ""
+    },
+    {
+      "id": "C017",
+      "subject": "thomas-bidford",
+      "relation": "parent_of",
+      "object": "charles",
+      "status": "strong",
+      "reason": "The baptism names Thomas and Mary. The 1851 age and birthplace fit Charles.",
+      "evidence": [
+        {
+          "source": "fr-000",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Mary’s maiden name and Thomas’s birthplace are separate claims.",
+      "question": "Q2"
+    },
+    {
+      "id": "C018",
+      "subject": "mary-spragg",
+      "relation": "parent_of",
+      "object": "charles",
+      "status": "strong",
+      "reason": "The baptism names Thomas and Mary. The 1851 age and birthplace fit Charles.",
+      "evidence": [
+        {
+          "source": "fr-000",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Mary’s maiden name and Thomas’s birthplace are separate claims.",
+      "question": "Q2"
+    },
+    {
+      "id": "C019",
+      "subject": "thomas-bidford",
+      "relation": "married_to",
+      "object": "mary-spragg",
+      "status": "reported",
+      "reason": "Book reports 1787. The 1787 Bidford wedding located was George’s.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        },
+        {
+          "source": "fr-054",
+          "locator": ""
+        },
+        {
+          "source": "fr-000",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "fr-051",
+          "locator": ""
+        },
+        {
+          "source": "fr-056",
+          "locator": ""
+        }
+      ],
+      "gap": "Find a wedding that identifies this bride. Nancey may be from another household.",
+      "question": "Q2"
+    },
+    {
+      "id": "C020",
+      "subject": "thomas-1759",
+      "relation": "possibly_same_as",
+      "object": "thomas-bidford",
+      "status": "likely",
+      "reason": "The family history makes this identification.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
+        },
+        {
+          "source": "fr-000",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "No independently checked document traces the child to the Bidford family.",
+      "question": "Q2"
+    },
+    {
+      "id": "C021",
+      "subject": "mary-salford",
+      "relation": "parent_of",
+      "object": "thomas-1759",
+      "status": "disputed",
+      "reason": "Reported by the family history for St Matthew’s on 19 November 1759.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "thomas-profile",
+          "locator": "1"
+        }
+      ],
+      "gap": "Original entry unseen.",
+      "question": "Q1"
+    },
+    {
+      "id": "C022",
+      "subject": "thomas-salford",
+      "relation": "parent_of",
+      "object": "thomas-1759",
+      "status": "disputed",
+      "reason": "Reported by the family history for St Matthew’s on 19 November 1759.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "thomas-profile",
+          "locator": "1"
+        }
+      ],
+      "gap": "Original entry unseen.",
+      "question": "Q1"
+    },
+    {
+      "id": "C023",
+      "subject": "ann",
+      "relation": "parent_of",
+      "object": "thomas-1759",
+      "status": "disputed",
+      "reason": "Thomas profile assigns a son born about 1759 to this couple.",
+      "evidence": [
+        {
+          "source": "thomas-profile",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "gap": "Arrow establishes a wedding only.",
+      "question": "Q1"
+    },
+    {
+      "id": "C024",
+      "subject": "thomas-arrow",
+      "relation": "parent_of",
+      "object": "thomas-1759",
+      "status": "disputed",
+      "reason": "Thomas profile assigns a son born about 1759 to this couple.",
+      "evidence": [
+        {
+          "source": "thomas-profile",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "gap": "Arrow establishes a wedding only.",
+      "question": "Q1"
+    },
+    {
+      "id": "C025",
+      "subject": "thomas-arrow",
+      "relation": "married_to",
+      "object": "ann",
+      "status": "strong",
+      "reason": "Transcript gives Ann Harbone. Sam reports his grandfather named Ann Harbourne as Thomas’s wife.",
+      "evidence": [
+        {
+          "source": "fr-001",
+          "locator": ""
+        },
+        {
+          "source": "testimony",
+          "locator": "Ann Harbourne"
+        },
+        {
+          "source": "thomas-profile",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Neither source establishes the mother at Salford Priors.",
+      "question": "Q1"
+    },
+    {
+      "id": "C026",
+      "subject": "thomas-arrow",
+      "relation": "possibly_same_as",
+      "object": "thomas-salford",
+      "status": "unproven",
+      "reason": "Same first name and approximate period.",
+      "evidence": [
+        {
+          "source": "fr-001",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "thomas-profile",
+          "locator": "1"
+        }
+      ],
+      "gap": "Do not collapse the two fathers without resolving the two accounts.",
+      "question": "Q1"
+    },
+    {
+      "id": "C027",
+      "subject": "thomas-1730",
+      "relation": "possibly_same_as",
+      "object": "thomas-arrow",
+      "status": "unproven",
+      "reason": "Age fits the 1756 wedding.",
+      "evidence": [
+        {
+          "source": "fr-002",
+          "locator": ""
+        },
+        {
+          "source": "fr-001",
+          "locator": ""
+        },
+        {
+          "source": "thomas-profile",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "thomas-profile",
+          "locator": "2"
+        }
+      ],
+      "gap": "No move from Bayton established. Profile mixes burials in 1772 and 1785.",
+      "question": "Q4"
+    },
+    {
+      "id": "C028",
+      "subject": "thomas-bayton",
+      "relation": "parent_of",
+      "object": "thomas-1730",
+      "status": "recorded",
+      "reason": "Both names appear at the 1729/30 baptism.",
+      "evidence": [
+        {
+          "source": "fr-002",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "The child’s adult identity remains open.",
+      "question": "Q4"
+    },
+    {
+      "id": "C029",
+      "subject": "jane-bayton",
+      "relation": "parent_of",
+      "object": "thomas-1730",
+      "status": "recorded",
+      "reason": "Both names appear at the 1729/30 baptism.",
+      "evidence": [
+        {
+          "source": "fr-002",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "The child’s adult identity remains open.",
+      "question": "Q4"
+    },
+    {
+      "id": "C030",
+      "subject": "henginton",
+      "relation": "married_to",
+      "object": "jane-pitt",
+      "status": "recorded",
+      "reason": "Groom transcribed as Henginton of Bayton.",
+      "evidence": [
+        {
+          "source": "fr-006",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C031",
+      "subject": "henginton",
+      "relation": "possibly_same_as",
+      "object": "thomas-bayton",
+      "status": "weak",
+      "reason": "Parish and forenames fit the Bayton parents.",
+      "evidence": [
+        {
+          "source": "fr-006",
+          "locator": ""
+        },
+        {
+          "source": "fr-002",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "fr-006",
+          "locator": ""
+        }
+      ],
+      "gap": "Surname conflicts. Read the original.",
+      "question": "Q4"
+    },
+    {
+      "id": "C032",
+      "subject": "jane-pitt",
+      "relation": "possibly_same_as",
+      "object": "jane-bayton",
+      "status": "weak",
+      "reason": "The first name and locality fit.",
+      "evidence": [
+        {
+          "source": "fr-006",
+          "locator": ""
+        },
+        {
+          "source": "fr-003",
+          "locator": ""
+        },
+        {
+          "source": "fr-004",
+          "locator": ""
+        },
+        {
+          "source": "fr-002",
+          "locator": ""
+        },
+        {
+          "source": "fr-005",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "fr-006",
+          "locator": ""
+        }
+      ],
+      "gap": "Baptisms give no maiden name. The 1723 groom is indexed as Henginton.",
+      "question": "Q4"
+    },
+    {
+      "id": "C033",
+      "subject": "thomas-1732",
+      "relation": "possibly_same_as",
+      "object": "thomas-bayton",
+      "status": "unproven",
+      "reason": "Burial in 1731 and probate with executor Jane in 1732 are plausible.",
+      "evidence": [
+        {
+          "source": "fr-007",
+          "locator": ""
+        },
+        {
+          "source": "wills-hwbayton",
+          "locator": "1732"
+        },
+        {
+          "source": "fr-005",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "thomas-profile",
+          "locator": "1"
+        }
+      ],
+      "gap": "The index gives no executor kinship. Compare the 1760 profile burial.",
+      "question": "Q5"
+    },
+    {
+      "id": "C034",
+      "subject": "thomas-1696",
+      "relation": "possibly_same_as",
+      "object": "thomas-bayton",
+      "status": "weak",
+      "reason": "Nearby place and approximate age only.",
+      "evidence": [
+        {
+          "source": "fr-062",
+          "locator": ""
+        },
+        {
+          "source": "thomas-profile",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Check the uncertain surname and reconcile 1696 against 1697.",
+      "question": "Q5"
+    },
+    {
+      "id": "C035",
+      "subject": "william-mamble",
+      "relation": "parent_of",
+      "object": "william-1694",
+      "status": "recorded",
+      "reason": "Named at the Mamble baptism.",
+      "evidence": [
+        {
+          "source": "fr-061",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C036",
+      "subject": "william-mamble",
+      "relation": "parent_of",
+      "object": "thomas-1696",
+      "status": "weak",
+      "reason": "Same parental first names at Mamble two years apart.",
+      "evidence": [
+        {
+          "source": "fr-061",
+          "locator": ""
+        },
+        {
+          "source": "fr-062",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "fr-062",
+          "locator": ""
+        }
+      ],
+      "gap": "[TL]OUG*N is unclear.",
+      "question": "Q5"
+    },
+    {
+      "id": "C037",
+      "subject": "elizabeth-mamble",
+      "relation": "parent_of",
+      "object": "william-1694",
+      "status": "recorded",
+      "reason": "Named at the Mamble baptism.",
+      "evidence": [
+        {
+          "source": "fr-061",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C038",
+      "subject": "elizabeth-mamble",
+      "relation": "parent_of",
+      "object": "thomas-1696",
+      "status": "weak",
+      "reason": "Same parental first names at Mamble two years apart.",
+      "evidence": [
+        {
+          "source": "fr-061",
+          "locator": ""
+        },
+        {
+          "source": "fr-062",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "fr-062",
+          "locator": ""
+        }
+      ],
+      "gap": "[TL]OUG*N is unclear.",
+      "question": "Q5"
+    },
+    {
+      "id": "C039",
+      "subject": "william-mamble",
+      "relation": "possibly_same_as",
+      "object": "william-1725",
+      "status": "unproven",
+      "reason": "William and Elizabeth recur.",
+      "evidence": [
+        {
+          "source": "fr-061",
+          "locator": ""
+        },
+        {
+          "source": "fr-111",
+          "locator": ""
+        },
+        {
+          "source": "fr-032",
+          "locator": ""
+        },
+        {
+          "source": "wills-hwbayton",
+          "locator": "1725"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Elizabeth is named as executor only.",
+      "question": "Q5"
+    },
+    {
+      "id": "C040",
+      "subject": "william-elder",
+      "relation": "parent_of",
+      "object": "william-mamble",
+      "status": "weak",
+      "reason": "The elder distinguishes a namesake.",
+      "evidence": [
+        {
+          "source": "fr-033",
+          "locator": ""
+        },
+        {
+          "source": "wills-hwbayton",
+          "locator": "1703"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "fr-061",
+          "locator": ""
+        }
+      ],
+      "gap": "The 1694 father and son could already explain both Williams.",
+      "question": "Q5"
+    },
+    {
+      "id": "C041",
+      "subject": "william-elder",
+      "relation": "married_to",
+      "object": "margaret-bayton",
+      "status": "unproven",
+      "reason": "Margaret is executor of the estate matching the burial.",
+      "evidence": [
+        {
+          "source": "fr-033",
+          "locator": ""
+        },
+        {
+          "source": "wills-hwbayton",
+          "locator": "1703"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Executorship does not prove marriage.",
+      "question": "Q5"
+    },
+    {
+      "id": "C042",
+      "subject": "margaret-bond",
+      "relation": "possibly_same_as",
+      "object": "margaret-bayton",
+      "status": "unproven",
+      "reason": "Similar name across the Bircher and Bayton records.",
+      "evidence": [
+        {
+          "source": "arc-k15-6330",
+          "locator": "K15/6332"
+        },
+        {
+          "source": "wills-hwbayton",
+          "locator": "1703"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "No common relative or property established.",
+      "question": "Q6"
+    },
+    {
+      "id": "C043",
+      "subject": "william-1660",
+      "relation": "possibly_same_as",
+      "object": "william-elder",
+      "status": "very-weak",
+      "reason": "The dates allow survival to 1703.",
+      "evidence": [
+        {
+          "source": "fr-075",
+          "locator": ""
+        },
+        {
+          "source": "fr-033",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "fr-104",
+          "locator": ""
+        },
+        {
+          "source": "fr-105",
+          "locator": ""
+        },
+        {
+          "source": "fr-061",
+          "locator": ""
+        }
+      ],
+      "gap": "No move to Bayton. Two local namesake burials and a compressed chronology weaken this.",
+      "question": "Q7"
+    },
+    {
+      "id": "C044",
+      "subject": "richard-kinlet",
+      "relation": "parent_of",
+      "object": "william-1660",
+      "status": "recorded",
+      "reason": "Both readings give Richard.",
+      "evidence": [
+        {
+          "source": "kinlet-register",
+          "locator": "36"
+        },
+        {
+          "source": "fr-075",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "One baptism, two readings.",
+      "question": ""
+    },
+    {
+      "id": "C045",
+      "subject": "kinlet-mother",
+      "relation": "parent_of",
+      "object": "william-1660",
+      "status": "disputed",
+      "reason": "Printed abbreviation Eliz. differs from Elianor.",
+      "evidence": [
+        {
+          "source": "kinlet-register",
+          "locator": "36"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "fr-075",
+          "locator": ""
+        }
+      ],
+      "gap": "Inspect the surviving register and contemporary copy.",
+      "question": "Q7"
+    },
+    {
+      "id": "C046",
+      "subject": "richard-bond",
+      "relation": "possibly_same_as",
+      "object": "richard-kinlet",
+      "status": "very-weak",
+      "reason": "Separate Richard, kept for comparison. A 1634 legal transaction more likely concerns an adult than an infant.",
+      "evidence": [
+        {
+          "source": "arc-k15-5930",
+          "locator": "K15/5939"
+        },
+        {
+          "source": "fr-075",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "No shared residence or direct family evidence.",
+      "question": "Q6"
+    },
+    {
+      "id": "C047",
+      "subject": "richard-1634",
+      "relation": "possibly_same_as",
+      "object": "richard-kinlet",
+      "status": "very-weak",
+      "reason": "Separate Richard, kept for comparison. Age fits but no move has been established.",
+      "evidence": [
+        {
+          "source": "fr-016",
+          "locator": ""
+        },
+        {
+          "source": "fr-075",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "No shared residence or direct family evidence.",
+      "question": "Q6"
+    },
+    {
+      "id": "C048",
+      "subject": "richard-1635",
+      "relation": "possibly_same_as",
+      "object": "richard-kinlet",
+      "status": "very-weak",
+      "reason": "Separate Richard, kept for comparison. Age fits but no move has been established.",
+      "evidence": [
+        {
+          "source": "fr-017",
+          "locator": ""
+        },
+        {
+          "source": "fr-075",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "No shared residence or direct family evidence.",
+      "question": "Q6"
+    },
+    {
+      "id": "C049",
+      "subject": "james",
+      "relation": "parent_of",
+      "object": "elizabeth-monk",
+      "status": "strong",
+      "reason": "Father named in the marriage transcript and household.",
+      "evidence": [
+        {
+          "source": "fr-072",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C050",
+      "subject": "mrs-monk",
+      "relation": "parent_of",
+      "object": "elizabeth-monk",
+      "status": "reported",
+      "reason": "Family history names this parent.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C051",
+      "subject": "anna",
+      "relation": "parent_of",
+      "object": "florence",
+      "status": "reported",
+      "reason": "Family history names this parent.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C052",
+      "subject": "richard-booden",
+      "relation": "parent_of",
+      "object": "florence",
+      "status": "reported",
+      "reason": "Family history names this parent.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C053",
+      "subject": "dowell",
+      "relation": "parent_of",
+      "object": "ethel",
+      "status": "reported",
+      "reason": "Family history names this parent.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C054",
+      "subject": "ellen",
+      "relation": "parent_of",
+      "object": "ethel",
+      "status": "reported",
+      "reason": "Family history names this parent.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C055",
+      "subject": "mary-1771",
+      "relation": "possibly_same_as",
+      "object": "mary-spragg",
+      "status": "weak",
+      "reason": "Birth date is plausible for the reported wedding.",
+      "evidence": [
+        {
+          "source": "fr-058",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "fr-051",
+          "locator": ""
+        }
+      ],
+      "gap": "If baptised as a baby she would have been 14 in April 1786.",
+      "question": "Q2"
+    },
+    {
+      "id": "C056",
+      "subject": "isaac",
+      "relation": "married_to",
+      "object": "ann-docker",
+      "status": "recorded",
+      "reason": "Isaac of Maxstoke at Berkswell.",
+      "evidence": [
+        {
+          "source": "fr-057",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C057",
+      "subject": "isaac",
+      "relation": "parent_of",
+      "object": "mary-1771",
+      "status": "likely",
+      "reason": "First names fit the parents at Maxstoke.",
+      "evidence": [
+        {
+          "source": "fr-057",
+          "locator": ""
+        },
+        {
+          "source": "fr-058",
+          "locator": ""
+        },
+        {
+          "source": "fr-059",
+          "locator": ""
+        },
+        {
+          "source": "fr-060",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "The baptism cannot confirm the mother’s maiden name.",
+      "question": ""
+    },
+    {
+      "id": "C058",
+      "subject": "ann-docker",
+      "relation": "parent_of",
+      "object": "mary-1771",
+      "status": "likely",
+      "reason": "First names fit the parents at Maxstoke.",
+      "evidence": [
+        {
+          "source": "fr-057",
+          "locator": ""
+        },
+        {
+          "source": "fr-058",
+          "locator": ""
+        },
+        {
+          "source": "fr-059",
+          "locator": ""
+        },
+        {
+          "source": "fr-060",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "The baptism cannot confirm the mother’s maiden name.",
+      "question": ""
+    },
+    {
+      "id": "C059",
+      "subject": "hannah-1736",
+      "relation": "married_to",
+      "object": "angel",
+      "status": "recorded",
+      "reason": "Local surname presence only.",
+      "evidence": [
+        {
+          "source": "fr-hannah-1736",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C060",
+      "subject": "sidney",
+      "relation": "parent_of",
+      "object": "sidney-child-michael",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-wil",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C061",
+      "subject": "diane",
+      "relation": "parent_of",
+      "object": "sidney-child-michael",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-wil",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C062",
+      "subject": "sidney",
+      "relation": "parent_of",
+      "object": "sidney-child-lee",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C063",
+      "subject": "diane",
+      "relation": "parent_of",
+      "object": "sidney-child-lee",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C064",
+      "subject": "bert",
+      "relation": "parent_of",
+      "object": "bert-child-margaret",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-dow",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C065",
+      "subject": "ethel",
+      "relation": "parent_of",
+      "object": "bert-child-margaret",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-dow",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C066",
+      "subject": "bert",
+      "relation": "parent_of",
+      "object": "bert-child-bert-w",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-dow",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C067",
+      "subject": "ethel",
+      "relation": "parent_of",
+      "object": "bert-child-bert-w",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-dow",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C068",
+      "subject": "bert",
+      "relation": "parent_of",
+      "object": "bert-child-leslie",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-dow",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C069",
+      "subject": "ethel",
+      "relation": "parent_of",
+      "object": "bert-child-leslie",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-dow",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C070",
+      "subject": "bert",
+      "relation": "parent_of",
+      "object": "bert-child-eric",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-dow",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C071",
+      "subject": "ethel",
+      "relation": "parent_of",
+      "object": "bert-child-eric",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "65"
+        },
+        {
+          "source": "bmd-dow",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C072",
+      "subject": "robert",
+      "relation": "parent_of",
+      "object": "robert-child-elsie-maud",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C073",
+      "subject": "florence",
+      "relation": "parent_of",
+      "object": "robert-child-elsie-maud",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C074",
+      "subject": "robert",
+      "relation": "parent_of",
+      "object": "robert-child-florence-elizabeth",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C075",
+      "subject": "florence",
+      "relation": "parent_of",
+      "object": "robert-child-florence-elizabeth",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C076",
+      "subject": "robert",
+      "relation": "parent_of",
+      "object": "robert-child-amy-victoria",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C077",
+      "subject": "florence",
+      "relation": "parent_of",
+      "object": "robert-child-amy-victoria",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C078",
+      "subject": "robert",
+      "relation": "parent_of",
+      "object": "robert-child-william-edward",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C079",
+      "subject": "florence",
+      "relation": "parent_of",
+      "object": "robert-child-william-edward",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C080",
+      "subject": "robert",
+      "relation": "parent_of",
+      "object": "robert-child-minnie",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C081",
+      "subject": "florence",
+      "relation": "parent_of",
+      "object": "robert-child-minnie",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C082",
+      "subject": "robert",
+      "relation": "parent_of",
+      "object": "robert-child-harry",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C083",
+      "subject": "florence",
+      "relation": "parent_of",
+      "object": "robert-child-harry",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C084",
+      "subject": "robert",
+      "relation": "parent_of",
+      "object": "robert-child-george",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C085",
+      "subject": "florence",
+      "relation": "parent_of",
+      "object": "robert-child-george",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C086",
+      "subject": "robert",
+      "relation": "parent_of",
+      "object": "robert-child-robert-james",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C087",
+      "subject": "florence",
+      "relation": "parent_of",
+      "object": "robert-child-robert-james",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C088",
+      "subject": "robert",
+      "relation": "parent_of",
+      "object": "robert-child-thomas",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        },
+        {
+          "source": "bmd-boo",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C089",
+      "subject": "florence",
+      "relation": "parent_of",
+      "object": "robert-child-thomas",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "62-65"
+        },
+        {
+          "source": "bmd-boo",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C090",
+      "subject": "edward",
+      "relation": "parent_of",
+      "object": "edward-child-charles",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C091",
+      "subject": "elizabeth-monk",
+      "relation": "parent_of",
+      "object": "edward-child-charles",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C092",
+      "subject": "edward",
+      "relation": "parent_of",
+      "object": "edward-child-james",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C093",
+      "subject": "elizabeth-monk",
+      "relation": "parent_of",
+      "object": "edward-child-james",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C094",
+      "subject": "edward",
+      "relation": "parent_of",
+      "object": "edward-child-edward-francis",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C095",
+      "subject": "elizabeth-monk",
+      "relation": "parent_of",
+      "object": "edward-child-edward-francis",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C096",
+      "subject": "edward",
+      "relation": "parent_of",
+      "object": "edward-child-mary-elizabeth",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C097",
+      "subject": "elizabeth-monk",
+      "relation": "parent_of",
+      "object": "edward-child-mary-elizabeth",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C098",
+      "subject": "edward",
+      "relation": "parent_of",
+      "object": "edward-child-florence",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C099",
+      "subject": "elizabeth-monk",
+      "relation": "parent_of",
+      "object": "edward-child-florence",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C100",
+      "subject": "edward",
+      "relation": "parent_of",
+      "object": "edward-child-lizzie-jane",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C101",
+      "subject": "elizabeth-monk",
+      "relation": "parent_of",
+      "object": "edward-child-lizzie-jane",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C102",
+      "subject": "edward",
+      "relation": "parent_of",
+      "object": "edward-child-fred",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C103",
+      "subject": "elizabeth-monk",
+      "relation": "parent_of",
+      "object": "edward-child-fred",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C104",
+      "subject": "edward",
+      "relation": "parent_of",
+      "object": "edward-child-harry",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C105",
+      "subject": "elizabeth-monk",
+      "relation": "parent_of",
+      "object": "edward-child-harry",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C106",
+      "subject": "edward",
+      "relation": "parent_of",
+      "object": "edward-child-george-edward",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        },
+        {
+          "source": "bmd-geb",
+          "locator": ""
+        },
+        {
+          "source": "bmd-cdeath",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C107",
+      "subject": "elizabeth-monk",
+      "relation": "parent_of",
+      "object": "edward-child-george-edward",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "59-66"
+        },
+        {
+          "source": "bmd-geb",
+          "locator": ""
+        },
+        {
+          "source": "bmd-cdeath",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C108",
+      "subject": "charles",
+      "relation": "parent_of",
+      "object": "charles-child-mary-ann",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "52-59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C109",
+      "subject": "elizabeth-malin",
+      "relation": "parent_of",
+      "object": "charles-child-mary-ann",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "52-59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C110",
+      "subject": "charles",
+      "relation": "parent_of",
+      "object": "charles-child-emma",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "52-59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C111",
+      "subject": "elizabeth-malin",
+      "relation": "parent_of",
+      "object": "charles-child-emma",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "52-59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C112",
+      "subject": "charles",
+      "relation": "parent_of",
+      "object": "charles-child-martha",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "52-59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C113",
+      "subject": "elizabeth-malin",
+      "relation": "parent_of",
+      "object": "charles-child-martha",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "52-59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C114",
+      "subject": "charles",
+      "relation": "parent_of",
+      "object": "charles-child-robert-malin",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "52-59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C115",
+      "subject": "elizabeth-malin",
+      "relation": "parent_of",
+      "object": "charles-child-robert-malin",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "52-59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C116",
+      "subject": "charles",
+      "relation": "parent_of",
+      "object": "charles-child-elizabeth",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "52-59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C117",
+      "subject": "elizabeth-malin",
+      "relation": "parent_of",
+      "object": "charles-child-elizabeth",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "52-59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C118",
+      "subject": "charles",
+      "relation": "parent_of",
+      "object": "charles-child-charles",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "52-59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C119",
+      "subject": "elizabeth-malin",
+      "relation": "parent_of",
+      "object": "charles-child-charles",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "52-59"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C120",
+      "subject": "thomas-bidford",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-john",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        },
+        {
+          "source": "fr-054",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C121",
+      "subject": "mary-spragg",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-john",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        },
+        {
+          "source": "fr-054",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C122",
+      "subject": "thomas-bidford",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-edward",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C123",
+      "subject": "mary-spragg",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-edward",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C124",
+      "subject": "thomas-bidford",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-job",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C125",
+      "subject": "mary-spragg",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-job",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C126",
+      "subject": "thomas-bidford",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-william",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C127",
+      "subject": "mary-spragg",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-william",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C128",
+      "subject": "thomas-bidford",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-robert",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        },
+        {
+          "source": "fr-009",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C129",
+      "subject": "mary-spragg",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-robert",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        },
+        {
+          "source": "fr-009",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C130",
+      "subject": "thomas-bidford",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-joseph",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C131",
+      "subject": "mary-spragg",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-joseph",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C132",
+      "subject": "thomas-bidford",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-richard",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C133",
+      "subject": "mary-spragg",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-richard",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C134",
+      "subject": "thomas-bidford",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-mary",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C135",
+      "subject": "mary-spragg",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-mary",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C136",
+      "subject": "thomas-bidford",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-nanny",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        },
+        {
+          "source": "fr-055",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C137",
+      "subject": "mary-spragg",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-nanny",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        },
+        {
+          "source": "fr-055",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C138",
+      "subject": "thomas-bidford",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-thomas",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C139",
+      "subject": "mary-spragg",
+      "relation": "parent_of",
+      "object": "thomas-bidford-child-thomas",
+      "status": "reported",
+      "reason": "Child named in the family compilation.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "Reported grouping only. Check the individual entry.",
+      "question": ""
+    },
+    {
+      "id": "C140",
+      "subject": "thomas-bayton",
+      "relation": "parent_of",
+      "object": "thomas-bayton-child-william",
+      "status": "recorded",
+      "reason": "Bayton baptism names the parents.",
+      "evidence": [
+        {
+          "source": "fr-003",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C141",
+      "subject": "jane-bayton",
+      "relation": "parent_of",
+      "object": "thomas-bayton-child-william",
+      "status": "recorded",
+      "reason": "Bayton baptism names the parents.",
+      "evidence": [
+        {
+          "source": "fr-003",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C142",
+      "subject": "thomas-bayton",
+      "relation": "parent_of",
+      "object": "thomas-bayton-child-john",
+      "status": "recorded",
+      "reason": "Bayton baptism names the parents.",
+      "evidence": [
+        {
+          "source": "fr-004",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C143",
+      "subject": "jane-bayton",
+      "relation": "parent_of",
+      "object": "thomas-bayton-child-john",
+      "status": "recorded",
+      "reason": "Bayton baptism names the parents.",
+      "evidence": [
+        {
+          "source": "fr-004",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C144",
+      "subject": "thomas-bayton",
+      "relation": "parent_of",
+      "object": "thomas-bayton-child-elizabeth",
+      "status": "recorded",
+      "reason": "Bayton baptism names the parents.",
+      "evidence": [
+        {
+          "source": "fr-005",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C145",
+      "subject": "jane-bayton",
+      "relation": "parent_of",
+      "object": "thomas-bayton-child-elizabeth",
+      "status": "recorded",
+      "reason": "Bayton baptism names the parents.",
+      "evidence": [
+        {
+          "source": "fr-005",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C146",
+      "subject": "thomas-bidford-child-john",
+      "relation": "parent_of",
+      "object": "jesse-father",
+      "status": "reported",
+      "reason": "Family history traces William to John and Esther.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "16"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C147",
+      "subject": "jesse-father",
+      "relation": "parent_of",
+      "object": "jesse",
+      "status": "reported",
+      "reason": "The book calls Jesse the second son of William and Eliza.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "16"
+        },
+        {
+          "source": "family-history",
+          "locator": "19"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C148",
+      "subject": "jesse",
+      "relation": "married_to",
+      "object": "emily",
+      "status": "reported",
+      "reason": "Reported 1886 marriage.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "19"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    },
+    {
+      "id": "C149",
+      "subject": "thomas-bidford-child-richard",
+      "relation": "parent_of",
+      "object": "stephen",
+      "status": "reported",
+      "reason": "The book places Stephen in Richard’s family.",
+      "evidence": [
+        {
+          "source": "family-history",
+          "locator": "69-71"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "",
+      "question": ""
+    }
+  ],
+  "events": [
+    {
+      "id": "E001",
+      "when": "1634",
+      "kind": "bond",
+      "where": "Yarpole / Ashford Carbonell",
+      "participants": [
+        "richard-bond"
+      ],
+      "description": "K15/5939. One bond to keep covenants, indexed twice. George Wall in subject field.",
+      "sources": [
+        {
+          "source": "arc-k15-5930",
+          "locator": ""
+        },
+        {
+          "source": "arc-ashfordcarbonell0",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E002",
+      "when": "1634-02-09",
+      "kind": "baptism",
+      "where": "Ludlow",
+      "participants": [
+        "richard-1634"
+      ],
+      "description": "Parents Richard and Elizabeth.",
+      "sources": [
+        {
+          "source": "fr-016",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E003",
+      "when": "1635-02-15",
+      "kind": "baptism",
+      "where": "Ludlow",
+      "participants": [
+        "richard-1635"
+      ],
+      "description": "Parents Richard and Anne.",
+      "sources": [
+        {
+          "source": "fr-017",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E004",
+      "when": "1659",
+      "kind": "bond",
+      "where": "Little Hereford / Alveley",
+      "participants": [],
+      "description": "K15/5940. John Karver and Arthur Winwood. No indexed Howton connection.",
+      "sources": [
+        {
+          "source": "arc-k15-5940",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E005",
+      "when": "1660-01-16",
+      "kind": "baptism",
+      "where": "Kinlet",
+      "participants": [
+        "william-1660",
+        "richard-kinlet",
+        "kinlet-mother"
+      ],
+      "description": "16 January 1659/60. Printed page 8. Mother disputed.",
+      "sources": [
+        {
+          "source": "fr-075",
+          "locator": ""
+        },
+        {
+          "source": "kinlet-register",
+          "locator": "36"
+        }
+      ]
+    },
+    {
+      "id": "E006",
+      "when": "1666-08-31",
+      "kind": "burial",
+      "where": "Kinlet",
+      "participants": [],
+      "description": "Humphrey son of Richard Horton. Household unresolved.",
+      "sources": [
+        {
+          "source": "fr-098",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E007",
+      "when": "1668-12-10",
+      "kind": "burial",
+      "where": "Kinlet",
+      "participants": [],
+      "description": "Richard Horton. No secure identification.",
+      "sources": [
+        {
+          "source": "fr-099",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E008",
+      "when": "1672",
+      "kind": "release",
+      "where": "Yarpole",
+      "participants": [],
+      "description": "Margaret Howton to Thomas White. Identity uncertain.",
+      "sources": [
+        {
+          "source": "arc-k15-6240",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E009",
+      "when": "1681-10-03",
+      "kind": "burial",
+      "where": "Kinlet",
+      "participants": [],
+      "description": "William Horton. Age unknown.",
+      "sources": [
+        {
+          "source": "fr-104",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E010",
+      "when": "1685-05-25",
+      "kind": "baptism",
+      "where": "Kinlet",
+      "participants": [],
+      "description": "Sarah, daughter of William and Margaret Horton.",
+      "sources": [
+        {
+          "source": "fr-101",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E011",
+      "when": "1688",
+      "kind": "bond",
+      "where": "Bircher",
+      "participants": [
+        "margaret-bond"
+      ],
+      "description": "K15/6332. Deed of purchase and bond to Richard Steward.",
+      "sources": [
+        {
+          "source": "arc-k15-6330",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E012",
+      "when": "1688",
+      "kind": "deeds",
+      "where": "Yarpole",
+      "participants": [],
+      "description": "Other Margaret Howton records mention Wind, Cooke and Gold. Compare the parties.",
+      "sources": [
+        {
+          "source": "arc-k15-6310",
+          "locator": ""
+        },
+        {
+          "source": "arc-k15-6270",
+          "locator": ""
+        },
+        {
+          "source": "arc-n77-2250",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E013",
+      "when": "1691-03-15",
+      "kind": "baptism",
+      "where": "Kinlet",
+      "participants": [],
+      "description": "William, son of William and Margaret Horton.",
+      "sources": [
+        {
+          "source": "fr-102",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E014",
+      "when": "1694-05-06",
+      "kind": "baptism",
+      "where": "Kinlet",
+      "participants": [],
+      "description": "John, son of William and Margaret Horton. Different proposed family from Mamble.",
+      "sources": [
+        {
+          "source": "kinlet-register",
+          "locator": "71"
+        }
+      ]
+    },
+    {
+      "id": "E015",
+      "when": "1694-10-14",
+      "kind": "baptism",
+      "where": "Mamble",
+      "participants": [
+        "william-mamble",
+        "elizabeth-mamble",
+        "william-1694"
+      ],
+      "description": "Two Williams in this entry, father and child.",
+      "sources": [
+        {
+          "source": "fr-061",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E016",
+      "when": "1694-12-03",
+      "kind": "burial",
+      "where": "Kinlet",
+      "participants": [],
+      "description": "William Horton. Age unknown.",
+      "sources": [
+        {
+          "source": "fr-105",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E017",
+      "when": "1696-05-30",
+      "kind": "baptism",
+      "where": "Mamble",
+      "participants": [
+        "thomas-1696"
+      ],
+      "description": "Unclear surname, parental first names William and Elizabeth.",
+      "sources": [
+        {
+          "source": "fr-062",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E018",
+      "when": "1703-10-30",
+      "kind": "burial",
+      "where": "Bayton",
+      "participants": [
+        "william-elder"
+      ],
+      "description": "William Howton, the elder.",
+      "sources": [
+        {
+          "source": "fr-033",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E019",
+      "when": "1703-11-09",
+      "kind": "probate",
+      "where": "Bayton",
+      "participants": [
+        "margaret-bayton"
+      ],
+      "description": "William Houghton estate, Margaret executor, £36 12s 6d. Likely match to burial.",
+      "sources": [
+        {
+          "source": "wills-hwbayton",
+          "locator": "1703"
+        }
+      ]
+    },
+    {
+      "id": "E020",
+      "when": "1706-05-03",
+      "kind": "baptism",
+      "where": "Bayton",
+      "participants": [],
+      "description": "John, son of William and Elizabeth Howton.",
+      "sources": [
+        {
+          "source": "fr-111",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E021",
+      "when": "1723-04-04",
+      "kind": "marriage",
+      "where": "Mamble",
+      "participants": [
+        "henginton",
+        "jane-pitt"
+      ],
+      "description": "Groom of Bayton. Verify surname.",
+      "sources": [
+        {
+          "source": "fr-006",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E022",
+      "when": "1724-07-04",
+      "kind": "burial",
+      "where": "Bayton",
+      "participants": [],
+      "description": "William Houghton. Possible match to 1725 estate.",
+      "sources": [
+        {
+          "source": "fr-032",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E023",
+      "when": "1725-05-11",
+      "kind": "probate",
+      "where": "Bayton",
+      "participants": [
+        "william-1725"
+      ],
+      "description": "Elizabeth Howton executor.",
+      "sources": [
+        {
+          "source": "wills-hwbayton",
+          "locator": "1725"
+        }
+      ]
+    },
+    {
+      "id": "E024",
+      "when": "1726-03-02",
+      "kind": "baptism",
+      "where": "Bayton",
+      "participants": [
+        "thomas-bayton-child-william"
+      ],
+      "description": "William. 1725/26.",
+      "sources": [
+        {
+          "source": "fr-003",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E025",
+      "when": "1727-10-28",
+      "kind": "baptism",
+      "where": "Bayton",
+      "participants": [
+        "thomas-bayton-child-john"
+      ],
+      "description": "John.",
+      "sources": [
+        {
+          "source": "fr-004",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E026",
+      "when": "1730-02-23",
+      "kind": "baptism",
+      "where": "Bayton",
+      "participants": [
+        "thomas-1730",
+        "thomas-bayton",
+        "jane-bayton"
+      ],
+      "description": "Thomas. 1729/30.",
+      "sources": [
+        {
+          "source": "fr-002",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E027",
+      "when": "1731-09-21",
+      "kind": "burial",
+      "where": "Bayton",
+      "participants": [],
+      "description": "Thomas Houghton, husbandman. Compare the 1760 profile burial.",
+      "sources": [
+        {
+          "source": "fr-007",
+          "locator": ""
+        },
+        {
+          "source": "thomas-profile",
+          "locator": "1"
+        }
+      ]
+    },
+    {
+      "id": "E028",
+      "when": "1732-04-11",
+      "kind": "baptism",
+      "where": "Bayton",
+      "participants": [
+        "thomas-bayton-child-elizabeth"
+      ],
+      "description": "Elizabeth, 203 days after the burial.",
+      "sources": [
+        {
+          "source": "fr-005",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E029",
+      "when": "1732-07-11",
+      "kind": "probate",
+      "where": "Bayton",
+      "participants": [
+        "thomas-1732"
+      ],
+      "description": "Jane Houghton executor. Relationship unknown.",
+      "sources": [
+        {
+          "source": "wills-hwbayton",
+          "locator": "1732"
+        }
+      ]
+    },
+    {
+      "id": "E030",
+      "when": "1736-09-23",
+      "kind": "marriage",
+      "where": "Salford Priors",
+      "participants": [
+        "hannah-1736",
+        "angel"
+      ],
+      "description": "Evidence of the local surname only.",
+      "sources": [
+        {
+          "source": "fr-hannah-1736",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E031",
+      "when": "1752-06-02",
+      "kind": "burial",
+      "where": "Bayton",
+      "participants": [],
+      "description": "William son of Jane, a widow. No age.",
+      "sources": [
+        {
+          "source": "fr-034",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E032",
+      "when": "1756-06-27",
+      "kind": "marriage",
+      "where": "Arrow",
+      "participants": [
+        "thomas-arrow",
+        "ann"
+      ],
+      "description": "Holy Trinity. Ann Harbone in the transcript, Harbourne in family recollection.",
+      "sources": [
+        {
+          "source": "fr-001",
+          "locator": ""
+        },
+        {
+          "source": "testimony",
+          "locator": "Ann Harbourne"
+        }
+      ]
+    },
+    {
+      "id": "E033",
+      "when": "1757-03-15",
+      "kind": "reported baptism",
+      "where": "Salford Priors",
+      "participants": [],
+      "description": "John, proposed brother of Thomas. Compare originals.",
+      "sources": [
+        {
+          "source": "thomas-profile",
+          "locator": "1"
+        }
+      ]
+    },
+    {
+      "id": "E034",
+      "when": "1759-11-19",
+      "kind": "reported baptism",
+      "where": "Salford Priors",
+      "participants": [
+        "thomas-1759"
+      ],
+      "description": "Book names Thomas and Mary. Profile instead assigns Ann and an approximate year.",
+      "sources": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        },
+        {
+          "source": "thomas-profile",
+          "locator": "1"
+        },
+        {
+          "source": "search-salfreg",
+          "locator": ""
+        },
+        {
+          "source": "search-reg53cbf616eca9eb03a600a364houghton1700",
+          "locator": "1700–1810"
+        }
+      ]
+    },
+    {
+      "id": "E035",
+      "when": "1770-07-31",
+      "kind": "marriage",
+      "where": "Berkswell",
+      "participants": [
+        "isaac",
+        "ann-docker"
+      ],
+      "description": "Groom from Maxstoke.",
+      "sources": [
+        {
+          "source": "fr-057",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E036",
+      "when": "1771-06-09",
+      "kind": "baptism",
+      "where": "Maxstoke",
+      "participants": [
+        "mary-1771"
+      ],
+      "description": "Mary, daughter of Isaac and Ann.",
+      "sources": [
+        {
+          "source": "fr-058",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E037",
+      "when": "1780-04-16",
+      "kind": "reported baptism",
+      "where": "Salford Priors",
+      "participants": [],
+      "description": "Ann, proposed sibling. Compare with John and Thomas.",
+      "sources": [
+        {
+          "source": "thomas-profile",
+          "locator": "2"
+        }
+      ]
+    },
+    {
+      "id": "E038",
+      "when": "1782-10-22",
+      "kind": "marriage",
+      "where": "Bayton",
+      "participants": [],
+      "description": "Hannah Houghton and Edward Morris of Kinlet. Much later connection only.",
+      "sources": [
+        {
+          "source": "fr-039",
+          "locator": ""
+        },
+        {
+          "source": "fr-041",
+          "locator": ""
+        },
+        {
+          "source": "fr-042",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E039",
+      "when": "1786-04-16",
+      "kind": "baptism",
+      "where": "Bidford",
+      "participants": [],
+      "description": "Nancey Houton, parents Thos and Mary. Adjacent Elizth entry has father John.",
+      "sources": [
+        {
+          "source": "fr-051",
+          "locator": ""
+        },
+        {
+          "source": "fr-052",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E040",
+      "when": "1787",
+      "kind": "reported marriage",
+      "where": "Parish unknown",
+      "participants": [
+        "thomas-bidford",
+        "mary-spragg"
+      ],
+      "description": "Book only. George’s Bidford wedding is a different marriage.",
+      "sources": [
+        {
+          "source": "family-history",
+          "locator": "1"
+        },
+        {
+          "source": "fr-056",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E041",
+      "when": "1788-05-18",
+      "kind": "baptism",
+      "where": "Bidford",
+      "participants": [
+        "thomas-bidford-child-john"
+      ],
+      "description": "John Houton. Identification follows the book.",
+      "sources": [
+        {
+          "source": "fr-054",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "2"
+        }
+      ]
+    },
+    {
+      "id": "E042",
+      "when": "1797-11-26",
+      "kind": "burial",
+      "where": "Bayton",
+      "participants": [],
+      "description": "William, parish clerk, aged 71. Alternative identification to 1752.",
+      "sources": [
+        {
+          "source": "fr-035",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E043",
+      "when": "1799-08-11",
+      "kind": "baptism",
+      "where": "Bidford",
+      "participants": [
+        "charles",
+        "thomas-bidford",
+        "mary-spragg"
+      ],
+      "description": "Charles. Parents Thomas and Mary. No maiden name in entry.",
+      "sources": [
+        {
+          "source": "fr-000",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E044",
+      "when": "1809-04-23",
+      "kind": "baptism",
+      "where": "Bidford",
+      "participants": [
+        "thomas-bidford-child-nanny"
+      ],
+      "description": "Keep separate from 1786.",
+      "sources": [
+        {
+          "source": "fr-055",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E045",
+      "when": "1825-10",
+      "kind": "reported marriage",
+      "where": "Stratford-on-Avon",
+      "participants": [
+        "charles",
+        "elizabeth-malin"
+      ],
+      "description": "Witness Robert, per book.",
+      "sources": [
+        {
+          "source": "family-history",
+          "locator": "52"
+        }
+      ]
+    },
+    {
+      "id": "E046",
+      "when": "1839-05-19",
+      "kind": "baptism",
+      "where": "Bidford",
+      "participants": [
+        "edward",
+        "charles",
+        "elizabeth-malin"
+      ],
+      "description": "St Laurence, entry 1120.",
+      "sources": [
+        {
+          "source": "fr-071",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E047",
+      "when": "1851",
+      "kind": "census summary",
+      "where": "Bidford",
+      "participants": [
+        "charles",
+        "elizabeth-malin",
+        "edward"
+      ],
+      "description": "Edward 11 in household, 15 in later narrative.",
+      "sources": [
+        {
+          "source": "family-history",
+          "locator": "52"
+        },
+        {
+          "source": "family-history",
+          "locator": "59"
+        }
+      ]
+    },
+    {
+      "id": "E048",
+      "when": "1861-07-08",
+      "kind": "marriage",
+      "where": "Handsworth",
+      "participants": [
+        "edward",
+        "elizabeth-monk"
+      ],
+      "description": "St Mary, entry 257. Fathers Charles and James.",
+      "sources": [
+        {
+          "source": "fr-072",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E049",
+      "when": "1872 Q3",
+      "kind": "birth index",
+      "where": "Birmingham",
+      "participants": [
+        "robert"
+      ],
+      "description": "Robert Monk, 6d, 1.",
+      "sources": [
+        {
+          "source": "bmd-rb",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E050",
+      "when": "1881",
+      "kind": "census summary",
+      "where": "Birmingham",
+      "participants": [
+        "robert",
+        "edward",
+        "elizabeth-monk",
+        "james"
+      ],
+      "description": "Age eight and grandfather James in household.",
+      "sources": [
+        {
+          "source": "family-history",
+          "locator": "59"
+        }
+      ]
+    },
+    {
+      "id": "E051",
+      "when": "1891",
+      "kind": "census summary",
+      "where": "Salford Priors",
+      "participants": [
+        "jesse",
+        "emily",
+        "stephen"
+      ],
+      "description": "Bell Inn. Jesse listed as licensed victualler, Stephen as groom.",
+      "sources": [
+        {
+          "source": "family-history",
+          "locator": "19"
+        },
+        {
+          "source": "family-history",
+          "locator": "71"
+        }
+      ]
+    },
+    {
+      "id": "E052",
+      "when": "1892 Q2",
+      "kind": "marriage index",
+      "where": "King’s Norton",
+      "participants": [
+        "robert",
+        "florence"
+      ],
+      "description": "6c, 697. Pairing from book.",
+      "sources": [
+        {
+          "source": "bmd-r1892",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "62"
+        }
+      ]
+    },
+    {
+      "id": "E053",
+      "when": "1906 Q2",
+      "kind": "possible birth index",
+      "where": "Solihull",
+      "participants": [
+        "bert"
+      ],
+      "description": "6d, 625. Check full certificate.",
+      "sources": [
+        {
+          "source": "bmd-ber",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E054",
+      "when": "1914 Q2",
+      "kind": "birth index",
+      "where": "Aston",
+      "participants": [
+        "robert-child-thomas"
+      ],
+      "description": "Thomas, mother Booden, 6d, 802.",
+      "sources": [
+        {
+          "source": "bmd-boo",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E055",
+      "when": "1914 Q2",
+      "kind": "death index",
+      "where": "Birmingham",
+      "participants": [
+        "edward"
+      ],
+      "description": "Edward, aged 75, 6d, 171.",
+      "sources": [
+        {
+          "source": "bmd-deathedward1914",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E056",
+      "when": "1930 Q4",
+      "kind": "marriage index",
+      "where": "Birmingham South",
+      "participants": [
+        "bert",
+        "ethel"
+      ],
+      "description": "6d, 35.",
+      "sources": [
+        {
+          "source": "bmd-mp",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E057",
+      "when": "1933 Q2",
+      "kind": "birth index",
+      "where": "Birmingham",
+      "participants": [
+        "bert-child-bert-w"
+      ],
+      "description": "Bert W, mother Dowell, 6d, 337.",
+      "sources": [
+        {
+          "source": "bmd-dow",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E058",
+      "when": "1936 Q1",
+      "kind": "death index",
+      "where": "Birmingham",
+      "participants": [
+        "robert"
+      ],
+      "description": "Robert M, aged 63, 6d, 377.",
+      "sources": [
+        {
+          "source": "bmd-deathrobert1936",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E059",
+      "when": "1943 Q4",
+      "kind": "birth index",
+      "where": "Derby",
+      "participants": [
+        "sidney"
+      ],
+      "description": "Sidney M, mother Dowell, 7b, 915.",
+      "sources": [
+        {
+          "source": "bmd-dow",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E060",
+      "when": "1964 Q3",
+      "kind": "marriage index",
+      "where": "Wednesbury",
+      "participants": [
+        "sidney",
+        "diane"
+      ],
+      "description": "9b, 2053. Willmoth.",
+      "sources": [
+        {
+          "source": "bmd-sm",
+          "locator": ""
+        },
+        {
+          "source": "bmd-wm",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E061",
+      "when": "1965 Q3",
+      "kind": "birth index",
+      "where": "Birmingham",
+      "participants": [
+        "mark",
+        "sidney-child-michael"
+      ],
+      "description": "Mark A and Michael J, 9c, 396. Wilmoth.",
+      "sources": [
+        {
+          "source": "bmd-wil",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E062",
+      "when": "1977 Q2",
+      "kind": "possible death index",
+      "where": "Birmingham",
+      "participants": [
+        "bert"
+      ],
+      "description": "32, 528. Birth given as 23 February 1906. Identity not confirmed.",
+      "sources": [
+        {
+          "source": "bmd-bd",
+          "locator": ""
+        }
+      ]
+    }
+  ]
+}

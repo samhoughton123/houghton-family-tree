@@ -1,0 +1,62 @@
+# William Houghton
+
+[All people](README.md) · [Family tree](../README.md) · `william-mamble`
+
+Father in Mamble, 1694.
+
+[Illustrated evidence, printed p. 12](../reports/current/houghton-tree-and-bonds.pdf#page=13)
+
+## Parents
+
+### [William Howton](william-elder.md) · weak · C040
+
+The elder distinguishes a namesake.
+
+[fr-033](../sources/freereg/entries/fr-033.md) · [wills-hwbayton · 1703](../sources/archives/probate/wills-hwbayton.md)
+
+**Compare** [fr-061](../sources/freereg/entries/fr-061.md)
+
+**Open point**  The 1694 father and son could already explain both Williams.
+
+[Investigation Q5](../research/questions.md#q5)
+
+## Marriage
+
+No claim entered in this graph.
+
+## Children
+
+### [William Houghton](william-1694.md) · recorded · C035
+
+Named at the Mamble baptism.
+
+[fr-061](../sources/freereg/entries/fr-061.md)
+
+### [Thomas [TL]OUG*N](thomas-1696.md) · weak · C036
+
+Same parental first names at Mamble two years apart.
+
+[fr-061](../sources/freereg/entries/fr-061.md) · [fr-062](../sources/freereg/entries/fr-062.md)
+
+**Compare** [fr-062](../sources/freereg/entries/fr-062.md)
+
+**Open point**  [TL]OUG*N is unclear.
+
+[Investigation Q5](../research/questions.md#q5)
+
+## Possible identity matches
+
+### [William Howton](william-1725.md) · unproven · C039
+
+William and Elizabeth recur.
+
+[fr-061](../sources/freereg/entries/fr-061.md) · [fr-111](../sources/freereg/entries/fr-111.md) · [fr-032](../sources/freereg/entries/fr-032.md) · [wills-hwbayton · 1725](../sources/archives/probate/wills-hwbayton.md)
+
+**Open point**  Elizabeth is named as executor only.
+
+[Investigation Q5](../research/questions.md#q5)
+
+## Events
+
+**1694-10-14 · Mamble**  Two Williams in this entry, father and child.  
+[fr-061](../sources/freereg/entries/fr-061.md)

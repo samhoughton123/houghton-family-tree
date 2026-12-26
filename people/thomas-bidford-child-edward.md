@@ -1,0 +1,35 @@
+# Edward Houghton
+
+[All people](README.md) · [Family tree](../README.md) · `thomas-bidford-child-edward`
+
+Collateral branch of Thomas Houghton (thomas-bidford).
+
+## Parents
+
+### [Thomas Houghton](thomas-bidford.md) · reported · C122
+
+Child named in the family compilation.
+
+[family-history · 1](../sources/family/family-history.md#printed-page-1)
+
+**Open point**  Reported grouping only. Check the individual entry.
+
+### [Mary Spragg](mary-spragg.md) · reported · C123
+
+Child named in the family compilation.
+
+[family-history · 1](../sources/family/family-history.md#printed-page-1)
+
+**Open point**  Reported grouping only. Check the individual entry.
+
+## Marriage
+
+No claim entered in this graph.
+
+## Children
+
+No claim entered in this graph.
+
+## Possible identity matches
+
+No claim entered in this graph.
