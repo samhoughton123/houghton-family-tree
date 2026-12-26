@@ -1,0 +1,269 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOUGHTON Exact Match? No Start Year 1786 End Year 1790 Record Type Marriage County Warwickshire Include Family Members Yes We found 9 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685a1b4186557483f79541bc/samuel-richards-rachael-houghton-marriage-warwickshire-alcester-1786-04-18">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel RICHARDS
+                <br/>
+                Rachael HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Apr 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62120b82f493fdc23ffb388f/william-ashwin-mary-hastings-marriage-warwickshire-warwick-1786-12-16">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William ASHWIN
+                <br/>
+                Mary HASTINGS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Dec 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68fafa25b18f7c527a82449d/mary-hastings-william-ashdin-marriage-warwickshire-warwick-1786-12-16">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HASTINGS
+                <br/>
+                William ASHDIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Dec 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3d3f86557483f7a5c310/richard-green-rosanna-hastings-marriage-warwickshire-birmingham-1787-01-22">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard GREEN
+                <br/>
+                Rosanna HASTINGS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Jan 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3bce86557483f7a55126/richard-green-rosanna-hastings-marriage-warwickshire-birmingham-1787-01-22">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard GREEN
+                <br/>
+                Rosanna HASTINGS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Jan 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ada7486557483f7e3bfed/william-haughton-susannah-jenkins-marriage-warwickshire-stoke-1787-10-11">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HAUGHTON
+                <br/>
+                Susannah JENKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Oct 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stoke : St Michael : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6002d2d8f493fd6b7a7b6242/john-lonnen-hannah-hought_n-marriage-warwickshire-bidford-on-avon-1788-11-07">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John LONNEN ?
+                <br/>
+                Hannah HOUGHT_N
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Nov 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a30c486557483f7a1032d/joseph-keene-mary-hastings-marriage-warwickshire-berkswell-1789-11-09">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph KEENE
+                <br/>
+                Mary HASTINGS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Nov 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Berkswell : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aa9f886557483f7cefbf1/john-hastings-mary-penny-marriage-warwickshire-maxstoke-1790-01-12">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HASTINGS
+                <br/>
+                Mary PENNY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Jan 1790
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Maxstoke : St Michael :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -1,0 +1,4 @@
+PDF leaf	Place	Date range	Count
+5	Bayton	1663/64 – 1836	558
+21	Dudley	1660 – 1845	26756
+39	Mamble	1662/63 – 1835	410

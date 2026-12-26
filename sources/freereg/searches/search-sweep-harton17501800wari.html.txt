@@ -1,0 +1,78 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HARTON Exact Match? Yes Start Year 1750 End Year 1800 Record Type All County Warwickshire Include Family Members Yes We found 2 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5fea3412f493fd3ce52a60bb/william-harton-sarah-baylis-marriage-warwickshire-bidford-on-avon-1764-12-09">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARTON
+                <br/>
+                Sarah BAYLIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Dec 1764
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/682b3289b18f7cb40f0894a3/mary-harton-burial-warwickshire-bedworth-1796-11-26">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HARTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            26 Nov 1796
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

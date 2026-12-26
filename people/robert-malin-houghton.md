@@ -6,21 +6,21 @@ Collateral branch of Charles Houghton (charles).
 
 ## Parents
 
-### [Charles Houghton](charles-houghton-1799.md) · reported · [C114](../research/investigations/claims/C114.md)
+### [Charles Houghton](charles-houghton-1799.md) · likely · [C114](../research/investigations/claims/C114.md)
 
-Child named in the family compilation.
+The 1830-11-21 Bidford baptism of Robert Melen names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [fr-685a337186557483f7a2348f · 1830-11-21](../sources/freereg/entries/fr-685a337186557483f7a2348f.md)
 
-**Open point**  Reported grouping only. Check the individual entry.
+**Open point**  The book spells his middle name Malin. Check the original and 1852 marriage. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
-### [Elizabeth Maling](elizabeth-maling.md) · reported · [C115](../research/investigations/claims/C115.md)
+### [Elizabeth Maling](elizabeth-maling.md) · likely · [C115](../research/investigations/claims/C115.md)
 
-Child named in the family compilation.
+The 1830-11-21 Bidford baptism of Robert Melen names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [fr-685a337186557483f7a2348f · 1830-11-21](../sources/freereg/entries/fr-685a337186557483f7a2348f.md)
 
-**Open point**  Reported grouping only. Check the individual entry.
+**Open point**  The book spells his middle name Malin. Check the original and 1852 marriage. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
 ## Marriage
 
@@ -33,3 +33,8 @@ No claim entered in this graph.
 ## Possible identity matches
 
 No claim entered in this graph.
+
+## Events
+
+**1830-11-21 · St Laurence, Bidford-on-Avon**  Robert Melen baptised to Charles and Elizabeth Houghton. Household identification likely. The book spells his middle name Malin. Check the original and 1852 marriage.  
+[fr-685a337186557483f7a2348f](../sources/freereg/entries/fr-685a337186557483f7a2348f.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)

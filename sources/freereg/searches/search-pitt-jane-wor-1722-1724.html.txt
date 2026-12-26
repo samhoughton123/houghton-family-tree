@@ -1,0 +1,80 @@
+<html><head><meta charset="utf-8"><title>FreeREG search • Jane Pitt, Worcestershire marriages, 1722–24</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5e0ab0ccf493fd671f87ae63/thos-henginton-jane-pitt-marriage-worcestershire-mamble-1723-04-04">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Thos. HENGINTON
+                <br/>
+                Jane PITT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Apr 1723
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600ee277f493fd7762e790d9/john-prichard-jane-pitt-marriage-worcestershire-dudley-1723-04-16">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John PRICHARD
+                <br/>
+                Jane PITT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Apr 1723
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

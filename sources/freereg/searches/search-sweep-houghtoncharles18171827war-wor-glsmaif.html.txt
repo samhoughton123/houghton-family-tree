@@ -1,0 +1,53 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name CHARLES Last Name HOUGHTON Exact Match? No Start Year 1817 End Year 1827 Record Type Marriage Counties Warwickshire or Worcestershire or Gloucestershire Include Family Members Yes We found 1 Result</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685a1b5e86557483f7954ccb/charles-houghton-hannah-tibbs-marriage-warwickshire-alcester-1819-06-07">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles HOUGHTON
+                <br/>
+                Hannah TIBBS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Jun 1819
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -1,0 +1,115 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Stratford",
+    "Civil Parish": "Salford Priors",
+    "Piece": "1126",
+    "Enumeration District": "3",
+    "Folio": "7",
+    "Page": "6",
+    "House Number": "",
+    "House or Street Name": "Salford"
+  },
+  "rows": [
+    [
+      "MOOR",
+      "Mathew",
+      "M",
+      "28",
+      "Shoemaker",
+      "Out of County",
+      ""
+    ],
+    [
+      "MOOR",
+      "Sarah",
+      "F",
+      "27",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "MOOR",
+      "George",
+      "M",
+      "6",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "MOOR",
+      "Elizabeth",
+      "F",
+      "4",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "MOOR",
+      "David",
+      "M",
+      "2",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "MOOR",
+      "William",
+      "M",
+      "1",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "Ann",
+      "F",
+      "66",
+      "Independent",
+      "Out of County",
+      ""
+    ],
+    [
+      "BANNING",
+      "Robert",
+      "M",
+      "72",
+      "Ag Lab",
+      "Out of County",
+      ""
+    ],
+    [
+      "BANNING",
+      "Hanah",
+      "F",
+      "57",
+      "",
+      "Out of County",
+      ""
+    ],
+    [
+      "BANNING",
+      "Thomas",
+      "M",
+      "29",
+      "",
+      "Out of County",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ]
+}

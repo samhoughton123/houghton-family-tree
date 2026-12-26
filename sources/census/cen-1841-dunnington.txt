@@ -1,0 +1,52 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Stratford",
+    "Civil Parish": "Salford Priors",
+    "Piece": "1126",
+    "Enumeration District": "4",
+    "Folio": "19",
+    "Page": "1",
+    "House Number": "",
+    "House or Street Name": "Dunnington"
+  },
+  "rows": [
+    [
+      "HOUGHTON",
+      "Joseph",
+      "M",
+      "75",
+      "Ag Lab",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "Sarah",
+      "F",
+      "65",
+      "",
+      "Out of County",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "William",
+      "M",
+      "20",
+      "Inmate (Crossed Out)",
+      "Warwickshire",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ]
+}

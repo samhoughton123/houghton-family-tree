@@ -1,0 +1,53 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name THOMAS Last Name HORTON Exact Match? Yes Start Year 1785 End Year 1789 Record Type Marriage Counties Warwickshire or Worcestershire or Gloucestershire Include Family Members Yes We found 1 Result</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5f9edfc5f493fd5bfc846c03/thomas-horton-jane-cartwright-marriage-worcestershire-oldswinford-1788-09-07">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+                <br/>
+                Jane CARTWRIGHT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Sep 1788
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

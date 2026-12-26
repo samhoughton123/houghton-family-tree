@@ -1,0 +1,2672 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name SPRAGG Exact Match? No Start Year 1770 End Year 1795 Record Type Marriage County Warwickshire Include Family Members Yes We found 98 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5cb9de1ef493fd2bbcde2a05/william-sprigg-ann-hubbard-marriage-warwickshire-bulkington-1770-">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William SPRIGG
+                <br/>
+                Ann HUBBARD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            1770
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bulkington : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5beadb44f493fd74a06f657d/isaac-sprag-ann-docker-marriage-warwickshire-berkswell-1770-07-31">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Isaac SPRAG
+                <br/>
+                Ann DOCKER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Jul 1770
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Berkswell : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6385f84bf493fd56f1d7ec29/samuel-barnet-mary-spires-marriage-warwickshire-coventry-1770-10-11">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel BARNET
+                <br/>
+                Mary SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Oct 1770
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680ac068b18f7ce79d0e709e/john-j_-yser-elizabeth-sparkes-marriage-warwickshire-wolston-1770-10-23">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John [J_]YSER
+                <br/>
+                Elizabeth SPARKES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Oct 1770
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wolston : St Margaret :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3b7386557483f7a53242/samuel-spruce-hannah-astley-marriage-warwickshire-birmingham-1771-05-19">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel SPRUCE
+                <br/>
+                Hannah ASTLEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 May 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3cfc86557483f7a5addb/samuel-spruce-hannah-astley-marriage-warwickshire-birmingham-1771-05-19">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel SPRUCE
+                <br/>
+                Hannah ASTLEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 May 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a771986557483f7ba3fe5/william-skaybrook-mary-miles-marriage-warwickshire-ettington-1771-10-22">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William SKAYBROOK
+                <br/>
+                Mary MILES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Oct 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ettington : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60630a43f493fd247389a895/john-sparks-elizabeth-marloe-marriage-warwickshire-sutton-coldfield-1771-12-25">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SPARKS
+                <br/>
+                Elizabeth MARLOE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Dec 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Sutton Coldfield : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62ee1813f493fd3a759b1f08/richard-spragget-martha-over-marriage-warwickshire-leamington-hastings-1772-05-21">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard SPRAGGET
+                <br/>
+                Martha OVER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 May 1772
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Leamington Hastings : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65307de5f493fdc52ac216c5/john-ogden-martha-sabright-marriage-warwickshire-coventry-1772-08-24">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John OGDEN
+                <br/>
+                Martha SABRIGHT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Aug 1772
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f930db6f493fd0760c95e5e/thomas-sparkes-elizabeth-hobbins-marriage-warwickshire-wellesbourne-1773-02-16">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas SPARKES
+                <br/>
+                Elizabeth HOBBINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Feb 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wellesbourne : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60802c09f493fd49adcf825e/john-cotten-sarah-sparks-marriage-warwickshire-kenilworth-1773-03-03">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John COTTEN
+                <br/>
+                Sarah SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Mar 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a7b7f86557483f7bbf602/john-sparks-mary-evans-marriage-warwickshire-fillongley-1773-07-05">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SPARKS
+                <br/>
+                Mary EVANS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Jul 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fillongley : St Mary and All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685add6786557483f7e50a9c/john-richards-sarah-spiers-marriage-warwickshire-stratford-upon-avon-1773-10-13">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John RICHARDS
+                <br/>
+                Sarah SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Oct 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69e73357b18f7c9f9b7bdf6f/elizabeth-sparkes-john-dawkins-marriage-warwickshire-radway-1773-11-03">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth SPARKES
+                <br/>
+                John DAWKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Nov 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Radway : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/677b27dcb18f7ca541422ed5/thomas-manwaring-ann-spires-marriage-warwickshire-bedworth-1773-11-16">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas MANWARING
+                <br/>
+                Ann SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Nov 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a2e4c86557483f7a01f37/thomas-manwaring-ann-spires-marriage-warwickshire-bedworth-1773-11-16">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas MANWARING
+                <br/>
+                Ann SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Nov 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bedworth : All Saints : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a8b3d86557483f7c229b8/francis-rawlins-elizabeth-spires-marriage-warwickshire-hampton-in-arden-1774-10-04">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Francis RAWLINS
+                <br/>
+                Elizabeth SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            4 Oct 1774
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6385f861f493fd56f1d7f3fc/john-crawford-elizabeth-spiers-marriage-warwickshire-coventry-1774-12-24">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John CRAWFORD
+                <br/>
+                Elizabeth SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Dec 1774
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a7b8086557483f7bbf667/james-white-frances-sparks-marriage-warwickshire-fillongley-1774-12-27">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James WHITE
+                <br/>
+                Frances SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Dec 1774
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fillongley : St Mary and All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62ee1814f493fd3a759b1f48/james-over-sarah-spraggett-marriage-warwickshire-leamington-hastings-1775-01-10">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James OVER
+                <br/>
+                Sarah SPRAGGETT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Jan 1775
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Leamington Hastings : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea341df493fd3ce52a623c/thomas-hopkins-susannah-spires-marriage-warwickshire-bidford-on-avon-1775-03-28">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOPKINS
+                <br/>
+                Susannah SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Mar 1775
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62ee1814f493fd3a759b1f58/benjamin-sprosson-mary-goode-marriage-warwickshire-leamington-hastings-1775-04-23">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Benjamin SPROSSON
+                <br/>
+                Mary GOODE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Apr 1775
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Leamington Hastings : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a7b8086557483f7bbf684/edward-wild-elizabeth-sparks-marriage-warwickshire-fillongley-1775-06-29">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward WILD
+                <br/>
+                Elizabeth SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Jun 1775
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fillongley : St Mary and All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a876f86557483f7c0991d/william-smith-elizabeth-spragget-marriage-warwickshire-harbury-1775-07-28">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William SMITH
+                <br/>
+                Elizabeth SPRAGGET
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Jul 1775
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Harbury : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aad7f86557483f7d06331/joseph-sparks-elizabeth-pallit-marriage-warwickshire-meriden-1775-10-05">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph SPARKS
+                <br/>
+                Elizabeth PALLIT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            5 Oct 1775
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60802c0bf493fd49adcf83f1/thos-benton-eliz-spiers-marriage-warwickshire-kenilworth-1775-10-25">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos BENTON
+                <br/>
+                Eliz SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Oct 1775
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aa9f686557483f7cefb01/charles-humpage-elizabeth-sparkes-marriage-warwickshire-maxstoke-1775-11-20">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles HUMPAGE
+                <br/>
+                Elizabeth SPARKES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Nov 1775
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Maxstoke : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685add6d86557483f7e50cb6/john-sproston-mary-court-marriage-warwickshire-stratford-upon-avon-1776-09-17">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SPROSTON
+                <br/>
+                Mary COURT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Sep 1776
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62ee1815f493fd3a759b1f9a/william-spraggett-mary-lickorish-marriage-warwickshire-leamington-hastings-1777-01-02">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William SPRAGGETT
+                <br/>
+                Mary LICKORISH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Jan 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Leamington Hastings : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/659420ebf493fdee8e5172c9/moses-spires-sarah-harod-marriage-warwickshire-baginton-1777-02-11">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Moses SPIRES
+                <br/>
+                Sarah HAROD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Feb 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Baginton : St John Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/648c03eaf493fd6b57da3837/thomas-spiers-sarah-chester-marriage-warwickshire-warwick-1777-05-13">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas SPIERS
+                <br/>
+                Sarah CHESTER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 May 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a877186557483f7c0996d/william-spraggett-ann-giles-marriage-warwickshire-harbury-1777-05-20">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William SPRAGGETT
+                <br/>
+                Ann GILES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 May 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Harbury : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a877186557483f7c09973/richard-spraggett-sarah-sabin-marriage-warwickshire-harbury-1777-05-30">View 34</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard SPRAGGETT
+                <br/>
+                Sarah SABIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 May 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Harbury : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68177dd9b18f7c151a9f0443/thomas-johnson-eliz-spires-marriage-warwickshire-bedworth-1777-06-22">View 35</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas JOHNSON
+                <br/>
+                Eliz: SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Jun 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a2e5586557483f7a0218c/thomas-johnson-elizabeth-spires-marriage-warwickshire-bedworth-1777-06-22">View 36</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas JOHNSON
+                <br/>
+                Elizabeth SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Jun 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bedworth : All Saints : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3b9586557483f7a53e32/benjiman-butterworth-mary-spark-marriage-warwickshire-birmingham-1777-08-13">View 37</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Benjiman BUTTERWORTH
+                <br/>
+                Mary SPARK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Aug 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3b9586557483f7a53e2b/john-owen-frances-spark-marriage-warwickshire-birmingham-1777-08-13">View 38</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John OWEN
+                <br/>
+                Frances SPARK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Aug 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3d1686557483f7a5b60d/benjiman-butterworth-mary-spark-marriage-warwickshire-birmingham-1777-08-13">View 39</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Benjiman BUTTERWORTH
+                <br/>
+                Mary SPARK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Aug 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3d1686557483f7a5b611/john-owen-frances-spark-marriage-warwickshire-birmingham-1777-08-13">View 40</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John OWEN
+                <br/>
+                Frances SPARK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Aug 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6385f86df493fd56f1d7f8ce/jon-owen-frances-spark-marriage-warwickshire-coventry-1777-08-24">View 41</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jon OWEN
+                <br/>
+                Frances SPARK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Aug 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a984786557483f7c7fb67/john-colegrave-mary-sprason-marriage-warwickshire-ladbroke-1777-09-09">View 42</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John COLEGRAVE
+                <br/>
+                Mary SPRASON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Sep 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ladbroke : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aad8086557483f7d06390/thomas-russel-sarah-sparks-marriage-warwickshire-meriden-1777-12-09">View 43</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas RUSSEL
+                <br/>
+                Sarah SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            9 Dec 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6395cff3f493fd46f52cd01b/william-spires-elizabeth-barnicle-marriage-warwickshire-ryton-upon-dunsmore-1778-02-02">View 44</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William SPIRES
+                <br/>
+                Elizabeth BARNICLE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Feb 1778
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ryton Upon Dunsmore : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a7b8186557483f7bbf6e7/john-sparks-elizabeth-philips-marriage-warwickshire-fillongley-1778-02-09">View 45</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SPARKS
+                <br/>
+                Elizabeth PHILIPS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Feb 1778
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fillongley : St Mary and All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680ac06db18f7ce79d0e72f6/william-harris-elizabeth-spruce-marriage-warwickshire-wolston-1778-04-07">View 46</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARRIS
+                <br/>
+                Elizabeth SPRUCE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Apr 1778
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wolston : St Margaret :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a7b8186557483f7bbf73a/thomas-sparks-catharine-garner-marriage-warwickshire-fillongley-1779-02-11">View 47</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas SPARKS
+                <br/>
+                Catharine GARNER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Feb 1779
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fillongley : St Mary and All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e3d43e5f493fdd75cbdc1cd/john-sparget-mary-arnold-marriage-warwickshire-butlers-marston-1779-05-03">View 48</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SPARGET
+                <br/>
+                Mary ARNOLD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 May 1779
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Butlers Marston : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a452486557483f7a84daf/john-sparget-mary-arnold-marriage-warwickshire-butlers-marston-1779-05-03">View 49</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SPARGET
+                <br/>
+                Mary ARNOLD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 May 1779
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Butlers Marston : St Peter and St Paul :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62ee1815f493fd3a759b1fe2/william-makepeace-elizabeth-spraggett-marriage-warwickshire-leamington-hastings-1779-05-24">View 50</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William MAKEPEACE
+                <br/>
+                Elizabeth SPRAGGETT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 May 1779
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Leamington Hastings : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a984886557483f7c7fba0/abraham-sprawson-hannah-jackson-marriage-warwickshire-ladbroke-1779-09-08">View 51</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Abraham SPRAWSON
+                <br/>
+                Hannah JACKSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Sep 1779
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ladbroke : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65b8df06f493fda2bdd2273a/james-grant-elizabeth-spires-marriage-warwickshire-leamington-priors-1779-10-12">View 52</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James GRANT
+                <br/>
+                Elizabeth SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Oct 1779
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Leamington Priors : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a9d9886557483f7ca6b2c/james-grant-elizabeth-spires-marriage-warwickshire-leamington-priors-1779-10-12">View 53</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James GRANT
+                <br/>
+                Elizabeth SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Oct 1779
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Leamington Priors : All Saints :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a7b8286557483f7bbf74b/george-sparks-mary-garner-marriage-warwickshire-fillongley-1779-10-28">View 54</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George SPARKS
+                <br/>
+                Mary GARNER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Oct 1779
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fillongley : St Mary and All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aa9f786557483f7cefb3f/thomas-spragg-alicia-mercer-marriage-warwickshire-maxstoke-1780-01-27">View 55</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas SPRAGG
+                <br/>
+                Alicia MERCER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Jan 1780
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Maxstoke : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685add7886557483f7e50fde/william-hathaway-catharine-spiers-marriage-warwickshire-stratford-upon-avon-1780-06-19">View 56</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HATHAWAY
+                <br/>
+                Catharine SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Jun 1780
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/648c03fdf493fd6b57da3d59/william-percocks-susannah-spires-marriage-warwickshire-warwick-1781-05-01">View 57</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PERCOCKS
+                <br/>
+                Susannah SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 May 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ee355c5f493fd696cdf32b5/thomas-patstone-ann-sparks-marriage-warwickshire-alveston-1782-07-24">View 58</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PATSTONE
+                <br/>
+                Ann SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Jul 1782
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a8b4486557483f7c22bda/moses-spiers-mary-spiers-marriage-warwickshire-hampton-in-arden-1782-11-19">View 59</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Moses SPIERS
+                <br/>
+                Mary SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Nov 1782
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61db6d84f493fd64cc23ea4e/benjamin-sparks-elizabeth-broomfield-marriage-warwickshire-coventry-1783-11-09">View 60</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Benjamin SPARKS
+                <br/>
+                Elizabeth BROOMFIELD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Nov 1783
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6415b0cdf493fdb6cc95025f/w-spires-martha-mills-marriage-warwickshire-coughton-1783-12-14">View 61</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                W SPIRES
+                <br/>
+                Martha MILLS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Dec 1783
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3d3186557483f7a5be84/john-whistance-ann-speers-marriage-warwickshire-birmingham-1784-02-16">View 62</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John WHISTANCE
+                <br/>
+                Ann SPEERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Feb 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3bb986557483f7a54a66/john-whistance-ann-speers-marriage-warwickshire-birmingham-1784-02-16">View 63</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John WHISTANCE
+                <br/>
+                Ann SPEERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Feb 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a877586557483f7c09a9e/charles-sprawson-mary-garrett-marriage-warwickshire-harbury-1784-05-12">View 64</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles SPRAWSON
+                <br/>
+                Mary GARRETT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 May 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Harbury : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a8b4686557483f7c22c56/thomas-rose-sarah-spires-marriage-warwickshire-hampton-in-arden-1784-08-08">View 65</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas ROSE
+                <br/>
+                Sarah SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            8 Aug 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a579686557483f7ae5da9/thomas-butler-elisabeth-spragg-marriage-warwickshire-coleshill-1784-10-17">View 66</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas BUTLER
+                <br/>
+                Elisabeth SPRAGG
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Oct 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coleshill : SS Peter and Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ada7286557483f7e3bf51/thomas-bennett-anna-maria-sprigg-marriage-warwickshire-stoke-1784-12-06">View 67</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas BENNETT
+                <br/>
+                Anna Maria SPRIGG
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Dec 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stoke : St Michael : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6aae59bc7cd33cf8062e3953/joseph-spires-elizabeth-wilkins-marriage-warwickshire-moreton-morrell-1784-12-22">View 68</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph SPIRES
+                <br/>
+                Elizabeth WILKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Dec 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Moreton Morrell : Holy Cross :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a82cf86557483f7befa3a/thomas-iliffe-martha-spires-marriage-warwickshire-grandborough-1785-03-22">View 69</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas ILIFFE
+                <br/>
+                Martha SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Mar 1785
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Grandborough : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a30c086557483f7a1020c/thomas-clarke-martha-spiers-marriage-warwickshire-berkswell-1785-05-02">View 70</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas CLARKE
+                <br/>
+                Martha SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 May 1785
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Berkswell : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a8b4786557483f7c22caa/samuel-spiers-mary-clement-marriage-warwickshire-hampton-in-arden-1785-05-24">View 71</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel SPIERS
+                <br/>
+                Mary CLEMENT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 May 1785
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a82cf86557483f7befa3f/john-spiers-martha-newitt-marriage-warwickshire-grandborough-1785-10-25">View 72</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SPIERS
+                <br/>
+                Martha NEWITT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Oct 1785
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Grandborough : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aad8386557483f7d06485/john-sprig-sarah-parker-marriage-warwickshire-meriden-1786-06-05">View 73</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SPRIG
+                <br/>
+                Sarah PARKER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            5 Jun 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f930de1f493fd0760c960c2/william-bustin-abigail-sprigget-marriage-warwickshire-wellesbourne-1786-10-15">View 74</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William BUSTIN
+                <br/>
+                Abigail SPRIGGET
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Oct 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wellesbourne : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a984a86557483f7c7fc4b/robert-braine-sarah-sprawson-marriage-warwickshire-ladbroke-1786-11-10">View 75</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert BRAINE
+                <br/>
+                Sarah SPRAWSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Nov 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ladbroke : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60802c10f493fd49adcf8a1c/moses-spiers-mary-arnold-marriage-warwickshire-kenilworth-1787-09-16">View 76</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Moses SPIERS
+                <br/>
+                Mary ARNOLD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Sep 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/648c0413f493fd6b57da4543/george-caldicott-mary-spires-marriage-warwickshire-warwick-1787-10-08">View 77</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George CALDICOTT
+                <br/>
+                Mary SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Oct 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d304279f493fde9693ddf9f/geo-pittam-ann-spiers-marriage-warwickshire-hatton-1787-12-31">View 78</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Geo. PITTAM
+                <br/>
+                Ann SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Dec 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hatton : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a882e86557483f7c0ea3c/geo-pittam-ann-spiers-marriage-warwickshire-hatton-1787-12-31">View 79</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Geo. PITTAM
+                <br/>
+                Ann SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Dec 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hatton : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685add8d86557483f7e515df/thomas-hornby-mary-spiers-marriage-warwickshire-stratford-upon-avon-1788-01-10">View 80</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORNBY
+                <br/>
+                Mary SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Jan 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aa9f886557483f7cefbbb/william-sprag-elizabeth-waters-marriage-warwickshire-maxstoke-1788-01-31">View 81</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William SPRAG
+                <br/>
+                Elizabeth WATERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Jan 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Maxstoke : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6aae59be7cd33cf8062e3996/christopher-rose-elizabeth-sparkes-marriage-warwickshire-moreton-morrell-1788-03-01">View 82</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Christopher ROSE
+                <br/>
+                Elizabeth SPARKES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Mar 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Moreton Morrell : Holy Cross :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a7b8486557483f7bbf8c9/joseph-sparks-sarah-lee-marriage-warwickshire-fillongley-1788-04-20">View 83</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph SPARKS
+                <br/>
+                Sarah LEE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Apr 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fillongley : St Mary and All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a82d086557483f7befa91/john-wadsworth-judith-spiers-marriage-warwickshire-grandborough-1789-02-19">View 84</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John WADSWORTH
+                <br/>
+                Judith SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Feb 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Grandborough : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aad8486557483f7d06510/edward-ball-catharine-sparks-marriage-warwickshire-meriden-1789-08-02">View 85</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward BALL
+                <br/>
+                Catharine SPARKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            2 Aug 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a8b4b86557483f7c22e29/james-spiers-mary-osborn-marriage-warwickshire-hampton-in-arden-1789-10-19">View 86</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James SPIERS
+                <br/>
+                Mary OSBORN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Oct 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aad8486557483f7d06522/john-sparks-ann-bradford-marriage-warwickshire-meriden-1789-11-06">View 87</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SPARKS
+                <br/>
+                Ann BRADFORD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            6 Nov 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aad8486557483f7d06554/thomas-sparks-mary-smith-marriage-warwickshire-meriden-1790-07-18">View 88</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas SPARKS
+                <br/>
+                Mary SMITH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Jul 1790
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ef068edf493fd8216ba2af3/james-palmer-sarah-spiers-marriage-warwickshire-alveston-1791-10-19">View 89</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James PALMER
+                <br/>
+                Sarah SPIERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Oct 1791
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6687fc7cb18f7c7f3a466eb3/william-sprigg-sarah-gilbert-marriage-warwickshire-bilton-1792-10-11">View 90</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William SPRIGG
+                <br/>
+                Sarah GILBERT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Oct 1792
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bilton : St Mark :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/644fdc70f493fdcc5ffa0444/samuel-sprigs-mary-choyce-marriage-warwickshire-mancetter-1793-01-14">View 91</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel SPRIGS
+                <br/>
+                Mary CHOYCE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Jan 1793
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Mancetter : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60802c12f493fd49adcf8d44/stephen-stroud-hannah-spark-marriage-warwickshire-kenilworth-1793-08-20">View 92</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Stephen STROUD
+                <br/>
+                Hannah SPARK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Aug 1793
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62ee1819f493fd3a759b2140/william-pedley-sarah-spraggett-marriage-warwickshire-leamington-hastings-1793-09-12">View 93</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PEDLEY
+                <br/>
+                Sarah SPRAGGETT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Sep 1793
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Leamington Hastings : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/630f925bf493fd04dfa9be53/john-sprightley-jane-harris-marriage-warwickshire-coventry-1793-10-11">View 94</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SPRIGHTLEY
+                <br/>
+                Jane HARRIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Oct 1793
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6aae59c37cd33cf8062e39d9/william-capper-ann-spragget-marriage-warwickshire-moreton-morrell-1793-11-19">View 95</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William CAPPER
+                <br/>
+                Ann SPRAGGET
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Nov 1793
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Moreton Morrell : Holy Cross :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6aae59c37cd33cf8062e39e3/john-spragget-elizabeth-lawrence-marriage-warwickshire-moreton-morrell-1794-04-23">View 96</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SPRAGGET
+                <br/>
+                Elizabeth LAWRENCE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Apr 1794
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Moreton Morrell : Holy Cross :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/630f9263f493fd04dfa9c159/richard-lythall-mary-spark-marriage-warwickshire-coventry-1795-05-11">View 97</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard LYTHALL
+                <br/>
+                Mary SPARK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 May 1795
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e998365f493fd13ecd1f10e/robert-sparks-jane-roadnight-marriage-warwickshire-pillerton-hersey-1795-10-15">View 98</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert SPARKS
+                <br/>
+                Jane ROADNIGHT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Oct 1795
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Pillerton Hersey : St Mary :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

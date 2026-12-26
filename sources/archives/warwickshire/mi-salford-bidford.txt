@@ -1,0 +1,7 @@
+PDF leaf	Houghton entry	Place
+2760	Jemima 1897	Salford Priors
+2763	William 1880	Salford Priors
+2760	John 1822	Bidford
+2761	Louisa 1817	Bidford
+2760	Jesse 1921	Bidford
+2758	Emily 1939	Bidford

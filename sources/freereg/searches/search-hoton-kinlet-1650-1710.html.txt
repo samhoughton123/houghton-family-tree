@@ -1,0 +1,1084 @@
+<html><head><meta charset="utf-8"><title>FreeREG search • Ho*ton, Kinlet, 1650–1710, including family members</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/684f67918655745a790f1ef0/william-houghton-baptism-shropshire-kinlet-1660-01-16">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Jan 1659/60
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f684a8655745a790f7cf3/humphrey-horton-burial-shropshire-kinlet-1666-08-31">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Humphrey HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            31 Aug 1666
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68aa8655745a790f959f/john-horton-alice-whorton-marriage-shropshire-kinlet-1668-03-30">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HORTON
+                <br/>
+                Alice WHORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Mar 1668
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f684b8655745a790f7d4a/richard-horton-burial-shropshire-kinlet-1668-12-10">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Richard HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            10 Dec 1668
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f679b8655745a790f2495/margarett-horton-baptism-shropshire-kinlet-1669-05-15">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Margarett HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 May 1669
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f679d8655745a790f25cd/elizabeth-horton-baptism-shropshire-kinlet-1671-11-06">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            06 Nov 1671
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67a18655745a790f27f7/john-horton-baptism-shropshire-kinlet-1674-05-25">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 May 1674
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67a48655745a790f29e7/ann-horton-baptism-shropshire-kinlet-1677-">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Ann HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            1677
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67a48655745a790f29e0/richard-horton-baptism-shropshire-kinlet-1677-">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Richard HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            1677
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f684d8655745a790f7e18/richard-horton-burial-shropshire-kinlet-1678-05-05">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Richard HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            05 May 1678
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67a28655745a790f289f/elizabeth-horton-baptism-shropshire-kinlet-1679-05-04">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            04 May 1679
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68508655745a790f7ef0/william-horton-burial-shropshire-kinlet-1681-10-03">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            03 Oct 1681
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67a68655745a790f2b61/george-horton-baptism-shropshire-kinlet-1682-04-17">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Apr 1682
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67a88655745a790f2cdb/sarah-horton-baptism-shropshire-kinlet-1685-05-25">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Sarah HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 May 1685
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68538655745a790f7fa0/catherine-horton-burial-shropshire-kinlet-1685-06-10">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Catherine HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            10 Jun 1685
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67ab8655745a790f2e4f/joan-horton-baptism-shropshire-kinlet-1687-08-14">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joan HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Aug 1687
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68558655745a790f8043/joan-horton-burial-shropshire-kinlet-1689-06-07">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joan HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 Jun 1689
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67ae8655745a790f2fd6/margaret-horton-baptism-shropshire-kinlet-1690-10-05">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Margaret HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Oct 1690
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67ae8655745a790f3010/william-horton-baptism-shropshire-kinlet-1691-03-15">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Mar 1690/1
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67af8655745a790f30ea/mary-horton-baptism-shropshire-kinlet-1692-10-21">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Mary HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Oct 1692
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67b08655745a790f3137/ann-horton-baptism-shropshire-kinlet-1693-06-26">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Ann HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Jun 1693
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68588655745a790f80f2/ann-horton-burial-shropshire-kinlet-1693-11-18">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Ann HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Nov 1693
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68588655745a790f80ec/john-horton-burial-shropshire-kinlet-1693-11-19">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 Nov 1693
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67b18655745a790f31cd/john-horton-baptism-shropshire-kinlet-1694-05-06">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            06 May 1694
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68598655745a790f8144/william-horton-burial-shropshire-kinlet-1694-12-03">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                William HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            03 Dec 1694
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67b28655745a790f323f/john-horton-baptism-shropshire-kinlet-1695-04-07">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            07 Apr 1695
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67b28655745a790f326e/elizabeth-horton-baptism-shropshire-kinlet-1695-12-29">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Dec 1695
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67b38655745a790f32d3/francis-horton-baptism-shropshire-kinlet-1696-06-30">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Francis HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Jun 1696
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68ae8655745a790f96a1/john-horton-mary-harding-marriage-shropshire-kinlet-1697-04-13">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HORTON
+                <br/>
+                Mary HARDING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Apr 1697
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67b48655745a790f3376/john-horton-baptism-shropshire-kinlet-1697-08-01">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 Aug 1697
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f685b8655745a790f81de/john-horton-burial-shropshire-kinlet-1698-03-01">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            01 Mar 1697/8
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67b58655745a790f343a/francis-horton-baptism-shropshire-kinlet-1699-04-11">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Francis HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Apr 1699
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68af8655745a790f96be/john-evans-ann-horton-marriage-shropshire-kinlet-1699-04-17">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John EVANS
+                <br/>
+                Ann HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Apr 1699
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f685d8655745a790f8268/elizabeth-horton-burial-shropshire-kinlet-1699-09-25">View 34</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 Sep 1699
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67b78655745a790f34fe/ann-horton-baptism-shropshire-kinlet-1700-05-20">View 35</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Ann HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 May 1700
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f685d8655745a790f82ae/ann-horton-burial-shropshire-kinlet-1700-06-09">View 36</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Ann HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Jun 1700
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67b98655745a790f3628/francis-horton-baptism-shropshire-kinlet-1702-01-30">View 37</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Francis HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Jan 1701/2
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f685f8655745a790f8320/francis-horton-burial-shropshire-kinlet-1702-08-20">View 38</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Francis HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 Aug 1702
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68618655745a790f83e0/alice-horton-burial-shropshire-kinlet-1707-12-29">View 39</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Alice HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            29 Dec 1707
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f67c28655745a790f3a44/john-horton-baptism-shropshire-kinlet-1710-01-01">View 40</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                John HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 Jan 1709/10
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68638655745a790f845c/joan-horton-burial-shropshire-kinlet-1710-07-23">View 41</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                Joan HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Jul 1710
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f68b18655745a790f9751/george-horton-elizabeth-jones-marriage-shropshire-kinlet-1710-10-07">View 42</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+                
+                George HORTON
+                <br/>
+                Elizabeth JONES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Oct 1710
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Kinlet : St John the Baptist : Unspecified
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

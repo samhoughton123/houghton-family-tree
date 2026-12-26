@@ -1,0 +1,63 @@
+{
+  "location": {
+    "Census Year": "1861",
+    "County": "Warwickshire (WAR)",
+    "Census District": "Stratford on Avon",
+    "Enumeration District": "7",
+    "Civil Parish": "Snitterfield",
+    "Ecclesiastical Parish": "Snitterfield",
+    "Where Census Taken": "Snitterfield",
+    "Piece": "RG9_2230",
+    "Ward": "-",
+    "Constituency": "-",
+    "Page": "17",
+    "Dwelling Number": "1151",
+    "Schedule": "102",
+    "House Number": "",
+    "House or Street Name": "The Green"
+  },
+  "rows": [
+    [
+      "ACOCKS",
+      "Charles",
+      "Head",
+      "M",
+      "M",
+      "37y",
+      "Groom & General Serv",
+      "",
+      "Gloucestershire",
+      "Longborough",
+      "",
+      ""
+    ],
+    [
+      "ACOCKS",
+      "Maria",
+      "Wife",
+      "M",
+      "F",
+      "34y",
+      "",
+      "",
+      "Warwickshire",
+      "Studley",
+      "",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Relationship",
+    "Marital Status",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Nationality",
+    "Birth County",
+    "Birth Place",
+    "Disability",
+    "Notes"
+  ]
+}

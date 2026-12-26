@@ -16,9 +16,9 @@ No claim entered in this graph.
 
 ### [Mary Spragg](mary-spragg.md) · reported · [C019](../research/investigations/claims/C019.md)
 
-The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary Sprage and Thomas Harton separately for marriages at Salford Priors that year. It does not pair them or identify the Bidford parents. George was the groom in the separate Bidford wedding.
+The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary Sprage and Thomas Harton separately for marriages at Salford Priors that year. It does not pair them or identify the Bidford parents. George was the groom in the separate Bidford wedding. Other indexed names include Thomas Carr and several Marys. Harton also appears in Bidford in 1764.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md) · [wcro-salford-marriage-check](../sources/archives/warwickshire/wcro-salford-marriage-check.md) · [fr-5fea3412f493fd3ce52a60bb · Harton surname, Bidford](../sources/freereg/entries/fr-5fea3412f493fd3ce52a60bb.md)
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-056](../sources/freereg/entries/fr-056.md)
 
@@ -156,16 +156,16 @@ The book joins the Bidford father to Salford Priors. A Studley resident buried b
 
 A Thomas of Studley was buried at Bidford in February 1842. The family book points to a Studley household and a possible 1842 death. The district index fits the quarter. Other Bidford Thomas burials in 1827–36 were children. The 1841 Tomms Town group includes Thomas Haughton aged 80. If rounded down, an age of 84 could fit the following February’s burial.
 
-[fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md) · [bmd-thomas-alcester](../sources/civil/bmd-thomas-alcester.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-5fea6dadf493fd3ce52b7765](../sources/freereg/entries/fr-5fea6dadf493fd3ce52b7765.md) · [fr-5fea6dcef493fd3ce52b7915](../sources/freereg/entries/fr-5fea6dcef493fd3ce52b7915.md) · [fr-5fea6ddaf493fd3ce52b79fa](../sources/freereg/entries/fr-5fea6ddaf493fd3ce52b79fa.md) · [fr-5fea6dddf493fd3ce52b7a33](../sources/freereg/entries/fr-5fea6dddf493fd3ce52b7a33.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md)
+[fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md) · [bmd-thomas-alcester](../sources/civil/bmd-thomas-alcester.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-5fea6dadf493fd3ce52b7765](../sources/freereg/entries/fr-5fea6dadf493fd3ce52b7765.md) · [fr-5fea6dcef493fd3ce52b7915](../sources/freereg/entries/fr-5fea6dcef493fd3ce52b7915.md) · [fr-5fea6ddaf493fd3ce52b79fa](../sources/freereg/entries/fr-5fea6ddaf493fd3ce52b79fa.md) · [fr-5fea6dddf493fd3ce52b7a33](../sources/freereg/entries/fr-5fea6dddf493fd3ce52b7a33.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [wap-1124-comparison · Younger namesake comparison](../sources/census/wap-1124-comparison.md) · [bmd-thomas-alcester-1869-70 · Younger namesake comparison](../sources/civil/bmd-thomas-alcester-1869-70.md) · [fr-685a336686557483f7a22f10 · Younger namesake comparison](../sources/freereg/entries/fr-685a336686557483f7a22f10.md)
 
-**Open point**  Verify household boundaries and obtain the death informant. Neither source names Charles as his child.
+**Open point**  Verify household boundaries and obtain the death informant. Neither source names Charles as his child. Compare the younger household through George’s marriage and both later Thomas burials.
 
 [Investigation Q2](../research/questions.md#q2)
 
 ## Events
 
-**1787 · Parish unconfirmed. Check Salford Priors**  The book reports a 1787 marriage. Mary Sprage and Thomas Harton have separate Salford Priors marriage listings in 1787. No spouse is shown. George’s Bidford wedding is separate.  
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-056](../sources/freereg/entries/fr-056.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md) · [wcro-dr0399-4 · volume to inspect](../sources/archives/warwickshire/wcro-dr0399-4.md)
+**1787 · Parish unconfirmed. Check Salford Priors**  The book reports a 1787 marriage. Mary Sprage and Thomas Harton have separate Salford Priors marriage listings in 1787. No spouse is shown. George’s Bidford wedding is separate. Several other Thomas and Mary entries make the original pairing essential.  
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-056](../sources/freereg/entries/fr-056.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md) · [wcro-dr0399-4 · volume to inspect](../sources/archives/warwickshire/wcro-dr0399-4.md) · [wcro-salford-marriage-check](../sources/archives/warwickshire/wcro-salford-marriage-check.md)
 
 **1799-08-11 · Bidford**  Charles. Parents Thomas and Mary. No maiden name in entry.  
 [fr-000](../sources/freereg/entries/fr-000.md)

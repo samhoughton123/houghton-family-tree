@@ -1,0 +1,7 @@
+1787 marriages at Salford Priors, selected names only
+C | 1150 | CARR | Thomas
+C | 9372 | COWLEY | Mary
+C | 9401 | COWLY | Mary
+H | 4198 | HARTON | Thomas
+M | 4707 | MERRYMAN | Mary
+S | 9011 | SPRAGE | Mary

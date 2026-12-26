@@ -1,0 +1,70 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Stratford",
+    "Civil Parish": "Salford Priors",
+    "Piece": "1126",
+    "Enumeration District": "3",
+    "Folio": "4",
+    "Page": "1",
+    "House Number": "",
+    "House or Street Name": "Salford"
+  },
+  "rows": [
+    [
+      "MILWARD",
+      "Thomas",
+      "M",
+      "35",
+      "Ag Lab",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "MILWARD",
+      "Hariet",
+      "F",
+      "25",
+      "",
+      "Out of County",
+      ""
+    ],
+    [
+      "MILWARD",
+      "Charles",
+      "M",
+      "5",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "MILWARD",
+      "Elizabeth",
+      "F",
+      "3",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "MILWARD",
+      "Jonathan",
+      "M",
+      "6m",
+      "",
+      "Warwickshire",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ]
+}

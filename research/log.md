@@ -83,3 +83,9 @@ Located the 1783 award, two plans of different dates and tax and rental records.
 [Handover](../sessions/2026-12-26-10.md) · [Indexed names, books and tests](investigations/st-matthew.md)
 
 Located Thomas Houghton’s name in the 1759 baptism index and separate 1787 marriage entries for Thomas Harton and Mary Sprage. Added the new family recollection about rent and dues. No relationship upgraded.
+
+## 26 December 2026 · St Matthew’s visit and namesake checks
+
+[Handover](../sessions/2026-12-26-11.md) · [Visit sheet](../reports/salford/st-matthew-visit.pdf) · [Tenants](investigations/tenants-and-rates.md) · [Studley](investigations/studley-younger.md) · [Bidford](investigations/charles-elizabeth.md) · [Earlier links](investigations/bayton-kinlet.md)
+
+Ranked St Matthew’s books by the question they can answer. Recorded six changes from reported to likely for parental links to Maryann, Emma and Robert Melen. No change to the debated Salford, Arrow, Bayton or Kinlet identities.

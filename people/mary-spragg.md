@@ -16,9 +16,9 @@ No claim entered in this graph.
 
 ### [Thomas Houghton](thomas-houghton-bidford-father-1799.md) · reported · [C019](../research/investigations/claims/C019.md)
 
-The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary Sprage and Thomas Harton separately for marriages at Salford Priors that year. It does not pair them or identify the Bidford parents. George was the groom in the separate Bidford wedding.
+The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary Sprage and Thomas Harton separately for marriages at Salford Priors that year. It does not pair them or identify the Bidford parents. George was the groom in the separate Bidford wedding. Other indexed names include Thomas Carr and several Marys. Harton also appears in Bidford in 1764.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md) · [wcro-salford-marriage-check](../sources/archives/warwickshire/wcro-salford-marriage-check.md) · [fr-5fea3412f493fd3ce52a60bb · Harton surname, Bidford](../sources/freereg/entries/fr-5fea3412f493fd3ce52a60bb.md)
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-056](../sources/freereg/entries/fr-056.md)
 
@@ -166,8 +166,8 @@ The burial is in the right parish, but the new census comparison cuts against th
 
 ## Events
 
-**1787 · Parish unconfirmed. Check Salford Priors**  The book reports a 1787 marriage. Mary Sprage and Thomas Harton have separate Salford Priors marriage listings in 1787. No spouse is shown. George’s Bidford wedding is separate.  
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-056](../sources/freereg/entries/fr-056.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md) · [wcro-dr0399-4 · volume to inspect](../sources/archives/warwickshire/wcro-dr0399-4.md)
+**1787 · Parish unconfirmed. Check Salford Priors**  The book reports a 1787 marriage. Mary Sprage and Thomas Harton have separate Salford Priors marriage listings in 1787. No spouse is shown. George’s Bidford wedding is separate. Several other Thomas and Mary entries make the original pairing essential.  
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-056](../sources/freereg/entries/fr-056.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md) · [wcro-dr0399-4 · volume to inspect](../sources/archives/warwickshire/wcro-dr0399-4.md) · [wcro-salford-marriage-check](../sources/archives/warwickshire/wcro-salford-marriage-check.md)
 
 **1799-08-11 · Bidford**  Charles. Parents Thomas and Mary. No maiden name in entry.  
 [fr-000](../sources/freereg/entries/fr-000.md)

@@ -1,0 +1,63 @@
+{
+  "location": {
+    "Census Year": "1861",
+    "County": "Worcestershire (WOR)",
+    "Census District": "Pershore",
+    "Enumeration District": "4",
+    "Civil Parish": "Eckington",
+    "Ecclesiastical Parish": "-",
+    "Where Census Taken": "Eckington",
+    "Piece": "RG9_2104",
+    "Ward": "-",
+    "Constituency": "-",
+    "Page": "33",
+    "Dwelling Number": "487",
+    "Schedule": "164",
+    "House Number": "",
+    "House or Street Name": "Eckington Field"
+  },
+  "rows": [
+    [
+      "GODFREE",
+      "John",
+      "Head",
+      "U",
+      "M",
+      "23",
+      "Farmer 229ac Emp 5 Men 2 Boys",
+      "",
+      "Worcestershire",
+      "Inkberrow",
+      "",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "Thomas",
+      "Servant",
+      "M",
+      "M",
+      "68",
+      "Bailiff",
+      "",
+      "Warwickshire",
+      "Bidford",
+      "",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Relationship",
+    "Marital Status",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Nationality",
+    "Birth County",
+    "Birth Place",
+    "Disability",
+    "Notes"
+  ]
+}

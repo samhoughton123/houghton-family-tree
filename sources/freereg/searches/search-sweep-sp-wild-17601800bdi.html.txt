@@ -1,0 +1,798 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name SP* Exact Match? Yes Start Year 1760 End Year 1800 Record Type All County Warwickshire Place Bidford on Avon Include Family Members Yes We found 8 Exact Results and 21 Uncertain Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685a33b786557483f7a26c70/john-sproget-john-sproget-baptism-warwickshire-bidford-on-avon-1773-03-07">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SPROGET
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            7 Mar 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea341df493fd3ce52a623c/thomas-hopkins-susannah-spires-marriage-warwickshire-bidford-on-avon-1775-03-28">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOPKINS
+                <br/>
+                Susannah SPIRES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Mar 1775
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a33c086557483f7a27197/richard-sprag-richard-sprag-baptism-warwickshire-bidford-on-avon-1781-02-18">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard SPRAG
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Feb 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a33c386557483f7a27305/thomas-sprage-thomas-sprage-baptism-warwickshire-bidford-on-avon-1783-01-18">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas SPRAGE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Jan 1783
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a21f493fd3b402c66db/charls-sprage-baptism-warwickshire-bidford-on-avon-1786-07-16">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charls SPRAGE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Jul 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/606a0025f493fd74847341da/charls-sprag-burial-warwickshire-bidford-on-avon-1786-09-14">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charls SPRAG
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            14 Sep 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a26f493fd3b402c67f1/mary-sprage-baptism-warwickshire-bidford-on-avon-1788-05-11">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary SPRAGE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 May 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/606a0038f493fd74847344c3/sarah-spragge-burial-warwickshire-bidford-on-avon-1799-04-28">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah SPRAGGE
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Apr 1799
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3405f493fd3ce52a6010/thomas-elton-ann-connored-marriage-warwickshire-bidford-on-avon-1762-04-13">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas ELTON
+                <br/>
+                Ann CONNORED ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Apr 1762
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3407f493fd3ce52a603a/john-green-sarah-leaton-marriage-warwickshire-bidford-on-avon-1763-05-29">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John GREEN
+                <br/>
+                Sarah LEATON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 May 1763
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3408f493fd3ce52a604c/edward-dyer-ann-moisey-marriage-warwickshire-bidford-on-avon-1763-10-10">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward DYER
+                <br/>
+                Ann MOISEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Oct 1763
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3415f493fd3ce52a6116/george-biddle-mary-leech-marriage-warwickshire-bidford-on-avon-1768-06">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George BIDDLE
+                <br/>
+                Mary LEECH ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 * 1768
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3418f493fd3ce52a618d/robert-bishop-diana-bossward-marriage-warwickshire-bidford-on-avon-1771-05-06">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert BISHOP
+                <br/>
+                Diana BOSSWARD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 May 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3420f493fd3ce52a628e/john-shurdy-elizabeth-mosely-marriage-warwickshire-bidford-on-avon-1776-12-17">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SHURDY ?
+                <br/>
+                Elizabeth MOSELY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Dec 1776
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3422f493fd3ce52a62d2/justice-bosward-frances-heaton-marriage-warwickshire-bidford-on-avon-1778-01-23">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Justice BOSWARD ?
+                <br/>
+                Frances HEATON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Jan 1778
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3425f493fd3ce52a6351/james-brown-mary-brown-marriage-warwickshire-bidford-on-avon-1781-02-23">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James BROWN
+                <br/>
+                Mary BROWN ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Feb 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3426f493fd3ce52a6377/john-holtham-mary-hodges-marriage-warwickshire-bidford-on-avon-1781-10-04">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOLTHAM
+                <br/>
+                Mary HODGES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Oct 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3427f493fd3ce52a6395/william-woollaston-mary-ther____ish-marriage-warwickshire-bidford-on-avon-1780-12-10">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William WOOLLASTON ?
+                <br/>
+                Mary THER____ISH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Dec 1780
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea342af493fd3ce52a63f1/thomas-gray-sarah-wilks-marriage-warwickshire-bidford-on-avon-1783-04-23">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas GRAY
+                <br/>
+                Sarah WILKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Apr 1783
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea342cf493fd3ce52a6433/wm-osborn-mary-huxley-marriage-warwickshire-bidford-on-avon-1786-02-21">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm OSBORN
+                <br/>
+                Mary HUXLEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Feb 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea342df493fd3ce52a6456/thomas-edkins-sarah-joiner-marriage-warwickshire-bidford-on-avon-1787-01-05">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas EDKINS
+                <br/>
+                Sarah JOINER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Jan 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6002d2d8f493fd6b7a7b6242/john-lonnen-hannah-hought_n-marriage-warwickshire-bidford-on-avon-1788-11-07">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John LONNEN ?
+                <br/>
+                Hannah HOUGHT_N
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Nov 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6002d2ddf493fd6b7a7b62ae/james-keeley-elizabeth-cook-marriage-warwickshire-bidford-on-avon-1791-08-28">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James KEELEY
+                <br/>
+                Elizabeth COOK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Aug 1791
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6002d2e0f493fd6b7a7b62e4/francis-bolward-el-izabeth-francis-marriage-warwickshire-bidford-on-avon-1792-11-08">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Francis BOLWARD
+                <br/>
+                El;izabeth FRANCIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Nov 1792
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6002d2e1f493fd6b7a7b62ee/william-pool-hannah-horn-marriage-warwickshire-bidford-on-avon-1792-11-22">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William POOL
+                <br/>
+                Hannah HORN ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Nov 1792
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6002d2e1f493fd6b7a7b62fe/john-cox-elizabeth-hodges-marriage-warwickshire-bidford-on-avon-1793-01-24">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John COX
+                <br/>
+                Elizabeth HODGES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Jan 1793
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6002d2e5f493fd6b7a7b635a/john-haycock-alice-curtis-marriage-warwickshire-bidford-on-avon-1796-05-29">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HAYCOCK
+                <br/>
+                Alice CURTIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 May 1796
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6002d2e6f493fd6b7a7b6374/thomas-kyte-esther-justerville-marriage-warwickshire-bidford-on-avon-1796-12-20">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas KYTE
+                <br/>
+                Esther JUSTERVILLE ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Dec 1796
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6002d2eaf493fd6b7a7b63ed/william-russel-elizabeth-gould-marriage-warwickshire-bidford-on-avon-1800-08-03">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William RUSSEL ?
+                <br/>
+                Elizabeth GOULD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Aug 1800
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

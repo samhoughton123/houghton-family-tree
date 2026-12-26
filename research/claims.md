@@ -214,9 +214,11 @@ Elizabeth’s maiden name comes from the family history.
 
 The book places the wedding at Stratford in October 1825, with Robert as witness. The 1841 Houton household includes Edward, 3, and the other children. The duplicated sequence counts once.
 
-[family-history · 52](../sources/family/family-history.md#printed-page-52) · [family-history · 59](../sources/family/family-history.md#printed-page-59) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [cen-1841-houton-p11](../sources/census/cen-1841-houton-p11.md) · [wap-1126](../sources/census/wap-1126.md)
+[family-history · 52](../sources/family/family-history.md#printed-page-52) · [family-history · 59](../sources/family/family-history.md#printed-page-59) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [cen-1841-houton-p11](../sources/census/cen-1841-houton-p11.md) · [wap-1126](../sources/census/wap-1126.md) · [fr-685a1b5e86557483f7954ccb · Chronology or namesake comparison only](../sources/freereg/entries/fr-685a1b5e86557483f7954ccb.md) · [fr-685a335d86557483f7a22b19 · Chronology or namesake comparison only](../sources/freereg/entries/fr-685a335d86557483f7a22b19.md) · [fr-685a337186557483f7a2348f · Chronology or namesake comparison only](../sources/freereg/entries/fr-685a337186557483f7a2348f.md) · [fr-60585a44f493fd3b402c6db2 · Chronology or namesake comparison only](../sources/freereg/entries/fr-60585a44f493fd3b402c6db2.md)
 
-No relationships or maiden name are given in 1841. Mary Meylin in the same group is a lead only.
+**Compare** [fr-685a335b86557483f7a22a7f · Chronology or namesake comparison only](../sources/freereg/entries/fr-685a335b86557483f7a22a7f.md) · [fr-685a336186557483f7a22cbd · Chronology or namesake comparison only](../sources/freereg/entries/fr-685a336186557483f7a22cbd.md)
+
+Inspect Stratford marriages from 1819 to 1826 for both signatures and witness Robert. Maryann and Emma were baptised before October 1825. A second pair, Charles and Hannah, appears in 1823. These records do not identify the bride.
 
 ## C017
 
@@ -252,9 +254,9 @@ Mary’s maiden name and Thomas’s birthplace are separate claims.
 
 [Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) married [Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) · **reported**
 
-The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary Sprage and Thomas Harton separately for marriages at Salford Priors that year. It does not pair them or identify the Bidford parents. George was the groom in the separate Bidford wedding.
+The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary Sprage and Thomas Harton separately for marriages at Salford Priors that year. It does not pair them or identify the Bidford parents. George was the groom in the separate Bidford wedding. Other indexed names include Thomas Carr and several Marys. Harton also appears in Bidford in 1764.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md) · [wcro-salford-marriage-check](../sources/archives/warwickshire/wcro-salford-marriage-check.md) · [fr-5fea3412f493fd3ce52a60bb · Harton surname, Bidford](../sources/freereg/entries/fr-5fea3412f493fd3ce52a60bb.md)
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-056](../sources/freereg/entries/fr-056.md)
 
@@ -432,9 +434,9 @@ Groom transcribed as Henginton of Bayton.
 
 [Thos. Henginton](../people/thos-henginton.md) (`henginton`) may be the same person as [Thomas Houghton](../people/thomas-houghton-bayton-father-1726-1732.md) (`thomas-bayton`) · **weak**
 
-Parish and forenames fit the Bayton parents.
+Parish and forenames fit the Bayton parents. The 1723 county index lists Thos Haughton but links no spouses. Another Jane Pitt married John Prichard in Dudley twelve days later.
 
-[fr-006](../sources/freereg/entries/fr-006.md) · [fr-002](../sources/freereg/entries/fr-002.md) · [search-henginton16001800wor-sal-hefi · Single indexed match](../sources/freereg/searches/search-henginton16001800wor-sal-hefi.md)
+[fr-006](../sources/freereg/entries/fr-006.md) · [fr-002](../sources/freereg/entries/fr-002.md) · [search-henginton16001800wor-sal-hefi · Single indexed match](../sources/freereg/searches/search-henginton16001800wor-sal-hefi.md) · [midland-worbmb-1723](../sources/guides/midland-worbmb-1723.md) · [midland-b409d-coverage · 1723 comparison](../sources/guides/midland-b409d-coverage.md) · [fr-600ee277f493fd7762e790d9 · 1723 comparison](../sources/freereg/entries/fr-600ee277f493fd7762e790d9.md)
 
 **Compare** [fr-006](../sources/freereg/entries/fr-006.md)
 
@@ -448,9 +450,9 @@ Surname conflicts. Read the original.
 
 [Jane Pitt](../people/jane-pitt.md) (`jane-pitt`) may be the same person as [Jane Houghton](../people/jane-houghton.md) (`jane-bayton`) · **weak**
 
-The first name and locality fit.
+The first name and locality fit. The 1723 county index lists Thos Haughton but links no spouses. Another Jane Pitt married John Prichard in Dudley twelve days later.
 
-[fr-006](../sources/freereg/entries/fr-006.md) · [fr-003](../sources/freereg/entries/fr-003.md) · [fr-004](../sources/freereg/entries/fr-004.md) · [fr-002](../sources/freereg/entries/fr-002.md) · [fr-005](../sources/freereg/entries/fr-005.md)
+[fr-006](../sources/freereg/entries/fr-006.md) · [fr-003](../sources/freereg/entries/fr-003.md) · [fr-004](../sources/freereg/entries/fr-004.md) · [fr-002](../sources/freereg/entries/fr-002.md) · [fr-005](../sources/freereg/entries/fr-005.md) · [midland-worbmb-1723 · 1723 comparison](../sources/guides/midland-worbmb-1723.md) · [midland-b409d-coverage · 1723 comparison](../sources/guides/midland-b409d-coverage.md) · [fr-600ee277f493fd7762e790d9 · 1723 comparison](../sources/freereg/entries/fr-600ee277f493fd7762e790d9.md)
 
 **Compare** [fr-006](../sources/freereg/entries/fr-006.md)
 
@@ -1386,49 +1388,49 @@ The return gives relationships to the head only. George’s middle name is absen
 
 [Relationship file](investigations/claims/C108.md)
 
-[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Mary Ann Houghton](../people/mary-ann-houghton.md) (`charles-child-mary-ann`) · **reported**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Mary Ann Houghton](../people/mary-ann-houghton.md) (`charles-child-mary-ann`) · **likely**
 
-Child named in the family compilation.
+The 1822-10-27 Bidford baptism of Maryann names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [fr-685a335b86557483f7a22a7f · 1822-10-27](../sources/freereg/entries/fr-685a335b86557483f7a22a7f.md) · [fr-5fea6d9ff493fd3ce52b7679 · Burial comparison](../sources/freereg/entries/fr-5fea6d9ff493fd3ce52b7679.md) · [wcro-salford-register-check · Burial comparison](../sources/archives/warwickshire/wcro-salford-register-check.md) · [bmd-alcester-mary-1858 · Burial comparison](../sources/civil/bmd-alcester-mary-1858.md)
 
-Reported grouping only. Check the individual entry.
+An infant Maryann burial in 1824 and a Mary burial at Salford in 1858 need separate age checks. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
 ## C109
 
 [Relationship file](investigations/claims/C109.md)
 
-[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Mary Ann Houghton](../people/mary-ann-houghton.md) (`charles-child-mary-ann`) · **reported**
+[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Mary Ann Houghton](../people/mary-ann-houghton.md) (`charles-child-mary-ann`) · **likely**
 
-Child named in the family compilation.
+The 1822-10-27 Bidford baptism of Maryann names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [fr-685a335b86557483f7a22a7f · 1822-10-27](../sources/freereg/entries/fr-685a335b86557483f7a22a7f.md) · [fr-5fea6d9ff493fd3ce52b7679 · Burial comparison](../sources/freereg/entries/fr-5fea6d9ff493fd3ce52b7679.md) · [wcro-salford-register-check · Burial comparison](../sources/archives/warwickshire/wcro-salford-register-check.md) · [bmd-alcester-mary-1858 · Burial comparison](../sources/civil/bmd-alcester-mary-1858.md)
 
-Reported grouping only. Check the individual entry.
+An infant Maryann burial in 1824 and a Mary burial at Salford in 1858 need separate age checks. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
 ## C110
 
 [Relationship file](investigations/claims/C110.md)
 
-[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Emma Houghton](../people/emma-houghton.md) (`charles-child-emma`) · **reported**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Emma Houghton](../people/emma-houghton.md) (`charles-child-emma`) · **likely**
 
-Child named in the family compilation.
+The 1825-01-02 Bidford baptism of Emma names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [fr-685a336186557483f7a22cbd · 1825-01-02](../sources/freereg/entries/fr-685a336186557483f7a22cbd.md) · [fr-5fea6da4f493fd3ce52b76c4 · Burial comparison](../sources/freereg/entries/fr-5fea6da4f493fd3ce52b76c4.md)
 
-Reported grouping only. Check the individual entry.
+The 1826 burial age fits. The baptism precedes the reported October 1825 marriage. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
 ## C111
 
 [Relationship file](investigations/claims/C111.md)
 
-[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Emma Houghton](../people/emma-houghton.md) (`charles-child-emma`) · **reported**
+[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Emma Houghton](../people/emma-houghton.md) (`charles-child-emma`) · **likely**
 
-Child named in the family compilation.
+The 1825-01-02 Bidford baptism of Emma names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [fr-685a336186557483f7a22cbd · 1825-01-02](../sources/freereg/entries/fr-685a336186557483f7a22cbd.md) · [fr-5fea6da4f493fd3ce52b76c4 · Burial comparison](../sources/freereg/entries/fr-5fea6da4f493fd3ce52b76c4.md)
 
-Reported grouping only. Check the individual entry.
+The 1826 burial age fits. The baptism precedes the reported October 1825 marriage. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
 ## C112
 
@@ -1436,11 +1438,11 @@ Reported grouping only. Check the individual entry.
 
 [Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Martha Houghton](../people/martha-houghton.md) (`charles-child-martha`) · **likely**
 
-Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.
+Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The 1827-07-01 Bidford baptism of Martha names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-685a336786557483f7a22f9e · 1827-07-01](../sources/freereg/entries/fr-685a336786557483f7a22f9e.md) · [fr-5fea6e18f493fd3ce52b7d08 · Burial comparison](../sources/freereg/entries/fr-5fea6e18f493fd3ce52b7d08.md)
 
-The two repeated census sequences count once and do not state parentage. Seek the baptism.
+Check the age in the 1843 burial and compare namesakes. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
 ## C113
 
@@ -1448,35 +1450,35 @@ The two repeated census sequences count once and do not state parentage. Seek th
 
 [Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Martha Houghton](../people/martha-houghton.md) (`charles-child-martha`) · **likely**
 
-Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.
+Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The 1827-07-01 Bidford baptism of Martha names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-685a336786557483f7a22f9e · 1827-07-01](../sources/freereg/entries/fr-685a336786557483f7a22f9e.md) · [fr-5fea6e18f493fd3ce52b7d08 · Burial comparison](../sources/freereg/entries/fr-5fea6e18f493fd3ce52b7d08.md)
 
-The two repeated census sequences count once and do not state parentage. Seek the baptism.
+Check the age in the 1843 burial and compare namesakes. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
 ## C114
 
 [Relationship file](investigations/claims/C114.md)
 
-[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Robert Malin Houghton](../people/robert-malin-houghton.md) (`charles-child-robert-malin`) · **reported**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Robert Malin Houghton](../people/robert-malin-houghton.md) (`charles-child-robert-malin`) · **likely**
 
-Child named in the family compilation.
+The 1830-11-21 Bidford baptism of Robert Melen names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [fr-685a337186557483f7a2348f · 1830-11-21](../sources/freereg/entries/fr-685a337186557483f7a2348f.md)
 
-Reported grouping only. Check the individual entry.
+The book spells his middle name Malin. Check the original and 1852 marriage. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
 ## C115
 
 [Relationship file](investigations/claims/C115.md)
 
-[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Robert Malin Houghton](../people/robert-malin-houghton.md) (`charles-child-robert-malin`) · **reported**
+[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Robert Malin Houghton](../people/robert-malin-houghton.md) (`charles-child-robert-malin`) · **likely**
 
-Child named in the family compilation.
+The 1830-11-21 Bidford baptism of Robert Melen names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [fr-685a337186557483f7a2348f · 1830-11-21](../sources/freereg/entries/fr-685a337186557483f7a2348f.md)
 
-Reported grouping only. Check the individual entry.
+The book spells his middle name Malin. Check the original and 1852 marriage. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
 ## C116
 
@@ -1484,11 +1486,11 @@ Reported grouping only. Check the individual entry.
 
 [Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Elizabeth Houghton](../people/elizabeth-houghton-daughter-of-charles.md) (`charles-child-elizabeth`) · **likely**
 
-Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.
+Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The 1833-04-21 Bidford baptism of Elizabeth names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-685a337886557483f7a2386b · 1833-04-21](../sources/freereg/entries/fr-685a337886557483f7a2386b.md)
 
-The two repeated census sequences count once and do not state parentage. Seek the baptism.
+The 1841 age fits. Check her later marriage for her father and witnesses. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
 ## C117
 
@@ -1496,11 +1498,11 @@ The two repeated census sequences count once and do not state parentage. Seek th
 
 [Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Elizabeth Houghton](../people/elizabeth-houghton-daughter-of-charles.md) (`charles-child-elizabeth`) · **likely**
 
-Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.
+Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The 1833-04-21 Bidford baptism of Elizabeth names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-685a337886557483f7a2386b · 1833-04-21](../sources/freereg/entries/fr-685a337886557483f7a2386b.md)
 
-The two repeated census sequences count once and do not state parentage. Seek the baptism.
+The 1841 age fits. Check her later marriage for her father and witnesses. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
 ## C118
 
@@ -1508,11 +1510,11 @@ The two repeated census sequences count once and do not state parentage. Seek th
 
 [Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Charles Houghton](../people/charles-houghton-son-of-charles.md) (`charles-child-charles`) · **likely**
 
-Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.
+Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The 1836-04-10 Bidford baptism of Charles names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-685a339586557483f7a2506b · 1836-04-10](../sources/freereg/entries/fr-685a339586557483f7a2506b.md)
 
-The two repeated census sequences count once and do not state parentage. Seek the baptism.
+Check the 1841 age and distinguish younger Charles namesakes. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
 ## C119
 
@@ -1520,11 +1522,11 @@ The two repeated census sequences count once and do not state parentage. Seek th
 
 [Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Charles Houghton](../people/charles-houghton-son-of-charles.md) (`charles-child-charles`) · **likely**
 
-Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.
+Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The 1836-04-10 Bidford baptism of Charles names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.
 
-[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)
+[family-history · 52-59](../sources/family/family-history.md#printed-page-52) · [cen-1841-houton-p1](../sources/census/cen-1841-houton-p1.md) · [wap-1126](../sources/census/wap-1126.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52) · [fr-685a339586557483f7a2506b · 1836-04-10](../sources/freereg/entries/fr-685a339586557483f7a2506b.md)
 
-The two repeated census sequences count once and do not state parentage. Seek the baptism.
+Check the 1841 age and distinguish younger Charles namesakes. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.
 
 ## C120
 
@@ -2028,9 +2030,9 @@ Identification with the 1891 groom is a separate question. His reported age diff
 
 A Thomas of Studley was buried at Bidford in February 1842. The family book points to a Studley household and a possible 1842 death. The district index fits the quarter. Other Bidford Thomas burials in 1827–36 were children. The 1841 Tomms Town group includes Thomas Haughton aged 80. If rounded down, an age of 84 could fit the following February’s burial.
 
-[fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md) · [bmd-thomas-alcester](../sources/civil/bmd-thomas-alcester.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-5fea6dadf493fd3ce52b7765](../sources/freereg/entries/fr-5fea6dadf493fd3ce52b7765.md) · [fr-5fea6dcef493fd3ce52b7915](../sources/freereg/entries/fr-5fea6dcef493fd3ce52b7915.md) · [fr-5fea6ddaf493fd3ce52b79fa](../sources/freereg/entries/fr-5fea6ddaf493fd3ce52b79fa.md) · [fr-5fea6dddf493fd3ce52b7a33](../sources/freereg/entries/fr-5fea6dddf493fd3ce52b7a33.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md)
+[fr-5fea6e07f493fd3ce52b7c82](../sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md) · [bmd-thomas-alcester](../sources/civil/bmd-thomas-alcester.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-5fea6dadf493fd3ce52b7765](../sources/freereg/entries/fr-5fea6dadf493fd3ce52b7765.md) · [fr-5fea6dcef493fd3ce52b7915](../sources/freereg/entries/fr-5fea6dcef493fd3ce52b7915.md) · [fr-5fea6ddaf493fd3ce52b79fa](../sources/freereg/entries/fr-5fea6ddaf493fd3ce52b79fa.md) · [fr-5fea6dddf493fd3ce52b7a33](../sources/freereg/entries/fr-5fea6dddf493fd3ce52b7a33.md) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [wap-1124-comparison · Younger namesake comparison](../sources/census/wap-1124-comparison.md) · [bmd-thomas-alcester-1869-70 · Younger namesake comparison](../sources/civil/bmd-thomas-alcester-1869-70.md) · [fr-685a336686557483f7a22f10 · Younger namesake comparison](../sources/freereg/entries/fr-685a336686557483f7a22f10.md)
 
-Verify household boundaries and obtain the death informant. Neither source names Charles as his child.
+Verify household boundaries and obtain the death informant. Neither source names Charles as his child. Compare the younger household through George’s marriage and both later Thomas burials.
 
 [Investigation Q2](questions.md#q2)
 

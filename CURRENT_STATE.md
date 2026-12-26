@@ -2,6 +2,10 @@
 
 **26 December 2026** · [Family line](README.md) · [Next steps](NEXT_STEPS.md) · [Document audit](research/document-audit.md)
 
+**St Matthew’s visit** · [Print the checklist](reports/salford/st-matthew-visit.pdf). Start with DR0399/38 for receipts, /253 and /254 for contributors, /2 and /4 on microfilm for the 1759 baptism and 1787 marriage. [Other local households](research/investigations/tenants-and-rates.md) give possible comparisons. No payment by Thomas has been verified.
+
+**Other evidence** · [The younger Studley household](research/investigations/studley-younger.md) is easier to trace through George. [Bidford baptisms](research/investigations/charles-elizabeth.md) now support six additional children of a Charles and Elizabeth, including two baptised before the reported wedding. [Two Jane Pitt weddings](research/investigations/bayton-kinlet.md) complicate the 1723 index match. No earlier ancestor has been added.
+
 **St Matthew’s update** · [Baptism and marriage index findings](research/investigations/st-matthew.md). A Thomas Houghton baptism is indexed at Salford Priors in 1759. The parents and precise day still require DR0399/2. The first new marriage check is DR0399/4 for 1787, where Thomas Harton and Mary Sprage have separate index entries. [Church dues](research/investigations/st-matthew.md#tenancy-and-church-dues) are a family recollection.
 
 **Top priorities** · [The 1748 licence papers and original 1759 baptism](research/investigations/q1.md) are both outstanding. [View the illustrated comparison](reports/salford/parents-1759.pdf).

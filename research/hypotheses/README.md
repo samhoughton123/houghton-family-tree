@@ -41,3 +41,9 @@ If only the father appears in 1759, leave the proposed mothers disputed. Record 
 ## Earlier Peters and Dofin family
 
 [Compare the families](../investigations/peters-dofin.md). Test whether the John buried in 1728 was the alleged 1698 son. Try to trace Rachel’s husband after the burial. For 1759, compare the Salford groom of 1748 with the Arrow groom of 1756. Distinct couples and a remarriage are both possible. Seek a licence, burial or residence before linking them.
+
+## Other local households
+
+The [St Matthew’s books](../investigations/st-matthew.md) might record a church rate, rent, a parish assessment or a payment for work. The direction and heading decide what an entry means. Test a [younger Thomas at Tower Hill](../investigations/tenants-and-rates.md) separately from the [Studley family](../investigations/studley-younger.md).
+
+Two [Bidford baptisms before October 1825](../investigations/charles-elizabeth.md) could reflect an incorrect wedding year, children before marriage or another couple. Check the alleged Stratford witness. In [Mamble and Dudley](../investigations/bayton-kinlet.md), the county Jane Pitt line could refer to either bride. Obtain both entries.

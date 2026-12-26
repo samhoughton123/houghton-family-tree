@@ -1374,10 +1374,35 @@
         {
           "source": "wap-1126",
           "locator": ""
+        },
+        {
+          "source": "fr-685a1b5e86557483f7954ccb",
+          "locator": "Chronology or namesake comparison only"
+        },
+        {
+          "source": "fr-685a335d86557483f7a22b19",
+          "locator": "Chronology or namesake comparison only"
+        },
+        {
+          "source": "fr-685a337186557483f7a2348f",
+          "locator": "Chronology or namesake comparison only"
+        },
+        {
+          "source": "fr-60585a44f493fd3b402c6db2",
+          "locator": "Chronology or namesake comparison only"
         }
       ],
-      "counterevidence": [],
-      "gap": "No relationships or maiden name are given in 1841. Mary Meylin in the same group is a lead only.",
+      "counterevidence": [
+        {
+          "source": "fr-685a335b86557483f7a22a7f",
+          "locator": "Chronology or namesake comparison only"
+        },
+        {
+          "source": "fr-685a336186557483f7a22cbd",
+          "locator": "Chronology or namesake comparison only"
+        }
+      ],
+      "gap": "Inspect Stratford marriages from 1819 to 1826 for both signatures and witness Robert. Maryann and Emma were baptised before October 1825. A second pair, Charles and Hannah, appears in 1823. These records do not identify the bride.",
       "question": ""
     },
     {
@@ -1428,7 +1453,7 @@
       "relation": "married_to",
       "object": "mary-spragg",
       "status": "reported",
-      "reason": "The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary Sprage and Thomas Harton separately for marriages at Salford Priors that year. It does not pair them or identify the Bidford parents. George was the groom in the separate Bidford wedding.",
+      "reason": "The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary Sprage and Thomas Harton separately for marriages at Salford Priors that year. It does not pair them or identify the Bidford parents. George was the groom in the separate Bidford wedding. Other indexed names include Thomas Carr and several Marys. Harton also appears in Bidford in 1764.",
       "evidence": [
         {
           "source": "family-history",
@@ -1457,6 +1482,14 @@
         {
           "source": "wcro-bmb-s",
           "locator": "SurnamesS.pdf, p. 9011, Mary SPRAGE"
+        },
+        {
+          "source": "wcro-salford-marriage-check",
+          "locator": ""
+        },
+        {
+          "source": "fr-5fea3412f493fd3ce52a60bb",
+          "locator": "Harton surname, Bidford"
         }
       ],
       "counterevidence": [
@@ -1736,7 +1769,7 @@
       "relation": "possibly_same_as",
       "object": "thomas-bayton",
       "status": "weak",
-      "reason": "Parish and forenames fit the Bayton parents.",
+      "reason": "Parish and forenames fit the Bayton parents. The 1723 county index lists Thos Haughton but links no spouses. Another Jane Pitt married John Prichard in Dudley twelve days later.",
       "evidence": [
         {
           "source": "fr-006",
@@ -1749,6 +1782,18 @@
         {
           "source": "search-henginton16001800wor-sal-hefi",
           "locator": "Single indexed match"
+        },
+        {
+          "source": "midland-worbmb-1723",
+          "locator": ""
+        },
+        {
+          "source": "midland-b409d-coverage",
+          "locator": "1723 comparison"
+        },
+        {
+          "source": "fr-600ee277f493fd7762e790d9",
+          "locator": "1723 comparison"
         }
       ],
       "counterevidence": [
@@ -1766,7 +1811,7 @@
       "relation": "possibly_same_as",
       "object": "jane-bayton",
       "status": "weak",
-      "reason": "The first name and locality fit.",
+      "reason": "The first name and locality fit. The 1723 county index lists Thos Haughton but links no spouses. Another Jane Pitt married John Prichard in Dudley twelve days later.",
       "evidence": [
         {
           "source": "fr-006",
@@ -1787,6 +1832,18 @@
         {
           "source": "fr-005",
           "locator": ""
+        },
+        {
+          "source": "midland-worbmb-1723",
+          "locator": "1723 comparison"
+        },
+        {
+          "source": "midland-b409d-coverage",
+          "locator": "1723 comparison"
+        },
+        {
+          "source": "fr-600ee277f493fd7762e790d9",
+          "locator": "1723 comparison"
         }
       ],
       "counterevidence": [
@@ -3369,16 +3426,32 @@
       "subject": "charles",
       "relation": "parent_of",
       "object": "charles-child-mary-ann",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "The 1822-10-27 Bidford baptism of Maryann names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "52-59"
+        },
+        {
+          "source": "fr-685a335b86557483f7a22a7f",
+          "locator": "1822-10-27"
+        },
+        {
+          "source": "fr-5fea6d9ff493fd3ce52b7679",
+          "locator": "Burial comparison"
+        },
+        {
+          "source": "wcro-salford-register-check",
+          "locator": "Burial comparison"
+        },
+        {
+          "source": "bmd-alcester-mary-1858",
+          "locator": "Burial comparison"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "An infant Maryann burial in 1824 and a Mary burial at Salford in 1858 need separate age checks. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.",
       "question": ""
     },
     {
@@ -3386,16 +3459,32 @@
       "subject": "elizabeth-malin",
       "relation": "parent_of",
       "object": "charles-child-mary-ann",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "The 1822-10-27 Bidford baptism of Maryann names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "52-59"
+        },
+        {
+          "source": "fr-685a335b86557483f7a22a7f",
+          "locator": "1822-10-27"
+        },
+        {
+          "source": "fr-5fea6d9ff493fd3ce52b7679",
+          "locator": "Burial comparison"
+        },
+        {
+          "source": "wcro-salford-register-check",
+          "locator": "Burial comparison"
+        },
+        {
+          "source": "bmd-alcester-mary-1858",
+          "locator": "Burial comparison"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "An infant Maryann burial in 1824 and a Mary burial at Salford in 1858 need separate age checks. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.",
       "question": ""
     },
     {
@@ -3403,16 +3492,24 @@
       "subject": "charles",
       "relation": "parent_of",
       "object": "charles-child-emma",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "The 1825-01-02 Bidford baptism of Emma names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "52-59"
+        },
+        {
+          "source": "fr-685a336186557483f7a22cbd",
+          "locator": "1825-01-02"
+        },
+        {
+          "source": "fr-5fea6da4f493fd3ce52b76c4",
+          "locator": "Burial comparison"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The 1826 burial age fits. The baptism precedes the reported October 1825 marriage. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.",
       "question": ""
     },
     {
@@ -3420,16 +3517,24 @@
       "subject": "elizabeth-malin",
       "relation": "parent_of",
       "object": "charles-child-emma",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "The 1825-01-02 Bidford baptism of Emma names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "52-59"
+        },
+        {
+          "source": "fr-685a336186557483f7a22cbd",
+          "locator": "1825-01-02"
+        },
+        {
+          "source": "fr-5fea6da4f493fd3ce52b76c4",
+          "locator": "Burial comparison"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The 1826 burial age fits. The baptism precedes the reported October 1825 marriage. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.",
       "question": ""
     },
     {
@@ -3438,7 +3543,7 @@
       "relation": "parent_of",
       "object": "charles-child-martha",
       "status": "likely",
-      "reason": "Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.",
+      "reason": "Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The 1827-07-01 Bidford baptism of Martha names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.",
       "evidence": [
         {
           "source": "family-history",
@@ -3455,10 +3560,18 @@
         {
           "source": "family-history",
           "locator": "52"
+        },
+        {
+          "source": "fr-685a336786557483f7a22f9e",
+          "locator": "1827-07-01"
+        },
+        {
+          "source": "fr-5fea6e18f493fd3ce52b7d08",
+          "locator": "Burial comparison"
         }
       ],
       "counterevidence": [],
-      "gap": "The two repeated census sequences count once and do not state parentage. Seek the baptism.",
+      "gap": "Check the age in the 1843 burial and compare namesakes. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.",
       "question": ""
     },
     {
@@ -3467,7 +3580,7 @@
       "relation": "parent_of",
       "object": "charles-child-martha",
       "status": "likely",
-      "reason": "Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.",
+      "reason": "Martha appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The 1827-07-01 Bidford baptism of Martha names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.",
       "evidence": [
         {
           "source": "family-history",
@@ -3484,10 +3597,18 @@
         {
           "source": "family-history",
           "locator": "52"
+        },
+        {
+          "source": "fr-685a336786557483f7a22f9e",
+          "locator": "1827-07-01"
+        },
+        {
+          "source": "fr-5fea6e18f493fd3ce52b7d08",
+          "locator": "Burial comparison"
         }
       ],
       "counterevidence": [],
-      "gap": "The two repeated census sequences count once and do not state parentage. Seek the baptism.",
+      "gap": "Check the age in the 1843 burial and compare namesakes. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.",
       "question": ""
     },
     {
@@ -3495,16 +3616,20 @@
       "subject": "charles",
       "relation": "parent_of",
       "object": "charles-child-robert-malin",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "The 1830-11-21 Bidford baptism of Robert Melen names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "52-59"
+        },
+        {
+          "source": "fr-685a337186557483f7a2348f",
+          "locator": "1830-11-21"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The book spells his middle name Malin. Check the original and 1852 marriage. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.",
       "question": ""
     },
     {
@@ -3512,16 +3637,20 @@
       "subject": "elizabeth-malin",
       "relation": "parent_of",
       "object": "charles-child-robert-malin",
-      "status": "reported",
-      "reason": "Child named in the family compilation.",
+      "status": "likely",
+      "reason": "The 1830-11-21 Bidford baptism of Robert Melen names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.",
       "evidence": [
         {
           "source": "family-history",
           "locator": "52-59"
+        },
+        {
+          "source": "fr-685a337186557483f7a2348f",
+          "locator": "1830-11-21"
         }
       ],
       "counterevidence": [],
-      "gap": "Reported grouping only. Check the individual entry.",
+      "gap": "The book spells his middle name Malin. Check the original and 1852 marriage. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.",
       "question": ""
     },
     {
@@ -3530,7 +3659,7 @@
       "relation": "parent_of",
       "object": "charles-child-elizabeth",
       "status": "likely",
-      "reason": "Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.",
+      "reason": "Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The 1833-04-21 Bidford baptism of Elizabeth names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.",
       "evidence": [
         {
           "source": "family-history",
@@ -3547,10 +3676,14 @@
         {
           "source": "family-history",
           "locator": "52"
+        },
+        {
+          "source": "fr-685a337886557483f7a2386b",
+          "locator": "1833-04-21"
         }
       ],
       "counterevidence": [],
-      "gap": "The two repeated census sequences count once and do not state parentage. Seek the baptism.",
+      "gap": "The 1841 age fits. Check her later marriage for her father and witnesses. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.",
       "question": ""
     },
     {
@@ -3559,7 +3692,7 @@
       "relation": "parent_of",
       "object": "charles-child-elizabeth",
       "status": "likely",
-      "reason": "Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.",
+      "reason": "Elizabeth appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The 1833-04-21 Bidford baptism of Elizabeth names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.",
       "evidence": [
         {
           "source": "family-history",
@@ -3576,10 +3709,14 @@
         {
           "source": "family-history",
           "locator": "52"
+        },
+        {
+          "source": "fr-685a337886557483f7a2386b",
+          "locator": "1833-04-21"
         }
       ],
       "counterevidence": [],
-      "gap": "The two repeated census sequences count once and do not state parentage. Seek the baptism.",
+      "gap": "The 1841 age fits. Check her later marriage for her father and witnesses. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.",
       "question": ""
     },
     {
@@ -3588,7 +3725,7 @@
       "relation": "parent_of",
       "object": "charles-child-charles",
       "status": "likely",
-      "reason": "Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.",
+      "reason": "Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The 1836-04-10 Bidford baptism of Charles names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.",
       "evidence": [
         {
           "source": "family-history",
@@ -3605,10 +3742,14 @@
         {
           "source": "family-history",
           "locator": "52"
+        },
+        {
+          "source": "fr-685a339586557483f7a2506b",
+          "locator": "1836-04-10"
         }
       ],
       "counterevidence": [],
-      "gap": "The two repeated census sequences count once and do not state parentage. Seek the baptism.",
+      "gap": "Check the 1841 age and distinguish younger Charles namesakes. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.",
       "question": ""
     },
     {
@@ -3617,7 +3758,7 @@
       "relation": "parent_of",
       "object": "charles-child-charles",
       "status": "likely",
-      "reason": "Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book.",
+      "reason": "Charles appears with Charles, Elizebeth and Edward in the Bidford Houton census group. Names, place and siblings agree with the book. The 1836-04-10 Bidford baptism of Charles names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account.",
       "evidence": [
         {
           "source": "family-history",
@@ -3634,10 +3775,14 @@
         {
           "source": "family-history",
           "locator": "52"
+        },
+        {
+          "source": "fr-685a339586557483f7a2506b",
+          "locator": "1836-04-10"
         }
       ],
       "counterevidence": [],
-      "gap": "The two repeated census sequences count once and do not state parentage. Seek the baptism.",
+      "gap": "Check the 1841 age and distinguish younger Charles namesakes. Confirm the parents’ identities against the marriage record. The baptism alone does not establish the mother’s birth surname.",
       "question": ""
     },
     {
@@ -4528,10 +4673,22 @@
         {
           "source": "wap-1124",
           "locator": ""
+        },
+        {
+          "source": "wap-1124-comparison",
+          "locator": "Younger namesake comparison"
+        },
+        {
+          "source": "bmd-thomas-alcester-1869-70",
+          "locator": "Younger namesake comparison"
+        },
+        {
+          "source": "fr-685a336686557483f7a22f10",
+          "locator": "Younger namesake comparison"
         }
       ],
       "counterevidence": [],
-      "gap": "Verify household boundaries and obtain the death informant. Neither source names Charles as his child.",
+      "gap": "Verify household boundaries and obtain the death informant. Neither source names Charles as his child. Compare the younger household through George’s marriage and both later Thomas burials.",
       "question": "Q2"
     },
     {
@@ -5111,6 +5268,10 @@
         {
           "source": "fr-006",
           "locator": ""
+        },
+        {
+          "source": "midland-worbmb-1723",
+          "locator": ""
         }
       ]
     },
@@ -5355,6 +5516,10 @@
         {
           "source": "stm-lines-159-200",
           "locator": "FreeREG gap"
+        },
+        {
+          "source": "wcro-salford-register-check",
+          "locator": ""
         }
       ]
     },
@@ -5458,7 +5623,7 @@
         "thomas-bidford",
         "mary-spragg"
       ],
-      "description": "The book reports a 1787 marriage. Mary Sprage and Thomas Harton have separate Salford Priors marriage listings in 1787. No spouse is shown. George’s Bidford wedding is separate.",
+      "description": "The book reports a 1787 marriage. Mary Sprage and Thomas Harton have separate Salford Priors marriage listings in 1787. No spouse is shown. George’s Bidford wedding is separate. Several other Thomas and Mary entries make the original pairing essential.",
       "sources": [
         {
           "source": "family-history",
@@ -5479,6 +5644,10 @@
         {
           "source": "wcro-dr0399-4",
           "locator": "volume to inspect"
+        },
+        {
+          "source": "wcro-salford-marriage-check",
+          "locator": ""
         }
       ]
     },
@@ -5559,11 +5728,19 @@
         "charles",
         "elizabeth-malin"
       ],
-      "description": "Witness Robert, per book.",
+      "description": "Robert was a witness according to the book. Two baptisms to a Charles and Elizabeth predate this month. Check the year and identities.",
       "sources": [
         {
           "source": "family-history",
           "locator": "52"
+        },
+        {
+          "source": "fr-685a335b86557483f7a22a7f",
+          "locator": "Earlier baptism"
+        },
+        {
+          "source": "fr-685a336186557483f7a22cbd",
+          "locator": "Earlier baptism"
         }
       ]
     },
@@ -6435,6 +6612,138 @@
         {
           "source": "wcro-bmb-d",
           "locator": "SurnamesD.pdf, p. 2167"
+        }
+      ]
+    },
+    {
+      "id": "E093",
+      "when": "1822-10-27",
+      "kind": "baptism",
+      "where": "St Laurence, Bidford-on-Avon",
+      "participants": [
+        "charles-child-mary-ann",
+        "charles",
+        "elizabeth-malin"
+      ],
+      "description": "Maryann baptised to Charles and Elizabeth Houghton. Household identification likely. An infant Maryann burial in 1824 and a Mary burial at Salford in 1858 need separate age checks.",
+      "sources": [
+        {
+          "source": "fr-685a335b86557483f7a22a7f",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
+        }
+      ]
+    },
+    {
+      "id": "E094",
+      "when": "1825-01-02",
+      "kind": "baptism",
+      "where": "St Laurence, Bidford-on-Avon",
+      "participants": [
+        "charles-child-emma",
+        "charles",
+        "elizabeth-malin"
+      ],
+      "description": "Emma baptised to Charles and Elizabeth Houghton. Household identification likely. The 1826 burial age fits. The baptism precedes the reported October 1825 marriage.",
+      "sources": [
+        {
+          "source": "fr-685a336186557483f7a22cbd",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
+        }
+      ]
+    },
+    {
+      "id": "E095",
+      "when": "1827-07-01",
+      "kind": "baptism",
+      "where": "St Laurence, Bidford-on-Avon",
+      "participants": [
+        "charles-child-martha",
+        "charles",
+        "elizabeth-malin"
+      ],
+      "description": "Martha baptised to Charles and Elizabeth Houghton. Household identification likely. Check the age in the 1843 burial and compare namesakes.",
+      "sources": [
+        {
+          "source": "fr-685a336786557483f7a22f9e",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
+        }
+      ]
+    },
+    {
+      "id": "E096",
+      "when": "1830-11-21",
+      "kind": "baptism",
+      "where": "St Laurence, Bidford-on-Avon",
+      "participants": [
+        "charles-child-robert-malin",
+        "charles",
+        "elizabeth-malin"
+      ],
+      "description": "Robert Melen baptised to Charles and Elizabeth Houghton. Household identification likely. The book spells his middle name Malin. Check the original and 1852 marriage.",
+      "sources": [
+        {
+          "source": "fr-685a337186557483f7a2348f",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
+        }
+      ]
+    },
+    {
+      "id": "E097",
+      "when": "1833-04-21",
+      "kind": "baptism",
+      "where": "St Laurence, Bidford-on-Avon",
+      "participants": [
+        "charles-child-elizabeth",
+        "charles",
+        "elizabeth-malin"
+      ],
+      "description": "Elizabeth baptised to Charles and Elizabeth Houghton. Household identification likely. The 1841 age fits. Check her later marriage for her father and witnesses.",
+      "sources": [
+        {
+          "source": "fr-685a337886557483f7a2386b",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
+        }
+      ]
+    },
+    {
+      "id": "E098",
+      "when": "1836-04-10",
+      "kind": "baptism",
+      "where": "St Laurence, Bidford-on-Avon",
+      "participants": [
+        "charles-child-charles",
+        "charles",
+        "elizabeth-malin"
+      ],
+      "description": "Charles baptised to Charles and Elizabeth Houghton. Household identification likely. Check the 1841 age and distinguish younger Charles namesakes.",
+      "sources": [
+        {
+          "source": "fr-685a339586557483f7a2506b",
+          "locator": ""
+        },
+        {
+          "source": "family-history",
+          "locator": "52"
         }
       ]
     }

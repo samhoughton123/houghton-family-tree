@@ -1,0 +1,91 @@
+{
+  "location": {
+    "Census Year": "1861",
+    "County": "Warwickshire (WAR)",
+    "Census District": "Stratford on Avon",
+    "Enumeration District": "3",
+    "Civil Parish": "Stratford On Avon",
+    "Ecclesiastical Parish": "Stratford On Avon",
+    "Where Census Taken": "Stratford On Avon",
+    "Piece": "RG9_2230",
+    "Ward": "-",
+    "Constituency": "-",
+    "Page": "7",
+    "Dwelling Number": "413",
+    "Schedule": "33",
+    "House Number": "",
+    "House or Street Name": "Sheep St, Cottage"
+  },
+  "rows": [
+    [
+      "HOUGHTON",
+      "George",
+      "Head",
+      "M",
+      "M",
+      "37y",
+      "Ag Lab",
+      "",
+      "Warwickshire",
+      "Bidford",
+      "",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "Harriet",
+      "Wife",
+      "M",
+      "F",
+      "36y",
+      "",
+      "",
+      "Gloucestershire",
+      "Welford",
+      "",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "John",
+      "Son",
+      "U",
+      "M",
+      "13y",
+      "Brick Maker",
+      "",
+      "Gloucestershire",
+      "Welford",
+      "",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "Charles",
+      "Son",
+      "U",
+      "M",
+      "12y",
+      "Scholar",
+      "",
+      "Warwickshire",
+      "Bidford",
+      "",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Relationship",
+    "Marital Status",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Nationality",
+    "Birth County",
+    "Birth Place",
+    "Disability",
+    "Notes"
+  ]
+}

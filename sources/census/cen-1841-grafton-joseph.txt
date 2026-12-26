@@ -1,0 +1,79 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Stratford",
+    "Civil Parish": "Exhall",
+    "Piece": "1126",
+    "Enumeration District": "5",
+    "Folio": "7",
+    "Page": "13",
+    "House Number": "",
+    "House or Street Name": "Grafton"
+  },
+  "rows": [
+    [
+      "HOUGHTON",
+      "Joseph",
+      "M",
+      "40",
+      "Ag Lab",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "Ann",
+      "F",
+      "40",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "Emmah",
+      "F",
+      "10",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "Sarah",
+      "F",
+      "5",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "Hariett",
+      "F",
+      "2",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "HOUGHTON",
+      "Joshua",
+      "M",
+      "1m",
+      "",
+      "Warwickshire",
+      ""
+    ]
+  ],
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ]
+}

@@ -1,0 +1,104 @@
+[
+  [
+    "Census Year",
+    "1861"
+  ],
+  [
+    "County",
+    "Worcestershire (WOR)"
+  ],
+  [
+    "Census District",
+    "Evesham"
+  ],
+  [
+    "Enumeration District",
+    "11"
+  ],
+  [
+    "Civil Parish",
+    "Harvington"
+  ],
+  [
+    "Ecclesiastical Parish",
+    "-"
+  ],
+  [
+    "Where Census Taken",
+    "Harvington"
+  ],
+  [
+    "Piece",
+    "RG9_2101"
+  ],
+  [
+    "Ward",
+    "-"
+  ],
+  [
+    "Constituency",
+    "-"
+  ],
+  [
+    "Page",
+    "16"
+  ],
+  [
+    "Dwelling Number",
+    "562"
+  ],
+  [
+    "Schedule",
+    "77"
+  ],
+  [
+    "House Number",
+    ""
+  ],
+  [
+    "House or Street Name",
+    "Village"
+  ],
+  [
+    "Surname",
+    "Forenames",
+    "Relationship",
+    "Marital Status",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Nationality",
+    "Birth County",
+    "Birth Place",
+    "Disability",
+    "Notes"
+  ],
+  [
+    "HOUGHTON",
+    "William",
+    "Head",
+    "M",
+    "M",
+    "59",
+    "Baker (Master)",
+    "",
+    "Warwickshire",
+    "Salford",
+    "",
+    ""
+  ],
+  [
+    "HOUGHTON",
+    "Jemima",
+    "Wife",
+    "M",
+    "F",
+    "52",
+    "",
+    "",
+    "Worcestershire",
+    "Inkberrow",
+    "",
+    ""
+  ]
+]

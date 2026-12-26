@@ -1,0 +1,76 @@
+<html><head><meta charset="utf-8"><title>FreeREG • elizabeth houghton burial warwickshire bidford on avon 1871 12 04</title></head><body>
+<table>
+<caption>Burial entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Bidford on Avon</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>St Laurence</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Register entry number</td>
+<td>67</td>
+</tr>
+<tr>
+<td>Burial date</td>
+<td>04 Dec 1871</td>
+</tr>
+<tr>
+<td>Burial person forename</td>
+<td>Elizabeth</td>
+</tr>
+<tr>
+<td>Burial person surname</td>
+<td>HOUGHTON</td>
+</tr>
+<tr>
+<td>Person age</td>
+<td>83y</td>
+</tr>
+<tr>
+<td>Burial person abode</td>
+<td>Bidford on Avon</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Found dead in his bed.</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>John Prime</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>PEV</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>67</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

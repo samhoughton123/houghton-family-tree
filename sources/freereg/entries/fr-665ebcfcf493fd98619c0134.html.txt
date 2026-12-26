@@ -1,0 +1,76 @@
+<html><head><meta charset="utf-8"><title>FreeREG • hannah hoxton burial warwickshire coventry 1823 01 12</title></head><body>
+<table>
+<caption>Burial entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Coventry</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>St Michael and All Angels</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Register entry number</td>
+<td>659</td>
+</tr>
+<tr>
+<td>Burial date</td>
+<td>12 Jan 1823</td>
+</tr>
+<tr>
+<td>Burial person forename</td>
+<td>Hannah</td>
+</tr>
+<tr>
+<td>Burial person surname</td>
+<td>HOXTON</td>
+</tr>
+<tr>
+<td>Person age</td>
+<td>7y</td>
+</tr>
+<tr>
+<td>Burial person abode</td>
+<td>St Michael's</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Left side of page damaged</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Martin Jeanes</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>Martin Jeanes</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>659</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

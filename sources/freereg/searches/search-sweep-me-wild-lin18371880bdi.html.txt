@@ -1,0 +1,727 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name ME*LIN Exact Match? Yes Start Year 1837 End Year 1880 Record Type All County Warwickshire Place Bidford on Avon Include Family Members Yes We found 4 Exact Results and 22 Uncertain Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/60269329f493fd4287591039/job-houghton-charlotte-mealing-marriage-warwickshire-bidford-on-avon-1840-01-27">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Job HOUGHTON
+                <br/>
+                Charlotte MEALING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Jan 1840
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e2cf493fd3ce52b7e98/ann-mealin-burial-warwickshire-bidford-on-avon-1846-12-21">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann MEALIN
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            21 Dec 1846
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e4ef493fd3ce52b816c/enoch-mealin-burial-warwickshire-bidford-on-avon-1853-06-23">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Enoch MEALIN
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Jun 1853
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576969f493fd2c2dc652be/william-richardson-emma-mealing-marriage-warwickshire-bidford-on-avon-1857-08-24">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William RICHARDSON
+                <br/>
+                Emma MEALING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Aug 1857
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6026932af493fd4287591086/william-ward-harriet-wright-marriage-warwickshire-bidford-on-avon-1840-10-18">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William WARD
+                <br/>
+                Harriet WRIGHT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Oct 1840
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6026932df493fd4287591103/william-wildsmith-jane-sanford-marriage-warwickshire-bidford-on-avon-1842-02-06">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William WILDSMITH
+                <br/>
+                Jane SANFORD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Feb 1842
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6026932df493fd428759111b/charles-archer-elizabeth-cotton-marriage-warwickshire-bidford-on-avon-1842-05-29">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles ARCHER
+                <br/>
+                Elizabeth COTTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 May 1842
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6026932ff493fd4287591153/thomas-banning-sarah-drinkwater-marriage-warwickshire-bidford-on-avon-1843-02-02">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas BANNING
+                <br/>
+                Sarah DRINKWATER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Feb 1843
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60269330f493fd4287591179/william-gardner-ann-mathews-marriage-warwickshire-bidford-on-avon-1844-06-20">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William GARDNER
+                <br/>
+                Ann MATHEWS ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Jun 1844
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60269332f493fd42875911fb/william-thomborough-louisa-wilks-marriage-warwickshire-bidford-on-avon-1845-05-20">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William THOMBOROUGH
+                <br/>
+                Louisa WILKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 May 1845
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576960f493fd2c2dc64fba/job-coldicott-elizabeth-salter-marriage-warwickshire-bidford-on-avon-1848-03-14">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Job COLDICOTT
+                <br/>
+                Elizabeth SALTER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Mar 1848
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576962f493fd2c2dc6505b/george-thomborough-susan-walters-marriage-warwickshire-bidford-on-avon-1849-10-20">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George THOMBOROUGH
+                <br/>
+                Susan WALTERS ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Oct 1849
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576965f493fd2c2dc65152/john-holland-rebecca-corbett-marriage-warwickshire-bidford-on-avon-1853-09-22">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOLLAND
+                <br/>
+                Rebecca CORBETT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Sep 1853
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576965f493fd2c2dc6516a/henry-morris-fanny-emms-marriage-warwickshire-bidford-on-avon-1853-11-03">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry MORRIS
+                <br/>
+                Fanny EMMS ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Nov 1853
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576966f493fd2c2dc651ac/robert-turbefield-elizabeth-sallis-marriage-warwickshire-bidford-on-avon-1854-02-02">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert TURBEFIELD
+                <br/>
+                Elizabeth SALLIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Feb 1854
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576967f493fd2c2dc651e8/william-pooley-rebecca-richardson-marriage-warwickshire-bidford-on-avon-1854-11-04">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William POOLEY
+                <br/>
+                Rebecca RICHARDSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Nov 1854
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576967f493fd2c2dc651f7/thomas-wilson-maria-grinough-marriage-warwickshire-bidford-on-avon-1854-11-05">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas WILSON
+                <br/>
+                Maria GRINOUGH ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Nov 1854
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576975f493fd2c2dc653eb/charles-taylor-mary-elizabeth-loveday-procter-marriage-warwickshire-bidford-on-avon-1860-08-11">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles TAYLOR
+                <br/>
+                Mary Elizabeth Loveday PROCTER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Aug 1860
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576978f493fd2c2dc654c1/thomas-hallibone-emma-brewer-marriage-warwickshire-bidford-on-avon-1861-11-19">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HALLIBONE
+                <br/>
+                Emma BREWER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Nov 1861
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576978f493fd2c2dc654f1/thomas-wilkes-mary-dewster-marriage-warwickshire-bidford-on-avon-1862-04-26">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas WILKES
+                <br/>
+                Mary DEWSTER ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Apr 1862
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6057697bf493fd2c2dc65622/thomas-garfield-wilkes-sarah-jane-loxley-marriage-warwickshire-bidford-on-avon-1864-07-11">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas Garfield WILKES
+                <br/>
+                Sarah Jane LOXLEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Jul 1864
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576981f493fd2c2dc6581f/henry-abraham-lewis-christiana-cox-marriage-warwickshire-bidford-on-avon-1868-05-20">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry Abraham LEWIS
+                <br/>
+                Christiana COX
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 May 1868
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576982f493fd2c2dc6585b/charles-smith-sarah-anne-devile-marriage-warwickshire-bidford-on-avon-1869-10-19">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles SMITH
+                <br/>
+                Sarah Anne DEVILE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Oct 1869
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576983f493fd2c2dc658fc/william-churchley-sarah-elizabeth-sewell-marriage-warwickshire-bidford-on-avon-1870-11-24">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William CHURCHLEY
+                <br/>
+                Sarah Elizabeth SEWELL ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Nov 1870
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576984f493fd2c2dc6592f/thomas-drinkwater-ann-elizabeth-houghton-marriage-warwickshire-bidford-on-avon-1871-06-04">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas DRINKWATER
+                <br/>
+                Ann Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jun 1871
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60576985f493fd2c2dc659a7/edward-raybon-amy-stratford-marriage-warwickshire-bidford-on-avon-1871-12-05">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward RAYBON
+                <br/>
+                Amy STRATFORD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Dec 1871
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -97,6 +97,16 @@ Sam’s grandad remembered a Thomas who rented his holding and paid dues to the 
 
 **Read the evidence** · [Sam’s account](sources/family/testimony.md#tenancy-and-payments-to-the-church) · [Search plan](research/investigations/st-matthew.md#tenancy-and-church-dues)
 
+## Two men with the same name at one wedding
+
+**1836 · Bidford · Parish register transcription · F008**
+
+When Charles Houghton married Ann Palmer on 30 August, one witness was also called Charles Houghton. The transcription says the groom and both witnesses made marks. This is a useful warning when tracing [Charles Houghton](people/charles-houghton-1799.md), Edward’s father. We have yet to identify the witness.
+
+**Worth checking.** Look for an occupation or a note distinguishing the two men on the original page.
+
+**Read the evidence** · [Marriage entry 151](sources/freereg/entries/fr-60197ec0f493fde760cb9d7a.md) · [Household comparison](research/investigations/charles-elizabeth.md)
+
 ## Add a story
 
 Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
@@ -104,7 +114,7 @@ Give each new story the next unused F-number and a short heading. Insert it abov
 ~~~~text
 ## A short title
 
-**Year or period · Place · Source type · F008**
+**Year or period · Place · Source type · F009**
 
 Tell the story in a few sentences. Link each person to their profile if one exists.
 

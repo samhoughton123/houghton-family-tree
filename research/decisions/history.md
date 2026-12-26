@@ -4,6 +4,54 @@
 
 The baseline records the assessments in revision c7c570d. The original tree and investigation log preserve the context for judgments that predate this ledger.
 
+## 2026-12-26 · [C115](../investigations/claims/C115.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-11.md)
+
+The 1830-11-21 Bidford baptism of Robert Melen names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account. The book spells his middle name Malin. Check the original and 1852 marriage. Another Charles had children with Hannah. The baptism gives Elizabeth’s forename but cannot prove her maiden name or the particular marriage.
+
+[family-history](../../sources/family/family-history.md) · [fr-685a337186557483f7a2348f](../../sources/freereg/entries/fr-685a337186557483f7a2348f.md)
+
+## 2026-12-26 · [C114](../investigations/claims/C114.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-11.md)
+
+The 1830-11-21 Bidford baptism of Robert Melen names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account. The book spells his middle name Malin. Check the original and 1852 marriage. Another Charles had children with Hannah. The baptism gives Elizabeth’s forename but cannot prove her maiden name or the particular marriage.
+
+[family-history](../../sources/family/family-history.md) · [fr-685a337186557483f7a2348f](../../sources/freereg/entries/fr-685a337186557483f7a2348f.md)
+
+## 2026-12-26 · [C111](../investigations/claims/C111.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-11.md)
+
+The 1825-01-02 Bidford baptism of Emma names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account. The 1826 burial age fits. The baptism precedes the reported October 1825 marriage. Another Charles had children with Hannah. The baptism gives Elizabeth’s forename but cannot prove her maiden name or the particular marriage.
+
+[family-history](../../sources/family/family-history.md) · [fr-685a336186557483f7a22cbd](../../sources/freereg/entries/fr-685a336186557483f7a22cbd.md)
+
+## 2026-12-26 · [C110](../investigations/claims/C110.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-11.md)
+
+The 1825-01-02 Bidford baptism of Emma names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account. The 1826 burial age fits. The baptism precedes the reported October 1825 marriage. Another Charles had children with Hannah. The baptism gives Elizabeth’s forename but cannot prove her maiden name or the particular marriage.
+
+[family-history](../../sources/family/family-history.md) · [fr-685a336186557483f7a22cbd](../../sources/freereg/entries/fr-685a336186557483f7a22cbd.md)
+
+## 2026-12-26 · [C109](../investigations/claims/C109.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-11.md)
+
+The 1822-10-27 Bidford baptism of Maryann names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account. An infant Maryann burial in 1824 and a Mary burial at Salford in 1858 need separate age checks. Another Charles had children with Hannah. The baptism gives Elizabeth’s forename but cannot prove her maiden name or the particular marriage.
+
+[family-history](../../sources/family/family-history.md) · [fr-685a335b86557483f7a22a7f](../../sources/freereg/entries/fr-685a335b86557483f7a22a7f.md)
+
+## 2026-12-26 · [C108](../investigations/claims/C108.md)
+
+**reported → likely** · [Handover](../../sessions/2026-12-26-11.md)
+
+The 1822-10-27 Bidford baptism of Maryann names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account. An infant Maryann burial in 1824 and a Mary burial at Salford in 1858 need separate age checks. Another Charles had children with Hannah. The baptism gives Elizabeth’s forename but cannot prove her maiden name or the particular marriage.
+
+[family-history](../../sources/family/family-history.md) · [fr-685a335b86557483f7a22a7f](../../sources/freereg/entries/fr-685a335b86557483f7a22a7f.md)
+
 ## 2026-12-26 · [C165](../investigations/claims/C165.md)
 
 **new → weak** · [Handover](../../sessions/2026-12-26-07.md)

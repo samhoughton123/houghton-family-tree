@@ -1,0 +1,88 @@
+<html><head><meta charset="utf-8"><title>FreeREG • martha houghton martha houghton baptism warwickshire bidford on avon 1827 07 01</title></head><body>
+<table>
+<caption>Baptism entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Bidford on Avon</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>St Laurence</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Register entry number</td>
+<td>573</td>
+</tr>
+<tr>
+<td>Baptism date</td>
+<td>1 Jul 1827</td>
+</tr>
+<tr>
+<td>Person forename</td>
+<td>Martha</td>
+</tr>
+<tr>
+<td>Person sex</td>
+<td>F</td>
+</tr>
+<tr>
+<td>Father forename</td>
+<td>Charles</td>
+</tr>
+<tr>
+<td>Mother forename</td>
+<td>Elizabeth</td>
+</tr>
+<tr>
+<td>Father surname</td>
+<td>HOUGHTON</td>
+</tr>
+<tr>
+<td>Mother surname</td>
+<td>HOUGHTON</td>
+</tr>
+<tr>
+<td>Person abode</td>
+<td>Bidford</td>
+</tr>
+<tr>
+<td>Father occupation</td>
+<td>Labourer</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Julia Vernon</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>Julia Vernon</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>578</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

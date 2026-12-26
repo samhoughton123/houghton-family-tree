@@ -1,0 +1,551 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HO*TON Exact Match? Yes Start Year 1859 End Year 1876 Record Type Burial County Warwickshire Place Bidford on Avon Include Family Members Yes We found 21 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5fea6e8bf493fd3ce52b8469/charles-malin-houghton-burial-warwickshire-bidford-on-avon-1860-06-18">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles Malin HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Jun 1860
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6e8cf493fd3ce52b8471/job-houghton-burial-warwickshire-bidford-on-avon-1860-07-28">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Job HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Jul 1860
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6eb4f493fd3ce52b86ed/elizabeth-houghton-burial-warwickshire-bidford-on-avon-1866-06-06">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Jun 1866
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6eb5f493fd3ce52b8707/charles-houghton-burial-warwickshire-bidford-on-avon-1866-07-07">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 Jul 1866
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6eb6f493fd3ce52b8710/cornelius-houghton-burial-warwickshire-bidford-on-avon-1866-08-22">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Cornelius HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            22 Aug 1866
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6eb9f493fd3ce52b8754/charles-houghton-burial-warwickshire-bidford-on-avon-1867-04-08">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            08 Apr 1867
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6ebef493fd3ce52b87b8/charlotte-houghton-burial-warwickshire-bidford-on-avon-1868-06-05">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charlotte HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            05 Jun 1868
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6ebff493fd3ce52b87ce/charles-houghton-burial-warwickshire-bidford-on-avon-1868-12-08">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            08 Dec 1868
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea6ed4f493fd3ce52b882a/richard-houghton-burial-warwickshire-bidford-on-avon-1869-09-20">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 Sep 1869
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c77486f493fd4a80b2c53f/thomas-houghton-burial-warwickshire-bidford-on-avon-1870-08-06">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Aug 1870
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c77487f493fd4a80b2c57d/elizabeth-houghton-burial-warwickshire-bidford-on-avon-1871-01-11">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Jan 1871
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c77487f493fd4a80b2c59f/john-houghton-burial-warwickshire-bidford-on-avon-1871-04-22">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            22 Apr 1871
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c77488f493fd4a80b2c5ec/elizabeth-houghton-burial-warwickshire-bidford-on-avon-1871-12-04">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            04 Dec 1871
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c77489f493fd4a80b2c628/harriet-houghton-burial-warwickshire-bidford-on-avon-1872-06-20">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Harriet HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 Jun 1872
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c77489f493fd4a80b2c62b/charles-houghton-burial-warwickshire-bidford-on-avon-1872-07-12">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            12 Jul 1872
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c77489f493fd4a80b2c63c/mary-houghton-burial-warwickshire-bidford-on-avon-1872-11-23">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Nov 1872
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c7748af493fd4a80b2c691/richard-houghton-burial-warwickshire-bidford-on-avon-1873-12-06">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Dec 1873
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c7748bf493fd4a80b2c6b5/martha-houghton-burial-warwickshire-bidford-on-avon-1874-10-21">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Martha HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            21 Oct 1874
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c7748bf493fd4a80b2c6cc/ellen-houghton-burial-warwickshire-bidford-on-avon-1875-01-20">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ellen HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 Jan 1875
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c7748bf493fd4a80b2c6e2/edward-houghton-burial-warwickshire-bidford-on-avon-1875-04-06">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Apr 1875
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c7748df493fd4a80b2c760/esther-houghton-burial-warwickshire-bidford-on-avon-1876-03-25">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Esther HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 Mar 1876
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

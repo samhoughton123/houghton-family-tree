@@ -1,0 +1,310 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name MA*L* Exact Match? Yes Start Year 1785 End Year 1790 Record Type All County Warwickshire Place Bidford on Avon Include Family Members Yes We found 8 Exact Results and 3 Uncertain Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/60585a1ff493fd3b402c6656/john-manly-baptism-warwickshire-bidford-on-avon-1785-07-19">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John MANLY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 Jul 1785
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/606a0025f493fd74847341c0/john-manly-burial-warwickshire-bidford-on-avon-1786-07-09">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John MANLY
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Jul 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a22f493fd3b402c670c/sampson-manly-baptism-warwickshire-bidford-on-avon-1787-01-21">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sampson MANLY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Jan 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/606a0027f493fd7484734204/sampson-manly-burial-warwickshire-bidford-on-avon-1787-02-07">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sampson MANLY
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 Feb 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/606a002af493fd7484734282/richd-maskull-burial-warwickshire-bidford-on-avon-1788-12-22">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richd MASKULL
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            22 Dec 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a29f493fd3b402c68a3/john-manly-baptism-warwickshire-bidford-on-avon-1789-02-06">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John MANLY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            06 Feb 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/606a002af493fd74847342a4/john-manly-burial-warwickshire-bidford-on-avon-1789-04-12">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John MANLY
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            12 Apr 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/606a002bf493fd74847342bd/jane-manley-burial-warwickshire-bidford-on-avon-1789-12-05">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jane MANLEY
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            05 Dec 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea342cf493fd3ce52a6433/wm-osborn-mary-huxley-marriage-warwickshire-bidford-on-avon-1786-02-21">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm OSBORN
+                <br/>
+                Mary HUXLEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Feb 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea342df493fd3ce52a6456/thomas-edkins-sarah-joiner-marriage-warwickshire-bidford-on-avon-1787-01-05">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas EDKINS
+                <br/>
+                Sarah JOINER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Jan 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6002d2d8f493fd6b7a7b6242/john-lonnen-hannah-hought_n-marriage-warwickshire-bidford-on-avon-1788-11-07">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John LONNEN ?
+                <br/>
+                Hannah HOUGHT_N
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Nov 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>
