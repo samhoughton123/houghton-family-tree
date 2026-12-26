@@ -378,5 +378,37 @@
     ],
     "status": "missing",
     "obtained_as": []
+  },
+  {
+    "id": "CO1748",
+    "question": "Q1",
+    "record": "Coughton, 26 October 1748. Howton and Derling parish entry and any surviving marriage allegation, bond or licence. Verify Salford, residence, condition and sureties.",
+    "claims": [
+      "C163",
+      "C164",
+      "C165"
+    ],
+    "available_in": [
+      "fr-64d9d7dcf493fd1c4c799bd7",
+      "fr-685a592086557483f7af30fe",
+      "fr-6426909bf493fd6e93a953a0"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "JD1728",
+    "question": "Q4",
+    "record": "Locate the reported John Houghton and Rachel Dofin marriage in 1728, parish unknown. Trace their alleged son Thomas independently of the Bayton child.",
+    "claims": [
+      "C027"
+    ],
+    "available_in": [
+      "fr-685ac37786557483f7d9f39b",
+      "fr-685ae05686557483f7e5f7f5",
+      "search-pet-houghton17261730war-wor-glsmaf"
+    ],
+    "status": "missing",
+    "obtained_as": []
   }
 ]

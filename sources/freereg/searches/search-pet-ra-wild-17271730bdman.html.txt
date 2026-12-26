@@ -1,0 +1,134 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name RA* Exact Match? Yes Start Year 1727 End Year 1730 Record Type Marriage County Warwickshire Place Salford Priors (including 100 additional places within 11.9 miles ) We found 4 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685bf6fd865574d145d952d0/john-jones-rachel-allen-marriage-worcestershire-rous-lench-1727-09-21">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John JONES
+                <br/>
+                Rachel ALLEN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Sep 1727
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Rous Lench : St Peter :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/697320deb18f7c2ce79d9088/ralph-oliver-elizabeth-p-ea-trick-marriage-worcestershire-crowle-1729-11-09">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ralph OLIVER
+                <br/>
+                Elizabeth P[EA]TRICK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Nov 1729
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Crowle : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60717d48f493fdbcef954730/john-tovey-rachel-hains-marriage-warwickshire-bidford-on-avon-1730-12-09">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John TOVEY
+                <br/>
+                Rachel HAINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Dec 1730
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eafea8af493fd8b271df04b/thomas-baker-rachel-sowley-marriage-worcestershire-besford-1731-">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas BAKER
+                <br/>
+                Rachel SOWLEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            * * 1731
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Besford : St Peter :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -1,10 +1,10 @@
 # The Houghton family research archive
 
-[Census discoveries](research/investigations/census-households.md) · [New Bidford and Studley evidence](research/investigations/bidford-studley.md) · [Interactive family tree](site/README.md) · [Family stories and interesting facts](INTERESTING_FACTS.md) · [Current state](CURRENT_STATE.md) · [Next steps](NEXT_STEPS.md) · [Document audit](research/document-audit.md) · [Case files](research/investigations/README.md) · [Last session](sessions/README.md)
+[Peters and the 1748 Salford groom](research/investigations/peters-dofin.md) · [Census discoveries](research/investigations/census-households.md) · [New Bidford and Studley evidence](research/investigations/bidford-studley.md) · [Interactive family tree](site/README.md) · [Family stories and interesting facts](INTERESTING_FACTS.md) · [Current state](CURRENT_STATE.md) · [Next steps](NEXT_STEPS.md) · [Document audit](research/document-audit.md) · [Case files](research/investigations/README.md) · [Last session](sessions/README.md)
 
 Follow Sam Houghton’s paternal line from Birmingham back to Bidford-on-Avon. The most important open question is **who the parents of Thomas Houghton were at Salford Priors in 1759**. A marriage at Arrow, a baptism at Bayton and a seventeenth-century bond each document a different event. Connecting the people in those records is the work still to do.
 
-[Start with Sam](people/sam-houghton.md) · [Browse 105 people and record identities](people/README.md) · [Review 162 claims](research/claims.md) · [Open questions](research/questions.md) · [Both bonds](research/bonds.md) · [Source catalogue](sources/README.md) · [Agent handover](AGENTS.md)
+[Start with Sam](people/sam-houghton.md) · [Browse 107 people and record identities](people/README.md) · [Review 165 claims](research/claims.md) · [Open questions](research/questions.md) · [Both bonds](research/bonds.md) · [Source catalogue](sources/README.md) · [Agent handover](AGENTS.md)
 
 The diagram and PDFs are earlier snapshots. Use the interactive tree and individual claims for the revised evidence grades.
 

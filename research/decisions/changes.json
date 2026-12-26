@@ -702,5 +702,59 @@
       "family-history"
     ],
     "reason": "The Bell Inn return explicitly calls Emily the wife of Jesse. Both are Bidford-born, with the occupations and place reported in the book. This supports the joint 1886 civil index page despite the second couple. The census does not give Emily’s maiden name. A certificate would verify the exact marriage and fathers."
+  },
+  {
+    "claim": "C163",
+    "date": "2026-12-26",
+    "session": "2026-12-26-07.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "fr-64d9d7dcf493fd1c4c799bd7",
+      "fr-685a592086557483f7af30fe",
+      "fr-6426909bf493fd6e93a953a0"
+    ],
+    "reason": "St Peter, Coughton, 26 October 1748. Thomas Howton of Salford married Mary Derling of Bidford by licence. Three database entries describe one wedding. Obtain the register and any surviving licence papers for ages, conditions, bondsmen and signatures.",
+    "subject": "thomas-howton-1748",
+    "relation": "married_to",
+    "object": "mary-derling"
+  },
+  {
+    "claim": "C164",
+    "date": "2026-12-26",
+    "session": "2026-12-26-07.md",
+    "from": null,
+    "to": "weak",
+    "sources": [
+      "fr-64d9d7dcf493fd1c4c799bd7",
+      "fr-685a592086557483f7af30fe",
+      "fr-6426909bf493fd6e93a953a0",
+      "family-history",
+      "fr-001",
+      "thomas-profile"
+    ],
+    "reason": "The groom’s name, Salford residence and date fit a possible father of the 1759 child. His bride was Mary, as in the family account. The marriage says Salford. Confirm which parish and trace the couple for eleven years. The Arrow groom and other namesakes remain possible.",
+    "subject": "thomas-howton-1748",
+    "relation": "possibly_same_as",
+    "object": "thomas-salford"
+  },
+  {
+    "claim": "C165",
+    "date": "2026-12-26",
+    "session": "2026-12-26-07.md",
+    "from": null,
+    "to": "weak",
+    "sources": [
+      "fr-64d9d7dcf493fd1c4c799bd7",
+      "fr-685a592086557483f7af30fe",
+      "fr-6426909bf493fd6e93a953a0",
+      "family-history",
+      "fr-001",
+      "thomas-profile"
+    ],
+    "reason": "The 1748 bride married a Thomas Howton of Salford. The family book gives the 1759 parents as Thomas and Mary. No maiden name is supplied for the reported mother. Confirm the baptism, look for intervening births and rule out a burial or remarriage. The alternative account points to Ann.",
+    "subject": "mary-derling",
+    "relation": "possibly_same_as",
+    "object": "mary-salford"
   }
 ]

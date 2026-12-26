@@ -1,0 +1,1268 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name PETERS Exact Match? Yes Start Year 1816 End Year 1842 Record Type Marriage Counties Warwickshire or Worcestershire or Gloucestershire We found 46 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5cedb92df493fdfae6e0a8c0/joseph-peters-ann-peers-marriage-warwickshire-bulkington-1816-08-04">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PETERS
+                <br/>
+                Ann PEERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Aug 1816
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bulkington : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836d0488655745105ada130/william-peters-anne-boxwell-marriage-gloucestershire-bisley-1817-09-01">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PETERS
+                <br/>
+                Anne BOXWELL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Sep 1817
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Bisley : All Saints :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b9442865574d145b32b61/thomas-wright-ann-peters-marriage-worcestershire-dudley-1819-05-31">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas WRIGHT
+                <br/>
+                Ann PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 May 1819
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b9445865574d145b32c0c/james-peters-sarah-hadley-marriage-worcestershire-dudley-1819-08-16">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James PETERS
+                <br/>
+                Sarah HADLEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Aug 1819
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836ed9f8655745105bd063a/edmund-merryman-amelia-peters-marriage-gloucestershire-gloucester-1819-10-26">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edmund MERRYMAN
+                <br/>
+                Amelia PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Oct 1819
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Gloucester : St Mary de Lode :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836e3388655745105b782ff/richard-peters-elizabeth-geers-marriage-gloucestershire-deerhurst-1820-07-06">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard PETERS
+                <br/>
+                Elizabeth GEERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Jul 1820
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Deerhurst : St Mary : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fac198af493fd4c2dd2e375/solomon-rollings-elizabeth-peters-marriage-worcestershire-oldswinford-1821-03-21">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Solomon ROLLINGS
+                <br/>
+                Elizabeth PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Mar 1821
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61871e18f493fd21c517de13/james-peters-jane-walker-hancox-marriage-warwickshire-coventry-1822-03-31">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James PETERS
+                <br/>
+                Jane Walker HANCOX
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Mar 1822
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b946a865574d145b33842/john-ruston-betty-peters-marriage-worcestershire-dudley-1822-04-08">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John RUSTON
+                <br/>
+                Betty PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Apr 1822
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836edb18655745105bd0ea3/john-greenaway-elizabeth-peters-marriage-gloucestershire-gloucester-1824-07-06">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John GREENAWAY
+                <br/>
+                Elizabeth PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Jul 1824
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Gloucester : St Mary de Lode :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b94aa865574d145b35231/francis-peters-ann-grigg-marriage-worcestershire-dudley-1825-11-21">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Francis PETERS
+                <br/>
+                Ann GRIGG
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Nov 1825
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b9503865574d145b37360/joseph-ingram-mary-peters-marriage-worcestershire-dudley-1826-01-01">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph INGRAM
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Jan 1826
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b9506865574d145b37453/william-woolley-sarah-peters-marriage-worcestershire-dudley-1826-02-26">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William WOOLLEY
+                <br/>
+                Sarah PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Feb 1826
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b9519865574d145b378f3/john-peters-elizabeth-parker-marriage-worcestershire-dudley-1826-08-26">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Elizabeth PARKER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Aug 1826
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836edbb8655745105bd12c6/james-child-ann-peters-marriage-gloucestershire-gloucester-1827-03-19">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James CHILD
+                <br/>
+                Ann PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Mar 1827
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Gloucester : St Mary de Lode :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b9531865574d145b38307/john-peters-hannah-lunn-marriage-worcestershire-dudley-1827-11-05">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Hannah LUNN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Nov 1827
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6009c7c4f493fda6c6f48583/william-peters-sarah-simms-marriage-worcestershire-oldswinford-1828-05-03">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PETERS
+                <br/>
+                Sarah SIMMS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 May 1828
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b9573865574d145b39be2/john-clayton-elizabeth-peters-marriage-worcestershire-dudley-1830-12-05">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John CLAYTON
+                <br/>
+                Elizabeth PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Dec 1830
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836ee388655745105bd4c65/thomas-peters-ann-welch-marriage-gloucestershire-gloucester-1831-04-05">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PETERS
+                <br/>
+                Ann WELCH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Apr 1831
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Gloucester : St Nicholas :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b957d865574d145b39f2b/thomas-watkins-mary-peters-marriage-worcestershire-dudley-1831-05-16">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas WATKINS
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 May 1831
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a7faf86557483f7bda645/joseph-peters-maria-owen-jones-marriage-warwickshire-foleshill-1831-10-24">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PETERS
+                <br/>
+                Maria Owen JONES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Oct 1831
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Foleshill : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e400618f493fdf5c0d86ac4/henry-white-elizabeth-peters-marriage-gloucestershire-cam-1831-12-31">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry WHITE
+                <br/>
+                Elizabeth PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Dec 1831
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Cam : St George :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fcf76c4f493fd45cc0eb24a/john-peters-maria-benbow-marriage-worcestershire-oldswinford-1832-04-08">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Maria BENBOW
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Apr 1832
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836ee3a8655745105bd4d37/william-hatton-mary-peters-marriage-gloucestershire-gloucester-1832-04-24">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HATTON
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Apr 1832
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Gloucester : St Nicholas :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b95ab865574d145b3aeec/james-peters-diana-bennitt-marriage-worcestershire-dudley-1833-04-07">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James PETERS
+                <br/>
+                Diana BENNITT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Apr 1833
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1b6986557483f79550b3/john-boyers-sarah-peters-marriage-warwickshire-alcester-1833-04-26">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John BOYERS
+                <br/>
+                Sarah PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Apr 1833
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683718b48655745105d0f2c8/john-cox-eliza-peters-marriage-gloucestershire-tirley-1834-02-10">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John COX
+                <br/>
+                Eliza PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Feb 1834
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Tirley : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b95c4865574d145b3b951/samuel-hartshorn-ann-peters-marriage-worcestershire-dudley-1834-03-18">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel HARTSHORN
+                <br/>
+                Ann PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Mar 1834
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b95d3865574d145b3c023/samuel-leech-ann-peters-marriage-worcestershire-dudley-1834-10-13">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel LEECH
+                <br/>
+                Ann PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Oct 1834
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b95f3865574d145b3cbe8/william-peters-mary-ann-morris-marriage-worcestershire-dudley-1835-07-20">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PETERS
+                <br/>
+                Mary Ann MORRIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Jul 1835
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836ede98655745105bd2a28/thomas-tarling-sarah-peters-marriage-gloucestershire-gloucester-1836-03-14">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas TARLING
+                <br/>
+                Sarah PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Mar 1836
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Gloucester : St Mary de Lode :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d29b357f493fd9bd945b9b6/david-peters-mary-cadd-marriage-worcestershire-king-s-norton-1836-10-16">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                David PETERS
+                <br/>
+                Mary CADD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Oct 1836
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            King's Norton : St Nicolas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836ee458655745105bd52f0/george-brace-amelia-peters-marriage-gloucestershire-gloucester-1836-12-31">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George BRACE
+                <br/>
+                Amelia PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Dec 1836
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Gloucester : St Nicholas :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836c9c28655745105aa9a98/isaac-herbert-maria-peters-marriage-gloucestershire-ampney-crucis-1837-01-21">View 34</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Isaac HERBERT
+                <br/>
+                Maria PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Jan 1837
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Ampney Crucis : Holy Rood :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836c9cf8655745105aaa2f9/isaac-herbert-maria-peters-marriage-gloucestershire-ampney-crucis-1837-01-21">View 35</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Isaac HERBERT
+                <br/>
+                Maria PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Jan 1837
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Ampney Crucis : Holy Rood :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b964d865574d145b3f030/james-wakelin-martha-peters-marriage-worcestershire-dudley-1838-01-28">View 36</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James WAKELIN
+                <br/>
+                Martha PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Jan 1838
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b9667865574d145b3fe36/joseph-whitehouse-mary-peters-marriage-worcestershire-dudley-1838-12-23">View 37</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph WHITEHOUSE
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Dec 1838
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68627932b18f7cb234fefc23/elizabeth-peters-john-wildsmith-marriage-warwickshire-aston-1839-04-25">View 38</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth PETERS
+                <br/>
+                John WILDSMITH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Apr 1839
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Aston : Ss Peter and Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a9e8a86557483f7cac62b/timothy-peters-hannah-shakespeare-marriage-warwickshire-leamington-priors-1839-05-02">View 39</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Timothy PETERS
+                <br/>
+                Hannah SHAKESPEARE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 May 1839
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Leamington Priors : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a62bf86557483f7b284c6/william-watts-susannah-peters-marriage-warwickshire-coventry-1840-06-24">View 40</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William WATTS
+                <br/>
+                Susannah PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Jun 1840
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael and All Angels :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62f471d2f493fdd599044317/henry-holland-jane-peters-marriage-warwickshire-aston-1840-07-12">View 41</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HOLLAND
+                <br/>
+                Jane PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Jul 1840
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Aston : Ss Peter and Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62f471eaf493fdd599044bf9/william-chase-elizabeth-peters-marriage-warwickshire-aston-1841-01-06">View 42</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William CHASE
+                <br/>
+                Elizabeth PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Jan 1841
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Aston : Ss Peter and Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62f471edf493fdd599044d9b/edward-peters-mary-ann-wilson-marriage-warwickshire-aston-1841-02-18">View 43</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward PETERS
+                <br/>
+                Mary Ann WILSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Feb 1841
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Aston : Ss Peter and Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62f471eef493fdd599044dd0/james-peters-lucy-newey-marriage-warwickshire-aston-1841-02-22">View 44</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James PETERS
+                <br/>
+                Lucy NEWEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Feb 1841
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Aston : Ss Peter and Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/632468d7f493fd3ec19421ca/william-wright-ann-peters-marriage-warwickshire-aston-1842-06-02">View 45</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William WRIGHT
+                <br/>
+                Ann PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Jun 1842
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Aston : Ss Peter and Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/666fa31eb18f7c74012423aa/eli-goodyer-elizabeth-peters-marriage-warwickshire-bulkington-1842-08-01">View 46</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Eli GOODYER
+                <br/>
+                Elizabeth PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Aug 1842
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bulkington : St James :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

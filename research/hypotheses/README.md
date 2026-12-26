@@ -33,3 +33,7 @@ If only the father appears in 1759, leave the proposed mothers disputed. Record 
 - If the man aged 85 is Charles’s father, the 1759 baptism could be delayed or his age inaccurate. A matching informant, address and occupation would support the first identification. A birthplace or named parents are still needed for the second.
 - He may instead be another Thomas with links to both places. The [1841 return](../investigations/census-households.md) fits both birth periods if ages were rounded. Compare the two adult Thomases with the death informant and 1851 survivors.
 - If the woman buried in 1844 is the mother of Charles, her age points towards 1760–61. This conflicts with 70 in 1841 even allowing for rounding. Test an older bride and earlier wedding alongside the Maxstoke candidate. A different husband or a surviving Mary in 1851 would argue against the identification.
+
+## Earlier Peters and Dofin family
+
+[Compare the families](../investigations/peters-dofin.md). Test whether the John buried in 1728 was the alleged 1698 son. Try to trace Rachel’s husband after the burial. For 1759, compare the Salford groom of 1748 with the Arrow groom of 1756. Distinct couples and a remarriage are both possible. Seek a licence, burial or residence before linking them.

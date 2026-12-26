@@ -1,0 +1,1903 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HA*TON Exact Match? Yes Start Year 1660 End Year 1755 Record Type All County Warwickshire Place Salford Priors (including 100 additional places within 11.9 miles ) We found 73 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/673a2830b18f7c20b8ffdb87/thomas-turner-mary-hatton-marriage-worcestershire-hanbury-1660-05-08">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas TURNER
+                <br/>
+                Mary HATTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 May 1660
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Hanbury : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a156d86557483f79384de/dorothy-haronton-baptism-warwickshire-alcester-1660-07-19">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Dorothy HARONTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 Jul 1660
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a18c786557483f794a4bd/elizabeth-harinton-burial-warwickshire-alcester-1661-11-23">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARINTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Nov 1661
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a18ca86557483f794a52a/george-harriton-burial-warwickshire-alcester-1662-06-15">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HARRITON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            15 Jun 1662
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b4e14865574d1459364b6/robert-lane-katherine-harrington-marriage-worcestershire-blockley-1663-08-31">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert LANE
+                <br/>
+                Katherine HARRINGTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Aug 1663
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a18d086557483f794a680/elizabeth-harrrinton-burial-warwickshire-alcester-1664-08-28">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARRRINTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Aug 1664
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a18d386557483f794a70c/thomas-harrinton-burial-warwickshire-alcester-1665-11-22">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HARRINTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            22 Nov 1665
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a18d986557483f794a806/ann-harinton-burial-warwickshire-alcester-1668-01-16">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARINTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Jan 1667/8
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf08b865574d145d6291b/tho-hatton-burial-worcestershire-pershore-1668-02-13">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Tho HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Feb 1668
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf08b865574d145d62904/jonathan-hatton-burial-worcestershire-pershore-1668-04-25">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jonathan HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 Apr 1668
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836e9698655745105bb1b31/john-harkington-margaret-keyt-marriage-gloucestershire-ebrington-1668-12-17">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HARKINGTON
+                <br/>
+                Margaret KEYT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Dec 1668
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Ebrington : St Eadburgha :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67268efeb18f7cc9dbacf0e4/elizabeth-hatton-burial-worcestershire-hanbury-1670-03-18">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Mar 1669/70
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Hanbury : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836fe258655745105c4ea94/william-halston-eliz-simmons-marriage-gloucestershire-mickleton-1670-11-03">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HALSTON
+                <br/>
+                Eliz SIMMONS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            3 Nov 1670
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Mickleton : St Lawrence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/673a282bb18f7c20b8ffdaca/mathew-hatton-margarett-branch-marriage-worcestershire-hanbury-1672-01-08">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mathew HATTON
+                <br/>
+                Margarett BRANCH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Jan 1671/72
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Hanbury : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836f3548655745105bf8391/john-harris-elizabeth-hampton-marriage-gloucestershire-kemerton-1673-02-04">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HARRIS
+                <br/>
+                Elizabeth HAMPTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Feb 1672/3
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Kemerton : St Nicholas :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a18e386557483f794aa47/alse-harrinton-burial-warwickshire-alcester-1673-03-25">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Alse HARRINTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 Mar 1673
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a18ec86557483f794acd5/john-harrinton-burial-warwickshire-alcester-1679-01-02">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HARRINTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            02 Jan 1678/9
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1a9286557483f7950f2d/edward-harman-mary-harinton-marriage-warwickshire-alcester-1679-05-03">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HARMAN
+                <br/>
+                Mary HARINTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 May 1679
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836fe258655745105c4eabf/-hamton-ann-angls-marriage-gloucestershire-mickleton-1679-05-15">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                * HAMTON
+                <br/>
+                Ann ANGLS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 May 1679
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Mickleton : St Lawrence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/607f8786f493fda762946a50/william-hampton-elizabeth-wooddard-marriage-warwickshire-bidford-on-avon-1680-04-18">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HAMPTON
+                <br/>
+                Elizabeth WOODDARD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Apr 1680
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608cef0cf493fd19a7d5c17d/ann-hampton-baptism-warwickshire-bidford-on-avon-1684-07-16">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HAMPTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Jul 1684
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64214f62f493fd38e6850c96/sarah-haughton-baptism-worcestershire-broadway-1685-09-05">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HAUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Sep 1685
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Broadway : St Michael and all Angels :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf09a865574d145d62bf9/bently-hatton-burial-worcestershire-pershore-1686-02-12">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Bently HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            12 Feb 1686
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed7142cf493fdecdaa26395/prudence-hauton-burial-worcestershire-bengeworth-1690-11-07">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Prudence HAUTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 Nov 1690
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bengeworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836f3568655745105bf8408/john-hatton-elinor-newman-marriage-gloucestershire-kemerton-1693-05-01">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HATTON
+                <br/>
+                Elinor NEWMAN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 May 1693
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Kemerton : St Nicholas :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ef1bddbf493fd5c93824d38/jane-harrington-burial-worcestershire-bengeworth-1693-11-10">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jane HARRINGTON ?
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            10 Nov 1693
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bengeworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a8de686557483f7c336a1/thos-haughton-burial-warwickshire-ipsley-1696-07-14">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos HAUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            14 Jul 1696
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ipsley : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a190c86557483f794b5ec/mary-harton-burial-warwickshire-alcester-1696-07-31">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HARTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            31 Jul 1696
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf0a6865574d145d62e93/mary-hatton-burial-worcestershire-pershore-1696-08-07">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            7 Aug 1696
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bff81865574d145dc961b/ann-hatton-baptism-worcestershire-wick-1698-05-28">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HATTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 May 1698
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Wick : St Mary :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bff80865574d145dc9612/benley-hatton-baptism-worcestershire-wick-1698-05-28">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Benley HATTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 May 1698
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Wick : St Mary :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683708d68655745105c9aa69/john-dunning-elizabeth-haughton-marriage-gloucestershire-preston-on-stour-1701-07-11">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John DUNNING
+                <br/>
+                Elizabeth HAUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Jul 1701
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Preston on Stour : St Mary :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a191486557483f794b86f/elizabeth-harttone-burial-warwickshire-alcester-1703-05-08">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARTTONE
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            08 May 1703
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bff83865574d145dc9716/joseph-hatton-baptism-worcestershire-wick-1704-05-25">View 34</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HATTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 May 1704
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Wick : St Mary :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/613d69eaf493fd894c0ab16c/william-jinks-mary-hatton-marriage-gloucestershire-ebrington-1705-12-04">View 35</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William JINKS
+                <br/>
+                Mary HATTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Dec 1705
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Ebrington : St Eadburgha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836e96b8655745105bb1bca/william-jincks-mary-hatton-marriage-gloucestershire-ebrington-1705-12-04">View 36</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William JINCKS
+                <br/>
+                Mary HATTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            4 Dec 1705
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Ebrington : St Eadburgha :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf0b0865574d145d630f8/mary-harton-burial-worcestershire-pershore-1705-12-07">View 37</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HARTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            7 Dec 1705
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bb0d2865574d145bd9845/josua-bridge-mary-hampton-marriage-worcestershire-huddington-1708-06-10">View 38</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Josua BRIDGE
+                <br/>
+                Mary HAMPTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Jun 1708
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Huddington : St James :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca6321f493fd21bc61d358/clement-halton-burial-warwickshire-alveston-1709-02-09">View 39</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Clement HALTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Feb 1708/9
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60717d40f493fdbcef9545a4/william-haughton-hannah-blundel-marriage-warwickshire-bidford-on-avon-1712-05-11">View 40</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HAUGHTON
+                <br/>
+                Hannah BLUNDEL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 May 1712
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60717a8af493fdbcef9534a0/edward-haughton-baptism-warwickshire-bidford-on-avon-1713-04-12">View 41</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HAUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            12 Apr 1713
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836f35d8655745105bf86b5/john-godard-sarah-harraton-marriage-gloucestershire-kemerton-1714-03-31">View 42</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John GODARD
+                <br/>
+                Sarah HARRATON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Mar 1714
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Kemerton : St Nicholas :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf238865574d145d6a66c/judith-hatton-burial-worcestershire-pershore-1715-02-05">View 43</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Judith HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            5 Feb 1715
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : Holy Cross :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf16a865574d145d66332/bently-hatton-burial-worcestershire-pershore-1718-08-23">View 44</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Bently HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Aug 1718
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60717bf8f493fdbcef953f3b/allin-harrington-burial-warwickshire-bidford-on-avon-1719-09-16">View 45</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Allin HARRINGTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Sep 1719
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b2d02865574d14584fb46/richard-haughton-margaret-smith-marriage-worcestershire-alderminster-1721-02-14">View 46</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HAUGHTON
+                <br/>
+                Margaret SMITH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Feb 1720/1
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Alderminster : St Mary and Holy Cross :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b2d12865574d14584ffb3/richard-haughton-margaret-smith-marriage-worcestershire-alderminster-1721-02-14">View 47</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HAUGHTON
+                <br/>
+                Margaret SMITH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Feb 1720/1
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Alderminster : St Mary and Holy Cross :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf245865574d145d6a9e3/ann-hatton-burial-worcestershire-pershore-1722-09-09">View 48</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            9 Sep 1722
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : Holy Cross :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685addd186557483f7e526cc/ann-hatton-edward-wall-marriage-warwickshire-stratford-upon-avon-1723-12-26">View 49</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HATTON
+                <br/>
+                Edward WALL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Dec 1723
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c00d7b6f493fd588f68dc34/elizabeth-hatton-burial-worcestershire-beoley-1725-09-16">View 50</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Sep 1725
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b4503865574d1458ea469/francis-hatton-susanna-wheeler-marriage-worcestershire-beoley-1726-11-09">View 51</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Francis HATTON
+                <br/>
+                Susanna WHEELER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Nov 1726
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6336d103f493fd3add487494/thomas-harrington-sarah-garner-alias-gardiner-marriage-warwickshire-ilmington-1727-07-02">View 52</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HARRINGTON
+                <br/>
+                Sarah GARNER ALIAS GARDINER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Jul 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ilmington : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf164865574d145d66187/jonathan-hatton-burial-worcestershire-pershore-1727-08-18">View 53</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jonathan HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Aug 1727
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685addd986557483f7e5286f/hannah-hastongs-edward-slade-marriage-warwickshire-stratford-upon-avon-1727-09-01">View 54</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HASTONGS
+                <br/>
+                Edward SLADE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Sep 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf164865574d145d66162/mark-hatton-burial-worcestershire-pershore-1727-10-27">View 55</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mark HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            27 Oct 1727
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b4464865574d1458e73d8/susanna-hatt-eo-n-burial-worcestershire-beoley-1728-03-11">View 56</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Susanna HATT[EO]N
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Mar 1727/28
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de485b18f7c81ad31ba86/sarah-harton-sarah-harton-baptism-worcestershire-cleeve-prior-1729-03-30">View 57</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HARTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Mar 1729
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/66c35a24b18f7c365ba7d8a6/blackwell-halton-burial-worcestershire-broadway-1729-09-14">View 58</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Blackwell HALTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            14 Sep 1729
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Broadway : St Michael and all Angels :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf15e865574d145d65f4f/susannah-hatton-burial-worcestershire-pershore-1730-02-05">View 59</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Susannah HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            5 Feb 1730
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685addeb86557483f7e52d77/susannah-hatton-thomas-mortiboys-marriage-warwickshire-stratford-upon-avon-1736-10-17">View 60</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Susannah HATTON
+                <br/>
+                Thomas MORTIBOYS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Oct 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e04be1ff493fdc7b1ab7c06/henery-h-oa-lt-ton-baptism-warwickshire-henley-in-arden-1736-10-31">View 61</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henery H[OA]{LT]TON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 Oct 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a196786557483f794cbb9/thomas-hatton-burial-warwickshire-alcester-1740-03-18">View 62</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Mar 1739/40
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf192865574d145d66be4/william-googwin-susannah-hatton-marriage-worcestershire-pershore-1745-09-25">View 63</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William GOOGWIN
+                <br/>
+                Susannah HATTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Sep 1745
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf152865574d145d65afd/ann-hammerton-burial-worcestershire-pershore-1746-10-15">View 64</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HAMMERTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            15 Oct 1746
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608abe62f493fdb6da7f8a2d/william-haughton-burial-warwickshire-bidford-on-avon-1747-03-19">View 65</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HAUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 Mar 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a197086557483f794ce34/mary-hambleton-burial-warwickshire-alcester-1747-05-23">View 66</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HAMBLETON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 May 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf195865574d145d66cbd/joseph-hatton-ann-cottrill-marriage-worcestershire-pershore-1750-10-02">View 67</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HATTON
+                <br/>
+                Ann COTTRILL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            2 Oct 1750
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ce8a768f493fd30c41c575c/sarah-haughton-baptism-worcestershire-blockley-1751-12-08">View 68</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HAUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Dec 1751
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf24f865574d145d6acc2/ann-hatton-burial-worcestershire-pershore-1752-04-06">View 69</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            6 Apr 1752
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : Holy Cross :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/663650ccf493fd1834f9788e/john-hampton-eliz-harris-marriage-worcestershire-broadway-1753-01-03">View 70</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HAMPTON
+                <br/>
+                Eliz HARRIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Jan 1753
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Broadway : St Michael and all Angels :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf14a865574d145d657f4/joseph-hatton-burial-worcestershire-pershore-1753-09-26">View 71</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            26 Sep 1753
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ce8a775f493fd30c41c58a3/betty-haughton-baptism-worcestershire-blockley-1753-09-30">View 72</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Betty HAUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Sep 1753
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf147865574d145d65730/bently-hatton-burial-worcestershire-pershore-1755-06-17">View 73</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Bently HATTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            17 Jun 1755
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

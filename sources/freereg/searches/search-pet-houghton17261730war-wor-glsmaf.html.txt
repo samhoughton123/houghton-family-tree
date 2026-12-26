@@ -1,0 +1,431 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOUGHTON Exact Match? No Start Year 1726 End Year 1730 Record Type Marriage Counties Warwickshire or Worcestershire or Gloucestershire We found 15 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685bae6e865574d145bcb579/john-turner-mary-haughton-marriage-worcestershire-halesowen-1726-01-10">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John TURNER
+                <br/>
+                Mary HAUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Jan 1725/6
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b94f1865574d145b36cf7/john-powell-ann-hightin-marriage-worcestershire-dudley-1726-02-10">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John POWELL
+                <br/>
+                Ann HIGHTIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Feb 1725/26
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/687cc22db18f7c9710952d27/mary-yates-chas-hexton-marriage-warwickshire-coventry-1726-05-03">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary YATES
+                <br/>
+                Chas HEXTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 May 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d45c376f493fd616c9d7203/adam-houghton-sarah-bailes-marriage-worcestershire-alvechurch-1727-02-01">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Adam HOUGHTON
+                <br/>
+                Sarah BAILES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Feb 1726/27
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Alvechurch : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b94f2865574d145b36d39/joseph-purkes-mary-haughton-marriage-worcestershire-dudley-1727-02-12">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PURKES
+                <br/>
+                Mary HAUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Feb 1726/27
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685addd986557483f7e5286f/hannah-hastongs-edward-slade-marriage-warwickshire-stratford-upon-avon-1727-09-01">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HASTONGS
+                <br/>
+                Edward SLADE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Sep 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685afe6186557483f7f268f5/hannah-hastings-edwd-slade-marriage-warwickshire-warwick-1727-09-02">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HASTINGS
+                <br/>
+                Edwd SLADE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Sep 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64e4c585f493fd2688396741/edward-slade-hannah-hastings-marriage-warwickshire-warwick-1727-09-02">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward SLADE
+                <br/>
+                Hannah HASTINGS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Sep 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62d14d90f493fd6ffc4e4852/edward-slade-hannah-hastings-marriage-warwickshire-warwick-1727-09-02">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward SLADE
+                <br/>
+                Hannah HASTINGS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Sep 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591c86557483f7af2fb1/thos-hastings-sarah-ingles-marriage-warwickshire-coughton-1727-10-">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos HASTINGS
+                <br/>
+                Sarah INGLES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            * Oct 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae8a786557483f7e937cf/mary-haughtin-samuel-lowe-marriage-warwickshire-temple-grafton-1729-10-01">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HAUGHTIN
+                <br/>
+                Samuel LOWE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Oct 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Temple Grafton : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae8a786557483f7e937d4/elizabeth-day-thomas-haughtin-marriage-warwickshire-temple-grafton-1729-10-01">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth DAY
+                <br/>
+                Thomas HAUGHTIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Oct 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Temple Grafton : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1e1186557483f7961f9d/john-hasting-anne-dutton-marriage-warwickshire-allesley-1730-03-20">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HASTING
+                <br/>
+                Anne DUTTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Mar 1729/30
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Allesley : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68d6df37b18f7c44eca39c4f/thomas-haughton-hannah-sta-marriage-worcestershire-halesowen-1730-03-30">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HAUGHTON
+                <br/>
+                Hannah STA*
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Mar 1730
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683719e78655745105d1931f/penyston-hastings-hester-warren-marriage-gloucestershire-twyning-1730-07-30">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Penyston HASTINGS
+                <br/>
+                Hester WARREN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Jul 1730
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Twyning : St Mary Magdalene :  Phillimore's Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

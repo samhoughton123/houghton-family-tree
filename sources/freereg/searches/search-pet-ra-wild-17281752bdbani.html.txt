@@ -1,0 +1,1831 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name RA* Exact Match? Yes Start Year 1728 End Year 1752 Record Type Baptism County Warwickshire Place Salford Priors (including 100 additional places within 11.9 miles ) Include Family Members Yes We found 72 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685ac36786557483f7d9edf1/hibit-huband-baptism-warwickshire-salford-priors-1728-01-">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hibit HUBAND
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            Jan 1728
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5cbfaee1f493fd6469e1635a/rachel-roberts-baptism-worcestershire-blockley-1729-05-27">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachel ROBERTS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 May 1729
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e04bdfff493fdc7b1ab7911/rachall-baker-baptism-warwickshire-henley-in-arden-1729-09-03">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachall BAKER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            3 Sep 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5fd5f493fd21bc61bdd8/thomas-vincent-baptism-warwickshire-alveston-1731-09-">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas VINCENT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            Sep 1731
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b4928865574d145906f0c/mary-eame-baptism-worcestershire-bishampton-1732-02-">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary EAME
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            Feb 1731/2
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bishampton : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a162286557483f793c65a/ranshaw-ann-ranshaw-hall-baptism-warwickshire-alcester-1732-03-08">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ranshaw ANN
+                <br/>
+                Ranshaw HALL
+
+              <span>
+                ⓘ
+              </span>
+</td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Mar 1731/2
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836e9188655745105bb0534/anne-ayers-anne-ayers-baptism-gloucestershire-ebrington-1732-06-25">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne AYERS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Jun 1732
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Ebrington : St Eadburgha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60717ab1f493fdbcef953b49/anne-tovey-baptism-warwickshire-bidford-on-avon-1732-10-05">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne TOVEY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Oct 1732
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60717ab1f493fdbcef953b44/mary-tovey-baptism-warwickshire-bidford-on-avon-1732-10-05">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary TOVEY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Oct 1732
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6907e512b18f7c22634f5175/mary-meakins-baptism-worcestershire-cropthorne-1732-11-17">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary MEAKINS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Nov 1732
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cropthorne : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6706370fb18f7c58f7be6d1f/anne-wright-anne-wright-baptism-worcestershire-church-lench-1732-11-26">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne WRIGHT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Nov 1732
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5fd6f493fd21bc61be0f/isabel-vincent-baptism-warwickshire-alveston-1733-01-14">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Isabel VINCENT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Jan 1732/33
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b367a865574d145885b82/john-powell-baptism-worcestershire-badsey-1733-04-20">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John POWELL
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Apr 1733
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60717ab4f493fdbcef953bf3/john-tovey-baptism-warwickshire-bidford-on-avon-1733-11-24">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John TOVEY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Nov 1733
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b367a865574d145885bd3/james-powell-baptism-worcestershire-badsey-1734-03-01">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James POWELL
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            1 Mar 1734
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6907e515b18f7c22634f51d5/nancy-meakin-baptism-worcestershire-cropthorne-1734-05-16">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Nancy MEAKIN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 May 1734
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cropthorne : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a162786557483f793c8aa/stephen-arch-baptism-warwickshire-alcester-1734-05-30">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Stephen ARCH
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 May 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e04be17f493fdc7b1ab7ae0/john-pesall-baptism-warwickshire-henley-in-arden-1734-07-07">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PESALL
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            7 Jul 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60717ab6f493fdbcef953c6e/anne-tovey-baptism-warwickshire-bidford-on-avon-1734-12-28">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne TOVEY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Dec 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836e91b8655745105bb0621/mary-ayers-mary-ayers-baptism-gloucestershire-ebrington-1735-01-01">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary AYERS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 Jan 1734/35
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Ebrington : St Eadburgha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665d3f3cf493fd2b16256f33/william-keyt-baptism-gloucestershire-pebworth-1735-01-05">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William KEYT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Jan 1734/35
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a329e86557483f7a1bc8c/rachel-chair-baptism-warwickshire-bidford-on-avon-1735-03-02">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachel CHAIR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Mar 1734/35
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68370d438655745105cbe6c8/rachel-cooet-baptism-gloucestershire-snowshill-1735-03-09">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachel COOET
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Mar 1734/35
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Snowshill : St Barnabas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5fd9f493fd21bc61be75/mary-vincent-baptism-warwickshire-alveston-1735-04-06">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary VINCENT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            06 Apr 1735
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60717a9ef493fdbcef9536f0/richard-tovey-baptism-warwickshire-bidford-on-avon-1736-03-27">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard TOVEY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Mar 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0daf493fdb6da7f90e6/richard-tovey-baptism-warwickshire-bidford-on-avon-1736-03-27">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard TOVEY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Mar 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6907e516b18f7c22634f5239/mercy-meakins-baptism-worcestershire-cropthorne-1736-04-20">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mercy MEAKINS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Apr 1736
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cropthorne : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665d3f3df493fd2b16256fba/jno-keyt-baptism-gloucestershire-pebworth-1736-09-05">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jno KEYT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Sep 1736
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/618f502cf493fd185e09b332/rachael-kingen-baptism-gloucestershire-lower-quinton-1737-04-03">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachael KINGEN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            03 Apr 1737
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Lower Quinton : St Swithin :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6907e517b18f7c22634f5281/phillips-meakins-baptism-worcestershire-cropthorne-1737-05-26">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Phillips MEAKINS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 May 1737
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cropthorne : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5cbfaf08f493fd6469e168fd/rachel-butler-baptism-worcestershire-blockley-1737-09-16">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachel BUTLER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Sep 1737
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0dcf493fdb6da7f91ba/richard-tovey-baptism-warwickshire-bidford-on-avon-1737-10-14">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard TOVEY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Oct 1737
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5cbfaf09f493fd6469e16912/anne-gibbins-baptism-worcestershire-blockley-1738-01-14">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne GIBBINS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Jan 1737/38
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6907e519b18f7c22634f52d0/celia-meakins-baptism-worcestershire-cropthorne-1738-04-12">View 34</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Celia MEAKINS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            12 Apr 1738
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cropthorne : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665d3f40f493fd2b16257095/mary-keyt-baptism-gloucestershire-pebworth-1739-01-28">View 35</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary KEYT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Jan 1738/39
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68370d438655745105cbe71a/leah-collet-leah-collet-baptism-gloucestershire-snowshill-1739-02-02">View 36</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Leah COLLET
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Feb 1738/39
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Snowshill : St Barnabas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0ddf493fdb6da7f9282/mary-tovey-baptism-warwickshire-bidford-on-avon-1739-03-26">View 37</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary TOVEY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Mar 1739
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6907e51ab18f7c22634f5311/susannah-meakins-baptism-worcestershire-cropthorne-1739-05-20">View 38</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Susannah MEAKINS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 May 1739
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cropthorne : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36886557483f7d9ee1b/anne-huband-baptism-warwickshire-salford-priors-1739-06-16">View 39</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HUBAND
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Jun 1739
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0def493fdb6da7f931f/elizabeth-tovey-baptism-warwickshire-bidford-on-avon-1740-06-25">View 40</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth TOVEY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Jun 1740
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e04be36f493fdc7b1ab7d3d/ann-perswell-baptism-warwickshire-henley-in-arden-1740-07-16">View 41</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann PERSWELL
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Jul 1740
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c00d4f8f493fd588f68c497/rachael-dickens-baptism-worcestershire-beoley-1741-01-11">View 42</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachael DICKENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Jan 1740/41
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68370d448655745105cbe742/betty-collet-betty-collet-baptism-gloucestershire-snowshill-1741-02-08">View 43</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Betty COLLET
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Feb 1740/41
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Snowshill : St Barnabas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e04be38f493fdc7b1ab7d81/rachil-harris-baptism-warwickshire-henley-in-arden-1741-04-26">View 44</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachil HARRIS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Apr 1741
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c00d4fef493fd588f68c67e/ralph-sheldon-baptism-worcestershire-beoley-1741-09-14">View 45</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ralph SHELDON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Sep 1741
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0dff493fdb6da7f93a6/william-tovey-baptism-warwickshire-bidford-on-avon-1741-09-29">View 46</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William TOVEY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Sep 1741
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665d3f42f493fd2b16257168/samuel-keyt-baptism-gloucestershire-pebworth-1742-01-30">View 47</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel KEYT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Jan 1741/42
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e6ac1acf493fdaa197e581c/rachel-mathews-baptism-worcestershire-bengeworth-1742-08-29">View 48</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachel MATHEWS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Aug 1742
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bengeworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ce8a713f493fd30c41c50f7/rachel-butler-baptism-worcestershire-blockley-1743-02-14">View 49</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachel BUTLER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Feb 1742/43
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6907e521b18f7c22634f54bd/john-meakins-baptism-worcestershire-cropthorne-1743-10-27">View 50</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John MEAKINS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Oct 1743
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cropthorne : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68370d458655745105cbe79e/martin-collet-martin-collet-baptism-gloucestershire-snowshill-1744-03-06">View 51</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Martin COLLET
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            06 Mar 1743/44
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Snowshill : St Barnabas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ce8a722f493fd30c41c51d2/ralph-england-baptism-worcestershire-blockley-1744-07-08">View 52</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ralph ENGLAND
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Jul 1744
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64c7619bf493fd858a3e9d30/ralph-lewys-baptism-warwickshire-coughton-1744-09-03">View 53</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ralph LEWYS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            03 Sep 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665d3f43f493fd2b16257209/anne-keyt-baptism-gloucestershire-pebworth-1744-09-16">View 54</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne KEYT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Sep 1744
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6907e522b18f7c22634f5507/caroline-meakins-baptism-worcestershire-cropthorne-1744-11-">View 55</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Caroline MEAKINS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            Nov 1744
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cropthorne : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0e2f493fdb6da7f954d/rachel-joyner-baptism-warwickshire-bidford-on-avon-1745-07-30">View 56</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachel JOYNER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Jul 1745
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e04be58f493fdc7b1ab7ff0/joseph-sccot-baptism-warwickshire-henley-in-arden-1746-06-08">View 57</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph SCCOT?
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            8 Jun 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e04be5bf493fdc7b1ab8047/ralph-clarkson-baptism-warwickshire-henley-in-arden-1746-12-27">View 58</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ralph CLARKSON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Dec 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6907e526b18f7c22634f55ce/celia-meakns-baptism-worcestershire-cropthorne-1747-04-09">View 59</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Celia MEAKNS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Apr 1747
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cropthorne : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68370d468655745105cbe7ff/richard-collet-richard-collet-baptism-gloucestershire-snowshill-1747-06-14">View 60</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard COLLET
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Jun 1747
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Snowshill : St Barnabas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5bcaf73df493fdd5ed9bd73b/rachil-waker-baptism-warwickshire-bishopton-1749-01-15">View 61</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachil WAKER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Jan 1748/49
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bishopton : Chapelry :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3db086557483f7a5e801/rachil-waker-baptism-warwickshire-bishopton-1749-01-15">View 62</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachil WAKER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Jan 1748/49
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bishopton : Chapelry :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65cf1e0ef493fd2fc3dcb0ef/rachel-harriott-baptism-gloucestershire-ebrington-1749-05-15">View 63</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachel HARRIOTT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 May 1749
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Ebrington : St Eadburgha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68370d468655745105cbe830/thomas-collet-thomas-collet-baptism-gloucestershire-snowshill-1749-05-21">View 64</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas COLLET
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 May 1749
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Snowshill : St Barnabas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a33d086557483f7a27ad6/elizabeth-horner-baptism-warwickshire-bidford-on-avon-1750-02-28">View 65</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HORNER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Feb 1749/50
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65b39a07f493fd2c65c2dc7a/rachel-williams-baptism-worcestershire-broadway-1750-04-01">View 66</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rachel WILLIAMS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 Apr 1750
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Broadway : St Michael and all Angels :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ce8a75df493fd30c41c5605/sarah-smith-baptism-worcestershire-blockley-1750-05-25">View 67</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah SMITH
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 May 1750
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a165586557483f793d5ed/ellizabeth-sergeant-baptism-warwickshire-alcester-1751-01-13">View 68</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ellizabeth SERGEANT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            13 Jan 1750/1
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65b39a03f493fd2c65c2dad0/john-white-baptism-worcestershire-broadway-1751-02-05">View 69</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John WHITE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Feb 1750/51
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Broadway : St Michael and all Angels :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68370d488655745105cbe8ae/margaret-collet-margaret-collet-baptism-gloucestershire-snowshill-1751-11-24">View 70</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Margaret COLLET
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Nov 1751
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Snowshill : St Barnabas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ce8a76bf493fd30c41c57af/catherine-smith-baptism-worcestershire-blockley-1752-06-14">View 71</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Catherine SMITH
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Jun 1752
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65b39a02f493fd2c65c2dabb/job-white-baptism-worcestershire-broadway-1752-10-22">View 72</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Job WHITE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Oct 1752
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Broadway : St Michael and all Angels :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -1,0 +1,485 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name PETERS Exact Match? Yes Start Year 1775 End Year 1815 Record Type Marriage Counties Leicestershire or Northamptonshire or Buckinghamshire We found 17 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/6828ff2986557420f9a13638/edward-peters-sarah-richardson-marriage-buckinghamshire-chesham-1779-04-05">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward PETERS
+                <br/>
+                Sarah RICHARDSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Apr 1779
+          </td>
+<td>
+            Buckinghamshire
+          </td>
+<td>
+            Chesham : St Mary :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684be6f8865574b95eeacfbb/william-peters-phillis-giles-marriage-northamptonshire-upper-boddington-1790-10-13">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PETERS
+                <br/>
+                Phillis GILES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Oct 1790
+          </td>
+<td>
+            Northamptonshire
+          </td>
+<td>
+            Upper Boddington : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684074dc8655746372644c0f/wm-peters-mary-wood-marriage-leicestershire-knighton-1793-08-12">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm. PETERS
+                <br/>
+                Mary WOOD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Aug 1793
+          </td>
+<td>
+            Leicestershire
+          </td>
+<td>
+            Knighton : St Mary Magdalene : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6840849186557463726a672c/thos-peters-mary-lockton-marriage-leicestershire-nether-broughton-1793-09-23">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos. PETERS
+                <br/>
+                Mary LOCKTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Sep 1793
+          </td>
+<td>
+            Leicestershire
+          </td>
+<td>
+            Nether Broughton : St Mary the Virgin : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6840878686557463726bb64b/john-dale-martha-peters-marriage-leicestershire-saxelbye-1797-07-23">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John DALE
+                <br/>
+                Martha PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Jul 1797
+          </td>
+<td>
+            Leicestershire
+          </td>
+<td>
+            Saxelbye : Blank : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6829058e86557420f9a3d381/hy-trubee-ann-peters-marriage-buckinghamshire-iver-1797-11-25">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hy. TRUBEE
+                <br/>
+                Ann PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Nov 1797
+          </td>
+<td>
+            Buckinghamshire
+          </td>
+<td>
+            Iver : St Peter :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68290a6686557420f9a59a86/jas-dean-maria-peters-marriage-buckinghamshire-stoke-poges-1799-01-29">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jas. DEAN
+                <br/>
+                Maria PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Jan 1799
+          </td>
+<td>
+            Buckinghamshire
+          </td>
+<td>
+            Stoke Poges : St Giles :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6828fbf486557420f9a020b5/thos-cato-maria-peters-marriage-buckinghamshire-amersham-old-town-1800-09-28">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos. CATO
+                <br/>
+                Maria PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Sep 1800
+          </td>
+<td>
+            Buckinghamshire
+          </td>
+<td>
+            Amersham Old Town : St Mary :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6828fc5c86557420f9a04977/thomas-cato-maria-peters-marriage-buckinghamshire-amersham-old-town-1800-09-28">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas CATO
+                <br/>
+                Maria PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Sep 1800
+          </td>
+<td>
+            Buckinghamshire
+          </td>
+<td>
+            Amersham Old Town : St Mary :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68290a6786557420f9a59aad/hy-peters-rebekah-treadaway-marriage-buckinghamshire-stoke-poges-1800-11-22">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hy. PETERS
+                <br/>
+                Rebekah TREADAWAY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Nov 1800
+          </td>
+<td>
+            Buckinghamshire
+          </td>
+<td>
+            Stoke Poges : St Giles :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68290a6786557420f9a59ab6/joseph-peters-hannah-grove-marriage-buckinghamshire-stoke-poges-1801-11-21">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PETERS
+                <br/>
+                Hannah GROVE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Nov 1801
+          </td>
+<td>
+            Buckinghamshire
+          </td>
+<td>
+            Stoke Poges : St Giles :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68406ad586557463725fb470/joseph-hopkinson-mary-peters-marriage-leicestershire-harby-1804-08-20">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HOPKINSON
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Aug 1804
+          </td>
+<td>
+            Leicestershire
+          </td>
+<td>
+            Harby : St Mary the Virgin :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6828fc6186557420f9a04b04/james-slade-rebecca-peters-marriage-buckinghamshire-amersham-old-town-1804-11-19">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James SLADE
+                <br/>
+                Rebecca PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Nov 1804
+          </td>
+<td>
+            Buckinghamshire
+          </td>
+<td>
+            Amersham Old Town : St Mary :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6828fbf986557420f9a021de/jas-slade-rebecca-peters-marriage-buckinghamshire-amersham-old-town-1804-11-19">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jas. SLADE
+                <br/>
+                Rebecca PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Nov 1804
+          </td>
+<td>
+            Buckinghamshire
+          </td>
+<td>
+            Amersham Old Town : St Mary :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/682900af86557420f9a1bdea/matthew-cutt-ann-peters-marriage-buckinghamshire-eton-1809-12-16">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Matthew CUTT
+                <br/>
+                Ann PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Dec 1809
+          </td>
+<td>
+            Buckinghamshire
+          </td>
+<td>
+            Eton : St John the Evangelist :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684070c386557463726279d0/william-peters-elizabeth-wolfe-marriage-leicestershire-humberstone-1815-02-21">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PETERS
+                <br/>
+                Elizabeth WOLFE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Feb 1815
+          </td>
+<td>
+            Leicestershire
+          </td>
+<td>
+            Humberstone : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684070e486557463726287f3/william-peters-elizabeth-wolfe-marriage-leicestershire-humberstone-1815-02-21">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PETERS
+                <br/>
+                Elizabeth WOLFE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Feb 1815
+          </td>
+<td>
+            Leicestershire
+          </td>
+<td>
+            Humberstone : St Mary :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

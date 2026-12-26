@@ -1,0 +1,234 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name BA* Exact Match? Yes Start Year 1660 End Year 1720 Record Type All County Warwickshire Place Salford Priors Include Family Members Yes We found 8 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685ac30f86557483f7d97390/george-bayliss-mary-hanbridge-marriage-warwickshire-salford-priors-1667-05-15">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George BAYLISS
+                <br/>
+                Mary HANBRIDGE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 May 1667
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac30f86557483f7d97399/william-bartholomew-mary-hickcocks-marriage-warwickshire-salford-priors-1667-07-03">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William BARTHOLOMEW
+                <br/>
+                Mary HICKCOCKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Jul 1667
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac30f86557483f7d973be/edward-millard-elizabeth-bayliss-marriage-warwickshire-salford-priors-1668-11-22">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward MILLARD
+                <br/>
+                Elizabeth BAYLISS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Nov 1668
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36c86557483f7d9efbc/mary-bartholmew-burial-warwickshire-salford-priors-1689-04-16">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary BARTHOLMEW
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Apr 1689
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37586557483f7d9f30e/hy-ballard-elizb-hawks-marriage-warwickshire-salford-priors-1690-04-30">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hy BALLARD
+                <br/>
+                Elizb HAWKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Apr 1690
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36f86557483f7d9f0d2/mary-bartholmew-burial-warwickshire-salford-priors-1720-03-06">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary BARTHOLMEW
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Mar 1719/20
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36f86557483f7d9f0d6/jullian-bartholmew-burial-warwickshire-salford-priors-1720-07-04">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jullian BARTHOLMEW
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            04 Jul 1720
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36f86557483f7d9f0d9/wm-bartholomew-burial-warwickshire-salford-priors-1720-08-21">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm BARTHOLOMEW
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            21 Aug 1720
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

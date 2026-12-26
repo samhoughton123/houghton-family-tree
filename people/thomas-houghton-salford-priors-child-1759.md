@@ -2,7 +2,7 @@
 
 [All people](README.md) · [Family tree](../README.md) · `thomas-1759`
 
-Reported baptism at Salford Priors, 19 November 1759. Separate from the adult until traced forward.
+Reported baptism at Salford Priors, 19 November 1759. Separate from the adult until traced forward. The Peters lead concerns an earlier family. See Q1 for the 1748 and 1756 couples.
 
 [Illustrated evidence, printed p. 9](../reports/current/houghton-tree-and-bonds.pdf#page=10)
 

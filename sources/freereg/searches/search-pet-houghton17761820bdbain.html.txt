@@ -1,0 +1,1931 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOUGHTON Exact Match? Yes Start Year 1776 End Year 1820 Record Type Baptism County Warwickshire Place Salford Priors (including 100 additional places within 11.9 miles ) Include Family Members Yes We found 76 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685a33ba86557483f7a26e4a/william-houghton-william-houghton-baptism-warwickshire-bidford-on-avon-1776-02-13">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            13 Feb 1776
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a33ba86557483f7a26e8d/ann-houghton-ann-houghton-baptism-warwickshire-bidford-on-avon-1776-06-07">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            7 Jun 1776
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a33bd86557483f7a26fc5/john-houghton-john-houghton-baptism-warwickshire-bidford-on-avon-1778-08-09">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            9 Aug 1778
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e180da2f493fd28b0538e6f/mary-houghton-baptism-warwickshire-henley-in-arden-1778-10-11">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Oct 1778
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6907e54cb18f7c22634f6051/david-houghton-baptism-worcestershire-cropthorne-1781-05-27">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                David HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 May 1781
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cropthorne : St Michael :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b369b865574d145886833/elizabeth-houghton-baptism-worcestershire-badsey-1786-10-15">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Oct 1786
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b369b865574d145886857/betty-houghton-baptism-worcestershire-badsey-1787-05-13">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Betty HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            13 May 1787
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21f586557483f797d878/elizabeth-houghton-baptism-warwickshire-arrow-1788-04-27">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Apr 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a221486557483f797ed8c/elizabeth-houghton-elizabeth-houghton-baptism-warwickshire-arrow-1788-04-27">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Apr 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b369d865574d1458868c5/richard-houghton-baptism-worcestershire-badsey-1788-08-31">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 Aug 1788
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b369d865574d1458868e1/sarah-houghton-baptism-worcestershire-badsey-1789-04-26">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Apr 1789
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a2af493fd3b402c6906/thomas-houghton-baptism-warwickshire-bidford-on-avon-1789-10-25">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Oct 1789
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a2bf493fd3b402c695b/edward-houghton-baptism-warwickshire-bidford-on-avon-1790-03-21">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Mar 1790
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64c761cef493fd858a3ead84/mary-houghton-baptism-warwickshire-coughton-1790-05-02">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 May 1790
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b369e865574d145886933/william-houghton-baptism-worcestershire-badsey-1790-06-06">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            6 Jun 1790
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b369e865574d145886983/thomas-houghton-baptism-worcestershire-badsey-1791-05-15">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 May 1791
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a2ff493fd3b402c6a39/sarah-houghton-baptism-warwickshire-bidford-on-avon-1791-10-09">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Oct 1791
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c00d535f493fd588f68d335/ann-houghton-baptism-worcestershire-beoley-1791-12-05">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Dec 1791
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685afec286557483f7f28969/sara-houghton-baptism-warwickshire-wootton-wawen-1792-16">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sara HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 * 1792
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wootton Wawen : Our Lady and St Benedict :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a30f493fd3b402c6a85/job-houghton-baptism-warwickshire-bidford-on-avon-1792-02-28">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Job HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Feb 1792
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b36a0865574d145886a08/lois-houghton-baptism-worcestershire-badsey-1793-05-05">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Lois HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            5 May 1793
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a33f493fd3b402c6b57/robert-houghton-baptism-warwickshire-bidford-on-avon-1793-06-09">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Jun 1793
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a33f493fd3b402c6b7f/william-houghton-baptism-warwickshire-bidford-on-avon-1793-10-10">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Oct 1793
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b36a0865574d145886a32/henry-houghton-baptism-worcestershire-badsey-1793-10-20">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Oct 1793
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b36a1865574d145886ac5/delila-houghton-baptism-worcestershire-badsey-1795-08-09">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Delila HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            9 Aug 1795
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b36a1865574d145886acb/george-houghton-baptism-worcestershire-badsey-1795-09-06">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            6 Sep 1795
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a220086557483f797dfb1/john-houghton-john-houghton-baptism-warwickshire-arrow-1796-04-10">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Apr 1796
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21f886557483f797da33/john-houghton-baptism-warwickshire-arrow-1796-04-10">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Apr 1796
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a45f493fd3b402c6e03/robert-houghton-baptism-warwickshire-bidford-on-avon-1797-10-29">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Oct 1797
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b36a3865574d145886b7b/mary-houghton-baptism-worcestershire-badsey-1798-09-05">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            5 Sep 1798
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21f986557483f797dad1/richard-houghton-baptism-warwickshire-arrow-1798-11-04">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            04 Nov 1798
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a220186557483f797e055/richd-houghton-richd-houghton-baptism-warwickshire-arrow-1798-11-04">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richd HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            04 Nov 1798
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60585a49f493fd3b402c6f2c/charles-houghton-baptism-warwickshire-bidford-on-avon-1799-08-11">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Aug 1799
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bffa0865574d145dca72b/mary-houghton-baptism-worcestershire-wick-1799-12-25">View 34</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Dec 1799
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Wick : St Mary :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685afeb986557483f7f286b8/thomae-houghton-baptism-warwickshire-wootton-wawen-1800-12-19">View 35</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomae HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 Dec 1800
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wootton Wawen : Our Lady and St Benedict :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b36a4865574d145886c1c/sarah-houghton-baptism-worcestershire-badsey-1800-12-22">View 36</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Dec 1800
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b36a5865574d145886c3d/george-houghton-baptism-worcestershire-badsey-1801-08-02">View 37</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            2 Aug 1801
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a333386557483f7a213a5/joseph-houghton-joseph-houghton-baptism-warwickshire-bidford-on-avon-1801-10-18">View 38</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Oct 1801
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bffa1865574d145dca7b0/david-houghton-baptism-worcestershire-wick-1802-02-21">View 39</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                David HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Feb 1802
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Wick : St Mary :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685afec486557483f7f28aa0/elisabetha-houghton-baptism-warwickshire-wootton-wawen-1803-05-16">View 40</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elisabetha HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 May 1803
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wootton Wawen : Our Lady and St Benedict :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a333486557483f7a2149c/hannah-houghton-hannah-houghton-baptism-warwickshire-bidford-on-avon-1803-05-29">View 41</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 May 1803
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a333586557483f7a214f9/richard-houghton-richard-houghton-baptism-warwickshire-bidford-on-avon-1803-10-09">View 42</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            9 Oct 1803
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bffa2865574d145dca826/-houghton-baptism-worcestershire-wick-1804-01-05">View 43</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                * HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            5 Jan 1804
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Wick : St Mary :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685afec686557483f7f28b0c/anna-houghton-baptism-warwickshire-wootton-wawen-1805-08-23">View 44</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anna HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            23 Aug 1805
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wootton Wawen : Our Lady and St Benedict :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a333886557483f7a21762/mary-houghton-mary-houghton-baptism-warwickshire-bidford-on-avon-1806-01-19">View 45</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 Jan 1806
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bffa3865574d145dca89d/hannah-houghton-baptism-worcestershire-wick-1806-06-17">View 46</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Jun 1806
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Wick : St Mary :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/651cc8b3f493fd6db4a548d9/john-jackson-houghton-baptism-worcestershire-bradley-1806-08-03">View 47</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John Jackson HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            03 Aug 1806
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bradley : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bffa3865574d145dca8e7/hannah-houghton-baptism-worcestershire-wick-1808-02-21">View 48</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Feb 1808
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Wick : St Mary :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/651cc8b5f493fd6db4a5493d/eliza-houghton-baptism-worcestershire-bradley-1808-07-31">View 49</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Eliza HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 Jul 1808
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bradley : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685afec786557483f7f28b50/josephus-houghton-josephus-taylor-baptism-warwickshire-wootton-wawen-1808-09-28">View 50</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Josephus HOUGHTON
+                <br/>
+                Josephus TAYLOR
+
+              <span>
+                ⓘ
+              </span>
+</td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Sep 1808
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wootton Wawen : Our Lady and St Benedict :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a334086557483f7a21abd/nanny-houghton-nanny-houghton-baptism-warwickshire-bidford-on-avon-1809-04-23">View 51</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Nanny HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            23 Apr 1809
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/651cc8b6f493fd6db4a5499b/jos-houghton-baptism-worcestershire-bradley-1810-04-22">View 52</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jos. HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Apr 1810
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bradley : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685afec986557483f7f28bbe/-houghton-baptism-warwickshire-wootton-wawen-1811-04-">View 53</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                ? HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            * Apr 1811
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wootton Wawen : Our Lady and St Benedict :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a334686557483f7a21e39/louisa-houghton-louisa-houghton-baptism-warwickshire-bidford-on-avon-1812-03-08">View 54</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Louisa HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            8 Mar 1812
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64e7291af493fd4097bc93c3/edward-houghton-baptism-worcestershire-bradley-1813-04-04">View 55</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            04 Apr 1813
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bradley : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bffa6865574d145dcaa71/hannah-lydia-houghton-baptism-worcestershire-wick-1813-05-16">View 56</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah Lydia HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 May 1813
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Wick : St Mary :  Unknown
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a334986557483f7a21ff0/job-houghton-job-houghton-baptism-warwickshire-bidford-on-avon-1813-08-22">View 57</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Job HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Aug 1813
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b46cd865574d1458f6513/john-houghton-john-houghton-baptism-worcestershire-broughton-hackett-1814-04-10">View 58</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Apr 1814
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Broughton Hackett : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a334b86557483f7a2210b/mary-houghton-mary-houghton-baptism-warwickshire-bidford-on-avon-1814-07-10">View 59</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Jul 1814
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a334c86557483f7a221a3/charles-houghton-charles-houghton-baptism-warwickshire-bidford-on-avon-1814-11-27">View 60</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Nov 1814
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64e7291cf493fd4097bc9444/eliza-houghton-baptism-worcestershire-bradley-1815-11-05">View 61</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Eliza HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Nov 1815
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bradley : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a334d86557483f7a222e7/elizabeth-houghton-elizabeth-houghton-baptism-warwickshire-bidford-on-avon-1816-02-04">View 62</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            4 Feb 1816
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a334e86557483f7a2238b/ann-houghton-ann-houghton-baptism-warwickshire-bidford-on-avon-1816-06-16">View 63</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Jun 1816
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a334f86557483f7a223e3/maria-houghton-maria-houghton-baptism-warwickshire-bidford-on-avon-1816-09-22">View 64</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Maria HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Sep 1816
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a171586557483f7941b4e/george-houghton-baptism-warwickshire-alcester-1816-11-18">View 65</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Nov 1816
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a335186557483f7a2248a/edmund-houghton-edmund-houghton-baptism-warwickshire-bidford-on-avon-1817-05-11">View 66</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edmund HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 May 1817
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/621656abf493fd4c73f6e869/george-houghton-baptism-worcestershire-abberton-1817-12-01">View 67</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 Dec 1817
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Abberton : St Eadburga :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a335586557483f7a225eb/hannah-houghton-hannah-houghton-baptism-warwickshire-bidford-on-avon-1819-01-08">View 68</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            8 Jan 1819
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a335586557483f7a2260d/benjamin-houghton-benjamin-houghton-baptism-warwickshire-bidford-on-avon-1819-01-31">View 69</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Benjamin HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 Jan 1819
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a335686557483f7a226af/harriet-houghton-harriet-houghton-baptism-warwickshire-bidford-on-avon-1819-06-27">View 70</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Harriet HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Jun 1819
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a335686557483f7a226d5/mary-houghton-mary-houghton-baptism-warwickshire-bidford-on-avon-1819-07-25">View 71</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Jul 1819
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a335686557483f7a22732/louisa-houghton-louisa-houghton-baptism-warwickshire-bidford-on-avon-1820-02-06">View 72</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Louisa HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            6 Feb 1820
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a335686557483f7a22737/henry-houghton-henry-houghton-baptism-warwickshire-bidford-on-avon-1820-02-06">View 73</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            6 Feb 1820
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64e7291ef493fd4097bc94e4/edwin-houghton-baptism-worcestershire-bradley-1820-06-11">View 74</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edwin HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Jun 1820
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bradley : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a335886557483f7a22832/ann-houghton-ann-houghton-baptism-warwickshire-bidford-on-avon-1820-11-19">View 75</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 Nov 1820
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a335886557483f7a22848/henry-houghton-henry-houghton-baptism-warwickshire-bidford-on-avon-1820-11-26">View 76</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Nov 1820
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

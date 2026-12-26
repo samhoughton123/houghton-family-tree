@@ -1,0 +1,161 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name ANN Last Name PETERS Exact Match? No Start Year 1665 End Year 1705 Record Type Marriage Counties Warwickshire or Worcestershire or Gloucestershire We found 5 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/6836d1fa8655745105ae53a5/thomas-stevens-ann-pewtries-marriage-gloucestershire-bromsberrow-1675-10-07">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas STEVENS
+                <br/>
+                Ann PEWTRIES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Oct 1675
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Bromsberrow : St Mary :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5dc10585f493fd6283027a42/john-parsons-anne-pewtresse-marriage-worcestershire-chaceley-1693-07-23">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PARSONS
+                <br/>
+                Anne PEWTRESSE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Jul 1693
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Chaceley : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b6810865574d1459fb6de/john-parsons-anne-pewtresse-marriage-worcestershire-chaceley-1693-07-23">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PARSONS
+                <br/>
+                Anne PEWTRESSE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Jul 1693
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Chaceley : St John the Baptist :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836f1a38655745105beabf4/thomas-boyce-ann-peterson-marriage-gloucestershire-henbury-1695-05-16">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas BOYCE
+                <br/>
+                Ann PETERSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 May 1695
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Henbury : St Mary :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/649d2b57f493fdd6f64a202b/william-bullock-anne-pewtress-marriage-worcestershire-castlemorton-1701-12-04">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William BULLOCK
+                <br/>
+                Anne PEWTRESS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Dec 1701
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Castlemorton : St Gregory :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

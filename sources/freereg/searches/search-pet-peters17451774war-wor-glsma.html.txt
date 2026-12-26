@@ -1,0 +1,998 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name PETERS Exact Match? Yes Start Year 1745 End Year 1774 Record Type Marriage Counties Warwickshire or Worcestershire or Gloucestershire We found 36 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685a348786557483f7a2d93c/william-woodward-eleanor-peters-marriage-warwickshire-bidford-on-avon-1750-02-04">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William WOODWARD
+                <br/>
+                Eleanor PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Feb 1749/50
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600ee3f7f493fd7762e799a3/francis-peters-ann-ellwell-marriage-worcestershire-dudley-1750-10-21">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Francis PETERS
+                <br/>
+                Ann ELLWELL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Oct 1750
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6ab0cc524bdac4127d464875/richerd-peters-julea-bull-marriage-warwickshire-middleton-1750-12-26">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richerd PETERS
+                <br/>
+                Julea BULL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Dec 1750
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Middleton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/607ddebaf493fd58a08c1499/philip-peters-mary-vanes-marriage-worcestershire-dudley-1755-03-31">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Philip PETERS
+                <br/>
+                Mary VANES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Mar 1755
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/699c4e2ab18f7c36b5184f8c/mary-peters-james-hadley-marriage-warwickshire-middleton-1756-03-08">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary PETERS
+                <br/>
+                James HADLEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Mar 1756
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Middleton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/607ddec1f493fd58a08c15ed/john-meaking-eleanor-peters-marriage-worcestershire-dudley-1756-04-18">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John MEAKING
+                <br/>
+                Eleanor PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Apr 1756
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685add4886557483f7e4ff5f/guy-peters-mary-tandy-marriage-warwickshire-stratford-upon-avon-1756-12-21">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Guy PETERS
+                <br/>
+                Mary TANDY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Dec 1756
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/643965f0f493fda639b4c296/joseph-peters-hannah-smart-marriage-warwickshire-coventry-1757-02-13">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PETERS
+                <br/>
+                Hannah SMART
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Feb 1757
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685add4a86557483f7e4ffe6/guy-peters-hannah-read-marriage-warwickshire-stratford-upon-avon-1757-09-26">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Guy PETERS
+                <br/>
+                Hannah READ
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Sep 1757
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/607dded1f493fd58a08c18f9/william-cartwright-sarah-peters-marriage-worcestershire-dudley-1758-10-15">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William CARTWRIGHT
+                <br/>
+                Sarah PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Oct 1758
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63bec5c6f493fd572422357a/joseph-peters-sarah-freer-widow-marriage-warwickshire-mancetter-1760-07-10">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PETERS
+                <br/>
+                Sarah FREER (WIDOW)
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Jul 1760
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Mancetter : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836c9b38655745105aa9665/john-gardiner-mary-peters-marriage-gloucestershire-ampney-crucis-1762-03-01">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John GARDINER
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Mar 1762
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Ampney Crucis : Holy Rood :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836c9c88655745105aa9ec2/john-gardiner-mary-peters-marriage-gloucestershire-ampney-crucis-1762-03-01">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John GARDINER
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            1 Mar 1762
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Ampney Crucis : Holy Rood :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/668f92f6b18f7c4632a0ec5a/philip-peters-sarah-fidoe-marriage-gloucestershire-marshfield-1762-11-26">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Philip PETERS
+                <br/>
+                Sarah FIDOE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Nov 1762
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Marshfield : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/607ddefff493fd58a08c2107/thomas-peters-sarah-massey-marriage-worcestershire-dudley-1763-11-02">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PETERS
+                <br/>
+                Sarah MASSEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Nov 1763
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836f18c8655745105bea51c/thomas-colston-mary-peters-marriage-gloucestershire-henbury-1764-03-05">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas COLSTON
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Mar 1764
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Henbury : St Mary :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a311486557483f7a122f7/james-joyce-sarah-peters-marriage-warwickshire-beaudesert-1766-06-04">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James JOYCE
+                <br/>
+                Sarah PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jun 1766
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Beaudesert : St Nicholas :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae8ae86557483f7e939a3/sarah-peters-james-joyce-marriage-warwickshire-temple-grafton-1766-06-04">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah PETERS
+                <br/>
+                James JOYCE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jun 1766
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Temple Grafton : St Andrew :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae8b186557483f7e93a8d/sarah-peters-james-joyce-marriage-warwickshire-temple-grafton-1766-06-04">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah PETERS
+                <br/>
+                James JOYCE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jun 1766
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Temple Grafton : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6a365132e4fd0e8eeaa6b97c/joseph-peters-elizabeth-philips-marriage-warwickshire-merevale-1766-10-13">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PETERS
+                <br/>
+                Elizabeth PHILIPS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Oct 1766
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Merevale : St Mary the Virgin :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/607ddf10f493fd58a08c2556/edward-peters-ann-rhodes-marriage-worcestershire-dudley-1767-02-09">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward PETERS
+                <br/>
+                Ann RHODES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Feb 1767
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836d1ff8655745105ae55d0/john-peters-frances-taylor-marriage-gloucestershire-bromsberrow-1767-07-27">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Frances TAYLOR
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Jul 1767
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Bromsberrow : St Mary :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836d1f28655745105ae5048/john-peters-frances-taylor-marriage-gloucestershire-bromsberrow-1767-07-27">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Frances TAYLOR
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Jul 1767
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Bromsberrow : St Mary : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836d2108655745105ae5c68/john-peters-frances-taylor-marriage-gloucestershire-bromsberrow-1767-07-27">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Frances TAYLOR
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Jul 1767
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Bromsberrow : St Mary : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683714548655745105ceb93b/john-peters-mary-pike-marriage-gloucestershire-tetbury-1767-08-14">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Mary PIKE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Aug 1767
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Tetbury : St Mary the Virgin :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69399c12b18f7c79c0b1463f/elizabeth-shelvon-thomas-peters-marriage-warwickshire-norton-lindsey-1767-10-12">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth SHELVON
+                <br/>
+                Thomas PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Oct 1767
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Norton Lindsey : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/607ddf15f493fd58a08c269f/john-peters-mary-jewkes-marriage-worcestershire-dudley-1767-10-13">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Mary JEWKES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Oct 1767
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6058d5a6f493fd2c6d525c91/thomas-darter-mary-peters-marriage-gloucestershire-dursley-1771-03-25">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas DARTER
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Mar 1771
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Dursley : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61f5a356f493fdb0262f066d/thos-darter-mary-peters-marriage-gloucestershire-dursley-1771-03-25">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos DARTER
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Mar 1771
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Dursley : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836e7928655745105ba2ee3/thomas-darter-mary-peters-marriage-gloucestershire-dursley-1771-03-25">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas DARTER
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Mar 1771
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Dursley : St James :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/607ddf2af493fd58a08c2cd8/thomas-sheldon-mary-peters-marriage-worcestershire-dudley-1771-06-10">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas SHELDON
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Jun 1771
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683719db8655745105d18f2d/william-taylor-mary-peters-marriage-gloucestershire-turkdean-1772-11-25">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William TAYLOR
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Nov 1772
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Turkdean : All Saints :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69273ce2b18f7cf208096193/lowdevick-peters-elizabeth-andrews-marriage-worcestershire-halesowen-1773-06-06">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Lowdevick PETERS
+                <br/>
+                Elizabeth ANDREWS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Jun 1773
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61981b8bf493fd3b5fb895b4/enoch-peters-mary-peterson-marriage-worcestershire-dudley-1774-07-04">View 34</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Enoch PETERS
+                <br/>
+                Mary PETERSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jul 1774
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69273cecb18f7cf208096374/lewis-peters-mary-walker-marriage-worcestershire-halesowen-1774-09-22">View 35</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Lewis PETERS
+                <br/>
+                Mary WALKER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Sep 1774
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69273ceeb18f7cf2080963d7/william-peters-hannah-stanley-marriage-worcestershire-halesowen-1774-11-22">View 36</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PETERS
+                <br/>
+                Hannah STANLEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Nov 1774
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -5,7 +5,7 @@
 | Text | Preserved file | Cited by |
 |---|---|---|
 | [FreeREG • charles houghton baptism warwickshire bidford on avon 1799 08 11](fr-000.md) | [`fr-000`](fr-000.html.txt) | [C017](../../../research/claims.md#c017), [C018](../../../research/claims.md#c018), [C019](../../../research/claims.md#c019), [C020](../../../research/claims.md#c020), [E043](../../../research/events.md#e043) |
-| [FreeREG • thomas houghton ann harbone marriage warwickshire arrow 1756 06 27](fr-001.md) | [`fr-001`](fr-001.html.txt) | [C025](../../../research/claims.md#c025), [C026](../../../research/claims.md#c026), [C027](../../../research/claims.md#c027), [E032](../../../research/events.md#e032) |
+| [FreeREG • thomas houghton ann harbone marriage warwickshire arrow 1756 06 27](fr-001.md) | [`fr-001`](fr-001.html.txt) | [C025](../../../research/claims.md#c025), [C026](../../../research/claims.md#c026), [C027](../../../research/claims.md#c027), [C164](../../../research/claims.md#c164), [C165](../../../research/claims.md#c165), [E032](../../../research/events.md#e032) |
 | [FreeREG • thomas houghton thomas houghton baptism worcestershire bayton 1730 02 23](fr-002.md) | [`fr-002`](fr-002.html.txt) | [C027](../../../research/claims.md#c027), [C028](../../../research/claims.md#c028), [C029](../../../research/claims.md#c029), [C031](../../../research/claims.md#c031), [C032](../../../research/claims.md#c032), [E026](../../../research/events.md#e026) |
 | [FreeREG • william houghton william houghton baptism worcestershire bayton 1726 03 02](fr-003.md) | [`fr-003`](fr-003.html.txt) | [C032](../../../research/claims.md#c032), [C140](../../../research/claims.md#c140), [C141](../../../research/claims.md#c141), [E024](../../../research/events.md#e024) |
 | [FreeREG • john houghton john houghton baptism worcestershire bayton 1727 10 28](fr-004.md) | [`fr-004`](fr-004.html.txt) | [C032](../../../research/claims.md#c032), [C142](../../../research/claims.md#c142), [C143](../../../research/claims.md#c143), [E025](../../../research/events.md#e025) |
@@ -66,6 +66,7 @@
 | [FreeREG • william horton burial shropshire kinlet 1694 12 03](fr-105.md) | [`fr-105`](fr-105.html.txt) | [C043](../../../research/claims.md#c043), [E016](../../../research/events.md#e016) |
 | [FreeREG • john howton john howton baptism worcestershire bayton 1706 05 03](fr-111.md) | [`fr-111`](fr-111.html.txt) | [C039](../../../research/claims.md#c039), [E020](../../../research/events.md#e020) |
 | [FreeREG • william haughton baptism shropshire neen savage 1684 06 09](fr-113.md) | [`fr-113`](fr-113.html.txt) | Context |
+| [FreeREG • john haughtin baptism · Wellesbourne · 1702-02-22](fr-5dc2b0e4f493fd660a533e9c.md) | [`fr-5dc2b0e4f493fd660a533e9c`](fr-5dc2b0e4f493fd660a533e9c.html.txt) | Context |
 | [FreeREG • josiah spragg baptism worcestershire bayton 1791 02 27](fr-5deec5a2f493fd5933eb9ded.md) | [`fr-5deec5a2f493fd5933eb9ded`](fr-5deec5a2f493fd5933eb9ded.html.txt) | Context |
 | [FreeREG • john houghton burial worcestershire bayton 1730 01 15](fr-5deec85ff493fd5933eba517.md) | [`fr-5deec85ff493fd5933eba517`](fr-5deec85ff493fd5933eba517.html.txt) | Context |
 | [FreeREG • burial worcestershire bayton 1769 09 07](fr-5deec881f493fd5933eba8d1.md) | [`fr-5deec881f493fd5933eba8d1`](fr-5deec881f493fd5933eba8d1.html.txt) | Context |
@@ -87,6 +88,7 @@
 | [FreeREG • jane houghton burial worcestershire mamble 1791 03 09](fr-5e18958ef493fd642ba43408.md) | [`fr-5e18958ef493fd642ba43408`](fr-5e18958ef493fd642ba43408.html.txt) | Context |
 | [FreeREG • william catsby elizabeth drapier marriage worcestershire mamble 1795 05 03](fr-5e1896c7f493fd642ba4352f.md) | [`fr-5e1896c7f493fd642ba4352f`](fr-5e1896c7f493fd642ba4352f.html.txt) | Context |
 | [FreeREG • george mapp elizabeth houghton marriage worcestershire mamble 1755 05 17](fr-5e293db9f493fd0849828d79.md) | [`fr-5e293db9f493fd0849828d79`](fr-5e293db9f493fd0849828d79.html.txt) | Context |
+| [FreeREG • john houghton mary reading marriage · Arrow · 1702-10-09](fr-5e4fb644f493fda95cabf896.md) | [`fr-5e4fb644f493fda95cabf896`](fr-5e4fb644f493fda95cabf896.html.txt) | Context |
 | [FreeREG • mary houghton burial · Studley · 1833-05-19](fr-5e8329e8f493fd3eb404d0a0.md) | [`fr-5e8329e8f493fd3eb404d0a0`](fr-5e8329e8f493fd3eb404d0a0.html.txt) | Context |
 | [FreeREG • mary houghton burial · Studley · 1844-09-30](fr-5e8a0164f493fd37500a7bd9.md) | [`fr-5e8a0164f493fd37500a7bd9`](fr-5e8a0164f493fd37500a7bd9.html.txt) | [C055](../../../research/claims.md#c055), [C158](../../../research/claims.md#c158), [E076](../../../research/events.md#e076) |
 | [FreeREG • elisabeth houghton burial worcestershire bayton 1814 12 29](fr-5ea76368f493fd3a4be21a34.md) | [`fr-5ea76368f493fd3a4be21a34`](fr-5ea76368f493fd3a4be21a34.html.txt) | Context |
@@ -94,6 +96,7 @@
 | [FreeREG • william houghton baptism · Studley · 1839-01-13](fr-5eaebdc0f493fd32a8ad8c28.md) | [`fr-5eaebdc0f493fd32a8ad8c28`](fr-5eaebdc0f493fd32a8ad8c28.html.txt) | [C158](../../../research/claims.md#c158) |
 | [FreeREG • george wedgberrow mary houghton marriage · Studley · 1796-03-29](fr-5ec000e8f493fdbe12168c7c.md) | [`fr-5ec000e8f493fdbe12168c7c`](fr-5ec000e8f493fdbe12168c7c.html.txt) | Context |
 | [FreeREG • william dyer alice houghton marriage · Studley · 1813-10-04](fr-5ec00116f493fdbe12168fdd.md) | [`fr-5ec00116f493fdbe12168fdd`](fr-5ec00116f493fdbe12168fdd.html.txt) | Context |
+| [FreeREG • richard houghton elizabeth barfort marriage · Arrow · 1755-07-20](fr-5ed233ddf493fdb0aab102ec.md) | [`fr-5ed233ddf493fdb0aab102ec`](fr-5ed233ddf493fdb0aab102ec.html.txt) | Context |
 | [FreeREG • thomas houghton elizabeth hill marriage · Arrow · 1809-05-22](fr-5f23ddf9f493fda432269162.md) | [`fr-5f23ddf9f493fda432269162`](fr-5f23ddf9f493fda432269162.html.txt) | Context |
 | [FreeREG • mary houghton burial warwickshire bidford on avon 1825 10 28](fr-5fea6da3f493fd3ce52b76b5.md) | [`fr-5fea6da3f493fd3ce52b76b5`](fr-5fea6da3f493fd3ce52b76b5.html.txt) | Context |
 | [FreeREG • thomas hougton burial · Bidford on Avon · 1827-11-03](fr-5fea6dadf493fd3ce52b7765.md) | [`fr-5fea6dadf493fd3ce52b7765`](fr-5fea6dadf493fd3ce52b7765.html.txt) | [C157](../../../research/claims.md#c157) |
@@ -127,6 +130,8 @@
 | [FreeREG • job houghton baptism · Bidford on Avon · 1792-02-28](fr-60585a30f493fd3b402c6a85.md) | [`fr-60585a30f493fd3b402c6a85`](fr-60585a30f493fd3b402c6a85.html.txt) | [C124](../../../research/claims.md#c124), [C125](../../../research/claims.md#c125), [E064](../../../research/events.md#e064) |
 | [FreeREG • robert houghton baptism warwickshire bidford on avon 1793 06 09](fr-60585a33f493fd3b402c6b57.md) | [`fr-60585a33f493fd3b402c6b57`](fr-60585a33f493fd3b402c6b57.html.txt) | Context |
 | [FreeREG • william houghton baptism · Bidford on Avon · 1793-10-10](fr-60585a33f493fd3b402c6b7f.md) | [`fr-60585a33f493fd3b402c6b7f`](fr-60585a33f493fd3b402c6b7f.html.txt) | [C126](../../../research/claims.md#c126), [C127](../../../research/claims.md#c127), [E065](../../../research/events.md#e065) |
+| [FreeREG • william horton hester blundal marriage · Bidford on Avon · 1730-11-15](fr-60717d48f493fdbcef95472c.md) | [`fr-60717d48f493fdbcef95472c`](fr-60717d48f493fdbcef95472c.html.txt) | Context |
+| [FreeREG • hester horton burial · Bidford on Avon · 1753-04-12](fr-608abe66f493fdb6da7f8bbd.md) | [`fr-608abe66f493fdb6da7f8bbd`](fr-608abe66f493fdb6da7f8bbd.html.txt) | Context |
 | [FreeREG • john horton baptism · Bidford on Avon · 1765-11-10](fr-608ac0f4f493fdb6da7f9fe9.md) | [`fr-608ac0f4f493fdb6da7f9fe9`](fr-608ac0f4f493fdb6da7f9fe9.html.txt) | Context |
 | [FreeREG • mary horton baptism · Bidford on Avon · 1768-03-11](fr-608ac0f5f493fdb6da7fa09d.md) | [`fr-608ac0f5f493fdb6da7fa09d`](fr-608ac0f5f493fdb6da7fa09d.html.txt) | Context |
 | [FreeREG • charles taylor ann houghton marriage · Studley · 1844-07-10](fr-616a9118f493fd642f90e9f9.md) | [`fr-616a9118f493fd642f90e9f9`](fr-616a9118f493fd642f90e9f9.html.txt) | Context |
@@ -140,6 +145,20 @@
 | [FreeREG • richard houghton baptism staffordshire sedgley 1636 10 16](fr-630c82ecf493fd7e5612e287.md) | [`fr-630c82ecf493fd7e5612e287`](fr-630c82ecf493fd7e5612e287.html.txt) | Context |
 | [FreeREG • willm houghton baptism staffordshire sedgley 1639 02 15](fr-630c82f8f493fd7e5612e54e.md) | [`fr-630c82f8f493fd7e5612e54e`](fr-630c82f8f493fd7e5612e54e.html.txt) | Context |
 | [FreeREG • nicolas houghton baptism staffordshire sedgley 1645 01 26](fr-630c8310f493fd7e5612ee70.md) | [`fr-630c8310f493fd7e5612ee70`](fr-630c8310f493fd7e5612ee70.html.txt) | Context |
+| [FreeREG • mary houghton burial · Arrow · 1726-09-30](fr-63176150f493fd3ff2826253.md) | [`fr-63176150f493fd3ff2826253`](fr-63176150f493fd3ff2826253.html.txt) | Context |
+| [FreeREG • ann houghton burial · Arrow · 1729-04-06](fr-63176153f493fd3ff2826334.md) | [`fr-63176153f493fd3ff2826334`](fr-63176153f493fd3ff2826334.html.txt) | Context |
+| [FreeREG • john houghton burial · Arrow · 1729-04-16](fr-63176153f493fd3ff2826348.md) | [`fr-63176153f493fd3ff2826348`](fr-63176153f493fd3ff2826348.html.txt) | Context |
+| [FreeREG • tho houghton burial · Arrow · 1734-09-02](fr-63176157f493fd3ff282645c.md) | [`fr-63176157f493fd3ff282645c`](fr-63176157f493fd3ff282645c.html.txt) | Context |
+| [FreeREG • thomas houghton burial · Arrow · 1736-08-13](fr-63176157f493fd3ff282649a.md) | [`fr-63176157f493fd3ff282649a`](fr-63176157f493fd3ff282649a.html.txt) | Context |
+| [FreeREG • elizabeth houghton burial · Arrow · 1753-02-18](fr-6317615ff493fd3ff282672d.md) | [`fr-6317615ff493fd3ff282672d`](fr-6317615ff493fd3ff282672d.html.txt) | Context |
+| [FreeREG • thomas howton mary derling marriage · Coughton · 1748-10-26](fr-6426909bf493fd6e93a953a0.md) | [`fr-6426909bf493fd6e93a953a0`](fr-6426909bf493fd6e93a953a0.html.txt) | [C163](../../../research/claims.md#c163), [C164](../../../research/claims.md#c164), [C165](../../../research/claims.md#c165), [E092](../../../research/events.md#e092) |
+| [FreeREG • john hunt elizabeth howton marriage · Coughton · 1738-10-01](fr-64d9d7caf493fd1c4c79994a.md) | [`fr-64d9d7caf493fd1c4c79994a`](fr-64d9d7caf493fd1c4c79994a.html.txt) | Context |
+| [FreeREG • henry howton ann bates marriage · Coughton · 1744-08-15](fr-64d9d7d3f493fd1c4c799a84.md) | [`fr-64d9d7d3f493fd1c4c799a84`](fr-64d9d7d3f493fd1c4c799a84.html.txt) | Context |
+| [FreeREG • thomas howton mary derling marriage · Coughton · 1748-10-26](fr-64d9d7dcf493fd1c4c799bd7.md) | [`fr-64d9d7dcf493fd1c4c799bd7`](fr-64d9d7dcf493fd1c4c799bd7.html.txt) | [C163](../../../research/claims.md#c163), [C164](../../../research/claims.md#c164), [C165](../../../research/claims.md#c165), [E092](../../../research/events.md#e092) |
+| [FreeREG • john houghton ann brfag marriage · Coughton · 1752-03-31](fr-64d9d7e3f493fd1c4c799ce1.md) | [`fr-64d9d7e3f493fd1c4c799ce1`](fr-64d9d7e3f493fd1c4c799ce1.html.txt) | Context |
+| [FreeREG • ann howton burial · Coughton · 1760-01-22](fr-64eafd49f493fd6021045244.md) | [`fr-64eafd49f493fd6021045244`](fr-64eafd49f493fd6021045244.html.txt) | Context |
+| [FreeREG • betty houghton betty houghton baptism · Church Honeybourne · 1766-05-21](fr-664ea198f493fd1459c06f41.md) | [`fr-664ea198f493fd1459c06f41`](fr-664ea198f493fd1459c06f41.html.txt) | Context |
+| [FreeREG • hannah houghton baptism · Church Lench · 1747-12-25](fr-67063714b18f7c58f7be6fe0.md) | [`fr-67063714b18f7c58f7be6fe0`](fr-67063714b18f7c58f7be6fe0.html.txt) | Context |
 | [FreeREG • gulielmum c margar houghton marriage shropshire bitterley 1685 05 01](fr-684f5d878655745a790aee45.md) | [`fr-684f5d878655745a790aee45`](fr-684f5d878655745a790aee45.html.txt) | Context |
 | [FreeREG • george ballard baptism shropshire kinlet 1660 01 12](fr-684f67918655745a790f1ee9.md) | [`fr-684f67918655745a790f1ee9`](fr-684f67918655745a790f1ee9.html.txt) | Context |
 | [FreeREG • edward hodges baptism shropshire kinlet 1666 08 20](fr-684f67988655745a790f2305.md) | [`fr-684f67988655745a790f2305`](fr-684f67988655745a790f2305.html.txt) | Context |
@@ -153,6 +172,17 @@
 | [FreeREG • margaret horton burial shropshire kinlet 1722 10 06](fr-684f686b8655745a790f866d.md) | [`fr-684f686b8655745a790f866d`](fr-684f686b8655745a790f866d.html.txt) | Context |
 | [FreeREG • john horton alice whorton marriage · Kinlet · 1668-03-30](fr-684f68aa8655745a790f959f.md) | [`fr-684f68aa8655745a790f959f`](fr-684f68aa8655745a790f959f.html.txt) | Context |
 | [FreeREG • william howton burial shropshire ludlow 1682 01 11](fr-684f6c6b8655745a79113426.md) | [`fr-684f6c6b8655745a79113426`](fr-684f6c6b8655745a79113426.html.txt) | Context |
+| [FreeREG • william houghton william houghton baptism · Arrow · 1718-06-18](fr-685a218986557483f797a06a.md) | [`fr-685a218986557483f797a06a`](fr-685a218986557483f797a06a.html.txt) | Context |
+| [FreeREG • mary houghton mary houghton baptism · Arrow · 1720-10-20](fr-685a218a86557483f797a0fe.md) | [`fr-685a218a86557483f797a0fe`](fr-685a218a86557483f797a0fe.html.txt) | Context |
+| [FreeREG • joseph houghton joseph houghton baptism · Arrow · 1724-09-26](fr-685a218a86557483f797a158.md) | [`fr-685a218a86557483f797a158`](fr-685a218a86557483f797a158.html.txt) | Context |
+| [FreeREG • an houghton an houghton baptism · Arrow · 1727-10-21](fr-685a218b86557483f797a1e7.md) | [`fr-685a218b86557483f797a1e7`](fr-685a218b86557483f797a1e7.html.txt) | Context |
+| [FreeREG • an houghton an houghton baptism · Arrow · 1736-02-28](fr-685a218e86557483f797a2e0.md) | [`fr-685a218e86557483f797a2e0`](fr-685a218e86557483f797a2e0.html.txt) | Context |
+| [FreeREG • richard houghton richard houghton baptism · Arrow · 1737-06-24](fr-685a218f86557483f797a34a.md) | [`fr-685a218f86557483f797a34a`](fr-685a218f86557483f797a34a.html.txt) | Context |
+| [FreeREG • ann houghton baptism · Arrow · 1736-02-25](fr-685a21e986557483f797cc8f.md) | [`fr-685a21e986557483f797cc8f`](fr-685a21e986557483f797cc8f.html.txt) | Context |
+| [FreeREG • richard houghton baptism · Arrow · 1737-06-24](fr-685a21e986557483f797cd01.md) | [`fr-685a21e986557483f797cd01`](fr-685a21e986557483f797cd01.html.txt) | Context |
+| [FreeREG • john houghton burial · Arrow · 1729-04-16](fr-685a22b086557483f7983082.md) | [`fr-685a22b086557483f7983082`](fr-685a22b086557483f7983082.html.txt) | Context |
+| [FreeREG • thomas houghton burial · Arrow · 1734-09-08](fr-685a22b486557483f798316a.md) | [`fr-685a22b486557483f798316a`](fr-685a22b486557483f798316a.html.txt) | Context |
+| [FreeREG • thomas houghton burial · Arrow · 1736-08-13](fr-685a22b486557483f79831a0.md) | [`fr-685a22b486557483f79831a0`](fr-685a22b486557483f79831a0.html.txt) | Context |
 | [FreeREG • mary houghton burial · Arrow · 1835-01-11](fr-685a22d986557483f7983aaf.md) | [`fr-685a22d986557483f7983aaf`](fr-685a22d986557483f7983aaf.html.txt) | Context |
 | [FreeREG • john houghton burial · Arrow · 1842-01-27](fr-685a22de86557483f7983b9a.md) | [`fr-685a22de86557483f7983b9a`](fr-685a22de86557483f7983b9a.html.txt) | Context |
 | [FreeREG • richard houghton burial · Arrow · 1842-07-08](fr-685a22df86557483f7983bbe.md) | [`fr-685a22df86557483f7983bbe`](fr-685a22df86557483f7983bbe.html.txt) | Context |
@@ -169,9 +199,22 @@
 | [FreeREG • william houghton william houghton baptism · Bidford on Avon · 1776-02-13](fr-685a33ba86557483f7a26e4a.md) | [`fr-685a33ba86557483f7a26e4a`](fr-685a33ba86557483f7a26e4a.html.txt) | Context |
 | [FreeREG • ann houghton ann houghton baptism · Bidford on Avon · 1776-06-07](fr-685a33ba86557483f7a26e8d.md) | [`fr-685a33ba86557483f7a26e8d`](fr-685a33ba86557483f7a26e8d.html.txt) | Context |
 | [FreeREG • john houghton john houghton baptism · Bidford on Avon · 1778-08-09](fr-685a33bd86557483f7a26fc5.md) | [`fr-685a33bd86557483f7a26fc5`](fr-685a33bd86557483f7a26fc5.html.txt) | Context |
+| [FreeREG • thos howton mary derling marriage · Coughton · 1748-10-26](fr-685a592086557483f7af30fe.md) | [`fr-685a592086557483f7af30fe`](fr-685a592086557483f7af30fe.html.txt) | [C163](../../../research/claims.md#c163), [C164](../../../research/claims.md#c164), [C165](../../../research/claims.md#c165), [E092](../../../research/events.md#e092) |
 | [FreeREG • isaac spragg burial warwickshire maxstoke 1783 06 10](fr-685aa9c286557483f7cef121.md) | [`fr-685aa9c286557483f7cef121`](fr-685aa9c286557483f7cef121.html.txt) | Context |
+| [FreeREG • john sheldon mary dofin marriage · Salford Priors · 1724-10-26](fr-685ac37786557483f7d9f39b.md) | [`fr-685ac37786557483f7d9f39b`](fr-685ac37786557483f7d9f39b.html.txt) | Context |
 | [FreeREG • thos marriage warwickshire salford priors 1786 09 18](fr-685ac37d86557483f7d9f54f.md) | [`fr-685ac37d86557483f7d9f54f`](fr-685ac37d86557483f7d9f54f.html.txt) | Context |
+| [FreeREG • mary howton baptism · Studley · 1738-12-27](fr-685adf8d86557483f7e5b667.md) | [`fr-685adf8d86557483f7e5b667`](fr-685adf8d86557483f7e5b667.html.txt) | Context |
+| [FreeREG • harry howton baptism · Studley · 1741-08-05](fr-685adf9186557483f7e5b7d1.md) | [`fr-685adf9186557483f7e5b7d1`](fr-685adf9186557483f7e5b7d1.html.txt) | Context |
 | [FreeREG • helen houghton helen houghton baptism · Studley · 1832-11-05](fr-685adf9b86557483f7e5bd1d.md) | [`fr-685adf9b86557483f7e5bd1d`](fr-685adf9b86557483f7e5bd1d.html.txt) | [C138](../../../research/claims.md#c138), [C139](../../../research/claims.md#c139) |
+| [FreeREG • ann howton burial · Studley · 1724-11-18](fr-685ae05086557483f7e5f649.md) | [`fr-685ae05086557483f7e5f649`](fr-685ae05086557483f7e5f649.html.txt) | Context |
+| [FreeREG • john howton burial · Studley · 1728-10-05](fr-685ae05686557483f7e5f7f5.md) | [`fr-685ae05686557483f7e5f7f5`](fr-685ae05686557483f7e5f7f5.html.txt) | Context |
+| [FreeREG • elizabeth howton burial · Studley · 1734-05-20](fr-685ae06086557483f7e5fae0.md) | [`fr-685ae06086557483f7e5fae0`](fr-685ae06086557483f7e5fae0.html.txt) | Context |
+| [FreeREG • richard howton burial · Studley · 1734-11-01](fr-685ae06186557483f7e5fb1e.md) | [`fr-685ae06186557483f7e5fb1e`](fr-685ae06186557483f7e5fb1e.html.txt) | Context |
+| [FreeREG • sarah howton burial · Studley · 1742-12-04](fr-685ae06986557483f7e5fd26.md) | [`fr-685ae06986557483f7e5fd26`](fr-685ae06986557483f7e5fd26.html.txt) | Context |
+| [FreeREG • mary howton burial · Studley · 1744-01-14](fr-685ae06b86557483f7e5fd9f.md) | [`fr-685ae06b86557483f7e5fd9f`](fr-685ae06b86557483f7e5fd9f.html.txt) | Context |
+| [FreeREG • henry howton burial · Studley · 1746-10-19](fr-685ae06f86557483f7e5fe69.md) | [`fr-685ae06f86557483f7e5fe69`](fr-685ae06f86557483f7e5fe69.html.txt) | Context |
+| [FreeREG • jane houghton jane houghton baptism · Warwick · 1731-05-02](fr-685af01c86557483f7eca349.md) | [`fr-685af01c86557483f7eca349`](fr-685af01c86557483f7eca349.html.txt) | Context |
+| [FreeREG • ann houghton baptism · Badsey · 1751-09-12](fr-685b3683865574d145885ee7.md) | [`fr-685b3683865574d145885ee7`](fr-685b3683865574d145885ee7.html.txt) | Context |
 | [FreeREG • elizabeth houghton elizabeth houghton baptism worcestershire bayton 1714 02 02](fr-685b396f865574d1458a069c.md) | [`fr-685b396f865574d1458a069c`](fr-685b396f865574d1458a069c.html.txt) | Context |
 | [FreeREG • joice houghton joice houghton baptism worcestershire bayton 1720 04 22](fr-685b3971865574d1458a0791.md) | [`fr-685b3971865574d1458a0791`](fr-685b3971865574d1458a0791.html.txt) | Context |
 | [FreeREG • anne houghton anne houghton baptism worcestershire bayton 1730 08 24](fr-685b3976865574d1458a098a.md) | [`fr-685b3976865574d1458a098a`](fr-685b3976865574d1458a098a.html.txt) | Context |
@@ -186,6 +229,9 @@
 | [FreeREG • annah spragg annah spragg baptism worcestershire bayton 1801 12 25](fr-685b399d865574d1458a1b7d.md) | [`fr-685b399d865574d1458a1b7d`](fr-685b399d865574d1458a1b7d.html.txt) | Context |
 | [FreeREG • edward prichard morris edward prichard morris baptism worcestershire bayton 1808 06 12](fr-685b39a1865574d1458a1dbe.md) | [`fr-685b39a1865574d1458a1dbe`](fr-685b39a1865574d1458a1dbe.html.txt) | Context |
 | [FreeREG • margaret horten margaret horten baptism worcestershire bayton 1703 01 06](fr-685b39d6865574d1458a4d16.md) | [`fr-685b39d6865574d1458a4d16`](fr-685b39d6865574d1458a4d16.html.txt) | Context |
+| [FreeREG • thomas houghton thomas houghton baptism · Cofton Hackett · 1732-04-20](fr-685b6eca865574d145a2f8b4.md) | [`fr-685b6eca865574d145a2f8b4`](fr-685b6eca865574d145a2f8b4.html.txt) | Context |
+| [FreeREG •  ln houghton ln houghton baptism · Cofton Hackett · 1740-02-17](fr-685b6ece865574d145a2fa6a.md) | [`fr-685b6ece865574d145a2fa6a`](fr-685b6ece865574d145a2fa6a.html.txt) | Context |
+| [FreeREG • sarah houghton sarah houghton baptism · Cofton Hackett · 1749-08-13](fr-685b6ed5865574d145a2fcff.md) | [`fr-685b6ed5865574d145a2fcff`](fr-685b6ed5865574d145a2fcff.html.txt) | Context |
 | [FreeREG • thomas thomas baptism worcestershire mamble 1693](fr-685bc092865574d145c525a9.md) | [`fr-685bc092865574d145c525a9`](fr-685bc092865574d145c525a9.html.txt) | Context |
 | [FreeREG • richard pott richard pott baptism worcestershire mamble 1694 10 25](fr-685bc092865574d145c525ce.md) | [`fr-685bc092865574d145c525ce`](fr-685bc092865574d145c525ce.html.txt) | Context |
 | [FreeREG • william bp william bp baptism worcestershire mamble 1696 05 08](fr-685bc093865574d145c5262d.md) | [`fr-685bc093865574d145c5262d`](fr-685bc093865574d145c5262d.html.txt) | Context |
@@ -197,6 +243,10 @@
 | [FreeREG • thomas houghton ann huband marriage · North Piddle · 1789-10-29](fr-685bc412865574d145c6ab2c.md) | [`fr-685bc412865574d145c6ab2c`](fr-685bc412865574d145c6ab2c.html.txt) | Context |
 | [FreeREG • moses clifton elizabeth houghton marriage worcestershire worcester 1748 08 06](fr-685c0043865574d145dcdde1.md) | [`fr-685c0043865574d145dcdde1`](fr-685c0043865574d145dcdde1.html.txt) | Context |
 | [FreeREG • moses clifton elizabeth haughton marriage worcestershire worcester 1748 08 06](fr-685c006b865574d145dcf002.md) | [`fr-685c006b865574d145dcf002`](fr-685c006b865574d145dcf002.html.txt) | Context |
+| [FreeREG • william houghton baptism · Wribbenhall · 1742-05-18](fr-685c0099865574d145dd0680.md) | [`fr-685c0099865574d145dd0680`](fr-685c0099865574d145dd0680.html.txt) | Context |
+| [FreeREG • sarah houghton baptism · Wribbenhall · 1744-01-08](fr-685c009b865574d145dd072a.md) | [`fr-685c009b865574d145dd072a`](fr-685c009b865574d145dd072a.html.txt) | Context |
+| [FreeREG • anne peters baptism · Norton Lindsey · 1769-12-17](fr-6968eb34b18f7c988be5d6a5.md) | [`fr-6968eb34b18f7c988be5d6a5`](fr-6968eb34b18f7c988be5d6a5.html.txt) | Context |
 | [FreeREG • thomas houton baptism warwickshire hillmorton 1756 04 19](fr-6989f891b18f7c125b546d13.md) | [`fr-6989f891b18f7c125b546d13`](fr-6989f891b18f7c125b546d13.html.txt) | Context |
+| [FreeREG • martha houghton baptism · Napton on the Hill · 1750-12-09](fr-69a566cdb18f7c0d5c2570a0.md) | [`fr-69a566cdb18f7c0d5c2570a0`](fr-69a566cdb18f7c0d5c2570a0.html.txt) | Context |
 | [FreeREG • thos angel hannah houghton marriage warwickshire salford priors 1736 09 23](fr-hannah-1736.md) | [`fr-hannah-1736`](fr-hannah-1736.html.txt) | [C059](../../../research/claims.md#c059), [E030](../../../research/events.md#e030) |
 | [FreeREG • James Monk and Elizabeth Jennings · Handsworth · 1836-02-09](fr-monk-jennings.md) | [`fr-monk-jennings`](fr-monk-jennings.html.txt) | [C160](../../../research/claims.md#c160), [E089](../../../research/events.md#e089) |

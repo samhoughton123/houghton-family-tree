@@ -1,0 +1,188 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name TH* Last Name HO*TON Exact Match? Yes Start Year 1775 End Year 1825 Record Type Marriage County Warwickshire Place Salford Priors (including 100 additional places within 11.9 miles ) We found 6 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685bc412865574d145c6ab2c/thomas-houghton-ann-huband-marriage-worcestershire-north-piddle-1789-10-29">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+                <br/>
+                Ann HUBAND
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Oct 1789
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            North Piddle : St Michael :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e9777e4f493fd90ef013358/thomas-horton-sarah-morris-marriage-worcestershire-bengeworth-1798-11-07">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+                <br/>
+                Sarah MORRIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Nov 1798
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bengeworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5faac0abf493fdc69a330d90/thomas-horton-sarah-morris-marriage-worcestershire-bengeworth-1798-11-07">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+                <br/>
+                Sarah MORRIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Nov 1798
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bengeworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae8b686557483f7e93c60/anne-turner-thomas-horton-marriage-warwickshire-temple-grafton-1803-11-16">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne TURNER
+                <br/>
+                Thomas HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Nov 1803
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Temple Grafton : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f23ddf9f493fda432269162/thomas-houghton-elizabeth-hill-marriage-warwickshire-arrow-1809-05-22">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+                <br/>
+                Elizabeth HILL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 May 1809
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60197e9af493fde760cb98ab/thomas-houghton-elizabeth-wilkes-marriage-warwickshire-bidford-on-avon-1814-04-11">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+                <br/>
+                Elizabeth WILKES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Apr 1814
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

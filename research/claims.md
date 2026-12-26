@@ -2097,3 +2097,49 @@ Robert appears with both Elizabeths in 1841 and 1861. The latter lists him as so
 [cen-1841-munk](../sources/census/cen-1841-munk.md) · [cen-1861-monk-lodger](../sources/census/cen-1861-monk-lodger.md)
 
 No direct statement identifying the mother. Check the birth or baptism.
+
+## C163
+
+[Relationship file](investigations/claims/C163.md)
+
+[Thomas Howton](../people/thomas-howton-coughton-1748.md) (`thomas-howton-1748`) married [Mary Derling](../people/mary-derling.md) (`mary-derling`) · **recorded**
+
+St Peter, Coughton, 26 October 1748. Thomas Howton of Salford married Mary Derling of Bidford by licence. Three database entries describe one wedding.
+
+[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md)
+
+Obtain the register and any surviving licence papers for ages, conditions, bondsmen and signatures.
+
+[Investigation Q1](questions.md#q1)
+
+## C164
+
+[Relationship file](investigations/claims/C164.md)
+
+[Thomas Howton](../people/thomas-howton-coughton-1748.md) (`thomas-howton-1748`) may be the same person as [Thomas Houghton](../people/thomas-houghton-salford-priors-father-1759.md) (`thomas-salford`) · **weak**
+
+The groom’s name, Salford residence and date fit a possible father of the 1759 child. His bride was Mary, as in the family account.
+
+[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1)
+
+**Compare** [fr-001](../sources/freereg/entries/fr-001.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
+
+The marriage says Salford. Confirm which parish and trace the couple for eleven years. The Arrow groom and other namesakes remain possible.
+
+[Investigation Q1](questions.md#q1)
+
+## C165
+
+[Relationship file](investigations/claims/C165.md)
+
+[Mary Derling](../people/mary-derling.md) (`mary-derling`) may be the same person as [Mary Houghton](../people/mary-houghton-salford-priors-1759.md) (`mary-salford`) · **weak**
+
+The 1748 bride married a Thomas Howton of Salford. The family book gives the 1759 parents as Thomas and Mary.
+
+[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1)
+
+**Compare** [fr-001](../sources/freereg/entries/fr-001.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
+
+No maiden name is supplied for the reported mother. Confirm the baptism, look for intervening births and rule out a burial or remarriage. The alternative account points to Ann.
+
+[Investigation Q1](questions.md#q1)

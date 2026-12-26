@@ -1,0 +1,431 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name DOLPHIN Exact Match? Yes Start Year 1718 End Year 1738 Record Type Marriage Counties Warwickshire or Worcestershire or Gloucestershire We found 15 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5cb2b9b6f493fd7a4dcc272f/john-dolphin-sarah-price-marriage-warwickshire-solihull-1718-08-21">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John DOLPHIN
+                <br/>
+                Sarah PRICE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Aug 1718
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6018ec28f493fddb769c7161/thomas-birnell-judith-dolphin-marriage-worcestershire-yardley-1719-08-">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas BIRNELL
+                <br/>
+                Judith DOLPHIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            Aug 1719
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Yardley : St Edburgha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/687b596eb18f7c6c6daa73b1/sarah-powers-bartholomew-dolphin-marriage-warwickshire-coventry-1722-10-04">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah POWERS
+                <br/>
+                Bartholomew DOLPHIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Oct 1722
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6018ec2af493fddb769c71ca/saml-parks-hannah-dolphin-marriage-worcestershire-yardley-1724-10-04">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Saml PARKS
+                <br/>
+                Hannah DOLPHIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Oct 1724
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Yardley : St Edburgha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685be68e865574d145d1c7c1/joseph-dolphin-mary-dooly-marriage-worcestershire-oldswinford-1724-10-11">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph DOLPHIN
+                <br/>
+                Mary DOOLY'
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Oct 1724
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6675a33ab18f7c3e57bbb5e0/asael-steel-mary-dolphin-marriage-warwickshire-warwick-1726-04-18">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Asael STEEL
+                <br/>
+                Mary DOLPHIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Apr 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3a9686557483f7a4e605/soloman-whitehouse-esther-dolphin-marriage-warwickshire-birmingham-1726-06-16">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Soloman WHITEHOUSE
+                <br/>
+                Esther DOLPHIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Jun 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3c5186557483f7a57a45/soloman-whitehouse-esther-dolphin-marriage-warwickshire-birmingham-1726-06-16">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Soloman WHITEHOUSE
+                <br/>
+                Esther DOLPHIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Jun 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836d30e8655745105aecaf7/anthony-hawkes-katherine-dolphin-marriage-gloucestershire-buckland-1727-">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anthony HAWKES
+                <br/>
+                Katherine DOLPHIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            1727
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Buckland : St Michael :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b6e79865574d145a2a7ba/job-dolphin-ann-willins-marriage-worcestershire-cleeve-prior-1727-11-30">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Job DOLPHIN
+                <br/>
+                Ann WILLINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Nov 1727
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae09986557483f7e60d90/ann-chambers-francis-dolphin-marriage-warwickshire-studley-1731-04-22">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann CHAMBERS
+                <br/>
+                Francis DOLPHIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Apr 1731
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a576186557483f7ae5249/john-payne-elizabeth-dolphin-marriage-warwickshire-coleshill-1732-08-15">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PAYNE
+                <br/>
+                Elizabeth DOLPHIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Aug 1732
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coleshill : SS Peter and Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d59568ef493fddf2eb11d64/william-allen-anne-dolphin-marriage-warwickshire-sheldon-1734-11-10">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William ALLEN
+                <br/>
+                Anne DOLPHIN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Nov 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Sheldon : St Giles :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3c8086557483f7a58756/george-dolphin-catherine-price-marriage-warwickshire-birmingham-1737-05-04">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George DOLPHIN
+                <br/>
+                Catherine PRICE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 May 1737
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3ac986557483f7a4f957/george-dolphin-catherine-price-marriage-warwickshire-birmingham-1737-05-04">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George DOLPHIN
+                <br/>
+                Catherine PRICE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 May 1737
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

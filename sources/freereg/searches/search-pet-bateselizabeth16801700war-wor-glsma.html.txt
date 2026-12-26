@@ -1,0 +1,134 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name ELIZABETH Last Name BATES Exact Match? Yes Start Year 1680 End Year 1700 Record Type Marriage Counties Warwickshire or Worcestershire or Gloucestershire We found 4 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/686abc33b18f7c7913125837/elizabeth-bates-richard-brockhurst-marriage-warwickshire-coventry-1682-05-17">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth BATES
+                <br/>
+                Richard BROCKHURST
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 May 1682
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836f6548655745105c0fcc7/thomas-rily-elizabeth-bates-marriage-gloucestershire-kingswood-wotton-1687-03-27">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas RILY
+                <br/>
+                Elizabeth BATES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Mar 1687
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Kingswood (Wotton) : St Mary the Virgin :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5db0388bf493fd6ce0cb3727/samuel-tayler-elizabeth-bates-marriage-warwickshire-knowle-1693-04-17">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel TAYLER
+                <br/>
+                Elizabeth BATES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Apr 1693
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Knowle : St John, St Lawrence and St Anne :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/66f02276b18f7ce9b3309ecb/richard-turner-elizabeth-bates-marriage-warwickshire-ansley-1697-11-05">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard TURNER
+                <br/>
+                Elizabeth BATES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Nov 1697
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ansley : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

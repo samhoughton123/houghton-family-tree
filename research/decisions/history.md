@@ -4,6 +4,30 @@
 
 The baseline records the assessments in revision c7c570d. The original tree and investigation log preserve the context for judgments that predate this ledger.
 
+## 2026-12-26 · [C165](../investigations/claims/C165.md)
+
+**new → weak** · [Handover](../../sessions/2026-12-26-07.md)
+
+The 1748 bride married a Thomas Howton of Salford. The family book gives the 1759 parents as Thomas and Mary. No maiden name is supplied for the reported mother. Confirm the baptism, look for intervening births and rule out a burial or remarriage. The alternative account points to Ann.
+
+[fr-64d9d7dcf493fd1c4c799bd7](../../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md) · [family-history](../../sources/family/family-history.md) · [fr-001](../../sources/freereg/entries/fr-001.md) · [thomas-profile](../../sources/family/thomas-profile.md)
+
+## 2026-12-26 · [C164](../investigations/claims/C164.md)
+
+**new → weak** · [Handover](../../sessions/2026-12-26-07.md)
+
+The groom’s name, Salford residence and date fit a possible father of the 1759 child. His bride was Mary, as in the family account. The marriage says Salford. Confirm which parish and trace the couple for eleven years. The Arrow groom and other namesakes remain possible.
+
+[fr-64d9d7dcf493fd1c4c799bd7](../../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md) · [family-history](../../sources/family/family-history.md) · [fr-001](../../sources/freereg/entries/fr-001.md) · [thomas-profile](../../sources/family/thomas-profile.md)
+
+## 2026-12-26 · [C163](../investigations/claims/C163.md)
+
+**new → recorded** · [Handover](../../sessions/2026-12-26-07.md)
+
+St Peter, Coughton, 26 October 1748. Thomas Howton of Salford married Mary Derling of Bidford by licence. Three database entries describe one wedding. Obtain the register and any surviving licence papers for ages, conditions, bondsmen and signatures.
+
+[fr-64d9d7dcf493fd1c4c799bd7](../../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md)
+
 ## 2026-12-26 · [C148](../investigations/claims/C148.md)
 
 **likely → strong** · [Handover](../../sessions/2026-12-26-06.md)

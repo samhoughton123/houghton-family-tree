@@ -89,6 +89,8 @@ const labels = {
   'thomas-arrow': ['Groom · 1756', 'Arrow'],
   'thomas-1730': ['Bapt. 1729/30', 'Bayton'],
   'thomas-1732': ['Probate · 1732', 'Bayton'],
+  'mary-derling': ['Bride · 1748', 'Bidford'],
+  'thomas-howton-1748': ['Groom · 1748', 'Salford'],
   'mary-salford': ['Mother? · 1759', 'Salford Priors'],
   'william-mamble': ['Father · 1694', 'Mamble'],
   'william-1694': ['Child · 1694', 'Mamble'],

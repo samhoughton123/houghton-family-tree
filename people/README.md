@@ -14,7 +14,7 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Edward Houghton](edward-houghton-1839.md) | `edward` | Bidford stonemason, 1839-1914. |
 | [Charles Houghton](charles-houghton-1799.md) | `charles` | Bidford labourer, 1799-1872. |
 | [Thomas Houghton](thomas-houghton-bidford-father-1799.md) | `thomas-bidford` | Father of Charles in 1799. Compare the 1842 Bidford burial of a Studley resident aged 85. His identification with the child reported at Salford Priors in 1759 is weak. |
-| [Thomas Houghton](thomas-houghton-salford-priors-child-1759.md) | `thomas-1759` | Reported baptism at Salford Priors, 19 November 1759. Separate from the adult until traced forward. |
+| [Thomas Houghton](thomas-houghton-salford-priors-child-1759.md) | `thomas-1759` | Reported baptism at Salford Priors, 19 November 1759. Separate from the adult until traced forward. The Peters lead concerns an earlier family. See Q1 for the 1748 and 1756 couples. |
 | [Thomas Houghton](thomas-houghton-arrow-groom-1756.md) | `thomas-arrow` | Groom at Arrow in 1756. Possible father of the 1759 child. |
 | [Thomas Houghton](thomas-houghton-bayton-father-1726-1732.md) | `thomas-bayton` | Father in Bayton baptisms, 1726-32. Profile dates 1697-1760 unverified. |
 | [William Houghton](william-houghton-mamble-father-1694.md) | `william-mamble` | Father in Mamble, 1694. |
@@ -111,3 +111,5 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Eliza Edkins](eliza-edkins.md) | `eliza-edkins` | Bride at Bidford, 1846. The marriage transcript names her father as William Edkins, mason. |
 | [Robert Monk](robert-monk-pocket-book-maker.md) | `robert-monk` | Pocket book maker, 23, son of James in 1861. Distinct from his sister Elizabeth’s later son Robert Monk Houghton. |
 | [Elizabeth Jennings](elizabeth-jennings-handsworth-1836.md) | `elizabeth-jennings` | Bride of James Monk at Handsworth in 1836. Her identity with the coachman’s wife is unconfirmed. |
+| [Thomas Howton](thomas-howton-coughton-1748.md) | `thomas-howton-1748` | Groom of Salford in the 1748 Coughton marriage. Parish recorded as Salford. No age or parents given. |
+| [Mary Derling](mary-derling.md) | `mary-derling` | Bride from Bidford at Coughton in 1748. Her possible link to the 1759 baptism remains weak. |

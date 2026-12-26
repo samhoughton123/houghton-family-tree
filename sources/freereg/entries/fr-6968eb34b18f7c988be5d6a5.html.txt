@@ -1,0 +1,80 @@
+<html><head><meta charset="utf-8"><title>FreeREG • anne peters baptism · Norton Lindsey · 1769-12-17</title></head><body>
+<table>
+<caption>Baptism entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Norton Lindsey</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>Holy Trinity</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Baptism date</td>
+<td>17 Dec 1769</td>
+</tr>
+<tr>
+<td>Person forename</td>
+<td>Anne</td>
+</tr>
+<tr>
+<td>Person surname</td>
+<td>PETERS</td>
+</tr>
+<tr>
+<td>Person relationship</td>
+<td>Daughter</td>
+</tr>
+<tr>
+<td>Person sex</td>
+<td>F</td>
+</tr>
+<tr>
+<td>Father forename</td>
+<td>Thomas</td>
+</tr>
+<tr>
+<td>Father surname</td>
+<td>PETERS</td>
+</tr>
+<tr>
+<td>Mother forename</td>
+<td>Elizabeth</td>
+</tr>
+<tr>
+<td>Image file name</td>
+<td>Norton_Lindsey_Holy_Trinity_BA_1742-1812_07.jpg</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Angela Carroll</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>113</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

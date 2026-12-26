@@ -1,0 +1,313 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name PETERS Exact Match? Yes Start Year 1745 End Year 1775 Record Type All County Warwickshire Place Salford Priors (including 100 additional places within 11.9 miles ) We found 11 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685afa3686557483f7f0c307/william-peters-burial-warwickshire-wixford-1749-02-03">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PETERS
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            03 Feb 1749
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wixford : St Milburga :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a348786557483f7a2d93c/william-woodward-eleanor-peters-marriage-warwickshire-bidford-on-avon-1750-02-04">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William WOODWARD
+                <br/>
+                Eleanor PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Feb 1749/50
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf14c865574d145d658d9/peter-peters-burial-worcestershire-pershore-1751-11-25">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Peter PETERS
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 Nov 1751
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685add4886557483f7e4ff5f/guy-peters-mary-tandy-marriage-warwickshire-stratford-upon-avon-1756-12-21">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Guy PETERS
+                <br/>
+                Mary TANDY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Dec 1756
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685add4a86557483f7e4ffe6/guy-peters-hannah-read-marriage-warwickshire-stratford-upon-avon-1757-09-26">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Guy PETERS
+                <br/>
+                Hannah READ
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Sep 1757
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a311486557483f7a122f7/james-joyce-sarah-peters-marriage-warwickshire-beaudesert-1766-06-04">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James JOYCE
+                <br/>
+                Sarah PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jun 1766
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Beaudesert : St Nicholas :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae8ae86557483f7e939a3/sarah-peters-james-joyce-marriage-warwickshire-temple-grafton-1766-06-04">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah PETERS
+                <br/>
+                James JOYCE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jun 1766
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Temple Grafton : St Andrew :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae8b186557483f7e93a8d/sarah-peters-james-joyce-marriage-warwickshire-temple-grafton-1766-06-04">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah PETERS
+                <br/>
+                James JOYCE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jun 1766
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Temple Grafton : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a168386557483f793e668/jane-peters-baptism-warwickshire-alcester-1770-03-07">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jane PETERS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            7 Mar 1770
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae88c86557483f7e9324a/mary-peters-burial-warwickshire-temple-grafton-1772-02-01">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary PETERS
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            01 Feb 1772
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Temple Grafton : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64c761baf493fd858a3ea6b4/jonathan-peters-baptism-warwickshire-coughton-1772-12-25">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jonathan PETERS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Dec 1772
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

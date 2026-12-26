@@ -41,3 +41,15 @@ Same first name and approximate period.
 **Open point**  Do not collapse the two fathers without resolving the two accounts.
 
 [Investigation Q1](../research/questions.md#q1)
+
+### [Thomas Howton](thomas-howton-coughton-1748.md) · weak · [C164](../research/investigations/claims/C164.md)
+
+The groom’s name, Salford residence and date fit a possible father of the 1759 child. His bride was Mary, as in the family account.
+
+[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1)
+
+**Compare** [fr-001](../sources/freereg/entries/fr-001.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
+
+**Open point**  The marriage says Salford. Confirm which parish and trace the couple for eleven years. The Arrow groom and other namesakes remain possible.
+
+[Investigation Q1](../research/questions.md#q1)

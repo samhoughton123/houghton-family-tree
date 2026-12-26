@@ -1,0 +1,2159 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name PETERS Exact Match? Yes Start Year 1775 End Year 1815 Record Type Marriage Counties Lancashire or Cheshire or Shropshire We found 79 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/683f0b0d865574024b460244/hans-peters-mary-ferguson-marriage-lancashire-liverpool-1777-11-12">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hans PETERS
+                <br/>
+                Mary FERGUSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Nov 1777
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684f80458655745a7919a2d6/moses-peters-sarah-millington-marriage-shropshire-wem-1781-09-17">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Moses PETERS
+                <br/>
+                Sarah MILLINGTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Sep 1781
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Wem : St Peter and St Paul : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683e8e16865574024b2108b6/john-langhorn-ann-peters-marriage-lancashire-liverpool-1787-02-27">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John LANGHORN
+                <br/>
+                Ann PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Feb 1787
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683e7aba865574024b1c5ea6/john-cameron-mary-peters-marriage-lancashire-liverpool-1787-05-13">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John CAMERON
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 May 1787
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Anne Richmond : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/691a99bfb18f7c51b43700b1/john-cameron-mary-peters-marriage-lancashire-liverpool-1787-05-13">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John CAMERON
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 May 1787
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Anne Richmond inc St Stephen :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f0f53865574024b471733/croxton-johnson-frances-houghton-peters-marriage-lancashire-liverpool-1788-03-10">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Croxton JOHNSON
+                <br/>
+                Frances Houghton PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Mar 1788
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f0f61865574024b471a82/laurance-peters-maria-cavender-marriage-lancashire-liverpool-1788-09-15">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Laurance PETERS
+                <br/>
+                Maria CAVENDER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Sep 1788
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683e8e22865574024b210afe/william-langhorn-ellen-peters-marriage-lancashire-liverpool-1788-10-06">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William LANGHORN
+                <br/>
+                Ellen PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Oct 1788
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6014249cf493fde2ff234913/thomas-peters-martha-griffiths-marriage-shropshire-shrewsbury-1788-12-15">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PETERS
+                <br/>
+                Martha GRIFFITHS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Dec 1788
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Shrewsbury : St Chad : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5cd57dadf493fd486a9b922f/thomas-melladew-rachel-peters-marriage-lancashire-bury-1791-01-05">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas MELLADEW
+                <br/>
+                Rachel PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Jan 1791
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Bury : St Mary the Virgin :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683e7af1865574024b1c6d51/john-peters-mary-birch-marriage-lancashire-liverpool-1792-04-15">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Mary BIRCH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Apr 1792
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Anne Richmond : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6a939f91af9a7f415ccd0e7a/john-peters-mary-birch-marriage-lancashire-liverpool-1792-04-15">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Mary BIRCH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Apr 1792
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Anne Richmond inc St Stephen :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683e8e3f865574024b21100a/john-peters-elizabeth-sorbeck-marriage-lancashire-liverpool-1793-05-12">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Elizabeth SORBECK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 May 1793
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6192a381f493fdd75b269325/enoch-pryce-ann-peters-marriage-lancashire-eccles-1793-12-26">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Enoch PRYCE
+                <br/>
+                Ann PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Dec 1793
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Eccles : St Mary the Virgin :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f517e865574024b5d1125/thomas-lewis-elizh-peters-marriage-lancashire-manchester-1794-01-07">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas LEWIS
+                <br/>
+                Elizh PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Jan 1794
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Manchester : Manchester Cathedral :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f517f865574024b5d1131/james-speakman-margaret-peters-marriage-lancashire-manchester-1794-01-07">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James SPEAKMAN
+                <br/>
+                Margaret PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            07 Jan 1794
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Manchester : Manchester Cathedral :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5dc618cdf493fd08d372118a/richard-peters-anne-wilcocks-marriage-shropshire-buildwas-1795-12-19">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard PETERS
+                <br/>
+                Anne WILCOCKS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Dec 1795
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Buildwas : Holy Trinity :  Other Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f1035865574024b475146/philip-peters-margaret-mccan-marriage-lancashire-liverpool-1797-05-25">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Philip PETERS
+                <br/>
+                Margaret MCCAN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 May 1797
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6882431db18f7c60279076ae/moses-peters-elizabeth-smith-marriage-shropshire-munslow-1798-11-25">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Moses PETERS
+                <br/>
+                Elizabeth SMITH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Nov 1798
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Munslow : St Michael :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683e8e6c865574024b211855/thos-peters-elizabeth-joynson-marriage-lancashire-liverpool-1799-08-09">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos PETERS
+                <br/>
+                Elizabeth JOYNSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Aug 1799
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5efb1b50f493fdcd5788657f/john-peters-elizabeth-stafford-marriage-lancashire-liverpool-1799-10-11">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Elizabeth STAFFORD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Oct 1799
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f108e865574024b476830/john-peters-elizabeth-stafford-marriage-lancashire-liverpool-1799-10-11">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Elizabeth STAFFORD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Oct 1799
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6ac500a59c105c9db17e5364/james-jones-martha-peters-marriage-shropshire-shrewsbury-1799-11-18">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James JONES
+                <br/>
+                Martha PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Nov 1799
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Shrewsbury : St Mary :  Other Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f10ae865574024b477057/robert-peters-elizabeth-maddox-marriage-lancashire-liverpool-1800-07-06">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert PETERS
+                <br/>
+                Elizabeth MADDOX
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Jul 1800
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ebcfe865574024b2c5cf4/thomas-peters-mary-higginson-marriage-lancashire-liverpool-1800-07-13">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PETERS
+                <br/>
+                Mary HIGGINSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Jul 1800
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ebd00865574024b2c5d7f/william-davies-nancy-peters-marriage-lancashire-liverpool-1800-08-03">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William DAVIES
+                <br/>
+                Nancy PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Aug 1800
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683e7b6e865574024b1c8f8f/robert-conolley-alice-peters-marriage-lancashire-liverpool-1800-12-01">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert CONOLLEY
+                <br/>
+                Alice PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Dec 1800
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Anne Richmond : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683e8e79865574024b211ae0/peter-peters-jane-killick-marriage-lancashire-liverpool-1800-12-23">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Peter PETERS
+                <br/>
+                Jane KILLICK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Dec 1800
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f10bd865574024b47761f/robert-williams-jane-peters-marriage-lancashire-liverpool-1800-12-29">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert WILLIAMS
+                <br/>
+                Jane PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Dec 1800
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ebd22865574024b2c6553/william-turner-elizabeth-peters-marriage-lancashire-liverpool-1801-06-02">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William TURNER
+                <br/>
+                Elizabeth PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Jun 1801
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ebd79865574024b2c78ed/joshua-metcalf-mary-peters-marriage-lancashire-liverpool-1802-11-29">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joshua METCALF
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Nov 1802
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61a229ddf493fd1888bd9e99/john-jones-elizabeth-peters-marriage-cheshire-dodleston-1802-12-05">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John JONES
+                <br/>
+                Elizabeth PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Dec 1802
+          </td>
+<td>
+            Cheshire
+          </td>
+<td>
+            Dodleston : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61ae409bf493fd72015bb53e/joseph-lowe-ann-peters-marriage-lancashire-eccles-1803-11-27">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph LOWE
+                <br/>
+                Ann PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Nov 1803
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Eccles : St Mary the Virgin :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/684055f9865574024bc11b01/abel-banks-issabella-peters-marriage-lancashire-warrington-1803-12-04">View 34</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Abel BANKS
+                <br/>
+                Issabella PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Dec 1803
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Warrington : St Elphin : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f1118865574024b47971f/hugh-lewis-catharine-peters-marriage-lancashire-liverpool-1804-02-06">View 35</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hugh LEWIS
+                <br/>
+                Catharine PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Feb 1804
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ebdc0865574024b2c8a38/edward-eastwood-ellen-peters-marriage-lancashire-liverpool-1804-09-24">View 36</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward EASTWOOD
+                <br/>
+                Ellen PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Sep 1804
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f112b865574024b479d7d/anthony-peters-catharine-mcdonald-marriage-lancashire-liverpool-1804-09-24">View 37</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anthony PETERS
+                <br/>
+                Catharine MCDONALD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Sep 1804
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f1148865574024b47a51d/thomas-peters-ellen-lewis-marriage-lancashire-liverpool-1805-06-23">View 38</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PETERS
+                <br/>
+                Ellen LEWIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Jun 1805
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61be20baf493fd1e9e985e9e/henry-adamson-margaret-peters-marriage-lancashire-eccles-1805-09-08">View 39</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry ADAMSON
+                <br/>
+                Margaret PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            8 Sep 1805
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Eccles : St Mary the Virgin :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6ac501019c105c9db17e6234/wm-peters-hannah-chetwood-marriage-shropshire-shrewsbury-1805-12-31">View 40</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm. PETERS
+                <br/>
+                Hannah CHETWOOD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Dec 1805
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Shrewsbury : St Mary :  Other Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61bf571af493fd3e2daf2baf/ralph-smith-betty-peters-marriage-lancashire-eccles-1806-04-20">View 41</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ralph SMITH
+                <br/>
+                Betty PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Apr 1806
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Eccles : St Mary the Virgin :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ec0ae865574024b2de6ac/peter-brown-elizabeth-peters-marriage-lancashire-liverpool-1807-01-15">View 42</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Peter BROWN
+                <br/>
+                Elizabeth PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Jan 1807
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68824323b18f7c6027907792/charles-peters-elizabeth-powell-marriage-shropshire-munslow-1807-02-17">View 43</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles PETERS
+                <br/>
+                Elizabeth POWELL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Feb 1807
+          </td>
+<td>
+            Shropshire
+          </td>
+<td>
+            Munslow : St Michael :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61a25989f493fd7477f57ad5/john-davies-susannah-peters-marriage-cheshire-dodleston-1807-02-23">View 44</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John DAVIES
+                <br/>
+                Susannah PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Feb 1807
+          </td>
+<td>
+            Cheshire
+          </td>
+<td>
+            Dodleston : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ec0b7865574024b2de8e0/thomas-peters-mary-robinson-marriage-lancashire-liverpool-1807-04-11">View 45</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PETERS
+                <br/>
+                Mary ROBINSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Apr 1807
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683e8ebe865574024b212aa1/patrick-finn-hannah-peters-marriage-lancashire-liverpool-1808-02-15">View 46</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Patrick FINN
+                <br/>
+                Hannah PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Feb 1808
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f119e865574024b47c142/peter-peters-mary-evans-marriage-lancashire-liverpool-1808-03-21">View 47</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Peter PETERS
+                <br/>
+                Mary EVANS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Mar 1808
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ec0dd865574024b2df292/john-peters-mary-smith-marriage-lancashire-liverpool-1808-06-15">View 48</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Mary SMITH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Jun 1808
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f11b9865574024b47c8ab/richard-hughes-catharine-peters-marriage-lancashire-liverpool-1808-12-08">View 49</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HUGHES
+                <br/>
+                Catharine PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Dec 1808
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683e8ec7865574024b212cea/john-peters-ellenor-owens-marriage-lancashire-liverpool-1809-01-17">View 50</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Ellenor OWENS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Jan 1809
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St John the Baptist : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f11c6865574024b47cc2b/thomas-peters-ann-ellison-marriage-lancashire-liverpool-1809-04-26">View 51</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PETERS
+                <br/>
+                Ann ELLISON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Apr 1809
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ec10f865574024b2dfd8c/joseph-peters-frances-young-marriage-lancashire-liverpool-1809-09-28">View 52</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PETERS
+                <br/>
+                Frances YOUNG
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Sep 1809
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f11e2865574024b47d379/william-peters-elizabeth-lister-marriage-lancashire-liverpool-1809-11-20">View 53</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PETERS
+                <br/>
+                Elizabeth LISTER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Nov 1809
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f11e9865574024b47d588/edward-peters-susannah-bowen-marriage-lancashire-liverpool-1810-01-20">View 54</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward PETERS
+                <br/>
+                Susannah BOWEN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Jan 1810
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ec129865574024b2e04f6/nicholas-peters-jane-prothero-marriage-lancashire-liverpool-1811-08-05">View 55</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Nicholas PETERS
+                <br/>
+                Jane PROTHERO
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Aug 1811
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f124b865574024b47f391/samuel-jackson-ellen-peters-marriage-lancashire-liverpool-1811-11-04">View 56</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel JACKSON
+                <br/>
+                Ellen PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Nov 1811
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ec134865574024b2e0816/john-peters-jane-boardley-marriage-lancashire-liverpool-1812-02-03">View 57</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Jane BOARDLEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Feb 1812
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ec135865574024b2e0844/james-hamilton-sarah-peters-marriage-lancashire-liverpool-1812-02-16">View 58</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James HAMILTON
+                <br/>
+                Sarah PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Feb 1812
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ec13b865574024b2e0a3c/thomas-peters-elizabeth-storey-marriage-lancashire-liverpool-1812-06-29">View 59</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PETERS
+                <br/>
+                Elizabeth STOREY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Jun 1812
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61a2598bf493fd7477f57b87/john-thomas-mary-peters-marriage-cheshire-dodleston-1814-03-18">View 60</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John THOMAS
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Mar 1814
+          </td>
+<td>
+            Cheshire
+          </td>
+<td>
+            Dodleston : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f3519865574024b539961/john-peters-mary-jellett-marriage-lancashire-manchester-1814-07-10">View 61</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Mary JELLETT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Jul 1814
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Manchester : St John - Deansgate :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f3519865574024b53995a/john-peters-mary-jellett-marriage-lancashire-manchester-1814-07-10">View 62</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Mary JELLETT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Jul 1814
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Manchester : St John - Deansgate :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683ec163865574024b2e12f3/joseph-peters-henrietta-williams-marriage-lancashire-liverpool-1814-08-01">View 63</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PETERS
+                <br/>
+                Henrietta WILLIAMS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Aug 1814
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : Our Lady and St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f12ce865574024b481771/robert-peters-anne-cunningham-marriage-lancashire-liverpool-1814-10-24">View 64</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert PETERS
+                <br/>
+                Anne CUNNINGHAM
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Oct 1814
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5efb2337f493fdcd5788836e/robert-peters-anne-cunningham-marriage-lancashire-liverpool-1814-10-24">View 65</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert PETERS
+                <br/>
+                Anne CUNNINGHAM
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Oct 1814
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5efb2338f493fdcd57888399/john-peters-jane-davidson-marriage-lancashire-liverpool-1814-10-25">View 66</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Jane DAVIDSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Oct 1814
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f12ce865574024b48179d/john-peters-jane-davidson-marriage-lancashire-liverpool-1814-10-25">View 67</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PETERS
+                <br/>
+                Jane DAVIDSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Oct 1814
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5efb2339f493fdcd578883a1/johann-peters-ellen-billinge-marriage-lancashire-liverpool-1814-10-26">View 68</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Johann PETERS
+                <br/>
+                Ellen BILLINGE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Oct 1814
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f12ce865574024b4817a5/johann-peters-ellen-billinge-marriage-lancashire-liverpool-1814-10-26">View 69</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Johann PETERS
+                <br/>
+                Ellen BILLINGE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Oct 1814
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f12e3865574024b481de2/roger-peters-susannah-davies-marriage-lancashire-liverpool-1815-04-19">View 70</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Roger PETERS
+                <br/>
+                Susannah DAVIES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Apr 1815
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5efb23a2f493fdcd57888acf/roger-peters-susannah-davies-marriage-lancashire-liverpool-1815-04-19">View 71</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Roger PETERS
+                <br/>
+                Susannah DAVIES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Apr 1815
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f12e3865574024b481ddb/roger-peters-susannah-davies-marriage-lancashire-liverpool-1815-04-19">View 72</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Roger PETERS
+                <br/>
+                Susannah DAVIES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Apr 1815
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f1301865574024b482600/thomas-peters-margaret-munro-marriage-lancashire-liverpool-1815-10-16">View 73</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PETERS
+                <br/>
+                Margaret MUNRO
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Oct 1815
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5efb2424f493fdcd578893f4/thomas-peters-margaret-munro-marriage-lancashire-liverpool-1815-10-16">View 74</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PETERS
+                <br/>
+                Margaret MUNRO
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Oct 1815
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f3540865574024b53a654/joseph-peters-elizabeth-whitehead-marriage-lancashire-manchester-1815-11-12">View 75</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PETERS
+                <br/>
+                Elizabeth WHITEHEAD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Nov 1815
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Manchester : St John - Deansgate :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5efb243df493fdcd578895c3/benjamin-kimbriley-mary-peters-marriage-lancashire-liverpool-1815-11-21">View 76</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Benjamin KIMBRILEY
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Nov 1815
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f1306865574024b482770/john-roberts-ann-peters-marriage-lancashire-liverpool-1815-11-21">View 77</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John ROBERTS
+                <br/>
+                Ann PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Nov 1815
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5efb243df493fdcd578895b1/john-roberts-ann-peters-marriage-lancashire-liverpool-1815-11-21">View 78</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John ROBERTS
+                <br/>
+                Ann PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Nov 1815
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683f1306865574024b482781/benjamin-kimberley-mary-peters-marriage-lancashire-liverpool-1815-11-21">View 79</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Benjamin KIMBERLEY
+                <br/>
+                Mary PETERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Nov 1815
+          </td>
+<td>
+            Lancashire
+          </td>
+<td>
+            Liverpool : St Peter :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

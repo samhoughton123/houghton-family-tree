@@ -38,6 +38,7 @@ function wholeTree() {
     'thomas-bayton-child-john',
     'thomas-bayton-child-elizabeth',
   )
+  row(5, -4.14, 'mary-derling', 'thomas-howton-1748')
   row(6, -2.96, 'mary-salford', 'thomas-salford', 'thomas-arrow', 'ann')
   row(6, 2.5, 'isaac', 'ann-docker')
   row(6, -6, 'hannah-1736', 'angel')

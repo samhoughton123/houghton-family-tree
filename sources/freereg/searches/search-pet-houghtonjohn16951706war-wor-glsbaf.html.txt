@@ -1,0 +1,51 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name JOHN Last Name HOUGHTON Exact Match? No Start Year 1695 End Year 1706 Record Type Baptism Counties Warwickshire or Worcestershire or Gloucestershire We found 1 Result</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5dc2b0e4f493fd660a533e9c/john-haughtin-baptism-warwickshire-wellesbourne-1702-02-22">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HAUGHTIN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Feb 1701/2
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wellesbourne : St Peter :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

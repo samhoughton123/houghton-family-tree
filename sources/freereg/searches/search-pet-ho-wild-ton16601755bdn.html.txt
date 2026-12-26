@@ -1,0 +1,6333 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HO*TON Exact Match? Yes Start Year 1660 End Year 1755 Record Type All County Warwickshire Place Salford Priors (including 100 additional places within 11.9 miles ) We found 245 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685a18c186557483f794a40f/ann-horton-burial-warwickshire-alcester-1660-01-28">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Jan 1659/60
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5f47f493fd21bc61b0f4/joyes-horton-baptism-warwickshire-alveston-1660-04-01">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joyes HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 Apr 1660
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a156f86557483f7938519/samuel-holton-baptism-warwickshire-alcester-1660-10-18">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel HOLTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Oct 1660
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a157386557483f7938611/richard-horton-baptism-warwickshire-alcester-1661-11-21">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Nov 1661
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a18cc86557483f794a589/john-holton-burial-warwickshire-alcester-1662-08-19">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOLTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 Aug 1662
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5f4bf493fd21bc61b16f/richard-horton-baptism-warwickshire-alveston-1663-01-04">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            04 Jan 1662/63
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a18d786557483f794a792/paul-horton-burial-warwickshire-alcester-1667-04-07">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Paul HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 Apr 1667
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a18d786557483f794a79a/paull-horton-burial-warwickshire-alcester-1667-05-06">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Paull HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 May 1667
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac30f86557483f7d973b9/john-houston-jane-edkins-marriage-warwickshire-salford-priors-1668-11-17">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUSTON
+                <br/>
+                Jane EDKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Nov 1668
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5f55f493fd21bc61b29c/phillip-horton-baptism-warwickshire-alveston-1669-03-21">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Phillip HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Mar 1668/69
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca62eef493fd21bc61cf4c/philip-horton-burial-warwickshire-alveston-1669-06-11">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Philip HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Jun 1669
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e22ddf2f493fd537928ecfc/jane-horton-burial-worcestershire-beoley-1671-08-09">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jane HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Aug 1671
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ade1386557483f7e537b3/jone-ffreman-robert-homerton-marriage-warwickshire-stratford-upon-avon-1672-02-22">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jone FFREMAN
+                <br/>
+                Robert HOMERTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Feb 1671/2
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1a8a86557483f7950df6/christfer-johnson-phillipa-holton-marriage-warwickshire-alcester-1672-04-21">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Christfer JOHNSON
+                <br/>
+                Phillipa HOLTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Apr 1672
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf6fb865574d145d951f4/christofer-horton-elizabeth-burtonhead-marriage-worcestershire-rous-lench-1673-01-23">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Christofer HORTON
+                <br/>
+                Elizabeth BURTONHEAD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Jan 1672/3
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Rous Lench : St Peter :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a229c86557483f798298d/richard-houton-burial-warwickshire-arrow-1674-05-02">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            02 May 1674
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/637ba153f493fd07b179ed54/richard-houton-burial-warwickshire-arrow-1674-05-02">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            02 May 1674
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b4e19865574d145936581/unknown-horton-katharine-childs-marriage-worcestershire-blockley-1675-09-23">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Unknown HORTON
+                <br/>
+                Katharine CHILDS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Sep 1675
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6421513df493fd38e685379f/moses-ragolais-mary-houghton-marriage-worcestershire-broadway-1676-11-05">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Moses RAGOLAIS ?
+                <br/>
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Nov 1676
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Broadway : St Michael and all Angels :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6421513ef493fd38e68537bd/william-williams-houghton-marriage-worcestershire-broadway-1678-06-03">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William WILLIAMS
+                <br/>
+                * HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Jun 1678
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Broadway : St Michael and all Angels :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca62f4f493fd21bc61d052/mary-horton-burial-warwickshire-alveston-1678-11-29">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            29 Nov 1678
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1a9486557483f7950f8c/william-querton-mary-horton-marriage-warwickshire-alcester-1681-06-06">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William QUERTON
+                <br/>
+                Mary HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Jun 1681
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de598b18f7c81ad31d51a/edward-horton-burial-worcestershire-cleeve-prior-1682-10-28">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Oct 1682
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de2d4b18f7c81ad31b04c/elizabeth-horton-baptism-worcestershire-cleeve-prior-1683-11-04">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            04 Nov 1683
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de599b18f7c81ad31d56c/elenor-horton-burial-worcestershire-cleeve-prior-1684-11-06">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elenor HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Nov 1684
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de2d4b18f7c81ad31b096/jane-horton-baptism-worcestershire-cleeve-prior-1686-01-24">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jane HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Jan 1685/86
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e22e3e3f493fd53792906b0/richard-horton-mary-davis-marriage-worcestershire-beoley-1687-05-22">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HORTON
+                <br/>
+                Mary DAVIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 May 1687
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37486557483f7d9f2fd/john-crips-elizb-horton-marriage-warwickshire-salford-priors-1687-07-24">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John CRIPS
+                <br/>
+                Elizb HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Jul 1687
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e22e255f493fd537928fe2c/mary-howton-baptism-worcestershire-beoley-1688-01-30">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOWTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Jan 1687/88
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca6314f493fd21bc61d16e/joges-horton-burial-warwickshire-alveston-1688-08-09">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joges HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Aug 1688
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64215033f493fd38e6852be6/mary-houghton-burial-worcestershire-broadway-1689-08-24">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            24 Aug 1689
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Broadway : St Michael and all Angels :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf8e0865574d145da3a43/richard-horton-anne-welsborne-marriage-worcestershire-south-littleton-1690-02-02">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HORTON
+                <br/>
+                Anne WELSBORNE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            2 Feb 1689/90
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            South Littleton : St Michael :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608cef1ef493fd19a7d5c3ca/john-horton-baptism-warwickshire-bidford-on-avon-1690-05-28">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 May 1690
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e22e259f493fd537928fedf/sarah-horton-baptism-worcestershire-beoley-1691-01-11">View 34</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Jan 1690/91
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca6316f493fd21bc61d1d0/margry-horton-burial-warwickshire-alveston-1692-04-24">View 35</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Margry HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            24 Apr 1692
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca64e3f493fd21bc61dce4/clemon-horton-elizabeth-robins-marriage-warwickshire-alveston-1694-">View 36</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Clemon HORTON
+                <br/>
+                Elizabeth ROBINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            1694
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca6318f493fd21bc61d205/ann-horton-burial-warwickshire-alveston-1694-11-05">View 37</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            05 Nov 1694
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca6318f493fd21bc61d21c/mary-horton-burial-warwickshire-alveston-1695-12-11">View 38</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Dec 1695
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ade3186557483f7e53eda/joyce-ffoxe-lewis-horton-marriage-warwickshire-stratford-upon-avon-1697-12-24">View 39</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joyce FFOXE
+                <br/>
+                Lewis HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Dec 1697
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a15d486557483f793a643/susanna-horton-baptism-warwickshire-alcester-1699-01-08">View 40</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Susanna HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Jan 1698/9
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a190e86557483f794b6cc/susanna-horton-burial-warwickshire-alcester-1699-01-08">View 41</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Susanna HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            08 Jan 1698/9
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e22e276f493fd53792900eb/william-horton-baptism-worcestershire-beoley-1701-02-16">View 42</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Feb 1700/1
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b2d01865574d14584fae6/thomas-horton-ann-ginkins-marriage-worcestershire-alderminster-1702-09-25">View 43</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+                <br/>
+                Ann GINKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Sep 1702
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Alderminster : St Mary and Holy Cross :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b2d11865574d14584ff53/thomas-horton-ann-ginkins-marriage-worcestershire-alderminster-1702-09-25">View 44</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+                <br/>
+                Ann GINKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Sep 1702
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Alderminster : St Mary and Holy Cross :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e4fb644f493fda95cabf896/john-houghton-mary-reading-marriage-warwickshire-arrow-1702-10-09">View 45</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+                <br/>
+                Mary READING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Oct 1702
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/637f5fb9f493fdd383cd56eb/john-houghton-mary-reading-marriage-warwickshire-arrow-1702-10-09">View 46</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+                <br/>
+                Mary READING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Oct 1702
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/670636fdb18f7c58f7be6449/hannah-howton-hannah-howton-baptism-worcestershire-church-lench-1703-03-23">View 47</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HOWTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            23 Mar 1702/3
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5f96f493fd21bc61b810/thomas-horton-baptism-warwickshire-alveston-1703-08-08">View 48</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Aug 1703
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1a9e86557483f79511f8/richard-hortton-frances-parr-marriage-warwickshire-alcester-1704-06-04">View 49</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HORTTON
+                <br/>
+                Frances PARR
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jun 1704
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/670635f2b18f7c58f7be579f/thomas-howton-burial-worcestershire-church-lench-1704-12-20">View 50</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 Dec 1704
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a15e786557483f793abee/mary-horton-baptism-warwickshire-alcester-1705-04-22">View 51</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Apr 1705
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e22e27ef493fd537929021f/george-horton-baptism-worcestershire-beoley-1705-08-12">View 52</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            12 Aug 1705
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6837080a8655745105c95b2b/john-dixon-elizabeth-horton-marriage-gloucestershire-pebworth-1705-09-30">View 53</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John DIXON
+                <br/>
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Sep 1705
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665d4143f493fd2b16257280/john-dier_-elizabeth-horton-marriage-gloucestershire-pebworth-1705-09-30">View 54</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John DIER_
+                <br/>
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Sep 1705
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf6fc865574d145d9527e/john-houton-mary-hemminge-marriage-worcestershire-rous-lench-1706-10-23">View 55</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUTON
+                <br/>
+                Mary HEMMINGE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Oct 1706
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Rous Lench : St Peter :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a15eb86557483f793ad80/richard-horton-baptism-warwickshire-alcester-1706-11-10">View 56</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Nov 1706
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a15f186557483f793b02b/thomas-horton-baptism-warwickshire-alcester-1709-04-10">View 57</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Apr 1709
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5f9ff493fd21bc61b921/elizabeth-horton-baptism-warwickshire-alveston-1709-07-31">View 58</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 Jul 1709
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a192086557483f794bbb2/richard-hortton-burial-warwickshire-alcester-1711-04-27">View 59</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HORTTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            27 Apr 1711
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5fa3f493fd21bc61b996/sarah-horton-baptism-warwickshire-alveston-1711-07-01">View 60</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 Jul 1711
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a192086557483f794bbca/mary-hortton-burial-warwickshire-alcester-1711-07-07">View 61</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HORTTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 Jul 1711
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/670635f6b18f7c58f7be588a/hannah-howton-burial-worcestershire-church-lench-1711-09-24">View 62</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            24 Sep 1711
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6638cb12f493fd3d837c9654/job-nicolls-anne-howton-marriage-worcestershire-church-honeybourne-1711-09-30">View 63</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Job NICOLLS
+                <br/>
+                Anne HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Sep 1711
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Honeybourne : St Ecgwyn :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d55111ff493fdfc881768f1/thomas-horton-burial-worcestershire-blockley-1712-05-07">View 64</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 May 1712
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5fa6f493fd21bc61b9fb/hester-horton-baptism-warwickshire-alveston-1713-10-18">View 65</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hester HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Oct 1713
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca6325f493fd21bc61d3dd/hester-horton-burial-warwickshire-alveston-1713-10-23">View 66</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hester HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Oct 1713
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67063705b18f7c58f7be684b/elizabeth-howton-elizabeth-howton-baptism-worcestershire-church-lench-1714-01-27">View 67</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOWTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Jan 1713/14
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b6a1d865574d145a1108e/ganfola-adams-jane-howton-marriage-worcestershire-church-lench-1714-07-20">View 68</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ganfola ADAMS
+                <br/>
+                Jane HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Jul 1714
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67063789b18f7c58f7be71e5/gansela-adams-jane-howton-marriage-worcestershire-church-lench-1714-07-20">View 69</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Gansela ? ADAMS
+                <br/>
+                Jane HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Jul 1714
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5fa8f493fd21bc61ba43/mary-horton-baptism-warwickshire-alveston-1714-12-05">View 70</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Dec 1714
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca6326f493fd21bc61d3f9/elizabeth-horton-burial-warwickshire-alveston-1715-03-05">View 71</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            05 Mar 1714/15
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683707ab8655745105c93f63/ann-holton-burial-gloucestershire-pebworth-1715-11-25">View 72</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOLTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 Nov 1715
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665eaa17f493fd7fae1d498f/anne-holton-burial-gloucestershire-pebworth-1715-11-27">View 73</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HOLTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            27 Nov 1715
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5cbfaeb9f493fd6469e158f3/thomas-houlton-baptism-worcestershire-blockley-1716-06-">View 74</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOULTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            Jun 1716
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5faef493fd21bc61baef/thomas-horton-baptism-warwickshire-alveston-1717-07-28">View 75</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Jul 1717
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e22e3f7f493fd53792907e7/william-reeve-hannah-horton-marriage-worcestershire-beoley-1717-11-01">View 76</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William REEVE
+                <br/>
+                Hannah HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Nov 1717
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e086557483f797c6c1/william-houghtone-baptism-warwickshire-arrow-1718-06-18">View 77</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HOUGHTONE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Jun 1718
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218986557483f797a06a/william-houghton-william-houghton-baptism-warwickshire-arrow-1718-06-18">View 78</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Jun 1718
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685addc886557483f7e524b0/isabel-horton-james-florence-marriage-warwickshire-stratford-upon-avon-1718-07-04">View 79</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Isabel HORTON
+                <br/>
+                James FLORENCE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jul 1718
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67063708b18f7c58f7be69da/thomas-howton-thomas-howton-baptism-worcestershire-church-lench-1719-06-19">View 80</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOWTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 Jun 1719
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5fb4f493fd21bc61bba2/ann-horton-baptism-warwickshire-alveston-1720-03-20">View 81</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Mar 1719/20
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5cbfaec4f493fd6469e15bf7/johannes-houlton-baptism-worcestershire-blockley-1720-07-30">View 82</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Johannes HOULTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Jul 1720
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218a86557483f797a0fe/mary-houghton-mary-houghton-baptism-warwickshire-arrow-1720-10-20">View 83</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Oct 1720
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e486557483f797c934/mary-houghton-baptism-warwickshire-arrow-1720-10-20">View 84</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Oct 1720
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e186557483f797c76c/mary-houghton-baptism-warwickshire-arrow-1720-10-20">View 85</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Oct 1720
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/670635fab18f7c58f7be59ce/thomas-howton-burial-worcestershire-church-lench-1720-11-17">View 86</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            17 Nov 1720
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a160986557483f793baf9/edward-holtone-baptism-warwickshire-alcester-1721-02-15">View 87</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HOLTONE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Feb 1720/1
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836f3648655745105bf8864/edward-howton-ann-stawforde-marriage-gloucestershire-kemerton-1721-07-04">View 88</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HOWTON
+                <br/>
+                Ann STAWFORDE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jul 1721
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Kemerton : St Nicholas :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6336d0fdf493fd3add487375/samuel-wells-horton-marriage-warwickshire-ilmington-1721-11-">View 89</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel WELLS
+                <br/>
+                * HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            Nov 1721
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ilmington : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6317614df493fd3ff28261a9/mary-houghton-burial-warwickshire-arrow-1722-01-07">View 90</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 Jan 1721/22
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22aa86557483f7982f22/mary-houghton-burial-warwickshire-arrow-1722-01-07">View 91</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 Jan 1721/22
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/670635fbb18f7c58f7be5a0f/john-howton-burial-worcestershire-church-lench-1722-05-19">View 92</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 May 1722
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a823186557483f7bec130/thomas-horton-anne-parker-marriage-warwickshire-great-alne-1722-10-18">View 93</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+                <br/>
+                Anne PARKER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Oct 1722
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Great Alne : St Mary Magdalene :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de782b18f7c81ad31e569/thomas-horton-jame-hooman-marriage-worcestershire-cleeve-prior-1722-10-27">View 94</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas ? HORTON
+                <br/>
+                Jame HOOMAN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Oct 1722
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b6e78865574d145a2a78e/thomas-horton-jane-hooman-marriage-worcestershire-cleeve-prior-1722-10-27">View 95</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+                <br/>
+                Jane HOOMAN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Oct 1722
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/618f519ff493fd185e09ca46/philip-dydo-ann-holton-marriage-gloucestershire-lower-quinton-1723-08-20">View 96</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Philip DYDO
+                <br/>
+                Ann HOLTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Aug 1723
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Lower Quinton : St Swithin :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de483b18f7c81ad31b976/hanna-horton-hanna-horton-baptism-worcestershire-cleeve-prior-1724-02-02">View 97</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hanna HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Feb 1723/24
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683707b08655745105c94123/john-holton-burial-gloucestershire-pebworth-1724-09-01">View 98</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOLTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            1 Sep 1724
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665eaa19f493fd7fae1d49f1/john-holton-burial-gloucestershire-pebworth-1724-09-01">View 99</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOLTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            01 Sep 1724
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218a86557483f797a158/joseph-houghton-joseph-houghton-baptism-warwickshire-arrow-1724-09-26">View 100</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Sep 1724
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e186557483f797c7cc/joseph-houghton-baptism-warwickshire-arrow-1724-09-26">View 101</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Sep 1724
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e586557483f797c9ae/joseph-houghton-baptism-warwickshire-arrow-1724-09-26">View 102</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Sep 1724
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae05086557483f7e5f649/ann-howton-burial-warwickshire-studley-1724-11-18">View 103</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Nov 1724
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665eaa19f493fd7fae1d4a03/edward-holton-burial-gloucestershire-pebworth-1724-12-09">View 104</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HOLTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Dec 1724
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de483b18f7c81ad31b99f/richard-horton-richard-horton-baptism-worcestershire-cleeve-prior-1725-03-28">View 105</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Mar 1725
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5cbfaed4f493fd6469e1603c/elizabetha-houlton-baptism-worcestershire-blockley-1725-06-18">View 106</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabetha HOULTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Jun 1725
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de483b18f7c81ad31b9be/elizabeth-horton-elizabeth-horton-baptism-worcestershire-cleeve-prior-1725-10-08">View 107</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Oct 1725
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/670635fcb18f7c58f7be5a78/elizabeth-howton-burial-worcestershire-church-lench-1725-11-23">View 108</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Nov 1725
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca5fcef493fd21bc61bcec/alice-horton-baptism-warwickshire-alveston-1726-01-30">View 109</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Alice HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Jan 1725/26
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de484b18f7c81ad31b9e4/elizabeth-horton-elizabeth-horton-baptism-worcestershire-cleeve-prior-1726-03-16">View 110</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Mar 1725/26
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63176150f493fd3ff2826253/mary-houghton-burial-warwickshire-arrow-1726-09-30">View 111</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            30 Sep 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22ad86557483f7982fb1/mary-houghton-burial-warwickshire-arrow-1726-09-30">View 112</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            30 Sep 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a194586557483f794c2ee/elizabeth-hortton-burial-warwickshire-alcester-1726-10-31">View 113</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HORTTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            31 Oct 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a161786557483f793c16d/richard-holton-baptism-warwickshire-alcester-1726-11-20">View 114</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOLTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Nov 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de484b18f7c81ad31ba3c/william-horton-william-horton-baptism-worcestershire-cleeve-prior-1727-04-16">View 115</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Apr 1727
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf165865574d145d661a2/ann-houghton-burial-worcestershire-pershore-1727-04-23">View 116</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Apr 1727
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e586557483f797ca3b/ann-houghton-baptism-warwickshire-arrow-1727-10-21">View 117</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Oct 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218b86557483f797a1e7/an-houghton-an-houghton-baptism-warwickshire-arrow-1727-10-21">View 118</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                An HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Oct 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e386557483f797c854/ann-houghton-baptism-warwickshire-arrow-1727-10-21">View 119</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Oct 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5cbfaedcf493fd6469e1625b/anna-holton-baptism-worcestershire-blockley-1727-12-14">View 120</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anna HOLTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Dec 1727
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae05686557483f7e5f7f5/john-howton-burial-warwickshire-studley-1728-10-05">View 121</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            05 Oct 1728
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665d4146f493fd2b162572e3/thomas-holton-bridget-co_-e_-marriage-gloucestershire-pebworth-1729-01-26">View 122</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOLTON
+                <br/>
+                Bridget CO_[E_]
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Jan 1728/29
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a195086557483f794c51d/john-horton-burial-warwickshire-alcester-1729-03-30">View 123</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            30 Mar 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63176153f493fd3ff2826334/ann-houghton-burial-warwickshire-arrow-1729-04-06">View 124</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Apr 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22b086557483f7983073/annn-houghton-burial-warwickshire-arrow-1729-04-06">View 125</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Annn HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Apr 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22b086557483f7983082/john-houghton-burial-warwickshire-arrow-1729-04-16">View 126</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Apr 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63176153f493fd3ff2826348/john-houghton-burial-warwickshire-arrow-1729-04-16">View 127</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Apr 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a195186557483f794c597/catharine-holton-burial-warwickshire-alcester-1729-05-15">View 128</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Catharine HOLTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            15 May 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665eaa1ff493fd7fae1d4b46/adam-houlton-burial-gloucestershire-pebworth-1729-06-13">View 129</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Adam HOULTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Jun 1729
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685adddb86557483f7e5290f/sarah-wilkins-lewis-horton-marriage-warwickshire-stratford-upon-avon-1729-08-17">View 130</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah WILKINS
+                <br/>
+                Lewis HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Aug 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665d3f38f493fd2b16256dd8/john-holton-baptism-gloucestershire-pebworth-1729-11-09">View 131</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOLTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Nov 1729
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665eaa21f493fd7fae1d4b9c/john-houlton-burial-gloucestershire-pebworth-1729-12-21">View 132</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOULTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            21 Dec 1729
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a33f286557483f7a28bd4/hannah-horton-burial-warwickshire-bidford-on-avon-1730-02-27">View 133</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            27 Feb 1729/30
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/665eaa22f493fd7fae1d4bf2/thos-holton-burial-gloucestershire-pebworth-1730-05-28">View 134</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos HOLTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 May 1730
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Pebworth : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de485b18f7c81ad31babb/ann-horton-ann-horton-baptism-worcestershire-cleeve-prior-1730-06-28">View 135</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Jun 1730
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685addde86557483f7e52a0c/isabel-horton-edward-goldstry-marriage-warwickshire-stratford-upon-avon-1730-10-19">View 136</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Isabel HORTON
+                <br/>
+                Edward GOLDSTRY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Oct 1730
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60717d48f493fdbcef95472c/william-horton-hester-blundal-marriage-warwickshire-bidford-on-avon-1730-11-15">View 137</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HORTON
+                <br/>
+                Hester BLUNDAL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Nov 1730
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22b386557483f7983111/joseph-houghton-burial-warwickshire-arrow-1731-06-20">View 138</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 Jun 1731
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63176155f493fd3ff28263f0/joseph-houghton-burial-warwickshire-arrow-1731-06-28">View 139</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Jun 1731
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de486b18f7c81ad31bb2b/mary-horton-mary-horton-baptism-worcestershire-cleeve-prior-1731-11-28">View 140</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Nov 1731
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca64b7f493fd21bc61daf5/robert-palmer-elizabeth-horton-marriage-warwickshire-alveston-1732-01-23">View 141</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert PALMER
+                <br/>
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Jan 1731/32
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d551151f493fdfc881770b7/thomas-houlton-burial-worcestershire-blockley-1732-03-">View 142</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOULTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            Mar 1731/2
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/613d69e8f493fd894c0ab09d/thomas-weaver-bridget-holton-marriage-gloucestershire-ebrington-1732-10-01">View 143</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas WEAVER
+                <br/>
+                Bridget HOLTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Oct 1732
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Ebrington : St Eadburgha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/632adab7f493fd7d1fd1080c/thomas-horton-mary-odams-marriage-warwickshire-arrow-1732-10-09">View 144</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+                <br/>
+                Mary ODAMS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Oct 1732
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed37a48f493fd681afab213/thomas-horton-mary-odams-marriage-warwickshire-arrow-1732-10-09">View 145</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+                <br/>
+                Mary ODAMS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Oct 1732
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/651ccae8f493fd6db4a54ea9/john-hughes-martha-hooton-marriage-worcestershire-bradley-1732-10-22">View 146</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HUGHES
+                <br/>
+                Martha HOOTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Oct 1732
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bradley : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b4f64865574d1459403ed/john-hughes-martha-hooton-marriage-worcestershire-bradley-1732-10-22">View 147</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HUGHES
+                <br/>
+                Martha HOOTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Oct 1732
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bradley : St John the Baptist :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de487b18f7c81ad31bbbb/thomas-horton-thomas-horton-baptism-worcestershire-cleeve-prior-1733-01-14">View 148</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Jan 1732/33
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685adde586557483f7e52bcc/elizabeth-tant-thomas-horton-marriage-warwickshire-stratford-upon-avon-1733-10-18">View 149</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth TANT?
+                <br/>
+                Thomas HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Oct 1733
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e04be16f493fdc7b1ab7acc/thomas-ho-t_-on-baptism-warwickshire-henley-in-arden-1734-05-05">View 150</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HO[T_]ON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            5 May 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae06086557483f7e5fae0/elizabeth-howton-burial-warwickshire-studley-1734-05-20">View 151</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 May 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63176157f493fd3ff282645c/tho-houghton-burial-warwickshire-arrow-1734-09-02">View 152</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Tho HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            02 Sep 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22b486557483f798316a/thomas-houghton-burial-warwickshire-arrow-1734-09-08">View 153</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            08 Sep 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae06186557483f7e5fb1e/richard-howton-burial-warwickshire-studley-1734-11-01">View 154</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            01 Nov 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c00d92ef493fd588f68f0b0/william-horton-dorathy-eades-marriage-worcestershire-beoley-1734-11-19">View 155</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HORTON
+                <br/>
+                Dorathy EADES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Nov 1734
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de488b18f7c81ad31bcab/mary-horton-mary-horton-baptism-worcestershire-cleeve-prior-1734-12-01">View 156</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 Dec 1734
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca6337f493fd21bc61d693/mary-horton-burial-warwickshire-alveston-1735-11-07">View 157</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            07 Nov 1735
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e986557483f797cc8f/ann-houghton-baptism-warwickshire-arrow-1736-02-25">View 158</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Feb 1735/36
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218e86557483f797a2e0/an-houghton-an-houghton-baptism-warwickshire-arrow-1736-02-28">View 159</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                An HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Feb 1735/36
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed37a54f493fd681afab24b/edward-horton-ann-williams-marriage-warwickshire-arrow-1736-04-29">View 160</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HORTON
+                <br/>
+                Ann WILLIAMS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Apr 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/632adab8f493fd7d1fd10849/edward-horton-ann-williams-marriage-warwickshire-arrow-1736-04-29">View 161</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HORTON
+                <br/>
+                Ann WILLIAMS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Apr 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63176157f493fd3ff282649a/thomas-houghton-burial-warwickshire-arrow-1736-08-13">View 162</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Aug 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22b486557483f79831a0/thomas-houghton-burial-warwickshire-arrow-1736-08-13">View 163</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Aug 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37886557483f7d9f3fe/thos-angel-hannah-houghton-marriage-warwickshire-salford-priors-1736-09-23">View 164</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos ANGEL
+                <br/>
+                Hannah HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Sep 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e04be1ff493fdc7b1ab7c06/henery-h-oa-lt-ton-baptism-warwickshire-henley-in-arden-1736-10-31">View 165</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henery H[OA]{LT]TON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 Oct 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b4e3b865574d145936fd0/thomas-horton-rachel-freeman-marriage-worcestershire-blockley-1736-12-27">View 166</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+                <br/>
+                Rachel FREEMAN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Dec 1736
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218f86557483f797a34a/richard-houghton-richard-houghton-baptism-warwickshire-arrow-1737-06-24">View 167</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Jun 1737
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e986557483f797cd01/richard-houghton-baptism-warwickshire-arrow-1737-06-24">View 168</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Jun 1737
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca6339f493fd21bc61d6cb/thomas-horton-burial-warwickshire-alveston-1737-11-09">View 169</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Nov 1737
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67cdc180b18f7cb7d5499b8c/william-bloxam-mary-horton-marriage-gloucestershire-weston-subedge-1738-06-08">View 170</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William BLOXAM
+                <br/>
+                Mary HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Jun 1738
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Weston Subedge : St Lawrence :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/683721498655745105d5431f/william-bloxham-mary-horton-marriage-gloucestershire-weston-subedge-1738-06-08">View 171</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William BLOXHAM
+                <br/>
+                Mary HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Jun 1738
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Weston Subedge : St Lawrence :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca633af493fd21bc61d6e8/anne-horton-burial-warwickshire-alveston-1738-08-01">View 172</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            01 Aug 1738
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7caf493fd1c4c79994a/john-hunt-elizabeth-howton-marriage-warwickshire-coughton-1738-10-01">View 173</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HUNT
+                <br/>
+                Elizabeth HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Oct 1738
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6426908ff493fd6e93a95118/john-hunt-elizabeth-howton-marriage-warwickshire-coughton-1738-10-10">View 174</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HUNT
+                <br/>
+                Elizabeth HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Oct 1738
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685adf8d86557483f7e5b667/mary-howton-baptism-warwickshire-studley-1738-12-27">View 175</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOWTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Dec 1738
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6649cb59f493fd8db152ad62/samuel-ingls-anne-holton-marriage-worcestershire-bretforton-1739-01-10">View 176</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel INGLS
+                <br/>
+                Anne HOLTON?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Jan 1738/39
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bretforton : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a196586557483f794cb2c/ann-horton-burial-warwickshire-alcester-1739-03-16">View 177</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Mar 1738/9
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a196586557483f794cb59/mary-houghton-burial-warwickshire-alcester-1739-05-03">View 178</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            3 May 1739
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de61bb18f7c81ad31db48/richard-horton-burial-worcestershire-cleeve-prior-1739-10-14">View 179</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            14 Oct 1739
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eca633bf493fd21bc61d71c/sarah-horton-burial-warwickshire-alveston-1739-10-22">View 180</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            22 Oct 1739
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alveston : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de48ab18f7c81ad31be5d/margaret-horton-margaret-horton-baptism-worcestershire-cleeve-prior-1740-01-07">View 181</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Margaret HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            07 Jan 1739/40
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685addf186557483f7e52f5d/jane-horton-robt-moore-marriage-warwickshire-stratford-upon-avon-1740-02-24">View 182</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jane HORTON
+                <br/>
+                Robt MOORE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Feb 1739/40
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e04be36f493fdc7b1ab7d33/sarrah-houton-baptism-warwickshire-henley-in-arden-1740-06-22">View 183</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarrah HOUTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Jun 1740
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae06786557483f7e5fcb1/mary-howton-burial-warwickshire-studley-1740-08-17">View 184</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            17 Aug 1740
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685addf286557483f7e52fa5/mary-white-john-horton-marriage-warwickshire-stratford-upon-avon-1741-04-27">View 185</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary WHITE
+                <br/>
+                John HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Apr 1741
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836cb0f8655745105ab2cdd/william-horton-elizabeth-jones-marriage-gloucestershire-aston-subedge-1741-06-18">View 186</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HORTON
+                <br/>
+                Elizabeth JONES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Jun 1741
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Aston Subedge : St Andrew :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685adf9186557483f7e5b7d1/harry-howton-baptism-warwickshire-studley-1741-08-05">View 187</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Harry HOWTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Aug 1741
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae06786557483f7e5fcd7/harry-howton-burial-warwickshire-studley-1741-11-05">View 188</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Harry HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            05 Nov 1741
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685adf9386557483f7e5b88f/harry-howton-baptism-warwickshire-studley-1742-11-29">View 189</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Harry HOWTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Nov 1742
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae06986557483f7e5fd26/sarah-howton-burial-warwickshire-studley-1742-12-04">View 190</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            04 Dec 1742
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae06986557483f7e5fd2a/harry-howton-burial-warwickshire-studley-1742-12-13">View 191</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Harry HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Dec 1742
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de61cb18f7c81ad31dbab/margaret-horton-burial-worcestershire-cleeve-prior-1743-03-09">View 192</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Margaret HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Mar 1742/43
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6837214a8655745105d5437a/william-horton-mary-drury-marriage-gloucestershire-weston-subedge-1743-04-30">View 193</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HORTON
+                <br/>
+                Mary DRURY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Apr 1743
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Weston Subedge : St Lawrence :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67cdc182b18f7cb7d5499bd8/william-horton-mary-drury-marriage-gloucestershire-weston-subedge-1743-04-30">View 194</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HORTON
+                <br/>
+                Mary DRURY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Apr 1743
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Weston Subedge : St Lawrence :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67063607b18f7c58f7be5db3/henry-houghton-burial-worcestershire-church-lench-1743-07-09">View 195</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Jul 1743
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22b786557483f79832b3/thomas-horton-burial-warwickshire-arrow-1743-09-25">View 196</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 Sep 1743
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6317615cf493fd3ff28265ec/thomas-horton-burial-warwickshire-arrow-1743-09-25">View 197</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 Sep 1743
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae06b86557483f7e5fd9f/mary-howton-burial-warwickshire-studley-1744-01-14">View 198</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            14 Jan 1743/44
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6706378eb18f7c58f7be72f6/john-son-sarah-houghton-marriage-worcestershire-church-lench-1744-01-15">View 199</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John *SON
+                <br/>
+                Sarah HOUGHTON ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Jan 1743/44
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b6a24865574d145a111ab/john-ellason-sarah-houghton-marriage-worcestershire-church-lench-1744-01-15">View 200</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John ELLASON
+                <br/>
+                Sarah HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Jan 1743/4
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed37a65f493fd681afab2c3/henry-vincent-mary-horton-marriage-warwickshire-arrow-1744-03-31">View 201</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry VINCENT
+                <br/>
+                Mary HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Mar 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/632adabbf493fd7d1fd108c4/henry-vincent-mary-horton-marriage-warwickshire-arrow-1744-03-31">View 202</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry VINCENT
+                <br/>
+                Mary HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Mar 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591e86557483f7af3040/thos-maris-sarah-howton-marriage-warwickshire-coughton-1744-04-15">View 203</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos MARIS
+                <br/>
+                Sarah HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Apr 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64269095f493fd6e93a95235/thomas-maris-sarah-howton-marriage-warwickshire-coughton-1744-04-15">View 204</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas MARIS
+                <br/>
+                Sarah HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Apr 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7d3f493fd1c4c799a6c/thomas-maris-sarah-howton-marriage-warwickshire-coughton-1744-04-15">View 205</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas MARIS
+                <br/>
+                Sarah HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Apr 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7d3f493fd1c4c799a84/henry-howton-ann-bates-marriage-warwickshire-coughton-1744-08-15">View 206</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HOWTON
+                <br/>
+                Ann BATES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Aug 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64269095f493fd6e93a9524d/henry-howton-ann-bates-marriage-warwickshire-coughton-1744-08-15">View 207</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HOWTON
+                <br/>
+                Ann BATES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Aug 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de48cb18f7c81ad31c001/thomas-horton-thomas-horton-baptism-worcestershire-cleeve-prior-1745-09-15">View 208</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Sep 1745
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685addfb86557483f7e531f9/elizabeth-cox-lewis-horton-marriage-warwickshire-stratford-upon-avon-1745-10-14">View 209</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth COX?
+                <br/>
+                Lewis HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Oct 1745
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64269097f493fd6e93a952b5/joseph-webb-mary-horton-marriage-warwickshire-coughton-1746-08-11">View 210</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph WEBB
+                <br/>
+                Mary HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Aug 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7d6f493fd1c4c799af0/joseph-web-mary-horton-marriage-warwickshire-coughton-1746-08-11">View 211</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph WEB
+                <br/>
+                Mary HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Aug 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68371c6a8655745105d30f65/samuel-houghton-elizabeth-smith-marriage-gloucestershire-willersey-1746-09-02">View 212</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel HOUGHTON
+                <br/>
+                Elizabeth SMITH
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Sep 1746
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Willersey : St Peter :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685addfd86557483f7e5327e/mary-horton-william-cusack-marriage-warwickshire-stratford-upon-avon-1746-09-19">View 213</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HORTON
+                <br/>
+                William CUSACK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Sep 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae06f86557483f7e5fe69/henry-howton-burial-warwickshire-studley-1746-10-19">View 214</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HOWTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 Oct 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7d8f493fd1c4c799b2e/william-parker-ann-houghton-marriage-warwickshire-coughton-1746-12-28">View 215</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PARKER
+                <br/>
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Dec 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591f86557483f7af309e/wm-parker-ann-houghton-marriage-warwickshire-coughton-1746-12-28">View 216</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm PARKER
+                <br/>
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Dec 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64269098f493fd6e93a952f3/william-parker-ann-houghton-marriage-warwickshire-coughton-1746-12-28">View 217</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PARKER
+                <br/>
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Dec 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608abe62f493fdb6da7f8a5c/edward-horton-burial-warwickshire-bidford-on-avon-1747-10-23">View 218</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Oct 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67063714b18f7c58f7be6fe0/hannah-houghton-baptism-worcestershire-church-lench-1747-12-25">View 219</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HOUGHTON ?
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Dec 1747
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c00d938f493fd588f68f17c/william-horton-mary-mortuboys-marriage-worcestershire-beoley-1748-02-09">View 220</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HORTON
+                <br/>
+                Mary MORTUBOYS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Feb 1747/48
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf193865574d145d66c76/john-underhill-ann-houghton-marriage-worcestershire-pershore-1748-05-23">View 221</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John UNDERHILL
+                <br/>
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 May 1748
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7dcf493fd1c4c799bd7/thomas-howton-mary-derling-marriage-warwickshire-coughton-1748-10-26">View 222</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOWTON
+                <br/>
+                Mary DERLING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Oct 1748
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a592086557483f7af30fe/thos-howton-mary-derling-marriage-warwickshire-coughton-1748-10-26">View 223</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos HOWTON
+                <br/>
+                Mary DERLING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Oct 1748
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6426909bf493fd6e93a953a0/thomas-howton-mary-derling-marriage-warwickshire-coughton-1748-10-26">View 224</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOWTON
+                <br/>
+                Mary DERLING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Oct 1748
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b4e41865574d14593718a/thomas-horton-elisabeth-gould-marriage-worcestershire-blockley-1749-02-14">View 225</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HORTON
+                <br/>
+                Elisabeth GOULD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 Feb 1748/49
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ade0286557483f7e533ba/elizabeth-hewitt-william-howton-marriage-warwickshire-stratford-upon-avon-1750-02-23">View 226</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HEWITT
+                <br/>
+                William HOWTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Feb 1749/50
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ce8a75cf493fd30c41c55f8/mary-horton-baptism-worcestershire-blockley-1750-05-06">View 227</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            06 May 1750
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ade0486557483f7e53441/ann-bennett-john-horton-marriage-warwickshire-stratford-upon-avon-1751-03-11">View 228</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann BENNETT
+                <br/>
+                John HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Mar 1750/1
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b3683865574d145885ee7/ann-houghton-baptism-worcestershire-badsey-1751-09-12">View 229</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            12 Sep 1751
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b2bed865574d145848e96/william-horton-martha-whiting-marriage-worcestershire-abbots-morton-1751-10-17">View 230</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HORTON
+                <br/>
+                Martha WHITING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Oct 1751
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Abbots Morton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7e3f493fd1c4c799ce1/john-houghton-ann-brfag-marriage-warwickshire-coughton-1752-03-31">View 231</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+                <br/>
+                Ann BRFAG
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Mar 1752
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6426909ff493fd6e93a954ab/john-houghton-ann-brag-marriage-warwickshire-coughton-1752-03-31">View 232</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+                <br/>
+                Ann BRAG
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Mar 1752
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22bc86557483f79833f3/elizabeth-houghton-burial-warwickshire-arrow-1753-02-18">View 233</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Feb 1753
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6317615ff493fd3ff282672d/elizabeth-houghton-burial-warwickshire-arrow-1753-02-18">View 234</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Feb 1753
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d55118bf493fdfc881776db/thomas-holton-burial-worcestershire-blockley-1753-03-17">View 235</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOLTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            17 Mar 1753
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608abe66f493fdb6da7f8bbd/hester-horton-burial-warwickshire-bidford-on-avon-1753-04-12">View 236</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hester HORTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            12 Apr 1753
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1ab786557483f795173f/samuel-houghton-anne-belcher-marriage-warwickshire-alcester-1753-07-25">View 237</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel HOUGHTON
+                <br/>
+                Anne BELCHER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Jul 1753
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b3684865574d145885f39/absolam-houghton-baptism-worcestershire-badsey-1753-09-09">View 238</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Absolam HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            9 Sep 1753
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b379a865574d14588b8af/absolam-houghton-burial-worcestershire-badsey-1753-10-05">View 239</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Absolam HOUGHTON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            5 Oct 1753
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Badsey : St James :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/664ea18df493fd1459c06b48/samuel-houghton-samuel-houghton-baptism-worcestershire-church-honeybourne-1753-12-26">View 240</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Dec 1753
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Honeybourne : St Ecgwyn :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b29ff865574d145840257/william-horton-baptism-worcestershire-abbots-morton-1755-03-22">View 241</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HORTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Mar 1755
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Abbots Morton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed233ddf493fdb0aab102ec/richard-houghton-elizabeth-barfort-marriage-warwickshire-arrow-1755-07-20">View 242</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HOUGHTON
+                <br/>
+                Elizabeth BARFORT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Jul 1755
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6836f1e48655745105bec074/john-salisbury-elizabeth-horton-marriage-gloucestershire-hinton-on-the-green-1755-10-06">View 243</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SALISBURY
+                <br/>
+                Elizabeth HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Oct 1755
+          </td>
+<td>
+            Gloucestershire
+          </td>
+<td>
+            Hinton on the Green : St Peter :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de7f6b18f7c81ad31e6e0/samuel-showel-hannah-horton-marriage-worcestershire-cleeve-prior-1755-11-29">View 244</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel SHOWEL
+                <br/>
+                Hannah HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Nov 1755
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b6e7b865574d145a2a889/samuel-showel-hannah-horton-marriage-worcestershire-cleeve-prior-1755-11-29">View 245</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel SHOWEL
+                <br/>
+                Hannah HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Nov 1755
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Phillimore's Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

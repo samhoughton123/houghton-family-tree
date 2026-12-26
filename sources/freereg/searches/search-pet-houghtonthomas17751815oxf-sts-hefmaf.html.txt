@@ -1,0 +1,80 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name THOMAS Last Name HOUGHTON Exact Match? No Start Year 1775 End Year 1815 Record Type Marriage Counties Oxfordshire or Staffordshire or Herefordshire We found 2 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/68547f988655747a97316070/thomas-hickston-sarah-eardley-marriage-staffordshire-norton-in-the-moors-1796-02-01">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HICKSTON
+                <br/>
+                Sarah EARDLEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Feb 1796
+          </td>
+<td>
+            Staffordshire
+          </td>
+<td>
+            Norton-in-the-Moors : St Bartholomew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61b55fa3f493fd43bec12a77/thomas-hackton-hannah-wile-marriage-staffordshire-darlaston-1812-12-13">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HACKTON
+                <br/>
+                Hannah WILE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Dec 1812
+          </td>
+<td>
+            Staffordshire
+          </td>
+<td>
+            Darlaston : St Lawrence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>
