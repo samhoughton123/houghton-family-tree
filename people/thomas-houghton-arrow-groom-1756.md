@@ -16,9 +16,9 @@ No claim entered in this graph.
 
 Transcript gives Ann Harbone. Sam reports his grandfather named Ann Harbourne as Thomas’s wife.
 
-[fr-001](../sources/freereg/entries/fr-001.md) · [testimony · Ann Harbourne](../sources/family/testimony.md#ann-harbourne) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
+[fr-001](../sources/freereg/entries/fr-001.md) · [testimony · Ann Harbourne](../sources/family/testimony.md#ann-harbourne) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) · [wcro-arrow-name-check · H pp. 2614 and 12192, banns and marriage](../sources/archives/warwickshire/wcro-arrow-name-check.md) · [wcro-dr0009-4 · 1754–61, manuscript locator](../sources/archives/warwickshire/wcro-dr0009-4.md) · [arrow-witness-comparison · File lines 13 and 32–33, context only](../sources/freereg/searches/arrow-witness-comparison.md) · [fr-5ed233e8f493fdb0aab103ae · Witness comparison, 13 February 1760](../sources/freereg/entries/fr-5ed233e8f493fdb0aab103ae.md)
 
-**Open point**  Neither source establishes the mother at Salford Priors.
+**Open point**  Neither source establishes the mother at Salford Priors. The witness names recur together as a couple in 1760. Check both entries in DR0009/4. The 1733/34 Bidford baptism could also fit the 1751 Coughton or 1760 Bidford bride.
 
 [Investigation Q1](../research/questions.md#q1)
 
@@ -46,7 +46,7 @@ Same first name and approximate period.
 
 **Compare** [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
-**Open point**  Do not collapse the two fathers without resolving the two accounts.
+**Open point**  Do not collapse the two fathers without resolving the two accounts. Compare Stephens and Round in Arrow in 1756 and 1760 with any witnesses named in Salford records. No matching relative has been identified.
 
 [Investigation Q1](../research/questions.md#q1)
 
@@ -56,9 +56,9 @@ Age fits the 1756 wedding.
 
 [fr-002](../sources/freereg/entries/fr-002.md) · [fr-001](../sources/freereg/entries/fr-001.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
-**Compare** [thomas-profile · 2](../sources/family/thomas-profile.md#page-2) · [wcro-salford-early · H p. 12282, alternative Salford baptism](../sources/archives/warwickshire/wcro-salford-early.md) · [midland-houton-1693 · Additional age-compatible candidate at Hartlebury](../sources/guides/midland-houton-1693.md)
+**Compare** [thomas-profile · 2](../sources/family/thomas-profile.md#page-2) · [wcro-salford-early · H p. 12282, alternative Salford baptism](../sources/archives/warwickshire/wcro-salford-early.md) · [midland-houton-1693 · Additional age-compatible candidate at Hartlebury](../sources/guides/midland-houton-1693.md) · [midland-hartlebury-1724-1754 · Alternative baptism, 1729](../sources/guides/midland-hartlebury-1724-1754.md)
 
-**Open point**  No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment. Compare the 1730 Salford Priors baptism of Tho. Houton in C169. Neither baptism identifies the groom.
+**Open point**  No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment. Compare the 1730 Salford Priors baptism of Tho. Houton in C169. Neither baptism identifies the groom. Compare a third baptism in Hartlebury, 1729. Neither a parent nor a link to Arrow is supplied in the Hartlebury name index.
 
 [Investigation Q4](../research/questions.md#q4)
 
@@ -68,9 +68,9 @@ A Salford Priors baptism in 1730 gives a second plausible age for the 1756 Arrow
 
 [wcro-salford-early · H p. 12282](../sources/archives/warwickshire/wcro-salford-early.md) · [fr-001](../sources/freereg/entries/fr-001.md)
 
-**Compare** [fr-002](../sources/freereg/entries/fr-002.md) · [midland-houton-1693 · Additional age-compatible candidate at Hartlebury](../sources/guides/midland-houton-1693.md)
+**Compare** [fr-002](../sources/freereg/entries/fr-002.md) · [midland-houton-1693 · Additional age-compatible candidate at Hartlebury](../sources/guides/midland-houton-1693.md) · [midland-hartlebury-1724-1754 · Alternative baptism, 1729](../sources/guides/midland-hartlebury-1724-1754.md)
 
-**Open point**  No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility.
+**Open point**  No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility. Compare a third baptism in Hartlebury, 1729. Neither a parent nor a link to Arrow is supplied in the Hartlebury name index.
 
 [Investigation Q4](../research/questions.md#q4)
 
@@ -78,3 +78,7 @@ A Salford Priors baptism in 1730 gives a second plausible age for the 1756 Arrow
 
 **1756-06-27 · Arrow**  Holy Trinity. Ann Harbone in the transcript, Harbourne in family recollection.  
 [fr-001](../sources/freereg/entries/fr-001.md) · [testimony · Ann Harbourne](../sources/family/testimony.md#ann-harbourne) · [wcro-bmb-h · SurnamesH.pdf, pp. 2614 and 12192](../sources/archives/warwickshire/wcro-bmb-h.md)
+
+## Family stories
+
+- [Did the wedding witnesses marry each other?](../INTERESTING_FACTS.md#did-the-wedding-witnesses-marry-each-other) · F009

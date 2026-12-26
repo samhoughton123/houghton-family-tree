@@ -1,0 +1,851 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name ANNE Last Name HARBURN Exact Match? No Start Year 1722 End Year 1748 Record Type Baptism Counties Warwickshire or Worcestershire Include Family Members Yes We found 33 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685b5f0c865574d1459adf5b/anne-herbert-baptism-worcestershire-bushley-1722-02-27">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Feb 1721/2
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bushley : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bfde3865574d145dc01b7/anne-harper-baptism-worcestershire-worcester-1722-03-04">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            04 Mar 1721/2
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Worcester : St Alban :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b640f865574d1459dde74/sarah-harper-sarah-harper-baptism-worcestershire-chaddesley-corbett-1722-11-25">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Nov 1722
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Chaddesley Corbett : St Cassian :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65b399d5f493fd2c65c2cb81/ann-herbert-baptism-worcestershire-broadway-1723-05-31">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 May 1723
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Broadway : St Michael and all Angels :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de483b18f7c81ad31b96e/sarah-harborn-sarah-harborn-baptism-worcestershire-cleeve-prior-1723-10-27">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HARBORN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Oct 1723
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a297f86557483f79d246a/elizabeth-harbourn-baptism-warwickshire-barston-1724-01-19">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARBOURN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 Jan 1723/4
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Barston : St Swithin :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bd414865574d145cd4183/anne-harper-baptism-worcestershire-oldswinford-1724-05-29">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 May 1724
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bfd91865574d145dbe714/ann-herbert-baptism-worcestershire-worcester-1725-12-14">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Dec 1725
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Worcester : Angel Street Chapel (Ind) :  Other Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabc586557483f7cfd6f6/anne-harper-baptism-warwickshire-meriden-1726-07-24">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Jul 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60004e19f493fde4fd285722/ann-harper-baptism-warwickshire-shuttington-1726-12-25">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Dec 1726
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Shuttington : St Matthew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de484b18f7c81ad31ba35/-ohn-harborn-ohn-harborn-baptism-worcestershire-cleeve-prior-1727-03-12">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                *ohn HARBORN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            12 Mar 1726/27
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218c86557483f797a201/john-harper-john-harper-baptism-warwickshire-arrow-1728-03-27">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Mar 1728
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e586557483f797ca58/john-harper-baptism-warwickshire-arrow-1728-03-27">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Mar 1728
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a161c86557483f793c400/henry-harper-baptism-warwickshire-alcester-1729-11-02">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Nov 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5cbfaeecf493fd6469e165a2/anna-harper-baptism-worcestershire-blockley-1732-09-">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anna HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            Sep 1732
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b5f10865574d1459ae1aa/anne-harbour-baptism-worcestershire-bushley-1732-09-27">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARBOUR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Sep 1732
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bushley : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a329d86557483f7a1bc05/anne-harburn-baptism-warwickshire-bidford-on-avon-1734-01-27">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARBURN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Jan 1733/34
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabcb86557483f7cfd8b6/william-harper-baptism-warwickshire-meriden-1734-06-07">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            7 Jun 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabcc86557483f7cfd90c/charles-harper-baptism-warwickshire-meriden-1735-09-06">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            6 Sep 1735
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b5f12865574d1459ae298/anne-harbour-baptism-worcestershire-bushley-1735-12-12">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARBOUR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            12 Dec 1735
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bushley : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabcd86557483f7cfd95f/martha-harper-baptism-warwickshire-meriden-1736-12-15">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Martha HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Dec 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5cbfaf12f493fd6469e169b6/sarah-herbert-baptism-worcestershire-blockley-1738-10-29">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Oct 1738
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabce86557483f7cfd9fc/anne-harper-baptism-warwickshire-meriden-1739-01-29">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Jan 1738/9
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e04be33f493fdc7b1ab7ce5/ann-harper-baptism-warwickshire-henley-in-arden-1739-12-27">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Dec 1739
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabd186557483f7cfda89/josiah-harper-baptism-warwickshire-meriden-1740-11-26">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Josiah HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Nov 1740
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabd186557483f7cfdad7/elizabeth-harper-baptism-warwickshire-meriden-1742-01-11">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Jan 1741/2
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabd586557483f7cfdbd8/thomas-harper-baptism-warwickshire-meriden-1744-12-06">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            6 Dec 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a859286557483f7bfed01/elizabeth-herbert-baptism-warwickshire-harbury-1746-06-05">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Jun 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Harbury : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabd786557483f7cfdc5f/james-harper-baptism-warwickshire-meriden-1746-09-14">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Sep 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6087fd6cf493fd7217203ed1/anne-harper-baptism-warwickshire-polesworth-1747-06-18">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Jun 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Polesworth : St Editha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a219286557483f797a5e2/elizabeth-harbour-elizabeth-harbour-baptism-warwickshire-arrow-1747-08-03">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARBOUR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            03 Aug 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21ec86557483f797cfaa/elizabeth-harbour-baptism-warwickshire-arrow-1747-08-08">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARBOUR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Aug 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabd886557483f7cfdcf0/josiah-jefferys-harper-baptism-warwickshire-meriden-1748-02-25">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Josiah Jefferys HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Feb 1747/8
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -1,0 +1,80 @@
+<html><head><meta charset="utf-8"><title>FreeREG • richard hale sarah harris marriage warwickshire arrow 1770 10 13</title></head><body>
+<table>
+<caption>Marriage entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Arrow</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>Holy Trinity</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Marriage date</td>
+<td>13 Oct 1770</td>
+</tr>
+<tr>
+<td>Groom forename</td>
+<td>Richard</td>
+</tr>
+<tr>
+<td>Groom surname</td>
+<td>HALE</td>
+</tr>
+<tr>
+<td>Bride forename</td>
+<td>Sarah</td>
+</tr>
+<tr>
+<td>Bride surname</td>
+<td>HARRIS</td>
+</tr>
+<tr>
+<td>Witness1</td>
+<td>Fardinand STEPHENS</td>
+</tr>
+<tr>
+<td>Witness2</td>
+<td>Henry DEAYSON</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Bride/groom signed X</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Ann Roberts</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>Marybelle</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>73</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

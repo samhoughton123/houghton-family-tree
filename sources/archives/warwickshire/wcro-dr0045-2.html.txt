@@ -1,0 +1,4 @@
+<html><head><meta charset="utf-8"><title>Bidford · DR0045/2 · Register of baptisms, marriages and burials</title></head><body>
+<table><tr><td>DocRefNo</td><td>DR0045/2</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Register of baptisms, marriages and burials</a></td></tr><tr><td>Date</td><td>1711-1737</td></tr></table>
+<table><tr><td>Code</td><td>Set</td></tr><tr><td><a>NA477</a></td><td>/Bidford-on-Avon/Warwickshire/England</td></tr></table>
+</body></html>

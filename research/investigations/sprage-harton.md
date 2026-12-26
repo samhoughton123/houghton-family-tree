@@ -4,6 +4,8 @@
 
 **Two different records could change the answer.** The 1787 marriage entry should tell us whom Mary Sprage married. A surviving set of certificates in the Berkswell land records could help establish what became of Mary Sprag baptised at Maxstoke. Even if the marriage names Thomas, we still have to identify him as the father at Bidford. Keep the [family account](../../sources/family/pages/printed-01.md) as reported and the Maxstoke identification weak.
 
+[Follow the heir and both Bridgets](spragg-heirs.md). The 1841 marriage gives a father and trade to check in CR1694/33.
+
 ## The wedding and the missing banns
 
 The [county index](../../sources/archives/warwickshire/wcro-salford-marriage-check.md) returns Thomas Harton and Mary Sprage separately under Salford Priors marriages in 1787. Thomas Carr and other Marys appear there too. The new [nine-parish comparison](../../sources/archives/warwickshire/wcro-banns-1787.md) found 21 marriage name lines at Salford Priors that year and **no banns lines for any surname**. The same search at Coughton returned 14 banns lines. These counts measure the index, not the number of weddings. No exact match for either Thomas Harton or Mary Sprage appeared among county banns in 1786–88.

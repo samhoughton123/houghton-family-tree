@@ -1,0 +1,709 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HARB* Exact Match? Yes Start Year 1690 End Year 1820 Record Type All County Warwickshire Place Coughton Include Family Members Yes Include Witnesses Yes We found 17 Exact Results and 9 Uncertain Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685a591986557483f7af2ec5/daniel-harborne-susanna-rogers-marriage-warwickshire-coughton-1699-07-16">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Daniel HARBORNE
+                <br/>
+                Susanna ROGERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            16 Jul 1699
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6426909ef493fd6e93a9548e/joseph-phillips-ann-harbone-marriage-warwickshire-coughton-1751-10-24">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PHILLIPS
+                <br/>
+                Ann HARBONE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Oct 1751
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7e2f493fd1c4c799cc5/joseph-phillips-ann-harbone-marriage-warwickshire-coughton-1751-10-24">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PHILLIPS
+                <br/>
+                Ann HARBONE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Oct 1751
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64eafd44f493fd60210450e5/mary-harbidge-burial-warwickshire-coughton-1753-11-09">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HARBIDGE
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Nov 1753
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6415b0c6f493fdb6cc950031/henry-harbidge-elizabeth-sheriff-marriage-warwickshire-coughton-1773-01-02">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HARBIDGE
+                <br/>
+                Elizabeth SHERIFF
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Jan 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64eafd59f493fd6021045611/elizabeth-harbidge-burial-warwickshire-coughton-1775-04-23">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARBIDGE
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Apr 1775
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64c761bff493fd858a3ea8b7/hanry-harbidge-baptism-warwickshire-coughton-1778-03-08">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hanry HARBIDGE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Mar 1778
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64c761c0f493fd858a3ea923/joseph-harbidge-baptism-warwickshire-coughton-1779-04-11">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HARBIDGE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Apr 1779
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6415b0cbf493fdb6cc950196/henry-harbidge-rebeckah-kendrick-marriage-warwickshire-coughton-1780-04-06">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HARBIDGE
+                <br/>
+                Rebeckah KENDRICK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Apr 1780
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64eafd5ef493fd6021045729/joseph-harbridge-burial-warwickshire-coughton-1780-08-09">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HARBRIDGE
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Aug 1780
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64c761c2f493fd858a3ea9af/eleanor-harbidge-baptism-warwickshire-coughton-1780-08-20">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Eleanor HARBIDGE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Aug 1780
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6415b0d0f493fdb6cc95036b/richard-williams-mary-harber-marriage-warwickshire-coughton-1790-01-05">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard WILLIAMS
+                <br/>
+                Mary HARBER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Jan 1790
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64eafd6cf493fd6021045a08/william-harbidge-burial-warwickshire-coughton-1796-12-23">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARBIDGE
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Dec 1796
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64eafd6cf493fd6021045a0b/elizabeth-harbidge-burial-warwickshire-coughton-1796-12-27">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARBIDGE
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            27 Dec 1796
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64eafd6df493fd6021045a4d/henry-harbidge-burial-warwickshire-coughton-1798-06-28">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HARBIDGE
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Jun 1798
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64088308f493fd283611feb5/john-knight-sarah-harbige-marriage-warwickshire-coughton-1804-12-26">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John KNIGHT
+                <br/>
+                Sarah HARBIGE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Dec 1804
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63aaae0ff493fd1145682819/william-henry-harbutt-baptism-warwickshire-coughton-1808-01-31">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William Henry HARBUTT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 Jan 1808
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/642690a5f493fd6e93a9569b/john-canning-ann-waters-marriage-warwickshire-coughton-1762-09-06">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John CANNING
+                <br/>
+                Ann WATERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Sep 1762
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a58e786557483f7af1c92/-burial-warwickshire-coughton-1699-07-06">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                ? ?
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 Jul 1699
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591986557483f7af2ebc/-elizabeth-blackwell-marriage-warwickshire-coughton-1697-">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                ? ?
+                <br/>
+                Elizabeth BLACKWELL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            * * 1697
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591c86557483f7af2fa7/henry-perkes-mary-marriage-warwickshire-coughton-1727-08-06">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry PERKES
+                <br/>
+                Mary ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Aug 1727
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591d86557483f7af2fd4/thos-read-sarah-marriage-warwickshire-coughton-1733-09-03">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos READ
+                <br/>
+                Sarah ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Sep 1733
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591d86557483f7af2ffb/joseph-fulford-marriage-warwickshire-coughton-1740-02-03">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph FULFORD
+                <br/>
+                ? ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Feb 1739/40
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591e86557483f7af3043/-jane-harrison-marriage-warwickshire-coughton-1744-">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                ? ?
+                <br/>
+                Jane HARRISON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            * * 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a591f86557483f7af3072/-elizh-bagshawe-marriage-warwickshire-coughton-1746-">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                ? ?
+                <br/>
+                Elizh BAGSHAWE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            * * 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a592086557483f7af30c9/-hale-marriage-warwickshire-coughton-1747-10-">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                ? ?
+                <br/>
+                ? HALE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            * Oct 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -1,0 +1,9 @@
+" ;2;2;1850",
+"43;Felton;Emma;;0;Birmingham;16;360;15920482:1492",
+"62;Hinton;Mary%20Anne; ;;;;;15931263:2235",
+"43;Jennens;Harriet; ;;;;;15935908:3144",
+"62;Lissemore;John; ;;;;;15941768:2217",
+"43;Machin;; ;;;;;15943015:2805",
+"42;Perrins;Edward%20Robinson; ;;;;;15952919:2594",
+"43;Whitlaw;Mary%20Louisa; ;;;;;15975071:0589",
+"42;Woodward;Joseph; ;;;;;15977971:5779"

@@ -1,0 +1,222 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name JOHN Exact Match? Yes Start Year 1761 End Year 1761 Record Type Baptism County Warwickshire Place Bidford on Avon Include Family Members Yes We found 8 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/608ac0f0f493fdb6da7f9de3/ann-osbon-baptism-warwickshire-bidford-on-avon-1761-04-25">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann OSBON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Apr 1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0f0f493fdb6da7f9de8/francis-bollard-baptism-warwickshire-bidford-on-avon-1761-05-17">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Francis BOLLARD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 May 1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0f0f493fdb6da7f9ded/john-atkins-baptism-warwickshire-bidford-on-avon-1761-05-31">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John ATKINS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 May 1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a33d886557483f7a280e1/baptism-warwickshire-bidford-on-avon-1761-09-27">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+</td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Sep 1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0f0f493fdb6da7f9dcf/john-sack-baptism-warwickshire-bidford-on-avon-1761-10-11">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SACK?
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Oct 1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0f0f493fdb6da7f9e1e/john-sack-baptism-warwickshire-bidford-on-avon-1761-10-11">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SACK
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Oct 1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0f0f493fdb6da7f9e28/john-wotton-baptism-warwickshire-bidford-on-avon-1761-11-15">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John WOTTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Nov 1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0f0f493fdb6da7f9e32/john-farmer-baptism-warwickshire-bidford-on-avon-1761-12-27">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John FARMER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Dec 1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

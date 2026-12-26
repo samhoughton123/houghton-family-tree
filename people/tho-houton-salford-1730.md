@@ -42,9 +42,9 @@ A Salford Priors baptism in 1730 gives a second plausible age for the 1756 Arrow
 
 [wcro-salford-early · H p. 12282](../sources/archives/warwickshire/wcro-salford-early.md) · [fr-001](../sources/freereg/entries/fr-001.md)
 
-**Compare** [fr-002](../sources/freereg/entries/fr-002.md) · [midland-houton-1693 · Additional age-compatible candidate at Hartlebury](../sources/guides/midland-houton-1693.md)
+**Compare** [fr-002](../sources/freereg/entries/fr-002.md) · [midland-houton-1693 · Additional age-compatible candidate at Hartlebury](../sources/guides/midland-houton-1693.md) · [midland-hartlebury-1724-1754 · Alternative baptism, 1729](../sources/guides/midland-hartlebury-1724-1754.md)
 
-**Open point**  No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility.
+**Open point**  No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility. Compare a third baptism in Hartlebury, 1729. Neither a parent nor a link to Arrow is supplied in the Hartlebury name index.
 
 [Investigation Q4](../research/questions.md#q4)
 

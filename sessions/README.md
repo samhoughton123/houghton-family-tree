@@ -2,7 +2,8 @@
 
 [Next steps](../NEXT_STEPS.md) · [Template](TEMPLATE.md) · [Log](../research/log.md)
 
-- **Latest** · [2026-12-26 · Salford register comparisons and visit plan](2026-12-26-12.md)
+- **Latest** · [2026-12-26 · Which Ann married at Arrow?](2026-12-26-13.md)
+- [2026-12-26 · Salford register comparisons and visit plan](2026-12-26-12.md)
 - [2026-12-26 · St Matthew’s visit and local families](2026-12-26-11.md)
 - [26 December 2026 · St Matthew’s registers and accounts](2026-12-26-10.md)
 - [26 December 2026 · Dunnington Heath enclosure](2026-12-26-09.md)

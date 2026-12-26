@@ -1,0 +1,33 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Kirby",
+    "Civil Parish": "Allesley",
+    "Piece": "1136",
+    "Enumeration District": "9",
+    "Folio": "33",
+    "Page": "8",
+    "House or Street Name": "Corley Moor"
+  },
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ],
+  "rows": [
+    [
+      "SPRAGG",
+      "Bridget",
+      "F",
+      "60",
+      "Independent",
+      "Warwickshire",
+      ""
+    ]
+  ]
+}

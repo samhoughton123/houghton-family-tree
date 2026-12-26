@@ -4,6 +4,10 @@
 
 **St Matthew’s visit** · [Print the checklist](reports/salford/st-matthew-visit.pdf). **Priority 1** is the 1759 baptism in DR0399/2 and 1787 marriage in /4 on microfilm. **Priority 2** is /38 for receipts, /253 and /254 for contributors. [Other local households](research/investigations/tenants-and-rates.md) give possible comparisons. No payment by Thomas has been verified.
 
+**Which Ann?** [The witnesses at Arrow](research/investigations/arrow-witnesses.md) may themselves have married in 1760. A different wedding in Bidford that year gives Anne Harburn, baptised in 1733/34, a competing identity as Ann Daniel. [Elisha’s probate search](research/investigations/salford-probate.md) could settle the bride’s identity. The 1759 baptism remains essential for maternity.
+
+[Hartlebury school accounts](research/investigations/hartlebury.md) give a possible family there an occupation to test. [John Lissimore’s father](research/investigations/spragg-heirs.md) gives the Spragg inheritance search a named relative. Neither establishes descent.
+
 **A local alternative to Bayton** · [Tho. Houton was indexed in Salford Priors in 1730](research/investigations/salford-1730.md). John Houton and Rachel Dofin have individual marriage lines there in 1729. Neither the spouses, the child’s parents nor his identity as the Arrow groom have been verified.
 
 **Other evidence** · [The younger Studley household](research/investigations/studley-younger.md) is easier to trace through George. [Bidford baptisms](research/investigations/charles-elizabeth.md) now support six additional children of a Charles and Elizabeth, including two baptised before the reported wedding. [Two Jane Pitt weddings](research/investigations/bayton-kinlet.md) complicate the 1723 index match. No earlier ancestor has been added.

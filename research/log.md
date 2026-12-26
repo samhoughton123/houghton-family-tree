@@ -97,3 +97,9 @@ Ranked St Matthew’s books by the question they can answer. Recorded six change
 Moved the two register searches to Priority 1 for the Warwick visit. Added separate John Houton and Rachel Dofin marriage index entries and a 1730 baptism. C166–169 test the proposed links. The Bayton child in C027 remains distinct.
 
 The [Coughton court references](investigations/coughton-licence-1748.md), [Spragg pedigree lead](investigations/sprage-harton.md) and [Bayton collateral research](investigations/bayton-households.md) remain open. Page 4 of the pack compares all eleven indexed baptisms in the proposed 1730–46 group. No household is inferred from the forenames alone.
+
+## 26 December 2026 · Wedding witnesses, namesakes and inheritance
+
+[Handover](../sessions/2026-12-26-13.md) · [Three possible brides](investigations/arrow-witnesses.md) · [Worcester probate](investigations/salford-probate.md) · [School accounts](investigations/hartlebury.md) · [Spragg descendants](investigations/spragg-heirs.md)
+
+The 1756 witnesses’ names occur together in 1760. Bidford entries 39 and 40 share witnesses. Added comparisons to C023, C025–27, C055 and C169 and preserved alternatives without changing a grade. No proof of the mother at Salford Priors or the groom’s origin.

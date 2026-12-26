@@ -6,6 +6,7 @@
 |---|---|---|
 | [FreeCEN · 1841 · Bidford · Bidford John](cen-1841-bidford-john.md) | [`cen-1841-bidford-john`](cen-1841-bidford-john.txt) | Context |
 | [FreeCEN · 1841 · Bidford · Bidford Thos](cen-1841-bidford-thos.md) | [`cen-1841-bidford-thos`](cen-1841-bidford-thos.txt) | Context |
+| [FreeCEN · 1841 · Bridget Spragg at Corley Moor](cen-1841-bridget-spragg.md) | [`cen-1841-bridget-spragg`](cen-1841-bridget-spragg.txt) | Context |
 | [FreeCEN · 1841 · Salford Priors · Dunnington](cen-1841-dunnington.md) | [`cen-1841-dunnington`](cen-1841-dunnington.txt) | Context |
 | [FreeCEN · 1841 · Bidford · George](cen-1841-george.md) | [`cen-1841-george`](cen-1841-george.txt) | Context |
 | [FreeCEN · 1841 · Exhall · Grafton Joseph](cen-1841-grafton-joseph.md) | [`cen-1841-grafton-joseph`](cen-1841-grafton-joseph.txt) | Context |

@@ -73,10 +73,14 @@
   {
     "id": "AR1756",
     "question": "Q1",
-    "record": "Arrow marriage entry and banns, 27 June 1756",
+    "record": "Holy Trinity, Arrow DR0009/4 on microfilm. Compare banns and marriage on 27 June 1756 with the witnesses’ possible marriage on 13 February 1760.",
     "available_in": [
       "fr-001",
-      "thomas-profile"
+      "thomas-profile",
+      "wcro-dr0009-4",
+      "wcro-arrow-name-check",
+      "arrow-witness-comparison",
+      "fr-5ed233e8f493fdb0aab103ae"
     ],
     "claims": [
       "C025",
@@ -512,6 +516,25 @@
     ],
     "claims": [
       "C055"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "BF1734",
+    "question": "Q1",
+    "record": "Bidford DR0045/2, baptisms 1731 and 1733/34. Compare DR0045/5 entries 39 and 40, November 1760. Test Ann Daniel against the 1756 bride before assigning parents.",
+    "available_in": [
+      "wcro-dr0045-2",
+      "wcro-dr0045-5",
+      "fr-685a329d86557483f7a1bc05",
+      "fr-60717ab0f493fdbcef953ae9",
+      "fr-5fea33fef493fd3ce52a5fc4",
+      "fr-5fea33fef493fd3ce52a5fcc"
+    ],
+    "claims": [
+      "C023",
+      "C025"
     ],
     "status": "missing",
     "obtained_as": []

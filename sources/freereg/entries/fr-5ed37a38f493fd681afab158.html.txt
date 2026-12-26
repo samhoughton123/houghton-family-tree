@@ -1,0 +1,76 @@
+<html><head><meta charset="utf-8"><title>FreeREG • ralph crow mary harbourn marriage warwickshire arrow 1724 12 27</title></head><body>
+<table>
+<caption>Marriage entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Arrow</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>Holy Trinity</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Marriage date</td>
+<td>27 Dec 1724</td>
+</tr>
+<tr>
+<td>Groom forename</td>
+<td>Ralph</td>
+</tr>
+<tr>
+<td>Groom surname</td>
+<td>CROW</td>
+</tr>
+<tr>
+<td>Groom parish</td>
+<td>Arrow</td>
+</tr>
+<tr>
+<td>Bride forename</td>
+<td>Mary</td>
+</tr>
+<tr>
+<td>Bride surname</td>
+<td>HARBOURN</td>
+</tr>
+<tr>
+<td>Bride parish</td>
+<td>Alcester</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Amanda Williams</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>Amanda Williams</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>47</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

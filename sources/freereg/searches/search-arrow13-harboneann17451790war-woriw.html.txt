@@ -1,0 +1,182 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name ANN Last Name HARBONE Exact Match? Yes Start Year 1745 End Year 1790 Record Type All Counties Warwickshire or Worcestershire Include Family Members Yes Include Witnesses Yes We found 6 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/6426909ef493fd6e93a9548e/joseph-phillips-ann-harbone-marriage-warwickshire-coughton-1751-10-24">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PHILLIPS
+                <br/>
+                Ann HARBONE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Oct 1751
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7e2f493fd1c4c799cc5/joseph-phillips-ann-harbone-marriage-warwickshire-coughton-1751-10-24">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PHILLIPS
+                <br/>
+                Ann HARBONE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Oct 1751
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed233dff493fdb0aab10317/thomas-houghton-ann-harbone-marriage-warwickshire-arrow-1756-06-27">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+                <br/>
+                Ann HARBONE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Jun 1756
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a798e86557483f7bb37b8/ann-harbone-baptism-warwickshire-fillongley-1760-04-08">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARBONE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Apr 1760
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fillongley : St Mary and All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae8d486557483f7e946f3/anne-harbone-baptism-warwickshire-temple-balsall-1764-10-26">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARBONE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Oct 1764
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Temple Balsall : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d3ef1b1f493fd20fa7b5c08/richard-harbone-baptism-warwickshire-solihull-1765-02-24">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HARBONE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Feb 1765
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

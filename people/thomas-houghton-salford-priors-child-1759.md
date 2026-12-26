@@ -40,7 +40,7 @@ Thomas profile assigns a son born about 1759 to this couple.
 
 **Compare** [family-history · 1](../sources/family/family-history.md#printed-page-1)
 
-**Open point**  Arrow establishes a wedding only.
+**Open point**  Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test.
 
 [Investigation Q1](../research/questions.md#q1)
 

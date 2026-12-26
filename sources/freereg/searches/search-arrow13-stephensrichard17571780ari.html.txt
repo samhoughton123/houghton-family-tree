@@ -1,0 +1,480 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name RICHARD Last Name STEPHENS Exact Match? Yes Start Year 1757 End Year 1780 Record Type All County Warwickshire Place Arrow Include Family Members Yes We found 18 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5ed233e8f493fdb0aab103b4/richard-stephens-ann-round-marriage-warwickshire-arrow-1760-02-13">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard STEPHENS
+                <br/>
+                Ann ROUND
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Feb 1760
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed233e8f493fdb0aab103ae/richard-stephens-ann-round-marriage-warwickshire-arrow-1760-02-13">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard STEPHENS
+                <br/>
+                Ann ROUND
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Feb 1760
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a219686557483f797a8d2/elizabeth-stephens-elizabeth-stephens-baptism-warwickshire-arrow-1761-01-24">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth STEPHENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Jan 1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21ef86557483f797d2a7/elizabeth-stephens-baptism-warwickshire-arrow-1761-01-24">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth STEPHENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Jan 1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a219686557483f797a93e/ann-stephens-ann-stephens-baptism-warwickshire-arrow-1763-07-10">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann STEPHENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Jul 1763
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21f086557483f797d317/ann-stephens-baptism-warwickshire-arrow-1763-07-10">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann STEPHENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Jul 1763
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a219686557483f797a9a0/mary-stephens-mary-stephens-baptism-warwickshire-arrow-1765-07-10">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary STEPHENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Jul 1765
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21f086557483f797d384/mary-stephens-baptism-warwickshire-arrow-1765-07-10">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary STEPHENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Jul 1765
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a219786557483f797a9d3/william-stephens-william-stephens-baptism-warwickshire-arrow-1767-11-17">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William STEPHENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Nov 1767
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21f086557483f797d3bb/william-stephens-baptism-warwickshire-arrow-1767-11-17">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William STEPHENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Nov 1767
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a219786557483f797a9fc/sarah-stephens-sarah-stephens-baptism-warwickshire-arrow-1770-02-28">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah STEPHENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Feb 1770
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21f086557483f797d3e9/sarah-stephens-baptism-warwickshire-arrow-1770-02-28">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah STEPHENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Feb 1770
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63372c84f493fd2e6fa1d6b5/-stephens-burial-warwickshire-arrow-1771-09-11">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                 STEPHENS
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Sep 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22bf86557483f798350d/not-given-stephens-burial-warwickshire-arrow-1771-09-11">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                not given STEPHENS
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Sep 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21f186557483f797d435/mary-stephens-baptism-warwickshire-arrow-1771-12-09">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary STEPHENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Dec 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a219786557483f797aa4a/mary-stephens-mary-stephens-baptism-warwickshire-arrow-1771-12-09">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary STEPHENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Dec 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63372c85f493fd2e6fa1d703/richard-stephens-burial-warwickshire-arrow-1776-09-11">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard STEPHENS
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Sep 1776
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22c086557483f7983556/richard-stephens-burial-warwickshire-arrow-1776-09-21">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard STEPHENS
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            21 Sep 1776
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

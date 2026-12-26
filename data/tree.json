@@ -1642,7 +1642,7 @@
           "locator": "1"
         }
       ],
-      "gap": "Arrow establishes a wedding only.",
+      "gap": "Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test.",
       "question": "Q1"
     },
     {
@@ -1686,10 +1686,26 @@
         {
           "source": "thomas-profile",
           "locator": "1"
+        },
+        {
+          "source": "wcro-arrow-name-check",
+          "locator": "H pp. 2614 and 12192, banns and marriage"
+        },
+        {
+          "source": "wcro-dr0009-4",
+          "locator": "1754–61, manuscript locator"
+        },
+        {
+          "source": "arrow-witness-comparison",
+          "locator": "File lines 13 and 32–33, context only"
+        },
+        {
+          "source": "fr-5ed233e8f493fdb0aab103ae",
+          "locator": "Witness comparison, 13 February 1760"
         }
       ],
       "counterevidence": [],
-      "gap": "Neither source establishes the mother at Salford Priors.",
+      "gap": "Neither source establishes the mother at Salford Priors. The witness names recur together as a couple in 1760. Check both entries in DR0009/4. The 1733/34 Bidford baptism could also fit the 1751 Coughton or 1760 Bidford bride.",
       "question": "Q1"
     },
     {
@@ -1715,7 +1731,7 @@
           "locator": "1"
         }
       ],
-      "gap": "Do not collapse the two fathers without resolving the two accounts.",
+      "gap": "Do not collapse the two fathers without resolving the two accounts. Compare Stephens and Round in Arrow in 1756 and 1760 with any witnesses named in Salford records. No matching relative has been identified.",
       "question": "Q1"
     },
     {
@@ -1751,9 +1767,13 @@
         {
           "source": "midland-houton-1693",
           "locator": "Additional age-compatible candidate at Hartlebury"
+        },
+        {
+          "source": "midland-hartlebury-1724-1754",
+          "locator": "Alternative baptism, 1729"
         }
       ],
-      "gap": "No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment. Compare the 1730 Salford Priors baptism of Tho. Houton in C169. Neither baptism identifies the groom.",
+      "gap": "No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment. Compare the 1730 Salford Priors baptism of Tho. Houton in C169. Neither baptism identifies the groom. Compare a third baptism in Hartlebury, 1729. Neither a parent nor a link to Arrow is supplied in the Hartlebury name index.",
       "question": "Q4"
     },
     {
@@ -2426,6 +2446,14 @@
         {
           "source": "wcro-cr1694-33",
           "locator": "Collateral search lead only"
+        },
+        {
+          "source": "fr-62f47205f493fdd599045938",
+          "locator": "1841 marriage, collateral investigation only"
+        },
+        {
+          "source": "fr-5dd4fa2df493fd31540ad19f",
+          "locator": "1852 burial, collateral investigation only"
         }
       ],
       "counterevidence": [
@@ -2438,7 +2466,7 @@
           "locator": ""
         }
       ],
-      "gap": "The 1844 woman is now a poor match for the census. The marriage and origin remain unknown. An infant baptised in June 1771 would still have been about 14 or 15 at Nancey’s baptism. Inspect the family certificates supporting Bridget Spragg’s heir, CR1694/33, with CR1694/29. No sibling or heir link to Mary established.",
+      "gap": "The 1844 woman is now a poor match for the census. The marriage and origin remain unknown. An infant baptised in June 1771 would still have been about 14 or 15 at Nancey’s baptism. Inspect the family certificates supporting Bridget Spragg’s heir, CR1694/33, with CR1694/29. No sibling or heir link to Mary established. John Lissimore of Small Heath named Peter, a gardener, as his father. The older Mary in his household is unidentified. An adult Bridget Spragg was buried at Allesley in 1852. Check the heir certificates against both families.",
       "question": "Q2"
     },
     {
@@ -5086,9 +5114,13 @@
         {
           "source": "midland-houton-1693",
           "locator": "Additional age-compatible candidate at Hartlebury"
+        },
+        {
+          "source": "midland-hartlebury-1724-1754",
+          "locator": "Alternative baptism, 1729"
         }
       ],
-      "gap": "No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility.",
+      "gap": "No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility. Compare a third baptism in Hartlebury, 1729. Neither a parent nor a link to Arrow is supplied in the Hartlebury name index.",
       "question": "Q4"
     }
   ],

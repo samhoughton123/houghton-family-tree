@@ -1,0 +1,30 @@
+Year	Reference	URL	Retrieved SHA-256
+1729	008.7 BA3585/457	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F457	9fb40c9b1aaa6ddc14b12c16133a2cf2b4cdbadf60f391c97ae9bac59cf70237
+1729	008.7 BA3585/458	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F458	53fc330944e638aecb4b76f228d0e0b09024598f8d95b3d5d982b4995cf185bf
+1729	008.7 BA3585/459a and 459b	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F459	da2353db9996d3190f4113173130ce4fb7c4343386439e715a2fa563932b1de4
+1729	008.7 BA3585/460	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F460	9982bed9ddcb5a2480200cacf4419b426af7b097bce78bd52d1f5be08d189b68
+1729	008.7 BA3585/461	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F461	b1fd7ee82e199e0fd0618f79d441d3a27f8367421d22f34e8a98a9207532ff64
+1729	008.7 BA3585/462	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F462	596ab666ec288aade33fce07d07252dfcd9ee7041a58a7c4b746123db7320960
+1729	008.7 BA3585/463	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F463	44438f28ae5401407d42e35c4c83514ea440f9b95dd600972d7dbbd26cabde95
+1729	008.7 BA3585/464	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F464	c522c343396f5f9d36779e8db55e5824afd2f4f3ffd31be60ca0269097b818bb
+1730	008.7 BA3585/465a and 465b	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F465	7d4920533eaa0fb944525c1473318e0b9c68dd6b55eb2b9b74bb256e68bdea3e
+1730	008.7 BA3585/466	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F466	ec16fa307df137dbb688d77b57fa7bab6b92cd975dc8ca6d7ae46a62484e8a3e
+1730	008.7 BA3585/467	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F467	ab2653604c6870b899514ee40ff4280e6267f791d19a08b73e7920ca95e4bee0
+1772	008.7 BA3585/551	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F551	0578b508d6b18acad59c66b3442593b7b2294e29f0574de26f85f44e61fc8cfd
+1772	008.7 BA3585/552	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F552	88bc30b3c2aa8d3ddb24972081d2aca45a595ae144cdd531d2bd637090353f60
+1773	008.7 BA3585/553	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F553	56a6d3b080b000a910093dc62cc75ea4e585f2fd990b1e1b430e1ceff686ec4b
+1773	008.7 BA3585/554	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F554	edf536f3d6a073fb35443e945e3033e3f526f01a8927e3fa8d530f01940f930b
+1776	008.7 BA3585/559	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F559	58433fa1e1463a63c97e90f9bf1a1502523e7b60a94a48c6d24a10e39d2809e6
+1776	008.7 BA3585/560	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F560	ef33ac3ed83ec0c64e7baa78ed0e1a8fc1efb76bc20f1a5fe6a711e26a4b72a6
+1777	008.7 BA3585/561	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F561	6376aabf04fea141ee1e6be64d9dca29d1e88d4df1cf381cd6291fc01dbf0c5f
+1777	008.7 BA3585/562	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F562	aaea7fcd3a4957dda7277748784375e008c151eb4249c3f1b66e978908d59b34
+1785	008.7 BA3585/577	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F577	9d23755c75ee60a60d8e9ccc856431c934abf29c1e784090e764ada9c68ff2ab
+1785	008.7 BA3585/578	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F578	229918b7a546cbdf1e12dd585d284549f7aad6c6494b7b2377633b18b0661b12
+1792	008.7 BA3585/591	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F591	851f817b50c1377c3395d3331344dd14c97518666327187fca724b3c4f1f28bb
+1792	008.7 BA3585/592	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F592	93f1219d7f821d97130c75dc6d39a02fd088b25a1f92654bd82e10c073f79084
+1793	008.7 BA3585/593	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F593	f1570228132544f29124f2d1aee6d92f92f79525d40c8683f02a72632df5a068
+1793	008.7 BA3585/594	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F594	177214a6cb5b04330d16e3d55d8b9dd093cb33ae98acf4ef9144bd50aab2657f
+1794	008.7 BA3585/595	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F595	703e9362191c1d9ac89cd48433b8a8fe05da2c9a00185ed112bab522ef9b2452
+1794	008.7 BA3585/596	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F596	355a7e4db09bbd307b53421e08444d7d19dc15f9974319212d4a082f9080d579
+1811	008.7 BA3585/629	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F629	71ab02c9493d22a1de32f8f4a1fb723e95d8625a5e26e41ff0d5fb2af4b82dbc
+1811	008.7 BA3585/630	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F630	9657011d6f41c5ed4b7b1dd8c44110a42a8dea598838f86244e26098dcb71258

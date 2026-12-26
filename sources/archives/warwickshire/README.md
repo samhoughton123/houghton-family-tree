@@ -8,9 +8,15 @@
 | [Monumental inscription index · Salford Priors and Bidford](mi-salford-bidford.md) | [`mi-salford-bidford`](mi-salford-bidford.txt) | Context |
 | [Warwickshire freeholders’ poll · October 1774 · printed 1775](poll-1774-warwickshire.md) | [`poll-1774-warwickshire`](poll-1774-warwickshire.txt) | Context |
 | [Warwickshire Stray Marriages • Houghton](war-stray-houghton.md) | [`war-stray-houghton`](war-stray-houghton.txt) | Context |
+| [Warwickshire apprentices and masters · 1710–1760](warks-apprentices-1710.md) | [`warks-apprentices-1710`](warks-apprentices-1710.txt) | Context |
+| [Coventry apprentices · 1781–1882](warks-coventry-apprentices.md) | [`warks-coventry-apprentices`](warks-coventry-apprentices.txt) | Context |
+| [Warwickshire Probates Index · Houghton check](warks-probate-volunteers.md) | [`warks-probate-volunteers`](warks-probate-volunteers.txt) | Context |
+| [Wills in Warwickshire and surrounds · surname check](warks-will-index.md) | [`warks-will-index`](warks-will-index.txt) | Context |
 | [WCRO tithe map names · Salford Priors, Bidford and Studley](wart-tithe-salford.md) | [`wart-tithe-salford`](wart-tithe-salford.txt) | Context |
 | [Great Alne • other Mary Spragg marriage lead](wcro-alne-spragg.md) | [`wcro-alne-spragg`](wcro-alne-spragg.txt) | Context |
+| [Arrow, Bidford, Coughton and Salford Priors • namesake checks](wcro-arrow-name-check.md) | [`wcro-arrow-name-check`](wcro-arrow-name-check.txt) | [C025](../../../research/claims.md#c025) |
 | [Banns and marriage index coverage around Salford Priors, 1786–88](wcro-banns-1787.md) | [`wcro-banns-1787`](wcro-banns-1787.txt) | [C019](../../../research/claims.md#c019) |
+| [WCRO · CR2028/box 47/3/3a-d · Settlement of the Barton estate at Bidford](wcro-barton-1789.md) | [`wcro-barton-1789`](wcro-barton-1789.txt) | Context |
 | [Warwickshire parish index · surnames D · selected Salford Priors and nearby entries](wcro-bmb-d.md) | [`wcro-bmb-d`](wcro-bmb-d.txt) | [E092](../../../research/events.md#e092) |
 | [Salford Priors · parish index checks for the 1841 households](wcro-bmb-dunnington.md) | [`wcro-bmb-dunnington`](wcro-bmb-dunnington.txt) | Context |
 | [Warwickshire parish index · surnames H · selected Salford Priors and nearby entries](wcro-bmb-h.md) | [`wcro-bmb-h`](wcro-bmb-h.txt) | [C019](../../../research/claims.md#c019), [E032](../../../research/events.md#e032), [E034](../../../research/events.md#e034), [E039](../../../research/events.md#e039), [E040](../../../research/events.md#e040), [E092](../../../research/events.md#e092) |
@@ -49,12 +55,24 @@
 | [Warwickshire County Record Office · CR2028/box 26/3/1 · Settlement of houses at Bidford](wcro-cr2028-box-26-3-1.md) | [`wcro-cr2028-box-26-3-1`](wcro-cr2028-box-26-3-1.html.txt) | Context |
 | [Warwickshire County Record Office · CR2028/box 26/6/2 · Will of Thomas Sorrill of Dunnington Heath, Salford Priors, blacksmith](wcro-cr2028-box-26-6-2.md) | [`wcro-cr2028-box-26-6-2`](wcro-cr2028-box-26-6-2.html.txt) | Context |
 | [Warwickshire County Record Office · CR2028/box 49/1/1 · Rent account book for Skipwith estate](wcro-cr2028-box-49-1-1.md) | [`wcro-cr2028-box-49-1-1`](wcro-cr2028-box-49-1-1.html.txt) | Context |
+| [North Littleton · CR2028/box6/Bdle3/8 · Conveyance by Elisha Harborne  to Thomas Johns of property in North Littleton](wcro-cr2028-box6-bdle3-8.md) | [`wcro-cr2028-box6-bdle3-8`](wcro-cr2028-box6-bdle3-8.html.txt) | Context |
 | [Warwickshire County Record Office · CR2191/3 · Day book of a market gardener (Jesse Houghton of Bidford?)](wcro-cr2191-3.md) | [`wcro-cr2191-3`](wcro-cr2191-3.html.txt) | [E082](../../../research/events.md#e082) |
 | [Warwickshire County Record Office · CR2191/4 · Agreement for erection of a cottage adjoining the Stone Barn, Bidford-on-Avon, bet…](wcro-cr2191-4.md) | [`wcro-cr2191-4`](wcro-cr2191-4.html.txt) | [E082](../../../research/events.md#e082) |
 | [WCRO · Miscellaneous papers · CR2499/30/1–9](wcro-cr2499-30-1-9.md) | [`wcro-cr2499-30-1-9`](wcro-cr2499-30-1-9.txt) | Context |
 | [Warwickshire County Record Office · CR3603/Part III · Abridgement of an abstract of Sir Thomas George Skipwith's title to the manor of Salford…](wcro-cr3603-part-iii.md) | [`wcro-cr3603-part-iii`](wcro-cr3603-part-iii.html.txt) | Context |
+| [Holy Trinity, Arrow · DR0009 · PARISH OF HOLY TRINITY, ARROW](wcro-dr0009.md) | [`wcro-dr0009`](wcro-dr0009.html.txt) | Context |
+| [Holy Trinity, Arrow · DR0009/12 · Register of banns of marriage](wcro-dr0009-12.md) | [`wcro-dr0009-12`](wcro-dr0009-12.html.txt) | Context |
+| [Holy Trinity, Arrow · DR0009/13 · Account book](wcro-dr0009-13.md) | [`wcro-dr0009-13`](wcro-dr0009-13.html.txt) | Context |
+| [Holy Trinity, Arrow · DR0009/14 · Account book - Churchwarden, Parochial, Constable and other Parochial Officers](wcro-dr0009-14.md) | [`wcro-dr0009-14`](wcro-dr0009-14.html.txt) | Context |
+| [Holy Trinity, Arrow · DR0009/3 · Register of baptisms, 1715-1780; marriages, 1715-1754; burials, 1715-1780](wcro-dr0009-3.md) | [`wcro-dr0009-3`](wcro-dr0009-3.html.txt) | Context |
+| [Holy Trinity, Arrow · DR0009/4 · Register of marriages](wcro-dr0009-4.md) | [`wcro-dr0009-4`](wcro-dr0009-4.html.txt) | [C025](../../../research/claims.md#c025) |
+| [Holy Trinity, Arrow · DR0009/5 · Register of marriages, 1765-1768; burials, 1701-1751.](wcro-dr0009-5.md) | [`wcro-dr0009-5`](wcro-dr0009-5.html.txt) | Context |
+| [Holy Trinity, Arrow · DR0009/6 · Register of marriages, 1761-1812; banns of marriage, 1761-1815](wcro-dr0009-6.md) | [`wcro-dr0009-6`](wcro-dr0009-6.html.txt) | Context |
 | [Exhall with Wixford · DR0017/4 · Register of baptisms, burials and marriages](wcro-dr0017-4.md) | [`wcro-dr0017-4`](wcro-dr0017-4.html.txt) | Context |
 | [Exhall with Wixford · DR0017/5 · Register of marriages](wcro-dr0017-5.md) | [`wcro-dr0017-5`](wcro-dr0017-5.html.txt) | Context |
+| [Bidford · DR0045/2 · Register of baptisms, marriages and burials](wcro-dr0045-2.md) | [`wcro-dr0045-2`](wcro-dr0045-2.html.txt) | Context |
+| [Bidford · DR0045/3 · Register of baptisms, marriages and burials 1735-1754; Baptisms and burials 1755-1771](wcro-dr0045-3.md) | [`wcro-dr0045-3`](wcro-dr0045-3.html.txt) | Context |
+| [Bidford · DR0045/4 · Register of baptisms and burials](wcro-dr0045-4.md) | [`wcro-dr0045-4`](wcro-dr0045-4.html.txt) | Context |
 | [Bidford · DR0045/5 · Register of marriages 1755-1791, Banns of marriage 1755-1782](wcro-dr0045-5.md) | [`wcro-dr0045-5`](wcro-dr0045-5.html.txt) | [C019](../../../research/claims.md#c019) |
 | [Bidford · DR0045/6 · Register of marriages 1783-1802, Baptisms 1783-1800, Burials 1783-1801](wcro-dr0045-6.md) | [`wcro-dr0045-6`](wcro-dr0045-6.html.txt) | [C019](../../../research/claims.md#c019) |
 | [Exhall with Wixford · DR0200/3 · Register of banns](wcro-dr0200-3.md) | [`wcro-dr0200-3`](wcro-dr0200-3.html.txt) | Context |
@@ -103,6 +121,7 @@
 | [Salford Priors · DR0399/65 · Rate book](wcro-dr0399-65.md) | [`wcro-dr0399-65`](wcro-dr0399-65.html.txt) | Context |
 | [Salford Priors · DR0399/66 · Rate book](wcro-dr0399-66.md) | [`wcro-dr0399-66`](wcro-dr0399-66.html.txt) | Context |
 | [Salford Priors · DR0399/9 · Register of marriages with banns](wcro-dr0399-9.md) | [`wcro-dr0399-9`](wcro-dr0399-9.html.txt) | Context |
+| [WCRO · probate and deeds catalogue search audit](wcro-probate-search.md) | [`wcro-probate-search`](wcro-probate-search.txt) | Context |
 | [Warwickshire County Record Office · Collection guide · Land Tax Assessments](wcro-qs-land-tax.md) | [`wcro-qs-land-tax`](wcro-qs-land-tax.html.txt) | Context |
 | [Warwickshire County Record Office · QS0047/3 · Weethley - Dunnington Heath and Salford (Roll 2, m.1 & 2)](wcro-qs0047-3.md) | [`wcro-qs0047-3`](wcro-qs0047-3.html.txt) | Context |
 | [Warwickshire County Record Office · QS0075/95 · SALFORD PRIORS (manor)](wcro-qs0075-95.md) | [`wcro-qs0075-95`](wcro-qs0075-95.html.txt) | Context |
@@ -122,7 +141,9 @@
 | [Salford Priors • 1787 marriage name comparison](wcro-salford-marriage-check.md) | [`wcro-salford-marriage-check`](wcro-salford-marriage-check.txt) | [C019](../../../research/claims.md#c019), [E040](../../../research/events.md#e040) |
 | [Salford Priors · Parish collection · PARISH OF ST MATTTHEW, SALFORD PRIORS](wcro-salford-parish.md) | [`wcro-salford-parish`](wcro-salford-parish.html.txt) | Context |
 | [St Matthew’s • two register checks, 1759 and 1858](wcro-salford-register-check.md) | [`wcro-salford-register-check`](wcro-salford-register-check.txt) | [C108](../../../research/claims.md#c108), [C109](../../../research/claims.md#c109), [E034](../../../research/events.md#e034) |
+| [WCRO · CR1998/J/Box 39 · Coughton, Sambourn and Oversley deeds](wcro-sambourn-1727.md) | [`wcro-sambourn-1727`](wcro-sambourn-1727.txt) | Context |
 | [Warwickshire County Record Office · Collection guide · Papers relating to Dunnington, Salford Priors](wcro-slatter-dunnington.md) | [`wcro-slatter-dunnington`](wcro-slatter-dunnington.html.txt) | Context |
+| [WCRO · CR2445/1/41 · Will of Richard Walford of Dunnington](wcro-walford-1729.md) | [`wcro-walford-1729`](wcro-walford-1729.txt) | Context |
 | [Warwickshire County Record Office · WCC0018/23/AR667 · Plans of development, Dunnington Heath Farm, Dunnington](wcro-wcc0018-23-ar667.md) | [`wcro-wcc0018-23-ar667`](wcro-wcc0018-23-ar667.html.txt) | Context |
 | [Warwickshire County Record Office · Z1114/60(SM) · Salford Priors (Dunnington Heath)](wcro-z1114-60-sm.md) | [`wcro-z1114-60-sm`](wcro-z1114-60-sm.html.txt) | Context |
 | [Warwickshire County Record Office · Z1114(SM & L) · WARWICKSHIRE: RECONSTRUCTED INCLOSURE AWARDS](wcro-z1114-reconstructions.md) | [`wcro-z1114-reconstructions`](wcro-z1114-reconstructions.html.txt) | Context |

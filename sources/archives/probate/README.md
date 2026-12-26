@@ -4,6 +4,10 @@
 
 | Text | Preserved file | Cited by |
 |---|---|---|
+| [Staffordshire Name Indexes · Samuel Docker, victualler of Berkswell · 1783](lichfield-docker-1783.md) | [`lichfield-docker-1783`](lichfield-docker-1783.txt) | Context |
+| [Staffordshire Name Indexes · Sprag partial surname · 1690–1810](lichfield-sprag-1690-1810.md) | [`lichfield-sprag-1690-1810`](lichfield-sprag-1690-1810.txt) | Context |
+| [Staffordshire Name Indexes · Sprig partial surname · 1690–1810](lichfield-sprig-1690-1810.md) | [`lichfield-sprig-1690-1810`](lichfield-sprig-1690-1810.txt) | Context |
+| [Staffordshire Name Indexes · William Sprigg, cordwainer of Kirby Corner · 1781](lichfield-sprigg-1781.md) | [`lichfield-sprigg-1781`](lichfield-sprigg-1781.txt) | Context |
 | [Hereford probate index • earlyhwHaughton](wills-earlyhwhaughton.md) | [`wills-earlyhwhaughton`](wills-earlyhwhaughton.html.txt) | Context |
 | [Hereford probate index • earlyhwHawton](wills-earlyhwhawton.md) | [`wills-earlyhwhawton`](wills-earlyhwhawton.html.txt) | Context |
 | [Hereford probate index • earlyhwHoughton](wills-earlyhwhoughton.md) | [`wills-earlyhwhoughton`](wills-earlyhwhoughton.html.txt) | Context |

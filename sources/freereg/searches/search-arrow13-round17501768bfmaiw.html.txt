@@ -1,0 +1,326 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name ROUND Exact Match? Yes Start Year 1750 End Year 1768 Record Type Marriage County Warwickshire Place Bidford on Avon Include Family Members Yes Include Witnesses Yes We found 0 Exact Results and 11 Uncertain Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea33f4f493fd3ce52a5ea5/william-hunt-mary-parsons-marriage-warwickshire-bidford-on-avon-1756-01-15">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HUNT
+                <br/>
+                Mary PARSONS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Jan 1756
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea33f8f493fd3ce52a5f1a/william-godfrey-elizabeth-roberts-marriage-warwickshire-bidford-on-avon-1758-09-25">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William GODFREY
+                <br/>
+                Elizabeth ROBERTS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Sep 1758
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea33f9f493fd3ce52a5f32/doclor-workman-mary-garner-marriage-warwickshire-bidford-on-avon-1758-10-20">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Doclor WORKMAN
+                <br/>
+                Mary GARNER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Oct 1758
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea33fbf493fd3ce52a5f62/richard-popplewell-mary-padget-marriage-warwickshire-bidford-on-avon-1759-05-24">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard POPPLEWELL
+                <br/>
+                Mary PADGET
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 May 1759
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea33fbf493fd3ce52a5f7c/john-leaton-elizabeth-low-marriage-warwickshire-bidford-on-avon-1759-09-25">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John LEATON ?
+                <br/>
+                Elizabeth LOW
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Sep 1759
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea33fef493fd3ce52a5fd4/william-yemans-mary-hickland-marriage-warwickshire-bidford-on-avon-1760-12-27">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William YEMANS
+                <br/>
+                Mary HICKLAND
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Dec 1760
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3405f493fd3ce52a6006/john-welch-mary-gillam-marriage-warwickshire-bidford-on-avon-1762-02-23">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John WELCH
+                <br/>
+                Mary GILLAM
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Feb 1762
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3405f493fd3ce52a6010/thomas-elton-ann-connored-marriage-warwickshire-bidford-on-avon-1762-04-13">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas ELTON
+                <br/>
+                Ann CONNORED ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Apr 1762
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3407f493fd3ce52a603a/john-green-sarah-leaton-marriage-warwickshire-bidford-on-avon-1763-05-29">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John GREEN
+                <br/>
+                Sarah LEATON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 May 1763
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3408f493fd3ce52a604c/edward-dyer-ann-moisey-marriage-warwickshire-bidford-on-avon-1763-10-10">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward DYER
+                <br/>
+                Ann MOISEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Oct 1763
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea3415f493fd3ce52a6116/george-biddle-mary-leech-marriage-warwickshire-bidford-on-avon-1768-06">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George BIDDLE
+                <br/>
+                Mary LEECH ?
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 * 1768
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

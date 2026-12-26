@@ -4,7 +4,25 @@
 
 | Text | Preserved file | Cited by |
 |---|---|---|
+| [Worcestershire Apprentices index · Salford and Bidford checks](waas-apprentices-salford.md) | [`waas-apprentices-salford`](waas-apprentices-salford.txt) | Context |
 | [Worcestershire Archives • Bayton Parish Register Indexes · 2008](waas-bayton-index-14509-5-1.md) | [`waas-bayton-index-14509-5-1`](waas-bayton-index-14509-5-1.html.txt) | Context |
+| [WAAS · 795.02: BA2336/18(ii) · Consistory Court papers, 1729](waas-causes-1729.md) | [`waas-causes-1729`](waas-causes-1729.txt) | Context |
+| [WAAS · 795.02: BA2336/18(iii) · Consistory Court papers, 1730](waas-causes-1730.md) | [`waas-causes-1730`](waas-causes-1730.txt) | Context |
 | [Worcestershire Archives · Consistory Court papers](waas-consistory-2648-9.md) | [`waas-consistory-2648-9`](waas-consistory-2648-9.txt) | Context |
+| [WAAS · Worcester Consistory Court · Original probate records by year](waas-consistory-packets.md) | [`waas-consistory-packets`](waas-consistory-packets.txt) | Context |
+| [Worcestershire Archives • Hartlebury school · Account book, 1751–1849](waas-hartlebury-accounts.md) | [`waas-hartlebury-accounts`](waas-hartlebury-accounts.txt) | Context |
+| [Worcestershire Archives • Hartlebury school · Order book, 1556–1752](waas-hartlebury-order-book.md) | [`waas-hartlebury-order-book`](waas-hartlebury-order-book.txt) | Context |
+| [WAAS · 795.02 BA2336/12/68 · Citation concerning Ralph Hirbourn of Salford](waas-hirbourn-1715.md) | [`waas-hirbourn-1715`](waas-hirbourn-1715.txt) | Context |
 | [Worcestershire Archives • View of frankpledge and court baron of the manor of Mamble cum membris · 20 Oct 1730](waas-mamble-16469-1-2.md) | [`waas-mamble-16469-1-2`](waas-mamble-16469-1-2.html.txt) | Context |
 | [Worcestershire Archives • Mamble Parish Register Indexes · 2008](waas-mamble-index-14509-5-2.md) | [`waas-mamble-index-14509-5-2`](waas-mamble-index-14509-5-2.html.txt) | Context |
+| [WAAS · 008.7 BA3591/6-24 · Worcester Consistory Court probate act books](waas-probate-act.md) | [`waas-probate-act`](waas-probate-act.txt) | Context |
+| [WAAS · 900.87 BA5607 · Worcester Consistory Court probate name index, 1660–1699](waas-probate-index-1660.md) | [`waas-probate-index-1660`](waas-probate-index-1660.txt) | Context |
+| [WAAS · 900.87 BA5346 · Worcester Consistory Court probate name index, 1700–1749](waas-probate-index-1700.md) | [`waas-probate-index-1700`](waas-probate-index-1700.txt) | Context |
+| [WAAS · 900.87 BA5210 · Worcester Consistory Court probate name index, 1750–1799](waas-probate-index-1750.md) | [`waas-probate-index-1750`](waas-probate-index-1750.txt) | Context |
+| [WAAS · 900.87 BA5192 · Worcester Consistory Court probate name index, 1800–1858](waas-probate-index-1800.md) | [`waas-probate-index-1800`](waas-probate-index-1800.txt) | Context |
+| [WAAS · x900.87 BA10579/1-2 · Microfilms of Worcester probate name indexes](waas-probate-index-film.md) | [`waas-probate-index-film`](waas-probate-index-film.txt) | Context |
+| [WAAS · 008.7 BA3591/1-5 · Worcester Consistory Court lists and indexes](waas-probate-lists.md) | [`waas-probate-lists`](waas-probate-lists.txt) | Context |
+| [WAAS · probate and deeds catalogue search audit](waas-probate-search.md) | [`waas-probate-search`](waas-probate-search.txt) | Context |
+| [WAAS · 009:1 BA5369/12-14, 16-18 · Dean and Chapter estates, Salford Priors](waas-salford-estate.md) | [`waas-salford-estate`](waas-salford-estate.txt) | Context |
+| [WAAS · 795.02 BA2336/21/55 · Inventory citation concerning Richard Walford of Salford](waas-walford-1735.md) | [`waas-walford-1735`](waas-walford-1735.txt) | Context |
+| [E. A. Fry · Worcester wills and administrations, 1601–1652 · selected entries](worcester-early-harborne.md) | [`worcester-early-harborne`](worcester-early-harborne.txt) | Context |

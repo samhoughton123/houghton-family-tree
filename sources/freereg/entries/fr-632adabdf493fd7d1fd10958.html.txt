@@ -1,0 +1,76 @@
+<html><head><meta charset="utf-8"><title>FreeREG • thomas philips margaret currier marriage warwickshire arrow 1754 03 24</title></head><body>
+<table>
+<caption>Marriage entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Arrow</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>Holy Trinity</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Marriage date</td>
+<td>24 Mar 1754</td>
+</tr>
+<tr>
+<td>Groom forename</td>
+<td>Thomas</td>
+</tr>
+<tr>
+<td>Groom surname</td>
+<td>PHILIPS</td>
+</tr>
+<tr>
+<td>Groom parish</td>
+<td>St Martin in the Fields</td>
+</tr>
+<tr>
+<td>Bride forename</td>
+<td>Margaret</td>
+</tr>
+<tr>
+<td>Bride surname</td>
+<td>CURRIER</td>
+</tr>
+<tr>
+<td>Bride parish</td>
+<td>Arrow</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Licence; parish of St Martin in the Fields in the County of Middlesex</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Gillian Lane</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>172</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

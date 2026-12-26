@@ -1,0 +1,205 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name RICHARD Last Name HARBON Exact Match? Yes Start Year 1720 End Year 1780 Record Type All County Warwickshire Include Family Members Yes Include Witnesses Yes We found 7 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685a1c6f86557483f795adb3/richard-harbon-baptism-warwickshire-allesley-1738-01-29">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HARBON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Jan 1737/38
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Allesley : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1d8086557483f795f378/richard-harbon-burial-warwickshire-allesley-1738-07-23">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HARBON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Jul 1738
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Allesley : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1c7086557483f795ae1f/william-harbon-baptism-warwickshire-allesley-1739-04-28">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARBON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Apr 1739
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Allesley : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1d8086557483f795f39b/william-harbon-burial-warwickshire-allesley-1739-05-03">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARBON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            03 May 1739
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Allesley : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1d8386557483f795f403/-harbon-burial-warwickshire-allesley-1741-09-01">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                 HARBON
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            01 Sep 1741
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Allesley : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea33fef493fd3ce52a5fc4/john-daniel-ann-harbon-marriage-warwickshire-bidford-on-avon-1760-11-01">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John DANIEL
+                <br/>
+                Ann HARBON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Nov 1760
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fea33fef493fd3ce52a5fcc/john-smith-alice-harbon-marriage-warwickshire-bidford-on-avon-1760-11-10">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SMITH
+                <br/>
+                Alice HARBON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Nov 1760
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

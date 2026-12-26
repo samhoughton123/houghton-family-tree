@@ -47,3 +47,9 @@ If only the father appears in 1759, leave the proposed mothers disputed. Record 
 The [St Matthew’s books](../investigations/st-matthew.md) might record a church rate, rent, a parish assessment or a payment for work. The direction and heading decide what an entry means. Test a [younger Thomas at Tower Hill](../investigations/tenants-and-rates.md) separately from the [Studley family](../investigations/studley-younger.md).
 
 Two [Bidford baptisms before October 1825](../investigations/charles-elizabeth.md) could reflect an incorrect wedding year, children before marriage or another couple. Check the alleged Stratford witness. In [Mamble and Dudley](../investigations/bayton-kinlet.md), the county Jane Pitt line could refer to either bride. Obtain both entries.
+
+## The Harbone brides and the Spragg heir
+
+Test [Anne Harburn of Bidford](../investigations/arrow-witnesses.md) against three weddings in 1751, 1756 and 1760. A daughter’s married name, named grandchildren, a spouse’s burial or two families having children at the same time could separate them. [Elisha’s possible estate](../investigations/salford-probate.md) needs a grant first. Keep the [Hartlebury baptism](../investigations/hartlebury.md) distinct from both 1730 candidates.
+
+[John Lissimore’s marriage](../investigations/spragg-heirs.md) names Peter. Mary could be his mother, a relative or another household member. Test each against the pedigree certificates and the occupiers in the deeds. A different Peter or different trade could change the identification.

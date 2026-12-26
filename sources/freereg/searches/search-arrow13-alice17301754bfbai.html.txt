@@ -1,0 +1,554 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name ALICE Exact Match? Yes Start Year 1730 End Year 1754 Record Type Baptism County Warwickshire Place Bidford on Avon Include Family Members Yes We found 20 Exact Results and 1 Uncertain Result</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/60717ab0f493fdbcef953ae9/richard-harburn-baptism-warwickshire-bidford-on-avon-1731-11-07">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HARBURN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            07 Nov 1731
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60717ab1f493fdbcef953b3a/alice-huxley-baptism-warwickshire-bidford-on-avon-1732-08-26">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Alice HUXLEY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Aug 1732
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60717ab2f493fdbcef953b62/elizabeth-curtice-baptism-warwickshire-bidford-on-avon-1732-11-23">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth CURTICE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            23 Nov 1732
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a329d86557483f7a1bc05/anne-harburn-baptism-warwickshire-bidford-on-avon-1734-01-27">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARBURN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Jan 1733/34
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a329e86557483f7a1bc82/mary-curtice-baptism-warwickshire-bidford-on-avon-1735-02-16">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary CURTICE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Feb 1734/35
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60717a84f493fdbcef953379/susanne-curtis-baptism-warwickshire-bidford-on-avon-1736-12-21">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Susanne CURTIS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Dec 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0dbf493fdb6da7f914c/susan-curtice-baptism-warwickshire-bidford-on-avon-1736-12-21">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Susan CURTICE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Dec 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a33c586557483f7a27475/alice-evans-baptism-warwickshire-bidford-on-avon-1737-03-13">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Alice EVANS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            13 Mar 1736/7
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0dcf493fdb6da7f9214/alice-huxly-baptism-warwickshire-bidford-on-avon-1738-08-06">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Alice HUXLY
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            6 Aug 1738
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0ddf493fdb6da7f9287/william-curtice-baptism-warwickshire-bidford-on-avon-1739-04-01">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William CURTICE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            1 Apr 1739
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0def493fdb6da7f9347/alice-curtice-baptism-warwickshire-bidford-on-avon-1740-08-31">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Alice CURTICE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 Aug 1740
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0e1f493fdb6da7f94ec/john-parr-baptism-warwickshire-bidford-on-avon-1744-08-15">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PARR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Aug 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0e1f493fdb6da7f94f1/mary-parr-baptism-warwickshire-bidford-on-avon-1744-08-15">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary PARR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Aug 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a33cd86557483f7a2788c/elizabeth-parr-baptism-warwickshire-bidford-on-avon-1746-02-02">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth PARR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            2 Feb 1745/6
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0e3f493fdb6da7f9647/richard-masc-ao-ll-baptism-warwickshire-bidford-on-avon-1747-05-04">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard MASC[AO]LL
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            4 May 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0e4f493fdb6da7f9690/alice-parr-baptism-warwickshire-bidford-on-avon-1747-11-29">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Alice PARR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Nov 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a33ce86557483f7a279a0/alice-goring-baptism-warwickshire-bidford-on-avon-1748-01-01">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Alice GORING
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            1 Jan 1747/8
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0e7f493fdb6da7f9860/anne-parr-baptism-warwickshire-bidford-on-avon-1750-12-16">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne PARR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Dec 1750
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0e7f493fdb6da7f98eb/alice-heughs-baptism-warwickshire-bidford-on-avon-1751-10-06">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Alice HEUGHS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            6 Oct 1751
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0e8f493fdb6da7f98f0/jane-suter-baptism-warwickshire-bidford-on-avon-1751-11-05">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jane SUTER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            5 Nov 1751
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/608ac0e0f493fdb6da7f9441/thomas-harward-baptism-warwickshire-bidford-on-avon-1743-04-06">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HARWARD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            6 Apr 1743
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

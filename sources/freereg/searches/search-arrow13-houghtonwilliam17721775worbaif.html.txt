@@ -1,0 +1,151 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name WILLIAM Last Name HOUGHTON Exact Match? No Start Year 1772 End Year 1775 Record Type Baptism County Worcestershire Include Family Members Yes We found 5 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/69a750ccb18f7c84c982fcbd/jesse-haughton-baptism-worcestershire-halesowen-1772-03-08">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jesse HAUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Mar 1772
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69a750d6b18f7c84c9830347/abigail-haughton-baptism-worcestershire-halesowen-1773-10-10">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Abigail HAUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Oct 1773
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b3989865574d1458a1284/phebe-houghton-phebe-houghton-baptism-worcestershire-bayton-1773-11-08">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Phebe HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Nov 1773
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69a750deb18f7c84c983088b/kessia-haughton-baptism-worcestershire-halesowen-1775-01-22">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Kessia HAUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Jan 1775
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69a750ecb18f7c84c983112d/william-haughton-baptism-worcestershire-halesowen-1777-02-02">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HAUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Feb 1777
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

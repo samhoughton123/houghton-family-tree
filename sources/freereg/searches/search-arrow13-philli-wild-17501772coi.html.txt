@@ -1,0 +1,349 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name PHILLI* Exact Match? Yes Start Year 1750 End Year 1772 Record Type All County Warwickshire Place Coughton Include Family Members Yes We found 11 Exact Results and 1 Uncertain Result</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/64d9d7dff493fd1c4c799c5c/george-bache-mary-phillips-marriage-warwickshire-coughton-1750-02-25">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George BACHE
+                <br/>
+                Mary PHILLIPS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Feb 1749/50
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6426909df493fd6e93a95425/george-bache-mary-phillips-marriage-warwickshire-coughton-1750-02-25">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George BACHE
+                <br/>
+                Mary PHILLIPS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Feb 1749/50
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6426909ef493fd6e93a9548e/joseph-phillips-ann-harbone-marriage-warwickshire-coughton-1751-10-24">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PHILLIPS
+                <br/>
+                Ann HARBONE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Oct 1751
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7e2f493fd1c4c799cc5/joseph-phillips-ann-harbone-marriage-warwickshire-coughton-1751-10-24">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph PHILLIPS
+                <br/>
+                Ann HARBONE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Oct 1751
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6426909ef493fd6e93a9548a/thomas-bennet-mary-phillips-marriage-warwickshire-coughton-1751-10-24">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas BENNET
+                <br/>
+                Mary PHILLIPS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Oct 1751
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7e2f493fd1c4c799cc1/thomas-bennet-mary-phillips-marriage-warwickshire-coughton-1751-10-24">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas BENNET
+                <br/>
+                Mary PHILLIPS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Oct 1751
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7e2f493fd1c4c799cd9/thomas-cook-elizabeth-phillips-marriage-warwickshire-coughton-1752-01-27">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas COOK
+                <br/>
+                Elizabeth PHILLIPS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Jan 1752
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6426909ff493fd6e93a954a3/thomas-cook-elizabeth-phillips-marriage-warwickshire-coughton-1752-01-27">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas COOK
+                <br/>
+                Elizabeth PHILLIPS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Jan 1752
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/642690a2f493fd6e93a95589/thomas-phillips-mary-kings-marriage-warwickshire-coughton-1756-03-02">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PHILLIPS
+                <br/>
+                Mary KINGS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Mar 1756
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64c761aaf493fd858a3ea17b/john-phillips-baptism-warwickshire-coughton-1757-01-02">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PHILLIPS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Jan 1757
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64eafd47f493fd60210451c0/thomas-phillips-burial-warwickshire-coughton-1757-10-28">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas PHILLIPS
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Oct 1757
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/642690a5f493fd6e93a9569b/john-canning-ann-waters-marriage-warwickshire-coughton-1762-09-06">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John CANNING
+                <br/>
+                Ann WATERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Sep 1762
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

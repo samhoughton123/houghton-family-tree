@@ -1,0 +1,161 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name ANN Exact Match? Yes Start Year 1754 End Year 1761 Record Type Marriage County Warwickshire Place Arrow We found 5 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/5ed233daf493fdb0aab102be/edward-frances-ann-paddock-marriage-warwickshire-arrow-1754-07-08">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward FRANCES
+                <br/>
+                Ann PADDOCK
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Jul 1754
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed233def493fdb0aab102fc/james-laite-ann-maskal-marriage-warwickshire-arrow-1755-10-27">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James LAITE
+                <br/>
+                Ann MASKAL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Oct 1755
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed233dff493fdb0aab10317/thomas-houghton-ann-harbone-marriage-warwickshire-arrow-1756-06-27">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+                <br/>
+                Ann HARBONE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Jun 1756
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed233e8f493fdb0aab103ae/richard-stephens-ann-round-marriage-warwickshire-arrow-1760-02-13">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard STEPHENS
+                <br/>
+                Ann ROUND
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Feb 1760
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed233e8f493fdb0aab103b4/richard-stephens-ann-round-marriage-warwickshire-arrow-1760-02-13">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard STEPHENS
+                <br/>
+                Ann ROUND
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            13 Feb 1760
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

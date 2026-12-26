@@ -1,0 +1,76 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name RICHARD Last Name STEVENS Exact Match? Yes Start Year 1757 End Year 1780 Record Type All County Warwickshire Place Arrow Include Family Members Yes We found 2 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685a219a86557483f797ab9b/richard-stevens-richard-stevens-baptism-warwickshire-arrow-1775-11-07">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard STEVENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            07 Nov 1775
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21f286557483f797d5a0/richard-stevens-baptism-warwickshire-arrow-1775-11-07">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard STEVENS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            07 Nov 1775
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

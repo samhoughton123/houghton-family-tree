@@ -1,0 +1,527 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HARB* Exact Match? Yes Start Year 1700 End Year 1808 Record Type All County Warwickshire Place Arrow Include Family Members Yes Include Witnesses Yes We found 19 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/637f5fbaf493fdd383cd572c/thomas-heming-elizabeth-harbadge-marriage-warwickshire-arrow-1707-06-04">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HEMING
+                <br/>
+                Elizabeth HARBADGE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jun 1707
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e4fb649f493fda95cabf8d7/thomas-heming-elizabeth-harbadge-marriage-warwickshire-arrow-1707-06-04">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HEMING
+                <br/>
+                Elizabeth HARBADGE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Jun 1707
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22a686557483f7982d4f/alice-harbach-burial-warwickshire-arrow-1708-04-13">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Alice HARBACH
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Apr 1708
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/637ba160f493fd07b179f14f/alice-harbach-burial-warwickshire-arrow-1709-02-13">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Alice HARBACH
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Feb 1708/9
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed37a2ef493fd681afab0e8/leonard-harbon-ann-amson-marriage-warwickshire-arrow-1719-05-27">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Leonard HARBON
+                <br/>
+                Ann AMSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 May 1719
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/632adab0f493fd7d1fd106e7/leonard-harbon-ann-arnson-marriage-warwickshire-arrow-1719-05-29">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Leonard HARBON
+                <br/>
+                Ann ARNSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 May 1719
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/632adab3f493fd7d1fd1075a/ralph-crow-mary-harbourn-marriage-warwickshire-arrow-1724-12-27">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ralph CROW
+                <br/>
+                Mary HARBOURN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Dec 1724
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed37a38f493fd681afab158/ralph-crow-mary-harbourn-marriage-warwickshire-arrow-1724-12-27">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ralph CROW
+                <br/>
+                Mary HARBOURN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Dec 1724
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/632adab3f493fd7d1fd10766/john-borton-mary-harborn-marriage-warwickshire-arrow-1725-10-06">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John BORTON
+                <br/>
+                Mary HARBORN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Oct 1725
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed37a39f493fd681afab164/john-borton-mary-harborn-marriage-warwickshire-arrow-1725-10-06">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John BORTON
+                <br/>
+                Mary HARBORN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Oct 1725
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/632adab8f493fd7d1fd1082d/john-harbourn-margaret-strickland-marriage-warwickshire-arrow-1734-11-25">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HARBOURN
+                <br/>
+                Margaret STRICKLAND
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Nov 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed37a51f493fd681afab22f/john-harbourn-margaret-strickland-marriage-warwickshire-arrow-1734-11-25">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HARBOURN
+                <br/>
+                Margaret STRICKLAND
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Nov 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a218d86557483f797a2c1/margaret-harbourn-margaret-harbourn-baptism-warwickshire-arrow-1735-08-31">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Margaret HARBOURN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 Aug 1735
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21e986557483f797cc6e/margaret-harbourn-baptism-warwickshire-arrow-1735-08-31">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Margaret HARBOURN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 Aug 1735
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a219286557483f797a5e2/elizabeth-harbour-elizabeth-harbour-baptism-warwickshire-arrow-1747-08-03">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARBOUR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            03 Aug 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21ec86557483f797cfaa/elizabeth-harbour-baptism-warwickshire-arrow-1747-08-08">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARBOUR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Aug 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed37a6ef493fd681afab337/john-jakeman-mary-harbone-marriage-warwickshire-arrow-1750-10-06">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John JAKEMAN
+                <br/>
+                Mary HARBONE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Oct 1750
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/632adabcf493fd7d1fd10938/john-jakeman-mary-harbond-marriage-warwickshire-arrow-1750-10-06">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John JAKEMAN
+                <br/>
+                Mary HARBOND
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Oct 1750
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ed233dff493fdb0aab10317/thomas-houghton-ann-harbone-marriage-warwickshire-arrow-1756-06-27">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HOUGHTON
+                <br/>
+                Ann HARBONE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Jun 1756
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -1,0 +1,4743 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name ANN Last Name HARBURN Exact Match? No Start Year 1729 End Year 1788 Record Type All Counties Warwickshire or Worcestershire Include Family Members Yes We found 186 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/64b4e94bf493fd11dbf91906/ann-harpar-burial-worcestershire-chaddesley-corbett-1729-03-13">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPAR
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Mar 1728/29
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Chaddesley Corbett : St Cassian :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63176153f493fd3ff2826362/ann-harper-burial-warwickshire-arrow-1729-05-06">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 May 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a22b086557483f7983098/ann-harper-burial-warwickshire-arrow-1729-05-06">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 May 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a161c86557483f793c400/henry-harper-baptism-warwickshire-alcester-1729-11-02">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Nov 1729
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a195586557483f794c6b1/ann-harper-burial-warwickshire-alcester-1730-08-24">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            24 Aug 1730
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5cbfaeecf493fd6469e165a2/anna-harper-baptism-worcestershire-blockley-1732-09-">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anna HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            Sep 1732
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685adde286557483f7e52b19/anne-herbert-john-tasker-marriage-warwickshire-stratford-upon-avon-1732-09-24">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HERBERT
+                <br/>
+                John TASKER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Sep 1732
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b5f10865574d1459ae1aa/anne-harbour-baptism-worcestershire-bushley-1732-09-27">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARBOUR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Sep 1732
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bushley : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b5f83865574d1459b0a1c/anne-harbour-burial-worcestershire-bushley-1732-09-28">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARBOUR
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Sep 1732
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bushley : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68d6df47b18f7c44eca39ef7/john-robbins-ann-harper-marriage-worcestershire-halesowen-1733-04-12">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John ROBBINS
+                <br/>
+                Ann HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 Apr 1733
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a329d86557483f7a1bc05/anne-harburn-baptism-warwickshire-bidford-on-avon-1734-01-27">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARBURN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Jan 1733/34
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabcb86557483f7cfd8b6/william-harper-baptism-warwickshire-meriden-1734-06-07">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            7 Jun 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/690826a5b18f7cf49c0ecbe3/anne-herbert-burial-warwickshire-willoughby-1734-07-03">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HERBERT
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            03 Jul 1734
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Willoughby : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685c0020865574d145dcd577/samuel-taylor-anne-harbour-marriage-worcestershire-worcester-1734-10-02">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel TAYLOR
+                <br/>
+                Anne HARBOUR
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            2 Oct 1734
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Worcester : Cathedral :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685c005f865574d145dce795/samuel-taylor-anne-harbour-marriage-worcestershire-worcester-1734-10-02">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel TAYLOR
+                <br/>
+                Anne HARBOUR
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Oct 1734
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Worcester : Cathedral :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/659c0027f493fd4fb7010af9/john-davis-ann-harber-marriage-worcestershire-alfrick-1735-08-27">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John DAVIS
+                <br/>
+                Ann HARBER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Aug 1735
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Alfrick : St Mary Magdelene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabcc86557483f7cfd90c/charles-harper-baptism-warwickshire-meriden-1735-09-06">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            6 Sep 1735
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bbf48865574d145c43470/richard-clarke-ann-harford-marriage-worcestershire-longdon-1735-10-20">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard CLARKE
+                <br/>
+                Ann HARFORD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Oct 1735
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Longdon : St Mary :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b5f12865574d1459ae298/anne-harbour-baptism-worcestershire-bushley-1735-12-12">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARBOUR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            12 Dec 1735
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bushley : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc204865574d145c5cc60/william-agles-ann-harborne-marriage-worcestershire-north-littleton-1736-10-10">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William AGLES
+                <br/>
+                Ann HARBORNE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Oct 1736
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            North Littleton : St Nicholas :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabcd86557483f7cfd95f/martha-harper-baptism-warwickshire-meriden-1736-12-15">View 21</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Martha HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Dec 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5cbfaf12f493fd6469e169b6/sarah-herbert-baptism-worcestershire-blockley-1738-10-29">View 22</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Oct 1738
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a348686557483f7a2d89e/samuel-abel-anne-harper-marriage-warwickshire-bidford-on-avon-1739-01-08">View 23</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel ABEL
+                <br/>
+                Anne HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Jan 1738/39
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf5f3865574d145d8b954/anne-herbert-burial-worcestershire-ripple-1739-01-10">View 24</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HERBERT
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            10 Jan 1739
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Ripple : St Mary :  Other Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabce86557483f7cfd9fc/anne-harper-baptism-warwickshire-meriden-1739-01-29">View 25</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Jan 1738/9
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/694011eeb18f7ceb748ece02/ann-harford-burial-warwickshire-harborough-magna-1739-04-02">View 26</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARFORD
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            02 Apr 1739
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Harborough Magna : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf5f4865574d145d8b99a/anne-herbert-burial-worcestershire-ripple-1739-12-25">View 27</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HERBERT
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 Dec 1739
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Ripple : St Mary :  Other Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5e04be33f493fdc7b1ab7ce5/ann-harper-baptism-warwickshire-henley-in-arden-1739-12-27">View 28</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Dec 1739
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Henley in Arden : St john the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/680de61bb18f7c81ad31db60/ann-harborn-burial-worcestershire-cleeve-prior-1740-05-06">View 29</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARBORN
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            06 May 1740
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Cleeve Prior : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aad0286557483f7d043f2/samuel-harper-burial-warwickshire-meriden-1740-11-16">View 30</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Nov 1740
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabd186557483f7cfda89/josiah-harper-baptism-warwickshire-meriden-1740-11-26">View 31</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Josiah HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Nov 1740
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aad0286557483f7d0440f/josiah-harper-burial-warwickshire-meriden-1740-12-24">View 32</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Josiah HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            24 Dec 1740
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf5f5865574d145d8b9db/anne-herbert-burial-worcestershire-ripple-1741-04-23">View 33</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HERBERT
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Apr 1741
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Ripple : St Mary :  Other Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabd186557483f7cfdad7/elizabeth-harper-baptism-warwickshire-meriden-1742-01-11">View 34</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Jan 1741/2
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5de6bb64f493fd498d0ad4bc/joseph-thomason-anne-harper-marriage-worcestershire-northfield-1742-03-28">View 35</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph THOMASON
+                <br/>
+                Anne HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Mar 1742
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685afc0286557483f7f19c0c/ann-herbert-burial-warwickshire-wolston-1742-06-23">View 36</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HERBERT
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Jun 1742
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wolston : St Margaret :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f79aeaef493fd796d278f14/william-cotterill-ann-harper-marriage-worcestershire-oldswinford-1744-08-11">View 37</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William COTTERILL
+                <br/>
+                Ann HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Aug 1744
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabd586557483f7cfdbd8/thomas-harper-baptism-warwickshire-meriden-1744-12-06">View 38</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            6 Dec 1744
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/68ffe007b18f7c2125c5caff/ann-harper-burial-worcestershire-halesowen-1745-10-18">View 39</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 Oct 1745
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a859286557483f7bfed01/elizabeth-herbert-baptism-warwickshire-harbury-1746-06-05">View 40</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Jun 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Harbury : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabd786557483f7cfdc5f/james-harper-baptism-warwickshire-meriden-1746-09-14">View 41</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Sep 1746
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6087fd6cf493fd7217203ed1/anne-harper-baptism-warwickshire-polesworth-1747-06-18">View 42</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Jun 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Polesworth : St Editha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a219286557483f797a5e2/elizabeth-harbour-elizabeth-harbour-baptism-warwickshire-arrow-1747-08-03">View 43</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARBOUR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            03 Aug 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a21ec86557483f797cfaa/elizabeth-harbour-baptism-warwickshire-arrow-1747-08-08">View 44</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARBOUR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Aug 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/66bd56bab18f7c2cf75ae9cc/thomas-gammige-anne-harper-marriage-warwickshire-ansley-1747-10-18">View 45</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas GAMMIGE
+                <br/>
+                Anne HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Oct 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ansley : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabd886557483f7cfdcf0/josiah-jefferys-harper-baptism-warwickshire-meriden-1748-02-25">View 46</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Josiah Jefferys HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Feb 1747/8
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6425744ef493fd607bb93e89/thomas-gammige-anne-harper-marriage-warwickshire-ansley-1748-10-18">View 47</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas GAMMIGE
+                <br/>
+                Anne HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Oct 1748
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Ansley : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6087fd70f493fd7217204009/mary-harper-baptism-warwickshire-polesworth-1749-03-31">View 48</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 Mar 1749
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Polesworth : St Editha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabda86557483f7cfddaf/humphry-harper-baptism-warwickshire-meriden-1749-11-05">View 49</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Humphry HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            5 Nov 1749
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69853fe9b18f7c88a6bd2468/ann-harper-baptism-worcestershire-halesowen-1750-09-26">View 50</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Sep 1750
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6087fd74f493fd7217204147/hannah-harper-baptism-warwickshire-polesworth-1750-12-25">View 51</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Dec 1750
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Polesworth : St Editha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ce8a761f493fd30c41c5695/anne-herbert-baptism-worcestershire-blockley-1751-01-20">View 52</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Jan 1750/51
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabdc86557483f7cfde85/hannah-harper-baptism-warwickshire-meriden-1751-11-10">View 53</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Nov 1751
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5ce8a769f493fd30c41c5766/anne-herbert-baptism-worcestershire-blockley-1752-01-19">View 54</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 Jan 1751/52
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6087fd79f493fd72172042d4/sarah-harper-baptism-warwickshire-polesworth-1752-11-22">View 55</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Nov 1752
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Polesworth : St Editha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65aa51a1f493fd6989c522d5/john-harbridge-baptism-warwickshire-warwick-1753-01-12">View 56</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HARBRIDGE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            12 Jan 1753
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabdd86557483f7cfdf2d/mary-harper-baptism-warwickshire-meriden-1753-10-21">View 57</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Oct 1753
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/682b0abcb18f7c2c399f0f04/ann-harper-baptism-warwickshire-bedworth-1754-03-23">View 58</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            23 Mar 1754
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6087fd7cf493fd72172043ca/alice-harper-baptism-warwickshire-polesworth-1754-06-13">View 59</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Alice HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            13 Jun 1754
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Polesworth : St Editha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf5fd865574d145d8bcfa/anne-herbert-burial-worcestershire-ripple-1754-10-16">View 60</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HERBERT
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Oct 1754
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Ripple : St Mary :  Other Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67d03c3ab18f7c7b2b003df5/ann-harper-burial-warwickshire-bedworth-1755-05-25">View 61</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 May 1755
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60880084f493fd7217206c49/anne-harper-burial-warwickshire-polesworth-1755-10-29">View 62</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            29 Oct 1755
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Polesworth : St Editha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5bc2e5abf493fd0080c96462/anne-harper-baptism-worcestershire-belbroughton-1756-08-22">View 63</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Aug 1756
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Belbroughton : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/612fe0acf493fd988f6febfc/ann-harper-burial-warwickshire-kenilworth-1757-07-13">View 64</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Jul 1757
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a8b2d86557483f7c22395/thomas-swadkins-ann-herbert-marriage-warwickshire-hampton-in-arden-1757-11-03">View 65</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas SWADKINS
+                <br/>
+                Ann HERBERT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            3 Nov 1757
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bbb03865574d145c25924/john-wood-ann-harper-marriage-worcestershire-little-comberton-1757-11-08">View 66</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John WOOD
+                <br/>
+                Ann HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            8 Nov 1757
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Little Comberton : St Peter :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/67a32b22b18f7c870d41367f/anne-harbor-baptism-warwickshire-over-whitacre-1757-12-30">View 67</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARBOR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Dec 1757
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Over Whitacre : St Leonard :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acbd186557483f7ddef56/sarah-weston-sarah-harper-baptism-warwickshire-solihull-1758-02-10">View 68</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah WESTON
+                <br/>
+                Sarah HARPER
+
+              <span>
+                ⓘ
+              </span>
+</td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Feb 1758
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d3ef15ff493fd20fa7b52c1/sarah-harper-baptism-warwickshire-solihull-1758-02-10">View 69</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Feb 1758
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ba6c4865574d145ba33a0/anne-harbour-burial-worcestershire-eldersfield-1758-06-11">View 70</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARBOUR
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Jun 1758
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Eldersfield : St John the Baptist :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a794a86557483f7bb1fd3/sibbellah-herbert-baptism-warwickshire-fillongley-1759-08-05">View 71</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sibbellah HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            5 Aug 1759
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fillongley : St Mary and All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a798c86557483f7bb3756/sibbellah-harborne-baptism-warwickshire-fillongley-1759-08-08">View 72</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sibbellah HARBORNE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Aug 1759
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fillongley : St Mary and All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61aded6ff493fd62675de13d/thomas-harper-baptism-warwickshire-kenilworth-1759-10-22">View 73</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Oct 1759
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/616cf1c2f493fd3430d1c5de/thomas-duffin-anne-harper-marriage-warwickshire-polesworth-1759-10-28">View 74</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas DUFFIN
+                <br/>
+                Anne HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Oct 1759
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Polesworth : St Editha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a798f86557483f7bb37de/martha-herbert-baptism-warwickshire-fillongley-1760-08-16">View 75</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Martha HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Aug 1760
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fillongley : St Mary and All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/61aded71f493fd62675de2ae/ann-harper-baptism-warwickshire-kenilworth-1761-05-10">View 76</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 May 1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b4d8f865574d145930d5a/john-steel-ann-harper-marriage-worcestershire-blockley-1761-05-17">View 77</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John STEEL
+                <br/>
+                Ann HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 May 1761
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabe986557483f7cfe34d/catherine-harper-baptism-warwickshire-meriden-1762-08-23">View 78</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Catherine HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            23 Aug 1762
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d3ef1a2f493fd20fa7b5922/hannah-h-oa-rbourne-baptism-warwickshire-solihull-1763-01-05">View 79</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah H[OA]RBOURNE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            5 Jan 1763
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62a1962bf493fdd5e0b0a640/ann-harper-baptism-warwickshire-coventry-1764-07-17">View 80</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Jul 1764
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c0e6bff493fde73abe6b93/elizabeth-harper-baptism-warwickshire-kenilworth-1765-01-23">View 81</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            23 Jan 1765
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a865086557483f7c0364d/anne-herbert-baptism-warwickshire-harbury-1765-05-19">View 82</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 May 1765
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Harbury : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabec86557483f7cfe491/richard-harper-baptism-warwickshire-meriden-1765-06-17">View 83</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Jun 1765
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/607ddf09f493fd58a08c23af/thomas-keeling-ann-harper-marriage-worcestershire-dudley-1765-12-30">View 84</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas KEELING
+                <br/>
+                Ann HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Dec 1765
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/663aed7ff493fd153441b7ff/ann-harper-burial-warwickshire-warwick-1767-02-01">View 85</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            01 Feb 1767
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/628aa8f4f493fd819698c845/ann-herbert-baptism-worcestershire-claines-1767-02-26">View 86</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Feb 1767
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Claines : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/636e60a5f493fdbdbb07e4a9/ann-harper-burial-warwickshire-polesworth-1767-05-20">View 87</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            20 May 1767
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Polesworth : St Editha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d3ef1cef493fd20fa7b5f1c/william-harborne-baptism-warwickshire-solihull-1767-10-04">View 88</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARBORNE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            4 Oct 1767
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bf134865574d145d650cf/ann-harper-burial-worcestershire-pershore-1768-05-03">View 89</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            3 May 1768
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f74dfe1f493fd024006872c/ann-harborne-burial-worcestershire-oldswinford-1769-03-31">View 90</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARBORNE
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            31 Mar 1769
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6b11e60f0aab8963aa488333/john-harper-baptism-worcestershire-ombersley-1769-09-28">View 91</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Sep 1769
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Ombersley : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60c0e6c8f493fde73abe7011/ann-harper-baptism-warwickshire-kenilworth-1769-10-08">View 92</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Oct 1769
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b2bf1865574d145848f69/thomas-baylis-ann-harbour-marriage-worcestershire-abbots-morton-1769-10-11">View 93</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas BAYLIS
+                <br/>
+                Ann HARBOUR
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Oct 1769
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Abbots Morton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b6a27865574d145a11230/william-yeomans-ann-harbour-marriage-worcestershire-church-lench-1769-11-08">View 94</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William YEOMANS
+                <br/>
+                Ann HARBOUR
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            8 Nov 1769
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/670637fcb18f7c58f7be73df/william-yeomans-ann-harbour-marriage-worcestershire-church-lench-1769-11-08">View 95</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William YEOMANS
+                <br/>
+                Ann HARBOUR
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            08 Nov 1769
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a199286557483f794d709/ann-harbridge-burial-warwickshire-alcester-1769-12-11">View 96</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARBRIDGE
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Dec 1769
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c1fc0d1f493fd1b261f6e54/william-harbert-baptism-warwickshire-tysoe-1770-01-12">View 97</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            12 Jan 1770
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tysoe : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5dc3ea25f493fd108feaa173/ann-herbert-burial-warwickshire-nuneaton-1770-01-31">View 98</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HERBERT
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            31 Jan 1770
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Nuneaton : St Nicolas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600ef284f493fd7762e883e0/sarah-harper-baptism-worcestershire-dudley-1770-06-15">View 99</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Jun 1770
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1b3286557483f7953d16/james-seriven-ann-harbridge-marriage-warwickshire-alcester-1771-01-20">View 100</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James SERIVEN
+                <br/>
+                Ann HARBRIDGE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            20 Jan 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/606ee1a5f493fd542b8a4dec/abraham-holyoak-ann-harper-marriage-warwickshire-kenilworth-1771-02-27">View 101</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Abraham HOLYOAK
+                <br/>
+                Ann HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Feb 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acbed86557483f7ddfeb5/william-harbourne-baptism-warwickshire-solihull-1771-03-03">View 102</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARBOURNE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            03 Mar 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a79a686557483f7bb3f4c/richard-herbert-baptism-warwickshire-fillongley-1771-06-23">View 103</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            23 Jun 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Fillongley : St Mary and All Saints :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f74daaaf493fd0240066762/joseph-harper-baptism-worcestershire-oldswinford-1771-06-23">View 104</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            23 Jun 1771
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6061ec86f493fd24534ec896/anna-harper-baptism-worcestershire-dudley-1771-06-28">View 105</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anna HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Jun 1771
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : Old Meeting House :  Other Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60a67777f493fd5cdbc5e337/ann-herbert-burial-warwickshire-rugby-1771-10-17">View 106</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HERBERT
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            17 Oct 1771
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Rugby : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6b11e6220aab8963aa48866c/samuel-harpur-baptism-worcestershire-ombersley-1772-04-22">View 107</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel HARPUR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Apr 1772
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Ombersley : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b5fe8865574d1459b236f/william-cox-ann-harber-marriage-worcestershire-bushley-1772-06-01">View 108</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William COX
+                <br/>
+                Ann HARBER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            1 Jun 1772
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bushley : St Peter :  Phillimore's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/62a19669f493fdd5e0b0bd56/ealice-ann-herbert-baptism-warwickshire-coventry-1772-06-20">View 109</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ealice Ann HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Jun 1772
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b5fcd865574d1459b18bb/william-cox-ann-harber-marriage-worcestershire-bushley-1772-07-05">View 110</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William COX
+                <br/>
+                Ann HARBER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            05 Jul 1772
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Bushley : St Peter :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600ef581f493fd7762e8a53f/james-harper-baptism-worcestershire-dudley-1772-08-30">View 111</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Aug 1772
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65f320a6f493fdca2d64ac17/susanna-herbert-baptism-warwickshire-monks-kirby-1772-11-24">View 112</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Susanna HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Nov 1772
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b4dcf865574d145933ac7/richard-breakspear-ann-herbert-marriage-worcestershire-blockley-1772-12-17">View 113</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard BREAKSPEAR
+                <br/>
+                Ann HERBERT
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Dec 1772
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c1fc0d6f493fd1b261f6ffc/john-harbert-baptism-warwickshire-tysoe-1773-01-10">View 114</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HARBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Jan 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tysoe : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f74dd97f493fd0240067013/mary-harper-baptism-worcestershire-oldswinford-1773-02-14">View 115</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Feb 1773
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685acbf486557483f7de024c/john-harborne-baptism-warwickshire-solihull-1773-07-04">View 116</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HARBORNE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            04 Jul 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f74e063f493fd02400691fb/ann-harper-burial-worcestershire-oldswinford-1773-08-29">View 117</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            29 Aug 1773
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f74ddcdf493fd02400675ff/samuel-harper-baptism-worcestershire-oldswinford-1774-04-24">View 118</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Apr 1774
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/66911cbfb18f7c93f1681f45/susannah-herbert-baptism-warwickshire-anstey-1774-05-29">View 119</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Susannah HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 May 1774
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Anstey : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63bef4e1f493fd2c1aa75f26/joseph-harper-burial-worcestershire-dudley-1774-06-29">View 120</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            29 Jun 1774
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69273cf2b18f7cf2080964ac/george-barnet-ann-harper-marriage-worcestershire-halesowen-1775-04-24">View 121</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George BARNET
+                <br/>
+                Ann HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Apr 1775
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f74de01f493fd0240067c12/samuel-harper-baptism-worcestershire-oldswinford-1775-07-02">View 122</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Jul 1775
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5f74de1ff493fd0240067e5f/ann-harper-baptism-worcestershire-oldswinford-1776-01-07">View 123</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            07 Jan 1776
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b3e8b865574d1458bf810/william-cotton-anne-harper-marriage-worcestershire-belbroughton-1776-02-11">View 124</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William COTTON
+                <br/>
+                Anne HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            11 Feb 1776
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Belbroughton : Holy Trinity :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63bef4ebf493fd2c1aa7645d/john-harper-burial-worcestershire-dudley-1776-07-14">View 125</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            14 Jul 1776
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5eda7080f493fd08378cc403/ann-harber-baptism-warwickshire-corley-1776-08-18">View 126</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARBER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Aug 1776
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Corley : Parish Church :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c1fc0dcf493fd1b261f7206/hester-harberd-baptism-warwickshire-tysoe-1776-11-01">View 127</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hester HARBERD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 Nov 1776
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tysoe : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6151dbf4f493fdd243408df2/hester-harberd-burial-warwickshire-tysoe-1776-11-14">View 128</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hester HARBERD
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            14 Nov 1776
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tysoe : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60802c0bf493fd49adcf8494/john-barnwell-ann-harper-marriage-warwickshire-kenilworth-1776-11-22">View 129</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John BARNWELL
+                <br/>
+                Ann HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            22 Nov 1776
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabf786557483f7cfe993/elizabeth-harper-baptism-warwickshire-meriden-1777-02-12">View 130</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            12 Feb 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/66911cc0b18f7c93f1681fcb/william-herbert-baptism-warwickshire-anstey-1777-03-19">View 131</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 Mar 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Anstey : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fdfb08bf493fd7fda458572/sarah-harper-baptism-worcestershire-oldswinford-1777-04-20">View 132</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Apr 1777
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c1fc0def493fd1b261f72b0/thomas-harberd-baptism-warwickshire-tysoe-1777-10-11">View 133</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HARBERD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Oct 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tysoe : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600ef751f493fd7762e8b91e/bate-harper-baptism-worcestershire-dudley-1778-12-20">View 134</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Bate HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Dec 1778
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/66911cc1b18f7c93f1682011/john-herbert-baptism-warwickshire-anstey-1779-01-20">View 135</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Jan 1779
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Anstey : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6673e38eb18f7cff67ae99c5/john-herbert-burial-warwickshire-anstey-1779-02-23">View 136</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HERBERT
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 Feb 1779
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Anstey : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600ef7bcf493fd7762e8c18b/william-harper-baptism-worcestershire-dudley-1779-08-15">View 137</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Aug 1779
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/66911cc1b18f7c93f1682045/mary-herbert-baptism-warwickshire-anstey-1780-02-20">View 138</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Feb 1780
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Anstey : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c2f941ef493fd75b232ef63/mary-herbert-baptism-warwickshire-tysoe-1780-03-07">View 139</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            07 Mar 1780
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tysoe : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600ef7bdf493fd7762e8c1b3/thomas-harper-baptism-worcestershire-dudley-1780-05-14">View 140</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thomas HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 May 1780
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6151dbf6f493fdd243408f3d/hannah-harbert-burial-warwickshire-tysoe-1780-05-18">View 141</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah HARBERT
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            18 May 1780
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tysoe : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600ef7bdf493fd7762e8c1ae/ann-harper-baptism-worcestershire-dudley-1780-06-25">View 142</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Jun 1780
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/65d44675f493fd0aeeae85fb/sarah-harford-baptism-warwickshire-warwick-1781-02-17">View 143</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah HARFORD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Feb 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/66911cc2b18f7c93f168209f/elizabeth-herbert-baptism-warwickshire-anstey-1781-09-30">View 144</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizabeth HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Sep 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Anstey : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685afebf86557483f7f28840/anne-harpur-baptism-warwickshire-wootton-wawen-1781-10-16">View 145</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARPUR
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Oct 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Wootton Wawen : Our Lady and St Benedict :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabfd86557483f7cfeb58/richard-harper-baptism-warwickshire-meriden-1781-11-29">View 146</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richard HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Nov 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabfd86557483f7cfeb60/ann-harper-baptism-warwickshire-meriden-1781-11-29">View 147</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Nov 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600ef7bcf493fd7762e8c19f/joseph-harper-baptism-worcestershire-dudley-1782-03-10">View 148</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Joseph HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Mar 1782
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/616f9ffef493fd565ccc9004/ann-harper-burial-worcestershire-yardley-1782-06-16">View 149</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            16 Jun 1782
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Yardley : St Edburgha :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63bef58ff493fd2c1aa778dd/ann-harper-burial-worcestershire-dudley-1782-07-09">View 150</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            09 Jul 1782
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685b2b7b865574d145847948/anne-harber-burial-worcestershire-abbots-morton-1782-07-13">View 151</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HARBER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            13 Jul 1782
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Abbots Morton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60aacfcdf493fd550dd3f51a/maria-harborne-baptism-warwickshire-kenilworth-1782-11-30">View 152</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Maria HARBORNE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Nov 1782
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/648c0404f493fd6b57da3fae/william-parkes-ann-harper-marriage-warwickshire-warwick-1782-12-26">View 153</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William PARKES
+                <br/>
+                Ann HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Dec 1782
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a19a986557483f794db68/mary-harbridge-burial-warwickshire-alcester-1782-12-28">View 154</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HARBRIDGE
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            28 Dec 1782
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aabfe86557483f7cfebdb/ann-harper-baptism-warwickshire-meriden-1783-01-27">View 155</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Jan 1783
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a29f386557483f79d6e48/anne-herbert-baptism-warwickshire-barford-1783-07-20">View 156</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Jul 1783
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Barford : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600ef9aaf493fd7762e8e02c/martha-harper-baptism-worcestershire-dudley-1783-12-28">View 157</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Martha HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Dec 1783
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/66700989b18f7c491282e6e0/john-herbert-baptism-warwickshire-anstey-1784-02-22">View 158</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Feb 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Anstey : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d071943f493fd772258d03f/mary-herbert-baptism-worcestershire-blockley-1784-07-23">View 159</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            23 Jul 1784
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/628aa915f493fd819698d63e/ann-herbert-baptism-worcestershire-claines-1784-07-25">View 160</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            25 Jul 1784
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Claines : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aad1f86557483f7d04bf1/ann-harper-burial-warwickshire-meriden-1784-08-03">View 161</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            3 Aug 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fecb3def493fdb3264e6ffc/ann-harper-burial-worcestershire-ombersley-1784-09-19">View 162</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 Sep 1784
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Ombersley : St Andrew :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60aacfd1f493fd550dd3f71c/george-harborne-baptism-warwickshire-kenilworth-1784-10-18">View 163</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HARBORNE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Oct 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6263cbcaf493fd4461b7afef/george-harborne-burial-warwickshire-kenilworth-1784-12-08">View 164</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HARBORNE
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            8 Dec 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63b2a0f9f493fdb6ae6c5380/robert-herford-baptism-warwickshire-warwick-1785-01-22">View 165</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Robert HERFORD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Jan 1785
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Warwick : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aad8286557483f7d06460/andrew-murcott-ann-harper-marriage-warwickshire-meriden-1785-03-31">View 166</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Andrew MURCOTT
+                <br/>
+                Ann HARPER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 Mar 1785
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600ef9aaf493fd7762e8e013/nancy-harper-baptism-worcestershire-dudley-1785-05-15">View 167</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Nancy HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 May 1785
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5fdfb4c7f493fd7fda45b0f2/anna-maria-harper-baptism-worcestershire-oldswinford-1785-09-18">View 168</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anna Maria HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Sep 1785
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600ef9a9f493fd7762e8dfff/william-harper-baptism-worcestershire-dudley-1785-11-13">View 169</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            13 Nov 1785
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/60aacfd3f493fd550dd3f859/george-harborne-baptism-warwickshire-kenilworth-1786-01-08">View 170</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                George HARBORNE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Jan 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6a0bf588b18f7c9498f62f93/ann-harper-burial-worcestershire-droitwich-1786-02-21">View 171</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            21 Feb 1786
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Droitwich : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6670098cb18f7c491282e73a/edward-herbert-baptism-warwickshire-anstey-1786-05-07">View 172</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            7 May 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Anstey : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c4bf620f493fd6c470afd1c/william-harbourn-baptism-warwickshire-berkswell-1786-05-07">View 173</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARBOURN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            7 May 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Berkswell : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5d071954f493fd772258d27d/john-herbert-baptism-worcestershire-blockley-1786-12-13">View 174</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HERBERT
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            13 Dec 1786
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685aac0286557483f7cfed89/ann-harper-baptism-warwickshire-meriden-1786-12-31">View 175</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 Dec 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Meriden : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6303a13ff493fd6b8461c8b2/edward-herbert-burial-warwickshire-anstey-1787-03-19">View 176</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HERBERT
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 Mar 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Anstey : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ad7d786557483f7e29a4c/william-hurley-ann-harbourd-marriage-warwickshire-walsgrave-on-sowe-1787-05-12">View 177</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HURLEY
+                <br/>
+                Ann HARBOURD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            12 May 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Walsgrave on Sowe : St Mary : Unspecified
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5c348f22f493fd36f227ecd8/ann-harburn-burial-warwickshire-berkswell-1787-05-23">View 178</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARBURN
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            23 May 1787
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Berkswell : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/63bef5abf493fd2c1aa787ed/william-harper-burial-worcestershire-dudley-1787-07-29">View 179</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            29 Jul 1787
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/682b325db18f7cb40f087e8f/william-harper-burial-warwickshire-bedworth-1788-01-19">View 180</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HARPER
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 Jan 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a7d7486557483f7bd125c/jonathan-harbourn-burial-warwickshire-foleshill-1788-04-25">View 181</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jonathan HARBOURN
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            25 Apr 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Foleshill : St Laurence :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600f65b6f493fd5130afedd2/mary-harper-baptism-worcestershire-dudley-1788-05-11">View 182</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 May 1788
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685bc480865574d145c6cfdf/benjamin-harper-baptism-worcestershire-oldbury-1788-06-08">View 183</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Benjamin HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Jun 1788
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Oldbury : Christ Church :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/600f65bdf493fd5130afee92/ann-harper-baptism-worcestershire-dudley-1788-06-18">View 184</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HARPER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Jun 1788
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6303a140f493fd6b8461c8d9/susannah-herbert-burial-warwickshire-anstey-1788-08-19">View 185</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Susannah HERBERT
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            19 Aug 1788
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Anstey : St James :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/5da56cbbf493fd11963dd527/ann-herbert-burial-worcestershire-blockley-1788-08-21">View 186</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HERBERT
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            21 Aug 1788
+          </td>
+<td>
+            Worcestershire
+          </td>
+<td>
+            Blockley : St Peter and St Paul :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

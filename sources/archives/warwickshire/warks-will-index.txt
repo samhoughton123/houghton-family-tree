@@ -1,0 +1,3 @@
+Field	Details
+Scope	Links to contributed will transcriptions.
+Check	No literal Houghton found in the index page text.

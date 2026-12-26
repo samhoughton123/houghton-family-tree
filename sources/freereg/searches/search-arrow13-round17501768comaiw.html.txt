@@ -1,0 +1,110 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name ROUND Exact Match? Yes Start Year 1750 End Year 1768 Record Type Marriage County Warwickshire Place Coughton Include Family Members Yes Include Witnesses Yes We found 2 Exact Results and 1 Uncertain Result</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/6426909ef493fd6e93a95446/john-parry-sarah-round-marriage-warwickshire-coughton-1750-09-19">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PARRY
+                <br/>
+                Sarah ROUND
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Sep 1750
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/64d9d7dff493fd1c4c799c7d/john-parry-sarah-round-marriage-warwickshire-coughton-1750-09-19">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John PARRY
+                <br/>
+                Sarah ROUND
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Sep 1750
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/642690a5f493fd6e93a9569b/john-canning-ann-waters-marriage-warwickshire-coughton-1762-09-06">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John CANNING
+                <br/>
+                Ann WATERS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            06 Sep 1762
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Coughton : St Peter :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

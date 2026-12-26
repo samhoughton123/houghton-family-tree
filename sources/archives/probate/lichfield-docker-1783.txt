@@ -1,0 +1,32 @@
+Personal Details
+Surname:
+Docker
+Forename(s):
+Samuel
+Gender:
+Male
+Place of Residence:
+Berkswell
+County:
+Warwickshire
+Occupation / Status:
+victualler
+Type of Document Recorded
+Will:
+no
+Letter of Administation:
+yes
+Inventory of Goods:
+no
+Additional Information
+Repository:
+Staffordshire Record Office
+Date Recorded:
+15 Dec 1783
+In some cases only the month/year or just year is available.
+Court:
+Lichfield Consistory Court
+Reference:
+B/C/11
+Notes:
+None Recorded

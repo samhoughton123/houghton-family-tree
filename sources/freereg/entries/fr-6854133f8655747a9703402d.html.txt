@@ -1,0 +1,132 @@
+<html><head><meta charset="utf-8"><title>FreeREG · John Lisemore Ann Maria Hollihead Marriage · Handsworth · 1843-08-21</title></head><body>
+<table>
+<caption>Marriage entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Staffordshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Handsworth</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>St Mary</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Register entry number</td>
+<td>125</td>
+</tr>
+<tr>
+<td>Marriage date</td>
+<td>21 Aug 1843</td>
+</tr>
+<tr>
+<td>Groom forename</td>
+<td>John</td>
+</tr>
+<tr>
+<td>Groom surname</td>
+<td>LISEMORE</td>
+</tr>
+<tr>
+<td>Groom age</td>
+<td>full age</td>
+</tr>
+<tr>
+<td>Groom condition</td>
+<td>bachelor</td>
+</tr>
+<tr>
+<td>Groom occupation</td>
+<td>Brass founder</td>
+</tr>
+<tr>
+<td>Groom abode</td>
+<td>Handsworth</td>
+</tr>
+<tr>
+<td>Bride forename</td>
+<td>Ann Maria</td>
+</tr>
+<tr>
+<td>Bride surname</td>
+<td>HOLLIHEAD</td>
+</tr>
+<tr>
+<td>Bride age</td>
+<td>full age</td>
+</tr>
+<tr>
+<td>Bride condition</td>
+<td>spinster</td>
+</tr>
+<tr>
+<td>Bride abode</td>
+<td>Handsworth</td>
+</tr>
+<tr>
+<td>Groom father forename</td>
+<td>John</td>
+</tr>
+<tr>
+<td>Groom father surname</td>
+<td>LISEMORE</td>
+</tr>
+<tr>
+<td>Groom father occupation</td>
+<td>Silversmith</td>
+</tr>
+<tr>
+<td>Bride father forename</td>
+<td>John</td>
+</tr>
+<tr>
+<td>Bride father surname</td>
+<td>HOLLIHEAD</td>
+</tr>
+<tr>
+<td>Bride father occupation</td>
+<td>Coal Dealer</td>
+</tr>
+<tr>
+<td>Witness1</td>
+<td>William PHILLIPS</td>
+</tr>
+<tr>
+<td>Witness2</td>
+<td>Elizabeth HOLT</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>All sign X except groom</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Jane W</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>125</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

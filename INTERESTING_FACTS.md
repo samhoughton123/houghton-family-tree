@@ -107,6 +107,16 @@ When Charles Houghton married Ann Palmer on 30 August, one witness was also call
 
 **Read the evidence** · [Marriage entry 151](sources/freereg/entries/fr-60197ec0f493fde760cb9d7a.md) · [Household comparison](research/investigations/charles-elizabeth.md)
 
+## Did the wedding witnesses marry each other?
+
+**1756 and 1760 · Holy Trinity, Arrow · Record transcription · F009**
+
+When [Thomas Houghton](people/thomas-houghton-arrow-groom-1756.md) married [Ann Harbourne](people/ann-harbourne.md), the witnesses were recorded as Richard Stephens and Ann A Round. Less than four years later a Richard Stephens and Ann Round married by licence at the same church. Both weddings are covered by one surviving register.
+
+**Worth checking.** Compare the signatures or marks. The matching names suggest a connection, although neither entry identifies a relative.
+
+**Read the evidence** · [1756 wedding](sources/freereg/entries/fr-001.md) · [1760 wedding](sources/freereg/entries/fr-5ed233e8f493fdb0aab103ae.md) · [Witness comparison](research/investigations/arrow-witnesses.md)
+
 ## Add a story
 
 Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
@@ -114,7 +124,7 @@ Give each new story the next unused F-number and a short heading. Insert it abov
 ~~~~text
 ## A short title
 
-**Year or period · Place · Source type · F009**
+**Year or period · Place · Source type · F010**
 
 Tell the story in a few sentences. Link each person to their profile if one exists.
 
