@@ -151,3 +151,9 @@ Found a Weethley baptism in the burial year and checked two misleading probate d
 [Handover](../sessions/2026-12-26-21.md) · [Salford](investigations/salford-copies.md) · [Arrow](investigations/weethley-arrow.md) · [Oliver Houghton](investigations/arrow-soldiers.md) · [Oliver Summers](investigations/oliver-summers.md) · [Eliza’s executors](investigations/executor-trades.md)
 
 Compared register overlap and index gaps, the 1878 child deaths, two military identities and namesakes in local shops. No ancestry changes.
+
+## 26 December 2026 · The bailiff, Ann Daniel and the Arrow outbreak
+
+[Handover](../sessions/2026-12-26-22.md) · [Thomas](investigations/eckington-bailiff.md) · [Probate](investigations/calendar-gaps.md) · [Three brides](investigations/marston-1822.md) · [Ann](investigations/daniel-1763.md) · [Arrow](investigations/arrow-diphtheria.md)
+
+Recovered the grant naming Caroline’s son. Compared two enumeration districts and found a possible conflict before Richard Daniel’s baptism. Preserved the printed footnote giving ten deaths within Arrow.

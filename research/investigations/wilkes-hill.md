@@ -1,5 +1,7 @@
 # Two marriages to Elizabeth and two Thomas Houghtons in 1841
 
+[Compare age rounding across both 1841 districts](eckington-bailiff.md)
+
 [Studley’s younger couple](studley-younger.md) · [George and Eleanor](george-eleanor.md) · [William as a witness](tibbs-family.md) · 26 December 2026
 
 **The 1814 Bidford groom is the better candidate for the father of James baptised there in 1829.** The case rests on parish, timing and witnesses. No record here supplies his parents or his wife’s birth surname alongside a child’s name. Keep both marriages separate from the Studley couple.

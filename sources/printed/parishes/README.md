@@ -15,6 +15,7 @@
 | [Hunt End and the Redditch shopkeepers](kelly-hunt-end-1876.md) | [`kelly-hunt-end-1876`](kelly-hunt-end-1876.pdf) | Context |
 | [John George Turner at Studley Common](kelly-turner-1896.md) | [`kelly-turner-1896`](kelly-turner-1896.pdf) | Context |
 | [Kinlet · Monk families and a check for James](kinlet-monks.md) | [`kinlet-monks`](kinlet-monks.pdf) | Context |
+| [Church Lench · Daniel, Huband and Harbour marriages](lench-daniel-harbour.md) | [`lench-daniel-harbour`](lench-daniel-harbour.pdf) | Context |
 | [Worcestershire · Howton and related marriage searches, including a groom from Salford](lench-howton-marriages.md) | [`lench-howton-marriages`](lench-howton-marriages.pdf) | Context |
 | [Ludlow · two Pitt marriages on 12 April 1716](ludlow-pitt-1716.md) | [`ludlow-pitt-1716`](ludlow-pitt-1716.pdf) | Context |
 | [Ludlow · Jane James, two Pitt households and Elizabeth’s baptism](ludlow-pitt-jane-1714-1717.md) | [`ludlow-pitt-jane-1714-1717`](ludlow-pitt-jane-1714-1717.pdf) | Context |
@@ -41,6 +42,7 @@
 | [LudlowPart2](parish-parludlowpart2.md) | [`parish-parludlowpart2`](parish-parludlowpart2.html.txt) | Context |
 | [Sidbury](parish-parsidbury.md) | [`parish-parsidbury`](parish-parsidbury.html.txt) | Context |
 | [Salop](parish-salop.md) | [`parish-salop`](parish-salop.html.txt) | Context |
+| [Temple Grafton · Sarah Peters of Exhall and James Joyce](phil-grafton-peters.md) | [`phil-grafton-peters`](phil-grafton-peters.pdf) | Context |
 | [White’s Warwickshire • Coughton and Sambourne](white-coughton-1850.md) | [`white-coughton-1850`](white-coughton-1850.pdf) | Context |
 | [William Wright at Middletown, Sambourne](white-middletown-1875.md) | [`white-middletown-1875`](white-middletown-1875.pdf) | Context |
 | [Worcester diocesan returns • years listed to 1700](worcester-diocese-bundles.md) | [`worcester-diocese-bundles`](worcester-diocese-bundles.pdf) | Context |

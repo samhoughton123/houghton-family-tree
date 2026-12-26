@@ -91,3 +91,7 @@ If [the Weethley burial](../investigations/george-probate.md) was an infant, its
 ### One household or several at Arrow?
 
 [Five child deaths](../investigations/weethley-arrow.md) in one quarter have matching burial names. Shared surname and civil pages could reflect siblings, cousins or different families. The Weethley and Tanworth baptisms of Sarah compete. Compare ages, parents and homes, then check the inscription. [Later Arrow Houghtons](../investigations/arrow-soldiers.md) offer household tests without establishing continuity.
+
+### Ann Daniel and the Eckington bailiff
+
+[Ann in 1763](../investigations/daniel-1763.md) might be a child, another adult or the bride of 1760. Only the last interpretation conflicts directly with C196 and C198. The [bailiff’s reported age](../investigations/eckington-bailiff.md) favours the man recorded as 45 in Studley under ordinary rounding. An age error lets the Bidford man back in. A third man remains possible. Check the wife independently of [the employer’s family](../investigations/calendar-gaps.md).

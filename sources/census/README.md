@@ -46,15 +46,18 @@
 | [FreeCEN · 1891 · Salford · Bell Inn](cen-1891-bell-inn.md) | [`cen-1891-bell-inn`](cen-1891-bell-inn.txt) | [C148](../../research/claims.md#c148), [E091](../../research/events.md#e091) |
 | [FreeCEN · 1891 · Birmingham · Other Robert](cen-1891-other-robert.md) | [`cen-1891-other-robert`](cen-1891-other-robert.txt) | [C011](../../research/claims.md#c011), [C012](../../research/claims.md#c012) |
 | [FreeCEN · 1891 · Aston · Turner Street](cen-1891-turner-street.md) | [`cen-1891-turner-street`](cen-1891-turner-street.txt) | [C010](../../research/claims.md#c010), [C011](../../research/claims.md#c011), [C012](../../research/claims.md#c012), [C098](../../research/claims.md#c098), [C099](../../research/claims.md#c099), [C102](../../research/claims.md#c102), [C103](../../research/claims.md#c103), [C104](../../research/claims.md#c104), [C105](../../research/claims.md#c105), [C106](../../research/claims.md#c106), [C107](../../research/claims.md#c107), [E090](../../research/events.md#e090), [E125](../../research/events.md#e125) |
+| [Eckington Field · 1861 · John Godfree’s household](cen-eckington-godfree.md) | [`cen-eckington-godfree`](cen-eckington-godfree.txt) | Context |
 | [FreeCEN · James Summers, 1861 WAR](cen-summers-1861-war-james.md) | [`cen-summers-1861-war-james`](cen-summers-1861-war-james.txt) | Context |
 | [FreeCEN · Jane Summers, 1861 WAR](cen-summers-1861-war-jane.md) | [`cen-summers-1861-war-jane`](cen-summers-1861-war-jane.txt) | Context |
 | [FreeCEN · Jane Summers, 1861 WOR](cen-summers-1861-wor-jane.md) | [`cen-summers-1861-wor-jane`](cen-summers-1861-wor-jane.txt) | Context |
 | [FreeCEN · Jane Summers, 1871 WAR](cen-summers-1871-war-jane.md) | [`cen-summers-1871-war-jane`](cen-summers-1871-war-jane.txt) | Context |
 | [FreeCEN · Jane Summers, 1891 WAR](cen-summers-1891-war-jane.md) | [`cen-summers-1891-war-jane`](cen-summers-1891-war-jane.txt) | Context |
+| [Where Arrow and Weethley were counted in 1871 and 1881](census-1881-arrow-351.md) | [`census-1881-arrow-351`](census-1881-arrow-351.pdf) | Context |
 | [GENUKI · England and Wales census dates · 1841](genuki-census-1841-date.md) | [`genuki-census-1841-date`](genuki-census-1841-date.txt) | [C157](../../research/claims.md#c157) |
 | [GENUKI · census dates in the Monk comparison](genuki-monk-dates.md) | [`genuki-monk-dates`](genuki-monk-dates.txt) | Context |
 | [Warwickshire Ancestors Project · HO107/1124 · 1841](wap-1124.md) | [`wap-1124`](wap-1124.txt) | [C020](../../research/claims.md#c020), [C138](../../research/claims.md#c138), [C139](../../research/claims.md#c139), [C157](../../research/claims.md#c157), [C158](../../research/claims.md#c158), [C205](../../research/claims.md#c205), [C207](../../research/claims.md#c207), [C208](../../research/claims.md#c208), [C209](../../research/claims.md#c209), [C212](../../research/claims.md#c212), [E083](../../research/events.md#e083), [E128](../../research/events.md#e128) |
 | [Warwickshire Ancestors Project · 1841 · Studley district 5 · ages 65 and above](wap-1124-ages.md) | [`wap-1124-ages`](wap-1124-ages.txt) | [C020](../../research/claims.md#c020), [C157](../../research/claims.md#c157) |
+| [Studley · 1841 · how often did ages cluster at 40, 45 or 50?](wap-1124-ages-40-54.md) | [`wap-1124-ages-40-54`](wap-1124-ages-40-54.txt) | [C209](../../research/claims.md#c209) |
 | [Warwickshire Ancestors Project · HO107/1124 · 1841 · Studley servants](wap-1124-comparison.md) | [`wap-1124-comparison`](wap-1124-comparison.txt) | [C157](../../research/claims.md#c157) |
 | [George candidates • HO107/1124 in 1841](wap-1124-georges.md) | [`wap-1124-georges`](wap-1124-georges.txt) | Context |
 | [1841 • Esther Houghton in the Gibbs household](wap-1124-gibbs.md) | [`wap-1124-gibbs`](wap-1124-gibbs.txt) | Context |
@@ -69,11 +72,14 @@
 | [Studley • children aged ten to fourteen by occupation in 1841](wap-1124-trades.md) | [`wap-1124-trades`](wap-1124-trades.txt) | [C207](../../research/claims.md#c207) |
 | [Weethley in the 1841 census transcript](wap-1124-weethley.md) | [`wap-1124-weethley`](wap-1124-weethley.txt) | Context |
 | [Warwickshire Ancestors Project · HO107/1126 · 1841](wap-1126.md) | [`wap-1126`](wap-1126.txt) | [C014](../../research/claims.md#c014), [C015](../../research/claims.md#c015), [C016](../../research/claims.md#c016), [C112](../../research/claims.md#c112), [C113](../../research/claims.md#c113), [C116](../../research/claims.md#c116), [C117](../../research/claims.md#c117), [C118](../../research/claims.md#c118), [C119](../../research/claims.md#c119), [E084](../../research/events.md#e084) |
+| [Bidford · 1841 · how often did ages cluster at 40, 45 or 50?](wap-1126-ages-40-54.md) | [`wap-1126-ages-40-54`](wap-1126-ages-40-54.txt) | [C209](../../research/claims.md#c209) |
 | [Little Dorsington and Binton, 1841 · Sanford, Rose and Tredgold](wap-1126-amelia-judy.md) | [`wap-1126-amelia-judy`](wap-1126-amelia-judy.txt) | Context |
 | [Warwickshire Ancestors Project · 1841 · Arrow and Old Stratford · Cooper, Trowton and Houghton](wap-1126-arrow-waterside.md) | [`wap-1126-arrow-waterside`](wap-1126-arrow-waterside.txt) | Context |
+| [Binton • Thomas and Hannah Edkins in 1841](wap-1126-binton-edkins.md) | [`wap-1126-binton-edkins`](wap-1126-binton-edkins.txt) | Context |
 | [Warwickshire Ancestors Project · HO107/1126 · 1841 · Bidford namesakes](wap-1126-comparison.md) | [`wap-1126-comparison`](wap-1126-comparison.txt) | [C209](../../research/claims.md#c209) |
 | [Warwickshire Ancestors Project · HO107/1126 · Tower Hill, Salford and Dunnington · 1841](wap-1126-dunnington.md) | [`wap-1126-dunnington`](wap-1126-dunnington.txt) | Context |
 | [George candidates • HO107/1126 in 1841](wap-1126-georges.md) | [`wap-1126-georges`](wap-1126-georges.txt) | Context |
+| [Salford · Godfree, Fosbroke and Hobbs in 1841](wap-1126-godfree.md) | [`wap-1126-godfree`](wap-1126-godfree.txt) | Context |
 | [Warwickshire Ancestors Project · HO107/1126 · 1841 · Aston and Exhall](wap-1126-horton.md) | [`wap-1126-horton`](wap-1126-horton.txt) | Context |
 | [Warwickshire Ancestors Project · two miller households in 1841](wap-1126-millers.md) | [`wap-1126-millers`](wap-1126-millers.txt) | Context |
 | [Warwickshire Ancestors Project · 1841 · Aston Cantlow and Arrow comparisons](wap-1126-nancey.md) | [`wap-1126-nancey`](wap-1126-nancey.txt) | Context |

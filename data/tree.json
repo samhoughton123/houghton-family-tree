@@ -6261,7 +6261,7 @@
       "object": "richard-daniel-1764",
       "status": "likely",
       "reason": "Richard was baptised to John and Ann Daniel. The transcript queries the surname. The parish, parental names and chronology fit the marriage.",
-      "gap": "The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names.",
+      "gap": "The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names. An Ann Daniel was buried at Temple Grafton on 14 March 1763. If she was the 1760 bride, she cannot be this child’s mother. The burial index gives no age or relationship.",
       "evidence": [
         {
           "source": "fr-608ac0f2f493fdb6da7f9f09",
@@ -6276,7 +6276,12 @@
           "locator": "Entry 39"
         }
       ],
-      "counterevidence": [],
+      "counterevidence": [
+        {
+          "source": "search-arrow13-danielann17581808wari",
+          "locator": "View 2, Temple Grafton, 14 March 1763. Identity unresolved."
+        }
+      ],
       "question": "Q1"
     },
     {
@@ -6307,7 +6312,7 @@
       "object": "ann-daniel-1767",
       "status": "likely",
       "reason": "Ann was baptised to John and Ann Daniel. The parish, parental names and chronology fit the marriage.",
-      "gap": "The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names.",
+      "gap": "The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names. An Ann Daniel was buried at Temple Grafton on 14 March 1763. If she was the 1760 bride, she cannot be this child’s mother. The burial index gives no age or relationship.",
       "evidence": [
         {
           "source": "fr-608ac0f4f493fdb6da7fa04f",
@@ -6318,7 +6323,12 @@
           "locator": "Entry 39"
         }
       ],
-      "counterevidence": [],
+      "counterevidence": [
+        {
+          "source": "search-arrow13-danielann17581808wari",
+          "locator": "View 2, Temple Grafton, 14 March 1763. Identity unresolved."
+        }
+      ],
       "question": "Q1"
     },
     {
@@ -6623,7 +6633,7 @@
       "object": "thomas-studley-1869",
       "status": "unproven",
       "reason": "The Studley burial is local. A separate Alcester registration at 77 could fit a man recorded as 45 in 1841 if rounded.",
-      "gap": "The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks. The grant to Alice in August 1869 concerns a Morecambe yeoman.",
+      "gap": "The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks. The grant to Alice in August 1869 concerns a Morecambe yeoman. The 1861 Eckington bailiff, 68, born Bidford, fits the Studley age range. Check his wife and the informant before linking him to either death.",
       "evidence": [
         {
           "source": "wap-1124",
@@ -6636,6 +6646,10 @@
         {
           "source": "bmd-thomas-alcester-1869-70",
           "locator": "Alcester, 1869 Q3, 6d/340, age 77"
+        },
+        {
+          "source": "wap-1124-ages-40-54",
+          "locator": "Studley ED 5. 52 of 69 recorded at five-year intervals, so rounding is plausible."
         }
       ],
       "counterevidence": [
@@ -6646,6 +6660,10 @@
         {
           "source": "wap-1126-comparison",
           "locator": "Thomas with Elizabeth at Bidford"
+        },
+        {
+          "source": "wap-1126-ages-40-54",
+          "locator": "Bidford ED 1. Rounding plausible for the competing Thomas, 50, in 1841."
         }
       ],
       "question": "Q2"

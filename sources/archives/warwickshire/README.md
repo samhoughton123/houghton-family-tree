@@ -23,6 +23,7 @@
 | [Midland Ancestors · Dunchurch · Transcription · CM082D](ma-cm082d.md) | [`ma-cm082d`](ma-cm082d.txt) | Context |
 | [Midland Ancestors · Aston Cantlow · Transcription · D016D](ma-d016d.md) | [`ma-d016d`](ma-d016d.txt) | Context |
 | [Midland Ancestors · Bidford monumental inscriptions · I033D](ma-i033d.md) | [`ma-i033d`](ma-i033d.txt) | Context |
+| [Aston Cantlow and Temple Grafton · memorial index check](ma-mi-aston-grafton.md) | [`ma-mi-aston-grafton`](ma-mi-aston-grafton.txt) | Context |
 | [Midland Ancestors · St Peter, Dunchurch · Houton, Houghton and Wing](ma-war-bmb-dunchurch.md) | [`ma-war-bmb-dunchurch`](ma-war-bmb-dunchurch.txt) | Context |
 | [Midland Ancestors · Arrow · Parish register images · WARP1098D](ma-warp1098d.md) | [`ma-warp1098d`](ma-warp1098d.txt) | Context |
 | [Midland Ancestors · Alcester · Parish register images · WARP1251-2D](ma-warp1251-2d.md) | [`ma-warp1251-2d`](ma-warp1251-2d.txt) | Context |
@@ -33,6 +34,7 @@
 | [Midland Ancestors · Bidford memorial index · Charles, Elizabeth, William, Eleanor and Louisa](mi-bidford-charles.md) | [`mi-bidford-charles`](mi-bidford-charles.txt) | Context |
 | [Coughton • names on pages 14 and 24](mi-coughton-pages.md) | [`mi-coughton-pages`](mi-coughton-pages.txt) | Context |
 | [Coughton • Wright and Houghton memorials](mi-coughton-wright.md) | [`mi-coughton-wright`](mi-coughton-wright.txt) | Context |
+| [Bidford · monumental index for Godfree](mi-godfree-bidford.md) | [`mi-godfree-bidford`](mi-godfree-bidford.txt) | Context |
 | [Salford Priors · Haywood memorial leads](mi-haywood-salford.md) | [`mi-haywood-salford`](mi-haywood-salford.txt) | Context |
 | [Monumental inscription index · Salford Priors and Bidford](mi-salford-bidford.md) | [`mi-salford-bidford`](mi-salford-bidford.txt) | Context |
 | [Salford Priors · Slatter memorial index entries](mi-slatter-salford.md) | [`mi-slatter-salford`](mi-slatter-salford.txt) | Context |
@@ -168,6 +170,7 @@
 | [Warwickshire County Record Office · CR2191/4 · Agreement for erection of a cottage adjoining the Stone Barn, Bidford-on-Avon, bet…](wcro-cr2191-4.md) | [`wcro-cr2191-4`](wcro-cr2191-4.html.txt) | [E082](../../../research/events.md#e082) |
 | [WCRO · Miscellaneous papers · CR2499/30/1–9](wcro-cr2499-30-1-9.md) | [`wcro-cr2499-30-1-9`](wcro-cr2499-30-1-9.txt) | Context |
 | [Warwickshire County Record Office · CR3603/Part III · Abridgement of an abstract of Sir Thomas George Skipwith's title to the manor of Salford…](wcro-cr3603-part-iii.md) | [`wcro-cr3603-part-iii`](wcro-cr3603-part-iii.html.txt) | Context |
+| [Ann Daniel in 1763 · Warwickshire alternatives and Bidford checks](wcro-daniel-1763.md) | [`wcro-daniel-1763`](wcro-daniel-1763.txt) | Context |
 | [Daniel and variants • Bidford, Arrow, Salford and Alcester](wcro-daniel-bidford.md) | [`wcro-daniel-bidford`](wcro-daniel-bidford.txt) | [C195](../../../research/claims.md#c195), [C196](../../../research/claims.md#c196), [C204](../../../research/claims.md#c204), [E118](../../../research/events.md#e118) |
 | [Warwickshire parish index · Great Alne and Kinwarton surname variants](wcro-darling-alne.md) | [`wcro-darling-alne`](wcro-darling-alne.txt) | [C165](../../../research/claims.md#c165) |
 | [Warwickshire parish index · Haselor, Exhall, Alcester and related names](wcro-darling-haselor.md) | [`wcro-darling-haselor`](wcro-darling-haselor.txt) | Context |
@@ -255,12 +258,15 @@
 | [Bidford · DR0602/3 · Register of marriages · 1837-1895](wcro-dr0602-3.md) | [`wcro-dr0602-3`](wcro-dr0602-3.html.txt) | Context |
 | [From Studley to Coughton? Harold, Edgar and Dulcie](wcro-dulcie-coughton.md) | [`wcro-dulcie-coughton`](wcro-dulcie-coughton.txt) | Context |
 | [Dunnington • John Huband alias Hibbett](wcro-dunnington-hibbett.md) | [`wcro-dunnington-hibbett`](wcro-dunnington-hibbett.txt) | Context |
+| [Binton • the Edkins household and Thomas marriage alternatives](wcro-edkins-binton.md) | [`wcro-edkins-binton`](wcro-edkins-binton.txt) | Context |
 | [Warwickshire parish index · Elisha and Leonard from Arrow to Quinton](wcro-elisha-comparison.md) | [`wcro-elisha-comparison`](wcro-elisha-comparison.txt) | Context |
 | [Three Esther or Hester baptisms and a second district](wcro-ester-tanworth.md) | [`wcro-ester-tanworth`](wcro-ester-tanworth.txt) | Context |
 | [Midland Ancestors · Mary Falknor and the witnesses at Bidford](wcro-falkner-jeremiah.md) | [`wcro-falkner-jeremiah`](wcro-falkner-jeremiah.txt) | Context |
 | [Warwickshire parish index · Ferdinando in Alcester, Salford Priors and Arrow](wcro-ferdinando-stephens.md) | [`wcro-ferdinando-stephens`](wcro-ferdinando-stephens.txt) | Context |
 | [Weethley and Bidford · Freer and Farr correspondence](wcro-freer-letters.md) | [`wcro-freer-letters`](wcro-freer-letters.txt) | Context |
 | [George • comparing the Salford baptisms with other Warwickshire name lines](wcro-george-marriages.md) | [`wcro-george-marriages`](wcro-george-marriages.txt) | Context |
+| [Bidford · Godfree, Fosbroke and Davenport](wcro-godfree-bidford.md) | [`wcro-godfree-bidford`](wcro-godfree-bidford.txt) | Context |
+| [Temple Grafton · Peters and Joyce in the county index](wcro-grafton-peters.md) | [`wcro-grafton-peters`](wcro-grafton-peters.txt) | Context |
 | [Harbon variants • baptism alternatives for Anne and Richard](wcro-harbon-baptisms.md) | [`wcro-harbon-baptisms`](wcro-harbon-baptisms.txt) | [C202](../../../research/claims.md#c202) |
 | [Richard Harborn and Thomas Harbone • St Matthew’s, Salford](wcro-harborn-salford.md) | [`wcro-harborn-salford`](wcro-harborn-salford.txt) | [C202](../../../research/claims.md#c202) |
 | [Harvington • Francis and Mary Huborn, 1756](wcro-harvington-huborn-1756.md) | [`wcro-harvington-huborn-1756`](wcro-harvington-huborn-1756.txt) | Context |
@@ -296,6 +302,7 @@
 | [North Littleton · deed immediately preceding the Harborne entry](wcro-littleton-aldington.md) | [`wcro-littleton-aldington`](wcro-littleton-aldington.txt) | Context |
 | [North Littleton · William Horne to Thomas Johns](wcro-littleton-horne.md) | [`wcro-littleton-horne`](wcro-littleton-horne.txt) | Context |
 | [North Littleton · Roger Partridge to Thomas Johns](wcro-littleton-partridge.md) | [`wcro-littleton-partridge`](wcro-littleton-partridge.txt) | Context |
+| [Marston Sicca • the three grooms and their possible households](wcro-marston-1822.md) | [`wcro-marston-1822`](wcro-marston-1822.txt) | Context |
 | [Warwickshire parish index · Mary and the Salford Priors burials](wcro-mary-burials.md) | [`wcro-mary-burials`](wcro-mary-burials.txt) | Context |
 | [St Matthew’s • Milward, Millward and the 1835 marriage names](wcro-milward-household.md) | [`wcro-milward-household`](wcro-milward-household.txt) | Context |
 | [Studley · who married Oliver and Emilia?](wcro-oliver-brides.md) | [`wcro-oliver-brides`](wcro-oliver-brides.txt) | Context |

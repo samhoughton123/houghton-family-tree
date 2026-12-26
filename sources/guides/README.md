@@ -11,7 +11,9 @@
 | [Warwickshire • Ancestry collection numbers](ancestry-warwick-collections.md) | [`ancestry-warwick-collections`](ancestry-warwick-collections.txt) | Context |
 | [Worcestershire • collection numbers and titles](ancestry-worcester-collections.md) | [`ancestry-worcester-collections`](ancestry-worcester-collections.txt) | Context |
 | [Arrow · register images covering the 1878 burials](arrow-child-registers.md) | [`arrow-child-registers`](arrow-child-registers.txt) | Context |
+| [Long Marston in the Worcestershire marriage coverage list](b409-marston.md) | [`b409-marston`](b409-marston.txt) | Context |
 | [B409D · places relevant to the 1749 Jas Darling search](b409d-badsey-bidford.md) | [`b409d-badsey-bidford`](b409d-badsey-bidford.txt) | Context |
+| [Worcestershire marriage index · scope around Temple Grafton](b409d-daniel-coverage.md) | [`b409d-daniel-coverage`](b409d-daniel-coverage.txt) | Context |
 | [County Asylums · Barnsley Hall Hospital in Bromsgrove](barnsley-opening.md) | [`barnsley-opening`](barnsley-opening.txt) | Context |
 | [Worcester BMSGH · Alderminster, St Mary and Holy Cross](bmsgh-alderminster.md) | [`bmsgh-alderminster`](bmsgh-alderminster.txt) | Context |
 | [Worcester BMSGH • Bayton transcript films](bmsgh-bayton-bt.md) | [`bmsgh-bayton-bt`](bmsgh-bayton-bt.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
@@ -37,6 +39,7 @@
 | [Warwickshire • alternative census index](hunimex-1851-war.md) | [`hunimex-1851-war`](hunimex-1851-war.txt) | Context |
 | [Welford · surnames in the monumental inscription guide](hunimex-welford-monuments.md) | [`hunimex-welford-monuments`](hunimex-welford-monuments.txt) | Context |
 | [Lambeth Palace Library · Marriage Records](lpl-marriage-guide.md) | [`lpl-marriage-guide`](lpl-marriage-guide.txt) | Context |
+| [Aston Cantlow · alternative surname index and register transcripts](ma-aston-cantlow-d016d.md) | [`ma-aston-cantlow-d016d`](ma-aston-cantlow-d016d.txt) | Context |
 | [Midland Ancestors · B408D · Worcestershire Marriage Licences](ma-b408d.md) | [`ma-b408d`](ma-b408d.txt) | Context |
 | [Midland Ancestors · Coughton parish images · WARP1125D](ma-coughton-warp1125d.md) | [`ma-coughton-warp1125d`](ma-coughton-warp1125d.txt) | Context |
 | [Midland Ancestors · WARP606D · Great Alne image set](ma-great-alne-606.md) | [`ma-great-alne-606`](ma-great-alne-606.txt) | Context |
@@ -88,6 +91,7 @@
 | [Richard Seymour · a caution on gaps in his journals](seymour-journal-coverage.md) | [`seymour-journal-coverage`](seymour-journal-coverage.txt) | Context |
 | [Alcester registration district • what is included?](ukbmd-alcester-district.md) | [`ukbmd-alcester-district`](ukbmd-alcester-district.txt) | [C211](../../research/claims.md#c211) |
 | [Where to look for Welford civil entries in 1842](ukbmd-stratford-welford.md) | [`ukbmd-stratford-welford`](ukbmd-stratford-welford.txt) | Context |
+| [Marston Sicca and Long Marston in the gazetteer](ukga-long-marston.md) | [`ukga-long-marston`](ukga-long-marston.txt) | Context |
 | [Alcester Baptist membership outside town](vch-alcester-baptists.md) | [`vch-alcester-baptists`](vch-alcester-baptists.txt) | Context |
 | [Victoria County History • Bayton and the 1669 union](vch-bayton-registers.md) | [`vch-bayton-registers`](vch-bayton-registers.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
 | [Victoria County History · the 1683 inscription at Bayton](vch-bayton-tayler-bell.md) | [`vch-bayton-tayler-bell`](vch-bayton-tayler-bell.txt) | Context |

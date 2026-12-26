@@ -1,5 +1,7 @@
 # Was the younger Thomas in Tomms Town a son of the older Thomas?
 
+[The Eckington bailiff and how each district recorded ages](eckington-bailiff.md)
+
 [The Weethley baptism and burial, and two misleading grant years](george-probate.md) · [Eliza’s will](sambourne-eliza.md)
 
 [Compare George’s ages and trade](studley-census.md) · [Jane and James Summers](jane-summers.md) · [Esther and William](esther-houghton.md) · [Thomas and Mary’s wedding](studley-marriage.md) · [Job and Henry](job-houghton.md)

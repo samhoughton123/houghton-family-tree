@@ -1,5 +1,7 @@
 # Was Elisha’s daughter the Ann who married Thomas Houghton?
 
+[What the 1763 burial could change](grafton-cantlow.md)
+
 26 December 2026 · [Ann at Arrow](../../people/ann-harbourne.md) · [Anne as a child](../../people/anne-harburn-1734.md) · [Who was Thomas’s mother?](q1.md)
 
 **The strongest clue to the child’s adult identity currently points to the Bidford bride of 1760. It is weak evidence.** An ending in “e” has very little power to distinguish the women. The 1751 and 1756 brides have the same recorded spelling, yet the first may have died before the second wedding.

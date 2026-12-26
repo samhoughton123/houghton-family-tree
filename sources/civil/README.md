@@ -144,6 +144,8 @@
 | [FreeBMD • eq=4 · type=Births · surname=Houghton · end=1975 · sq=1 · s_surname=Wil\*moth · start=1964](bmd-wil.md) | [`bmd-wil`](bmd-wil.html.txt) | [C002](../../research/claims.md#c002), [C003](../../research/claims.md#c003), [C060](../../research/claims.md#c060), [C061](../../research/claims.md#c061), [E061](../../research/events.md#e061) |
 | [FreeBMD · Birth index · William Alcester 1838](bmd-william-alcester-1838.md) | [`bmd-william-alcester-1838`](bmd-william-alcester-1838.txt) | Context |
 | [FreeBMD • sq=1 · eq=4 · surname=Willmoth · start=1964 · end=1964 · s_surname=Houghton · type=Marriages](bmd-wm.md) | [`bmd-wm`](bmd-wm.html.txt) | [C004](../../research/claims.md#c004), [E060](../../research/events.md#e060) |
+| [Registrar-General · diphtheria and scarlet fever across the Alcester district in 1878](gro-alcester-annual-1878.md) | [`gro-alcester-annual-1878`](gro-alcester-annual-1878.pdf) | Context |
+| [Registrar-General · ten diphtheria deaths in Arrow, October–December 1878](gro-arrow-diphtheria-1878.md) | [`gro-arrow-diphtheria-1878`](gro-arrow-diphtheria-1878.pdf) | Context |
 | [Birmingham City Council · Lisemore, John · 1865](witton-lisemore-1865.md) | [`witton-lisemore-1865`](witton-lisemore-1865.txt) | Context |
 | [Birmingham City Council · Lissemore, John · 1886](witton-lissemore-1886.md) | [`witton-lissemore-1886`](witton-lissemore-1886.txt) | Context |
 | [Birmingham City Council · Lissimore, Clara · 1865](witton-lissimore-clara-1865.md) | [`witton-lissimore-clara-1865`](witton-lissimore-clara-1865.txt) | Context |

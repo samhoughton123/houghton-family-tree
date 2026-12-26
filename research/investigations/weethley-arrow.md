@@ -1,5 +1,7 @@
 # Was the George buried at Weethley in 1865 a child?
 
+[The Registrar-General counted ten diphtheria deaths at Arrow that quarter](arrow-diphtheria.md). The individual causes are unknown.
+
 [Follow Frank and Oliver through the Arrow war memorials](arrow-soldiers.md)
 
 **Open, 26 December 2026.** The most direct test is the age in the Weethley burial register. A second route has emerged through Sarah. A girl of the right name and age died in a cluster of five Houghton deaths near Arrow in 1878. Identifying her parents could tell us which household used Weethley church.

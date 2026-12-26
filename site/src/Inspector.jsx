@@ -118,10 +118,23 @@ function PersonSummary({ p, open, showEdge }) {
       <h3>Overview</h3>
       <p>{p.note || 'Known from the relationships below. Further biographical details are still needed.'}</p>
       {!!p.aliases.length && <p className="note">Also recorded as {p.aliases.join(' · ')}</p>}
+      {['ann', 'ann-harbon-1760', 'john-daniel-1760', 'richard-daniel-1764', 'ann-daniel-1767', 'thomas-1759'].includes(p.id) && (
+        <>
+          <Out className="text-link" href={readable('research/investigations/grafton-cantlow.md')}>Could the 1763 burial change the Daniel family?</Out>
+          <Out className="text-link" href={readable('research/investigations/daniel-1763.md')}>Was Ann Daniel a child?</Out>
+        </>
+      )}
+      {['thomas-bidford-child-thomas', 'thomas-studley-1869'].includes(p.id) && (
+        <>
+          <Out className="text-link" href={readable('research/investigations/eckington-bailiff.md')}>The 1861 bailiff and the ages of the two men</Out>
+          <Out className="text-link" href={readable('research/investigations/marston-1822.md')}>Who married at Marston in 1822?</Out>
+        </>
+      )}
       {p.id === 'thomas-1759' && <Out className="text-link" href={readable('research/investigations/salford-copies.md')}>Do other parishes record this baptism?</Out>}
       {['george-1841', 'george-studley-1850', 'george-bidford-1827'].includes(p.id) && (
         <>
           <Out className="text-link" href={readable('research/investigations/weethley-arrow.md')}>Five children buried at Arrow</Out>
+          <Out className="text-link" href={readable('research/investigations/arrow-diphtheria.md')}>What the Registrar-General recorded in Arrow</Out>
           <Out className="text-link" href={readable('research/investigations/executor-trades.md')}>Eliza’s executors and the undated George</Out>
         </>
       )}

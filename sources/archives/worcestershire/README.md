@@ -4,6 +4,7 @@
 
 | Text | Preserved file | Cited by |
 |---|---|---|
+| [Worcestershire marriage index • testing the 1822 names](b409-six-names.md) | [`b409-six-names`](b409-six-names.txt) | Context |
 | [B409D · Selected locations on both sides of the county boundary](b409d-exhall.md) | [`b409d-exhall`](b409d-exhall.txt) | Context |
 | [Badsey with Aldington • Absolam and Mary Houghton](badsey-absolam-1753.md) | [`badsey-absolam-1753`](badsey-absolam-1753.txt) | Context |
 | [Badsey with Aldington • Absolam Houghton burial](badsey-absolam-burial.md) | [`badsey-absolam-burial`](badsey-absolam-burial.txt) | Context |
@@ -82,6 +83,7 @@
 | [Worcestershire • a different reading for the Wickhamford groom?](worbmb-huborne-1720.md) | [`worbmb-huborne-1720`](worbmb-huborne-1720.txt) | Context |
 | [Worcestershire BMB index · Jas Darling, 1749](worbmb-jas-darling.md) | [`worbmb-jas-darling`](worbmb-jas-darling.txt) | Context |
 | [Phillips · Joseph and Jos in the 1750s and 1760s](worbmb-jos-phillips.md) | [`worbmb-jos-phillips`](worbmb-jos-phillips.txt) | Context |
+| [Worcestershire marriage finding aids · Daniel, Huband, Harbour and others](worbmb-lench-daniel.md) | [`worbmb-lench-daniel`](worbmb-lench-daniel.txt) | Context |
 | [Mary Houghton, Howton and Haughton · alternative marriage leads](worbmb-mary-marriages.md) | [`worbmb-mary-marriages`](worbmb-mary-marriages.txt) | Context |
 | [Worcestershire Marriage Index · Elizabeth Melen and Charles alternatives · 1825–31](worbmb-melen-1825.md) | [`worbmb-melen-1825`](worbmb-melen-1825.txt) | Context |
 | [Worcestershire marriage index · Thos Houghton and Horton comparisons](worbmb-thos-1815.md) | [`worbmb-thos-1815`](worbmb-thos-1815.txt) | Context |

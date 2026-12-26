@@ -1,5 +1,7 @@
 # Is there a second parish entry for Thomas Houghton in 1759?
 
+[Temple Grafton burials, the 1766 licence and Aston Cantlow](grafton-cantlow.md)
+
 26 December 2026 · [Salford case](q1.md) · [Other names in 1759](salford-neighbours.md) · [Henley and Wootton](henley-wootton.md) · [Which adult?](adult-thomas.md)
 
 **The Salford entry stands alone in the county index.** I found no second full-name match in 1759 for Thomas or any of the other thirteen indexed baptisms at St Matthew’s. This result leaves both parents unknown. It also leaves open a second copy in the [bishop’s returns](diocesan-returns.md), which require a separate search.

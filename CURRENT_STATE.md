@@ -1,5 +1,7 @@
 # Where the Houghton research stands
 
+**Evidence to check first** · [Ann Daniel’s burial in 1763](research/investigations/daniel-1763.md) could change the Bidford family if she was the 1760 bride. [The Eckington bailiff’s age](research/investigations/eckington-bailiff.md) fits Studley better than Bidford. [His employer’s mother](research/investigations/calendar-gaps.md) is named. [Arrow recorded ten diphtheria deaths](research/investigations/arrow-diphtheria.md) in the quarter of five Houghton child deaths. No individual cause assigned.
+
 [All 14 Salford baptisms checked](research/investigations/salford-copies.md) · No same-year full-name duplicate in the county index. [Five Arrow burials in 1878](research/investigations/weethley-arrow.md) give a way to test the Weethley household. [Oliver Summers’s parents](research/investigations/oliver-summers.md) are named, but his link to Jane is open. [Two men named John Weaver](research/investigations/executor-trades.md) complicate Eliza’s will.
 
 **New tests** · [Weethley has a George baptism as well as a burial in 1865](research/investigations/george-probate.md). The 1866 probate grant belongs to a man who died in 1863. [Jane Summers’s Studley burial in 1890](research/investigations/summers-studley.md) could distinguish two Janes. [Henley may supply Sarah’s name in 1773](research/investigations/henley-wootton.md). No identity has been merged on these results.

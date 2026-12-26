@@ -1,0 +1,13 @@
+Surname PDF | Name | Year | Count
+A 307 | William ADKINS | 1822 | 1
+E 378 | Geo EDKINS | 1822 | 1
+F 2071 | Jane FREEMAN | 1822 | 1
+F 2072 | Jas FREEMAN | 1822 | 1
+F 2077 | John FREEMAN | 1822 | 1
+F 2085 | Mary FREEMAN | 1822 | 3
+F 2098 | William FREEMAN | 1822 | 3
+G 1428 | Geo GODFREY | 1822 | 1
+H 5720 | Maria HOUGHTON | 1822 | 1
+H 5723 | Sarah HOUGHTON | 1822 | 1
+H 5724 | Thos HOUGHTON | 1822 | 1
+W 873 | James WARNER | 1822 | 1

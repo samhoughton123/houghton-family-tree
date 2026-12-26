@@ -1,0 +1,8 @@
+Book, folio, page | 1841 transcription
+Book 6 Folio 8  Page 8 | Binton,1,Thomas Edkins,39,,Ag Lab,Not in county,
+Book 6 Folio 8  Page 8 | ,,Hannah Edkins,,38,,Not in county,
+Book 6 Folio 8  Page 8 | ,,Thomas Edkins,15,,,Not in county,
+Book 6 Folio 8  Page 8 | ,,Ann Edkins,,10,,WAR,
+Book 6 Folio 8  Page 8 | ,,James Edkins,5,,,WAR,
+Book 6 Folio 8  Page 8 | ,,George Edkins,3,,,WAR,
+Book 6 Folio 8  Page 8 | ,,John Edkins,5m,,,WAR,

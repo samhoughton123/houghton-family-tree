@@ -1,5 +1,7 @@
 # Does the Weethley burial belong to George the needlemaker?
 
+[Further Houghton headings outside the displayed surname ranges](calendar-gaps.md) · [Arrow parish outbreak](arrow-diphtheria.md)
+
 [The five deaths at Arrow](weethley-arrow.md) · [Undated George at Coughton](executor-trades.md)
 
 26 December 2026 · [The two George deaths](george-hemming.md) · [The ages](studley-census.md) · [Father](claims/C205.md) · [Thomas in 1869](claims/C209.md)

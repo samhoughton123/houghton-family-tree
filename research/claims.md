@@ -2588,7 +2588,9 @@ Richard was baptised to John and Ann Daniel. The transcript queries the surname.
 
 [fr-608ac0f2f493fdb6da7f9f09 · 22 January 1764, DANIEL?](../sources/freereg/entries/fr-608ac0f2f493fdb6da7f9f09.md) · [wcro-daniel-bidford · D leaf 551](../sources/archives/warwickshire/wcro-daniel-bidford.md) · [fr-5fea33fef493fd3ce52a5fc4 · Entry 39](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fc4.md)
 
-The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names.
+**Compare** [search-arrow13-danielann17581808wari · View 2, Temple Grafton, 14 March 1763. Identity unresolved.](../sources/freereg/searches/search-arrow13-danielann17581808wari.md)
+
+The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names. An Ann Daniel was buried at Temple Grafton on 14 March 1763. If she was the 1760 bride, she cannot be this child’s mother. The burial index gives no age or relationship.
 
 [Investigation Q1](questions.md#q1)
 
@@ -2616,7 +2618,9 @@ Ann was baptised to John and Ann Daniel. The parish, parental names and chronolo
 
 [fr-608ac0f4f493fdb6da7fa04f · 3 February 1767](../sources/freereg/entries/fr-608ac0f4f493fdb6da7fa04f.md) · [fr-5fea33fef493fd3ce52a5fc4 · Entry 39](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fc4.md)
 
-The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names.
+**Compare** [search-arrow13-danielann17581808wari · View 2, Temple Grafton, 14 March 1763. Identity unresolved.](../sources/freereg/searches/search-arrow13-danielann17581808wari.md)
+
+The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names. An Ann Daniel was buried at Temple Grafton on 14 March 1763. If she was the 1760 bride, she cannot be this child’s mother. The burial index gives no age or relationship.
 
 [Investigation Q1](questions.md#q1)
 
@@ -2778,11 +2782,11 @@ The baptised boy would be at least 14 by 6 June 1841. Adult rounding does not ex
 
 The Studley burial is local. A separate Alcester registration at 77 could fit a man recorded as 45 in 1841 if rounded.
 
-[wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md) · [wcro-bmb-studley-comparison · Studley, H 12193](../sources/archives/warwickshire/wcro-bmb-studley-comparison.md) · [bmd-thomas-alcester-1869-70 · Alcester, 1869 Q3, 6d/340, age 77](../sources/civil/bmd-thomas-alcester-1869-70.md)
+[wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md) · [wcro-bmb-studley-comparison · Studley, H 12193](../sources/archives/warwickshire/wcro-bmb-studley-comparison.md) · [bmd-thomas-alcester-1869-70 · Alcester, 1869 Q3, 6d/340, age 77](../sources/civil/bmd-thomas-alcester-1869-70.md) · [wap-1124-ages-40-54 · Studley ED 5. 52 of 69 recorded at five-year intervals, so rounding is plausible.](../sources/census/wap-1124-ages-40-54.md)
 
-**Compare** [fr-60c77486f493fd4a80b2c53f · Another Thomas, Bidford, 1870](../sources/freereg/entries/fr-60c77486f493fd4a80b2c53f.md) · [wap-1126-comparison · Thomas with Elizabeth at Bidford](../sources/census/wap-1126-comparison.md)
+**Compare** [fr-60c77486f493fd4a80b2c53f · Another Thomas, Bidford, 1870](../sources/freereg/entries/fr-60c77486f493fd4a80b2c53f.md) · [wap-1126-comparison · Thomas with Elizabeth at Bidford](../sources/census/wap-1126-comparison.md) · [wap-1126-ages-40-54 · Bidford ED 1. Rounding plausible for the competing Thomas, 50, in 1841.](../sources/census/wap-1126-ages-40-54.md)
 
-The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks. The grant to Alice in August 1869 concerns a Morecambe yeoman.
+The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks. The grant to Alice in August 1869 concerns a Morecambe yeoman. The 1861 Eckington bailiff, 68, born Bidford, fits the Studley age range. Check his wife and the informant before linking him to either death.
 
 [Investigation Q2](questions.md#q2)
 

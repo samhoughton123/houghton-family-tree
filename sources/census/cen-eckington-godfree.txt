@@ -1,0 +1,8 @@
+Surname	Given	Relationship	Condition	Sex	Age	Occupation	County	Birthplace
+GODFREE	John	Head	U	M	23	Farmer 229ac Emp 5 Men 2 Boys	Worcestershire	Inkberrow
+GODFREE	Harriet	Sister	U	F	22	No Occupation	Worcestershire	Inkberrow
+HOBBS	Edith M	Visitor	U	F	17	No Occupation	Worcestershire	Belbroughton
+ARKELL	Caroline	Servant	U	F	44	Housekeeper	Gloucestershire	Longborough
+HOUGHTON	Thomas	Servant	M	M	68	Bailiff	Warwickshire	Bidford
+EDWARDS	Charles	Servant	U	M	28	Groom	Worcestershire	Pershore
+CONEBEARE	Lucy	Servant	U	F	19	Housemaid	Worcestershire	Birlingham

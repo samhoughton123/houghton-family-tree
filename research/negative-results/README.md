@@ -138,3 +138,7 @@ The [1842 Welford comparison](../investigations/welford-george.md) leaves two po
 ### 26 December 2026 · Register copies and calendar limits
 
 [None of 14 exact name pairs reappeared elsewhere in the same year](../investigations/salford-copies.md). Temple Grafton coverage is missing. [Weaver OCR in six sheets](../investigations/executor-trades.md) and [Coldcomfort and Arrow searches](../investigations/arrow-soldiers.md) do not identify a grant. See the case files for year ranges. Search other records or spellings before repeating.
+
+### 26 December 2026 · Outside surname ranges
+
+[The 1858 grant and 32 additional pages](../investigations/calendar-gaps.md) demonstrate why HMCTS surname limits miss relevant headings. Local place and surname pairings within a page can also be false. No named George from Studley identified. [Marston](../investigations/marston-1822.md) coverage is sparse. [Daniel](../investigations/daniel-1763.md) lacks a secure replacement wedding. [Arrow’s report](../investigations/arrow-diphtheria.md) gives parish totals only.

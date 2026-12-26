@@ -227,6 +227,16 @@ When Eliza Houghton died in 1867, one of her executors was John Weaver, a grocer
 
 **Read the evidence** · [Billing, p. 364](sources/printed/parishes/billing-hunt-end-1855.md) · [Eliza’s grant](sources/probate/calendars/probate-houghton-1867-3163.md) · [William’s grant](sources/probate/calendars/probate-wright-1886-7149.md) · [Comparison](research/investigations/executor-trades.md)
 
+## Ten deaths in a village
+
+**October–December 1878 · Arrow · Registrar-General’s quarterly return · F021**
+
+The Registrar-General added a footnote to the figures for Alcester. Ten of the sub-district’s fourteen diphtheria deaths occurred in Arrow itself. The village had just 306 inhabitants in the previous census. Five children named Houghton appear in that quarter’s civil index, and all five names also appear in the Arrow burial index for 1878.
+
+**Worth checking.** Sarah was 11, Kate 8, Alice 5, Fanny 3 and George under one in the civil index. Their death records could name their parents, homes, informants and causes of death. The report names none of them.
+
+**Read the evidence** · [Page 43, footnote 398, second row](sources/civil/gro-arrow-diphtheria-1878.pdf#page=1) · [Five children](research/investigations/weethley-arrow.md) · [Outbreak and population](research/investigations/arrow-diphtheria.md)
+
 ## Add a story
 
 Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
@@ -234,7 +244,7 @@ Give each new story the next unused F-number and a short heading. Insert it abov
 ~~~~text
 ## A short title
 
-**Year or period · Place · Source type · F021**
+**Year or period · Place · Source type · F022**
 
 Tell the story in a few sentences. Link each person to their profile if one exists.
 

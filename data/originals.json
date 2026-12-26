@@ -851,5 +851,34 @@
     ],
     "status": "missing",
     "obtained_as": []
+  },
+  {
+    "id": "AD1763",
+    "question": "Q1",
+    "record": "Temple Grafton DR0063/02, 14 March 1763 and 24 November 1790. Read both Ann Daniel burials with adjoining entries for status, family or residence.",
+    "claims": [
+      "C196",
+      "C198"
+    ],
+    "available_in": [
+      "midland-grafton-1266",
+      "search-arrow13-danielann17581808wari"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "MS1822",
+    "question": "Q2",
+    "record": "Marston Sicca DR0326/06. All three 1822 weddings, witnesses and parishes. Compare DR0326/04 for Sarah Houghton and Ann Edkins in 1822.",
+    "claims": [
+      "C209"
+    ],
+    "available_in": [
+      "midland-warp1150d",
+      "wcro-marston-1822"
+    ],
+    "status": "missing",
+    "obtained_as": []
   }
 ]
