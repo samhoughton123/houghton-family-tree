@@ -2782,7 +2782,7 @@ The Studley burial is local. A separate Alcester registration at 77 could fit a 
 
 **Compare** [fr-60c77486f493fd4a80b2c53f · Another Thomas, Bidford, 1870](../sources/freereg/entries/fr-60c77486f493fd4a80b2c53f.md) · [wap-1126-comparison · Thomas with Elizabeth at Bidford](../sources/census/wap-1126-comparison.md)
 
-The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks.
+The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks. The grant to Alice in August 1869 concerns a Morecambe yeoman.
 
 [Investigation Q2](questions.md#q2)
 
@@ -2812,7 +2812,7 @@ The Bidford child would be at least 23 by the wedding and both places were in th
 
 **Compare** [wap-1124-summers · Book 6, p. 21 and book 10, p. 2](../sources/census/wap-1124-summers.md) · [wcro-jane-studley · 1847 and 1851 baptisms](../sources/archives/warwickshire/wcro-jane-studley.md)
 
-No age, father or witnesses in the index. Check the bride’s father and a later birthplace. Another Jane aged five at Ipsley could have been a young bride.
+No age, father or witnesses in the index. Check the bride’s father and a later birthplace. Another Jane aged five at Ipsley could have been a young bride. Read the age at Jane Summers’s Studley burial in 1890. The Bidford child would be at least 60 from 3 January.
 
 [Investigation Q2](questions.md#q2)
 

@@ -1,5 +1,7 @@
 # Where the Houghton research stands
 
+**New tests** · [Weethley has a George baptism as well as a burial in 1865](research/investigations/george-probate.md). The 1866 probate grant belongs to a man who died in 1863. [Jane Summers’s Studley burial in 1890](research/investigations/summers-studley.md) could distinguish two Janes. [Henley may supply Sarah’s name in 1773](research/investigations/henley-wootton.md). No identity has been merged on these results.
+
 **George and Jane** · [George’s trade and age](research/investigations/studley-census.md) favour the Studley groom. His 1841 age conflicts with both the baptism and the possible death. [Jane likely married James Summers](research/investigations/jane-summers.md) in 1853. Her identity as the Bidford child and her link to Thomas, 45, are weak. [A marriage in 1815](research/investigations/studley-marriage.md) needs a bride and parish.
 
 [Mary’s three possible burials](research/investigations/mary-burials.md) leave the 1759 question open. [A 1702 William marriage](research/investigations/mamble-william.md) could separate the early Mamble and Bayton households.

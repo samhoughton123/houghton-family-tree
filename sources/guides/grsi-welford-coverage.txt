@@ -1,0 +1,3 @@
+Query	Result
+Welford or Stratford	No row containing either string in the district coverage table.
+Mickleton	Church and Methodist entries are present.

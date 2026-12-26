@@ -125,6 +125,8 @@ function PersonSummary({ p, open, showEdge }) {
           <Out className="text-link" href={readable('research/investigations/studley-census.md')}>George’s age, trade and other candidates</Out>
           <Out className="text-link" href={readable('research/investigations/jane-summers.md')}>Jane’s likely marriage and the search for her father</Out>
           <Out className="text-link" href={readable('research/investigations/studley-marriage.md')}>Who married Thomas?</Out>
+          <Out className="text-link" href={readable('research/investigations/george-probate.md')}>The Weethley child and the two deaths</Out>
+          <Out className="text-link" href={readable('research/investigations/summers-studley.md')}>Which Jane was buried at Studley?</Out>
           <Out className="text-link" href={readable('research/investigations/george-hemming.md')}>George, Ann Hemming and the 1866 death</Out>
         </>
       )}

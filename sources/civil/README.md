@@ -67,6 +67,7 @@
 | [FreeBMD • start=1861 · end=1861 · type=Marriages · surname=Houghton · given=Edward · sq=1 · eq=4](bmd-edmar.md) | [`bmd-edmar`](bmd-edmar.html.txt) | Context |
 | [FreeBMD • type=Marriages · surname=Houghton · districtid=241 · districtid=428 · districtid=743 · districtid=872 · start=1884 · sq=1 · end=1910 · eq=4](bmd-edson.md) | [`bmd-edson`](bmd-edson.html.txt) | Context |
 | [FreeBMD • eq=4 · surname=Houghton · type=Deaths · sq=1 · end=1970 · start=1906 · given=El · districtid=744 · districtid=746 · districtid=745 · districtid=241 · districtid=743 · districtid=42](bmd-elidx.md) | [`bmd-elidx`](bmd-elidx.html.txt) | Context |
+| [Alcester • compare Eliza, George, Charles and Albert](bmd-eliza-george-1865-67.md) | [`bmd-eliza-george-1865-67`](bmd-eliza-george-1865-67.txt) | Context |
 | [FreeBMD · England and Wales · Elizabeth Monk birth search 1839–41](bmd-elizabeth-monk-1839.md) | [`bmd-elizabeth-monk-1839`](bmd-elizabeth-monk-1839.txt) | Context |
 | [FreeBMD • type=Births · surname=Monk · given=Elizabeth · start=1839 · end=1841 · sq=1 · eq=4](bmd-elizmonk.md) | [`bmd-elizmonk`](bmd-elizmonk.txt) | Context |
 | [FreeBMD • type=Deaths · sq=1 · eq=4 · given=Ellena · end=1970 · surname=Houghton · start=1906](bmd-ell.md) | [`bmd-ell`](bmd-ell.html.txt) | Context |

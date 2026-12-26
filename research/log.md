@@ -139,3 +139,9 @@ Compared 91 baptism rows in the three intervening years and identified two separ
 [Handover](../sessions/2026-12-26-19.md) · [George](investigations/studley-census.md) · [Jane](investigations/jane-summers.md) · [Mary](investigations/mary-burials.md) · [William](investigations/mamble-william.md)
 
 Compared the ages and work of 219 children with two census pieces and tested a possible father against a wedding. Compared 24 Salford index entries with a Slatter settlement. Added three claims without merging either Jane. Reviewed the competing Esther, Job and Derling families and corrected a Bitterley date against the printed page.
+
+## 26 December 2026 · Probate and parallel parish registers
+
+[Handover](../sessions/2026-12-26-20.md) · [George](investigations/george-probate.md) · [Eliza](investigations/sambourne-eliza.md) · [Jane](investigations/summers-studley.md) · [Welford](investigations/amelia-sanford.md) · [Henley](investigations/henley-wootton.md)
+
+Found a Weethley baptism in the burial year and checked two misleading probate dates. Preserved 43 complete calendar sheets across the Houghton and Summers searches. Added three burial targets in one Studley volume. Compared two baptism lists in the same ecclesiastical parish.

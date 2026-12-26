@@ -1,5 +1,7 @@
 # Which George could be Thomas’s son?
 
+[The Weethley baptism and burial, and two misleading grant years](george-probate.md) · [Eliza’s will](sambourne-eliza.md)
+
 [New Welford lead · the 1842 groom and Harriet Treadgold](welford-george.md)
 
 26 December 2026 · [Household](tomms-town.md) · [Father](claims/C205.md) · [Groom](claims/C207.md) · [Baptism](claims/C208.md) · [Deaths](george-hemming.md)

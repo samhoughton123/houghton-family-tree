@@ -6623,7 +6623,7 @@
       "object": "thomas-studley-1869",
       "status": "unproven",
       "reason": "The Studley burial is local. A separate Alcester registration at 77 could fit a man recorded as 45 in 1841 if rounded.",
-      "gap": "The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks.",
+      "gap": "The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks. The grant to Alice in August 1869 concerns a Morecambe yeoman.",
       "evidence": [
         {
           "source": "wap-1124",
@@ -6690,7 +6690,7 @@
       "object": "jane-salford-1853",
       "status": "weak",
       "reason": "The Bidford child would be at least 23 by the wedding and both places were in the Alcester registration district.",
-      "gap": "No age, father or witnesses in the index. Check the bride’s father and a later birthplace. Another Jane aged five at Ipsley could have been a young bride.",
+      "gap": "No age, father or witnesses in the index. Check the bride’s father and a later birthplace. Another Jane aged five at Ipsley could have been a young bride. Read the age at Jane Summers’s Studley burial in 1890. The Bidford child would be at least 60 from 3 January.",
       "evidence": [
         {
           "source": "fr-685a336e86557483f7a23326",
@@ -9151,7 +9151,7 @@
       "participants": [
         "george-studley-1850"
       ],
-      "description": "George Houghton, 39, 6d/435. A possible death for the groom. The index has no wife, trade or address. A boy aged 13 on 6 June 1841 could be at most 38 by March 1866.",
+      "description": "George Houghton, 39, 6d/435. A possible death for the groom. The index has no wife, trade or address. A boy aged 13 on 6 June 1841 could be at most 38 by March 1866. Compare a possible infant death at Weethley separately.",
       "sources": [
         {
           "source": "bmd-alcester-george-1865-66",
@@ -9160,6 +9160,10 @@
         {
           "source": "wap-1124",
           "locator": "George, age 13, book 10, p. 3"
+        },
+        {
+          "source": "wcro-weethley-george",
+          "locator": "H 12172, separate Weethley baptism and burial in 1865"
         }
       ]
     },

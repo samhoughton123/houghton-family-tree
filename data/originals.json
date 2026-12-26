@@ -819,5 +819,37 @@
     ],
     "status": "missing",
     "obtained_as": []
+  },
+  {
+    "id": "WE1865",
+    "question": "Q2",
+    "record": "Weethley DR0735/01, George Houghton baptism and Sarah in 1867. DR0735/03, George in 1865. Compare ages and places with 6d/375 and 6d/435.",
+    "claims": [
+      "C207",
+      "C208"
+    ],
+    "available_in": [
+      "wcro-weethley-george",
+      "midland-warp1199d",
+      "bmd-eliza-george-1865-67"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "JS1890",
+    "question": "Q2",
+    "record": "Studley DR0536/16. Ages and addresses of Jane Summers in 1890 and James Summers in 1887 and 1892. Compare civil informants after identifying the corresponding registrations.",
+    "claims": [
+      "C210",
+      "C211",
+      "C212"
+    ],
+    "available_in": [
+      "wcro-summers-studley",
+      "midland-studley-19c"
+    ],
+    "status": "missing",
+    "obtained_as": []
   }
 ]

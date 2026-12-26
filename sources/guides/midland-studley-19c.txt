@@ -1,0 +1,8 @@
+Volume	Type and years
+DR0536/03	Baptisms (1813 – 1831)
+DR0536/04	Baptisms (1831 – 1876)
+DR0536/05	Baptisms (1876 – 1893)
+DR0536/06	Baptisms (1893 – 1908)
+DR0536/10	Marriages (1837 – 1883)
+DR0536/11	Marriages (1883 – 1905)
+DR0536/16	Burials (1837 – 1902)

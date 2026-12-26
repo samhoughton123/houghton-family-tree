@@ -26,7 +26,7 @@ The Studley burial is local. A separate Alcester registration at 77 could fit a 
 
 **Compare** [fr-60c77486f493fd4a80b2c53f · Another Thomas, Bidford, 1870](../sources/freereg/entries/fr-60c77486f493fd4a80b2c53f.md) · [wap-1126-comparison · Thomas with Elizabeth at Bidford](../sources/census/wap-1126-comparison.md)
 
-**Open point**  The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks.
+**Open point**  The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks. The grant to Alice in August 1869 concerns a Morecambe yeoman.
 
 [Investigation Q2](../research/questions.md#q2)
 

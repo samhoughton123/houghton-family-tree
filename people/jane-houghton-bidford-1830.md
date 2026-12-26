@@ -36,7 +36,7 @@ The Bidford child would be at least 23 by the wedding and both places were in th
 
 **Compare** [wap-1124-summers · Book 6, p. 21 and book 10, p. 2](../sources/census/wap-1124-summers.md) · [wcro-jane-studley · 1847 and 1851 baptisms](../sources/archives/warwickshire/wcro-jane-studley.md)
 
-**Open point**  No age, father or witnesses in the index. Check the bride’s father and a later birthplace. Another Jane aged five at Ipsley could have been a young bride.
+**Open point**  No age, father or witnesses in the index. Check the bride’s father and a later birthplace. Another Jane aged five at Ipsley could have been a young bride. Read the age at Jane Summers’s Studley burial in 1890. The Bidford child would be at least 60 from 3 January.
 
 [Investigation Q2](../research/questions.md#q2)
 

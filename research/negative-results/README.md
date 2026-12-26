@@ -128,3 +128,9 @@ The [Coughton checks](../investigations/coughton-licence-1748.md) exclude a trav
 - [Bitterley comparison](../investigations/mamble-william.md) yielded a correction to Margaret’s wedding year and no matching Thomas. No parentage inferred from a similar surname.
 
 The [1842 Welford comparison](../investigations/welford-george.md) leaves two possible pairings. The shared forename George prevents a match by given name. Check both weddings in DR0892/07.
+
+## 26 December 2026 · Probate and the district burials
+
+[Thirty Houghton sheets, 1865–71](../investigations/george-probate.md) were screened with OCR. George’s 1866 grant and Thomas’s 1869 administration each identify a different man. No local grant established for either target. Try variant surnames, later grant years and manual review at section boundaries. [Sambourne in 1858–66](../investigations/sambourne-eliza.md) produced no selected Houghton range. Check Sambourn and other abodes.
+
+[Studley baptisms, 1853–81, and thirteen Summers calendar sheets](../investigations/summers-studley.md) leave the proposed children unproved. Check other parishes, denominations, Sumner variants and the actual 1880–86 marriage fathers. [The Welford portion of HO107/1126](../investigations/amelia-sanford.md) covers only part of the parish. Search the Gloucestershire side before excluding candidates.

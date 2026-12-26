@@ -1,0 +1,10 @@
+Parish	Reference	Person	Age	Trade	County flag	Location on row
+Ipsley	Book 6 Folio 21 Page 34	George Summers	16	Male Servant	WAR	—
+Ipsley	Book 6 Folio 29 Page 4	James Summers	13	Male Servant	WAR	—
+Ipsley	Book 6 Folio 30 Page 7	John Summers	35	Ag Lab	WAR	Green Lane
+Ipsley	Book 6 Folio 30 Page 7	Mary Summers	35	—	WAR	—
+Ipsley	Book 6 Folio 30 Page 7	William Summers	12	—	WAR	—
+Ipsley	Book 6 Folio 30 Page 7	Edwin Summers	10	—	WAR	—
+Ipsley	Book 6 Folio 30 Page 7	John Summers	6	—	WAR	—
+Ipsley	Book 6 Folio 30 Page 7	Soloman Summers	4	—	WAR	—
+Ipsley	Book 6 Folio 30 Page 7	Sarah Summers	1	—	WAR	—

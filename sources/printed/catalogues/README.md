@@ -14,4 +14,5 @@
 | [Robson’s Birmingham and Sheffield directory · the Navigation Inn in 1839](robson-navigation-1839.md) | [`robson-navigation-1839`](robson-navigation-1839.pdf) | Context |
 | [William West · Arrow Mills in 1830](sisam-arrow-1830.md) | [`sisam-arrow-1830`](sisam-arrow-1830.pdf) | Context |
 | [Francis White and Co. · Arrow’s corn miller in 1850](sisam-arrow-1850.md) | [`sisam-arrow-1850`](sisam-arrow-1850.pdf) | Context |
+| [Welford in the 1841 census · where the 130 residents were counted](white-welford-1850.md) | [`white-welford-1850`](white-welford-1850.pdf) | Context |
 | [White’s Staffordshire directory · Weston-on-Trent in 1834](white-weston-1834.md) | [`white-weston-1834`](white-weston-1834.pdf) | Context |

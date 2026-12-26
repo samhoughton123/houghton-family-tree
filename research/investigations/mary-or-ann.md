@@ -1,5 +1,7 @@
 # Was the mother of Thomas in 1759 Mary or Ann?
 
+[Henley and Wootton · could Sarah be the missing name in 1773?](henley-wootton.md)
+
 26 December 2026 · [Baptism case](q1.md) · [Three possible brides](three-anns.md) · [James Cope and the banns](arrow-salford.md)
 
 **Mother unknown.** This assessment excludes the family history, supplied trees, emails, recollections and conclusions that depend on them. The evidence for a **Salford connection** is stronger for the 1748 groom. That makes Mary Derling a sensible first person to investigate. It does not establish that the child’s mother was called Mary. Ann remains possible, as does another household.

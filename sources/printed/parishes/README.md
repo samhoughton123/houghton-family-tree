@@ -38,4 +38,5 @@
 | [LudlowPart2](parish-parludlowpart2.md) | [`parish-parludlowpart2`](parish-parludlowpart2.html.txt) | Context |
 | [Sidbury](parish-parsidbury.md) | [`parish-parsidbury`](parish-parsidbury.html.txt) | Context |
 | [Salop](parish-salop.md) | [`parish-salop`](parish-salop.html.txt) | Context |
+| [White’s Warwickshire • Coughton and Sambourne](white-coughton-1850.md) | [`white-coughton-1850`](white-coughton-1850.pdf) | Context |
 | [Worcester diocesan returns • years listed to 1700](worcester-diocese-bundles.md) | [`worcester-diocese-bundles`](worcester-diocese-bundles.pdf) | Context |

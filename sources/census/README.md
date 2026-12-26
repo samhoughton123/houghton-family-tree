@@ -46,6 +46,11 @@
 | [FreeCEN · 1891 · Salford · Bell Inn](cen-1891-bell-inn.md) | [`cen-1891-bell-inn`](cen-1891-bell-inn.txt) | [C148](../../research/claims.md#c148), [E091](../../research/events.md#e091) |
 | [FreeCEN · 1891 · Birmingham · Other Robert](cen-1891-other-robert.md) | [`cen-1891-other-robert`](cen-1891-other-robert.txt) | [C011](../../research/claims.md#c011), [C012](../../research/claims.md#c012) |
 | [FreeCEN · 1891 · Aston · Turner Street](cen-1891-turner-street.md) | [`cen-1891-turner-street`](cen-1891-turner-street.txt) | [C010](../../research/claims.md#c010), [C011](../../research/claims.md#c011), [C012](../../research/claims.md#c012), [C098](../../research/claims.md#c098), [C099](../../research/claims.md#c099), [C102](../../research/claims.md#c102), [C103](../../research/claims.md#c103), [C104](../../research/claims.md#c104), [C105](../../research/claims.md#c105), [C106](../../research/claims.md#c106), [C107](../../research/claims.md#c107), [E090](../../research/events.md#e090), [E125](../../research/events.md#e125) |
+| [FreeCEN · James Summers, 1861 WAR](cen-summers-1861-war-james.md) | [`cen-summers-1861-war-james`](cen-summers-1861-war-james.txt) | Context |
+| [FreeCEN · Jane Summers, 1861 WAR](cen-summers-1861-war-jane.md) | [`cen-summers-1861-war-jane`](cen-summers-1861-war-jane.txt) | Context |
+| [FreeCEN · Jane Summers, 1861 WOR](cen-summers-1861-wor-jane.md) | [`cen-summers-1861-wor-jane`](cen-summers-1861-wor-jane.txt) | Context |
+| [FreeCEN · Jane Summers, 1871 WAR](cen-summers-1871-war-jane.md) | [`cen-summers-1871-war-jane`](cen-summers-1871-war-jane.txt) | Context |
+| [FreeCEN · Jane Summers, 1891 WAR](cen-summers-1891-war-jane.md) | [`cen-summers-1891-war-jane`](cen-summers-1891-war-jane.txt) | Context |
 | [GENUKI · England and Wales census dates · 1841](genuki-census-1841-date.md) | [`genuki-census-1841-date`](genuki-census-1841-date.txt) | [C157](../../research/claims.md#c157) |
 | [GENUKI · census dates in the Monk comparison](genuki-monk-dates.md) | [`genuki-monk-dates`](genuki-monk-dates.txt) | Context |
 | [Warwickshire Ancestors Project · HO107/1124 · 1841](wap-1124.md) | [`wap-1124`](wap-1124.txt) | [C020](../../research/claims.md#c020), [C138](../../research/claims.md#c138), [C139](../../research/claims.md#c139), [C157](../../research/claims.md#c157), [C158](../../research/claims.md#c158), [C205](../../research/claims.md#c205), [C207](../../research/claims.md#c207), [C208](../../research/claims.md#c208), [C209](../../research/claims.md#c209), [C212](../../research/claims.md#c212), [E083](../../research/events.md#e083), [E128](../../research/events.md#e128) |
@@ -55,12 +60,15 @@
 | [1841 • Esther Houghton in the Gibbs household](wap-1124-gibbs.md) | [`wap-1124-gibbs`](wap-1124-gibbs.txt) | Context |
 | [Warwickshire Ancestors Project · 1841 · Great Alne · George Haughton](wap-1124-great-alne-george.md) | [`wap-1124-great-alne-george`](wap-1124-great-alne-george.txt) | [C207](../../research/claims.md#c207) |
 | [Studley • servants, the Craner household and the Hemming alternatives](wap-1124-hemming.md) | [`wap-1124-hemming`](wap-1124-hemming.txt) | Context |
+| [Ipsley · three groups of Summers names in 1841](wap-1124-ipsley-summers.md) | [`wap-1124-ipsley-summers`](wap-1124-ipsley-summers.txt) | Context |
 | [Studley • the households between Jane and Henry](wap-1124-jane-henry.md) | [`wap-1124-jane-henry`](wap-1124-jane-henry.txt) | Context |
 | [Studley • George and other young needle workers](wap-1124-needle-names.md) | [`wap-1124-needle-names`](wap-1124-needle-names.txt) | [C207](../../research/claims.md#c207) |
+| [Sambourn • two 1841 households to compare with the executors](wap-1124-sambourn-grocers.md) | [`wap-1124-sambourn-grocers`](wap-1124-sambourn-grocers.txt) | Context |
 | [Warwickshire Ancestors Project · 1841 · Eliza Such and the Studley Haughtons](wap-1124-such.md) | [`wap-1124-such`](wap-1124-such.txt) | Context |
 | [1841 • Jane, James and the other needle makers](wap-1124-summers.md) | [`wap-1124-summers`](wap-1124-summers.txt) | [C211](../../research/claims.md#c211), [C212](../../research/claims.md#c212) |
 | [Studley • children aged ten to fourteen by occupation in 1841](wap-1124-trades.md) | [`wap-1124-trades`](wap-1124-trades.txt) | [C207](../../research/claims.md#c207) |
 | [Warwickshire Ancestors Project · HO107/1126 · 1841](wap-1126.md) | [`wap-1126`](wap-1126.txt) | [C014](../../research/claims.md#c014), [C015](../../research/claims.md#c015), [C016](../../research/claims.md#c016), [C112](../../research/claims.md#c112), [C113](../../research/claims.md#c113), [C116](../../research/claims.md#c116), [C117](../../research/claims.md#c117), [C118](../../research/claims.md#c118), [C119](../../research/claims.md#c119), [E084](../../research/events.md#e084) |
+| [Little Dorsington and Binton, 1841 · Sanford, Rose and Tredgold](wap-1126-amelia-judy.md) | [`wap-1126-amelia-judy`](wap-1126-amelia-judy.txt) | Context |
 | [Warwickshire Ancestors Project · 1841 · Arrow and Old Stratford · Cooper, Trowton and Houghton](wap-1126-arrow-waterside.md) | [`wap-1126-arrow-waterside`](wap-1126-arrow-waterside.txt) | Context |
 | [Warwickshire Ancestors Project · HO107/1126 · 1841 · Bidford namesakes](wap-1126-comparison.md) | [`wap-1126-comparison`](wap-1126-comparison.txt) | [C209](../../research/claims.md#c209) |
 | [Warwickshire Ancestors Project · HO107/1126 · Tower Hill, Salford and Dunnington · 1841](wap-1126-dunnington.md) | [`wap-1126-dunnington`](wap-1126-dunnington.txt) | Context |
@@ -73,3 +81,4 @@
 | [1841 • Hockly and Lady Lane, Tanworth](wap-1134-hockly.md) | [`wap-1134-hockly`](wap-1134-hockly.txt) | Context |
 | [1861 • the Alcester pieces](wap-1861-alcester-pieces.md) | [`wap-1861-alcester-pieces`](wap-1861-alcester-pieces.txt) | Context |
 | [Warwickshire • 1861 index status](wap-1861-check.md) | [`wap-1861-check`](wap-1861-check.txt) | Context |
+| [Welford and Binton in the 1861 census location index](wap-welford-1861.md) | [`wap-welford-1861`](wap-welford-1861.txt) | Context |

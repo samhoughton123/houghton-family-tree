@@ -24,6 +24,7 @@
 | [Worcester BMSGH • what source 27 means](bmsgh-s27.md) | [`bmsgh-s27`](bmsgh-s27.txt) | Context |
 | [Worcestershire • bishops’ transcripts on microfilm](bt.md) | [`bt`](bt.pdf) | Context |
 | [GENUKI · Weston-upon-Trent, Staffordshire](genuki-weston-trent.md) | [`genuki-weston-trent`](genuki-weston-trent.txt) | Context |
+| [Gloucestershire Registration Service · coverage check for Welford](grsi-welford-coverage.md) | [`grsi-welford-coverage`](grsi-welford-coverage.txt) | Context |
 | [Worcester BMSGH • Bayton manorial records](guide-bayton-manor.md) | [`guide-bayton-manor`](guide-bayton-manor.txt) | Context |
 | [Worcester BMSGH • Mamble manorial records](guide-mamble-manor.md) | [`guide-mamble-manor`](guide-mamble-manor.txt) | Context |
 | [Worcester BMSGH • source S50](guide-worcs-s50.md) | [`guide-worcs-s50`](guide-worcs-s50.txt) | Context |
@@ -33,6 +34,7 @@
 | [1841 • enumerators on families, houses and ages](hunimex-1841-instructions.md) | [`hunimex-1841-instructions`](hunimex-1841-instructions.txt) | [C208](../../research/claims.md#c208) |
 | [1851 • what the household schedule asks](hunimex-1851-form.md) | [`hunimex-1851-form`](hunimex-1851-form.txt) | Context |
 | [Warwickshire • alternative census index](hunimex-1851-war.md) | [`hunimex-1851-war`](hunimex-1851-war.txt) | Context |
+| [Welford · surnames in the monumental inscription guide](hunimex-welford-monuments.md) | [`hunimex-welford-monuments`](hunimex-welford-monuments.txt) | Context |
 | [Lambeth Palace Library · Marriage Records](lpl-marriage-guide.md) | [`lpl-marriage-guide`](lpl-marriage-guide.txt) | Context |
 | [Midland Ancestors · B408D · Worcestershire Marriage Licences](ma-b408d.md) | [`ma-b408d`](ma-b408d.txt) | Context |
 | [Midland Ancestors · Coughton parish images · WARP1125D](ma-coughton-warp1125d.md) | [`ma-coughton-warp1125d`](ma-coughton-warp1125d.txt) | Context |
@@ -47,8 +49,10 @@
 | [Worcestershire Marriage Index • Salford and nearby parishes](midland-b409d-salford.md) | [`midland-b409d-salford`](midland-b409d-salford.txt) | Context |
 | [Midland Ancestors · B409D · Stratford, Alcester, Bidford and Yardley coverage](midland-b409d-stratford.md) | [`midland-b409d-stratford`](midland-b409d-stratford.txt) | Context |
 | [Worcestershire marriage index · Warwickshire places and the Alcester Quaker meeting](midland-b409d-studley.md) | [`midland-b409d-studley`](midland-b409d-studley.txt) | Context |
+| [Beaudesert · overlapping volumes around 1778](midland-beaudesert-650.md) | [`midland-beaudesert-650`](midland-beaudesert-650.txt) | Context |
 | [Midland Ancestors • Hartlebury St James, 1724–54](midland-hartlebury-1724-1754.md) | [`midland-hartlebury-1724-1754`](midland-hartlebury-1724-1754.txt) | [C027](../../research/claims.md#c027), [C169](../../research/claims.md#c169) |
 | [Midland Ancestors • Hartlebury St James transcript listing](midland-hartlebury-m182d.md) | [`midland-hartlebury-m182d`](midland-hartlebury-m182d.txt) | Context |
+| [Henley-in-Arden · volumes before 1813](midland-henley-1174.md) | [`midland-henley-1174`](midland-henley-1174.txt) | Context |
 | [Midland Ancestors • William Houton and the Hartlebury names](midland-houton-1693.md) | [`midland-houton-1693`](midland-houton-1693.txt) | [C027](../../research/claims.md#c027), [C169](../../research/claims.md#c169) |
 | [Midland Ancestors · Jane Hooton in 1739 and Jane Pitt in five marriage years](midland-jane-hooton-1739.md) | [`midland-jane-hooton-1739`](midland-jane-hooton-1739.txt) | Context |
 | [Midland Ancestors · Kenilworth Booden pointers](midland-kenilworth-booden.md) | [`midland-kenilworth-booden`](midland-kenilworth-booden.txt) | Context |
@@ -58,12 +62,14 @@
 | [Phillips · Alcester and comparison of monumental inscriptions](midland-mi-phillips.md) | [`midland-mi-phillips`](midland-mi-phillips.txt) | Context |
 | [Salford Priors · WARP1264D parish register images](midland-salford.md) | [`midland-salford`](midland-salford.txt) | Context |
 | [Salford Priors · Stephens and Stevens monument locators](midland-stephens-salford.md) | [`midland-stephens-salford`](midland-stephens-salford.txt) | Context |
+| [Studley · parish registers to check for Jane and James](midland-studley-19c.md) | [`midland-studley-19c`](midland-studley-19c.txt) | Context |
 | [Midland Ancestors • Thos in Worcestershire marriages, 1751–73](midland-thos-1751-1773.md) | [`midland-thos-1751-1773`](midland-thos-1751-1773.txt) | Context |
 | [Coughton register volumes including DR0034/01](midland-warp1125d.md) | [`midland-warp1125d`](midland-warp1125d.txt) | Context |
 | [Marston Sicca • volumes for the Henry Houghton comparison](midland-warp1150d.md) | [`midland-warp1150d`](midland-warp1150d.txt) | Context |
 | [Morton Bagot register guide](midland-warp1157d.md) | [`midland-warp1157d`](midland-warp1157d.txt) | Context |
 | [Spernall register volumes](midland-warp1187d.md) | [`midland-warp1187d`](midland-warp1187d.txt) | Context |
 | [Studley register volumes](midland-warp1189d.md) | [`midland-warp1189d`](midland-warp1189d.txt) | Context |
+| [Weethley • baptisms and burials for the two George entries](midland-warp1199d.md) | [`midland-warp1199d`](midland-warp1199d.txt) | Context |
 | [Welford • 1842 marriage and related parish volumes](midland-warp1227d.md) | [`midland-warp1227d`](midland-warp1227d.txt) | Context |
 | [Wootton Wawen register volumes](midland-warp1230d.md) | [`midland-warp1230d`](midland-warp1230d.txt) | Context |
 | [Midland Ancestors · other William and John marriage candidates](midland-william-1702.md) | [`midland-william-1702`](midland-william-1702.txt) | Context |
@@ -72,14 +78,17 @@
 | [Worcestershire • parish register guide](parishlists.md) | [`parishlists`](parishlists.pdf) | Context |
 | [Salford and Coughton • catalogue checks](salford-archive-checks.md) | [`salford-archive-checks`](salford-archive-checks.txt) | Context |
 | [Alcester registration district • what is included?](ukbmd-alcester-district.md) | [`ukbmd-alcester-district`](ukbmd-alcester-district.txt) | [C211](../../research/claims.md#c211) |
+| [Where to look for Welford civil entries in 1842](ukbmd-stratford-welford.md) | [`ukbmd-stratford-welford`](ukbmd-stratford-welford.txt) | Context |
 | [Alcester Baptist membership outside town](vch-alcester-baptists.md) | [`vch-alcester-baptists`](vch-alcester-baptists.txt) | Context |
 | [Victoria County History • Bayton and the 1669 union](vch-bayton-registers.md) | [`vch-bayton-registers`](vch-bayton-registers.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
 | [Victoria County History · the 1683 inscription at Bayton](vch-bayton-tayler-bell.md) | [`vch-bayton-tayler-bell`](vch-bayton-tayler-bell.txt) | Context |
 | [The earlier spelling of Dunnington in Salford Priors](vch-donington-field.md) | [`vch-donington-field`](vch-donington-field.txt) | Context |
+| [Henley-in-Arden · chapel and missing marriage years](vch-henley-registers.md) | [`vch-henley-registers`](vch-henley-registers.txt) | Context |
 | [Victoria County History · Kidderminster St Mary and All Saints](vch-kidderminster-book-v.md) | [`vch-kidderminster-book-v`](vch-kidderminster-book-v.txt) | Context |
 | [Victoria County History • Mamble registers](vch-mamble-registers.md) | [`vch-mamble-registers`](vch-mamble-registers.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
 | [Dunnington Heath · Victoria County History of Warwickshire, vol. 3 (1945), pp. 155–165](vch-salford-heath.md) | [`vch-salford-heath`](vch-salford-heath.txt) | Context |
 | [Victoria County History · the Blounts of Sodington and Coughton](vch-sodington-blount-1746.md) | [`vch-sodington-blount-1746`](vch-sodington-blount-1746.txt) | Context |
+| [Wootton Wawen · parish and townships](vch-wootton-township.md) | [`vch-wootton-township`](vch-wootton-township.txt) | Context |
 | [Worcestershire Archives • how to find the diocesan returns online](waas-bt-online.md) | [`waas-bt-online`](waas-bt-online.txt) | Context |
 | [Worcestershire bishops’ transcripts • how to find 1766 and 1773](waas-fladbury-ipsley-bt.md) | [`waas-fladbury-ipsley-bt`](waas-fladbury-ipsley-bt.txt) | Context |
 | [Worcestershire parish registers • Fladbury and Ipsley](waas-fladbury-ipsley-registers.md) | [`waas-fladbury-ipsley-registers`](waas-fladbury-ipsley-registers.txt) | Context |

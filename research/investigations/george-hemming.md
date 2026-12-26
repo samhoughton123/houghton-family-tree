@@ -1,5 +1,7 @@
 # George Houghton, Ann Hemming and the younger Thomas at Studley
 
+[The Weethley baptism and burial, and two misleading grant years](george-probate.md) · [Eliza’s will](sambourne-eliza.md)
+
 [The 1842 Welford groom and the bachelor of 1850](welford-george.md)
 
 [Compare George’s ages and trade](studley-census.md) · [Jane and James Summers](jane-summers.md) · [Esther and William](esther-houghton.md) · [Thomas and Mary’s wedding](studley-marriage.md) · [Job and Henry](job-houghton.md)

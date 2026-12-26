@@ -53,8 +53,8 @@ Same name allowing the Haughton spelling, same trade and same village. A boy of 
 **1850-01-28 · Studley**  George and Ann, both needlemakers. Fathers Thomas Houghton, labourer, and Thomas Hemming, needlemaker. Jenney Craner and Maria Houghton witnessed.  
 [fr-616a911cf493fd642f90ec23 · 28 January 1850, file line 122](../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md)
 
-**1866 Q1 · Alcester district**  George Houghton, 39, 6d/435. A possible death for the groom. The index has no wife, trade or address. A boy aged 13 on 6 June 1841 could be at most 38 by March 1866.  
-[bmd-alcester-george-1865-66 · 1866 Q1](../sources/civil/bmd-alcester-george-1865-66.md) · [wap-1124 · George, age 13, book 10, p. 3](../sources/census/wap-1124.md)
+**1866 Q1 · Alcester district**  George Houghton, 39, 6d/435. A possible death for the groom. The index has no wife, trade or address. A boy aged 13 on 6 June 1841 could be at most 38 by March 1866. Compare a possible infant death at Weethley separately.  
+[bmd-alcester-george-1865-66 · 1866 Q1](../sources/civil/bmd-alcester-george-1865-66.md) · [wap-1124 · George, age 13, book 10, p. 3](../sources/census/wap-1124.md) · [wcro-weethley-george · H 12172, separate Weethley baptism and burial in 1865](../sources/archives/warwickshire/wcro-weethley-george.md)
 
 ## Family stories
 

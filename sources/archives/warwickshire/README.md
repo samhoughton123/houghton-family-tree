@@ -30,6 +30,7 @@
 | [Salford Priors · Haywood memorial leads](mi-haywood-salford.md) | [`mi-haywood-salford`](mi-haywood-salford.txt) | Context |
 | [Monumental inscription index · Salford Priors and Bidford](mi-salford-bidford.md) | [`mi-salford-bidford`](mi-salford-bidford.txt) | Context |
 | [Salford Priors · Slatter memorial index entries](mi-slatter-salford.md) | [`mi-slatter-salford`](mi-slatter-salford.txt) | Context |
+| [Studley · Summers monumental inscriptions](mi-studley-summers.md) | [`mi-studley-summers`](mi-studley-summers.txt) | Context |
 | [Midland Ancestors burial index · Alveston 1803](midland-alveston-1803.md) | [`midland-alveston-1803`](midland-alveston-1803.txt) | Context |
 | [Midland Ancestors · Thomas burial checks around the disputed dates](midland-thomas-burials-1772.md) | [`midland-thomas-burials-1772`](midland-thomas-burials-1772.txt) | Context |
 | [Warwickshire freeholders’ poll · October 1774 · printed 1775](poll-1774-warwickshire.md) | [`poll-1774-warwickshire`](poll-1774-warwickshire.txt) | Context |
@@ -93,16 +94,20 @@
 | [Warwickshire parish index · Hester Horton and the Morton Bagot candidates](wcro-bmb-horton-morton-bagot.md) | [`wcro-bmb-horton-morton-bagot`](wcro-bmb-horton-morton-bagot.txt) | Context |
 | [Warwickshire parish index · Henry and William burial comparisons](wcro-bmb-ipsley-namesakes.md) | [`wcro-bmb-ipsley-namesakes`](wcro-bmb-ipsley-namesakes.txt) | Context |
 | [Warwickshire parish index · Candidate Welford lease parties](wcro-bmb-jelfs-hewans.md) | [`wcro-bmb-jelfs-hewans`](wcro-bmb-jelfs-hewans.txt) | Context |
+| [Warwickshire parish index · George Marshall and possible children](wcro-bmb-marshall-welford.md) | [`wcro-bmb-marshall-welford`](wcro-bmb-marshall-welford.txt) | Context |
 | [Warwickshire parish index · Burborough, Dayson and other comparisons](wcro-bmb-nancey-alternatives.md) | [`wcro-bmb-nancey-alternatives`](wcro-bmb-nancey-alternatives.txt) | Context |
 | [Warwickshire parish index · Aston Cantlow, Dunchurch and Bilton, 1823 and 1826](wcro-bmb-nancy-grooms.md) | [`wcro-bmb-nancy-grooms`](wcro-bmb-nancy-grooms.txt) | Context |
 | [Warwickshire parish index · Dofin and Houton comparisons at Salford Priors](wcro-bmb-rachel-salford.md) | [`wcro-bmb-rachel-salford`](wcro-bmb-rachel-salford.txt) | Context |
 | [Warwickshire parish index · surnames S · selected Salford Priors and nearby entries](wcro-bmb-s.md) | [`wcro-bmb-s`](wcro-bmb-s.txt) | [C019](../../../research/claims.md#c019), [E040](../../../research/events.md#e040) |
+| [Warwickshire parish index · Sanford, Sandford and Stanford around Welford](wcro-bmb-sanford-emanuel.md) | [`wcro-bmb-sanford-emanuel`](wcro-bmb-sanford-emanuel.txt) | Context |
 | [Warwickshire parish index · Mary Dofin and the John Shilton reading](wcro-bmb-shilton-dofin.md) | [`wcro-bmb-shilton-dofin`](wcro-bmb-shilton-dofin.txt) | Context |
 | [Warwickshire parish index · Studley and neighbouring families](wcro-bmb-studley-comparison.md) | [`wcro-bmb-studley-comparison`](wcro-bmb-studley-comparison.txt) | [C209](../../../research/claims.md#c209), [E129](../../../research/events.md#e129) |
 | [Warwickshire parish index · Selected Thomas marriage and banns alternatives](wcro-bmb-studley-grooms.md) | [`wcro-bmb-studley-grooms`](wcro-bmb-studley-grooms.txt) | Context |
+| [Warwickshire parish index · Judith and the four Tredgolds at Binton](wcro-bmb-treadgold-rose.md) | [`wcro-bmb-treadgold-rose`](wcro-bmb-treadgold-rose.txt) | Context |
 | [Warwickshire parish index · William Houghton in the 1760s and 1770s](wcro-bmb-william-1773.md) | [`wcro-bmb-william-1773`](wcro-bmb-william-1773.txt) | Context |
 | [Tenants on Throckmorton lands · comparing 1746 and 1754](wcro-colclough-1754.md) | [`wcro-colclough-1754`](wcro-colclough-1754.txt) | Context |
 | [James Cope • two possible baptisms and nearby households](wcro-cope-salford.md) | [`wcro-cope-salford`](wcro-cope-salford.txt) | Context |
+| [Coughton • namesakes of two executors](wcro-coughton-grocers.md) | [`wcro-coughton-grocers`](wcro-coughton-grocers.txt) | Context |
 | [Warwickshire · Skipwith and Throckmorton searches](wcro-coughton-land-search.md) | [`wcro-coughton-land-search`](wcro-coughton-land-search.txt) | Context |
 | [Coughton · poor accounts and burial copies](wcro-coughton-overseers.md) | [`wcro-coughton-overseers`](wcro-coughton-overseers.txt) | Context |
 | [Coughton and Spernal · Sambourn survey and vicarage receipts](wcro-coughton-receipts.md) | [`wcro-coughton-receipts`](wcro-coughton-receipts.txt) | Context |
@@ -252,6 +257,10 @@
 | [Warwickshire • assessment book catalogue tree](wcro-hearth-division-books.md) | [`wcro-hearth-division-books`](wcro-hearth-division-books.txt) | Context |
 | [Warwickshire • name index to hearth returns and parish working files](wcro-hearth-index-1662-1674.md) | [`wcro-hearth-index-1662-1674`](wcro-hearth-index-1662-1674.txt) | Context |
 | [Hearth tax • returns dated 1664/5 and 1666](wcro-hearth-roll-copies.md) | [`wcro-hearth-roll-copies`](wcro-hearth-roll-copies.txt) | Context |
+| [Henley and Wootton · Houghton, Horton and Houton](wcro-henley-houghton.md) | [`wcro-henley-houghton`](wcro-henley-houghton.txt) | Context |
+| [The seven unread forenames in Wootton’s 1773 baptism index](wcro-henley-missing-1773.md) | [`wcro-henley-missing-1773`](wcro-henley-missing-1773.txt) | Context |
+| [Henley and Wootton Wawen · comparing baptism lists](wcro-henley-overlap.md) | [`wcro-henley-overlap`](wcro-henley-overlap.txt) | Context |
+| [Henley and Wootton in 1775 · Thomas versus Thos](wcro-henley-thomas.md) | [`wcro-henley-thomas`](wcro-henley-thomas.txt) | Context |
 | [Bidford · HR071/13 · Account Book · 1815-1830](wcro-hr071-13.md) | [`wcro-hr071-13`](wcro-hr071-13.html.txt) | Context |
 | [Bidford · HR071/16 · Draft accounts · 1819-1826](wcro-hr071-16.md) | [`wcro-hr071-16`](wcro-hr071-16.html.txt) | Context |
 | [Bidford · HR071/18 · Workhouse accounts (first gathering torn out) · 1818-1829](wcro-hr071-18.md) | [`wcro-hr071-18`](wcro-hr071-18.html.txt) | Context |
@@ -328,9 +337,11 @@
 | [Warwickshire County Record Office · Collection guide · Papers relating to Dunnington, Salford Priors](wcro-slatter-dunnington.md) | [`wcro-slatter-dunnington`](wcro-slatter-dunnington.html.txt) | Context |
 | [Jonathan Slatter and Sarah Slatter · marriage settlement · 1 June 1853](wcro-slatter-settlement-1853.md) | [`wcro-slatter-settlement-1853`](wcro-slatter-settlement-1853.txt) | [C210](../../../research/claims.md#c210), [E131](../../../research/events.md#e131) |
 | [John Slatter · marriage settlements of 1810 and 1823](wcro-slatter-settlements-context.md) | [`wcro-slatter-settlements-context`](wcro-slatter-settlements-context.txt) | Context |
+| [Studley · testing the years without Summers baptisms](wcro-studley-1853-81.md) | [`wcro-studley-1853-81`](wcro-studley-1853-81.txt) | Context |
 | [Warwickshire parish index · Studley marriages, 1719 and 1754–92](wcro-studley-marriage-gap.md) | [`wcro-studley-marriage-gap`](wcro-studley-marriage-gap.txt) | Context |
 | [Studley · Nativity of Blessed Virgin Mary parish holdings](wcro-studley-parish.md) | [`wcro-studley-parish`](wcro-studley-parish.txt) | Context |
 | [Studley • William Haughton/Gibbs and two possible boys](wcro-studley-williams.md) | [`wcro-studley-williams`](wcro-studley-williams.txt) | Context |
+| [Studley and Salford Priors · Summers burials, marriages and baptisms](wcro-summers-studley.md) | [`wcro-summers-studley`](wcro-summers-studley.txt) | Context |
 | [Warwickshire · checking the profile’s two burial years](wcro-thomas-1772-check.md) | [`wcro-thomas-1772-check`](wcro-thomas-1772-check.txt) | Context |
 | [Throckmorton estates · Coughton to Bidford, 1746–47](wcro-thorp-a70.md) | [`wcro-thorp-a70`](wcro-thorp-a70.txt) | Context |
 | [Throckmorton estates · Coughton counterpart](wcro-thorp-a71.md) | [`wcro-thorp-a71`](wcro-thorp-a71.txt) | Context |
@@ -344,6 +355,7 @@
 | [Warwickshire County Record Office · WCC0018/23/AR667 · Plans of development, Dunnington Heath Farm, Dunnington](wcro-wcc0018-23-ar667.md) | [`wcro-wcc0018-23-ar667`](wcro-wcc0018-23-ar667.html.txt) | Context |
 | [Arrow and Weathley · spelling in a modern title](wcro-weathley-spelling.md) | [`wcro-weathley-spelling`](wcro-weathley-spelling.txt) | Context |
 | [Weethley · St James register coverage](wcro-weethley-church.md) | [`wcro-weethley-church`](wcro-weethley-church.txt) | Context |
+| [Weethley and Studley • same-year baptisms and burials](wcro-weethley-george.md) | [`wcro-weethley-george`](wcro-weethley-george.txt) | [E128](../../../research/events.md#e128) |
 | [Weethley · land tax assessments](wcro-weethley-land-tax.md) | [`wcro-weethley-land-tax`](wcro-weethley-land-tax.txt) | Context |
 | [Warwickshire · Cleeve, Littleton and Harbon catalogue searches](wcro-weethley-queries.md) | [`wcro-weethley-queries`](wcro-weethley-queries.txt) | Context |
 | [Warwickshire parish index · Weethley · sparse run and possible spelling comparisons](wcro-weethley-sample.md) | [`wcro-weethley-sample`](wcro-weethley-sample.txt) | Context |
@@ -360,5 +372,7 @@
 | [Midland Ancestors · Banns, marriages and burials to check for Bidford children](wcro-wilkes-children.md) | [`wcro-wilkes-children`](wcro-wilkes-children.txt) | Context |
 | [Midland Ancestors · Hill and Wilkes baptism and marriage leads](wcro-wilkes-hill.md) | [`wcro-wilkes-hill`](wcro-wilkes-hill.txt) | Context |
 | [Wootton Wawen in 1768 • Thomas Houghton and other spouses](wcro-wootton-1768-wedding.md) | [`wcro-wootton-1768-wedding`](wcro-wootton-1768-wedding.txt) | Context |
+| [Wootton Harborn candidates and a Beaudesert burial](wcro-wootton-harborn.md) | [`wcro-wootton-harborn`](wcro-wootton-harborn.txt) | Context |
 | [Warwickshire County Record Office · Z1114/60(SM) · Salford Priors (Dunnington Heath)](wcro-z1114-60-sm.md) | [`wcro-z1114-60-sm`](wcro-z1114-60-sm.html.txt) | Context |
 | [Warwickshire County Record Office · Z1114(SM & L) · WARWICKSHIRE: RECONSTRUCTED INCLOSURE AWARDS](wcro-z1114-reconstructions.md) | [`wcro-z1114-reconstructions`](wcro-z1114-reconstructions.html.txt) | Context |
+| [Charlotte Treadgold · an 1846 marriage in Offenham](worbmb-charlotte-treadgold.md) | [`worbmb-charlotte-treadgold`](worbmb-charlotte-treadgold.txt) | Context |

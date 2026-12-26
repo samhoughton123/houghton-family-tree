@@ -83,3 +83,7 @@ Test [Anne Harburn of Bidford](../investigations/arrow-witnesses.md) against thr
 ## Two possible children of the younger Thomas
 
 [George](../investigations/studley-census.md) may be the Studley boy and groom even if the Bidford baptism and Alcester death both describe a different man. A single age error could also explain all four entries. Compare birthplace, informant and wife. [Jane and James](../investigations/jane-summers.md) are a likely pair. A father John, needlemaker, would favour the Ipsley household over Thomas, labourer. A different spouse would overturn the pairing. [The other William marriage in 1702](../investigations/mamble-william.md) offers a separate test of whether two earlier couples shared the same names.
+
+## A child in Weethley and an unnamed baptism in Wootton
+
+If [the Weethley burial](../investigations/george-probate.md) was an infant, its age could distinguish the 1865 death from the registration aged 39. An adult burial would require an address and occupation test. [Henley and Wootton](../investigations/henley-wootton.md) may record one child twice. Compare dates, parents and nearby entries before counting a second child or filling in a question mark.

@@ -1,5 +1,7 @@
 # Which George married at Welford in 1842?
 
+[Emelia at Little Dorsington and the Tredgold children](amelia-sanford.md)
+
 [Back to the census comparison](studley-census.md) · [George and Ann’s marriage](claims/C206.md) · [Charles and Hannah’s son](../../people/george-houghton-bidford-1823.md)
 
 **The Welford groom is a serious alternative for the Great Alne servant.** If he was already married in 1842, he would ordinarily have been described as married or widowed thereafter. [The Studley groom in 1850](../../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md) was explicitly a **bachelor**. Treat them as separate men unless a record gives a reason to doubt that description.

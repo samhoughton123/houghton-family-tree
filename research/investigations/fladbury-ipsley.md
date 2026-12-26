@@ -1,5 +1,7 @@
 # Were Henry at Ipsley and William at Fladbury children of the Arrow couple?
 
+[Henley and Wootton · could Sarah be the missing name in 1773?](henley-wootton.md)
+
 [Supplied profile, pages 1–2](../../sources/family/thomas-profile.pdf#page=1) · [Salford register checks](st-matthew.md) · [Earlier Derling research](derling-family.md)
 
 **Neither parent link has been verified.** The profile calls these events births. It gives **1766 at Ipsley** for Henry and **May 1773 at Fladbury** for William. It does not reproduce a register entry or give the parents as written in either place. The dates 1833 and 1823 are reported death years. No original entry for either death has been identified.
