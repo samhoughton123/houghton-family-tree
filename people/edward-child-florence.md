@@ -33,3 +33,7 @@ No claim entered in this graph.
 ## Possible identity matches
 
 No claim entered in this graph.
+
+## Family stories
+
+- [What was a carriage lamp japanner?](../INTERESTING_FACTS.md#what-was-a-carriage-lamp-japanner) · F006

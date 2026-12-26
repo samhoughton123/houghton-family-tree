@@ -137,3 +137,7 @@ No claim entered in this graph.
 
 **1936 Q1 · Birmingham**  Robert M, aged 63, 6d, 377.  
 [bmd-deathrobert1936](../sources/civil/bmd-deathrobert1936.md)
+
+## Family stories
+
+- [What was a carriage lamp japanner?](../INTERESTING_FACTS.md#what-was-a-carriage-lamp-japanner) · F006

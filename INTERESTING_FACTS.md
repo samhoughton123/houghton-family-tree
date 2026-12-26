@@ -1,0 +1,102 @@
+# Houghton family stories and interesting facts
+
+[Family tree](README.md) · [People](people/README.md) · [Add a story](#add-a-story)
+
+What did the Houghtons do for a living? Where did they meet? Which stories did they pass down? Each entry points to the page where the story comes from, with a question for whoever picks it up next.
+
+## The Bell Inn at Salford Priors
+
+**1871–1911 · Family history · F001**
+
+The Bell was already part of [Emily Hendly’s](people/emily.md) family before [Jesse Houghton](people/jesse.md) came along. The family book names Emily’s mother, Betsy Hendly, as landlady in 1871 and Emily’s widowed sister Harriet as publican in 1881. It says Emily was keeping the inn when she married Jesse, a stonemason, in 1886.
+
+The book’s account of the **1891 census** puts four people under the same roof. All four gave Bidford as their birthplace.
+
+| Name | Age | Place in the household |
+|---|---|---|
+| Jesse Houghton | 39 | Licensed victualler, the person licensed to sell drink |
+| Emily Houghton | 37 | Jesse’s wife, described in the book as the earlier innkeeper |
+| Mary Ann Gardiner | 27 | Barmaid |
+| [Stephen Houghton](people/stephen.md) | 50 | Groom, looking after horses |
+
+By 1911, the book says, Jesse and Emily were back in Bidford and Jesse was working as a market gardener.
+
+**How might Jesse and Stephen have been related?** The book lists [John](people/thomas-bidford-child-john.md) and [Richard](people/thomas-bidford-child-richard.md) as brothers. It traces Jesse through John’s son [William](people/jesse-father.md) and places Stephen among Richard’s children. If those identifications hold, Jesse and Stephen were **first cousins once removed**.
+
+**Worth checking.** The book lists Stephen as 14 in 1851 and 50 in 1891, a difference of only 36 years across four decades. Compare the original census entries before relying on that identification. The 1891 household also leaves the separate question of Thomas’s parents in 1759 open.
+
+**Read the evidence** · [The Bell household, p. 19](sources/family/pages/printed-19.md) · [Stephen at the inn, p. 71](sources/family/pages/printed-71.md) · [The brothers, p. 1](sources/family/pages/printed-01.md) · [William and Jesse, p. 16](sources/family/pages/printed-16.md) · [Richard and Stephen, p. 69](sources/family/pages/printed-69.md)
+
+## Three pubs in one family
+
+**1861–1881 · Family history · F002**
+
+In 1861, Charles Houghton was selling coal and keeping the **Plasterers Arms** in Leamington Priors. He and Ann also had five lodgers. Ten years later his brother John was running **The Boot Inn**, next to the vicarage in Bidford.
+
+There’s a clue connecting their households. John’s 1861 census summary lists a 14-year-old nephew called Thomas, working as a cabin boy. The book identifies him as Charles’s son Thomas Morgan Houghton. By 1881 he was a bricklayer and the licensee of the **Leopard Inn** in Court Street, Leamington.
+
+**Worth checking.** Compare the two brothers’ households and licensing records. This Charles was born around 1814 and married Ann Palmer. He is distinct from Charles born in 1799, Edward’s father.
+
+**Read the evidence** · [Charles and the Plasterers Arms, p. 37](sources/family/pages/printed-37.md) · [John and The Boot, p. 49](sources/family/pages/printed-49.md) · [Thomas and the Leopard, p. 42](sources/family/pages/printed-42.md)
+
+## Hannah Houghton became a licensed brewer
+
+**1871 · Stratford upon Avon · Family history · F003**
+
+Hannah Houghton married Henry Clifford, a brewer, in 1857. Four years after Henry’s death, the book describes Hannah as a widowed mother of three, a licensed brewer and an employer of one man. By 1881 she was working from home as a seamstress.
+
+**Worth checking.** Look for Hannah Clifford in the 1871 census and Stratford trade directories. The book speculates that Henry taught her the trade. How she learnt it remains an open question.
+
+**Read the evidence** · [Hannah’s household and occupations, p. 50](sources/family/pages/printed-50.md)
+
+## From police sergeant to innkeeper
+
+**1901–1939 · Stratford upon Avon and Eton · Family history · F004**
+
+Matthew Houghton appears as a police sergeant in the book’s 1901 household table. By 1910 he had left the force to keep **The Dog** in Stratford upon Avon. A generation later, the book places his daughter Ethel May and her husband Reginald Sears at the **Rising Sun** in Eton in 1939.
+
+**Worth checking.** Look for Matthew in Stratford licensing registers and for Ethel and Reginald in the 1939 Register. The account describes the family running these pubs. Ownership is a separate question.
+
+**Read the evidence** · [Matthew’s police career, p. 19](sources/family/pages/printed-19.md) · [The Dog and the Rising Sun, p. 20](sources/family/pages/printed-20.md)
+
+## Did Edward walk to Birmingham?
+
+**Before July 1861 · Bidford to Birmingham · Family tradition and marriage transcription · F005**
+
+The story passed down in the family is that [Edward Houghton](people/edward.md) walked from Bidford to Birmingham. The book says he lodged with the Monk family, married their daughter [Elizabeth](people/elizabeth-monk.md) and moved into the house next door to her parents.
+
+One part has independent support. A transcription of the register at St Mary’s, Handsworth, records their wedding on **8 July 1861**. Edward was 22 and worked as a stone cutter. Elizabeth was 20. Both gave Handsworth as their abode.
+
+**Worth checking.** The wedding entry gives no account of Edward’s journey. Look for the Monk household in the 1861 census to test the lodging story.
+
+**Read the evidence** · [The family story, p. 59](sources/family/pages/printed-59.md) · [Marriage entry 257](sources/freereg/entries/fr-072.md)
+
+## What was a carriage lamp japanner?
+
+**Birmingham · Family history · F006**
+
+[Florence Houghton](people/edward-child-florence.md), born in 1870, worked as a carriage lamp japanner. The family book explains that japanning meant coating metal goods in a thick, glossy black finish, rather like enamel paint.
+
+Her brother [Robert Monk Houghton](people/robert.md) worked as an iron moulder. The next generation had its own skilled trades. When Robert’s son [Bert](people/bert.md) married [Ethel Dowell](people/ethel.md), the book describes Bert as an assembler and Ethel as a French polisher.
+
+**Worth checking.** The civil index places Bert and Ethel’s marriage in Birmingham South in the final quarter of 1930. The occupations come from the family book. Check them against the marriage certificate and look for Florence in the original census returns.
+
+**Read the evidence** · [Florence and Robert, p. 62](sources/family/pages/printed-62.md) · [Bert and Ethel, p. 65](sources/family/pages/printed-65.md) · [1930 marriage index](sources/civil/bmd-mp.md)
+
+## Add a story
+
+Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
+
+~~~~text
+## A short title
+
+**Year or period · Place · Source type · F007**
+
+Tell the story in a few sentences. Link each person to their profile if one exists.
+
+**Worth checking.** Identify what remains uncertain and what record might help.
+
+**Read the evidence** · [Description and page](relative/path/to/source.md)
+~~~~
+
+Use “family tradition” for an anecdote, “family history” for the compiled book and “record transcription” or “original record” for the material you actually examined. Preserve the teller and date when known. Keep personal details about living relatives private. Add corrections under the existing number and record any change to the family tree separately.

@@ -38,6 +38,19 @@ def citations(rows,folder):
 
 def render():
     yield from workflow.emit({c['id']:c for c in claims}, people, catalog, refs, citations)
+    stories = defaultdict(list)
+    book = (ROOT/'INTERESTING_FACTS.md').read_text(encoding='utf-8')
+    sections = re.split(r'^## (.+)$', book.split('## Add a story')[0], flags=re.M)
+    seen_stories = set()
+    for title, body in zip(sections[1::2], sections[2::2]):
+        code = re.search(r'\bF[0-9]{3,}\b', body)
+        assert code and code[0] not in seen_stories, title
+        seen_stories.add(code[0])
+        assert '**Read the evidence**' in body and '](sources/' in body, title
+        anchor = re.sub(r'[^\w -]', '', title.lower()).replace(' ', '-')
+        for key in set(re.findall(r'\]\(people/([\w-]+)\.md\)', body)):
+            assert key in people, key
+            stories[key].append(f"- [{title}](../INTERESTING_FACTS.md#{anchor}) · {code[0]}")
     order=list(people)
     idx=['# People','[Overview](../README.md) · [Questions](../research/questions.md) · [Timeline](../research/events.md)',
          'Repeated names have separate pages. Select a name to see the evidence for each relationship. The printed report combines some identities that are separate hypotheses here.']
@@ -65,6 +78,8 @@ def render():
             lines.append('## Events')
             for e in items:
                 lines.append(f"**{e['when']} · {e['where']}**  {e['description']}  \n{citations(e['sources'],'people')}")
+        if stories[pid]:
+            lines += ['## Family stories', '\n'.join(stories[pid])]
         if pid=='edward':
             lines+=['## Probate search','[1914 calendar inspection and excluded matches](../research/negative-results/README.md)']
         yield 'people/'+pid+'.md','\n\n'.join(lines)

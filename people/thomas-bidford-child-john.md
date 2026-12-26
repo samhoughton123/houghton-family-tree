@@ -42,3 +42,7 @@ No claim entered in this graph.
 
 **1788-05-18 · Bidford**  John Houton. Identification follows the book.  
 [fr-054](../sources/freereg/entries/fr-054.md) · [family-history · 2](../sources/family/family-history.md#printed-page-2)
+
+## Family stories
+
+- [The Bell Inn at Salford Priors](../INTERESTING_FACTS.md#the-bell-inn-at-salford-priors) · F001

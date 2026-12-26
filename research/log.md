@@ -35,3 +35,9 @@ Append the actual search date, researcher, question and claim IDs, repository or
 [Session handover](../sessions/2026-12-26-02.md) · [Relationship files](investigations/claims/README.md) · [Missing originals](../sources/originals.md)
 
 Checked the saved 1755–1764 given-name search and the incomplete 1786 marriage. Added context to E034. No grade changed. The active queue starts at Q1. The 149 initial grades now have a fixed baseline and future changes require reasons and citations.
+
+## 26 December 2026 · Family stories
+
+[Handover](../sessions/2026-12-26-03.md) · [Story collection](../INTERESTING_FACTS.md)
+
+Collected six stories including the Bell Inn, the family’s brewing and innkeeping connections, Edward’s journey and Birmingham trades. Check Stephen’s age and identity against the original returns. No confidence grades changed.

@@ -37,3 +37,7 @@ The book places Stephen in Richard’s family.
 ## Possible identity matches
 
 No claim entered in this graph.
+
+## Family stories
+
+- [The Bell Inn at Salford Priors](../INTERESTING_FACTS.md#the-bell-inn-at-salford-priors) · F001

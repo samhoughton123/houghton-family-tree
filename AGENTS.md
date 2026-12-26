@@ -26,6 +26,10 @@ python3 tools/research.py next
 - Update [data/originals.json](data/originals.json) when an original arrives. Set its status to `obtained` and list the new source IDs in `obtained_as`. Record any restrictions. Exclude authentication, private correspondence and sensitive details of living people from new public material. Obtain the owner’s approval before sending enquiries or ordering copies.
 - Record failed queries, date ranges, variants, access limits and when to retry in [negative results](research/negative-results/README.md). If blocked, give the reason in [data/queue.json](data/queue.json), set that row to `blocked` and move to the next open case. Mark resolved work `closed` and explain why in the log.
 
+## Collect family stories
+
+Check [interesting facts](INTERESTING_FACTS.md) for duplicates. Add memorable details about everyday life, work, places or family traditions using the template at the end. Keep the F-number unique, link relevant people with the form `[Jesse Houghton](people/jesse.md)`, and cite a local source under **Read the evidence**. Use a heading of ordinary words so the generated profile links work. Attribute oral accounts and distinguish inference from a direct record. Check the original before turning an anecdote into a relationship claim. The build links the story back from each named profile.
+
 ## Decide and hand over
 
 1. Edit [data/tree.json](data/tree.json) for new evidence, without forcing a change in conclusion. Record each parent, marriage and proposed identity separately. Use stable IDs. For a new claim or changed assessment follow the [grading and decision rules](research/grading.md). Preserve rejected alternatives and contrary citations.

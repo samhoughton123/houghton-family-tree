@@ -102,3 +102,7 @@ No claim entered in this graph.
 
 **1977 Q2 · Birmingham**  32, 528. Birth given as 23 February 1906. Identity not confirmed.  
 [bmd-bd](../sources/civil/bmd-bd.md)
+
+## Family stories
+
+- [What was a carriage lamp japanner?](../INTERESTING_FACTS.md#what-was-a-carriage-lamp-japanner) · F006

@@ -84,3 +84,7 @@ No claim entered in this graph.
 
 **1930 Q4 · Birmingham South**  6d, 35.  
 [bmd-mp](../sources/civil/bmd-mp.md)
+
+## Family stories
+
+- [What was a carriage lamp japanner?](../INTERESTING_FACTS.md#what-was-a-carriage-lamp-japanner) · F006

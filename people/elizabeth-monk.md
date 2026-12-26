@@ -125,3 +125,7 @@ No claim entered in this graph.
 
 **1881 · Birmingham**  Age eight and grandfather James in household.  
 [family-history · 59](../sources/family/family-history.md#printed-page-59)
+
+## Family stories
+
+- [Did Edward walk to Birmingham?](../INTERESTING_FACTS.md#did-edward-walk-to-birmingham) · F005
