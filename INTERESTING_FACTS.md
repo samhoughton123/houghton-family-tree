@@ -187,6 +187,16 @@ The family history places [Robert Monk Houghton](people/robert-monk-houghton.md)
 
 **Read the evidence** · [Peck’s directory, p. 290](sources/printed/catalogues/peck-grice-1896.md) · [Family history, p. 63](sources/family/pages/printed-63.md) · [Robert’s work](research/investigations/monk-evidence.md)
 
+## Two needle makers at the altar
+
+**1841–50 · Studley · Census and parish register · F017**
+
+At their wedding on 28 January 1850, [George Houghton](people/george-studley-1850.md) and [Ann Hemming](people/ann-hemming-1850.md) both gave their trade as needlemaker. Ann’s father made needles too. George gave his father’s trade as labourer. Nine years earlier a boy of thirteen called George Haughton was already making needles in Tomms Town.
+
+**Worth checking.** The boy and the groom were probably the same person. Look for their birthplace and household in 1851.
+
+**Read the evidence** · [The two census pages](sources/census/wap-1124.md) · [Wedding](sources/freereg/entries/fr-616a911cf493fd642f90ec23.md) · [George and Ann](research/investigations/george-hemming.md)
+
 ## Add a story
 
 Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
@@ -194,7 +204,7 @@ Give each new story the next unused F-number and a short heading. Insert it abov
 ~~~~text
 ## A short title
 
-**Year or period · Place · Source type · F017**
+**Year or period · Place · Source type · F018**
 
 Tell the story in a few sentences. Link each person to their profile if one exists.
 

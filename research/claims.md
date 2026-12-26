@@ -292,7 +292,7 @@ Reported by the family history for St Matthew’s on 19 November 1759.
 
 **Compare** [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
-Read the full 1759 entry. Compare Mary Derling, who married a Thomas Howton of Salford in 1748. The family book gives no maiden name.
+Read the full 1759 entry. Compare Mary Derling, who married a Thomas Howton of Salford in 1748. The family book gives no maiden name. Excluding family compilations, the index gives neither parent. A Salford groom in 1748 provides a search lead only.
 
 [Investigation Q1](questions.md#q1)
 
@@ -324,7 +324,7 @@ Thomas profile assigns a son born about 1759 to this couple.
 
 **Compare** [family-history · 1](../sources/family/family-history.md#printed-page-1)
 
-Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test. Compare Ann Hubourn and Elizabeth Habourn, also baptised in the parish in 1759. The name lines supply no parents. The 1757 and 1772 Salford burials need dates, age and relationship. If the 1757 entry is the Arrow bride, she cannot be the mother of a child born in 1759.
+Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test. Compare Ann Hubourn and Elizabeth Habourn, also baptised in the parish in 1759. The name lines supply no parents. The 1757 and 1772 Salford burials need dates, age and relationship. If the 1757 entry is the Arrow bride, she cannot be the mother of a child born in 1759. The James Cope marriage shows why missing Salford banns do not exclude a Salford resident.
 
 [Investigation Q1](questions.md#q1)
 
@@ -352,7 +352,7 @@ Arrow establishes a wedding only.
 
 Transcript gives Ann Harbone. Sam reports his grandfather named Ann Harbourne as Thomas’s wife.
 
-[fr-001](../sources/freereg/entries/fr-001.md) · [testimony · Ann Harbourne](../sources/family/testimony.md#ann-harbourne) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) · [wcro-arrow-name-check · H pp. 2614 and 12192, banns and marriage](../sources/archives/warwickshire/wcro-arrow-name-check.md) · [wcro-dr0009-4 · 1754–61, manuscript locator](../sources/archives/warwickshire/wcro-dr0009-4.md) · [arrow-witness-comparison · File lines 13 and 32–33, context only](../sources/freereg/searches/arrow-witness-comparison.md) · [fr-5ed233e8f493fdb0aab103ae · Witness comparison, 13 February 1760](../sources/freereg/entries/fr-5ed233e8f493fdb0aab103ae.md)
+[fr-001](../sources/freereg/entries/fr-001.md) · [testimony · Ann Harbourne](../sources/family/testimony.md#ann-harbourne) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) · [wcro-arrow-name-check · H pp. 2614 and 12192, banns and marriage](../sources/archives/warwickshire/wcro-arrow-name-check.md) · [wcro-dr0009-4 · 1754–61, manuscript locator](../sources/archives/warwickshire/wcro-dr0009-4.md) · [arrow-witness-comparison · File lines 13 and 32–33, context only](../sources/freereg/searches/arrow-witness-comparison.md) · [fr-5ed233e8f493fdb0aab103ae · Witness comparison, 13 February 1760](../sources/freereg/entries/fr-5ed233e8f493fdb0aab103ae.md) · [wcro-arrow-salford-banns · 1756, H 2614 and H 12192. Same index as before, with comparisons.](../sources/archives/warwickshire/wcro-arrow-salford-banns.md)
 
 Neither source establishes the mother at Salford Priors. The witness names recur together as a couple in 1760. Check both entries in DR0009/4. The 1733/34 Bidford baptism could also fit the 1751 Coughton or 1760 Bidford bride. The 1701/02 Cleeve Prior entry and 1724 Cropthorne burial make Elisha’s identity uncertain. Neither identifies the Arrow bride. C200 compares the Arrow bride to Anne Harburn separately. C199 tests the 1760 bride, C201 the 1751 bride. These identities do not decide maternity.
 
@@ -1792,7 +1792,9 @@ Child named in the family compilation. Two Thomas and Mary pairs share a dwellin
 
 [family-history · 1](../sources/family/family-history.md#printed-page-1) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [fr-685adf9b86557483f7e5bd1d](../sources/freereg/entries/fr-685adf9b86557483f7e5bd1d.md) · [fr-616a911cf493fd642f90ec23 · 122](../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md)
 
-The 1841 census does not call the two men father and son. George’s wedding names no grandfather.
+**Compare** [wcro-bidford-gap · 1791–97, no matching baptism in the index](../sources/archives/warwickshire/wcro-bidford-gap.md) · [bmd-thomas-alcester-1869-70 · 1869 age, only if C209 holds and the registration matches](../sources/civil/bmd-thomas-alcester-1869-70.md)
+
+The census gives no relationships. The gap from October 1793 to October 1797 allows another baptism. The possible death at 77 in 1869 suggests an earlier birth. Obtain the 1842 death informant and check settlement records.
 
 [Investigation Q2](questions.md#q2)
 
@@ -1806,7 +1808,9 @@ Child named in the family compilation. Two Thomas and Mary pairs share a dwellin
 
 [family-history · 1](../sources/family/family-history.md#printed-page-1) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wap-1124](../sources/census/wap-1124.md) · [fr-685adf9b86557483f7e5bd1d](../sources/freereg/entries/fr-685adf9b86557483f7e5bd1d.md) · [fr-616a911cf493fd642f90ec23 · 122](../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md)
 
-The 1841 census does not call the two men father and son. George’s wedding names no grandfather.
+**Compare** [wcro-bidford-gap · 1791–97, no matching baptism in the index](../sources/archives/warwickshire/wcro-bidford-gap.md) · [bmd-thomas-alcester-1869-70 · 1869 age, only if C209 holds and the registration matches](../sources/civil/bmd-thomas-alcester-1869-70.md)
+
+The census gives no relationships. The gap from October 1793 to October 1797 allows another baptism. The possible death at 77 in 1869 suggests an earlier birth. Obtain the 1842 death informant and check settlement records.
 
 [Investigation Q2](questions.md#q2)
 
@@ -2705,3 +2709,77 @@ The Bidford child would have been about 26 in July 1790. Both places are local.
 The marriage gives no named parent. Compare the licence with any age, family or address on the Alcester burial indexed in 1844. No direct connection yet.
 
 [Investigation Q1](questions.md#q1)
+
+## C205
+
+[Relationship file](investigations/claims/C205.md)
+
+[Thomas Houghton](../people/thomas-houghton-bidford-son.md) (`thomas-bidford-child-thomas`) is a parent of [George Houghton](../people/george-studley-1850.md) (`george-studley-1850`) · **likely**
+
+George’s marriage names his father as Thomas Houghton, labourer. In 1841 a young needle maker named George lived with Thomas Haughton, 45, agricultural labourer, in Studley. The name, job and locality support this father.
+
+[fr-616a911cf493fd642f90ec23 · 28 January 1850, file line 122](../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md) · [wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md)
+
+The older Thomas was 80 and had no occupation listed. The register gives no age for the father and the census gives no relationships. Find the 1851 households and compare the 1869 death informant.
+
+[Investigation Q2](questions.md#q2)
+
+## C206
+
+[Relationship file](investigations/claims/C206.md)
+
+[George Houghton](../people/george-studley-1850.md) (`george-studley-1850`) married [Ann Hemming](../people/ann-hemming-1850.md) (`ann-hemming-1850`) · **recorded**
+
+The marriage names George Houghton and Ann Hemming, both of Studley and both needlemakers.
+
+[fr-616a911cf493fd642f90ec23 · 28 January 1850, file line 122](../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md)
+
+Both were of full age. The entry gives neither exact age nor birthplace.
+
+[Investigation Q2](questions.md#q2)
+
+## C207
+
+[Relationship file](investigations/claims/C207.md)
+
+[George Haughton](../people/george-1841.md) (`george-1841`) may be the same person as [George Houghton](../people/george-studley-1850.md) (`george-studley-1850`) · **likely**
+
+Same name allowing the Haughton spelling, same trade and same village. A boy of 13 in 1841 could be of full age in January 1850.
+
+[wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md) · [fr-616a911cf493fd642f90ec23 · 28 January 1850, file line 122](../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md)
+
+Check the couple’s ages, occupations and addresses in 1851. No original census image or precise age from the marriage.
+
+[Investigation Q2](questions.md#q2)
+
+## C208
+
+[Relationship file](investigations/claims/C208.md)
+
+[George Houghton](../people/george-bidford-1827.md) (`george-bidford-1827`) may be the same person as [George Haughton](../people/george-1841.md) (`george-1841`) · **weak**
+
+The Bidford baptism names Thomas, labourer, and Mary. These names occur in the Studley group.
+
+[fr-685a336686557483f7a22f10 · Entry 550](../sources/freereg/entries/fr-685a336686557483f7a22f10.md) · [cen-1841-studley · Household names and occupations](../sources/census/cen-1841-studley.md)
+
+**Compare** [wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md)
+
+The baptised boy would be at least 14 by 6 June 1841. Adult rounding does not explain an age of 13. Find a later birthplace before joining the records.
+
+[Investigation Q2](questions.md#q2)
+
+## C209
+
+[Relationship file](investigations/claims/C209.md)
+
+[Thomas Houghton](../people/thomas-houghton-bidford-son.md) (`thomas-bidford-child-thomas`) may be the same person as [Thomas Houghton](../people/thomas-studley-1869.md) (`thomas-studley-1869`) · **unproven**
+
+The Studley burial is local. A separate Alcester registration at 77 could fit a man recorded as 45 in 1841 if rounded.
+
+[wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md) · [wcro-bmb-studley-comparison · Studley, H 12193](../sources/archives/warwickshire/wcro-bmb-studley-comparison.md) · [bmd-thomas-alcester-1869-70 · Alcester, 1869 Q3, 6d/340, age 77](../sources/civil/bmd-thomas-alcester-1869-70.md)
+
+**Compare** [fr-60c77486f493fd4a80b2c53f · Another Thomas, Bidford, 1870](../sources/freereg/entries/fr-60c77486f493fd4a80b2c53f.md) · [wap-1126-comparison · Thomas with Elizabeth at Bidford](../sources/census/wap-1126-comparison.md)
+
+The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks.
+
+[Investigation Q2](questions.md#q2)

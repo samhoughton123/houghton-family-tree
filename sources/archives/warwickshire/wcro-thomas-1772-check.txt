@@ -1,0 +1,4 @@
+Field	Details
+Scope	Midland Ancestors, WCRO BMB Index, SurnamesH.pdf. Searched the text for Burial rows for 1772 and 1785 across parishes. Compared Houghton, Haughton, Howton, Houton, Hooton, Hawton, Horton, Hoton and Hotton. PDF leaves counted from 1.
+1772	The Salford Priors HOUGHTON referrals are Ann on leaf 12160 and Rachel on 12187. Neither line gives an exact date, age or relative.
+Thomas	No Thomas or Thos burial recovered under the listed names in either year. Compare HOUGHTON leaves 12191–92. The 1785 Thomas at Exhall with Wixford is a baptism. The later 1811 Salford Priors Thomas is a burial.

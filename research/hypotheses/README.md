@@ -73,3 +73,9 @@ Test [Anne Harburn of Bidford](../investigations/arrow-witnesses.md) against thr
 ## The child and three adult brides
 
 [Anne Harburn](../investigations/three-anns.md) fits the age of the Arrow bride. The local witness favours testing the Daniel bride first. The [1756 Studley burial](../investigations/ann-phillips.md) suggests the Phillips bride could have died before either later wedding. A signed grant, settlement, will or memorial identifying a married daughter or sister can outweigh surname resemblance. A confirmed Daniel identification would remove one proposed childhood for Ann at Arrow. C025 would stand.
+
+## Tomms Town and the missing baptism
+
+[Thomas at 45](../investigations/tomms-town.md) may have been born about 1795 in a gap between baptisms. The [1869 candidate](../investigations/claims/C209.md) instead implies 1791–92. A third possibility is that he belonged to another family. Test the older man’s death informant, both 1851 households and the 1869 address. [George’s wedding](../investigations/george-hemming.md) tests one father, leaving the grandfather unresolved.
+
+[Mary and Ann](../investigations/mary-or-ann.md) both fit the timeline. Even the father’s forename is unknown if only the 1759 index is used. The [banns comparison](../investigations/arrow-salford.md) limits what can be inferred from missing names.

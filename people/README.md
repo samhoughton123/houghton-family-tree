@@ -95,7 +95,7 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Richard Houghton](richard-houghton.md) | `thomas-bidford-child-richard` | Baptised 1803-10-09 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton. |
 | [Mary Houghton](mary-houghton-bidford-family.md) | `thomas-bidford-child-mary` | Baptised 1806-01-19 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton. |
 | [Nanny Houghton](nanny-houghton.md) | `thomas-bidford-child-nanny` | Baptised 1809-04-23 at St Laurence, Bidford on Avon. The transcript names Thomas and Mary Houghton. |
-| [Thomas Houghton](thomas-houghton-bidford-son.md) | `thomas-bidford-child-thomas` | The book’s reported son. A Thomas Haughton, 45, agricultural labourer, heads the 1841 Studley group. That census does not specify relationships. |
+| [Thomas Houghton](thomas-houghton-bidford-son.md) | `thomas-bidford-child-thomas` | Agricultural labourer, 45, in Tomms Town in 1841. Probably the father of George the needlemaker. The older Thomas in the same group may have been his father. Neither relationship is stated in the census. |
 | [William Houghton](william-houghton-bayton-1726.md) | `thomas-bayton-child-william` | Collateral branch of Thomas Houghton (thomas-bayton). |
 | [John Houghton](john-houghton-bayton-1727.md) | `thomas-bayton-child-john` | Collateral branch of Thomas Houghton (thomas-bayton). |
 | [Elizabeth Houghton](elizabeth-houghton-bayton-1732.md) | `thomas-bayton-child-elizabeth` | Collateral branch of Thomas Houghton (thomas-bayton). |
@@ -145,3 +145,8 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Richard Harbon](richard-harbon-witness-1760.md) | `richard-harbon-witness-1760` | Witness in consecutive marriages at Bidford. One working identification across two entries. No relationship is stated. |
 | [Richard Daniel](richard-daniel-1790.md) | `richard-daniel-1790` | Groom of Arrow by licence in 1790. His age and parents are missing. |
 | [Ann Horton](ann-horton-1790.md) | `ann-horton-1790` | Bride of Arrow in 1790. The transcribed surname is Horton. No Houghton identity is assumed. |
+| [George Haughton](george-1841.md) | `george-1841` | Needle maker, 13, in the 1841 Studley household. Compare the 1850 groom and the 1827 baptism separately. |
+| [George Houghton](george-studley-1850.md) | `george-studley-1850` | Studley needlemaker. His father was Thomas, a labourer. The 1866 death at 39 is a candidate. |
+| [Ann Hemming](ann-hemming-1850.md) | `ann-hemming-1850` | Studley needlemaker. Her father was Thomas Hemming, also a needlemaker. |
+| [George Houghton](george-bidford-1827.md) | `george-bidford-1827` | Baptised at Bidford to Thomas and Mary, 4 February 1827. A boy already baptised then would have been at least 14 in June 1841. |
+| [Thomas Houghton](thomas-studley-1869.md) | `thomas-studley-1869` | Studley burial indexed in 1869. Age 77 comes from a separate district death index. Match the dates and address. |

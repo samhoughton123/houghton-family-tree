@@ -170,7 +170,7 @@ function Dialog({ close }) {
   )
 }
 
-const start = { mode: 'family', subject: location.hash === '#three-anns' ? 'anne-harburn-1734' : 'bert', selection: null }
+const start = { mode: 'family', subject: location.hash === '#studley' ? 'thomas-bidford-child-thomas' : location.hash === '#three-anns' ? 'anne-harburn-1734' : 'bert', selection: null }
 function App() {
   const [history, setHistory] = useState({ stack: [start], at: 0 })
   const [compare, setCompare] = useState(location.hash === '#salford')

@@ -1,0 +1,10 @@
+Quarter	Surname	Given	Associated	District	Volume	Page
+1839 Q1	Monk	Elizabeth		East London	2	177
+1839 Q2	Monk	Elizabeth		Epsom	4	109
+1840 Q1	Monk	Elizabeth		Reigate	4	357
+1840 Q1	Monk	Elizabeth		Burnley	21	250
+1840 Q3	Monk	Elizabeth		Blackburn	21	54
+1840 Q3	Monk	Elizabeth		Peterbro	15	339
+1841 Q1	Monk	Elizabeth Jane		St Pancras	1	165
+1841 Q1	Monk	Elizabeth Jane		St Pancras	1	265
+1841 Q4	Monk	Elizabeth		Dunmow	12	67

@@ -16,7 +16,7 @@ Reported by the family history for St Matthew’s on 19 November 1759.
 
 **Compare** [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
-**Open point**  Read the full 1759 entry. Compare Mary Derling, who married a Thomas Howton of Salford in 1748. The family book gives no maiden name.
+**Open point**  Read the full 1759 entry. Compare Mary Derling, who married a Thomas Howton of Salford in 1748. The family book gives no maiden name. Excluding family compilations, the index gives neither parent. A Salford groom in 1748 provides a search lead only.
 
 [Investigation Q1](../research/questions.md#q1)
 
@@ -40,7 +40,7 @@ Thomas profile assigns a son born about 1759 to this couple.
 
 **Compare** [family-history · 1](../sources/family/family-history.md#printed-page-1)
 
-**Open point**  Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test. Compare Ann Hubourn and Elizabeth Habourn, also baptised in the parish in 1759. The name lines supply no parents. The 1757 and 1772 Salford burials need dates, age and relationship. If the 1757 entry is the Arrow bride, she cannot be the mother of a child born in 1759.
+**Open point**  Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test. Compare Ann Hubourn and Elizabeth Habourn, also baptised in the parish in 1759. The name lines supply no parents. The 1757 and 1772 Salford burials need dates, age and relationship. If the 1757 entry is the Arrow bride, she cannot be the mother of a child born in 1759. The James Cope marriage shows why missing Salford banns do not exclude a Salford resident.
 
 [Investigation Q1](../research/questions.md#q1)
 

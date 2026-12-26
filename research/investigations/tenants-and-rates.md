@@ -61,3 +61,9 @@ For each entry copy the heading, proprietor, occupier, amount, adjoining names a
 ## Alternative birth checks
 
 If Walter cannot be traced, compare [Selina, 1852](../../sources/civil/bmd-aston-selina.md) and [George, 1861](../../sources/civil/bmd-aston-george.md) with the children in Deritend. The name Celena could occur as Selina. Neither birth index supplies the mother’s maiden name. Check each against the full record before assigning it. [Walter Houghton](../../sources/civil/bmd-walter-houghton.md) and [Walter Haughton](../../sources/civil/bmd-walter-haughton.md) did not resolve the local birth.
+
+## Who was Harriet before marrying William?
+
+The [1835 Salford Priors index](../../sources/archives/warwickshire/wcro-milward-household.md) places **Thomas Millward** and **Harriett Robinson** among marriages. Harriet Hemming also appears in banns. The index does not pair the spouses. The later baptism names Charles (1836), Elizabeth (1838) and Jonathan Jones (1840) fit the ages of the three children with [Thomas and Hariet Milward in 1841](../../sources/census/cen-1841-salford-milward.md). Other children appear in the register. Do not assume one household or infer the mother’s name from Jones.
+
+Compare the [possible death of Thomas](../../sources/civil/bmd-1841-milward.md), [William Houghton and Harriet Milward on the 1844 civil page](../../sources/civil/bmd-1844-milward.md) and [the 1861 family with a Dunnington-born William and a Balsall Heath-born Harriett](../../sources/census/cen-1861-deritend-william.md). The [1844 marriage in DR0399/11](../../sources/archives/warwickshire/wcro-dr0399-11.md) can test widowhood, both fathers and occupations. If her father is a Robinson, check the 1835 entry. For William compare [DR0399/6](../../sources/archives/warwickshire/wcro-dr0399-6.md) and check [DR0399/14](../../sources/archives/warwickshire/wcro-dr0399-14.md) for the older generation. No new kinship or tenancy inferred.

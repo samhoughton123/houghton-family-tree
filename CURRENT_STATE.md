@@ -1,5 +1,9 @@
 # Where the Houghton research stands
 
+**Tomms Town** · [Thomas, 45](research/investigations/tomms-town.md) was probably [George’s father](research/investigations/claims/C205.md). His own father remains unverified. The 1869 death at 77 would put his birth before the gap between William and Robert. [George, 39, in 1866](research/investigations/george-hemming.md) is a lead. [A second Thomas lived in Bidford](research/investigations/wilkes-hill.md).
+
+**Independent evidence for 1759** · [Neither parent is named in the index](research/investigations/mary-or-ann.md). The 1748 groom’s abode makes Mary Derling worth checking first. [James Cope of Salford](research/investigations/arrow-salford.md) weakens an objection to Ann. [The wedding witnesses](research/investigations/round-stephens.md) may have married in 1760. The proposed [sons](research/investigations/fladbury-ipsley.md) and [burial dates](research/investigations/woodchester.md) of the Arrow groom remain open. [Mary Munk](research/investigations/monk-jennings.md) could help test the Jennings connection.
+
 **26 December 2026** · [Family line](README.md) · [Next steps](NEXT_STEPS.md) · [Document audit](research/document-audit.md)
 
 **Which Ann was Thomas’s wife?** [The marriage at Arrow](research/investigations/claims/C025.md) is strong. [Her proposed baptism](research/investigations/three-anns.md) is unproven. Richard Harbon witnessed both Bidford brides’ weddings in November 1760. [Two Daniel inscription entries](research/investigations/cleeve-daniels.md) give a new age test. [The 1751 bride may have died before Arrow](research/investigations/ann-phillips.md). The mother of Thomas in 1759 remains disputed.

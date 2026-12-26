@@ -331,7 +331,8 @@
     "record": "Alcester death, Thomas Houghton, Q1 1842, 16/137 and Bidford burial 703",
     "claims": [
       "C020",
-      "C157"
+      "C157",
+      "C138"
     ],
     "available_in": [
       "bmd-thomas-alcester",
@@ -744,6 +745,58 @@
     "claims": [
       "C199",
       "C202"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "ST1851",
+    "question": "Q2",
+    "record": "1851 census for Thomas and Mary in Studley, George and Ann Hemming’s household and the Bidford Thomas and Elizabeth. Check William’s relationship, occupations and birthplaces.",
+    "claims": [
+      "C138",
+      "C139",
+      "C205",
+      "C207",
+      "C208",
+      "C209"
+    ],
+    "available_in": [
+      "wap-1124",
+      "wap-1126-comparison",
+      "fr-616a911cf493fd642f90ec23"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "GH1866",
+    "question": "Q2",
+    "record": "George Houghton, Alcester Q1 1866, 6d/435, age 39. Test the address, occupation and informant against the needlemaker.",
+    "claims": [
+      "C205",
+      "C207",
+      "C208"
+    ],
+    "available_in": [
+      "bmd-alcester-george-1865-66"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "TH1869",
+    "question": "Q2",
+    "record": "Thomas Houghton, Studley burial in DR0536/16 and Alcester Q3 1869, 6d/340. Check date, age, address, informant and work against Q3 1870, 6d/371.",
+    "claims": [
+      "C138",
+      "C139",
+      "C205",
+      "C209"
+    ],
+    "available_in": [
+      "wcro-bmb-studley-comparison",
+      "bmd-thomas-alcester-1869-70"
     ],
     "status": "missing",
     "obtained_as": []

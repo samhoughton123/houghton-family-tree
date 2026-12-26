@@ -24,7 +24,7 @@ Reported by the family history for St Matthew’s on 19 November 1759.
 
 **Compare** [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
-**Open point**  Read the full 1759 entry. Compare Mary Derling, who married a Thomas Howton of Salford in 1748. The family book gives no maiden name.
+**Open point**  Read the full 1759 entry. Compare Mary Derling, who married a Thomas Howton of Salford in 1748. The family book gives no maiden name. Excluding family compilations, the index gives neither parent. A Salford groom in 1748 provides a search lead only.
 
 [Investigation Q1](../research/questions.md#q1)
 

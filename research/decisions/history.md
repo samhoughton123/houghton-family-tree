@@ -4,6 +4,46 @@
 
 The baseline records the assessments in revision c7c570d. The original tree and investigation log preserve the context for judgments that predate this ledger.
 
+## 2026-12-26 · [C209](../investigations/claims/C209.md)
+
+**new → unproven** · [Handover](../../sessions/2026-12-26-18.md)
+
+The Studley burial is local. A separate Alcester registration at 77 could fit a man recorded as 45 in 1841 if rounded. The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks.
+
+[wap-1124](../../sources/census/wap-1124.md) · [wcro-bmb-studley-comparison](../../sources/archives/warwickshire/wcro-bmb-studley-comparison.md) · [bmd-thomas-alcester-1869-70](../../sources/civil/bmd-thomas-alcester-1869-70.md) · [fr-60c77486f493fd4a80b2c53f](../../sources/freereg/entries/fr-60c77486f493fd4a80b2c53f.md) · [wap-1126-comparison](../../sources/census/wap-1126-comparison.md)
+
+## 2026-12-26 · [C208](../investigations/claims/C208.md)
+
+**new → weak** · [Handover](../../sessions/2026-12-26-18.md)
+
+The Bidford baptism names Thomas, labourer, and Mary. These names occur in the Studley group. The baptised boy would be at least 14 by 6 June 1841. Adult rounding does not explain an age of 13. Find a later birthplace before joining the records.
+
+[fr-685a336686557483f7a22f10](../../sources/freereg/entries/fr-685a336686557483f7a22f10.md) · [cen-1841-studley](../../sources/census/cen-1841-studley.md) · [wap-1124](../../sources/census/wap-1124.md)
+
+## 2026-12-26 · [C207](../investigations/claims/C207.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-18.md)
+
+Same name allowing the Haughton spelling, same trade and same village. A boy of 13 in 1841 could be of full age in January 1850. Check the couple’s ages, occupations and addresses in 1851. No original census image or precise age from the marriage.
+
+[wap-1124](../../sources/census/wap-1124.md) · [fr-616a911cf493fd642f90ec23](../../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md)
+
+## 2026-12-26 · [C206](../investigations/claims/C206.md)
+
+**new → recorded** · [Handover](../../sessions/2026-12-26-18.md)
+
+The marriage names George Houghton and Ann Hemming, both of Studley and both needlemakers. Both were of full age. The entry gives neither exact age nor birthplace.
+
+[fr-616a911cf493fd642f90ec23](../../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md)
+
+## 2026-12-26 · [C205](../investigations/claims/C205.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-18.md)
+
+George’s marriage names his father as Thomas Houghton, labourer. In 1841 a young needle maker named George lived with Thomas Haughton, 45, agricultural labourer, in Studley. The name, job and locality support this father. The older Thomas was 80 and had no occupation listed. The register gives no age for the father and the census gives no relationships. Find the 1851 households and compare the 1869 death informant.
+
+[fr-616a911cf493fd642f90ec23](../../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md) · [wap-1124](../../sources/census/wap-1124.md)
+
 ## 2026-12-26 · [C204](../investigations/claims/C204.md)
 
 **new → unproven** · [Handover](../../sessions/2026-12-26-17.md)

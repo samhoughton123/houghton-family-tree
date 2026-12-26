@@ -553,6 +553,132 @@
     "transcription_quality": "Four public metadata queries, each checked for its displayed count.",
     "url": "https://www.birminghamarchdiocesanarchives.org.uk/archives_index.asp"
   },
+  "badsey-absolam-1753": {
+    "id": "badsey-absolam-1753",
+    "title": "Badsey with Aldington • Absolam and Mary Houghton",
+    "file": "sources/archives/worcestershire/badsey-absolam-1753.txt",
+    "markdown": "sources/archives/worcestershire/badsey-absolam-1753.md",
+    "sha256": "f621e440ce56d1bdf1d17f6613eb6dc3f19b32f12cbe07a3f32e248140a09ddd",
+    "status": "The Badsey Society parish transcription. Entry numbers are as displayed on the website. Register image not seen. ",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "5e31ab709ac2ba950e739096d61a6206fa67ec5984635a7b149dd39fabd03f95",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.badseysociety.uk/parish-records/baptisms/badsey-aldington/1538-1784?page=9",
+    "original_url": "https://www.badseysociety.uk/parish-records/baptisms/badsey-aldington/1538-1784?page=9"
+  },
+  "badsey-absolam-burial": {
+    "id": "badsey-absolam-burial",
+    "title": "Badsey with Aldington • Absolam Houghton burial",
+    "file": "sources/archives/worcestershire/badsey-absolam-burial.txt",
+    "markdown": "sources/archives/worcestershire/badsey-absolam-burial.md",
+    "sha256": "e9b87bb7232ccc46541576bdeeb2bc5eacfbf635a699738e769d627e30d1893a",
+    "status": "The Badsey Society parish transcription. Entry numbers are as displayed on the website. Register image not seen. ",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "4f18d9dbc150655daa7ab032910fdcf4150588a4b321323cdccf9939bc345a2e",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.badseysociety.uk/parish-records/burials/badsey-aldington/1538-1784?page=6",
+    "original_url": "https://www.badseysociety.uk/parish-records/burials/badsey-aldington/1538-1784?page=6"
+  },
+  "badsey-darling-clark": {
+    "id": "badsey-darling-clark",
+    "title": "Badsey with Aldington • Sarah Darling and John Houghton marriages",
+    "file": "sources/archives/worcestershire/badsey-darling-clark.txt",
+    "markdown": "sources/archives/worcestershire/badsey-darling-clark.md",
+    "sha256": "d99647093ce0abb3347e265fb644ed194f2bd3a1a5bf0626183211d49c2b64b6",
+    "status": "The Badsey Society parish transcription. Selected facts, with crosses retained. Register images not seen. A count of entries containing each witness string in this online table gives John Rawlins 8, Thomas Oldaker 44 and William Oldaker 27. These are name counts only.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "78288961b5bd0e4c748e2c9bf486eb1065c707be2b014cf5aac24d71904f56fd",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.badseysociety.uk/parish-records/marriages/badsey-aldington/1754-1812",
+    "original_url": "https://www.badseysociety.uk/parish-records/marriages/badsey-aldington/1754-1812"
+  },
+  "badsey-derling-1750": {
+    "id": "badsey-derling-1750",
+    "title": "Badsey with Aldington • Edward Derling and the year change",
+    "file": "sources/archives/worcestershire/badsey-derling-1750.txt",
+    "markdown": "sources/archives/worcestershire/badsey-derling-1750.md",
+    "sha256": "a87398dff7ca3712c21d1586f83d922b4a9beed0f7c0cbfbb29b713cd571f23d",
+    "status": "The Badsey Society parish transcription. Entry numbers are as displayed on the website. Register image not seen. Dates retained as printed to show where the year changes. Compare the original heading and the [Edward Derling detail](https://www.badseysociety.uk/parish-records/baptisms/31222).",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "487bde1b59ba79a6f3b15095431fe6c3e2aceb882654b4410ad9fc4fdbcb3873",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.badseysociety.uk/parish-records/baptisms/badsey-aldington/1538-1784?page=8",
+    "original_url": "https://www.badseysociety.uk/parish-records/baptisms/badsey-aldington/1538-1784?page=8"
+  },
+  "badsey-george-burial": {
+    "id": "badsey-george-burial",
+    "title": "Badsey with Aldington • Burial descriptions for Richard and Ann’s children",
+    "file": "sources/archives/worcestershire/badsey-george-burial.txt",
+    "markdown": "sources/archives/worcestershire/badsey-george-burial.md",
+    "sha256": "cf579c7907234d95491cc7ab5093a57efa216830ca6a7b003ef0478350a438a8",
+    "status": "The Badsey Society parish transcription. Entry numbers are as displayed on the website. Register image not seen. ",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "adbc36ef5500a6eaeed743ffd8ffaab2816dba048701990a0e6bb80552b6c3dc",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.badseysociety.uk/parish-records/burials/badsey-aldington/1785-1812",
+    "original_url": "https://www.badseysociety.uk/parish-records/burials/badsey-aldington/1785-1812"
+  },
+  "badsey-howton-bennett": {
+    "id": "badsey-howton-bennett",
+    "title": "Badsey with Aldington • William Howton and Ann Bennett",
+    "file": "sources/archives/worcestershire/badsey-howton-bennett.txt",
+    "markdown": "sources/archives/worcestershire/badsey-howton-bennett.md",
+    "sha256": "ff3b6e60fcc1cfda455c8785e374fcd11c178ddec0e06ca42ddcac4e6d8b6a45",
+    "status": "The Badsey Society parish transcription. Selected facts, with crosses retained. Register images not seen. The alternative Houghton or Howton appears in the bride’s name at no. 30.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "e25ace8b0a25fa539557b6107f5ab4b1ae32df42c9728987f6e7b3f8fa30ecbd",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.badseysociety.uk/parish-records/marriages/badsey-aldington/1813-1837",
+    "original_url": "https://www.badseysociety.uk/parish-records/marriages/badsey-aldington/1813-1837"
+  },
+  "badsey-john-richard": {
+    "id": "badsey-john-richard",
+    "title": "Badsey with Aldington • Burials of John and Richard Houghton",
+    "file": "sources/archives/worcestershire/badsey-john-richard.txt",
+    "markdown": "sources/archives/worcestershire/badsey-john-richard.md",
+    "sha256": "29afac120055b30e196180e3bbbabe210b417a50fb37cf24ddd7567432c2a96a",
+    "status": "The Badsey Society parish transcription. Entry numbers are as displayed on the website. Register image not seen. ",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "5982e2250d6540e24d7d48deca9f7543828dc5eeff7b020f5e1c8df24d9a99ca",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.badseysociety.uk/parish-records/burials/badsey-aldington/1813-1906",
+    "original_url": "https://www.badseysociety.uk/parish-records/burials/badsey-aldington/1813-1906"
+  },
+  "badsey-marriage-gap": {
+    "id": "badsey-marriage-gap",
+    "title": "Badsey with Aldington • Marriage sequence either side of 1749",
+    "file": "sources/archives/worcestershire/badsey-marriage-gap.txt",
+    "markdown": "sources/archives/worcestershire/badsey-marriage-gap.md",
+    "sha256": "39059b6adc1e2595dc936c0c04d890b7dc071c3045b6c2196da3b124417f9b38",
+    "status": "The Badsey Society parish transcription. Selected facts, with crosses retained. Register images not seen. No entries for 1749 or 1750 on this list. This does not prove a missing register page.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "1ff0254630b1df8bb3fee4374c5cc87846b307254057e16ba2e28eb232b16946",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.badseysociety.uk/parish-records/marriages/badsey-aldington/1538-1753?page=1",
+    "original_url": "https://www.badseysociety.uk/parish-records/marriages/badsey-aldington/1538-1753?page=1"
+  },
+  "badsey-two-ann-households": {
+    "id": "badsey-two-ann-households",
+    "title": "Badsey with Aldington • Children of Richard and Ann and John and Ann",
+    "file": "sources/archives/worcestershire/badsey-two-ann-households.txt",
+    "markdown": "sources/archives/worcestershire/badsey-two-ann-households.md",
+    "sha256": "8790b5d73e8efb6545cb926f78475df79ac4a0719e19ea5f2d49e7384e293e6b",
+    "status": "The Badsey Society parish transcription. Entry numbers are as displayed on the website. Register image not seen. The occupation column includes “Pauper” in two entries. The surname is Haughton at no. 90. Compare [William](https://www.badseysociety.uk/parish-records/baptisms/31686) and [Henry](https://www.badseysociety.uk/parish-records/baptisms/31731).",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "005729842e70baf4da3193985fe364b574f4723931426a124e653e4f3e7665cb",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.badseysociety.uk/parish-records/baptisms/badsey-aldington/1785-1812",
+    "original_url": "https://www.badseysociety.uk/parish-records/baptisms/badsey-aldington/1785-1812"
+  },
   "badsey-wickhamford-1720": {
     "id": "badsey-wickhamford-1720",
     "title": "Wickhamford • John Hulborne of Bidford and Anne Stephens",
@@ -749,6 +875,62 @@
     "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+15%2F2%2F2%2F6",
     "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+15%2F2%2F2%2F6"
   },
+  "bham-gazette-holdings": {
+    "id": "bham-gazette-holdings",
+    "title": "Library of Birmingham · Birmingham Gazette newspaper collection",
+    "file": "sources/archives/birmingham/bham-gazette-holdings.txt",
+    "markdown": "sources/archives/birmingham/bham-gazette-holdings.md",
+    "sha256": "05515c4330a32e2997252bfa3eaaa1b43837ac08788e686e3284fb021487379c",
+    "status": "Collection-level dates. Confirm the surviving numbers for March 1870 separately.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "7d1773a6ddf319db4202a2ffda34b4710f00297623add274eabafe59f280858e",
+    "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=Newspapers%2FBirmingham+Gazette",
+    "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=Newspapers%2FBirmingham+Gazette"
+  },
+  "bham-gazette-obits1864": {
+    "id": "bham-gazette-obits1864",
+    "title": "Library of Birmingham · limits of the 1864–70 Gazette obituary index",
+    "file": "sources/archives/birmingham/bham-gazette-obits1864.txt",
+    "markdown": "sources/archives/birmingham/bham-gazette-obits1864.md",
+    "sha256": "e662602417582fcbc4db07fc41bf67c67b5b65acd068d018a9c2c22ad62865b0",
+    "status": "A short list within a series labelled 1741–1866. The sole 1870 description relates to Beswick in June. No conclusion about the March newspaper issue follows.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0db887fe77634f5370a0dfec6ee58688a6c63f43c521803eb5196c77e09a7ce1",
+    "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=Newspapers%2FBirmingham+Gazette%2FO%2F1864",
+    "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=Newspapers%2FBirmingham+Gazette%2FO%2F1864"
+  },
+  "bham-gazette-sarah-monk": {
+    "id": "bham-gazette-sarah-monk",
+    "title": "Library of Birmingham · Sarah Monk of the Navigation Inn",
+    "file": "sources/archives/birmingham/bham-gazette-sarah-monk.txt",
+    "markdown": "sources/archives/birmingham/bham-gazette-sarah-monk.md",
+    "sha256": "a26d78cd8314e9a2c985402cdc544b6a2eec89f79b58e8bc8341632588bdd246",
+    "status": "A name in the same trade directory can suggest an investigation. The index does not name Sarah’s son or link her to James.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "cb8e7f5a4fbf97871cc3f5d0a9370a5c8ec0eb50e550cbb1acaaea965394c6e2",
+    "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=Newspapers%2FBirmingham+Gazette%2FO%2F1841%2FM",
+    "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=Newspapers%2FBirmingham+Gazette%2FO%2F1841%2FM"
+  },
+  "bham-handsworth-bap-1830": {
+    "id": "bham-handsworth-bap-1830",
+    "title": "Library of Birmingham · St Mary, Handsworth baptisms 1830–42",
+    "file": "sources/archives/birmingham/bham-handsworth-bap-1830.txt",
+    "markdown": "sources/archives/birmingham/bham-handsworth-bap-1830.md",
+    "sha256": "e92356a7d8c2f988a2c34b98dd729d9acea176aca296929dd0e7230e98844005",
+    "status": "Catalogue pointer for the period. Individual names and events require checking the register.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "1b74f790c5dfe1f49ffe71c8de7285f8f17f2438390d6df39f3da1c9cb8bc750",
+    "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+86%2F2%2F2%2F1%2F2",
+    "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+86%2F2%2F2%2F1%2F2"
+  },
   "bham-handsworth-mar": {
     "id": "bham-handsworth-mar",
     "title": "Library of Birmingham · St Mary, Handsworth marriages 1860–62",
@@ -762,6 +944,34 @@
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+86%2F2%2F3%2F26",
     "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+86%2F2%2F3%2F26"
+  },
+  "bham-handsworth-mar-1836": {
+    "id": "bham-handsworth-mar-1836",
+    "title": "Library of Birmingham · St Mary, Handsworth marriages 1834–36",
+    "file": "sources/archives/birmingham/bham-handsworth-mar-1836.txt",
+    "markdown": "sources/archives/birmingham/bham-handsworth-mar-1836.md",
+    "sha256": "a9a233983c3e78129563f12389ba9b727746a4f1c81d214cf62d0601719e2615",
+    "status": "Catalogue pointer for the period. Individual names and events require checking the register.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "35b62630881e349049d0959226747695cd75dd88a38a2af0901f1edbd343d2a7",
+    "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+86%2F2%2F3%2F11",
+    "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+86%2F2%2F3%2F11"
+  },
+  "bham-journal1867": {
+    "id": "bham-journal1867",
+    "title": "Library of Birmingham · Birmingham Journal in 1867",
+    "file": "sources/archives/birmingham/bham-journal1867.txt",
+    "markdown": "sources/archives/birmingham/bham-journal1867.md",
+    "sha256": "a19f527fac2172c82c718329f2cccd3d40ee6c5605151157a136a453881e6d43",
+    "status": "The catalogue describes a complete 1867 run. Check December for the notice quoted for Edward Francis Houghton. The newspaper has not been inspected.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "71d408ad0df586d03a63512c0f44ab5a66bd250ab1dc0ade7871c7bfb390ddd1",
+    "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=Newspapers%2FBirmingham+Journal",
+    "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=Newspapers%2FBirmingham+Journal"
   },
   "bham-kings-norton-mar": {
     "id": "bham-kings-norton-mar",
@@ -804,6 +1014,48 @@
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+26%2F2%2F2%2F1",
     "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+26%2F2%2F2%2F1"
+  },
+  "bham-philip-bap-1835": {
+    "id": "bham-philip-bap-1835",
+    "title": "Library of Birmingham · St Philip, Birmingham baptisms 1835–37",
+    "file": "sources/archives/birmingham/bham-philip-bap-1835.txt",
+    "markdown": "sources/archives/birmingham/bham-philip-bap-1835.md",
+    "sha256": "0ff279e64a65e379d66fd5ecef892b981a7d20c5e25106f52c7ddf7aae6daf8e",
+    "status": "Catalogue pointer for the period. Individual names and events require checking the register.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "d80fb8fa22866d2c89080e4089dd46305ea1099efc24de070bb043ac6f4ec6f5",
+    "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+25%2F2%2F2%2F13",
+    "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+25%2F2%2F2%2F13"
+  },
+  "bham-philip-bap-1837": {
+    "id": "bham-philip-bap-1837",
+    "title": "Library of Birmingham · St Philip, Birmingham baptisms 1837–40",
+    "file": "sources/archives/birmingham/bham-philip-bap-1837.txt",
+    "markdown": "sources/archives/birmingham/bham-philip-bap-1837.md",
+    "sha256": "8778a55d2b5ea7421b84e27da11d9c4644777770b40b6c36b3f70369e8921948",
+    "status": "Catalogue pointer for the period. Individual names and events require checking the register.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "6b522e25a26ba7b7eb9a9181f5e3a6f37c0a1ace73f1aa234a9167e400507d4b",
+    "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+25%2F2%2F2%2F14",
+    "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+25%2F2%2F2%2F14"
+  },
+  "bham-philip-bap-1840": {
+    "id": "bham-philip-bap-1840",
+    "title": "Library of Birmingham · St Philip, Birmingham baptisms 1840–43",
+    "file": "sources/archives/birmingham/bham-philip-bap-1840.txt",
+    "markdown": "sources/archives/birmingham/bham-philip-bap-1840.md",
+    "sha256": "bd174c3551673bfd82afcbe0da703f3af759a5a6a8e6453c31635202aa5cf358",
+    "status": "Catalogue pointer for the period. Individual names and events require checking the register.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "31ec1173f4512a916dc04ddd46c945b3dccd87cc692733fa69d91ae6d859cc58",
+    "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+25%2F2%2F2%2F15",
+    "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+25%2F2%2F2%2F15"
   },
   "bham-sparkbrook-bap1": {
     "id": "bham-sparkbrook-bap1",
@@ -929,6 +1181,32 @@
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "lookup_url": "https://www.freebmd.org.uk/cgi/search.pl?type=Marriages&surname=&given=&start=1841&end=1841&sq=3&eq=3&vol=16&pgno=247&districtid=396"
   },
+  "bmd-alcester-1850-59": {
+    "id": "bmd-alcester-1850-59",
+    "title": "FreeBMD · Death index · Alcester 1850 59",
+    "file": "sources/civil/bmd-alcester-1850-59.txt",
+    "markdown": "sources/civil/bmd-alcester-1850-59.md",
+    "sha256": "8f58652e97bb0881f77438e50d32a6a037bc500de1aa83d5906bb44831a3f516",
+    "status": "Selected facts from an earlier saved FreeBMD search. A district is not an exact parish. No certificate inspected.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "9d91abd47da081a6de4bd1a4918b2d73ca91b10d264afef7f2766c6ce80e4bc0",
+    "transcription_quality": "FreeBMD index. Repeated fields expanded.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "lookup_url": "https://www.freebmd.org.uk/cgi/search.pl?type=Deaths&surname=Houghton&start=1850&end=1859&sq=1&eq=4&districtid=396"
+  },
+  "bmd-alcester-1873-86": {
+    "id": "bmd-alcester-1873-86",
+    "title": "FreeBMD · Death index · Alcester 1873 86",
+    "file": "sources/civil/bmd-alcester-1873-86.txt",
+    "markdown": "sources/civil/bmd-alcester-1873-86.md",
+    "sha256": "001ed6ae14a5bfa31f9a033cb727711f42167b049a47a994ec94836af799ac91",
+    "status": "Selected facts from an earlier saved FreeBMD search. A district is not an exact parish. No certificate inspected.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "730fca536b02e694124726191dc74f4bf214711d8698973718fd08a6907e8218",
+    "transcription_quality": "FreeBMD index. Repeated fields expanded.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "lookup_url": "https://www.freebmd.org.uk/cgi/search.pl?type=Deaths&surname=Houghton&start=1873&end=1886&sq=1&eq=4&districtid=396"
+  },
   "bmd-alcester-charles-deaths-1838": {
     "id": "bmd-alcester-charles-deaths-1838",
     "title": "FreeBMD · Alcester · Charles deaths · 1838",
@@ -954,6 +1232,45 @@
     "status": "Civil index. The stored data rows preserve the compressed result. Repeated fields are expanded here. A marriage page can list two couples.",
     "title": "FreeBMD • type=Deaths · surname=Houghton · start=1837 · end=1855 · sq=1 · eq=4 · districtid=396",
     "transcription_quality": "Expanded FreeBMD data array. No certificate."
+  },
+  "bmd-alcester-george-1853": {
+    "id": "bmd-alcester-george-1853",
+    "title": "FreeBMD · Birth index · Alcester George 1853",
+    "file": "sources/civil/bmd-alcester-george-1853.txt",
+    "markdown": "sources/civil/bmd-alcester-george-1853.md",
+    "sha256": "994e8b73c159e65846e81c160f63afe8d183f0a4ddf5e92733f46366174289be",
+    "status": "Selected facts from an earlier saved FreeBMD search. A district is not an exact parish. No certificate inspected.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "1eb2a7a246e4c82b1ff1f5133ee347a0c4a6cc1f42a830cbb665336a861a5b88",
+    "transcription_quality": "FreeBMD index. Repeated fields expanded.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "lookup_url": "https://www.freebmd.org.uk/cgi/search.pl?type=Births&surname=Houghton&given=George&start=1852&end=1854&sq=1&eq=4&districtid=396"
+  },
+  "bmd-alcester-george-1865-66": {
+    "id": "bmd-alcester-george-1865-66",
+    "title": "FreeBMD · Death index · Alcester George 1865 66",
+    "file": "sources/civil/bmd-alcester-george-1865-66.txt",
+    "markdown": "sources/civil/bmd-alcester-george-1865-66.md",
+    "sha256": "0c71913f534cf2fed43a630d91f562ef76180405b452daef9a5d3e7ee3146111",
+    "status": "Selected facts from an earlier saved FreeBMD search. A district is not an exact parish. No certificate inspected.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "2a877b395c6f01d9f2f26341663409b31ad3e4b2dc851e10d0ea6d6ab6b5d634",
+    "transcription_quality": "FreeBMD index. Repeated fields expanded.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "lookup_url": "https://www.freebmd.org.uk/cgi/search.pl?type=Deaths&surname=Houghton&start=1860&end=1872&sq=1&eq=4&districtid=396"
+  },
+  "bmd-alcester-george-1874": {
+    "id": "bmd-alcester-george-1874",
+    "title": "FreeBMD · Death index · Alcester George 1874",
+    "file": "sources/civil/bmd-alcester-george-1874.txt",
+    "markdown": "sources/civil/bmd-alcester-george-1874.md",
+    "sha256": "e38182811f2b88299a96ba32c5963cac9df66e3713580567063360bc8c582e9a",
+    "status": "Selected facts from an earlier saved FreeBMD search. A district is not an exact parish. No certificate inspected.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "9f5c92481515f62bb57827f97db2b0fb76a33b19f1538f2f6191481727daee43",
+    "transcription_quality": "FreeBMD index. Repeated fields expanded.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "lookup_url": "https://www.freebmd.org.uk/cgi/search.pl?type=Deaths&surname=Houghton&given=George&start=1872&end=1876&sq=1&eq=4&districtid=396"
   },
   "bmd-alcester-mary-1858": {
     "id": "bmd-alcester-mary-1858",
@@ -1456,6 +1773,20 @@
     "before_cleaning_sha256": "c189021ea56e79ea6206ebb8825a2829d55ca50c9490d7174d88ebc00c6bec34",
     "url": "https://www.freebmd.org.uk/cgi/search.pl?eq=4&surname=Houghton&type=Deaths&sq=1&end=1970&start=1906&given=El&districtid=744&districtid=746&districtid=745&districtid=241&districtid=743&districtid=428&districtid=872&districtid=873"
   },
+  "bmd-elizabeth-monk-1839": {
+    "id": "bmd-elizabeth-monk-1839",
+    "title": "FreeBMD · England and Wales · Elizabeth Monk birth search 1839–41",
+    "file": "sources/civil/bmd-elizabeth-monk-1839.txt",
+    "markdown": "sources/civil/bmd-elizabeth-monk-1839.md",
+    "sha256": "b5bb2e035149ee48a76fe011e81aa66b533d0680fa98e415e4cea534b3e252e1",
+    "status": "The nine returned rows include two page readings for Elizabeth Jane at St Pancras. No Birmingham or Aston row appears. This search omits spelling variants including Munk.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "05bc16ce100800285791cb57151e98e7a9bfeaf34fddeb98156c64664af2f47f",
+    "transcription_quality": "Historical civil index. Read from a previously saved FreeBMD result with repeated fields expanded. No new request or certificate inspection.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.freebmd.org.uk/cgi/search.pl?type=Births&surname=Monk&given=Elizabeth&start=1839&end=1841&sq=1&eq=4",
+    "original_url": "https://www.freebmd.org.uk/cgi/search.pl?type=Births&surname=Monk&given=Elizabeth&start=1839&end=1841&sq=1&eq=4"
+  },
   "bmd-elizmonk": {
     "id": "bmd-elizmonk",
     "title": "FreeBMD • type=Births · surname=Monk · given=Elizabeth · start=1839 · end=1841 · sq=1 · eq=4",
@@ -1858,6 +2189,20 @@
     "import_name": "mon",
     "before_cleaning_sha256": "e9069bcd0aa5b1f0c4c80690f75fcb1421ab1bf17e0e5fe88c7944b57f67abc2",
     "url": "https://www.freebmd.org.uk/cgi/search.pl?eq=4&type=Marriages&start=1890&given=Robert&end=1911&sq=1&surname=Monk"
+  },
+  "bmd-monk-birmingham-1837": {
+    "id": "bmd-monk-birmingham-1837",
+    "title": "FreeBMD · Birmingham district · Monk births 1837–45",
+    "file": "sources/civil/bmd-monk-birmingham-1837.txt",
+    "markdown": "sources/civil/bmd-monk-birmingham-1837.md",
+    "sha256": "67df267ef8b5a6e977284b78071c2a253a452ca4ad3b55ff1a5f13b0afa334f0",
+    "status": "The saved search gives three entries. No Elizabeth, Mary or Robert appears under this spelling. The district and spelling restrictions matter. Parentage is unavailable in these rows.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "ab5337cc2d748c8e61d7d18372d3b30dc2e9ed22e11fd8a24fcc1845b8dfe197",
+    "transcription_quality": "Historical civil index. Read from a previously saved FreeBMD result with repeated fields expanded. No new request or certificate inspection.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.freebmd.org.uk/cgi/search.pl?type=Births&surname=Monk&start=1837&end=1845&sq=1&eq=4&districtid=743",
+    "original_url": "https://www.freebmd.org.uk/cgi/search.pl?type=Births&surname=Monk&start=1837&end=1845&sq=1&eq=4&districtid=743"
   },
   "bmd-monkbh": {
     "id": "bmd-monkbh",
@@ -2272,6 +2617,34 @@
     "url": "https://www.worcesterbmsgh.co.uk/parish/cleeve-prior.html",
     "original_url": "https://www.worcesterbmsgh.co.uk/parish/cleeve-prior.html"
   },
+  "bmsgh-fladbury-registers": {
+    "id": "bmsgh-fladbury-registers",
+    "title": "Fladbury • coverage and manorial sources",
+    "file": "sources/guides/bmsgh-fladbury-registers.txt",
+    "markdown": "sources/guides/bmsgh-fladbury-registers.md",
+    "sha256": "6d4b57b85175f44abbcc7e5e062bf63e091d8cbd3e298ccac6738a39d7cd937d",
+    "status": "Worcester BMSGH parish guide. The listed manorial sources were not read.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "88fa5bef5f982e85db0f1e359c37da7465da632fdab79410370de77bffc7510a",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.worcesterbmsgh.co.uk/parish/fladbury.html",
+    "original_url": "https://www.worcesterbmsgh.co.uk/parish/fladbury.html"
+  },
+  "bmsgh-harvington-registers": {
+    "id": "bmsgh-harvington-registers",
+    "title": "Harvington near Evesham • transcript coverage",
+    "file": "sources/guides/bmsgh-harvington-registers.txt",
+    "markdown": "sources/guides/bmsgh-harvington-registers.md",
+    "sha256": "edcf6649f88956b75c5fa98a85a02430ac53a7d2f20758bcad04383a8325c9f1",
+    "status": "Worcester BMSGH guide. The different copies cover different periods. Verify the availability of the 1972 microfilm.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "c67949e1fdb44179fef6084915c004c6256fb2c1e6c126b9a9c2616005c40cf9",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.worcesterbmsgh.co.uk/parish/harvington-nr-evesham.html",
+    "original_url": "https://www.worcesterbmsgh.co.uk/parish/harvington-nr-evesham.html"
+  },
   "bmsgh-hinton-green": {
     "id": "bmsgh-hinton-green",
     "title": "Hinton on the Green • one possible Hinton in 1760",
@@ -2285,6 +2658,20 @@
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://www.worcesterbmsgh.co.uk/parish/hinton-on-the-green.html",
     "original_url": "https://www.worcesterbmsgh.co.uk/parish/hinton-on-the-green.html"
+  },
+  "bmsgh-ipsley-registers": {
+    "id": "bmsgh-ipsley-registers",
+    "title": "Ipsley • parish register extracts and tithe book",
+    "file": "sources/guides/bmsgh-ipsley-registers.txt",
+    "markdown": "sources/guides/bmsgh-ipsley-registers.md",
+    "sha256": "47f94cec01cba72c8447ab9086cdd3d8ad04a9cb4ad4907fbcc48f8a4113fcdd",
+    "status": "Worcester BMSGH parish guide. Confirm current arrangements and any gaps before relying on copies.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "44a61347c9b9e6187554b03fedb60952d1447b06cd0a4654625ef976fe4596ae",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.worcesterbmsgh.co.uk/parish/ipsley.html",
+    "original_url": "https://www.worcesterbmsgh.co.uk/parish/ipsley.html"
   },
   "bmsgh-mamble-bayton": {
     "id": "bmsgh-mamble-bayton",
@@ -2327,6 +2714,20 @@
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://www.worcesterbmsgh.co.uk/parish/rous-lench.html",
     "original_url": "https://www.worcesterbmsgh.co.uk/parish/rous-lench.html"
+  },
+  "bmsgh-s27": {
+    "id": "bmsgh-s27",
+    "title": "Worcester BMSGH • what source 27 means",
+    "file": "sources/guides/bmsgh-s27.txt",
+    "markdown": "sources/guides/bmsgh-s27.md",
+    "sha256": "9bdd2ecc19eedfe70adf2d2847d1c7995dadcda80b8ffc78f1e0488b6bb47547",
+    "status": "Cross-reference for the Ipsley extracts. Location as described in the guide. No claim of current availability online.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "e5e8810bd7052a181fdd8a5dd62466a9ef89fe9fdb4d1c151265829a7d5dbfb1",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.worcesterbmsgh.co.uk/parish-records/sources.html",
+    "original_url": "https://www.worcesterbmsgh.co.uk/parish-records/sources.html"
   },
   "brl-311064": {
     "acquired": "2026-12-26",
@@ -2467,6 +2868,20 @@
     "title": "Bidford and Salford Priors · 1790 Skipwith will item",
     "transcription_quality": "Reference and selected facts checked against the catalogue entry.",
     "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=MS+3192%2F9%2F25%2F2"
+  },
+  "brl-coughton-lyttelton": {
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "91a990852a29acdcd67c41d480f8e7a53adbf6cb1cc464bec92608a0ce5b75fe",
+    "file": "sources/archives/birmingham/brl-coughton-lyttelton.txt",
+    "id": "brl-coughton-lyttelton",
+    "markdown": "sources/archives/birmingham/brl-coughton-lyttelton.md",
+    "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=MS+3192%2F3%2F120",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "sha256": "811b85192f992d9d81087a3119b5119257edaf7998a6fa06f381b3dc7cace26a",
+    "status": "An advowson concerns the right to present a candidate for a church living. The draft does not identify a tenant, witness or relation in Arrow.",
+    "title": "Studley Castle and Coughton · draft grant of church patronage",
+    "transcription_quality": "Public catalogue description. No manuscript examined.",
+    "url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=MS+3192%2F3%2F120"
   },
   "brl-keen-114": {
     "acquired": "2026-12-26",
@@ -2933,6 +3348,34 @@
     "original_url": "https://www.freecen.org.uk/search_records/68fc98f4b18f7cb0904a2005/thomas-houghton-1861-worcestershire-eckington-1793-",
     "original_status": "Household data extract. Original enumerator’s book not held."
   },
+  "cen-1861-george-war-search": {
+    "id": "cen-1861-george-war-search",
+    "title": "FreeCEN • Warwickshire 1861 • George Houghton variants",
+    "file": "sources/census/cen-1861-george-war-search.txt",
+    "markdown": "sources/census/cen-1861-george-war-search.md",
+    "sha256": "efe48a268722004d4be9cd5ca1a2594963b2ec264ed996d019c0a8861e50ca64",
+    "status": "Factual extract from the previously saved Warwickshire search. These are individual index results, without the other occupants or occupations. Check household images before identification.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "77e4288a2a6f177557dfb06db5c79d3db47451c02b678469cf08bbaa723f8814",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.freecen.org.uk/search_queries/6b2fdf1fe2ca5dc6f5f8b64f",
+    "original_url": "https://www.freecen.org.uk/search_queries/6b2fdf1fe2ca5dc6f5f8b64f"
+  },
+  "cen-1861-harvey-war-search": {
+    "id": "cen-1861-harvey-war-search",
+    "title": "FreeCEN • Warwickshire 1861 • Harvey Houghton variants",
+    "file": "sources/census/cen-1861-harvey-war-search.txt",
+    "markdown": "sources/census/cen-1861-harvey-war-search.md",
+    "sha256": "6fede8fc352b17f1728b0dc57ddb4ffaf0e6d5ec31146558978933e7d65d9721",
+    "status": "Factual extract from the previously saved Warwickshire search. These are individual index results, without the other occupants or occupations. Check household images before identification.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "86c175841ecd786ba0b7ed73478e9f918b877ec9f966ae1a0c45fd6f35f7a006",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.freecen.org.uk/search_queries/6b2fdfa5e2ca5dc6f5f8c94d",
+    "original_url": "https://www.freecen.org.uk/search_queries/6b2fdfa5e2ca5dc6f5f8c94d"
+  },
   "cen-1861-harvington-william": {
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "551b7741c1981d7d69b912efe91b82d3d4bed8e96676bd0415636ccbd8e00e3c",
@@ -3006,6 +3449,20 @@
     "url": "https://www.freecen.org.uk/search_records/68986176b18f7c15549d3727/george-houghton-1861-warwickshire-stratford-upon-avon-1824-",
     "original_url": "https://www.freecen.org.uk/search_records/68986176b18f7c15549d3727/george-houghton-1861-warwickshire-stratford-upon-avon-1824-",
     "original_status": "Household data extract. Original enumerator’s book not held."
+  },
+  "cen-1871-george-war-search": {
+    "id": "cen-1871-george-war-search",
+    "title": "FreeCEN • Warwickshire 1871 • George Houghton variants",
+    "file": "sources/census/cen-1871-george-war-search.txt",
+    "markdown": "sources/census/cen-1871-george-war-search.md",
+    "sha256": "738442f6ec062b84fc7ed053c5ab4c4ac6da3d650dc6b5d80cb92f50cdc35849",
+    "status": "Factual extract from the previously saved Warwickshire search. These are individual index results, without the other occupants or occupations. Check household images before identification.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "17702cf22157c56774b44262a630eaa0b841eaf6e3875972e8664af9c5930772",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.freecen.org.uk/search_queries/6b2fdf7a533f49cc5daf0482",
+    "original_url": "https://www.freecen.org.uk/search_queries/6b2fdf7a533f49cc5daf0482"
   },
   "cen-1891-bell-inn": {
     "id": "cen-1891-bell-inn",
@@ -16610,6 +17067,34 @@
     "url": "https://www.genuki.org.uk/big/eng/Census",
     "original_url": "https://www.genuki.org.uk/big/eng/Census"
   },
+  "genuki-monk-dates": {
+    "id": "genuki-monk-dates",
+    "title": "GENUKI · census dates in the Monk comparison",
+    "file": "sources/census/genuki-monk-dates.txt",
+    "markdown": "sources/census/genuki-monk-dates.md",
+    "sha256": "f1e7b6ddf4a67d243f72a80ea06c7b412d65f9d6f37f008d3f2bec562f1f141d",
+    "status": "England census guide. Dates for calculating the possible birth periods of the two Elizabeths, James, Robert and Mary.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "505e4cd15f43572120361a2720202f487d8dd65e41a3a63527c6a02c11640ee6",
+    "transcription_quality": "Six dates read from the previously saved GENUKI table.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.genuki.org.uk/big/eng/Census",
+    "original_url": "https://www.genuki.org.uk/big/eng/Census"
+  },
+  "genuki-weston-trent": {
+    "id": "genuki-weston-trent",
+    "title": "GENUKI · Weston-upon-Trent, Staffordshire",
+    "file": "sources/guides/genuki-weston-trent.txt",
+    "markdown": "sources/guides/genuki-weston-trent.md",
+    "sha256": "f891d37a7d247265a98bb620786aacdf28814354c6e2830e37f64ab4bfb91b14",
+    "status": "The Staffordshire place name fits the older Elizabeth’s 1861 return. The guide lists records at the Staffordshire and Lichfield offices. Confirm present retrieval arrangements with the archive. No entries inspected.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "fbcad8ea70ef9c5e804bb47c09404fd348e6f9300633b7a8be55acb6a109c16e",
+    "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.genuki.org.uk/big/eng/STS/WestonuponTrent",
+    "original_url": "https://www.genuki.org.uk/big/eng/STS/WestonuponTrent"
+  },
   "george-eatington-alderminster": {
     "id": "george-eatington-alderminster",
     "title": "George Houghton of Eatington and George Hawton at Alderminster",
@@ -16623,6 +17108,20 @@
     "status": "Worcestershire Parish Registers. Marriages, vol. I, Phillimore, 1901. A printed transcript can omit details in the original. The residence in 1737 is missing from the public name index. Neither groom can be identified by these entries with either Salford child.",
     "transcription_quality": "Selected readings checked against the page images. No manuscript seen.",
     "rights": "Public domain printed edition. Internet Archive digitisation."
+  },
+  "gloucester-wills-1785": {
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "fa6e296414d9f942544a1208d8b66a994071028e486e1f01884391c1623fa011",
+    "file": "sources/archives/gloucestershire/gloucester-wills-1785.pdf",
+    "id": "gloucester-wills-1785",
+    "markdown": "sources/archives/gloucestershire/gloucester-wills-1785.md",
+    "original_url": "https://archive.org/download/calendarofwillsp02chur/calendarofwillsp02chur.pdf",
+    "rights": "Public-domain printed edition. Selected complete pages preserved with credit to Internet Archive and the digitising library.",
+    "sha256": "996536d98ec0949ef7645d416f763bb10f695518140ddaa16086707e2dbe64ab",
+    "status": "[Digitised volume](https://archive.org/details/calendarofwillsp02chur). E. A. Fry and W. P. W. Phillimore, A Calendar of Wills Proved in the Consistory Court of the Bishop of Gloucester, volume II, 1660 to 1800, British Record Society, 1907. The date is the year used by the calendar. Neither the original will nor a burial is supplied. The cross-reference is a direction for searching, not an identification of individuals.",
+    "title": "Gloucester wills · Woodchester and 1785",
+    "transcription_quality": "Complete public-domain pages extracted from scans. Selected details checked visually.",
+    "url": "https://archive.org/download/calendarofwillsp02chur/calendarofwillsp02chur.pdf"
   },
   "guide-bayton-manor": {
     "id": "guide-bayton-manor",
@@ -17033,6 +17532,20 @@
     "status": "Machine text supplied by the digitisation project. Check the images before citing.",
     "import_name": "tx172",
     "url": "https://archive.org/details/shropshireparish172shro"
+  },
+  "kinlet-monks": {
+    "id": "kinlet-monks",
+    "title": "Kinlet · Monk families and a check for James",
+    "file": "sources/printed/parishes/kinlet-monks.pdf",
+    "markdown": "sources/printed/parishes/kinlet-monks.md",
+    "sha256": "0d6df7b740d6fa41f85022b1d05fc8229b6ce67376f133f4eadafef6f59bb8f5",
+    "url": "https://archive.org/details/shropshireparish172shro",
+    "original_url": "https://ia600408.us.archive.org/34/items/shropshireparish172shro/shropshireparish172shro.pdf",
+    "status": "Full pages extracted from the public-domain printed edition. The accompanying notes are selected readings checked against the scans. The manuscript has not been examined.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "079592cdfa9202ba8588eb565177ee0bf311e144b296496a09c41079975b58e5",
+    "transcription_quality": "Selected entries visually checked against printed pages.",
+    "rights": "Public-domain printed register. Scan from Internet Archive."
   },
   "kinlet-register": {
     "id": "kinlet-register",
@@ -17489,6 +18002,20 @@
     "transcription_quality": "Printed pages checked visually, selected names and scope only.",
     "rights": "Public domain printed edition. Internet Archive scan."
   },
+  "matson-haughton-1767": {
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "36b6abd562499b0c33996f26cb27bc781583762676e631266f0153c29f3da528",
+    "file": "sources/archives/gloucestershire/matson-haughton-1767.txt",
+    "id": "matson-haughton-1767",
+    "markdown": "sources/archives/gloucestershire/matson-haughton-1767.md",
+    "original_url": "https://ukga.org/search.php?action=ViewRec&DB=54&recid=6885",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "sha256": "bbaba33a5d1ecec5b8f7a5a7455d4d67b159fcc4aef00e4433e0f90825ae90a9",
+    "status": "Found in a [Gloucestershire marriage search](https://ukga.org/search.php?action=loadDB&DB=54) for Howton, Soundex on, 1770 plus or minus 20 years. The seven results included Hatton and Hatten. Woodchester is absent from the listed coverage. Matson must not be substituted for it.",
+    "title": "Matson · one other Haughton marriage in Gloucestershire",
+    "transcription_quality": "Selected details from a transcribed marriage. No parish image examined.",
+    "url": "https://ukga.org/search.php?action=ViewRec&DB=54&recid=6885"
+  },
   "mi-bidford-charles": {
     "id": "mi-bidford-charles",
     "title": "Midland Ancestors · Bidford memorial index · Charles, Elizabeth, William, Eleanor and Louisa",
@@ -17797,6 +18324,34 @@
     "url": "https://midland-ancestors.shop/WARP1264D",
     "original_url": "https://midland-ancestors.shop/WARP1264D"
   },
+  "midland-stephens-salford": {
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "c311e532f84e5da537f1e12e98d4a5a119c4eadea3c4f5bff54a2f9177eff368",
+    "file": "sources/guides/midland-stephens-salford.txt",
+    "id": "midland-stephens-salford",
+    "markdown": "sources/guides/midland-stephens-salford.md",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/V987D-MI_Index.zip",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "sha256": "287e59257cf147d8900b9ebc99ab595e429a0c1bb3ff8ef5b6dab06881423b72",
+    "status": "Midland Ancestors / BMSGH, V987D monumental inscription surname index. Selected references in SurnamesS.pdf, Salford Priors, St Matthew. Obtain the full inscriptions before treating adjacent names as kin. A date in this guide is not necessarily the burial year.",
+    "title": "Salford Priors · Stephens and Stevens monument locators",
+    "transcription_quality": "Factual extract from the published index. No original manuscript examined.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/V987D-MI_Index.zip"
+  },
+  "midland-thomas-burials-1772": {
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "2edcfdf5bb1e0d70b4bcb8c6b72d0dced0c526ea3bf5e725b1c2e8d9d765892b",
+    "file": "sources/archives/warwickshire/midland-thomas-burials-1772.txt",
+    "id": "midland-thomas-burials-1772",
+    "markdown": "sources/archives/warwickshire/midland-thomas-burials-1772.md",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/V991D-Burials.zip",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "sha256": "01790bafa9900b6b13ce01d86539c186d6bf947e0647e56c86b1d8c0c1dd0a86",
+    "status": "Finding references only. The provider’s index remains with [Midland Ancestors](https://midland-ancestors.shop/Other/Free-Indexes). Overlap with the county register index and omissions are possible.",
+    "title": "Midland Ancestors · Thomas burial checks around the disputed dates",
+    "transcription_quality": "Search log of a locally cached surname file. No original entry examined.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/V991D-Burials.zip"
+  },
   "midland-thos-1751-1773": {
     "id": "midland-thos-1751-1773",
     "title": "Midland Ancestors • Thos in Worcestershire marriages, 1751–73",
@@ -17824,6 +18379,20 @@
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://midland-ancestors.shop/WARP1125D",
     "original_url": "https://midland-ancestors.shop/WARP1125D"
+  },
+  "midland-warp1150d": {
+    "id": "midland-warp1150d",
+    "title": "Marston Sicca • volumes for the Henry Houghton comparison",
+    "file": "sources/guides/midland-warp1150d.txt",
+    "markdown": "sources/guides/midland-warp1150d.md",
+    "sha256": "3c11fac2917d5a4794b5f5c3d157c03c92301b76b391b6d2cbcee035693d27eb",
+    "status": "Midland Ancestors WARP1150D. Selected references from the public description. Register images not examined.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0c5919f63053d2dcfcdfc33cad1396bcd25ae5c9359af1b88202c9613d0d0b99",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/WARP1150D",
+    "original_url": "https://midland-ancestors.shop/WARP1150D"
   },
   "midland-warp1157d": {
     "id": "midland-warp1157d",
@@ -17934,6 +18503,20 @@
     "status": "Full pages extracted from the public-domain printed edition. The accompanying notes are selected readings checked against the scans. The manuscript has not been examined.",
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "9088c5cb292fc8050db0b563e3e3ef4de9724770391c9815e04c79f8fb7c63ef",
+    "transcription_quality": "Selected entries visually checked against printed pages.",
+    "rights": "Public-domain printed register. Scan from Internet Archive."
+  },
+  "neen-monks": {
+    "id": "neen-monks",
+    "title": "Neen Savage · Monk families and a check for James",
+    "file": "sources/printed/parishes/neen-monks.pdf",
+    "markdown": "sources/printed/parishes/neen-monks.md",
+    "sha256": "dbb604f60eaef74677aba61e4b2de63c538fe0b45037dbf6e33672eda39caa8a",
+    "url": "https://archive.org/details/shropshireparish171shro",
+    "original_url": "https://ia601603.us.archive.org/4/items/shropshireparish171shro/shropshireparish171shro.pdf",
+    "status": "Full pages extracted from the public-domain printed edition. The accompanying notes are selected readings checked against the scans. The manuscript has not been examined.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "ea169076e908f9e683431d861b84aacf238b4f2b517c9d6c46e138c3e1442e7a",
     "transcription_quality": "Selected entries visually checked against printed pages.",
     "rights": "Public-domain printed register. Scan from Internet Archive."
   },
@@ -18543,6 +19126,20 @@
     "sha256": "3a05e8c406884249862fbdecee3dc82ff63841fa0246cf2b66ce1ab81ccb322e",
     "status": "Research synthesis, not an independent witness. Earlier working copy. Conclusions may have changed.",
     "import_name": "Richard-of-Kinlet.pdf"
+  },
+  "robson-navigation-1839": {
+    "id": "robson-navigation-1839",
+    "title": "Robson’s Birmingham and Sheffield directory · the Navigation Inn in 1839",
+    "file": "sources/printed/catalogues/robson-navigation-1839.pdf",
+    "markdown": "sources/printed/catalogues/robson-navigation-1839.md",
+    "sha256": "8acbc95bb5c682e2dda54a7ecc75043fcea7bbdd49b4f4fdff96cd7f656240c5",
+    "url": "https://leicester.contentdm.oclc.org/digital/collection/p16445coll4/id/167166",
+    "original_url": "https://leicester.contentdm.oclc.org/digital/api/collection/p16445coll4/id/167166/download",
+    "status": "Selected full pages from the printed directory. Trade listings can help locate a household but give no general census of residents.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "19c75a28efb396e130274c5054c16e974212692806ecfe0943c1d37377267980",
+    "transcription_quality": "Selected entries and title visually verified against the scan.",
+    "rights": "Public-domain printed edition. University of Leicester, Historical Directories of England and Wales."
   },
   "rushock-dolphin-1803": {
     "id": "rushock-dolphin-1803",
@@ -25908,6 +26505,20 @@
     "transcription_quality": "Selected facts from the edited local history.",
     "url": "https://www.british-history.ac.uk/vch/warks/vol3/pp175-187"
   },
+  "vch-studley-phillips": {
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "dccb7126836d8370868d3f82fce9f936b56bac394a1c3ae276f9a053a67b8639",
+    "file": "sources/archives/warwickshire/vch-studley-phillips.txt",
+    "id": "vch-studley-phillips",
+    "markdown": "sources/archives/warwickshire/vch-studley-phillips.md",
+    "original_url": "https://www.british-history.ac.uk/vch/warks/vol3/pp175-187",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "sha256": "0e5f9704e60f15ad26ee1f2768e585b4f5f577739eda6ed5dc3558822e9ec0fd",
+    "status": "British History Online, University of London. Edited estate history. No reference here to the 1760 wedding. Neither man has been identified as a witness.",
+    "title": "Two Phillips Lytteltons of Studley Castle",
+    "transcription_quality": "Factual extract of the county history. The underlying will, inscription and settlement have not been inspected.",
+    "url": "https://www.british-history.ac.uk/vch/warks/vol3/pp175-187"
+  },
   "vch-weethley": {
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "d045d09fe8e91d852f6f6a26145625710adc12a3bfbbfde97be24a80ea9f85ad",
@@ -26228,6 +26839,90 @@
     "transcription_quality": "Short factual extract of published index or guide. No manuscript examined.",
     "url": "https://capublic.worcestershire.gov.uk/WAASPublic/EnquiryForm.aspx?ServiceCode=ARCHENQ"
   },
+  "waas-fladbury-court": {
+    "id": "waas-fladbury-court",
+    "title": "Fladbury manor court books",
+    "file": "sources/archives/worcestershire/waas-fladbury-court.txt",
+    "markdown": "sources/archives/worcestershire/waas-fladbury-court.md",
+    "sha256": "90dddf85f907e48f43ccacf97a966567c859033acd8d2125b25aef3350060aa3",
+    "status": "Worcestershire Archive and Archaeology Service catalogue. No manuscript inspected. The entry identifies volumes, with no named parties.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "7de8ece9faeed1bdcfbd037fd412cbe4d2c6a63ac34f4c1d1f1e7b6ded1d6075",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=1230%2f2%2f2%2f8",
+    "original_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=1230%2f2%2f2%2f8"
+  },
+  "waas-fladbury-ipsley-bt": {
+    "id": "waas-fladbury-ipsley-bt",
+    "title": "Worcestershire bishops’ transcripts • how to find 1766 and 1773",
+    "file": "sources/guides/waas-fladbury-ipsley-bt.txt",
+    "markdown": "sources/guides/waas-fladbury-ipsley-bt.md",
+    "sha256": "0e0685edca51b28243460c518a16e8d3488c433e174c7fe9a679b27b7dfc5dd4",
+    "status": "Worcestershire Archive and Archaeology Service, Bishops’ Transcripts on Microfilm. This guide does not establish survival for either year.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "74e4cc76c1de41b864c07057c7ac6bb559cdc9ece53d36c51e0391a0e94ea6da",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.explorethepast.co.uk/wp-content/uploads/2024/04/BishopsTranscripts.pdf",
+    "original_url": "https://www.explorethepast.co.uk/wp-content/uploads/2024/04/BishopsTranscripts.pdf"
+  },
+  "waas-fladbury-ipsley-registers": {
+    "id": "waas-fladbury-ipsley-registers",
+    "title": "Worcestershire parish registers • Fladbury and Ipsley",
+    "file": "sources/guides/waas-fladbury-ipsley-registers.txt",
+    "markdown": "sources/guides/waas-fladbury-ipsley-registers.md",
+    "sha256": "c88191af93749bf8748ff1093753b54305cf243a4ed15df1bfb37ffef36ddc9b",
+    "status": "Worcestershire Archive and Archaeology Service, Parish Registers. Physical holdings only. Surviving dates and completeness of individual volumes require checking.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "aa48460ffecdb1305a547826bad592817bc7b4fb72a888c74531da24819f8e3e",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.explorethepast.co.uk/wp-content/uploads/2024/07/Parish-Registers.pdf",
+    "original_url": "https://www.explorethepast.co.uk/wp-content/uploads/2024/07/Parish-Registers.pdf"
+  },
+  "waas-fladbury-maps": {
+    "id": "waas-fladbury-maps",
+    "title": "Map references for Fladbury and Ipsley",
+    "file": "sources/guides/waas-fladbury-maps.txt",
+    "markdown": "sources/guides/waas-fladbury-maps.md",
+    "sha256": "aa7f002ba4c40e160835e58d60926503b0eed6e889f4c4af80a0a6a7cc7ec8d5",
+    "status": "Worcestershire Archive and Archaeology Service, Index to the Inventory, Maps to 1849. Index headings only. The maps have not been inspected.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "95987cf1a96721c02045af119a971fe60c857be120ba2f9d76de0cd02b2e7062",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.explorethepast.co.uk/wp-content/uploads/2021/06/Index-to-Inventory-Maps-to-1849.pdf",
+    "original_url": "https://www.explorethepast.co.uk/wp-content/uploads/2021/06/Index-to-Inventory-Maps-to-1849.pdf"
+  },
+  "waas-fladbury-peculiar": {
+    "id": "waas-fladbury-peculiar",
+    "title": "Worcestershire peculiars • limits of the Fladbury list",
+    "file": "sources/archives/worcestershire/waas-fladbury-peculiar.txt",
+    "markdown": "sources/archives/worcestershire/waas-fladbury-peculiar.md",
+    "sha256": "c52003ac4293ee1732821abc292bb2088827ec969b3c88799dc73e515e48e6f5",
+    "status": "Worcestershire Peculiars Wills Index. Text search of the place-labelled lines only. The list has large gaps and does not index all beneficiaries or witnesses. No conclusion from a missing surname.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "03ac272bc42044ca35a7714aff773b935431e73078b58e98f08dc9365d87bd5b",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.explorethepast.co.uk/wp-content/uploads/2019/03/WillsfromPeculiarParishes.pdf",
+    "original_url": "https://www.explorethepast.co.uk/wp-content/uploads/2019/03/WillsfromPeculiarParishes.pdf"
+  },
+  "waas-fladbury-tax": {
+    "id": "waas-fladbury-tax",
+    "title": "Fladbury district • early land tax returns",
+    "file": "sources/guides/waas-fladbury-tax.txt",
+    "markdown": "sources/guides/waas-fladbury-tax.md",
+    "sha256": "005c35fba1095fbc7d82081b74a7fdf8a316ce199ec05fe8796083522e29aae6",
+    "status": "Worcestershire Archive and Archaeology Service, Tax Records. The guide says to confirm place and year in the green land tax volumes in the self-service area. District listings do not guarantee surviving Fladbury schedules. The separate list of films 1 to 4 under Fladbury further on in the PDF belongs to the hearth tax section.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "5d99156036968cb51fb4f153beaaef19b19dc56ce01316c5dc6083eaadb666f7",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.explorethepast.co.uk/wp-content/uploads/2019/03/Tax-Records.pdf",
+    "original_url": "https://www.explorethepast.co.uk/wp-content/uploads/2019/03/Tax-Records.pdf"
+  },
   "waas-hartlebury-accounts": {
     "id": "waas-hartlebury-accounts",
     "title": "Worcestershire Archives • Hartlebury school · Account book, 1751–1849",
@@ -26547,6 +27242,20 @@
     "original_url": "https://www.hunimex.com/warwick/freecens/1841/1124_html.zip",
     "original_status": "Selected text lines only. Census image outstanding."
   },
+  "wap-1124-gibbs": {
+    "id": "wap-1124-gibbs",
+    "title": "1841 • Esther Houghton in the Gibbs household",
+    "file": "sources/census/wap-1124-gibbs.txt",
+    "markdown": "sources/census/wap-1124-gibbs.md",
+    "sha256": "debc0823949965119fa17c768c74a248dcce35c673ef39be95c6a0518795cfaa",
+    "status": "Warwickshire Ancestors Project. HO107/1124, 41124.html, Studley. Read across the page break. The next marked group begins with Thomas Chapman. Compare [Tomms Town](wap-1124.md) in the same enumeration piece. The extract does not state relationships.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "6721d009f1522ecf0c26bdfbb1e4780a78d2e8c88b4db21b41cc9094fb438e78",
+    "transcription_quality": "Selected lines copied from the published transcription. No original page image seen.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.hunimex.com/warwick/freecens/1841/1124_html.zip",
+    "original_url": "https://www.hunimex.com/warwick/freecens/1841/1124_html.zip"
+  },
   "wap-1124-great-alne-george": {
     "id": "wap-1124-great-alne-george",
     "title": "Warwickshire Ancestors Project · 1841 · Great Alne · George Haughton",
@@ -26557,6 +27266,20 @@
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "6721d009f1522ecf0c26bdfbb1e4780a78d2e8c88b4db21b41cc9094fb438e78",
     "transcription_quality": "Published census transcription, selected lines only. No original image examined.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.hunimex.com/warwick/freecens/1841/1124_html.zip",
+    "original_url": "https://www.hunimex.com/warwick/freecens/1841/1124_html.zip"
+  },
+  "wap-1124-hemming": {
+    "id": "wap-1124-hemming",
+    "title": "Studley • servants, the Craner household and the Hemming alternatives",
+    "file": "sources/census/wap-1124-hemming.txt",
+    "markdown": "sources/census/wap-1124-hemming.md",
+    "sha256": "d62352ed241feff6b226523240d778caef3a4d411a2db23112affa1581873437",
+    "status": "Warwickshire Ancestors Project, FreeCEN. Selected lines from HO107/1124, book 10, Studley. Columns are address, household marker, name, male age, female age, occupation and county indicator. Some households are partial.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "6721d009f1522ecf0c26bdfbb1e4780a78d2e8c88b4db21b41cc9094fb438e78",
+    "transcription_quality": "Previously saved 41124.html, HTML page breaks removed. No image inspected.",
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://www.hunimex.com/warwick/freecens/1841/1124_html.zip",
     "original_url": "https://www.hunimex.com/warwick/freecens/1841/1124_html.zip"
@@ -26643,6 +27366,20 @@
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "d4816621e9c218f72807d485a17ed7ab664c8de26c6a7c835294d0c3f776acb9",
     "transcription_quality": "Published census transcription, selected lines only. No original image examined.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.hunimex.com/warwick/freecens/1841/1126_html.zip",
+    "original_url": "https://www.hunimex.com/warwick/freecens/1841/1126_html.zip"
+  },
+  "wap-1126-wilkes": {
+    "id": "wap-1126-wilkes",
+    "title": "Warwickshire Ancestors Project · Bidford and Exhall, 1841",
+    "file": "sources/census/wap-1126-wilkes.txt",
+    "markdown": "sources/census/wap-1126-wilkes.md",
+    "sha256": "893b81e9afe266692aff01fde836a96c179f9776e74b53847013dbda51acb60f",
+    "status": "HO107/1126. Selected transcript lines from 41126.html in the saved Warwickshire Ancestors Project and FreeCEN ZIP. The Edginton and Houghton groups cross a page break. A sequence of names does not establish relationships. Household marks require checking on the original.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "d4816621e9c218f72807d485a17ed7ab664c8de26c6a7c835294d0c3f776acb9",
+    "transcription_quality": "Previously saved census transcript, selected local rows. Spelling, abbreviations and blank fields retained.",
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://www.hunimex.com/warwick/freecens/1841/1126_html.zip",
     "original_url": "https://www.hunimex.com/warwick/freecens/1841/1126_html.zip"
@@ -26956,6 +27693,34 @@
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
     "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
+  "wcro-arrow-round-stephens": {
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "file": "sources/archives/warwickshire/wcro-arrow-round-stephens.txt",
+    "id": "wcro-arrow-round-stephens",
+    "markdown": "sources/archives/warwickshire/wcro-arrow-round-stephens.md",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "rights": "BMSGH / Midland Ancestors. Selected genealogical facts and references. Obtain the index from the publisher.",
+    "sha256": "6c63cab3f44e2a3030f25b86aaa24bd14bf55689decb7265074ae5859755d537",
+    "status": "Selected facts from the [Midland Ancestors WCRO BMB Index](https://midland-ancestors.shop/Other/Free-Indexes). Letter D denotes SurnamesD.pdf and so on. Count PDF leaves from 1. Parentage and links between spouses are absent. Selective event locators to distinguish the families. A double-year entry may duplicate another line for the same year. One unnamed burial appears in 1771. The index does not supply the age or marital condition of a deceased person.",
+    "title": "Warwickshire parish index · Round and Stephens · Arrow and namesakes",
+    "transcription_quality": "Selected facts extracted by page from the WCRO surname files. No parish image examined.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
+  "wcro-arrow-salford-banns": {
+    "id": "wcro-arrow-salford-banns",
+    "title": "Arrow • 1756 and comparisons in 1754, 1755 and 1761",
+    "file": "sources/archives/warwickshire/wcro-arrow-salford-banns.txt",
+    "markdown": "sources/archives/warwickshire/wcro-arrow-salford-banns.md",
+    "sha256": "a4260fe902fe0bdd0964d18364eddd97998f34552de491689f041e463b9ddab4",
+    "status": "WCRO surname index distributed by Midland Ancestors. All recovered Arrow banns and marriage rows for 1756 plus named comparisons. A search across 29,518 extracted banns and marriage rows for 1753–65 returned James COPE in 1761 only at Arrow. Exact names, no guarantee of complete coverage. Surname pages do not link spouses or state where banns were actually read.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Text extracted from the 26 individual surname index PDFs using pdftotext -layout. Parish and year filters only. Not a transcription of the manuscripts.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
   "wcro-arrow-stevens": {
     "id": "wcro-arrow-stevens",
     "title": "Arrow • Stephens, Stevens and the Huband marriage",
@@ -27011,6 +27776,20 @@
     "title": "WCRO · CR2028/box 47/3/3a-d · Settlement of the Barton estate at Bidford",
     "transcription_quality": "Factual extract from the public archive catalogue. The underlying papers were not examined.",
     "url": "https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=00328%2FD4%265%2F2%2F2%2F1%2F153%2F21%2F3"
+  },
+  "wcro-bidford-gap": {
+    "id": "wcro-bidford-gap",
+    "title": "Bidford-on-Avon • what survives in the four-year interval?",
+    "file": "sources/archives/warwickshire/wcro-bidford-gap.txt",
+    "markdown": "sources/archives/warwickshire/wcro-bidford-gap.md",
+    "sha256": "1f25b7dd528ac0bb79765ff58690bf25c76a483ce1e47d270a9668669d49606a",
+    "status": "WCRO surname index distributed by Midland Ancestors. All extracted baptism lines at Bidford by year. Forenames beginning Thom or Thos and a separate surname comparison using Houghton, Haughton, Howton, Houton, Hawton, Horton, Hatton, Houtton, Hauton, Hooton and Houghten. These are counts of index rows, not unique children. A populated year could still lack entries or whole pages.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Text extracted from the 26 individual surname index PDFs using pdftotext -layout. Parish and year filters only. Not a transcription of the manuscripts.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
   "wcro-blount-chillington-1746": {
     "id": "wcro-blount-chillington-1746",
@@ -27152,6 +27931,20 @@
     "transcription_quality": "Selected index entries. Check original records for relationships and full dates.",
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
+  "wcro-bmb-george-studley": {
+    "id": "wcro-bmb-george-studley",
+    "title": "Warwickshire parish index · Studley Houghtons, Hemmings and Jane Craner",
+    "file": "sources/archives/warwickshire/wcro-bmb-george-studley.txt",
+    "markdown": "sources/archives/warwickshire/wcro-bmb-george-studley.md",
+    "sha256": "83d3a28c751a51ff5dc68f2b841c4a0322e3507c0fe9b1d842d3097bdd285a44",
+    "status": "Selected facts from the Midland Ancestors WCRO BMB Index. Page numbers count PDF leaves from 1. This person index provides no family or couple links. The original ZIP and register images are not redistributed.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
   "wcro-bmb-h": {
     "id": "wcro-bmb-h",
     "title": "Warwickshire parish index · surnames H · selected Salford Priors and nearby entries",
@@ -27172,6 +27965,20 @@
     "file": "sources/archives/warwickshire/wcro-bmb-horton-morton-bagot.txt",
     "markdown": "sources/archives/warwickshire/wcro-bmb-horton-morton-bagot.md",
     "sha256": "87f087e491934d3f715c4c4fe50ce1007186bfebc82a0c6f9250ce447249151f",
+    "status": "Selected facts from the Midland Ancestors WCRO BMB Index. Page numbers count PDF leaves from 1. This person index provides no family or couple links. The original ZIP and register images are not redistributed.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
+  "wcro-bmb-ipsley-namesakes": {
+    "id": "wcro-bmb-ipsley-namesakes",
+    "title": "Warwickshire parish index · Henry and William burial comparisons",
+    "file": "sources/archives/warwickshire/wcro-bmb-ipsley-namesakes.txt",
+    "markdown": "sources/archives/warwickshire/wcro-bmb-ipsley-namesakes.md",
+    "sha256": "2b57acdd7cc8554ef4fb8924ebeee27419fabffa628b62a1df8e35f51ab3e513",
     "status": "Selected facts from the Midland Ancestors WCRO BMB Index. Page numbers count PDF leaves from 1. This person index provides no family or couple links. The original ZIP and register images are not redistributed.",
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
@@ -27278,6 +28085,20 @@
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
     "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
+  "wcro-bmb-william-1773": {
+    "id": "wcro-bmb-william-1773",
+    "title": "Warwickshire parish index · William Houghton in the 1760s and 1770s",
+    "file": "sources/archives/warwickshire/wcro-bmb-william-1773.txt",
+    "markdown": "sources/archives/warwickshire/wcro-bmb-william-1773.md",
+    "sha256": "b849ee8e0ffca36ef369fc3a365d1f99577e806904898b89abec47cc024d7e6e",
+    "status": "Selected facts from the Midland Ancestors WCRO BMB Index. Page numbers count PDF leaves from 1. This person index provides no family or couple links. The original ZIP and register images are not redistributed.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
   "wcro-colclough-1754": {
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "f006b8c24cb0caf40ea32c882c54cdf9c4e32fc5a51e6da0422cf8bd358ed681",
@@ -27291,6 +28112,20 @@
     "title": "Tenants on Throckmorton lands · comparing 1746 and 1754",
     "transcription_quality": "Reference and selected facts checked against the catalogue entry.",
     "url": "https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=06020%2F2%2F1"
+  },
+  "wcro-cope-salford": {
+    "id": "wcro-cope-salford",
+    "title": "James Cope • two possible baptisms and nearby households",
+    "file": "sources/archives/warwickshire/wcro-cope-salford.txt",
+    "markdown": "sources/archives/warwickshire/wcro-cope-salford.md",
+    "sha256": "3c554af9f53977e0c608f12149919d0cd12aad7dbdc103aab759491848ed26c7",
+    "status": "WCRO surname index distributed by Midland Ancestors. Cope, Coape and Copes at four parishes, 1726–80. The two baptisms do not identify the 1761 groom. No ages, spouses or parents in these index lines.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Text extracted from the 26 individual surname index PDFs using pdftotext -layout. Parish and year filters only. Not a transcription of the manuscripts.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
   "wcro-coughton-land-search": {
     "acquired": "2026-12-26",
@@ -29166,6 +30001,20 @@
     "transcription_quality": "Selected facts extracted by page from the WCRO surname files. No parish image examined.",
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
+  "wcro-ferdinando-stephens": {
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "file": "sources/archives/warwickshire/wcro-ferdinando-stephens.txt",
+    "id": "wcro-ferdinando-stephens",
+    "markdown": "sources/archives/warwickshire/wcro-ferdinando-stephens.md",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "rights": "BMSGH / Midland Ancestors. Selected genealogical facts and references. Obtain the index from the publisher.",
+    "sha256": "890719fea5c5272125fdc2dd6e1886621ae059db726d088dcb002abca2cc8b2a",
+    "status": "Selected facts from the [Midland Ancestors WCRO BMB Index](https://midland-ancestors.shop/Other/Free-Indexes). Letter D denotes SurnamesD.pdf and so on. Count PDF leaves from 1. Parentage and links between spouses are absent. Check the original readings of initial Ff and Ferdinando versus Fernando. This list spans well over a century and cannot represent one individual.",
+    "title": "Warwickshire parish index · Ferdinando in Alcester, Salford Priors and Arrow",
+    "transcription_quality": "Selected facts extracted by page from the WCRO surname files. No parish image examined.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
   "wcro-george-marriages": {
     "id": "wcro-george-marriages",
     "title": "George • comparing the Salford baptisms with other Warwickshire name lines",
@@ -29587,6 +30436,20 @@
     "transcription_quality": "Short factual extract of published index or guide. No manuscript examined.",
     "url": "https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=00328%2FD4%265%2F2%2F1%2F1%2F2%2F4%2F3%2F1%2F8"
   },
+  "wcro-milward-household": {
+    "id": "wcro-milward-household",
+    "title": "St Matthew’s • Milward, Millward and the 1835 marriage names",
+    "file": "sources/archives/warwickshire/wcro-milward-household.txt",
+    "markdown": "sources/archives/warwickshire/wcro-milward-household.md",
+    "sha256": "a94ca0fc6d75eaf4b527fdbd5ee66c8dcb70cbd9ea78010686858e914bf51ef9",
+    "status": "WCRO surname index distributed by Midland Ancestors. Other Harriet names in the 1835 banns and marriage rows are included as checks. The records do not identify any pair as spouses.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Text extracted from the 26 individual surname index PDFs using pdftotext -layout. Parish and year filters only. Not a transcription of the manuscripts.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
   "wcro-oversley-check": {
     "id": "wcro-oversley-check",
     "title": "Wootton Wawen, Coughton, Spernall and neighbouring parishes",
@@ -29970,6 +30833,20 @@
     "transcription_quality": "Selected facts extracted by page from the WCRO surname files. No parish image examined.",
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
+  "wcro-salford-1748-72": {
+    "id": "wcro-salford-1748-72",
+    "title": "St Matthew’s • Houghton names around the 1759 baptism",
+    "file": "sources/archives/warwickshire/wcro-salford-1748-72.txt",
+    "markdown": "sources/archives/warwickshire/wcro-salford-1748-72.md",
+    "sha256": "ee70cecbbefb33a8d7ee364b371ca47a909ab6ae4118225585f07de67301f41b",
+    "status": "WCRO surname index distributed by Midland Ancestors. Salford Priors, 1748–72, Houghton, Howton, Houton, Haughton and Hawton. These are name entries without the exact day, parents or family relationships.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Text extracted from the 26 individual surname index PDFs using pdftotext -layout. Parish and year filters only. Not a transcription of the manuscripts.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
   "wcro-salford-1761-62": {
     "id": "wcro-salford-1761-62",
     "title": "St Matthew’s • the six indexed baptisms in 1761–62",
@@ -29994,6 +30871,20 @@
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
     "transcription_quality": "Selected facts checked visually in the public surname indexes. Original register unseen. Marriage name count from text search.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
+  "wcro-salford-banns-follow": {
+    "id": "wcro-salford-banns-follow",
+    "title": "Salford Priors • following the 1754–61 banns names",
+    "file": "sources/archives/warwickshire/wcro-salford-banns-follow.txt",
+    "markdown": "sources/archives/warwickshire/wcro-salford-banns-follow.md",
+    "sha256": "6ac08dd44ed968df7fc383cfe1789dad055075269c5e39fa55984cad742ba7f2",
+    "status": "WCRO surname index distributed by Midland Ancestors. All recovered banns rows for Salford Priors by first year. For each, look for the exact surname and forenames in local marriage rows for that year or the next. Count a year once if it occurs twice, as for Mary Tandy in 1762. This measures overlap of index labels. Two names can refer to different people.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Text extracted from the 26 individual surname index PDFs using pdftotext -layout. Parish and year filters only. Not a transcription of the manuscripts.",
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
     "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
@@ -30180,6 +31071,20 @@
     "transcription_quality": "Selected facts extracted by page from the WCRO surname files. No parish image examined.",
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
+  "wcro-salford-stephens": {
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "file": "sources/archives/warwickshire/wcro-salford-stephens.txt",
+    "id": "wcro-salford-stephens",
+    "markdown": "sources/archives/warwickshire/wcro-salford-stephens.md",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "rights": "BMSGH / Midland Ancestors. Selected genealogical facts and references. Obtain the index from the publisher.",
+    "sha256": "a1b04e634bc01bfc0c06efd2609233e98439f3db51d0f58870c74b06826a6744",
+    "status": "Selected facts from the [Midland Ancestors WCRO BMB Index](https://midland-ancestors.shop/Other/Free-Indexes). Letter D denotes SurnamesD.pdf and so on. Count PDF leaves from 1. Parentage and links between spouses are absent. These are surname occurrences only. Check complete household details in the parish registers.",
+    "title": "Warwickshire parish index · Salford and Bidford comparisons",
+    "transcription_quality": "Selected facts extracted by page from the WCRO surname files. No parish image examined.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
   "wcro-salford-years": {
     "id": "wcro-salford-years",
     "title": "St Matthew’s • how many lines are in the name index?",
@@ -30263,6 +31168,34 @@
     "title": "Studley · Nativity of Blessed Virgin Mary parish holdings",
     "transcription_quality": "Short factual extract of published index or guide. No manuscript examined.",
     "url": "https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=00200"
+  },
+  "wcro-studley-williams": {
+    "id": "wcro-studley-williams",
+    "title": "Studley • William Haughton/Gibbs and two possible boys",
+    "file": "sources/archives/warwickshire/wcro-studley-williams.txt",
+    "markdown": "sources/archives/warwickshire/wcro-studley-williams.md",
+    "sha256": "8aaed45a0fde8510f67ff9a5deff734dc3a5bb0544871ebe5b9e92e50df6b182",
+    "status": "WCRO surname index distributed by Midland Ancestors. All recovered Studley rows with the exact Houghton, Haughton or Haughton/Gibbs headings and William Gibbs comparisons in 1830–70. Preserve the slash as printed. Its meaning and the man’s identity require the original entry. An index name is not evidence of a marriage between the two surnames.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Text extracted from the 26 individual surname index PDFs using pdftotext -layout. Parish and year filters only. Not a transcription of the manuscripts.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
+  "wcro-thomas-1772-check": {
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "file": "sources/archives/warwickshire/wcro-thomas-1772-check.txt",
+    "id": "wcro-thomas-1772-check",
+    "markdown": "sources/archives/warwickshire/wcro-thomas-1772-check.md",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "sha256": "32f0b78fde334f70e41f25c10e43d34993ed6456309084fd468c727c61f86c16",
+    "status": "Search report with locators only. The source files remain with [Midland Ancestors](https://midland-ancestors.shop/Other/Free-Indexes). This is a Warwickshire check and cannot test a Gloucestershire register directly. Coverage and text extraction may be incomplete.",
+    "title": "Warwickshire · checking the profile’s two burial years",
+    "transcription_quality": "Year, event and surname check of locally cached index text. No manuscript examined.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
   "wcro-thorp-a70": {
     "acquired": "2026-12-26",
@@ -30584,6 +31517,34 @@
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=00328%2FD4%265%2F2%2F2%2F1%2F77%2F3%2F1%2F1",
     "original_url": "https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=00328%2FD4%265%2F2%2F2%2F1%2F77%2F3%2F1%2F1"
+  },
+  "wcro-wilkes-children": {
+    "id": "wcro-wilkes-children",
+    "title": "Midland Ancestors · Banns, marriages and burials to check for Bidford children",
+    "file": "sources/archives/warwickshire/wcro-wilkes-children.txt",
+    "markdown": "sources/archives/warwickshire/wcro-wilkes-children.md",
+    "sha256": "d4f1e1c583b5fc15a9637e33aa096d7110bf34d17aef30c42793eac299f6721a",
+    "status": "The matching pairs of banns for William and Mary suggest a search in both parishes. Each entry needs checking against the named family. No ages listed.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Selected factual references from the WCROWAR surname PDFs. No manuscript inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
+  "wcro-wilkes-hill": {
+    "id": "wcro-wilkes-hill",
+    "title": "Midland Ancestors · Hill and Wilkes baptism and marriage leads",
+    "file": "sources/archives/warwickshire/wcro-wilkes-hill.txt",
+    "markdown": "sources/archives/warwickshire/wcro-wilkes-hill.md",
+    "sha256": "bf1739eecc2de0e04e1cd13bd6928541fbbed7a4dc1defff1c054e89e2ad2090",
+    "status": "The index gives names, years, events and parishes. No ages, parents or spousal pairings here. The two 1786 burial listings could repeat an event.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Selected factual references from the WCROWAR surname PDFs. No manuscript inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
   "wcro-z1114-60-sm": {
     "id": "wcro-z1114-60-sm",
@@ -31151,6 +32112,20 @@
     "status": "Inert HTML capture. Script, form and session data removed. Markdown is an extraction, not a new source.",
     "import_name": "worHoughton",
     "before_cleaning_sha256": "b068ac4baaad65ee3667414259a3d5c6414c56e8e5d1253e2885a19d9951fdd9"
+  },
+  "white-weston-1834": {
+    "id": "white-weston-1834",
+    "title": "White’s Staffordshire directory · Weston-on-Trent in 1834",
+    "file": "sources/printed/catalogues/white-weston-1834.pdf",
+    "markdown": "sources/printed/catalogues/white-weston-1834.md",
+    "sha256": "f0d731486f668da2d4b97f16190ff2e4eb4e1ae082e42ab39e152ff08073344e",
+    "url": "https://leicester.contentdm.oclc.org/digital/collection/p16445coll4/id/339973",
+    "original_url": "https://leicester.contentdm.oclc.org/digital/api/collection/p16445coll4/id/339973/download",
+    "status": "Selected full pages from the printed directory. Trade listings can help locate a household but give no general census of residents.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "aa11078d45df2ab95531d25330655c59289412da6bd6735532e0a4ee91c526a0",
+    "transcription_quality": "Selected entries and title visually verified against the scan.",
+    "rights": "Public-domain printed edition. University of Leicester, Historical Directories of England and Wales."
   },
   "william-the-elder": {
     "id": "william-the-elder",
@@ -31830,6 +32805,48 @@
     "url": "https://birminghamburialrecords.co.uk/record/1331295",
     "original_url": "https://birminghamburialrecords.co.uk/record/1331295"
   },
+  "woodchester-monuments": {
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "fe80ce8879fbc7a922412301d7a8c4122a759d21d23dfa615105ed5234e90d26",
+    "file": "sources/archives/gloucestershire/woodchester-monuments.pdf",
+    "id": "woodchester-monuments",
+    "markdown": "sources/archives/gloucestershire/woodchester-monuments.md",
+    "original_url": "https://archive.org/download/gloucestershiren01londuoft/gloucestershiren01londuoft.pdf",
+    "rights": "Public-domain printed edition. Selected complete pages preserved with credit to Internet Archive and the digitising library.",
+    "sha256": "c08ed3e369be34c147f046e4a584eae63a517531dffb99788b650464b0d6761a",
+    "status": "[Digitised volume](https://archive.org/details/gloucestershiren01londuoft). Beaver H. Blacker, editor, Gloucestershire Notes and Queries, volume I, 1881. University of Toronto scan. Church monuments are selective. These pages cannot rule a person in or out of the burial register.",
+    "title": "Woodchester · names on church monuments",
+    "transcription_quality": "Complete public-domain pages extracted from scans. Selected details checked visually.",
+    "url": "https://archive.org/download/gloucestershiren01londuoft/gloucestershiren01londuoft.pdf"
+  },
+  "woodchester-poll-1776": {
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "2fa107d098837463cd818a522a70a83b1c5b784a6494bb3f50180502cc3f2a45",
+    "file": "sources/archives/gloucestershire/woodchester-poll-1776.pdf",
+    "id": "woodchester-poll-1776",
+    "markdown": "sources/archives/gloucestershire/woodchester-poll-1776.md",
+    "original_url": "https://archive.org/download/bim_eighteenth-century_poll-book-1776-the-p_gloucester-england_1776/page/n84.jpg",
+    "rights": "Public-domain 1776 poll book. Complete original page image preserved without recompression. Internet Archive microfilm scan.",
+    "sha256": "96b4aa377a1df40893514e7ec9244cf0a6d1298e194aed3862b016fbf9701c51",
+    "status": "[Original volume](https://archive.org/details/bim_eighteenth-century_poll-book-1776-the-p_gloucester-england_1776). The columns distinguish the property’s township, freeholder, abode, property type and tenure. Ditto marks and descriptions such as “others” limit identification. This is not a census or a church dues list.",
+    "title": "Woodchester · freeholders and occupiers in May 1776",
+    "transcription_quality": "Visual inspection of the printed township section. Complete scan stored in a one-page PDF.",
+    "url": "https://archive.org/download/bim_eighteenth-century_poll-book-1776-the-p_gloucester-england_1776/page/n84.jpg"
+  },
+  "woodchester-st-mary": {
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0e4406f222e7df3e36d8bedec5b5f9b629c4a4ae1dcb1ef6eff9b95054e09181",
+    "file": "sources/archives/gloucestershire/woodchester-st-mary.txt",
+    "id": "woodchester-st-mary",
+    "markdown": "sources/archives/gloucestershire/woodchester-st-mary.md",
+    "original_url": "https://ukga.org/index.php?pageid=4578",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "sha256": "5a95bdfe410db4c1706b5c5c90ae1fc8be36bd630453da7e169a49ced30c74eb",
+    "status": "UK Genealogy Archives, Woodchester, sections Church Records and Churches. [GENUKI parish entry](https://www.genuki.org.uk/big/eng/GLS/Woodchester/StMary) also identifies the Anglican church. Verify the dates of the surviving burial volumes separately. A starting date cannot establish annual coverage.",
+    "title": "Woodchester, St Mary · parish and register guide",
+    "transcription_quality": "Selected facts from the local history and church guide.",
+    "url": "https://ukga.org/index.php?pageid=4578"
+  },
   "worbmb-daniel-cleeve": {
     "id": "worbmb-daniel-cleeve",
     "title": "Ann and John Daniel • St Andrew’s, Cleeve Prior",
@@ -31871,6 +32888,20 @@
     "title": "Worcestershire marriage and licence finding aids · Harborne and comparison names",
     "transcription_quality": "Factual extract from the published index. No original manuscript examined.",
     "url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip"
+  },
+  "worbmb-harvington-william": {
+    "id": "worbmb-harvington-william",
+    "title": "Harvington • William Houghton as groom and witness",
+    "file": "sources/archives/worcestershire/worbmb-harvington-william.txt",
+    "markdown": "sources/archives/worcestershire/worbmb-harvington-william.md",
+    "sha256": "0bd17b69c28c575dbafe2d377717a30c4012e4203cab10e14a5b86f3fba5a48a",
+    "status": "Selected factual rows in the Midland Ancestors WORBMB surname files, R114D. PDF leaves counted from 1. The index gives no pairings, ages or parent names. Repeated lines retained.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "592f449497cc1299501ed7b558c84644e6a96354ff8061cee5cff8740723a9de",
+    "transcription_quality": "Selected facts only. Verify the original entries.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip"
   },
   "worbmb-huborne-1720": {
     "id": "worbmb-huborne-1720",

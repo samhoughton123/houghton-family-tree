@@ -5,7 +5,9 @@ import { archiveURL, claims, readable, statusLabel } from './model'
 
 const git = 'https://github.com/samhoughton123/houghton-family-tree/blob/main/'
 function Source({ path, children }) {
-  return <a href={git + path} target="_blank" rel="noreferrer">{children} <ArrowUpRight size={12} /></a>
+  const local = ['research/investigations/mary-or-ann.md', 'research/investigations/arrow-salford.md',
+    'sources/archives/warwickshire/wcro-salford-register-check.md'].includes(path)
+  return <a href={local ? readable(path) : git + path} target="_blank" rel="noreferrer">{children} <ArrowUpRight size={12} /></a>
 }
 function Link({ id, inspect, children }) {
   return (
@@ -23,8 +25,8 @@ function Link({ id, inspect, children }) {
 export function SalfordSummary({ compare }) {
   return <section className="salford-summary">
     <strong>Who were Thomas’s parents?</strong>
-    <p>The 1748 couple may be the same Thomas and Mary named in the family book for 1759.
-      Each “Same person?” line compares two records within one generation. The other account names Thomas and Ann.</p>
+    <p>The baptism index confirms Thomas in 1759. It names neither parent.
+      “Same person?” compares two records within one generation. Both proposed mothers remain possible.</p>
     <button onClick={compare}><GitFork size={16} />Compare the two marriages</button>
   </section>
 }
@@ -49,12 +51,12 @@ export default function Salford({ close, inspect, child, brides }) {
         <div className="case-body">
           <div className="case-label">Salford Priors &nbsp; / &nbsp; Parentage under review</div>
           <h2 id="salford-title">Who were Thomas Houghton’s parents?</h2>
-          <p className="case-intro">Two weddings are documented. The family book reports a baptism in 1759, but we still need the original entry to check the parents’ names.</p>
+          <p className="case-intro">The <Source path="sources/archives/warwickshire/wcro-salford-register-check.md">1759 index</Source> names Thomas Houghton alone. <Source path="research/investigations/mary-or-ann.md">Independent evidence</Source> leaves both parents open.</p>
           <div className="case-pair">
             <section>
               <div className="case-label">26 October 1748 &nbsp; · &nbsp; Coughton</div>
               <h3>Thomas Howton &amp; Mary Derling</h3>
-              <p>Thomas gave his parish as <b>Salford</b> and Mary’s was <b>Bidford</b>. They <a href="https://www.freereg.org.uk/search_records/64d9d7dcf493fd1c4c799bd7/thomas-howton-mary-derling-marriage-warwickshire-coughton-1748-10-26" target="_blank" rel="noreferrer">married by licence</a> at St Peter’s. Three index entries describe one wedding.</p>
+              <p>The groom’s abode was <b>Salford</b> and Mary’s parish was <b>Bidford</b>. They <a href="https://www.freereg.org.uk/search_records/64d9d7dcf493fd1c4c799bd7/thomas-howton-mary-derling-marriage-warwickshire-coughton-1748-10-26" target="_blank" rel="noreferrer">married by licence</a> at St Peter’s. Three index entries describe one wedding.</p>
               <p>The <Source path="sources/family/pages/printed-01.md">family book, p. 1</Source> names Thomas and Mary. It gives no surname for the mother. The eleven years between the wedding and baptism are untraced.</p>
               <p><Source path="research/investigations/derling-family.md">Mary Darling in 1720</Source> could be the bride. The same name appears at Great Alne and Kinwarton. Check for a shared entry. A Mary Houghton burial in 1748 needs an exact date.</p>
               <div className="case-links"><Link id="C163" inspect={inspect}>Marriage</Link><Link id="C165" inspect={inspect}>Mary’s identity</Link></div>
@@ -62,8 +64,8 @@ export default function Salford({ close, inspect, child, brides }) {
             <section>
               <div className="case-label">27 June 1756 &nbsp; · &nbsp; Arrow</div>
               <h3>Thomas Houghton &amp; Ann Harbourne</h3>
-              <p>The <a href="https://www.freereg.org.uk/search_records/5ed233dff493fdb0aab10317/thomas-houghton-ann-harbone-marriage-warwickshire-arrow-1756-06-27" target="_blank" rel="noreferrer">Holy Trinity transcription</a> spells her name <b>Ann Harbone</b>. The date fits a child born three years later. The entry gives no link to Salford Priors.</p>
-              <p>The <Source path="sources/family/thomas-profile.md#page-1">family profile</Source> assigns a son Thomas to this couple. The <Source path="sources/family/testimony.md#ann-harbourne">family recollection</Source> supports the marriage. The book names Mary as mother.</p>
+              <p>The <a href="https://www.freereg.org.uk/search_records/5ed233dff493fdb0aab10317/thomas-houghton-ann-harbone-marriage-warwickshire-arrow-1756-06-27" target="_blank" rel="noreferrer">Holy Trinity transcription</a> spells her name <b>Ann Harbone</b>. The wedding preceded the baptism year by three years. Neither residence appears in the transcript.</p>
+              <p><Source path="research/investigations/arrow-salford.md">James Cope of Salford</Source> also married here. His 1761 banns appear only under Arrow in our search. Missing Salford banns carry little weight.</p>
               <p>The <Source path="research/investigations/arrow-witnesses.md">two Arrow witnesses</Source> may have married each other in 1760. Neither is identified as Ann’s relative.</p>
               <div className="case-links"><Link id="C025" inspect={inspect}>Marriage</Link><Link id="C023" inspect={inspect}>Motherhood</Link></div>
             </section>
@@ -72,7 +74,7 @@ export default function Salford({ close, inspect, child, brides }) {
           <section className="case-child">
             <div className="case-label">Disputed parentage</div>
             <h3>Thomas Houghton</h3>
-            <p>Reported baptism · 19 November 1759 · St Matthew’s, Salford Priors</p>
+            <p>Baptism indexed · 1759 · Salford Priors. The day comes from the family history.</p>
             <button onClick={child}>View Thomas in the tree <GitFork size={15} /></button>
           </section>
           <div className="case-context">
@@ -101,7 +103,7 @@ export default function Salford({ close, inspect, child, brides }) {
           <h3 className="case-next">The two records we need most</h3>
           <div className="case-tasks">
             <p><b>01 &nbsp; The 1748 allegation and bond</b>Check the weeks before 26 October for both names and the parish of Salford. Verify the groom and any sureties. <a href="https://www.explorethepast.co.uk/2026/03/marriagelicences/" target="_blank" rel="noreferrer">Archive guide</a></p>
-            <p><b>02 &nbsp; The original 1759 baptism</b>Read the full register opening for 19 November and compare nearby entries. Even “Mary” alone would leave her surname open. <Source path="research/investigations/salford-neighbours.md">Compare Elizabeth Habourn and Ann Hubourn</Source>, also indexed as children that year. <Source path="sources/guides/bt.md#page-7">Transcript guide</Source></p>
+            <p><b>02 &nbsp; The original 1759 baptism</b>Check all of 1759, using 19 November only as a lead. Even “Mary” alone would leave her surname open. <Source path="research/investigations/salford-neighbours.md">Compare Elizabeth Habourn and Ann Hubourn</Source>, also indexed as children that year. <Source path="sources/guides/bt.md#page-7">Transcript guide</Source></p>
           </div>
           <div className="case-foot">
             <Source path="research/investigations/q1.md">Research notes &amp; references</Source>

@@ -9,6 +9,7 @@
 | [Cleeve Prior • marriages on both sides of the county line](cleeve-prior-marriages.md) | [`cleeve-prior-marriages`](cleeve-prior-marriages.pdf) | Context |
 | [George Houghton of Eatington and George Hawton at Alderminster](george-eatington-alderminster.md) | [`george-eatington-alderminster`](george-eatington-alderminster.pdf) | Context |
 | [Bidford St Laurence · six Houghton baptisms, 1801–12](hunimex-bidford-1800-1812.md) | [`hunimex-bidford-1800-1812`](hunimex-bidford-1800-1812.txt) | [C130](../../../research/claims.md#c130), [C131](../../../research/claims.md#c131), [C132](../../../research/claims.md#c132), [C133](../../../research/claims.md#c133), [C134](../../../research/claims.md#c134), [C135](../../../research/claims.md#c135), [C136](../../../research/claims.md#c136), [C137](../../../research/claims.md#c137) |
+| [Kinlet · Monk families and a check for James](kinlet-monks.md) | [`kinlet-monks`](kinlet-monks.pdf) | Context |
 | [Worcestershire · Howton and related marriage searches, including a groom from Salford](lench-howton-marriages.md) | [`lench-howton-marriages`](lench-howton-marriages.pdf) | Context |
 | [Ludlow · two Pitt marriages on 12 April 1716](ludlow-pitt-1716.md) | [`ludlow-pitt-1716`](ludlow-pitt-1716.pdf) | Context |
 | [Ludlow · Jane James, two Pitt households and Elizabeth’s baptism](ludlow-pitt-jane-1714-1717.md) | [`ludlow-pitt-jane-1714-1717`](ludlow-pitt-jane-1714-1717.pdf) | Context |
@@ -17,6 +18,7 @@
 | [Mamble • monumental inscriptions, printed pages 113–115](mamble-monuments.md) | [`mamble-monuments`](mamble-monuments.pdf) | Context |
 | [Milson · Edward, Joane and Thomas Pitt or Pytt](milson-pitt-1730-1758.md) | [`milson-pitt-1730-1758`](milson-pitt-1730-1758.pdf) | Context |
 | [Neen Sollars · Howton households and churchwardens](neen-howton-1733-1760.md) | [`neen-howton-1733-1760`](neen-howton-1733-1760.pdf) | Context |
+| [Neen Savage · Monk families and a check for James](neen-monks.md) | [`neen-monks`](neen-monks.pdf) | Context |
 | [Neen Savage · Haughton and Horton households and an account book described in 1915](neen-savage-haughtons.md) | [`neen-savage-haughtons`](neen-savage-haughtons.pdf) | Context |
 | [Kinlet](parish-kin.md) | [`parish-kin`](parish-kin.html.txt) | Context |
 | [LudlowPart1](parish-lud.md) | [`parish-lud`](parish-lud.html.txt) | Context |

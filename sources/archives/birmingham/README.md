@@ -15,10 +15,19 @@
 | [Library of Birmingham · St Thomas, Bath Row baptisms 1860–67](bham-bath-row-bap.md) | [`bham-bath-row-bap`](bham-bath-row-bap.txt) | Context |
 | [Library of Birmingham · St Thomas, Bath Row private baptisms 1848–78](bham-bath-row-private.md) | [`bham-bath-row-private`](bham-bath-row-private.txt) | Context |
 | [Library of Birmingham · Holy Trinity, Bordesley baptisms 1873–81](bham-bordesley-bap.md) | [`bham-bordesley-bap`](bham-bordesley-bap.txt) | Context |
+| [Library of Birmingham · Birmingham Gazette newspaper collection](bham-gazette-holdings.md) | [`bham-gazette-holdings`](bham-gazette-holdings.txt) | Context |
+| [Library of Birmingham · limits of the 1864–70 Gazette obituary index](bham-gazette-obits1864.md) | [`bham-gazette-obits1864`](bham-gazette-obits1864.txt) | Context |
+| [Library of Birmingham · Sarah Monk of the Navigation Inn](bham-gazette-sarah-monk.md) | [`bham-gazette-sarah-monk`](bham-gazette-sarah-monk.txt) | Context |
+| [Library of Birmingham · St Mary, Handsworth baptisms 1830–42](bham-handsworth-bap-1830.md) | [`bham-handsworth-bap-1830`](bham-handsworth-bap-1830.txt) | Context |
 | [Library of Birmingham · St Mary, Handsworth marriages 1860–62](bham-handsworth-mar.md) | [`bham-handsworth-mar`](bham-handsworth-mar.txt) | Context |
+| [Library of Birmingham · St Mary, Handsworth marriages 1834–36](bham-handsworth-mar-1836.md) | [`bham-handsworth-mar-1836`](bham-handsworth-mar-1836.txt) | Context |
+| [Library of Birmingham · Birmingham Journal in 1867](bham-journal1867.md) | [`bham-journal1867`](bham-journal1867.txt) | Context |
 | [Library of Birmingham · St Nicolas, Kings Norton marriages 1871–97](bham-kings-norton-mar.md) | [`bham-kings-norton-mar`](bham-kings-norton-mar.txt) | Context |
 | [Library of Birmingham · St John, Ladywood baptisms 1873–80](bham-ladywood-bap.md) | [`bham-ladywood-bap`](bham-ladywood-bap.txt) | Context |
 | [Library of Birmingham · Christ Church, New Street baptisms 1865–97](bham-new-st-bap.md) | [`bham-new-st-bap`](bham-new-st-bap.txt) | Context |
+| [Library of Birmingham · St Philip, Birmingham baptisms 1835–37](bham-philip-bap-1835.md) | [`bham-philip-bap-1835`](bham-philip-bap-1835.txt) | Context |
+| [Library of Birmingham · St Philip, Birmingham baptisms 1837–40](bham-philip-bap-1837.md) | [`bham-philip-bap-1837`](bham-philip-bap-1837.txt) | Context |
+| [Library of Birmingham · St Philip, Birmingham baptisms 1840–43](bham-philip-bap-1840.md) | [`bham-philip-bap-1840`](bham-philip-bap-1840.txt) | Context |
 | [Library of Birmingham · Christ Church, Sparkbrook baptisms 1867–81](bham-sparkbrook-bap1.md) | [`bham-sparkbrook-bap1`](bham-sparkbrook-bap1.txt) | Context |
 | [Library of Birmingham · Christ Church, Sparkbrook baptisms 1881–96](bham-sparkbrook-bap2.md) | [`bham-sparkbrook-bap2`](bham-sparkbrook-bap2.txt) | Context |
 | [Library of Birmingham · Christ Church, Sparkbrook marriages 1896–98](bham-sparkbrook-mar.md) | [`bham-sparkbrook-mar`](bham-sparkbrook-mar.txt) | Context |
@@ -32,6 +41,7 @@
 | [Salford Priors · local studies entry for the vicar’s claim](brl-366065.md) | [`brl-366065`](brl-366065.txt) | Context |
 | [Using Birmingham Archives and Collections](brl-access.md) | [`brl-access`](brl-access.txt) | Context |
 | [Bidford and Salford Priors · 1790 Skipwith will item](brl-barnard-201.md) | [`brl-barnard-201`](brl-barnard-201.txt) | Context |
+| [Studley Castle and Coughton · draft grant of church patronage](brl-coughton-lyttelton.md) | [`brl-coughton-lyttelton`](brl-coughton-lyttelton.txt) | Context |
 | [Skipwith family · Salford Priors and Bidford to 1758](brl-keen-114.md) | [`brl-keen-114`](brl-keen-114.txt) | Context |
 | [Birmingham · Salford estate and court catalogue searches](brl-salford-search.md) | [`brl-salford-search`](brl-salford-search.txt) | Context |
 | [Dunnington · the Walford brothers, June 1788](brl-walford-1788-lease.md) | [`brl-walford-1788-lease`](brl-walford-1788-lease.txt) | Context |

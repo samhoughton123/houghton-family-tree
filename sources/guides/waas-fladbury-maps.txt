@@ -1,0 +1,5 @@
+PDF leaf	Place and heading	Date as listed	BA number
+32	Fladbury, Inclosure	(1789)	351
+34	Fladbury, meadow land	1798	2349
+74	Fladbury estates	(c. 1820)	351
+105	Ipsley tithe	1841	1572

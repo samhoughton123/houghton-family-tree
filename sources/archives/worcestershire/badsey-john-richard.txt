@@ -1,0 +1,4 @@
+Entry no.	Date of Burial	Forenames	Surname	Abode	Age	Officiant	Notes
+2	13 Jun 1813	John	HOUGHTON	London	28	W S Rufford, Curate	
+20	19 Dec 1815	John	HOUGHTON	Aldington	85	W S Rufford, Curate	
+104	30 Jul 1828	Richard	HOUGHTON	Badsey	75	Charles Bloxham, Curate

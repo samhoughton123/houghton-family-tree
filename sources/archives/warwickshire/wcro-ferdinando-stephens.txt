@@ -1,0 +1,7 @@
+File	Leaf	Surname	Forename	Year	Event	Parish
+S	10115	STEEVENS	Ffernando	1654	Marriage	Alcester
+S	10311	STEVINS	Fferdinando	1680	Burial	Salford Priors
+S	10181	STEPHENS	Fardinando	1707	Baptism	Salford Priors
+S	10181	STEPHENS	Ferdinando	1746	Baptism	Arrow
+S	10181	STEPHENS	Ferdinando	1774	Marriage	Arrow
+S	10270	STEVENS	Ferdinando	1781	Burial	Arrow

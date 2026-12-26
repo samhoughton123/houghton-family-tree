@@ -183,3 +183,13 @@ test('One Bidford child can be compared to three separate brides with their own 
   assert.ok(searchPeople('Ann Harbone').some((p) => p.id === 'ann-harbone-1751'))
   assert.ok(searchPeople('Ann Daniel').some((p) => p.id === 'ann-harbon-1760'))
 })
+
+test('Studley keeps the baptism, census, wedding and unassigned burial distinct', () => {
+  const view = layout('family', 'thomas-bidford-child-thomas')
+  checkDiagram(view)
+  const ids = view.edges.flatMap(e => e.data.records.map(c => c.id))
+  for (const id of ['C138', 'C139', 'C205', 'C206', 'C207', 'C208', 'C209']) assert.ok(ids.includes(id))
+  assert.equal(claims.C205.status, 'likely')
+  assert.equal(claims.C208.status, 'weak')
+  assert.equal(claims.C209.status, 'unproven')
+})

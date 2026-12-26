@@ -118,6 +118,13 @@ function PersonSummary({ p, open, showEdge }) {
       <h3>Overview</h3>
       <p>{p.note || 'Known from the relationships below. Further biographical details are still needed.'}</p>
       {!!p.aliases.length && <p className="note">Also recorded as {p.aliases.join(' · ')}</p>}
+      {['thomas-bidford-child-thomas', 'george-1841', 'george-studley-1850', 'george-bidford-1827', 'ann-hemming-1850', 'thomas-studley-1869'].includes(p.id) && (
+        <>
+          <h3>Tomms Town, Studley</h3>
+          <Out className="text-link" href={readable('research/investigations/tomms-town.md')}>Two Thomases, the baptism gap and the deaths</Out>
+          <Out className="text-link" href={readable('research/investigations/george-hemming.md')}>George, Ann Hemming and the 1866 death</Out>
+        </>
+      )}
       {['Parent', 'Spouse', 'Child', 'Possible match'].map((group) => {
         const rows = connected.filter((c) => kind(c, p.id) === group)
         if (!rows.length) return null

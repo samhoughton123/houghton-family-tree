@@ -1,0 +1,4 @@
+Volume	Events	Years
+DR0326/04	Baptisms	1813–1888
+DR0326/06	Marriages	1813–1837
+DR0768/02	Burials	1813–1915

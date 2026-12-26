@@ -1,0 +1,5 @@
+PDF leaf	Middle and Lower Oswaldslow	Reference	Film
+5	1781–83	152 BA 823/1	1
+5	1787	152 BA 823/2	2
+6	1788	152 BA 823/3	3
+6	1789	152 BA 823/4	4

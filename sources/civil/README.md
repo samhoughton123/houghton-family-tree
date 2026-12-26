@@ -17,8 +17,13 @@
 | [FreeBMD · marriage alternatives · Droitwich 1848 Q4](bmd-1848-droitwich.md) | [`bmd-1848-droitwich`](bmd-1848-droitwich.txt) | Context |
 | [FreeBMD · Alcester · 1838 Q2 · 16/217](bmd-alcester-1838-217.md) | [`bmd-alcester-1838-217`](bmd-alcester-1838-217.txt) | Context |
 | [FreeBMD · Alcester · marriages · 1841 Q3 · 16/247](bmd-alcester-1841-247.md) | [`bmd-alcester-1841-247`](bmd-alcester-1841-247.txt) | Context |
+| [FreeBMD · Death index · Alcester 1850 59](bmd-alcester-1850-59.md) | [`bmd-alcester-1850-59`](bmd-alcester-1850-59.txt) | Context |
+| [FreeBMD · Death index · Alcester 1873 86](bmd-alcester-1873-86.md) | [`bmd-alcester-1873-86`](bmd-alcester-1873-86.txt) | Context |
 | [FreeBMD · Alcester · Charles deaths · 1838](bmd-alcester-charles-deaths-1838.md) | [`bmd-alcester-charles-deaths-1838`](bmd-alcester-charles-deaths-1838.txt) | Context |
 | [FreeBMD • type=Deaths · surname=Houghton · start=1837 · end=1855 · sq=1 · eq=4 · districtid=396](bmd-alcester-deaths.md) | [`bmd-alcester-deaths`](bmd-alcester-deaths.txt) | [C158](../../research/claims.md#c158), [E075](../../research/events.md#e075), [E077](../../research/events.md#e077) |
+| [FreeBMD · Birth index · Alcester George 1853](bmd-alcester-george-1853.md) | [`bmd-alcester-george-1853`](bmd-alcester-george-1853.txt) | Context |
+| [FreeBMD · Death index · Alcester George 1865 66](bmd-alcester-george-1865-66.md) | [`bmd-alcester-george-1865-66`](bmd-alcester-george-1865-66.txt) | [E128](../../research/events.md#e128) |
+| [FreeBMD · Death index · Alcester George 1874](bmd-alcester-george-1874.md) | [`bmd-alcester-george-1874`](bmd-alcester-george-1874.txt) | Context |
 | [FreeBMD • Mary Houghton, Alcester deaths 1858](bmd-alcester-mary-1858.md) | [`bmd-alcester-mary-1858`](bmd-alcester-mary-1858.txt) | [C108](../../research/claims.md#c108), [C109](../../research/claims.md#c109) |
 | [FreeBMD · Thomas B\*r\* · Alcester · 1838–40](bmd-alcester-thomas-b-1838.md) | [`bmd-alcester-thomas-b-1838`](bmd-alcester-thomas-b-1838.txt) | Context |
 | [FreeBMD • type=Births · surname=Houghton · eq=4 · sq=1 · start=1906 · districtid=428 · districtid=872 · districtid=743 · end=1906](bmd-allb.md) | [`bmd-allb`](bmd-allb.html.txt) | Context |
@@ -62,6 +67,7 @@
 | [FreeBMD • start=1861 · end=1861 · type=Marriages · surname=Houghton · given=Edward · sq=1 · eq=4](bmd-edmar.md) | [`bmd-edmar`](bmd-edmar.html.txt) | Context |
 | [FreeBMD • type=Marriages · surname=Houghton · districtid=241 · districtid=428 · districtid=743 · districtid=872 · start=1884 · sq=1 · end=1910 · eq=4](bmd-edson.md) | [`bmd-edson`](bmd-edson.html.txt) | Context |
 | [FreeBMD • eq=4 · surname=Houghton · type=Deaths · sq=1 · end=1970 · start=1906 · given=El · districtid=744 · districtid=746 · districtid=745 · districtid=241 · districtid=743 · districtid=42](bmd-elidx.md) | [`bmd-elidx`](bmd-elidx.html.txt) | Context |
+| [FreeBMD · England and Wales · Elizabeth Monk birth search 1839–41](bmd-elizabeth-monk-1839.md) | [`bmd-elizabeth-monk-1839`](bmd-elizabeth-monk-1839.txt) | Context |
 | [FreeBMD • type=Births · surname=Monk · given=Elizabeth · start=1839 · end=1841 · sq=1 · eq=4](bmd-elizmonk.md) | [`bmd-elizmonk`](bmd-elizmonk.txt) | Context |
 | [FreeBMD • type=Deaths · sq=1 · eq=4 · given=Ellena · end=1970 · surname=Houghton · start=1906](bmd-ell.md) | [`bmd-ell`](bmd-ell.html.txt) | Context |
 | [FreeBMD • eq=4 · surname=Monk · type=Marriages · sq=1 · given=Elizabeth · start=1861 · end=1861](bmd-elmar.md) | [`bmd-elmar`](bmd-elmar.html.txt) | Context |
@@ -97,6 +103,7 @@
 | [FreeBMD • end=1985 · given=Mark · type=Births · surname=Houghton · sq=1 · eq=4 · districtid=744 · districtid=241 · districtid=309 · districtid=569 · districtid=239 · districtid=745 · distric](bmd-mk.md) | [`bmd-mk`](bmd-mk.html.txt) | Context |
 | [FreeBMD • given=Michael S · sq=1 · surname=Houghton · eq=4 · type=Marriages · end=1990 · start=1940](bmd-mm.md) | [`bmd-mm`](bmd-mm.html.txt) | Context |
 | [FreeBMD • eq=4 · type=Marriages · start=1890 · given=Robert · end=1911 · sq=1 · surname=Monk](bmd-mon.md) | [`bmd-mon`](bmd-mon.html.txt) | Context |
+| [FreeBMD · Birmingham district · Monk births 1837–45](bmd-monk-birmingham-1837.md) | [`bmd-monk-birmingham-1837`](bmd-monk-birmingham-1837.txt) | Context |
 | [FreeBMD • type=Births · surname=Monk · start=1837 · end=1845 · sq=1 · eq=4 · districtid=743](bmd-monkbh.md) | [`bmd-monkbh`](bmd-monkbh.txt) | Context |
 | [FreeBMD • given=Bert · sq=1 · eq=4 · surname=Houghton · start=1906 · end=1930 · type=Deaths](bmd-mort.md) | [`bmd-mort`](bmd-mort.html.txt) | Context |
 | [FreeBMD • sq=4 · start=1930 · type=Marriages · vol=6d · end=1930 · pgno=35 · eq=4](bmd-mp.md) | [`bmd-mp`](bmd-mp.html.txt) | [C007](../../research/claims.md#c007), [E056](../../research/events.md#e056) |
@@ -120,7 +127,7 @@
 | [FreeBMD · Marriage index · Summers Alcester 1853](bmd-summers-alcester-1853.md) | [`bmd-summers-alcester-1853`](bmd-summers-alcester-1853.txt) | Context |
 | [FreeBMD • start=1915 · sq=1 · surname=Houghton · type=Births · given=Sydney · eq=4 · end=1960](bmd-syd.md) | [`bmd-syd`](bmd-syd.html.txt) | Context |
 | [FreeBMD • type=Deaths · surname=Houghton · given=Thomas · start=1841 · end=1843 · sq=1 · eq=4 · districtid=396](bmd-thomas-alcester.md) | [`bmd-thomas-alcester`](bmd-thomas-alcester.txt) | [C157](../../research/claims.md#c157), [E075](../../research/events.md#e075) |
-| [FreeBMD · Death index · Thomas Alcester 1869 70](bmd-thomas-alcester-1869-70.md) | [`bmd-thomas-alcester-1869-70`](bmd-thomas-alcester-1869-70.txt) | [C157](../../research/claims.md#c157) |
+| [FreeBMD · Death index · Thomas Alcester 1869 70](bmd-thomas-alcester-1869-70.md) | [`bmd-thomas-alcester-1869-70`](bmd-thomas-alcester-1869-70.txt) | [C138](../../research/claims.md#c138), [C139](../../research/claims.md#c139), [C157](../../research/claims.md#c157), [C209](../../research/claims.md#c209), [E129](../../research/events.md#e129) |
 | [FreeBMD · Births · Walter Haughton · 1846–1849](bmd-walter-haughton.md) | [`bmd-walter-haughton`](bmd-walter-haughton.txt) | Context |
 | [FreeBMD · Births · Walter Houghton · 1846–1849](bmd-walter-houghton.md) | [`bmd-walter-houghton`](bmd-walter-houghton.txt) | Context |
 | [FreeBMD • pgno=1474 · eq=4 · sq=4 · vol=6b · type=Marriages · end=1910 · start=1910](bmd-west10.md) | [`bmd-west10`](bmd-west10.html.txt) | Context |

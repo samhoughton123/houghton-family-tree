@@ -1,5 +1,7 @@
 # Was Mary Darling, baptised in 1720, the bride at Coughton?
 
+**26 December follow-up.** The [Badsey sequence](../../sources/archives/worcestershire/badsey-derling-1750.md) places Edward’s January entry in **1750/51**. The [surviving marriage list](../../sources/archives/worcestershire/badsey-marriage-gap.md) jumps from 1748 to 1751. [See the comparison](fladbury-ipsley.md).
+
 26 December 2026 · [The 1748 licence](coughton-licence-1748.md) · [The 1759 baptism](st-matthew.md) · [Identity question C165](claims/C165.md)
 
 **Mary Darling is a new baptism candidate for Mary Derling of Bidford.** The county index places that name at Great Alne and Kinwarton in 1720. If baptised as an infant she would have been about 28 at the wedding and 39 in 1759. Those ages are plausible. No source checked connects that child to Bidford, supplies her parents or identifies her as the mother of Thomas Houghton. Keep all three identities separate.

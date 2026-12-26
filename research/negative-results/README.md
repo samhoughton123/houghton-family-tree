@@ -113,3 +113,10 @@ The [Coughton checks](../investigations/coughton-licence-1748.md) exclude a trav
 - [Studley](../investigations/ann-phillips.md) has very thin marriage indexing in 1755–92 despite the 1899 volume descriptions. A missing indexed wedding cannot exclude a remarriage.
 - [Cleeve Prior](../investigations/cleeve-daniels.md) yielded two Daniel names, no readable inscription in the free results and no 1787 John Daniel in the printed marriages. Check I336D or the 1983 typescript, then the burial book. No tenant identified in the catalogue.
 - [The municipal 1914 index](../investigations/monk-evidence.md) did not identify Edward’s burial. The James Monk and Mary Elizabeth burial matches also need address and family evidence. Compare the specific limitations on [Dofin](../investigations/rachel-dofin.md) and [Edkins](../investigations/edkins.md).
+
+## 26 December 2026 · Bidford, Studley and Arrow
+
+- [Bidford index](../../sources/archives/warwickshire/wcro-bidford-gap.md). Checked 1789–99, including all 91 recovered baptism rows for 1794–96. None of the five named Thomas in those three years matches Houghton. A gap in one family cannot prove a missing baptism.
+- [Studley](../investigations/george-hemming.md). No secure later household for the needlemaker in the saved returns. A George death aged one cannot be the adult. Two Williams complicate the 1864 marriage.
+- [Arrow and Salford](../investigations/arrow-salford.md). No second index appearance for James Cope in 1761 outside Arrow. The lack of a Salford entry for the 1756 couple is inconclusive. No original showing the 1759 parents recovered.
+- [Woodchester](../investigations/woodchester.md). The alleged 1785 death and 1772 burial remain unverified. [Badsey](../investigations/fladbury-ipsley.md) lacks marriage entries in the relevant interval in the online sequence.

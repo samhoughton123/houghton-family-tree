@@ -1,0 +1,3 @@
+Quarter	Surname	Given	Age if indexed	District	Vol	Page
+1865 Q4	HOUGHTON	George		Alcester	6d	375
+1866 Q1	Houghton	George	39	Alcester	6d	435

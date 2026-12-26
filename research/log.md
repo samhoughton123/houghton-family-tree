@@ -127,3 +127,9 @@ Added the Charles and Hannah household with its overlapping chronology. Tested t
 [Handover](../sessions/2026-12-26-17.md) · [Three brides](investigations/three-anns.md) · [Daniel](investigations/cleeve-daniels.md) · [Phillips](investigations/ann-phillips.md) · [Dofin](investigations/rachel-dofin.md) · [Edkins](investigations/edkins.md) · [Monk](investigations/monk-evidence.md)
 
 Mapped the Bidford baptisms and three possible adult identities. Checked 16 weddings, two generations of Stephens and three independent Birmingham burial candidates alongside Robert. Corrected Kinwarton’s printed bundle number from 124A to 124 after rereading p. 114. Great Alne is 124a. The original scan is unchanged.
+
+## 26 December 2026 · Tomms Town and the Arrow banns
+
+[Handover](../sessions/2026-12-26-18.md) · [Thomas, 45](investigations/tomms-town.md) · [George and Ann](investigations/george-hemming.md) · [Mary or Ann](investigations/mary-or-ann.md) · [James Cope](investigations/arrow-salford.md)
+
+Compared 91 baptism rows in the three intervening years and identified two separate death leads for the Studley men. Added five relationship tests and the two William households. Checked missing parish fields at 29 Arrow weddings, compared the Stephens family and tested the Elizabeth, Jennings, Ipsley, Fladbury and Woodchester claims.

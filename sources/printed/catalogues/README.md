@@ -11,3 +11,5 @@
 | [Internet Archive metadata • shropshireparish173shro](ia-im173.md) | [`ia-im173`](ia-im173.json) | Context |
 | [Internet Archive metadata • shropshireparish174shro](ia-im174.md) | [`ia-im174`](ia-im174.json) | Context |
 | [Peck’s Circular · Birmingham ironfoundry on Lower Fazeley Street, 1896–97](peck-grice-1896.md) | [`peck-grice-1896`](peck-grice-1896.pdf) | Context |
+| [Robson’s Birmingham and Sheffield directory · the Navigation Inn in 1839](robson-navigation-1839.md) | [`robson-navigation-1839`](robson-navigation-1839.pdf) | Context |
+| [White’s Staffordshire directory · Weston-on-Trent in 1834](white-weston-1834.md) | [`white-weston-1834`](white-weston-1834.pdf) | Context |

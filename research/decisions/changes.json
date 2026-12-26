@@ -1454,5 +1454,83 @@
     "subject": "richard-daniel-1764",
     "relation": "possibly_same_as",
     "object": "richard-daniel-1790"
+  },
+  {
+    "claim": "C205",
+    "date": "2026-12-26",
+    "session": "2026-12-26-18.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-616a911cf493fd642f90ec23",
+      "wap-1124"
+    ],
+    "reason": "George’s marriage names his father as Thomas Houghton, labourer. In 1841 a young needle maker named George lived with Thomas Haughton, 45, agricultural labourer, in Studley. The name, job and locality support this father. The older Thomas was 80 and had no occupation listed. The register gives no age for the father and the census gives no relationships. Find the 1851 households and compare the 1869 death informant.",
+    "subject": "thomas-bidford-child-thomas",
+    "relation": "parent_of",
+    "object": "george-studley-1850"
+  },
+  {
+    "claim": "C206",
+    "date": "2026-12-26",
+    "session": "2026-12-26-18.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "fr-616a911cf493fd642f90ec23"
+    ],
+    "reason": "The marriage names George Houghton and Ann Hemming, both of Studley and both needlemakers. Both were of full age. The entry gives neither exact age nor birthplace.",
+    "subject": "george-studley-1850",
+    "relation": "married_to",
+    "object": "ann-hemming-1850"
+  },
+  {
+    "claim": "C207",
+    "date": "2026-12-26",
+    "session": "2026-12-26-18.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "wap-1124",
+      "fr-616a911cf493fd642f90ec23"
+    ],
+    "reason": "Same name allowing the Haughton spelling, same trade and same village. A boy of 13 in 1841 could be of full age in January 1850. Check the couple’s ages, occupations and addresses in 1851. No original census image or precise age from the marriage.",
+    "subject": "george-1841",
+    "relation": "possibly_same_as",
+    "object": "george-studley-1850"
+  },
+  {
+    "claim": "C208",
+    "date": "2026-12-26",
+    "session": "2026-12-26-18.md",
+    "from": null,
+    "to": "weak",
+    "sources": [
+      "fr-685a336686557483f7a22f10",
+      "cen-1841-studley",
+      "wap-1124"
+    ],
+    "reason": "The Bidford baptism names Thomas, labourer, and Mary. These names occur in the Studley group. The baptised boy would be at least 14 by 6 June 1841. Adult rounding does not explain an age of 13. Find a later birthplace before joining the records.",
+    "subject": "george-bidford-1827",
+    "relation": "possibly_same_as",
+    "object": "george-1841"
+  },
+  {
+    "claim": "C209",
+    "date": "2026-12-26",
+    "session": "2026-12-26-18.md",
+    "from": null,
+    "to": "unproven",
+    "sources": [
+      "wap-1124",
+      "wcro-bmb-studley-comparison",
+      "bmd-thomas-alcester-1869-70",
+      "fr-60c77486f493fd4a80b2c53f",
+      "wap-1126-comparison"
+    ],
+    "reason": "The Studley burial is local. A separate Alcester registration at 77 could fit a man recorded as 45 in 1841 if rounded. The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks.",
+    "subject": "thomas-bidford-child-thomas",
+    "relation": "possibly_same_as",
+    "object": "thomas-studley-1869"
   }
 ]

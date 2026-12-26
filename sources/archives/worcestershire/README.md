@@ -4,6 +4,15 @@
 
 | Text | Preserved file | Cited by |
 |---|---|---|
+| [Badsey with Aldington • Absolam and Mary Houghton](badsey-absolam-1753.md) | [`badsey-absolam-1753`](badsey-absolam-1753.txt) | Context |
+| [Badsey with Aldington • Absolam Houghton burial](badsey-absolam-burial.md) | [`badsey-absolam-burial`](badsey-absolam-burial.txt) | Context |
+| [Badsey with Aldington • Sarah Darling and John Houghton marriages](badsey-darling-clark.md) | [`badsey-darling-clark`](badsey-darling-clark.txt) | Context |
+| [Badsey with Aldington • Edward Derling and the year change](badsey-derling-1750.md) | [`badsey-derling-1750`](badsey-derling-1750.txt) | Context |
+| [Badsey with Aldington • Burial descriptions for Richard and Ann’s children](badsey-george-burial.md) | [`badsey-george-burial`](badsey-george-burial.txt) | Context |
+| [Badsey with Aldington • William Howton and Ann Bennett](badsey-howton-bennett.md) | [`badsey-howton-bennett`](badsey-howton-bennett.txt) | Context |
+| [Badsey with Aldington • Burials of John and Richard Houghton](badsey-john-richard.md) | [`badsey-john-richard`](badsey-john-richard.txt) | Context |
+| [Badsey with Aldington • Marriage sequence either side of 1749](badsey-marriage-gap.md) | [`badsey-marriage-gap`](badsey-marriage-gap.txt) | Context |
+| [Badsey with Aldington • Children of Richard and Ann and John and Ann](badsey-two-ann-households.md) | [`badsey-two-ann-households`](badsey-two-ann-households.txt) | Context |
 | [Wickhamford • John Hulborne of Bidford and Anne Stephens](badsey-wickhamford-1720.md) | [`badsey-wickhamford-1720`](badsey-wickhamford-1720.txt) | Context |
 | [Bayton • the petition against Daniell Roberts](bayton-petition-1666.md) | [`bayton-petition-1666`](bayton-petition-1666.txt) | Context |
 | [Cleeve Prior • neighbours and surviving copies](bmsgh-cleeve.md) | [`bmsgh-cleeve`](bmsgh-cleeve.txt) | Context |
@@ -38,6 +47,8 @@
 | [Worcestershire · licence and court search results](waas-coughton-search.md) | [`waas-coughton-search`](waas-coughton-search.txt) | Context |
 | [Worcestershire · Derling catalogue search audit](waas-derling-search.md) | [`waas-derling-search`](waas-derling-search.txt) | Context |
 | [Worcestershire archive enquiry · request a holding check](waas-enquiry-form.md) | [`waas-enquiry-form`](waas-enquiry-form.txt) | Context |
+| [Fladbury manor court books](waas-fladbury-court.md) | [`waas-fladbury-court`](waas-fladbury-court.txt) | Context |
+| [Worcestershire peculiars • limits of the Fladbury list](waas-fladbury-peculiar.md) | [`waas-fladbury-peculiar`](waas-fladbury-peculiar.txt) | Context |
 | [Worcestershire Archives • Hartlebury school · Account book, 1751–1849](waas-hartlebury-accounts.md) | [`waas-hartlebury-accounts`](waas-hartlebury-accounts.txt) | Context |
 | [Worcestershire Archives • Hartlebury school · Order book, 1556–1752](waas-hartlebury-order-book.md) | [`waas-hartlebury-order-book`](waas-hartlebury-order-book.txt) | Context |
 | [WAAS · 795.02 BA2336/12/68 · Citation concerning Ralph Hirbourn of Salford](waas-hirbourn-1715.md) | [`waas-hirbourn-1715`](waas-hirbourn-1715.txt) | Context |
@@ -59,6 +70,7 @@
 | [Ann and John Daniel • St Andrew’s, Cleeve Prior](worbmb-daniel-cleeve.md) | [`worbmb-daniel-cleeve`](worbmb-daniel-cleeve.txt) | [C199](../../../research/claims.md#c199) |
 | [Worcestershire Marriage Index • Thos Dophin, Dolphin and Jane Harman](worbmb-dophin-harman.md) | [`worbmb-dophin-harman`](worbmb-dophin-harman.txt) | Context |
 | [Worcestershire marriage and licence finding aids · Harborne and comparison names](worbmb-harborne.md) | [`worbmb-harborne`](worbmb-harborne.txt) | Context |
+| [Harvington • William Houghton as groom and witness](worbmb-harvington-william.md) | [`worbmb-harvington-william`](worbmb-harvington-william.txt) | Context |
 | [Worcestershire • a different reading for the Wickhamford groom?](worbmb-huborne-1720.md) | [`worbmb-huborne-1720`](worbmb-huborne-1720.txt) | Context |
 | [Worcestershire BMB index · Jas Darling, 1749](worbmb-jas-darling.md) | [`worbmb-jas-darling`](worbmb-jas-darling.txt) | Context |
 | [Phillips · Joseph and Jos in the 1750s and 1760s](worbmb-jos-phillips.md) | [`worbmb-jos-phillips`](worbmb-jos-phillips.txt) | Context |

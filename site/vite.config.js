@@ -42,7 +42,8 @@ add('research/questions.md')
 add('reports/salford/parents-1759.pdf')
 add('reports/salford/st-matthew-visit.pdf')
 add('reports/salford/st-matthew-visit.md')
-for (const name of ['three-anns', 'cleeve-daniels', 'ann-phillips', 'edkins', 'rachel-dofin', 'monk-evidence',
+for (const name of ['tomms-town', 'mary-or-ann', 'arrow-salford', 'round-stephens', 'wilkes-hill', 'george-hemming',
+  'monk-jennings', 'woodchester', 'fladbury-ipsley', 'three-anns', 'cleeve-daniels', 'ann-phillips', 'edkins', 'rachel-dofin', 'monk-evidence',
   'salford-names', 'diocesan-returns', 'tibbs-family', 'coughton-followup', 'pitt-family',
   'salford-neighbours', 'lench-salford', 'mamble-1696', 'weethley', 'nancey',
   'sambourn-arrow', 'adult-thomas', 'george-eleanor', 'kinlet-kin', 'derling-family', 'alcester-session',
@@ -59,6 +60,18 @@ for (const key of ['cleeve-prior-marriages', 'peck-grice-1896', 'worcester-dioce
   'wcro-dr0399-1', 'wcro-dr0399-2', 'wcro-dr0399-4']) {
   add(catalog[key].file)
   add(catalog[key].markdown)
+}
+// Keep the primary Studley and Arrow comparisons available without a connection.
+for (const name of ['tomms-town', 'george-hemming', 'wilkes-hill', 'mary-or-ann', 'arrow-salford',
+  'round-stephens', 'studley-younger', 'woodchester', 'fladbury-ipsley', 'monk-jennings']) {
+  const article = readFileSync(resolve(root, 'research/investigations/' + name + '.md'), 'utf8')
+  for (const match of article.matchAll(/\]\(\.\.\/\.\.\/(sources\/[^)#]+\.md)(?:#[^)]*)?\)/g)) {
+    const source = catalog[posix.basename(match[1], '.md')]
+    if (source?.markdown === match[1]) {
+      add(source.markdown)
+      if (source.file) add(source.file)
+    }
+  }
 }
 add('research/grading.md')
 add('research/investigations/peters-dofin.md')

@@ -1,5 +1,7 @@
 # Which Thomas and Mary lived at Studley?
 
+[Test the age gap and two deaths](tomms-town.md) · [George’s possible death in 1866](george-hemming.md) · [The two Elizabeth marriages](wilkes-hill.md)
+
 26 December 2026 · [The older couple](bidford-studley.md) · [C020](claims/C020.md) · [C157](claims/C157.md) · [C158](claims/C158.md)
 
 **George gives us the best way to trace the younger couple.** A boy making needles in the Studley household in 1841 has the same name and trade as a groom there in 1850. The groom named his father as Thomas, a labourer. A Bidford baptism names parents Thomas, labourer, and Mary. The dates are close, with a discrepancy of at least one year. This is a useful route to test whether the family moved from Bidford to Studley around 1830–32.

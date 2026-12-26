@@ -1,0 +1,3 @@
+Entry Number	Date of Baptism	Child's Forenames	Child's Surname	Son or daughter	Father's Forename	Mother's Forename	Father's Occupation	Officiant	Notes in Register
+1811	9 Sep 1753	Absolam	HOUGHTON	Son	John	Ann			
+1846	15 Aug 1756	Mary	HOUGHTON	Daughter	John	Ann

@@ -747,9 +747,11 @@
     {
       "id": "thomas-bidford-child-thomas",
       "name": "Thomas Houghton",
-      "note": "The book’s reported son. A Thomas Haughton, 45, agricultural labourer, heads the 1841 Studley group. That census does not specify relationships.",
+      "note": "Agricultural labourer, 45, in Tomms Town in 1841. Probably the father of George the needlemaker. The older Thomas in the same group may have been his father. Neither relationship is stated in the census.",
       "report_page": null,
-      "aliases": [],
+      "aliases": [
+        "Thomas Haughton"
+      ],
       "profile": "thomas-houghton-bidford-son.md"
     },
     {
@@ -1157,6 +1159,52 @@
       "aliases": [
         "Ann Daniel"
       ],
+      "report_page": null
+    },
+    {
+      "id": "george-1841",
+      "name": "George Haughton",
+      "profile": "george-1841.md",
+      "note": "Needle maker, 13, in the 1841 Studley household. Compare the 1850 groom and the 1827 baptism separately.",
+      "aliases": [
+        "George Houghton"
+      ],
+      "report_page": null
+    },
+    {
+      "id": "george-studley-1850",
+      "name": "George Houghton",
+      "profile": "george-studley-1850.md",
+      "note": "Studley needlemaker. His father was Thomas, a labourer. The 1866 death at 39 is a candidate.",
+      "aliases": [
+        "George Haughton"
+      ],
+      "report_page": null
+    },
+    {
+      "id": "ann-hemming-1850",
+      "name": "Ann Hemming",
+      "profile": "ann-hemming-1850.md",
+      "note": "Studley needlemaker. Her father was Thomas Hemming, also a needlemaker.",
+      "aliases": [
+        "Ann Houghton"
+      ],
+      "report_page": null
+    },
+    {
+      "id": "george-bidford-1827",
+      "name": "George Houghton",
+      "profile": "george-bidford-1827.md",
+      "note": "Baptised at Bidford to Thomas and Mary, 4 February 1827. A boy already baptised then would have been at least 14 in June 1841.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "thomas-studley-1869",
+      "name": "Thomas Houghton",
+      "profile": "thomas-studley-1869.md",
+      "note": "Studley burial indexed in 1869. Age 77 comes from a separate district death index. Match the dates and address.",
+      "aliases": [],
       "report_page": null
     }
   ],
@@ -1851,7 +1899,7 @@
           "locator": "1"
         }
       ],
-      "gap": "Read the full 1759 entry. Compare Mary Derling, who married a Thomas Howton of Salford in 1748. The family book gives no maiden name.",
+      "gap": "Read the full 1759 entry. Compare Mary Derling, who married a Thomas Howton of Salford in 1748. The family book gives no maiden name. Excluding family compilations, the index gives neither parent. A Salford groom in 1748 provides a search lead only.",
       "question": "Q1"
     },
     {
@@ -1895,7 +1943,7 @@
           "locator": "1"
         }
       ],
-      "gap": "Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test. Compare Ann Hubourn and Elizabeth Habourn, also baptised in the parish in 1759. The name lines supply no parents. The 1757 and 1772 Salford burials need dates, age and relationship. If the 1757 entry is the Arrow bride, she cannot be the mother of a child born in 1759.",
+      "gap": "Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test. Compare Ann Hubourn and Elizabeth Habourn, also baptised in the parish in 1759. The name lines supply no parents. The 1757 and 1772 Salford burials need dates, age and relationship. If the 1757 entry is the Arrow bride, she cannot be the mother of a child born in 1759. The James Cope marriage shows why missing Salford banns do not exclude a Salford resident.",
       "question": "Q1"
     },
     {
@@ -1955,6 +2003,10 @@
         {
           "source": "fr-5ed233e8f493fdb0aab103ae",
           "locator": "Witness comparison, 13 February 1760"
+        },
+        {
+          "source": "wcro-arrow-salford-banns",
+          "locator": "1756, H 2614 and H 12192. Same index as before, with comparisons."
         }
       ],
       "counterevidence": [],
@@ -4633,8 +4685,17 @@
           "locator": "122"
         }
       ],
-      "counterevidence": [],
-      "gap": "The 1841 census does not call the two men father and son. George’s wedding names no grandfather.",
+      "counterevidence": [
+        {
+          "source": "wcro-bidford-gap",
+          "locator": "1791–97, no matching baptism in the index"
+        },
+        {
+          "source": "bmd-thomas-alcester-1869-70",
+          "locator": "1869 age, only if C209 holds and the registration matches"
+        }
+      ],
+      "gap": "The census gives no relationships. The gap from October 1793 to October 1797 allows another baptism. The possible death at 77 in 1869 suggests an earlier birth. Obtain the 1842 death informant and check settlement records.",
       "question": "Q2"
     },
     {
@@ -4666,8 +4727,17 @@
           "locator": "122"
         }
       ],
-      "counterevidence": [],
-      "gap": "The 1841 census does not call the two men father and son. George’s wedding names no grandfather.",
+      "counterevidence": [
+        {
+          "source": "wcro-bidford-gap",
+          "locator": "1791–97, no matching baptism in the index"
+        },
+        {
+          "source": "bmd-thomas-alcester-1869-70",
+          "locator": "1869 age, only if C209 holds and the registration matches"
+        }
+      ],
+      "gap": "The census gives no relationships. The gap from October 1793 to October 1797 allows another baptism. The possible death at 77 in 1869 suggests an earlier birth. Obtain the 1842 death informant and check settlement records.",
       "question": "Q2"
     },
     {
@@ -6415,6 +6485,125 @@
       ],
       "counterevidence": [],
       "question": "Q1"
+    },
+    {
+      "id": "C205",
+      "subject": "thomas-bidford-child-thomas",
+      "relation": "parent_of",
+      "object": "george-studley-1850",
+      "status": "likely",
+      "reason": "George’s marriage names his father as Thomas Houghton, labourer. In 1841 a young needle maker named George lived with Thomas Haughton, 45, agricultural labourer, in Studley. The name, job and locality support this father.",
+      "gap": "The older Thomas was 80 and had no occupation listed. The register gives no age for the father and the census gives no relationships. Find the 1851 households and compare the 1869 death informant.",
+      "evidence": [
+        {
+          "source": "fr-616a911cf493fd642f90ec23",
+          "locator": "28 January 1850, file line 122"
+        },
+        {
+          "source": "wap-1124",
+          "locator": "Book 10, folio 5, pp. 2–3"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q2"
+    },
+    {
+      "id": "C206",
+      "subject": "george-studley-1850",
+      "relation": "married_to",
+      "object": "ann-hemming-1850",
+      "status": "recorded",
+      "reason": "The marriage names George Houghton and Ann Hemming, both of Studley and both needlemakers.",
+      "gap": "Both were of full age. The entry gives neither exact age nor birthplace.",
+      "evidence": [
+        {
+          "source": "fr-616a911cf493fd642f90ec23",
+          "locator": "28 January 1850, file line 122"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q2"
+    },
+    {
+      "id": "C207",
+      "subject": "george-1841",
+      "relation": "possibly_same_as",
+      "object": "george-studley-1850",
+      "status": "likely",
+      "reason": "Same name allowing the Haughton spelling, same trade and same village. A boy of 13 in 1841 could be of full age in January 1850.",
+      "gap": "Check the couple’s ages, occupations and addresses in 1851. No original census image or precise age from the marriage.",
+      "evidence": [
+        {
+          "source": "wap-1124",
+          "locator": "Book 10, folio 5, pp. 2–3"
+        },
+        {
+          "source": "fr-616a911cf493fd642f90ec23",
+          "locator": "28 January 1850, file line 122"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q2"
+    },
+    {
+      "id": "C208",
+      "subject": "george-bidford-1827",
+      "relation": "possibly_same_as",
+      "object": "george-1841",
+      "status": "weak",
+      "reason": "The Bidford baptism names Thomas, labourer, and Mary. These names occur in the Studley group.",
+      "gap": "The baptised boy would be at least 14 by 6 June 1841. Adult rounding does not explain an age of 13. Find a later birthplace before joining the records.",
+      "evidence": [
+        {
+          "source": "fr-685a336686557483f7a22f10",
+          "locator": "Entry 550"
+        },
+        {
+          "source": "cen-1841-studley",
+          "locator": "Household names and occupations"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "wap-1124",
+          "locator": "Book 10, folio 5, pp. 2–3"
+        }
+      ],
+      "question": "Q2"
+    },
+    {
+      "id": "C209",
+      "subject": "thomas-bidford-child-thomas",
+      "relation": "possibly_same_as",
+      "object": "thomas-studley-1869",
+      "status": "unproven",
+      "reason": "The Studley burial is local. A separate Alcester registration at 77 could fit a man recorded as 45 in 1841 if rounded.",
+      "gap": "The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks.",
+      "evidence": [
+        {
+          "source": "wap-1124",
+          "locator": "Book 10, folio 5, pp. 2–3"
+        },
+        {
+          "source": "wcro-bmb-studley-comparison",
+          "locator": "Studley, H 12193"
+        },
+        {
+          "source": "bmd-thomas-alcester-1869-70",
+          "locator": "Alcester, 1869 Q3, 6d/340, age 77"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "fr-60c77486f493fd4a80b2c53f",
+          "locator": "Another Thomas, Bidford, 1870"
+        },
+        {
+          "source": "wap-1126-comparison",
+          "locator": "Thomas with Elizabeth at Bidford"
+        }
+      ],
+      "question": "Q2"
     }
   ],
   "events": [
@@ -7895,7 +8084,8 @@
       "participants": [
         "thomas-bidford",
         "mary-spragg",
-        "thomas-bidford-child-thomas"
+        "thomas-bidford-child-thomas",
+        "george-1841"
       ],
       "description": "Probable group, Haughton spelling. Thomas 45, Mary 45, George 13, William 2, Thomas 80 and Mary 70. No stated relationships. HO107/1124, book 10, folio 5, pp. 2–3.",
       "sources": [
@@ -8767,6 +8957,75 @@
         {
           "source": "bmd-deathfred1932",
           "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "E126",
+      "when": "1827-02-04",
+      "kind": "baptism",
+      "where": "St Laurence, Bidford",
+      "participants": [
+        "george-bidford-1827"
+      ],
+      "description": "George, son of Thomas, labourer, and Mary Houghton of Bidford. No identification with the Studley boy assumed.",
+      "sources": [
+        {
+          "source": "fr-685a336686557483f7a22f10",
+          "locator": "Entry 550"
+        }
+      ]
+    },
+    {
+      "id": "E127",
+      "when": "1850-01-28",
+      "kind": "marriage",
+      "where": "Studley",
+      "participants": [
+        "george-studley-1850",
+        "ann-hemming-1850"
+      ],
+      "description": "George and Ann, both needlemakers. Fathers Thomas Houghton, labourer, and Thomas Hemming, needlemaker. Jenney Craner and Maria Houghton witnessed.",
+      "sources": [
+        {
+          "source": "fr-616a911cf493fd642f90ec23",
+          "locator": "28 January 1850, file line 122"
+        }
+      ]
+    },
+    {
+      "id": "E128",
+      "when": "1866 Q1",
+      "kind": "death candidate",
+      "where": "Alcester district",
+      "participants": [
+        "george-studley-1850"
+      ],
+      "description": "George Houghton, 39, 6d/435. A possible death for the groom. The index has no wife, trade or address.",
+      "sources": [
+        {
+          "source": "bmd-alcester-george-1865-66",
+          "locator": "1866 Q1"
+        }
+      ]
+    },
+    {
+      "id": "E129",
+      "when": "1869",
+      "kind": "burial index",
+      "where": "Studley",
+      "participants": [
+        "thomas-studley-1869"
+      ],
+      "description": "A Thomas Houghton burial in the parish. The district registration at 77 is a separate lead.",
+      "sources": [
+        {
+          "source": "wcro-bmb-studley-comparison",
+          "locator": "Studley, H 12193"
+        },
+        {
+          "source": "bmd-thomas-alcester-1869-70",
+          "locator": "Alcester, 1869 Q3, 6d/340, age 77"
         }
       ]
     }

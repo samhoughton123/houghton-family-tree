@@ -1,0 +1,7 @@
+Year	Census date
+1841	6 June
+1861	7 April
+1871	2 April
+1881	3 April
+1891	5 April
+1901	31 March

@@ -13,10 +13,15 @@
 | [Worcester BMSGH · Alderminster, St Mary and Holy Cross](bmsgh-alderminster.md) | [`bmsgh-alderminster`](bmsgh-alderminster.txt) | Context |
 | [Worcester BMSGH • Bayton transcript films](bmsgh-bayton-bt.md) | [`bmsgh-bayton-bt`](bmsgh-bayton-bt.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
 | [Worcester BMSGH · Church Lench, All Saints](bmsgh-church-lench.md) | [`bmsgh-church-lench`](bmsgh-church-lench.txt) | Context |
+| [Fladbury • coverage and manorial sources](bmsgh-fladbury-registers.md) | [`bmsgh-fladbury-registers`](bmsgh-fladbury-registers.txt) | Context |
+| [Harvington near Evesham • transcript coverage](bmsgh-harvington-registers.md) | [`bmsgh-harvington-registers`](bmsgh-harvington-registers.txt) | Context |
+| [Ipsley • parish register extracts and tithe book](bmsgh-ipsley-registers.md) | [`bmsgh-ipsley-registers`](bmsgh-ipsley-registers.txt) | Context |
 | [Worcester BMSGH • Mamble with Bayton](bmsgh-mamble-bayton.md) | [`bmsgh-mamble-bayton`](bmsgh-mamble-bayton.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
 | [Worcester BMSGH • Mamble, diocesan licences and monuments](bmsgh-mamble-bt.md) | [`bmsgh-mamble-bt`](bmsgh-mamble-bt.txt) | Context |
 | [Worcester BMSGH · Rous Lench, St Peter](bmsgh-rous-lench.md) | [`bmsgh-rous-lench`](bmsgh-rous-lench.txt) | Context |
+| [Worcester BMSGH • what source 27 means](bmsgh-s27.md) | [`bmsgh-s27`](bmsgh-s27.txt) | Context |
 | [Worcestershire • bishops’ transcripts on microfilm](bt.md) | [`bt`](bt.pdf) | Context |
+| [GENUKI · Weston-upon-Trent, Staffordshire](genuki-weston-trent.md) | [`genuki-weston-trent`](genuki-weston-trent.txt) | Context |
 | [Worcester BMSGH • Bayton manorial records](guide-bayton-manor.md) | [`guide-bayton-manor`](guide-bayton-manor.txt) | Context |
 | [Worcester BMSGH • Mamble manorial records](guide-mamble-manor.md) | [`guide-mamble-manor`](guide-mamble-manor.txt) | Context |
 | [Worcester BMSGH • source S50](guide-worcs-s50.md) | [`guide-worcs-s50`](guide-worcs-s50.txt) | Context |
@@ -45,8 +50,10 @@
 | [Midland Ancestors · Mamble monument names for Nott, Blount and Throckmorton](midland-mamble-monuments-nott.md) | [`midland-mamble-monuments-nott`](midland-mamble-monuments-nott.txt) | Context |
 | [Phillips · Alcester and comparison of monumental inscriptions](midland-mi-phillips.md) | [`midland-mi-phillips`](midland-mi-phillips.txt) | Context |
 | [Salford Priors · WARP1264D parish register images](midland-salford.md) | [`midland-salford`](midland-salford.txt) | Context |
+| [Salford Priors · Stephens and Stevens monument locators](midland-stephens-salford.md) | [`midland-stephens-salford`](midland-stephens-salford.txt) | Context |
 | [Midland Ancestors • Thos in Worcestershire marriages, 1751–73](midland-thos-1751-1773.md) | [`midland-thos-1751-1773`](midland-thos-1751-1773.txt) | Context |
 | [Coughton register volumes including DR0034/01](midland-warp1125d.md) | [`midland-warp1125d`](midland-warp1125d.txt) | Context |
+| [Marston Sicca • volumes for the Henry Houghton comparison](midland-warp1150d.md) | [`midland-warp1150d`](midland-warp1150d.txt) | Context |
 | [Morton Bagot register guide](midland-warp1157d.md) | [`midland-warp1157d`](midland-warp1157d.txt) | Context |
 | [Spernall register volumes](midland-warp1187d.md) | [`midland-warp1187d`](midland-warp1187d.txt) | Context |
 | [Studley register volumes](midland-warp1189d.md) | [`midland-warp1189d`](midland-warp1189d.txt) | Context |
@@ -64,6 +71,10 @@
 | [Dunnington Heath · Victoria County History of Warwickshire, vol. 3 (1945), pp. 155–165](vch-salford-heath.md) | [`vch-salford-heath`](vch-salford-heath.txt) | Context |
 | [Victoria County History · the Blounts of Sodington and Coughton](vch-sodington-blount-1746.md) | [`vch-sodington-blount-1746`](vch-sodington-blount-1746.txt) | Context |
 | [Worcestershire Archives • how to find the diocesan returns online](waas-bt-online.md) | [`waas-bt-online`](waas-bt-online.txt) | Context |
+| [Worcestershire bishops’ transcripts • how to find 1766 and 1773](waas-fladbury-ipsley-bt.md) | [`waas-fladbury-ipsley-bt`](waas-fladbury-ipsley-bt.txt) | Context |
+| [Worcestershire parish registers • Fladbury and Ipsley](waas-fladbury-ipsley-registers.md) | [`waas-fladbury-ipsley-registers`](waas-fladbury-ipsley-registers.txt) | Context |
+| [Map references for Fladbury and Ipsley](waas-fladbury-maps.md) | [`waas-fladbury-maps`](waas-fladbury-maps.txt) | Context |
+| [Fladbury district • early land tax returns](waas-fladbury-tax.md) | [`waas-fladbury-tax`](waas-fladbury-tax.txt) | Context |
 | [Worcestershire Archives · Marriage Licences index 1853–1916](waas-marriage-1853-1916.md) | [`waas-marriage-1853-1916`](waas-marriage-1853-1916.txt) | Context |
 | [Worcestershire • wills on microfilm](wills.md) | [`wills`](wills.pdf) | Context |
 | [Greenbank wills guide](willscollectedbygreenbank.md) | [`willscollectedbygreenbank`](willscollectedbygreenbank.pdf) | Context |
