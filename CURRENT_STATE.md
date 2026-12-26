@@ -2,6 +2,10 @@
 
 **26 December 2026** · [Family line](README.md) · [Next steps](NEXT_STEPS.md) · [Document audit](research/document-audit.md)
 
+**Which Ann was Thomas’s wife?** [The marriage at Arrow](research/investigations/claims/C025.md) is strong. [Her proposed baptism](research/investigations/three-anns.md) is unproven. Richard Harbon witnessed both Bidford brides’ weddings in November 1760. [Two Daniel inscription entries](research/investigations/cleeve-daniels.md) give a new age test. [The 1751 bride may have died before Arrow](research/investigations/ann-phillips.md). The mother of Thomas in 1759 remains disputed.
+
+**Other generations** · [John and Jane in 1668](research/investigations/edkins.md) compete with the proposed 1667 marriage. [Two pairs of baptism names in 1730 and 1734](research/investigations/rachel-dofin.md) complicate Rachel’s family. [Witton and Brandwood End](research/investigations/monk-evidence.md) corroborate parts of the Birmingham story. Fred’s evidence favours 1877 over 1874.
+
 **Two Charles households** · [Charles and Hannah](research/investigations/tibbs-family.md) now appear separately in the tree. Their George in 1823 falls between Maryann and Emma with parents Charles and Elizabeth. [Jane Hooton in 1739](research/investigations/pitt-family.md) could be a widow returning to the marriage register. Her identity is open.
 
 **Before Thomas** · [The 1690s returns](research/investigations/diocesan-returns.md) offer a second reading of the two proposed marriages. [George](research/investigations/salford-names.md) was an unusual repeated name. [Mary’s burial year and the Coughton licence](research/investigations/coughton-followup.md) could change which marriage fits the family.

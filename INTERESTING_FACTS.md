@@ -167,6 +167,26 @@ The diocesan survey described the first Weethley register as “Most dilapidated
 
 **Read the evidence** · [Survey, saved page 8, printed page 5](sources/archives/worcestershire/worcester-digest-alcester.md) · [Elisha at Weethley](research/investigations/weethley.md)
 
+## The same witnesses nine days apart
+
+**November 1760 · Bidford · Register transcriptions · F015**
+
+[Ann Harbon](people/ann-harbon-1760.md) married [John Daniel](people/john-daniel-1760.md) on the first. [Alice Harbon](people/alice-harbon-1760.md) married [John Smith](people/john-smith-1760.md) on the tenth. Both chose Thomas Fisher and [Richard Harbon](people/richard-harbon-witness-1760.md) as witnesses. In the sixteen weddings compared, Fisher appears thirteen times. Richard appears only twice.
+
+**Worth checking.** Was Richard related to the brides? The entries give no relationship.
+
+**Read the evidence** · [Entry 39](sources/freereg/entries/fr-5fea33fef493fd3ce52a5fc4.md) · [Entry 40](sources/freereg/entries/fr-5fea33fef493fd3ce52a5fcc.md) · [All sixteen](research/investigations/three-anns.md)
+
+## A foundry in Fazeley Street
+
+**1896–1921 · Birmingham · Trade directory and family history · F016**
+
+The family history places [Robert Monk Houghton](people/robert-monk-houghton.md) and his son William at “Grice Brothers” on Fazeley Street before they were out of work in 1921. A directory a quarter-century earlier lists William Grice & Sons as ironfounders on Lower Fazeley Street.
+
+**Worth checking.** The company names differ. Read the employer and address on the 1921 census image before identifying the foundry.
+
+**Read the evidence** · [Peck’s directory, p. 290](sources/printed/catalogues/peck-grice-1896.md) · [Family history, p. 63](sources/family/pages/printed-63.md) · [Robert’s work](research/investigations/monk-evidence.md)
+
 ## Add a story
 
 Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
@@ -174,7 +194,7 @@ Give each new story the next unused F-number and a short heading. Insert it abov
 ~~~~text
 ## A short title
 
-**Year or period · Place · Source type · F015**
+**Year or period · Place · Source type · F017**
 
 Tell the story in a few sentences. Link each person to their profile if one exists.
 

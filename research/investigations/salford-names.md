@@ -1,5 +1,7 @@
 # Which John could have been the father of Thomas at Salford?
 
+[Rachel Dofin and the repeated baptism names](rachel-dofin.md) · [John and Jane Edkins in 1668](edkins.md)
+
 26 December 2026 · [Proposed marriage](claims/C166.md) · [Thomas in 1730](salford-1730.md) · [Diocesan copies](diocesan-returns.md)
 
 **George is the most useful repeated name to follow.** Even if both proposed families used it, the relationship is still several steps away from the Thomas who married Ann at Arrow.

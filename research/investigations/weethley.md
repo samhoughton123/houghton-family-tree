@@ -1,5 +1,7 @@
 # Who was Elisha Harbon of Wetherly?
 
+[Anne Harburn and the three brides](three-anns.md) · [The 1756 Studley burial](ann-phillips.md) · [The Daniel memorials](cleeve-daniels.md)
+
 26 December 2026 · Follow-up to [the competing brides at Arrow and Bidford](arrow-witnesses.md) and [the probate search](salford-probate.md)
 
 **Elisha Harborn baptised at Cleeve Prior in March 1701/02 is a candidate for the man who married Alice Hews at Bidford in 1727.** Two entries give him a brother and identify both parents. There is a serious obstacle. An Elisha Harbourne was buried at Cropthorne in November 1724. Until he is identified, the younger Elisha may have died before the wedding.

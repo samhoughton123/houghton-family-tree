@@ -1,5 +1,7 @@
 # Whose family would a Worcester will identify?
 
+[Anne Harburn and the three brides](three-anns.md) · [The 1756 Studley burial](ann-phillips.md) · [The Daniel memorials](cleeve-daniels.md)
+
 26 December 2026 · [Salford and Bayton candidates](salford-1730.md) · [Tenancy and rates](tenants-and-rates.md)
 
 **No will or grant of administration has yet been identified for any of the four people below.** The public catalogues reveal exactly which name indexes, court books and year groups to check at The Hive in Worcester. The catalogue describes the indexes but does not show the names on their pages. No family link changes.

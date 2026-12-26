@@ -170,7 +170,7 @@ function Dialog({ close }) {
   )
 }
 
-const start = { mode: 'family', subject: 'bert', selection: null }
+const start = { mode: 'family', subject: location.hash === '#three-anns' ? 'anne-harburn-1734' : 'bert', selection: null }
 function App() {
   const [history, setHistory] = useState({ stack: [start], at: 0 })
   const [compare, setCompare] = useState(location.hash === '#salford')
@@ -270,11 +270,13 @@ function App() {
       </div>
       {compare && <Salford
         close={() => setCompare(false)}
+        brides={() => { setCompare(false); move('anne-harburn-1734') }}
         child={() => { setCompare(false); move('thomas-1759', true) }}
         inspect={(id) => {
           setCompare(false)
           const c = claims[id]
-          visit({mode: 'family', subject: ['C020','C027'].includes(id) ? c.object : 'thomas-1759',
+          visit({mode: 'family', subject: ['C199','C200','C201'].includes(id) ? 'anne-harburn-1734'
+            : ['C020','C027'].includes(id) ? c.object : 'thomas-1759',
             selection: {type:'edge', id, records:[c]}})
         }}
       />}

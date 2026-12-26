@@ -1,6 +1,54 @@
 {
   "schema_version": 1,
   "sources": {
+    "alcester-baptist-history": {
+      "title": "Alcester Baptist Church • surviving church book",
+      "file": "sources/guides/alcester-baptist-history.txt",
+      "markdown": "sources/guides/alcester-baptist-history.md",
+      "sha256": "3fe69fbe514303583af7d04442b52c7b3e557c7548676e2609d512a6582e4d70",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.alcesterbaptist.org.uk/our-history",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "alcester-baptist-minutes": {
+      "title": "Alcester Baptist Church • copy of minutes",
+      "file": "sources/guides/alcester-baptist-minutes.txt",
+      "markdown": "sources/guides/alcester-baptist-minutes.md",
+      "sha256": "0201b11f121163c3409e2c7beb60a3ad8441ecb50f6d55ef13a5f7cdf118b450",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.genuki.org.uk/big/eng/WAR/Alcester/ChurchStreetBaptistGeneral",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "alcester-old-chapel-daffen": {
+      "title": "Alcester Old Chapel Presbyterian baptisms, 1774–1836",
+      "file": "sources/guides/alcester-old-chapel-daffen.txt",
+      "markdown": "sources/guides/alcester-old-chapel-daffen.md",
+      "sha256": "6b923f3a0676c68a05e01d6347e8d784c8a6681ac3db06cd1edf4f4ace0b1f67",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://hunimex.com/warwick/bmd/Alcester_old_chapel_presb_baptisms%201774-1836.html",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "ancestry-63053-locator": {
       "title": "Genea-Musings · release notice for Ancestry collection 63053",
       "file": "sources/guides/ancestry-63053-locator.txt",
@@ -770,6 +818,38 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "baa-studley-phillips": {
+      "title": "Archdiocese of Birmingham index · Phillips parish checks",
+      "file": "sources/archives/birmingham/baa-studley-phillips.txt",
+      "markdown": "sources/archives/birmingham/baa-studley-phillips.md",
+      "sha256": "89e4f5c23419e0732e28ebb8aa6ba1cb145aee5b42f757fd25d13c3d35c0ccd9",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.birminghamarchdiocesanarchives.org.uk/archives_index.asp",
+      "lookup_url": "https://www.birminghamarchdiocesanarchives.org.uk/archives_index.asp",
+      "transcription_quality": "Four public metadata queries, each checked for its displayed count.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "badsey-wickhamford-1720": {
+      "title": "Wickhamford • John Hulborne of Bidford and Anne Stephens",
+      "file": "sources/archives/worcestershire/badsey-wickhamford-1720.txt",
+      "markdown": "sources/archives/worcestershire/badsey-wickhamford-1720.md",
+      "sha256": "05494cd63cd28a215ba288809ce14c9b96ea819048f971ba45d695d66c76cb67",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.badseysociety.uk/parish-records/marriages/wickhamford/1556-1753",
+      "lookup_url": "https://www.badseysociety.uk/parish-records/marriages/wickhamford/1556-1753",
+      "transcription_quality": "Selected rows, matched to the public marriage table. No manuscript examined.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "baronetage-blount-throckmorton": {
       "title": "Sodington and Coughton · the Blount and Throckmorton licence reference",
       "file": "sources/printed/parishes/baronetage-blount-throckmorton.pdf",
@@ -797,6 +877,302 @@
       "original_url": "https://www.british-history.ac.uk/petitions/worcs-quarter-sessions/1660s",
       "lookup_url": "https://www.british-history.ac.uk/petitions/worcs-quarter-sessions/1660s",
       "transcription_quality": "Selected facts from the published transcript compared with the archive image. No claim about handwriting or signatures.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bcc-charles-houghton-1870": {
+      "title": "Birmingham City Council · Charles Houghton at Witton Cemetery in 1870",
+      "file": "sources/civil/bcc-charles-houghton-1870.txt",
+      "markdown": "sources/civil/bcc-charles-houghton-1870.md",
+      "sha256": "f3b4f515775533cc25410a258a636d5d4cbfd9184f3ba2142d042a7496a0b812",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://birminghamburialrecords.co.uk/record/1370634",
+      "lookup_url": null,
+      "transcription_quality": "Selected facts from the municipal record detail page. No register image seen.",
+      "original_status": "Certificate not in this capture",
+      "preservation": "local file",
+      "cited_by": [
+        "E122"
+      ],
+      "missing_originals": []
+    },
+    "bcc-edward-houghton-1867": {
+      "title": "Birmingham City Council · Edward Houghton at Witton Cemetery in 1867",
+      "file": "sources/civil/bcc-edward-houghton-1867.txt",
+      "markdown": "sources/civil/bcc-edward-houghton-1867.md",
+      "sha256": "0cf240a52db4e35eabbcbce6fc6e5efde2f6c488dee2ba330fabd776f600af3d",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://birminghamburialrecords.co.uk/record/1355518",
+      "lookup_url": null,
+      "transcription_quality": "Selected facts from the municipal record detail page. No register image seen.",
+      "original_status": "Certificate not in this capture",
+      "preservation": "local file",
+      "cited_by": [
+        "E121"
+      ],
+      "missing_originals": []
+    },
+    "bcc-george-houghton-1903": {
+      "title": "Birmingham City Council · George Houghton at Witton Cemetery in 1903",
+      "file": "sources/civil/bcc-george-houghton-1903.txt",
+      "markdown": "sources/civil/bcc-george-houghton-1903.md",
+      "sha256": "9ff9c65c0743ff2f80d669befd382fb9cb0e7e0e0899c239ebb88e834b1078fd",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://birminghamburialrecords.co.uk/record/1564953",
+      "lookup_url": null,
+      "transcription_quality": "Selected facts from the municipal record detail page. No register image seen.",
+      "original_status": "Certificate not in this capture",
+      "preservation": "local file",
+      "cited_by": [
+        "E123"
+      ],
+      "missing_originals": []
+    },
+    "bcc-houghton-1914": {
+      "title": "Birmingham City Council · Houghton burials and cremations in 1914",
+      "file": "sources/civil/bcc-houghton-1914.txt",
+      "markdown": "sources/civil/bcc-houghton-1914.md",
+      "sha256": "3813de5118bb6d23361cb5925fa2df6deb5a651dd035e001d002ea43bae7e09f",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://birminghamburialrecords.co.uk/search/records?action=search&visibility=1&a%5Bdeceased_forename%5D%5Bv%5D=&a%5Bdeceased_surname%5D%5Bv%5D=Houghton&a%5Bcemeterycrematorium_name%5D%5Bv%5D=&a%5Bcemeterycrematorium_name%5D%5Bt%5D=eq&a%5Byear_of_burial__cremation%5D%5Bv%5D=1914&a%5Byear_of_burial__cremation%5D%5Bm%5D=",
+      "lookup_url": null,
+      "transcription_quality": "Exact surname and year search. All five results checked. No images inspected.",
+      "original_status": "Certificate not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bcc-james-monk-1884": {
+      "title": "Birmingham City Council · James Monk at Witton Cemetery in 1884",
+      "file": "sources/civil/bcc-james-monk-1884.txt",
+      "markdown": "sources/civil/bcc-james-monk-1884.md",
+      "sha256": "1f0659589bdab124307b2633db1b8f2d374596b6fad5ce522cd62364e92b12b9",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://birminghamburialrecords.co.uk/record/1457532",
+      "lookup_url": null,
+      "transcription_quality": "Selected facts from the municipal record detail page. No register image seen.",
+      "original_status": "Certificate not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bcc-mary-houghton-1872": {
+      "title": "Birmingham City Council · Mary Houghton at Witton Cemetery in 1872",
+      "file": "sources/civil/bcc-mary-houghton-1872.txt",
+      "markdown": "sources/civil/bcc-mary-houghton-1872.md",
+      "sha256": "1564d11bffea9863f31d579d48ef2e4afba9bc14a9972eea9dd47c01af40157a",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://birminghamburialrecords.co.uk/record/1384912",
+      "lookup_url": null,
+      "transcription_quality": "Selected facts from the municipal record detail page. No register image seen.",
+      "original_status": "Certificate not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bcc-robert-houghton-1936": {
+      "title": "Birmingham City Council · Robert Houghton at Brandwood End Cemetery in 1936",
+      "file": "sources/civil/bcc-robert-houghton-1936.txt",
+      "markdown": "sources/civil/bcc-robert-houghton-1936.md",
+      "sha256": "48c9ed903e0644c4ff8e356746a596a27a4e0edfa2a248e3c3241b3deb92e208",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://birminghamburialrecords.co.uk/record/2237942",
+      "lookup_url": null,
+      "transcription_quality": "Selected facts from the municipal record detail page. No register image seen.",
+      "original_status": "Certificate not in this capture",
+      "preservation": "local file",
+      "cited_by": [
+        "E124"
+      ],
+      "missing_originals": []
+    },
+    "bham-barnabas-bap": {
+      "title": "Library of Birmingham · St Barnabas, Birmingham baptisms 1860–75",
+      "file": "sources/archives/birmingham/bham-barnabas-bap.txt",
+      "markdown": "sources/archives/birmingham/bham-barnabas-bap.md",
+      "sha256": "c4074e49d360c2cb37525834578603ec0829da8a7ad4f75f662acdac67936a13",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+83%2F2%2F2%2F1",
+      "lookup_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+83%2F2%2F2%2F1",
+      "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bham-bath-row-bap": {
+      "title": "Library of Birmingham · St Thomas, Bath Row baptisms 1860–67",
+      "file": "sources/archives/birmingham/bham-bath-row-bap.txt",
+      "markdown": "sources/archives/birmingham/bham-bath-row-bap.md",
+      "sha256": "d78b04bc4f097ab6007b92decf62c4ef33f5eb9a0533156ba9eff144c06953ce",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+11%2F2%2F2%2F1%2F4",
+      "lookup_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+11%2F2%2F2%2F1%2F4",
+      "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bham-bath-row-private": {
+      "title": "Library of Birmingham · St Thomas, Bath Row private baptisms 1848–78",
+      "file": "sources/archives/birmingham/bham-bath-row-private.txt",
+      "markdown": "sources/archives/birmingham/bham-bath-row-private.md",
+      "sha256": "7a6a7252e4258511ee91055b0cf5d88f3a4310aee5a50a8d59504642d442d78a",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+11%2F2%2F2%2F2%2F1",
+      "lookup_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+11%2F2%2F2%2F2%2F1",
+      "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bham-bordesley-bap": {
+      "title": "Library of Birmingham · Holy Trinity, Bordesley baptisms 1873–81",
+      "file": "sources/archives/birmingham/bham-bordesley-bap.txt",
+      "markdown": "sources/archives/birmingham/bham-bordesley-bap.md",
+      "sha256": "3608e51005efb67056ce6e73d9f7ff9000f53a9be0dcd566fb8dc54a1dd73a59",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+15%2F2%2F2%2F6",
+      "lookup_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+15%2F2%2F2%2F6",
+      "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bham-handsworth-mar": {
+      "title": "Library of Birmingham · St Mary, Handsworth marriages 1860–62",
+      "file": "sources/archives/birmingham/bham-handsworth-mar.txt",
+      "markdown": "sources/archives/birmingham/bham-handsworth-mar.md",
+      "sha256": "afdd13d6f0fa86ee4582c76f6def3a97294c6bd616b4f6a14c1ee6aa1f8e687d",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+86%2F2%2F3%2F26",
+      "lookup_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+86%2F2%2F3%2F26",
+      "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bham-kings-norton-mar": {
+      "title": "Library of Birmingham · St Nicolas, Kings Norton marriages 1871–97",
+      "file": "sources/archives/birmingham/bham-kings-norton-mar.txt",
+      "markdown": "sources/archives/birmingham/bham-kings-norton-mar.md",
+      "sha256": "5ccb0fe50c0fdc25182e8dc66e05f4e2d9d91589fb40463c0e38d4b07487d806",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+4%2F2%2F3%2F4",
+      "lookup_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+4%2F2%2F3%2F4",
+      "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bham-ladywood-bap": {
+      "title": "Library of Birmingham · St John, Ladywood baptisms 1873–80",
+      "file": "sources/archives/birmingham/bham-ladywood-bap.txt",
+      "markdown": "sources/archives/birmingham/bham-ladywood-bap.md",
+      "sha256": "1fe9ad69dd4dfa9a81ccd5fa9edfae38efd544a8c6d87e56116c9b5a82ab5e0e",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+82%2F2%2F2%2F3",
+      "lookup_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+82%2F2%2F2%2F3",
+      "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bham-new-st-bap": {
+      "title": "Library of Birmingham · Christ Church, New Street baptisms 1865–97",
+      "file": "sources/archives/birmingham/bham-new-st-bap.txt",
+      "markdown": "sources/archives/birmingham/bham-new-st-bap.md",
+      "sha256": "4e1bde67b2c7d24d4b1542f63ff7214113cfacf062c1752b01b21f416ff8a7de",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+26%2F2%2F2%2F1",
+      "lookup_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+26%2F2%2F2%2F1",
+      "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bham-sparkbrook-bap1": {
+      "title": "Library of Birmingham · Christ Church, Sparkbrook baptisms 1867–81",
+      "file": "sources/archives/birmingham/bham-sparkbrook-bap1.txt",
+      "markdown": "sources/archives/birmingham/bham-sparkbrook-bap1.md",
+      "sha256": "624bb8436752cfc92a9539f4c968c8fe3ec0e9f9df87645b789a681450af5f54",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+3%2F2%2F2%2F1",
+      "lookup_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+3%2F2%2F2%2F1",
+      "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bham-sparkbrook-bap2": {
+      "title": "Library of Birmingham · Christ Church, Sparkbrook baptisms 1881–96",
+      "file": "sources/archives/birmingham/bham-sparkbrook-bap2.txt",
+      "markdown": "sources/archives/birmingham/bham-sparkbrook-bap2.md",
+      "sha256": "6d9284b7776c29f87f0f3db8269da65fe43dde15ad8310443cdf01e0772f5f97",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+3%2F2%2F2%2F2",
+      "lookup_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+3%2F2%2F2%2F2",
+      "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bham-sparkbrook-mar": {
+      "title": "Library of Birmingham · Christ Church, Sparkbrook marriages 1896–98",
+      "file": "sources/archives/birmingham/bham-sparkbrook-mar.txt",
+      "markdown": "sources/archives/birmingham/bham-sparkbrook-mar.md",
+      "sha256": "9b4ae2ce14fba22c40b94b57aa0806e342348cae67d45a1b455c3295153ea3a1",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+3%2F2%2F3%2F9",
+      "lookup_url": "https://calmview.birmingham.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=EP+3%2F2%2F3%2F9",
+      "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
       "original_status": "Underlying document not in this capture",
       "preservation": "local file",
       "cited_by": [],
@@ -1357,7 +1733,10 @@
       "preservation": "cleaned HTML",
       "cited_by": [
         "C106",
-        "C107"
+        "C107",
+        "E121",
+        "E122",
+        "E123"
       ],
       "missing_originals": []
     },
@@ -1424,7 +1803,9 @@
       "transcription_quality": "Expanded civil index rows",
       "original_status": "Certificate not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "E125"
+      ],
       "missing_originals": []
     },
     "bmd-deathgeorge1929": {
@@ -1489,7 +1870,8 @@
       "original_status": "Certificate not in this capture",
       "preservation": "cleaned HTML",
       "cited_by": [
-        "E058"
+        "E058",
+        "E124"
       ],
       "missing_originals": []
     },
@@ -2004,7 +2386,9 @@
       "transcription_quality": "Expanded civil index rows",
       "original_status": "Certificate not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "E125"
+      ],
       "missing_originals": []
     },
     "bmd-lismore-births-birmingham": {
@@ -2812,6 +3196,40 @@
       "lookup_url": null,
       "transcription_quality": "Selected factual details from the public catalogue. No manuscript inspected.",
       "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "bmsgh-cleeve": {
+      "title": "Cleeve Prior • neighbours and surviving copies",
+      "file": "sources/archives/worcestershire/bmsgh-cleeve.txt",
+      "markdown": "sources/archives/worcestershire/bmsgh-cleeve.md",
+      "sha256": "8bbf3190656ebd0e4e5e2e162fe2aec24b9f448c4a05707d064a04eab664be65",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.worcesterbmsgh.co.uk/parish/cleeve-prior.html",
+      "lookup_url": "https://www.worcesterbmsgh.co.uk/parish/cleeve-prior.html",
+      "transcription_quality": "Checked factual extract of the public guide. Manuscripts unseen.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": [
+        "CP1787"
+      ]
+    },
+    "bmsgh-hinton-green": {
+      "title": "Hinton on the Green • one possible Hinton in 1760",
+      "file": "sources/archives/worcestershire/bmsgh-hinton-green.txt",
+      "markdown": "sources/archives/worcestershire/bmsgh-hinton-green.md",
+      "sha256": "35d929dd11e2ab109062f465d1a80c83cebdfec31178be64a62cc76b45d49b1d",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.worcesterbmsgh.co.uk/parish/hinton-on-the-green.html",
+      "lookup_url": "https://www.worcesterbmsgh.co.uk/parish/hinton-on-the-green.html",
+      "transcription_quality": "Checked factual extract of the public guide. Manuscripts unseen.",
+      "original_status": "Underlying document not in this capture",
       "preservation": "local file",
       "cited_by": [],
       "missing_originals": []
@@ -3748,7 +4166,8 @@
         "C105",
         "C106",
         "C107",
-        "E090"
+        "E090",
+        "E125"
       ],
       "missing_originals": [
         "TURN1891"
@@ -3765,6 +4184,22 @@
       "original_url": "https://ia601601.us.archive.org/21/items/shropshireparish03shro/shropshireparish03shro.pdf",
       "lookup_url": null,
       "transcription_quality": "Selected entries visually checked against printed pages.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "cleeve-prior-marriages": {
+      "title": "Cleeve Prior • marriages on both sides of the county line",
+      "file": "sources/printed/parishes/cleeve-prior-marriages.pdf",
+      "markdown": "sources/printed/parishes/cleeve-prior-marriages.md",
+      "sha256": "86c9242f57d17806dd4850c27a51e24d339a01cd918dc9c07d4df9cc6dcc04fa",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://ia903109.us.archive.org/32/items/worcestershirepa02phil/worcestershirepa02phil.pdf",
+      "lookup_url": null,
+      "transcription_quality": "Selected readings checked against the page images. No manuscript seen.",
       "original_status": "Reference material only",
       "preservation": "local file",
       "cited_by": [],
@@ -4106,7 +4541,8 @@
         "E095",
         "E096",
         "E097",
-        "E098"
+        "E098",
+        "E125"
       ],
       "missing_originals": [
         "SP1759",
@@ -4185,6 +4621,8 @@
         "C164",
         "C165",
         "C169",
+        "C199",
+        "C200",
         "E032"
       ],
       "missing_originals": [
@@ -5415,7 +5853,10 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C192",
+        "E115"
+      ],
       "missing_originals": []
     },
     "fr-5c03d738f493fdac4f93b48c": {
@@ -5431,7 +5872,9 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C192"
+      ],
       "missing_originals": []
     },
     "fr-5c03d741f493fdac4f93b669": {
@@ -5575,7 +6018,12 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C190",
+        "C191",
+        "C192",
+        "E114"
+      ],
       "missing_originals": []
     },
     "fr-5c4bf682f493fd6c470b0eca": {
@@ -7669,7 +8117,11 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C203",
+        "C204",
+        "E120"
+      ],
       "missing_originals": []
     },
     "fr-5f23ddd1f493fda432268dae": {
@@ -8277,9 +8729,21 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C193",
+        "C195",
+        "C196",
+        "C197",
+        "C198",
+        "C199",
+        "C200",
+        "C201",
+        "C202",
+        "E116"
+      ],
       "missing_originals": [
-        "BF1734"
+        "BF1734",
+        "SP1791"
       ]
     },
     "fr-5fea33fef493fd3ce52a5fcc": {
@@ -8295,9 +8759,16 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C194",
+        "C199",
+        "C200",
+        "C202",
+        "E117"
+      ],
       "missing_originals": [
-        "BF1734"
+        "BF1734",
+        "SP1791"
       ]
     },
     "fr-5fea33fef493fd3ce52a5fd4": {
@@ -9784,7 +10255,14 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C185",
+        "C186",
+        "C199",
+        "C200",
+        "C202",
+        "E111"
+      ],
       "missing_originals": [
         "BF1734"
       ]
@@ -9802,7 +10280,16 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C182",
+        "C183",
+        "C184",
+        "C185",
+        "C186",
+        "C187",
+        "C188",
+        "E109"
+      ],
       "missing_originals": []
     },
     "fr-60717d48f493fdbcef95472c": {
@@ -9978,7 +10465,12 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C195",
+        "C196",
+        "C204",
+        "E118"
+      ],
       "missing_originals": []
     },
     "fr-608ac0f4f493fdb6da7f9fe9": {
@@ -10010,7 +10502,11 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C197",
+        "C198",
+        "E119"
+      ],
       "missing_originals": []
     },
     "fr-608ac0f5f493fdb6da7fa09d": {
@@ -11199,7 +11695,11 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C203",
+        "C204",
+        "E120"
+      ],
       "missing_originals": []
     },
     "fr-637ba15cf493fd07b179f033": {
@@ -11622,7 +12122,15 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C189",
+        "C190",
+        "C191",
+        "C192",
+        "C199",
+        "C201",
+        "E113"
+      ],
       "missing_originals": []
     },
     "fr-6426909ff493fd6e93a954a3": {
@@ -12077,7 +12585,14 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C189",
+        "C190",
+        "C191",
+        "C192",
+        "C201",
+        "E113"
+      ],
       "missing_originals": []
     },
     "fr-64d9d7e2f493fd1c4c799cd9": {
@@ -16102,7 +16617,11 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C183",
+        "C184",
+        "E110"
+      ],
       "missing_originals": []
     },
     "fr-685a329d86557483f7a1bc05": {
@@ -16118,7 +16637,14 @@
       "transcription_quality": "Record details, including provider credits. No image examined.",
       "original_status": "Register image not in this capture",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C187",
+        "C188",
+        "C199",
+        "C200",
+        "C201",
+        "E112"
+      ],
       "missing_originals": [
         "BF1734"
       ]
@@ -20327,6 +20853,22 @@
         "MONK1840"
       ]
     },
+    "fry-donington": {
+      "title": "Donington or Priors Salford in the Worcester probate calendar",
+      "file": "sources/archives/worcestershire/fry-donington.pdf",
+      "markdown": "sources/archives/worcestershire/fry-donington.md",
+      "sha256": "80733de83f0322242d20b36b9ad5bbb4c653c94d8f3390be0af5a79856dbe7f1",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://archive.org/details/calendarofwillsa31chur",
+      "lookup_url": "https://archive.org/details/calendarofwillsa31chur",
+      "transcription_quality": "Selected facts read from the printed calendar images. Not the underlying probate manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "genuki-census-1841-date": {
       "title": "GENUKI · England and Wales census dates · 1841",
       "file": "sources/census/genuki-census-1841-date.txt",
@@ -21656,6 +22198,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "midland-b409d-salford": {
+      "title": "Worcestershire Marriage Index • Salford and nearby parishes",
+      "file": "sources/guides/midland-b409d-salford.txt",
+      "markdown": "sources/guides/midland-b409d-salford.md",
+      "sha256": "468405f982ed03ffa4e235122d2f277da409ae9a4749def7c9ce16f171b23fca",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/B409D-WOR_Marriages-Locations.pdf",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "midland-b409d-stratford": {
       "title": "Midland Ancestors · B409D · Stratford, Alcester, Bidford and Yardley coverage",
       "file": "sources/guides/midland-b409d-stratford.txt",
@@ -21671,6 +22229,40 @@
       "preservation": "local file",
       "cited_by": [],
       "missing_originals": []
+    },
+    "midland-b409d-studley": {
+      "title": "Worcestershire marriage index · Warwickshire places and the Alcester Quaker meeting",
+      "file": "sources/guides/midland-b409d-studley.txt",
+      "markdown": "sources/guides/midland-b409d-studley.md",
+      "sha256": "43ebae8214a62555b083dfc1c49b0d469886fea308411a7f0119c21bf0699efa",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/B409D-WOR_Marriages-Locations.pdf",
+      "lookup_url": null,
+      "transcription_quality": "Factual extract from the published index. No original manuscript examined.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "midland-cleeve-i336d": {
+      "title": "St Andrew’s, Cleeve Prior • monumental inscriptions I336D",
+      "file": "sources/archives/worcestershire/midland-cleeve-i336d.txt",
+      "markdown": "sources/archives/worcestershire/midland-cleeve-i336d.md",
+      "sha256": "a3e560849aef4b1c8314e1fd89d649ca7d8056d8b62f4286e7a842044a4a1a75",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/Cleeve-Prior-I336D",
+      "lookup_url": "https://midland-ancestors.shop/Cleeve-Prior-I336D",
+      "transcription_quality": "Checked factual extract of the public guide. Manuscripts unseen.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": [
+        "CP1787"
+      ]
     },
     "midland-hartlebury-1724-1754": {
       "title": "Midland Ancestors • Hartlebury St James, 1724–54",
@@ -21742,6 +22334,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "midland-kenilworth-booden": {
+      "title": "Midland Ancestors · Kenilworth Booden pointers",
+      "file": "sources/guides/midland-kenilworth-booden.txt",
+      "markdown": "sources/guides/midland-kenilworth-booden.md",
+      "sha256": "67a488d1553aef86676c3757107e8ada60b9638e9029b06f75a2dd666be2bf0a",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual locators from searchable text of WCROWAR, SurnamesB.pdf. Originals not examined.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "midland-kinlet-licences": {
       "title": "Midland Ancestors · Margaret Houghton and related Worcestershire index leads",
       "file": "sources/guides/midland-kinlet-licences.txt",
@@ -21785,6 +22393,22 @@
       "original_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
       "lookup_url": null,
       "transcription_quality": "Selected facts from text extracted from the BMSGH 2020 free name files. Original monuments and full transcripts not inspected.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "midland-mi-phillips": {
+      "title": "Phillips · Alcester and comparison of monumental inscriptions",
+      "file": "sources/guides/midland-mi-phillips.txt",
+      "markdown": "sources/guides/midland-mi-phillips.md",
+      "sha256": "e89cfdec55dc3e4af1036f13f090ebe29eb8de9b2de72740b08448633d386d60",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/V987D-MI_Index.zip",
+      "lookup_url": null,
+      "transcription_quality": "Factual extract from the published index. No original manuscript examined.",
       "original_status": "Reference material only",
       "preservation": "local file",
       "cited_by": [],
@@ -21841,6 +22465,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "midland-warp1157d": {
+      "title": "Morton Bagot register guide",
+      "file": "sources/guides/midland-warp1157d.txt",
+      "markdown": "sources/guides/midland-warp1157d.md",
+      "sha256": "bba5276c60c48102d802a57e56e0327c2cbd0bfa42c0780ec1b9602cb5b277f5",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/WARP1157D",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "midland-warp1187d": {
       "title": "Spernall register volumes",
       "file": "sources/guides/midland-warp1187d.txt",
@@ -21887,6 +22527,26 @@
       "original_status": "Reference material only",
       "preservation": "local file",
       "cited_by": [],
+      "missing_originals": []
+    },
+    "midland-witton-monks": {
+      "title": "Midland Ancestors · Witton register locators",
+      "file": "sources/guides/midland-witton-monks.txt",
+      "markdown": "sources/guides/midland-witton-monks.md",
+      "sha256": "8774bfbe64196a6d9052e4795512cbf9f8ab9db9d7a933068e22fdaecacb5f1a",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/V991D-Burials.zip",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual locators from the searchable text of SurnamesH.pdf and SurnamesM.pdf. Originals not examined.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [
+        "E121",
+        "E122",
+        "E123"
+      ],
       "missing_originals": []
     },
     "midland-worbmb-1723": {
@@ -22198,6 +22858,22 @@
       "missing_originals": [
         "MA1696"
       ]
+    },
+    "peck-grice-1896": {
+      "title": "Peck’s Circular · Birmingham ironfoundry on Lower Fazeley Street, 1896–97",
+      "file": "sources/printed/catalogues/peck-grice-1896.pdf",
+      "markdown": "sources/printed/catalogues/peck-grice-1896.md",
+      "sha256": "b80839906741a7df605d250d51970908bb0057056a4e814e276a070f73ca7403",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://leicester.contentdm.oclc.org/digital/api/collection/p16445coll4/id/339980/download",
+      "lookup_url": null,
+      "transcription_quality": "Selected entry and title visually verified against the scan.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
     },
     "phillimore-bradley-1767": {
       "title": "Bradley · William Abell and Mary Houghton in print",
@@ -22835,6 +23511,22 @@
       "lookup_url": null,
       "transcription_quality": "Derived research output",
       "original_status": "Working copy retained",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "rushock-dolphin-1803": {
+      "title": "Rushock settlement examination • James Dolphin",
+      "file": "sources/archives/worcestershire/rushock-dolphin-1803.txt",
+      "markdown": "sources/archives/worcestershire/rushock-dolphin-1803.md",
+      "sha256": "1de0bcbbc5ec40715fb9276a7135b601b59c144e4d0b9a5936accb91ecef8515",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=13114%2f1%2f3%2f4",
+      "lookup_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=13114%2f1%2f3%2f4",
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Underlying document not in this capture",
       "preservation": "local file",
       "cited_by": [],
       "missing_originals": []
@@ -31416,6 +32108,7 @@
         "C034",
         "C164",
         "C165",
+        "C200",
         "E027",
         "E033",
         "E034",
@@ -31425,6 +32118,22 @@
         "SP1759",
         "AR1756"
       ]
+    },
+    "vch-alcester-baptists": {
+      "title": "Alcester Baptist membership outside town",
+      "file": "sources/guides/vch-alcester-baptists.txt",
+      "markdown": "sources/guides/vch-alcester-baptists.md",
+      "sha256": "a181ec5777bf75c0d004c9febeeafd3f9dca1fc7f3fad585d328efdf04a21ccb",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.british-history.ac.uk/vch/warks/vol3/pp8-22",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
     },
     "vch-arrow": {
       "title": "Arrow in the Victoria County History",
@@ -31512,6 +32221,24 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "vch-cleeve": {
+      "title": "Cleeve Prior • the parish books and Marlcliff",
+      "file": "sources/archives/worcestershire/vch-cleeve.txt",
+      "markdown": "sources/archives/worcestershire/vch-cleeve.md",
+      "sha256": "db0f3e536da5e480231c54c9143e492a1c46540e24d75d023a30971bf7f16d79",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.british-history.ac.uk/vch/worcs/vol3/pp308-312",
+      "lookup_url": "https://www.british-history.ac.uk/vch/worcs/vol3/pp308-312",
+      "transcription_quality": "Checked factual extract of the public guide. Manuscripts unseen.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": [
+        "CP1787"
+      ]
+    },
     "vch-coughton-patronage": {
       "title": "Coughton · patronage, parish records and Catholic community",
       "file": "sources/archives/warwickshire/vch-coughton-patronage.txt",
@@ -31524,6 +32251,22 @@
       "lookup_url": "https://www.british-history.ac.uk/vch/warks/vol3/pp74-86",
       "transcription_quality": "Short factual extract of published index or guide. No manuscript examined.",
       "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "vch-donington-field": {
+      "title": "The earlier spelling of Dunnington in Salford Priors",
+      "file": "sources/guides/vch-donington-field.txt",
+      "markdown": "sources/guides/vch-donington-field.md",
+      "sha256": "36989c8d6ffa9e5e94ef07ab06aec20aaeebd3bb481e8a34d8487e9d519df5ff",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.british-history.ac.uk/vch/warks/vol3/pp155-165",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Reference material only",
       "preservation": "local file",
       "cited_by": [],
       "missing_originals": []
@@ -31658,6 +32401,22 @@
       "lookup_url": null,
       "transcription_quality": "Selected facts and record reference from the printed parish history.",
       "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "vch-studley-chapels": {
+      "title": "Studley · chapel chronology",
+      "file": "sources/archives/warwickshire/vch-studley-chapels.txt",
+      "markdown": "sources/archives/warwickshire/vch-studley-chapels.md",
+      "sha256": "06b1b42114c392a5a6506383761392cb639953c8617bbf8c056f791cc72d2ab3",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.british-history.ac.uk/vch/warks/vol3/pp175-187",
+      "lookup_url": "https://www.british-history.ac.uk/vch/warks/vol3/pp175-187",
+      "transcription_quality": "Selected facts from the edited local history.",
+      "original_status": "Underlying document not in this capture",
       "preservation": "local file",
       "cited_by": [],
       "missing_originals": []
@@ -31841,6 +32600,106 @@
       "original_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=2648%2F9%2F3%2F5%2F35",
       "lookup_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=2648%2F9%2F3%2F5%2F35",
       "transcription_quality": "Factual extract from the public archive catalogue. The underlying papers were not examined.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "waas-cleeve-award": {
+      "title": "Cleeve Prior • inclosure award of 6 April 1776",
+      "file": "sources/archives/worcestershire/waas-cleeve-award.txt",
+      "markdown": "sources/archives/worcestershire/waas-cleeve-award.md",
+      "sha256": "e9462007cd9e1bc7d02da997d98f88560a47282b26f80fb88f93dbb8d19fd4d0",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=62%2F13",
+      "lookup_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=62%2F13",
+      "transcription_quality": "Checked factual extract of the public guide. Manuscripts unseen.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": [
+        "CP1787"
+      ]
+    },
+    "waas-cleeve-award-copy": {
+      "title": "Cleeve Prior • later copy of 1776 award",
+      "file": "sources/archives/worcestershire/waas-cleeve-award-copy.txt",
+      "markdown": "sources/archives/worcestershire/waas-cleeve-award-copy.md",
+      "sha256": "7660cab31484b0db9deb355a9f99c96e1efae30ebe17f893dd8f1b5ac4c92127",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=1230%2F1%2F1%2F32",
+      "lookup_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=1230%2F1%2F1%2F32",
+      "transcription_quality": "Checked factual extract of the public guide. Manuscripts unseen.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "waas-cleeve-court": {
+      "title": "Worcester Dean and Chapter • manorial summaries and tenancies",
+      "file": "sources/archives/worcestershire/waas-cleeve-court.txt",
+      "markdown": "sources/archives/worcestershire/waas-cleeve-court.md",
+      "sha256": "123436e1c4b538ab1a7044bbc11226cee83115ea8722c624de89af1bc0ecc156",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=1230%2F2%2F2%2F1%2F1",
+      "lookup_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=1230%2F2%2F2%2F1%2F1",
+      "transcription_quality": "Checked factual extract of the public guide. Manuscripts unseen.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "waas-cleeve-lives": {
+      "title": "Cleeve Prior • ages of leaseholders",
+      "file": "sources/archives/worcestershire/waas-cleeve-lives.txt",
+      "markdown": "sources/archives/worcestershire/waas-cleeve-lives.md",
+      "sha256": "4cc6864bab2bbbe4f7bbcfed0fb52ba4f2a8969bb2d34683f655d9cc940e60c8",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=1230%2F2%2F2%2F10",
+      "lookup_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=1230%2F2%2F2%2F10",
+      "transcription_quality": "Checked factual extract of the public guide. Manuscripts unseen.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": [
+        "CP1787"
+      ]
+    },
+    "waas-cleeve-map": {
+      "title": "Cleeve Prior • original map and later reconstruction",
+      "file": "sources/archives/worcestershire/waas-cleeve-map.txt",
+      "markdown": "sources/archives/worcestershire/waas-cleeve-map.md",
+      "sha256": "a463395b30f3fdf28db215759288bc6c4dba17c0f7b8ecc629dc8d3ab3996fb5",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=872%2F17",
+      "lookup_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=872%2F17",
+      "transcription_quality": "Checked factual extract of the public guide. Manuscripts unseen.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "waas-cleeve-mills": {
+      "title": "Cleeve Prior • leases from 1786",
+      "file": "sources/archives/worcestershire/waas-cleeve-mills.txt",
+      "markdown": "sources/archives/worcestershire/waas-cleeve-mills.md",
+      "sha256": "9aad2cbf6ed8dca114ea21645654e86708eca312ef0e52873bf3187bd76ba12b",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=1230%2F2%2F1%2F23",
+      "lookup_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=1230%2F2%2F1%2F23",
+      "transcription_quality": "Checked factual extract of the public guide. Manuscripts unseen.",
       "original_status": "Underlying document not in this capture",
       "preservation": "local file",
       "cited_by": [],
@@ -32780,6 +33639,22 @@
         "SP1742"
       ]
     },
+    "wcro-ann-burials": {
+      "title": "Ann Houghton and potential variants • Warwickshire burial comparisons",
+      "file": "sources/archives/warwickshire/wcro-ann-burials.txt",
+      "markdown": "sources/archives/warwickshire/wcro-ann-burials.md",
+      "sha256": "4df251d852f7bbb41f00c7ebd5808371153d166d70448065469f2482c65f4ce4",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Text extracted from the 26 individual surname index PDFs using pdftotext -layout. Parish and year filters only. Not a transcription of the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "wcro-arrow-name-check": {
       "title": "Arrow, Bidford, Coughton and Salford Priors • namesake checks",
       "file": "sources/archives/warwickshire/wcro-arrow-name-check.txt",
@@ -32794,11 +33669,35 @@
       "original_status": "Underlying document not in this capture",
       "preservation": "local file",
       "cited_by": [
-        "C025"
+        "C025",
+        "C182",
+        "C183",
+        "C184",
+        "C185",
+        "C186",
+        "C187",
+        "C188",
+        "E109"
       ],
       "missing_originals": [
         "AR1756"
       ]
+    },
+    "wcro-arrow-stevens": {
+      "title": "Arrow • Stephens, Stevens and the Huband marriage",
+      "file": "sources/archives/warwickshire/wcro-arrow-stevens.txt",
+      "markdown": "sources/archives/warwickshire/wcro-arrow-stevens.md",
+      "sha256": "2b456823595462e60a8088973ff6cf7ed4d0a27f619de1dd22f980f1d6a77b83",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Text extracted from the 26 individual surname index PDFs using pdftotext -layout. Parish and year filters only. Not a transcription of the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
     },
     "wcro-banns-1787": {
       "title": "Banns and marriage index coverage around Salford Priors, 1786–88",
@@ -32816,6 +33715,22 @@
       "cited_by": [
         "C019"
       ],
+      "missing_originals": []
+    },
+    "wcro-barston-harban": {
+      "title": "Ann Harban and Ann Harbourn • Barston",
+      "file": "sources/archives/warwickshire/wcro-barston-harban.txt",
+      "markdown": "sources/archives/warwickshire/wcro-barston-harban.md",
+      "sha256": "5d4ade4aa76525f857387c588820040762261b975e6b30d4f897b92190a4d026",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Text extracted from the 26 individual surname index PDFs using pdftotext -layout. Parish and year filters only. Not a transcription of the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
       "missing_originals": []
     },
     "wcro-barton-1789": {
@@ -32948,6 +33863,38 @@
       ],
       "missing_originals": []
     },
+    "wcro-bmb-doffin-thomas": {
+      "title": "Warwickshire parish index · Thomas and the Doffin, Daffin and Dophin entries",
+      "file": "sources/archives/warwickshire/wcro-bmb-doffin-thomas.txt",
+      "markdown": "sources/archives/warwickshire/wcro-bmb-doffin-thomas.md",
+      "sha256": "e276e49ddb5ed167374d00daa687a2ef1dfde8ad6151dc1585a49dc686a75b46",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "wcro-bmb-dolphin-great-alne": {
+      "title": "Warwickshire parish index · The Great Alne and Arrow comparisons",
+      "file": "sources/archives/warwickshire/wcro-bmb-dolphin-great-alne.txt",
+      "markdown": "sources/archives/warwickshire/wcro-bmb-dolphin-great-alne.md",
+      "sha256": "43c19e0c7710062abb06df566d7c8904b60e496b02c08457c79732feb15c674e",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "wcro-bmb-dunnington": {
       "title": "Salford Priors · parish index checks for the 1841 households",
       "file": "sources/archives/warwickshire/wcro-bmb-dunnington.txt",
@@ -32991,6 +33938,38 @@
         "BI1787"
       ]
     },
+    "wcro-bmb-horton-morton-bagot": {
+      "title": "Warwickshire parish index · Hester Horton and the Morton Bagot candidates",
+      "file": "sources/archives/warwickshire/wcro-bmb-horton-morton-bagot.txt",
+      "markdown": "sources/archives/warwickshire/wcro-bmb-horton-morton-bagot.md",
+      "sha256": "87f087e491934d3f715c4c4fe50ce1007186bfebc82a0c6f9250ce447249151f",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "wcro-bmb-jelfs-hewans": {
+      "title": "Warwickshire parish index · Candidate Welford lease parties",
+      "file": "sources/archives/warwickshire/wcro-bmb-jelfs-hewans.txt",
+      "markdown": "sources/archives/warwickshire/wcro-bmb-jelfs-hewans.md",
+      "sha256": "84c1380aade50a74c831c344ee5bba66a74b0ccd3ea8d9ec1e86de3d1a815972",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "wcro-bmb-nancey-alternatives": {
       "title": "Warwickshire parish index · Burborough, Dayson and other comparisons",
       "file": "sources/archives/warwickshire/wcro-bmb-nancey-alternatives.txt",
@@ -33023,6 +34002,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "wcro-bmb-rachel-salford": {
+      "title": "Warwickshire parish index · Dofin and Houton comparisons at Salford Priors",
+      "file": "sources/archives/warwickshire/wcro-bmb-rachel-salford.txt",
+      "markdown": "sources/archives/warwickshire/wcro-bmb-rachel-salford.md",
+      "sha256": "46bc57e0d88252a4282bf05ec45474395d9029e787186203cd5a68ea75bc80e8",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "wcro-bmb-s": {
       "title": "Warwickshire parish index · surnames S · selected Salford Priors and nearby entries",
       "file": "sources/archives/warwickshire/wcro-bmb-s.txt",
@@ -33043,6 +34038,22 @@
       "missing_originals": [
         "BI1787"
       ]
+    },
+    "wcro-bmb-shilton-dofin": {
+      "title": "Warwickshire parish index · Mary Dofin and the John Shilton reading",
+      "file": "sources/archives/warwickshire/wcro-bmb-shilton-dofin.txt",
+      "markdown": "sources/archives/warwickshire/wcro-bmb-shilton-dofin.md",
+      "sha256": "1ab1abe9c66a499f31ae37ba837a36b59a2a5d87e048a939af286f37f8b57b66",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
     },
     "wcro-bmb-studley-comparison": {
       "title": "Warwickshire parish index · Studley and neighbouring families",
@@ -33867,6 +34878,27 @@
       "original_status": "Underlying document not in this capture",
       "preservation": "cleaned HTML",
       "cited_by": [],
+      "missing_originals": []
+    },
+    "wcro-daniel-bidford": {
+      "title": "Daniel and variants • Bidford, Arrow, Salford and Alcester",
+      "file": "sources/archives/warwickshire/wcro-daniel-bidford.txt",
+      "markdown": "sources/archives/warwickshire/wcro-daniel-bidford.md",
+      "sha256": "864c9ff2d967936b2889d334569537c6d4a4e972e1feff3571e014bbd61239a5",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Text extracted from the 26 individual surname index PDFs using pdftotext -layout. Parish and year filters only. Not a transcription of the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [
+        "C195",
+        "C196",
+        "C204",
+        "E118"
+      ],
       "missing_originals": []
     },
     "wcro-darling-alne": {
@@ -34978,7 +36010,8 @@
         "E040"
       ],
       "missing_originals": [
-        "BI1787"
+        "BI1787",
+        "SP1791"
       ]
     },
     "wcro-dr0399-40-1-17": {
@@ -35288,6 +36321,44 @@
       "preservation": "local file",
       "cited_by": [],
       "missing_originals": []
+    },
+    "wcro-harbon-baptisms": {
+      "title": "Harbon variants • baptism alternatives for Anne and Richard",
+      "file": "sources/archives/warwickshire/wcro-harbon-baptisms.txt",
+      "markdown": "sources/archives/warwickshire/wcro-harbon-baptisms.md",
+      "sha256": "74ba92fd760407829c96e8aaf6af4bdb8dd4c500748790e25f208c7b523bd81f",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Text extracted from the 26 individual surname index PDFs using pdftotext -layout. Parish and year filters only. Not a transcription of the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [
+        "C202"
+      ],
+      "missing_originals": []
+    },
+    "wcro-harborn-salford": {
+      "title": "Richard Harborn and Thomas Harbone • St Matthew’s, Salford",
+      "file": "sources/archives/warwickshire/wcro-harborn-salford.txt",
+      "markdown": "sources/archives/warwickshire/wcro-harborn-salford.md",
+      "sha256": "f788a297cc7fd17cdcf2d983d984c45d7bd5144a2600bbb56ffab6c10b206849",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Text extracted from the 26 individual surname index PDFs using pdftotext -layout. Parish and year filters only. Not a transcription of the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [
+        "C202"
+      ],
+      "missing_originals": [
+        "SP1791"
+      ]
     },
     "wcro-harvington-huborn-1756": {
       "title": "Harvington • Francis and Mary Huborn, 1756",
@@ -35752,6 +36823,22 @@
         "C173",
         "E104"
       ],
+      "missing_originals": []
+    },
+    "wcro-phillips-studley": {
+      "title": "Warwickshire parish index · The Phillips names around Studley and Coughton",
+      "file": "sources/archives/warwickshire/wcro-phillips-studley.txt",
+      "markdown": "sources/archives/warwickshire/wcro-phillips-studley.md",
+      "sha256": "feee16605e7b0a5e48986d6c8d5c21d8c1ee5352756eae363fb8e4cbd45ce198",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Selected facts extracted by page from the WCRO surname files. No parish image examined.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
       "missing_originals": []
     },
     "wcro-probate-search": {
@@ -36368,6 +37455,22 @@
         "SP1754"
       ]
     },
+    "wcro-salford-john-marriages": {
+      "title": "Warwickshire parish index · Salford Priors marriage names, 1667, 1668 and 1670",
+      "file": "sources/archives/warwickshire/wcro-salford-john-marriages.txt",
+      "markdown": "sources/archives/warwickshire/wcro-salford-john-marriages.md",
+      "sha256": "ac259c1e03ba7e86d980ab13cf78e502aa4291adaa26abeebd7c46e4845e6ac5",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Selected facts extracted by page from the WCRO surname files. No parish image examined.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "wcro-salford-marriage-check": {
       "title": "Salford Priors • 1787 marriage name comparison",
       "file": "sources/archives/warwickshire/wcro-salford-marriage-check.txt",
@@ -36502,6 +37605,38 @@
       "transcription_quality": "Catalogue fields extracted from the Record page.",
       "original_status": "Underlying document not in this capture",
       "preservation": "cleaned HTML",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "wcro-studley-marriage-gap": {
+      "title": "Warwickshire parish index · Studley marriages, 1719 and 1754–92",
+      "file": "sources/archives/warwickshire/wcro-studley-marriage-gap.txt",
+      "markdown": "sources/archives/warwickshire/wcro-studley-marriage-gap.md",
+      "sha256": "5556ffacae544a4712eaff96433d7de7bd3eb8e203e92401ea1390212720de3a",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Selected facts extracted by page from the WCRO surname files. No parish image examined.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "wcro-studley-parish": {
+      "title": "Studley · Nativity of Blessed Virgin Mary parish holdings",
+      "file": "sources/archives/warwickshire/wcro-studley-parish.txt",
+      "markdown": "sources/archives/warwickshire/wcro-studley-parish.md",
+      "sha256": "650e333a6c47761141ea109b6623f2d475e3f1972a4d417ade4156d3ce95ce4c",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=00200",
+      "lookup_url": "https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=00200",
+      "transcription_quality": "Short factual extract of published index or guide. No manuscript examined.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
       "cited_by": [],
       "missing_originals": []
     },
@@ -38736,6 +39871,42 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "worbmb-daniel-cleeve": {
+      "title": "Ann and John Daniel • St Andrew’s, Cleeve Prior",
+      "file": "sources/archives/worcestershire/worbmb-daniel-cleeve.txt",
+      "markdown": "sources/archives/worcestershire/worbmb-daniel-cleeve.md",
+      "sha256": "443b08104bb924ac8394565db4237a14cdb1a8db2c974f274bb618bc7f9b5b97",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "transcription_quality": "WORBMB-D.pdf individual rows checked in text from the PDF. No memorial image seen.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [
+        "C199"
+      ],
+      "missing_originals": [
+        "CP1787"
+      ]
+    },
+    "worbmb-dophin-harman": {
+      "title": "Worcestershire Marriage Index • Thos Dophin, Dolphin and Jane Harman",
+      "file": "sources/archives/worcestershire/worbmb-dophin-harman.txt",
+      "markdown": "sources/archives/worcestershire/worbmb-dophin-harman.md",
+      "sha256": "7c8b5edea642dbed603c5185b6e1e674df5a47184edbf7ba213d4707e3b0f99b",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "transcription_quality": "Selected index facts only.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "worbmb-harborne": {
       "title": "Worcestershire marriage and licence finding aids · Harborne and comparison names",
       "file": "sources/archives/worcestershire/worbmb-harborne.txt",
@@ -38752,11 +39923,43 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "worbmb-huborne-1720": {
+      "title": "Worcestershire • a different reading for the Wickhamford groom?",
+      "file": "sources/archives/worcestershire/worbmb-huborne-1720.txt",
+      "markdown": "sources/archives/worcestershire/worbmb-huborne-1720.md",
+      "sha256": "7d9d6fda05d08f5e99151d2c13364ed889e3470e5abcc22b45a60a8d966e619f",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "transcription_quality": "WORBMB-H, S and C. Selected lines in PDF text, no original images.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "worbmb-jas-darling": {
       "title": "Worcestershire BMB index · Jas Darling, 1749",
       "file": "sources/archives/worcestershire/worbmb-jas-darling.txt",
       "markdown": "sources/archives/worcestershire/worbmb-jas-darling.md",
       "sha256": "1104c3cce5e06001b2d1d68b20dc85d0c8a0e415045821af54167b611e360d62",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "transcription_quality": "Factual extract from the published index. No original manuscript examined.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "worbmb-jos-phillips": {
+      "title": "Phillips · Joseph and Jos in the 1750s and 1760s",
+      "file": "sources/archives/worcestershire/worbmb-jos-phillips.txt",
+      "markdown": "sources/archives/worcestershire/worbmb-jos-phillips.md",
+      "sha256": "a00499bbb67c9f6839873a4a9616ef0b69316201b8caccd6a572ca83ea1a0b42",
       "acquisition_date": "2026-12-26",
       "date_basis": "recorded",
       "verified_date": null,
@@ -38789,6 +39992,22 @@
       "file": "sources/archives/worcestershire/worcester-digest-alcester.pdf",
       "markdown": "sources/archives/worcestershire/worcester-digest-alcester.md",
       "sha256": "9eda1121b8f69e07f6a9362054c6ae131cf025ee2df95124ad08e8f7d5cae375",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://archive.org/download/adigestparishre00commgoog/adigestparishre00commgoog.pdf",
+      "lookup_url": "https://archive.org/download/adigestparishre00commgoog/adigestparishre00commgoog.pdf",
+      "transcription_quality": "Complete public-domain pages extracted from scans. Selected details checked visually.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "worcester-digest-littleton": {
+      "title": "Littleton parish registers · Worcester diocesan survey",
+      "file": "sources/archives/worcestershire/worcester-digest-littleton.pdf",
+      "markdown": "sources/archives/worcestershire/worcester-digest-littleton.md",
+      "sha256": "3f25432963215cca7da0a4a3feb86ca2e75b5242ba4099c5027b20784e0d034c",
       "acquisition_date": "2026-12-26",
       "date_basis": "recorded",
       "verified_date": null,
@@ -38961,7 +40180,8 @@
         "C025",
         "C026",
         "C027",
-        "C169"
+        "C169",
+        "C200"
       ],
       "status": "missing",
       "obtained_as": []
@@ -39417,7 +40637,11 @@
       ],
       "claims": [
         "C023",
-        "C025"
+        "C025",
+        "C199",
+        "C200",
+        "C201",
+        "C202"
       ],
       "status": "missing",
       "obtained_as": []
@@ -39573,6 +40797,43 @@
         "C021",
         "C023",
         "C164"
+      ],
+      "status": "missing",
+      "obtained_as": []
+    },
+    {
+      "id": "CP1787",
+      "question": "Q1",
+      "record": "Cleeve Prior St Andrew’s inscriptions I336D. Read both Daniel entries for 1787, then burials in book ii, ages in BA2602/80 and any named property.",
+      "available_in": [
+        "worbmb-daniel-cleeve",
+        "midland-cleeve-i336d",
+        "vch-cleeve",
+        "bmsgh-cleeve",
+        "waas-cleeve-lives",
+        "waas-cleeve-award"
+      ],
+      "claims": [
+        "C193",
+        "C199",
+        "C204"
+      ],
+      "status": "missing",
+      "obtained_as": []
+    },
+    {
+      "id": "SP1791",
+      "question": "Q1",
+      "record": "Identify Richard Harborn, marriage 1772 and burial 1791 in Salford Priors, and compare his mark or signature with the Bidford marriages of 1760.",
+      "available_in": [
+        "wcro-harborn-salford",
+        "wcro-dr0399-4",
+        "fr-5fea33fef493fd3ce52a5fc4",
+        "fr-5fea33fef493fd3ce52a5fcc"
+      ],
+      "claims": [
+        "C199",
+        "C202"
       ],
       "status": "missing",
       "obtained_as": []

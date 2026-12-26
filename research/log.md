@@ -121,3 +121,9 @@ Added Anne Angel and two likely parental identities. The grant names both parent
 [Handover](../sessions/2026-12-26-16.md) · [Tibbs](investigations/tibbs-family.md) · [Pitt](investigations/pitt-family.md) · [Salford](investigations/salford-names.md) · [Coughton](investigations/coughton-followup.md) · [Diocesan copies](investigations/diocesan-returns.md)
 
 Added the Charles and Hannah household with its overlapping chronology. Tested the names in the older family argument against 499 baptism rows. Located historic coverage for 1693–97 and a possible later Jane marriage. No change to the asserted direct descent.
+
+## 26 December 2026 · Three Ann identities, earlier Salford couples and Birmingham burials
+
+[Handover](../sessions/2026-12-26-17.md) · [Three brides](investigations/three-anns.md) · [Daniel](investigations/cleeve-daniels.md) · [Phillips](investigations/ann-phillips.md) · [Dofin](investigations/rachel-dofin.md) · [Edkins](investigations/edkins.md) · [Monk](investigations/monk-evidence.md)
+
+Mapped the Bidford baptisms and three possible adult identities. Checked 16 weddings, two generations of Stephens and three independent Birmingham burial candidates alongside Robert. Corrected Kinwarton’s printed bundle number from 124A to 124 after rereading p. 114. Great Alne is 124a. The original scan is unchanged.

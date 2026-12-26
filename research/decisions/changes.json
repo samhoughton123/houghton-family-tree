@@ -1082,5 +1082,377 @@
     "subject": "charles-1819",
     "relation": "possibly_same_as",
     "object": "charles"
+  },
+  {
+    "claim": "C182",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "fr-60717d47f493fdbcef9546e7",
+      "wcro-arrow-name-check"
+    ],
+    "reason": "Elisha Hasbon of Wetherly and Alice Hews of Bidford married by banns. The county index gives Harbon. Check the surname and parish in DR0045/2. The 1751 burial and a later Elisha wedding may belong to this couple.",
+    "subject": "elisha-harbon-1727",
+    "relation": "married_to",
+    "object": "alice-hews"
+  },
+  {
+    "claim": "C183",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-685a329a86557483f7a1b9bc",
+      "fr-60717d47f493fdbcef9546e7",
+      "wcro-arrow-name-check"
+    ],
+    "reason": "Thomas Harbon was baptised to Elisha and Alice. Recorded year 1727/28. The parish, parental names and chronology fit the marriage. Both parents are named. The mother’s maiden surname is absent. Linking them to the 1727 spouses requires identifying the groom under different readings.",
+    "subject": "elisha-harbon-1727",
+    "relation": "parent_of",
+    "object": "thomas-harbon-1728"
+  },
+  {
+    "claim": "C184",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-685a329a86557483f7a1b9bc",
+      "fr-60717d47f493fdbcef9546e7",
+      "wcro-arrow-name-check"
+    ],
+    "reason": "Thomas Harbon was baptised to Elisha and Alice. Recorded year 1727/28. The parish, parental names and chronology fit the marriage. Both parents are named. The mother’s maiden surname is absent. Linking them to the 1727 spouses requires identifying the groom under different readings.",
+    "subject": "alice-hews",
+    "relation": "parent_of",
+    "object": "thomas-harbon-1728"
+  },
+  {
+    "claim": "C185",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-60717ab0f493fdbcef953ae9",
+      "fr-60717d47f493fdbcef9546e7",
+      "wcro-arrow-name-check"
+    ],
+    "reason": "Richard Harburn was baptised to Elisha and Alice. The parish, parental names and chronology fit the marriage. Both parents are named. The mother’s maiden surname is absent. Linking them to the 1727 spouses requires identifying the groom under different readings.",
+    "subject": "elisha-harbon-1727",
+    "relation": "parent_of",
+    "object": "richard-harburn-1731"
+  },
+  {
+    "claim": "C186",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-60717ab0f493fdbcef953ae9",
+      "fr-60717d47f493fdbcef9546e7",
+      "wcro-arrow-name-check"
+    ],
+    "reason": "Richard Harburn was baptised to Elisha and Alice. The parish, parental names and chronology fit the marriage. Both parents are named. The mother’s maiden surname is absent. Linking them to the 1727 spouses requires identifying the groom under different readings.",
+    "subject": "alice-hews",
+    "relation": "parent_of",
+    "object": "richard-harburn-1731"
+  },
+  {
+    "claim": "C187",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-685a329d86557483f7a1bc05",
+      "fr-60717d47f493fdbcef9546e7",
+      "wcro-arrow-name-check"
+    ],
+    "reason": "Anne Harburn was baptised to Elisha and Alice. Recorded year 1733/34. The parish, parental names and chronology fit the marriage. Both parents are named. The mother’s maiden surname is absent. Linking them to the 1727 spouses requires identifying the groom under different readings.",
+    "subject": "elisha-harbon-1727",
+    "relation": "parent_of",
+    "object": "anne-harburn-1734"
+  },
+  {
+    "claim": "C188",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-685a329d86557483f7a1bc05",
+      "fr-60717d47f493fdbcef9546e7",
+      "wcro-arrow-name-check"
+    ],
+    "reason": "Anne Harburn was baptised to Elisha and Alice. Recorded year 1733/34. The parish, parental names and chronology fit the marriage. Both parents are named. The mother’s maiden surname is absent. Linking them to the 1727 spouses requires identifying the groom under different readings.",
+    "subject": "alice-hews",
+    "relation": "parent_of",
+    "object": "anne-harburn-1734"
+  },
+  {
+    "claim": "C189",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "fr-6426909ef493fd6e93a9548e",
+      "fr-64d9d7e2f493fd1c4c799cc5"
+    ],
+    "reason": "Joseph Phillips and Ann Harbone, both of Studley, married by banns. The two transcripts refer to one wedding. No ages, parents or earlier surnames supplied.",
+    "subject": "joseph-phillips-1751",
+    "relation": "married_to",
+    "object": "ann-harbone-1751"
+  },
+  {
+    "claim": "C190",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-5c498a19f493fd81a35e3938",
+      "fr-6426909ef493fd6e93a9548e",
+      "fr-64d9d7e2f493fd1c4c799cc5"
+    ],
+    "reason": "William was baptised to Joseph and Ann Phillips. The parish, parental names and chronology fit the marriage. The mother has no maiden name here. There were multiple men named Joseph. Compare the burial of a wife of Joseph in April 1756.",
+    "subject": "joseph-phillips-1751",
+    "relation": "parent_of",
+    "object": "william-phillips-1755"
+  },
+  {
+    "claim": "C191",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-5c498a19f493fd81a35e3938",
+      "fr-6426909ef493fd6e93a9548e",
+      "fr-64d9d7e2f493fd1c4c799cc5"
+    ],
+    "reason": "William was baptised to Joseph and Ann Phillips. The parish, parental names and chronology fit the marriage. The mother has no maiden name here. There were multiple men named Joseph. Compare the burial of a wife of Joseph in April 1756.",
+    "subject": "ann-harbone-1751",
+    "relation": "parent_of",
+    "object": "william-phillips-1755"
+  },
+  {
+    "claim": "C192",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-6426909ef493fd6e93a9548e",
+      "fr-64d9d7e2f493fd1c4c799cc5",
+      "fr-5c498a19f493fd81a35e3938",
+      "fr-5c03d737f493fdac4f93b45d",
+      "fr-5c03d738f493fdac4f93b48c"
+    ],
+    "reason": "Joseph’s wife Ann was buried in their stated parish, 130 days after a baptism naming Joseph and Ann Phillips there. No age or birth surname appears. Another Joseph, also a labourer, had a wife Mary who died in 1757. This burial predates the Arrow wedding by 73 days.",
+    "subject": "ann-harbone-1751",
+    "relation": "possibly_same_as",
+    "object": "ann-phillips-1756"
+  },
+  {
+    "claim": "C193",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "fr-5fea33fef493fd3ce52a5fc4"
+    ],
+    "reason": "John Daniel married Ann Harbon, both of Bidford. Witnesses Thomas Fisher and Richard Harbon. The witnesses do not establish the bride’s parents or her connection to Alice.",
+    "subject": "john-daniel-1760",
+    "relation": "married_to",
+    "object": "ann-harbon-1760"
+  },
+  {
+    "claim": "C194",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "fr-5fea33fef493fd3ce52a5fcc"
+    ],
+    "reason": "John Smith of Hinton married Alice Harbon of Bidford. Witnesses Thomas Fisher and Richard Harbon. Hinton needs a county. Look for the return of banns and an identification of Alice’s family.",
+    "subject": "john-smith-1760",
+    "relation": "married_to",
+    "object": "alice-harbon-1760"
+  },
+  {
+    "claim": "C195",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-608ac0f2f493fdb6da7f9f09",
+      "wcro-daniel-bidford",
+      "fr-5fea33fef493fd3ce52a5fc4"
+    ],
+    "reason": "Richard was baptised to John and Ann Daniel. The transcript queries the surname. The parish, parental names and chronology fit the marriage. The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names.",
+    "subject": "john-daniel-1760",
+    "relation": "parent_of",
+    "object": "richard-daniel-1764"
+  },
+  {
+    "claim": "C196",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-608ac0f2f493fdb6da7f9f09",
+      "wcro-daniel-bidford",
+      "fr-5fea33fef493fd3ce52a5fc4"
+    ],
+    "reason": "Richard was baptised to John and Ann Daniel. The transcript queries the surname. The parish, parental names and chronology fit the marriage. The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names.",
+    "subject": "ann-harbon-1760",
+    "relation": "parent_of",
+    "object": "richard-daniel-1764"
+  },
+  {
+    "claim": "C197",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-608ac0f4f493fdb6da7fa04f",
+      "fr-5fea33fef493fd3ce52a5fc4"
+    ],
+    "reason": "Ann was baptised to John and Ann Daniel. The parish, parental names and chronology fit the marriage. The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names.",
+    "subject": "john-daniel-1760",
+    "relation": "parent_of",
+    "object": "ann-daniel-1767"
+  },
+  {
+    "claim": "C198",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "fr-608ac0f4f493fdb6da7fa04f",
+      "fr-5fea33fef493fd3ce52a5fc4"
+    ],
+    "reason": "Ann was baptised to John and Ann Daniel. The parish, parental names and chronology fit the marriage. The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names.",
+    "subject": "ann-harbon-1760",
+    "relation": "parent_of",
+    "object": "ann-daniel-1767"
+  },
+  {
+    "claim": "C199",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "weak",
+    "sources": [
+      "fr-685a329d86557483f7a1bc05",
+      "fr-60717ab0f493fdbcef953ae9",
+      "fr-5fea33fef493fd3ce52a5fc4",
+      "fr-5fea33fef493fd3ce52a5fcc",
+      "worbmb-daniel-cleeve",
+      "fr-001",
+      "fr-6426909ef493fd6e93a9548e"
+    ],
+    "reason": "The child and bride belong to Bidford. A Richard with the same parents was baptised in 1731. A Richard Harbon witnessed both adjacent Harbon marriages in 1760. No relationship stated for Richard. The definite 1756 marriage and earlier Studley bride give other possible identities. Seek married daughters in an estate and the exact text of the 1787 Cleeve Prior inscriptions.",
+    "subject": "anne-harburn-1734",
+    "relation": "possibly_same_as",
+    "object": "ann-harbon-1760"
+  },
+  {
+    "claim": "C200",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "unproven",
+    "sources": [
+      "fr-685a329d86557483f7a1bc05",
+      "fr-001",
+      "thomas-profile",
+      "fr-5fea33fef493fd3ce52a5fc4",
+      "fr-5fea33fef493fd3ce52a5fcc",
+      "fr-60717ab0f493fdbcef953ae9"
+    ],
+    "reason": "The family profile assigns 1733 to the Arrow bride. Anne’s baptism was January 1733/34, modern year 1734. Age and region fit. No parent in the wedding transcription. The profile could be relying on this very baptism. The Bidford witness evidence fits another bride. This identity would still leave C023 open.",
+    "subject": "anne-harburn-1734",
+    "relation": "possibly_same_as",
+    "object": "ann"
+  },
+  {
+    "claim": "C201",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "unproven",
+    "sources": [
+      "fr-685a329d86557483f7a1bc05",
+      "fr-6426909ef493fd6e93a9548e",
+      "fr-64d9d7e2f493fd1c4c799cc5",
+      "fr-5fea33fef493fd3ce52a5fc4"
+    ],
+    "reason": "The Coughton bride has a compatible name and could have been about seventeen at marriage. The couple came from Studley. Nothing in the wedding identifies a Bidford parent. The possible burial in 1756 concerns the adult, without naming her parents.",
+    "subject": "anne-harburn-1734",
+    "relation": "possibly_same_as",
+    "object": "ann-harbone-1751"
+  },
+  {
+    "claim": "C202",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "weak",
+    "sources": [
+      "fr-60717ab0f493fdbcef953ae9",
+      "fr-5fea33fef493fd3ce52a5fc4",
+      "fr-5fea33fef493fd3ce52a5fcc",
+      "wcro-harbon-baptisms",
+      "wcro-harborn-salford"
+    ],
+    "reason": "The name, parish and age fit. The witness appears in successive marriages, each involving a Harbon bride. Compare the signatures, then check the 1772 Salford groom and 1791 burial. Another adult could have witnessed either wedding. Neither gives a relationship.",
+    "subject": "richard-harburn-1731",
+    "relation": "possibly_same_as",
+    "object": "richard-harbon-witness-1760"
+  },
+  {
+    "claim": "C203",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "fr-5f23ddcbf493fda432268d30",
+      "fr-634a8f8af493fd00e5607943"
+    ],
+    "reason": "Richard Daniel and Ann Horton married by licence. Mary Dickins and Thomas Heming witnessed. Look for the licence papers. The two readings describe one wedding.",
+    "subject": "richard-daniel-1790",
+    "relation": "married_to",
+    "object": "ann-horton-1790"
+  },
+  {
+    "claim": "C204",
+    "date": "2026-12-26",
+    "session": "2026-12-26-17.md",
+    "from": null,
+    "to": "unproven",
+    "sources": [
+      "fr-608ac0f2f493fdb6da7f9f09",
+      "wcro-daniel-bidford",
+      "fr-5f23ddcbf493fda432268d30",
+      "fr-634a8f8af493fd00e5607943"
+    ],
+    "reason": "The Bidford child would have been about 26 in July 1790. Both places are local. The marriage gives no named parent. Compare the licence with any age, family or address on the Alcester burial indexed in 1844. No direct connection yet.",
+    "subject": "richard-daniel-1764",
+    "relation": "possibly_same_as",
+    "object": "richard-daniel-1790"
   }
 ]

@@ -1,5 +1,7 @@
 # Which Ann married Thomas at Arrow?
 
+[Anne Harburn and the three brides](three-anns.md) · [The 1756 Studley burial](ann-phillips.md) · [The Daniel memorials](cleeve-daniels.md)
+
 [Richard and Elizabeth of Oversley](sambourn-arrow.md) · [Ann, Elisha and probate](salford-probate.md)
 
 26 December 2026 · [Marriage C025](claims/C025.md) · [Mother C023](claims/C023.md) · [Groom’s origins](q4.md) · [1759 baptism](q1.md)
@@ -45,3 +47,17 @@
 [Richard Houghton married Elizabeth Barfort on 20 July 1755](../../sources/freereg/entries/fr-5ed233ddf493fdb0aab102ec.md). The transcript reports their signatures as **Houten** and **Berford**. This is direct evidence of different surname spellings within one record. Compare [Richard Howton as a witness in 1758](../../sources/freereg/entries/fr-5ed233e2f493fdb0aab10345.md) and [Richard Houton as a witness in 1762](../../sources/freereg/entries/fr-5f23ddd4f493fda432268de2.md). Neither entry identifies a relative.
 
 [Richard Houghton married Lydia Reeves by licence on 18 October 1759](../../sources/freereg/entries/fr-5ed233e7f493fdb0aab103a6.md). In 1770 [Richd and Lydia Houghton witnessed the marriage of John Merryman and Olive Reeve](../../sources/freereg/entries/fr-5f23dddff493fda432268ecd.md). That pairing is a better way to identify the later Richard than the shared surname. Compare signatures, seek a burial for Elizabeth and check the 1759 groom’s status. Neither Richard has been shown to be Thomas’s brother.
+
+## Could the 1782 widow have been Ann Round?
+
+[James Huband married Anne Stevens by licence on 18 June 1782 at Arrow](../../sources/freereg/entries/fr-5f23ddebf493fda432268ff8.md). He was a bachelor and she a widow. The missing husband is the key to identifying the bride.
+
+- Richard and Anne Stephens had a [Richard baptised on 7 November 1775](../../sources/freereg/entries/fr-685a219a86557483f797ab9b.md). Two readings of a September 1776 burial disagree on [11 September](../../sources/freereg/entries/fr-63372c85f493fd2e6fa1d703.md) or [21 September](../../sources/freereg/entries/fr-685a22c086557483f7983556.md). **Both say son of Richard and Anne**. This entry cannot be used as the death of the father in that household. Neither reading gives the mother’s birth surname.
+- [Ferdinando Stephens married Anne Harris on 29 September 1774](../../sources/freereg/entries/fr-5f23dde6f493fda432268f7a.md). The [Arrow index](../../sources/archives/warwickshire/wcro-arrow-stevens.md) has a Ferdinando Stevens burial in 1781. This offers an alternative widow for the 1782 wedding. Read status on the burial and licence before assigning it. The 1774 and 1782 brides both made a mark, which provides little discrimination.
+- A [Ferdinando Stevens witnessed a marriage in 1754](../../sources/freereg/entries/fr-5ed233daf493fdb0aab102be.md), then the same name appears at [William Mansel’s](../../sources/freereg/entries/fr-5ed233e7f493fdb0aab1039d.md) and [Richard Houghton’s](../../sources/freereg/entries/fr-5ed233e7f493fdb0aab103a6.md) weddings on 18 October 1759. The witness could belong to an older generation. Repetition makes him a poor basis for inferring kinship with either groom.
+
+## A spelling test across the county line
+
+The [Badsey Society’s Wickhamford entry 153](../../sources/archives/worcestershire/badsey-wickhamford-1720.md) records **John Hulborne of Bidford and Anne Stephens** on 24 April 1720. The [county finding aid](../../sources/archives/worcestershire/worbmb-huborne-1720.md) has John **Huborne** and Anne Stephens among 1720 marriages. It does not supply a parish or spouse. Entry 161 records Richard Clark and Sarah Howton in January 1728 as displayed. Preserve the displayed year until the register heading is checked.
+
+A [Bidford baptism search](../../sources/freereg/searches/search-arrow13-anne17281738bfbai.md) for Anne, including family members, returns James Huband on 2 July 1730. This suggests an Anne in an indexed family field. It does not name a father in the results table. Check the entry before connecting these people. Neither the 1720 pairing nor the 1782 widow establishes a connection between Richard Stephens and the 1756 Harbone bride.

@@ -29,7 +29,7 @@ export function SalfordSummary({ compare }) {
   </section>
 }
 
-export default function Salford({ close, inspect, child }) {
+export default function Salford({ close, inspect, child, brides }) {
   const ref = useRef(null)
   useEffect(() => {
     const el = ref.current
@@ -64,7 +64,7 @@ export default function Salford({ close, inspect, child }) {
               <h3>Thomas Houghton &amp; Ann Harbourne</h3>
               <p>The <a href="https://www.freereg.org.uk/search_records/5ed233dff493fdb0aab10317/thomas-houghton-ann-harbone-marriage-warwickshire-arrow-1756-06-27" target="_blank" rel="noreferrer">Holy Trinity transcription</a> spells her name <b>Ann Harbone</b>. The date fits a child born three years later. The entry gives no link to Salford Priors.</p>
               <p>The <Source path="sources/family/thomas-profile.md#page-1">family profile</Source> assigns a son Thomas to this couple. The <Source path="sources/family/testimony.md#ann-harbourne">family recollection</Source> supports the marriage. The book names Mary as mother.</p>
-              <p><Source path="research/investigations/arrow-witnesses.md">Compare three possible brides</Source>. Richard Harbon witnessed Ann’s 1760 Bidford wedding to John Daniel. The 1733/34 baptism could belong to her. The two witnesses at Arrow in 1756 may have married each other in 1760.</p>
+              <p>The <Source path="research/investigations/arrow-witnesses.md">two Arrow witnesses</Source> may have married each other in 1760. Neither is identified as Ann’s relative.</p>
               <div className="case-links"><Link id="C025" inspect={inspect}>Marriage</Link><Link id="C023" inspect={inspect}>Motherhood</Link></div>
             </section>
           </div>
@@ -87,6 +87,15 @@ export default function Salford({ close, inspect, child }) {
               <p>Look for ages, occupations, addresses, previous marriages and the person who guaranteed the bond. A guarantor could be a friend or relative. The <Source path="sources/guides/worcester-marriage-licences.md">archive guide</Source> explains why these papers often outlast the licence.</p>
             </section>
           </div>
+          <section className="case-child">
+            <div className="case-label">Which bride was Elisha and Alice’s daughter?</div>
+            <h3>Anne Harburn · Bidford, 1733/34</h3>
+            <p><Link id="C201" inspect={inspect}>1751 · Ann Harbone</Link> married Joseph Phillips. <Source path="research/investigations/ann-phillips.md">His wife may have died</Source> 73 days before the Arrow wedding.</p>
+            <p><Link id="C200" inspect={inspect}>1756 · Ann Harbone</Link> married Thomas Houghton. Her age would fit. Neither parent is named.</p>
+            <p><Link id="C199" inspect={inspect}>1760 · Ann Harbon</Link> married John Daniel. <Source path="research/investigations/three-anns.md">Richard Harbon witnessed two weddings</Source> nine days apart. Was he Anne’s brother?</p>
+            <p><Source path="research/investigations/cleeve-daniels.md">Ann and John Daniel appear in a 1787 memorial index at Cleeve Prior</Source>. Their ages are unknown.</p>
+            <button onClick={brides}>Compare the three brides in the tree <GitFork size={15} /></button>
+          </section>
           <p><b>Who died before 1759?</b> At Salford Priors the <Source path="sources/archives/warwickshire/wcro-bmb-h.md">index lists burials</Source> for Mary Houghton in 1748 and Ann Houghton in 1757. Look for the day and a named spouse in DR0399/2. Neither woman has been identified. <Source path="research/investigations/coughton-followup.md">Mary’s timeline</Source> · <Source path="research/investigations/salford-names.md">Earlier Salford families</Source></p>
           <div className="case-impact"><b>What could change?</b> If Mary Derling was the mother, we must check whether the 1748 and 1756 grooms were different men or one man who remarried. Reassess the <Link id="C027" inspect={inspect}>Bayton link</Link> before tracing back through William, Margaret or Richard. Ann Peters belongs to a separate, earlier hypothesis.</div>
           <h3 className="case-next">The two records we need most</h3>

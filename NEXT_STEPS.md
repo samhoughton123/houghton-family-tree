@@ -4,7 +4,7 @@
 
 **Highest priority awaiting access · [Salford Priors parents and the Coughton licence](research/investigations/q1.md)**
 
-Obtain the St Matthew’s baptism opening in Salford Priors DR0399/2 for November 1759. Compare households in 1754–71 and DR0399/3 to 1782. Seek the 1748 Howton and Derling licence papers in parallel.
+Obtain the St Matthew’s baptism opening in Salford Priors DR0399/2 for November 1759. Compare households in 1754–71 and DR0399/3 to 1782. Seek the 1748 Howton and Derling licence papers in parallel. Compare the competing Bidford bride using Richard’s signatures and the two 1787 Cleeve Prior Daniel inscription entries.
 
 The index gives the year only. The original entry and 1748 bond and allegation are outstanding. Resume with DR0399/2 microfilm, authorised WARP1264D images or a surviving bishop’s transcript.
 

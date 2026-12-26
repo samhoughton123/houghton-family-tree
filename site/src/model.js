@@ -88,6 +88,27 @@ const labels = {
   'thomas-bayton': ['Father · 1726–32', 'Bayton'],
   'thomas-salford': ['Father? · 1759', 'Salford Priors'],
   'thomas-1759': ['Child · 1759', 'Salford Priors'],
+  ann: ['Bride · 1756', 'Arrow · Harbone'],
+  'anne-harburn-1734': ['Bapt. 1733/34', 'Bidford'],
+  'ann-harbone-1751': ['Bride · 1751', 'Coughton · of Studley'],
+  'joseph-phillips-1751': ['Groom · 1751', 'Coughton · of Studley'],
+  'ann-phillips-1756': ['Buried 15 Apr 1756', 'Studley'],
+  'william-phillips-1755': ['Bapt. 1755', 'Studley'],
+  'ann-harbon-1760': ['Bride · 1 Nov 1760', 'Bidford'],
+  'john-daniel-1760': ['Groom · 1 Nov 1760', 'Bidford'],
+  'alice-harbon-1760': ['Bride · 10 Nov 1760', 'Bidford'],
+  'john-smith-1760': ['Groom · 10 Nov 1760', 'Hinton'],
+  'thomas-harbon-1728': ['Bapt. 1727/28', 'Bidford'],
+  'richard-harburn-1731': ['Bapt. 1731', 'Bidford'],
+  'richard-harbon-witness-1760': ['Witness · 1760', 'Bidford'],
+  'elisha-harbon-1727': ['Groom · 1727', 'Wetherly'],
+  'alice-hews': ['Bride · 1727', 'Bidford'],
+  'richard-daniel-1764': ['Bapt. 1764', 'Bidford'],
+  'ann-daniel-1767': ['Bapt. 1767', 'Bidford'],
+  'richard-daniel-1790': ['Groom · 1790', 'Arrow'],
+  'ann-horton-1790': ['Bride · 1790', 'Arrow'],
+  'charles-1819': ['Groom · 1819', 'Alcester · of Bidford'],
+  'hannah-tibbs': ['Bride · 1819', 'Alcester'],
   'thomas-arrow': ['Groom · 1756', 'Arrow'],
   'john-houton-1729': ['Marriage index · 1729', 'Salford Priors'],
   'rachel-dofin-1729': ['Marriage index · 1729', 'Salford Priors'],
@@ -133,11 +154,14 @@ export function subtitle(id) {
 }
 export function searchPeople(q) {
   const needle = q.toLowerCase().trim()
+  // Give a transcribed alias the same weight as a displayed name. Ties
+  // retain graph order so adding a namesake does not hide a prior match.
   const score = (p) =>
-    [p.name, p.id, ...p.aliases, p.note, ...subtitle(p.id)].findIndex((a) => a.toLowerCase().includes(needle))
+    [[p.name, ...p.aliases], [p.id], [p.note], subtitle(p.id)]
+      .findIndex((fields) => fields.some((a) => a.toLowerCase().includes(needle)))
   return graph.people
     .filter((p) => score(p) >= 0)
-    .sort((a, b) => score(a) - score(b) || a.name.localeCompare(b.name))
+    .sort((a, b) => score(a) - score(b))
 }
 export const sourceRows = (c) => [...c.evidence, ...c.counterevidence]
 export function documents(rows) {

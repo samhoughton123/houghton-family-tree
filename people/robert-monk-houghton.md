@@ -2,7 +2,7 @@
 
 [All people](README.md) · [Family tree](../README.md) · `robert`
 
-Iron moulder, 1872–1936. The 1891 transcript calls Robert a son but marks him married before the 1892 index entry. Check both originals.
+Iron moulder, 1872–1936. The 1891 transcript calls Robert a son but marks him married before the 1892 index entry. Check both originals. A February 1936 burial at Brandwood End supports the family account.
 
 [Illustrated evidence, printed p. 6](../reports/current/houghton-tree-and-bonds.pdf#page=7)
 
@@ -143,6 +143,10 @@ No claim entered in this graph.
 **1891-04-05 · 73 Turner St, Aston**  RG12/2408, folio 110 p. 32. Edward 51, Elizabeth 50, Florence 21, Robert 18, Fred 13, Harry 12 and George 7. Check the M fields for Robert and Florence.  
 [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md)
 
+**1936-02 · Brandwood End Cemetery, Birmingham**  The council’s month and cemetery fit the family history and the 1936 death index. Robert’s middle name is absent in the cemetery listing.  
+[bcc-robert-houghton-1936 · Record 2237942](../sources/civil/bcc-robert-houghton-1936.md) · [bmd-deathrobert1936](../sources/civil/bmd-deathrobert1936.md)
+
 ## Family stories
 
 - [What was a carriage lamp japanner?](../INTERESTING_FACTS.md#what-was-a-carriage-lamp-japanner) · F006
+- [A foundry in Fazeley Street](../INTERESTING_FACTS.md#a-foundry-in-fazeley-street) · F016

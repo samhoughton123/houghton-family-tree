@@ -91,6 +91,16 @@ function wholeTree() {
   row(9, -11.22, 'hannah-tibbs', 'charles-1819')
   row(10, -11.22, 'henry-1820', 'george-1823')
 
+  // Keep marriages on the same row. Identity comparisons cross generations
+  // of records without joining any of the three brides to Elisha as a child.
+  row(4, 5.58, 'elisha-harbon-1727', 'alice-hews')
+  row(5, 5, 'anne-harburn-1734', 'richard-harburn-1731', 'thomas-harbon-1728')
+  row(6, 5, 'ann-harbon-1760', 'john-daniel-1760', 'richard-harbon-witness-1760',
+    'alice-harbon-1760', 'john-smith-1760', 'ann-harbone-1751', 'joseph-phillips-1751')
+  row(7, 5, 'ann-daniel-1767', 'richard-daniel-1764')
+  row(7, 10.9, 'ann-phillips-1756', 'william-phillips-1755')
+  row(8, 6.18, 'richard-daniel-1790', 'ann-horton-1790')
+
   // Keep future additions reachable until their lanes are curated.
   Object.keys(people)
     .filter((id) => !positions[id])
@@ -140,7 +150,18 @@ function family(focus) {
     matches.forEach((id, i) => {
       map[id] = { x: Math.max(...center.map((p) => map[p].x)) + 350 * (1 + i), y: 0 }
     })
-  if (focus === 'thomas-1759') {
+  if (focus === 'anne-harburn-1734') {
+    // One baptism, three identity tests. Each proposed bride remains next to
+    // the spouse actually named in that marriage entry.
+    row(['elisha-harbon-1727', 'alice-hews'], 0, -1, 330)
+    row(['thomas-harbon-1728', focus, 'richard-harburn-1731'], 0, 0, 330)
+    row(['ann-harbone-1751', 'joseph-phillips-1751'], -690, 1, 328)
+    row(['ann', 'thomas-arrow'], 0, 1, 328)
+    row(['ann-harbon-1760', 'john-daniel-1760'], 690, 1, 328)
+    row(['ann-phillips-1756', 'william-phillips-1755'], -690, 2, 328)
+    row(['thomas-1759'], 0, 2)
+    row(['ann-daniel-1767', 'richard-daniel-1764'], 690, 2, 328)
+  } else if (focus === 'thomas-1759') {
     // Show both weddings without drawing an unsupported parental link.
     row(['mary-salford', 'thomas-salford', 'thomas-arrow', 'ann'], 0, -1, 315)
     row(['mary-derling', 'thomas-howton-1748'], -315, -1.76, 315)

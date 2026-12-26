@@ -2,7 +2,7 @@
 
 [All people](README.md) · [Family tree](../README.md) · `edward-child-fred`
 
-Collateral branch of Edward Houghton (edward).
+Family history p. 65 gives 1874. Birth index and census ages favour late 1877.
 
 ## Parents
 
@@ -38,3 +38,6 @@ No claim entered in this graph.
 
 **1891-04-05 · 73 Turner St, Aston**  RG12/2408, folio 110 p. 32. Edward 51, Elizabeth 50, Florence 21, Robert 18, Fred 13, Harry 12 and George 7. Check the M fields for Robert and Florence.  
 [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md)
+
+**1877 Q4 · Birmingham**  Fred Houghton, 6d 20. Ages three in 1881 and thirteen in 1891 favour this over 1874 in the family history. Check the birth or baptism before amending a birth date.  
+[bmd-kids](../sources/civil/bmd-kids.md) · [family-history · Printed pp. 59 and 65](../sources/family/family-history.md#printed-page-Printed pp. 59 and 65) · [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md) · [bmd-deathfred1932](../sources/civil/bmd-deathfred1932.md)

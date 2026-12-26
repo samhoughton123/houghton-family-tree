@@ -33,3 +33,8 @@ No claim entered in this graph.
 ## Possible identity matches
 
 No claim entered in this graph.
+
+## Events
+
+**1870-03 · Witton Cemetery, Birmingham**  Age eight in the civil death index. Compare the newspaper notice naming his father Edward and grandfather James Monk. Verify address and grave before assigning.  
+[bcc-charles-houghton-1870](../sources/civil/bcc-charles-houghton-1870.md) · [midland-witton-monks · Register 39447](../sources/guides/midland-witton-monks.md) · [bmd-cdeath](../sources/civil/bmd-cdeath.md)

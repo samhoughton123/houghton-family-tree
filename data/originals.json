@@ -90,7 +90,8 @@
       "C025",
       "C026",
       "C027",
-      "C169"
+      "C169",
+      "C200"
     ],
     "status": "missing",
     "obtained_as": []
@@ -546,7 +547,11 @@
     ],
     "claims": [
       "C023",
-      "C025"
+      "C025",
+      "C199",
+      "C200",
+      "C201",
+      "C202"
     ],
     "status": "missing",
     "obtained_as": []
@@ -702,6 +707,43 @@
       "C021",
       "C023",
       "C164"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "CP1787",
+    "question": "Q1",
+    "record": "Cleeve Prior St Andrew’s inscriptions I336D. Read both Daniel entries for 1787, then burials in book ii, ages in BA2602/80 and any named property.",
+    "available_in": [
+      "worbmb-daniel-cleeve",
+      "midland-cleeve-i336d",
+      "vch-cleeve",
+      "bmsgh-cleeve",
+      "waas-cleeve-lives",
+      "waas-cleeve-award"
+    ],
+    "claims": [
+      "C193",
+      "C199",
+      "C204"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "SP1791",
+    "question": "Q1",
+    "record": "Identify Richard Harborn, marriage 1772 and burial 1791 in Salford Priors, and compare his mark or signature with the Bidford marriages of 1760.",
+    "available_in": [
+      "wcro-harborn-salford",
+      "wcro-dr0399-4",
+      "fr-5fea33fef493fd3ce52a5fc4",
+      "fr-5fea33fef493fd3ce52a5fcc"
+    ],
+    "claims": [
+      "C199",
+      "C202"
     ],
     "status": "missing",
     "obtained_as": []

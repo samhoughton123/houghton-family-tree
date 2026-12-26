@@ -1,5 +1,7 @@
 # St Matthew’s, Salford Priors
 
+[Anne Harburn and the three brides](three-anns.md) · [The 1756 Studley burial](ann-phillips.md) · [The Daniel memorials](cleeve-daniels.md)
+
 [The 1748 licence, the two Salford burials and land surveys](coughton-followup.md) · [Second copies of parish entries](diocesan-returns.md)
 
 **[Print the visit pack and recording sheet](../../reports/salford/st-matthew-visit.pdf).** **Priority 1** covers the 1759 baptism and 1787 marriage. Page 3 has [earlier register checks](salford-1730.md). **Priority 2** covers parish accounts. For the church payment, ask for DR0399/38 first, then /253 and /254 for the surrounding years. The [preceding book, /37](../../sources/archives/warwickshire/wcro-dr0399-37.md), ends in 1743. If the accounts only show totals, check whether a separate list was tucked into either cover. The book most explicitly labelled for individual rates in the early nineteenth century is [DR0399/63](../../sources/archives/warwickshire/wcro-dr0399-63.md), an overseers’ rate book for 1817–23. The churchwardens’ [1853 rate book](../../sources/archives/warwickshire/wcro-dr0399-34.md) belongs to a later generation.

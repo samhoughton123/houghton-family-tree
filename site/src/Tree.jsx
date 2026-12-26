@@ -55,7 +55,7 @@ export function Oak() {
 
 // Decorative silhouettes only. These are not photographs of the family.
 const female =
-  /^(Anna|Ann|Esther|Eliza|Ethel|Emily|Ellen|Elizabeth|Eliz\.|Elsie|Florence|Diane|Jane|Lizzie|Margaret|Martha|Mary|Nanny|Amy|Minnie|Hannah|Emma|Caroline)\b/
+  /^(Alice|Anne|Anna|Ann|Esther|Eliza|Ethel|Emily|Ellen|Elizabeth|Eliz\.|Elsie|Florence|Diane|Jane|Lizzie|Margaret|Martha|Mary|Nanny|Amy|Minnie|Hannah|Emma|Caroline)\b/
 export function Cameo({ id, size = 56 }) {
   const woman = female.test(people[id].name)
   return (
@@ -189,14 +189,16 @@ function elbow(x1, y1, x2, y2, mid = (y1 + y2) / 2) {
   )
 }
 function Line({ id, data }) {
-  const { selection, filter } = useContext(Controls)
+  const { selection, filter, subject, mode } = useContext(Controls)
   const { src, dst, bus, kind, group, offset, records } = data
   const selected = selection?.type === 'edge' && records.some((c) => c.id === selection.id)
   const faded = filter && group !== filter && !selected
   const { color, dash } = groups[group]
   const horizontal = src.y === dst.y
+  const brideTest = subject === 'anne-harburn-1734' && mode === 'family' &&
+    ['C199', 'C200', 'C201', 'C192'].includes(id)
   const matchLabel = !horizontal && kind === 'possibly_same_as' &&
-    (id === 'C164' || id === 'C165' || (id === 'C020' && src.x === dst.x))
+    (brideTest || id === 'C164' || id === 'C165' || (id === 'C020' && src.x === dst.x))
   const marriage = kind === 'married_to'
   let path,
     x,
@@ -238,7 +240,7 @@ function Line({ id, data }) {
     path = elbow(a.x, start, xx, end, y)
     x = (a.x + xx) / 2
     if (matchLabel) {
-      y = (start + end) / 2
+      if (!brideTest || src.x === dst.x) y = (start + end) / 2
     } else if (Math.abs(a.x - xx) < 56) {
       x = xx
       y = (end + y) / 2
@@ -360,7 +362,8 @@ export default function Tree(props) {
     const area = bounds(group.positions)
     const fit = Math.min((w - 60) / area.w, (h - 178) / area.h, 1.1)
     const important = group.positions[focusRef.current] || group.positions[subject]
-    const full = mode === 'tree' || center || (!all && (area.w > 1500 || w < 720))
+    const compareBrides = mode === 'family' && subject === 'anne-harburn-1734' && w >= 900
+    const full = mode === 'tree' || center || (!all && !compareBrides && (area.w > 1500 || w < 720))
     let scale = all ? fit : full ? Math.min(w / (w < 620 ? 410 : 910), h / 590, 1) : Math.max(fit, 0.5)
     if (mode === 'tree' && !all && !center && w > 720) scale = Math.min(scale, 0.72)
     scale = Math.max(0.055, scale)

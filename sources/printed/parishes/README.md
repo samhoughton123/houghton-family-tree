@@ -6,6 +6,7 @@
 |---|---|---|
 | [Sodington and Coughton · the Blount and Throckmorton licence reference](baronetage-blount-throckmorton.md) | [`baronetage-blount-throckmorton`](baronetage-blount-throckmorton.pdf) | Context |
 | [Chelmarsh · the Walls of Sutton and Margaret Horton](chelmarsh-wall-horton.md) | [`chelmarsh-wall-horton`](chelmarsh-wall-horton.pdf) | Context |
+| [Cleeve Prior • marriages on both sides of the county line](cleeve-prior-marriages.md) | [`cleeve-prior-marriages`](cleeve-prior-marriages.pdf) | Context |
 | [George Houghton of Eatington and George Hawton at Alderminster](george-eatington-alderminster.md) | [`george-eatington-alderminster`](george-eatington-alderminster.pdf) | Context |
 | [Bidford St Laurence · six Houghton baptisms, 1801–12](hunimex-bidford-1800-1812.md) | [`hunimex-bidford-1800-1812`](hunimex-bidford-1800-1812.txt) | [C130](../../../research/claims.md#c130), [C131](../../../research/claims.md#c131), [C132](../../../research/claims.md#c132), [C133](../../../research/claims.md#c133), [C134](../../../research/claims.md#c134), [C135](../../../research/claims.md#c135), [C136](../../../research/claims.md#c136), [C137](../../../research/claims.md#c137) |
 | [Worcestershire · Howton and related marriage searches, including a groom from Salford](lench-howton-marriages.md) | [`lench-howton-marriages`](lench-howton-marriages.pdf) | Context |

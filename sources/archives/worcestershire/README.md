@@ -4,12 +4,19 @@
 
 | Text | Preserved file | Cited by |
 |---|---|---|
+| [Wickhamford • John Hulborne of Bidford and Anne Stephens](badsey-wickhamford-1720.md) | [`badsey-wickhamford-1720`](badsey-wickhamford-1720.txt) | Context |
 | [Bayton • the petition against Daniell Roberts](bayton-petition-1666.md) | [`bayton-petition-1666`](bayton-petition-1666.txt) | Context |
+| [Cleeve Prior • neighbours and surviving copies](bmsgh-cleeve.md) | [`bmsgh-cleeve`](bmsgh-cleeve.txt) | Context |
+| [Hinton on the Green • one possible Hinton in 1760](bmsgh-hinton-green.md) | [`bmsgh-hinton-green`](bmsgh-hinton-green.txt) | Context |
 | [Ecton, 1723 · Warwick deanery and Worcester archdeaconry](ecton-1723-warwick.md) | [`ecton-1723-warwick`](ecton-1723-warwick.pdf) | Context |
+| [Donington or Priors Salford in the Worcester probate calendar](fry-donington.md) | [`fry-donington`](fry-donington.pdf) | Context |
 | [Lloyd, 1788 · a common patron at Salford and Bidford](lloyd-1788-warwick.md) | [`lloyd-1788-warwick`](lloyd-1788-warwick.pdf) | Context |
+| [St Andrew’s, Cleeve Prior • monumental inscriptions I336D](midland-cleeve-i336d.md) | [`midland-cleeve-i336d`](midland-cleeve-i336d.txt) | Context |
 | [Bradley · William Abell and Mary Houghton in print](phillimore-bradley-1767.md) | [`phillimore-bradley-1767`](phillimore-bradley-1767.pdf) | Context |
 | [North and Middle Littleton and Cleeve Prior · Harborne marriages in print](phillimore-harborn.md) | [`phillimore-harborn`](phillimore-harborn.pdf) | Context |
 | [North Piddle · Houghton, Huband and Harburne](phillimore-north-piddle.md) | [`phillimore-north-piddle`](phillimore-north-piddle.pdf) | Context |
+| [Rushock settlement examination • James Dolphin](rushock-dolphin-1803.md) | [`rushock-dolphin-1803`](rushock-dolphin-1803.txt) | Context |
+| [Cleeve Prior • the parish books and Marlcliff](vch-cleeve.md) | [`vch-cleeve`](vch-cleeve.txt) | Context |
 | [Worcestershire Archives • photograph of the Bayton petition](waas-1666-image.md) | [`waas-1666-image`](waas-1666-image.txt) | Context |
 | [Worcestershire Apprentices index · Salford and Bidford checks](waas-apprentices-salford.md) | [`waas-apprentices-salford`](waas-apprentices-salford.txt) | Context |
 | [Worcestershire Archives • Bayton Parish Register Indexes · 2008](waas-bayton-index-14509-5-1.md) | [`waas-bayton-index-14509-5-1`](waas-bayton-index-14509-5-1.html.txt) | Context |
@@ -19,6 +26,12 @@
 | [Worcester Cathedral parish registers on microfilm](waas-cathedral-ba10624.md) | [`waas-cathedral-ba10624`](waas-cathedral-ba10624.txt) | [C171](../../../research/claims.md#c171), [C172](../../../research/claims.md#c172), [E103](../../../research/events.md#e103) |
 | [WAAS · 795.02: BA2336/18(ii) · Consistory Court papers, 1729](waas-causes-1729.md) | [`waas-causes-1729`](waas-causes-1729.txt) | Context |
 | [WAAS · 795.02: BA2336/18(iii) · Consistory Court papers, 1730](waas-causes-1730.md) | [`waas-causes-1730`](waas-causes-1730.txt) | Context |
+| [Cleeve Prior • inclosure award of 6 April 1776](waas-cleeve-award.md) | [`waas-cleeve-award`](waas-cleeve-award.txt) | Context |
+| [Cleeve Prior • later copy of 1776 award](waas-cleeve-award-copy.md) | [`waas-cleeve-award-copy`](waas-cleeve-award-copy.txt) | Context |
+| [Worcester Dean and Chapter • manorial summaries and tenancies](waas-cleeve-court.md) | [`waas-cleeve-court`](waas-cleeve-court.txt) | Context |
+| [Cleeve Prior • ages of leaseholders](waas-cleeve-lives.md) | [`waas-cleeve-lives`](waas-cleeve-lives.txt) | Context |
+| [Cleeve Prior • original map and later reconstruction](waas-cleeve-map.md) | [`waas-cleeve-map`](waas-cleeve-map.txt) | Context |
+| [Cleeve Prior • leases from 1786](waas-cleeve-mills.md) | [`waas-cleeve-mills`](waas-cleeve-mills.txt) | Context |
 | [Worcestershire Archives · Consistory Court papers](waas-consistory-2648-9.md) | [`waas-consistory-2648-9`](waas-consistory-2648-9.txt) | Context |
 | [WAAS · Worcester Consistory Court · Original probate records by year](waas-consistory-packets.md) | [`waas-consistory-packets`](waas-consistory-packets.txt) | Context |
 | [Worcester · Coughton in a 1701 church court entry](waas-coughton-1701.md) | [`waas-coughton-1701`](waas-coughton-1701.txt) | Context |
@@ -43,8 +56,13 @@
 | [Worcestershire · The Littletons parish records](waas-the-littletons.md) | [`waas-the-littletons`](waas-the-littletons.txt) | Context |
 | [WAAS · 795.02 BA2336/21/55 · Inventory citation concerning Richard Walford of Salford](waas-walford-1735.md) | [`waas-walford-1735`](waas-walford-1735.txt) | Context |
 | [Worcestershire · Cleeve, Littleton and Harbon catalogue searches](waas-weethley-queries.md) | [`waas-weethley-queries`](waas-weethley-queries.txt) | Context |
+| [Ann and John Daniel • St Andrew’s, Cleeve Prior](worbmb-daniel-cleeve.md) | [`worbmb-daniel-cleeve`](worbmb-daniel-cleeve.txt) | [C199](../../../research/claims.md#c199) |
+| [Worcestershire Marriage Index • Thos Dophin, Dolphin and Jane Harman](worbmb-dophin-harman.md) | [`worbmb-dophin-harman`](worbmb-dophin-harman.txt) | Context |
 | [Worcestershire marriage and licence finding aids · Harborne and comparison names](worbmb-harborne.md) | [`worbmb-harborne`](worbmb-harborne.txt) | Context |
+| [Worcestershire • a different reading for the Wickhamford groom?](worbmb-huborne-1720.md) | [`worbmb-huborne-1720`](worbmb-huborne-1720.txt) | Context |
 | [Worcestershire BMB index · Jas Darling, 1749](worbmb-jas-darling.md) | [`worbmb-jas-darling`](worbmb-jas-darling.txt) | Context |
+| [Phillips · Joseph and Jos in the 1750s and 1760s](worbmb-jos-phillips.md) | [`worbmb-jos-phillips`](worbmb-jos-phillips.txt) | Context |
 | [Worcestershire Marriage Index · Elizabeth Melen and Charles alternatives · 1825–31](worbmb-melen-1825.md) | [`worbmb-melen-1825`](worbmb-melen-1825.txt) | Context |
 | [1899 register survey · Alcester deanery](worcester-digest-alcester.md) | [`worcester-digest-alcester`](worcester-digest-alcester.pdf) | Context |
+| [Littleton parish registers · Worcester diocesan survey](worcester-digest-littleton.md) | [`worcester-digest-littleton`](worcester-digest-littleton.pdf) | Context |
 | [E. A. Fry · Worcester wills and administrations, 1601–1652 · selected entries](worcester-early-harborne.md) | [`worcester-early-harborne`](worcester-early-harborne.txt) | Context |

@@ -168,3 +168,18 @@ test('The Alcester marriage and the identity of its groom have distinct grades',
   assert.equal(claims.C181.subject, 'charles-1819')
   assert.equal(claims.C181.object, 'charles')
 })
+
+test('One Bidford child can be compared to three separate brides with their own families', () => {
+  const view = layout('family', 'anne-harburn-1734')
+  const visible = view.edges.flatMap((e) => e.data.records.map((c) => c.id))
+  for (const id of ['C182','C187','C188','C189','C192','C025','C023','C193','C199','C200','C201']) {
+    assert.ok(visible.includes(id), id)
+  }
+  assert.deepEqual(['C201','C200','C199'].map((id) => claims[id].object),
+    ['ann-harbone-1751','ann','ann-harbon-1760'])
+  assert.equal(claims.C199.status, 'weak')
+  assert.equal(claims.C200.status, 'unproven')
+  assert.equal(claims.C201.status, 'unproven')
+  assert.ok(searchPeople('Ann Harbone').some((p) => p.id === 'ann-harbone-1751'))
+  assert.ok(searchPeople('Ann Daniel').some((p) => p.id === 'ann-harbon-1760'))
+})

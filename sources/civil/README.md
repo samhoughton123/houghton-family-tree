@@ -4,6 +4,13 @@
 
 | Text | Preserved file | Cited by |
 |---|---|---|
+| [Birmingham City Council · Charles Houghton at Witton Cemetery in 1870](bcc-charles-houghton-1870.md) | [`bcc-charles-houghton-1870`](bcc-charles-houghton-1870.txt) | [E122](../../research/events.md#e122) |
+| [Birmingham City Council · Edward Houghton at Witton Cemetery in 1867](bcc-edward-houghton-1867.md) | [`bcc-edward-houghton-1867`](bcc-edward-houghton-1867.txt) | [E121](../../research/events.md#e121) |
+| [Birmingham City Council · George Houghton at Witton Cemetery in 1903](bcc-george-houghton-1903.md) | [`bcc-george-houghton-1903`](bcc-george-houghton-1903.txt) | [E123](../../research/events.md#e123) |
+| [Birmingham City Council · Houghton burials and cremations in 1914](bcc-houghton-1914.md) | [`bcc-houghton-1914`](bcc-houghton-1914.txt) | Context |
+| [Birmingham City Council · James Monk at Witton Cemetery in 1884](bcc-james-monk-1884.md) | [`bcc-james-monk-1884`](bcc-james-monk-1884.txt) | Context |
+| [Birmingham City Council · Mary Houghton at Witton Cemetery in 1872](bcc-mary-houghton-1872.md) | [`bcc-mary-houghton-1872`](bcc-mary-houghton-1872.txt) | Context |
+| [Birmingham City Council · Robert Houghton at Brandwood End Cemetery in 1936](bcc-robert-houghton-1936.md) | [`bcc-robert-houghton-1936`](bcc-robert-houghton-1936.txt) | [E124](../../research/events.md#e124) |
 | [FreeBMD · Thomas Milward · 1841 Q4](bmd-1841-milward.md) | [`bmd-1841-milward`](bmd-1841-milward.txt) | Context |
 | [FreeBMD · William Houghton and Harriet Milward · 1844 Q2](bmd-1844-milward.md) | [`bmd-1844-milward`](bmd-1844-milward.txt) | Context |
 | [FreeBMD · marriage alternatives · Bromsgrove 1846 Q3](bmd-1846-bromsgrove.md) | [`bmd-1846-bromsgrove`](bmd-1846-bromsgrove.txt) | Context |
@@ -36,15 +43,15 @@
 | [FreeBMD • end=1906 · vol=6d · eq=2 · start=1906 · pgno=625 · sq=2 · type=Births](bmd-bp.md) | [`bmd-bp`](bmd-bp.html.txt) | Context |
 | [FreeBMD · Bridget Spragg · Meriden · 1852](bmd-bridget-meriden.md) | [`bmd-bridget-meriden`](bmd-bridget-meriden.txt) | Context |
 | [FreeBMD · Burb\* births · Alcester · 1838–55](bmd-burbury-births.md) | [`bmd-burbury-births`](bmd-burbury-births.txt) | Context |
-| [FreeBMD • type=Deaths · eq=4 · districtid=428 · districtid=743 · districtid=872 · districtid=241 · surname=Houghton · sq=1 · end=1906 · start=1863](bmd-cdeath.md) | [`bmd-cdeath`](bmd-cdeath.html.txt) | [C106](../../research/claims.md#c106), [C107](../../research/claims.md#c107) |
+| [FreeBMD • type=Deaths · eq=4 · districtid=428 · districtid=743 · districtid=872 · districtid=241 · surname=Houghton · sq=1 · end=1906 · start=1863](bmd-cdeath.md) | [`bmd-cdeath`](bmd-cdeath.html.txt) | [C106](../../research/claims.md#c106), [C107](../../research/claims.md#c107), [E121](../../research/events.md#e121), [E122](../../research/events.md#e122), [E123](../../research/events.md#e123) |
 | [FreeBMD • given=Michael · sq=1 · surname=Houghton · start=1969 · type=Deaths · eq=4 · end=1999](bmd-de.md) | [`bmd-de`](bmd-de.html.txt) | Context |
 | [FreeBMD • sq=1 · type=Deaths · given=Edward · surname=Houghton · start=1914 · end=1914 · eq=4](bmd-deathedward1914.md) | [`bmd-deathedward1914`](bmd-deathedward1914.html.txt) | [E055](../../research/events.md#e055) |
 | [FreeBMD • type=Deaths · sq=1 · eq=4 · given=Edward · end=1931 · surname=Houghton · start=1931](bmd-deathedward1931.md) | [`bmd-deathedward1931`](bmd-deathedward1931.html.txt) | Context |
-| [FreeBMD • type=Deaths · surname=Houghton · given=Fred · eq=4 · sq=1 · end=1932 · start=1932](bmd-deathfred1932.md) | [`bmd-deathfred1932`](bmd-deathfred1932.html.txt) | Context |
+| [FreeBMD • type=Deaths · surname=Houghton · given=Fred · eq=4 · sq=1 · end=1932 · start=1932](bmd-deathfred1932.md) | [`bmd-deathfred1932`](bmd-deathfred1932.html.txt) | [E125](../../research/events.md#e125) |
 | [FreeBMD • start=1929 · sq=1 · end=1929 · type=Deaths · eq=4 · given=George · surname=Houghton](bmd-deathgeorge1929.md) | [`bmd-deathgeorge1929`](bmd-deathgeorge1929.html.txt) | Context |
 | [FreeBMD • type=Deaths · eq=4 · surname=Houghton · sq=1 · given=Harry · end=1946 · start=1946](bmd-deathharry1946.md) | [`bmd-deathharry1946`](bmd-deathharry1946.html.txt) | Context |
 | [FreeBMD • sq=1 · surname=Houghton · end=1913 · type=Deaths · given=James · start=1913 · eq=4](bmd-deathjames1913.md) | [`bmd-deathjames1913`](bmd-deathjames1913.html.txt) | Context |
-| [FreeBMD • sq=1 · start=1936 · eq=4 · end=1936 · surname=Houghton · given=Robert · type=Deaths](bmd-deathrobert1936.md) | [`bmd-deathrobert1936`](bmd-deathrobert1936.html.txt) | [E058](../../research/events.md#e058) |
+| [FreeBMD • sq=1 · start=1936 · eq=4 · end=1936 · surname=Houghton · given=Robert · type=Deaths](bmd-deathrobert1936.md) | [`bmd-deathrobert1936`](bmd-deathrobert1936.html.txt) | [E058](../../research/events.md#e058), [E124](../../research/events.md#e124) |
 | [FreeBMD • end=1950 · type=Marriages · s_surname=Dowell · sq=1 · surname=Houghton · start=1912 · eq=4](bmd-dm.md) | [`bmd-dm`](bmd-dm.html.txt) | Context |
 | [FreeBMD • type=Births · s_surname=Dowell · sq=1 · start=1911 · end=1970 · eq=4 · surname=Houghton](bmd-dow.md) | [`bmd-dow`](bmd-dow.html.txt) | [C005](../../research/claims.md#c005), [C006](../../research/claims.md#c006), [C064](../../research/claims.md#c064), [C065](../../research/claims.md#c065), [C066](../../research/claims.md#c066), [C067](../../research/claims.md#c067), [C068](../../research/claims.md#c068), [C069](../../research/claims.md#c069), [C070](../../research/claims.md#c070), [C071](../../research/claims.md#c071), [E057](../../research/events.md#e057), [E059](../../research/events.md#e059) |
 | [FreeBMD • end=1901 · surname=Houghton · sq=1 · type=Deaths · given=Elizabeth · eq=4 · start=1898](bmd-ealt.md) | [`bmd-ealt`](bmd-ealt.html.txt) | Context |
@@ -75,7 +82,7 @@
 | [FreeBMD • start=1880 · given=Harry · eq=4 · surname=Houghton · end=1881 · type=Births · sq=1](bmd-ha.md) | [`bmd-ha`](bmd-ha.html.txt) | Context |
 | [FreeBMD · Marriage index · Jane Alcester 1853](bmd-jane-alcester-1853.md) | [`bmd-jane-alcester-1853`](bmd-jane-alcester-1853.txt) | Context |
 | [FreeBMD • type=Marriages · surname=Houghton · given=Jesse · start=1885 · end=1887 · sq=1 · eq=4](bmd-jesse-marriage.md) | [`bmd-jesse-marriage`](bmd-jesse-marriage.txt) | Context |
-| [FreeBMD • end=1884 · start=1862 · districtid=428 · districtid=743 · districtid=872 · eq=4 · sq=1 · type=Births · surname=Houghton](bmd-kids.md) | [`bmd-kids`](bmd-kids.html.txt) | Context |
+| [FreeBMD • end=1884 · start=1862 · districtid=428 · districtid=743 · districtid=872 · eq=4 · sq=1 · type=Births · surname=Houghton](bmd-kids.md) | [`bmd-kids`](bmd-kids.html.txt) | [E125](../../research/events.md#e125) |
 | [FreeBMD · Birmingham · L\*s\*mor\* births · 1861–65](bmd-lismore-births-birmingham.md) | [`bmd-lismore-births-birmingham`](bmd-lismore-births-birmingham.txt) | Context |
 | [FreeBMD · Birmingham · L\*s\*m\*r\* deaths · 1837–1890](bmd-lissemore-birmingham.md) | [`bmd-lissemore-birmingham`](bmd-lissemore-birmingham.txt) | Context |
 | [FreeBMD • sq=1 · eq=4 · start=1853 · type=Marriages · end=1853 · given=Edward · surname=Houghton](bmd-m53.md) | [`bmd-m53`](bmd-m53.html.txt) | Context |

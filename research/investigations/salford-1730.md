@@ -1,5 +1,7 @@
 # Could the Arrow groom have been baptised at Salford Priors?
 
+[Rachel Dofin and the repeated baptism names](rachel-dofin.md) · [John and Jane Edkins in 1668](edkins.md)
+
 [Which names were unusual?](salford-names.md) · [Copies for the 1690s](diocesan-returns.md)
 
 [Warwick visit pack](../../reports/salford/st-matthew-visit.pdf) · [Saved index evidence](../../sources/archives/warwickshire/wcro-salford-early.md) · [Bayton comparison](q4.md) · [Earlier family hypotheses](peters-dofin.md)

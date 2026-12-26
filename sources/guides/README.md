@@ -4,6 +4,9 @@
 
 | Text | Preserved file | Cited by |
 |---|---|---|
+| [Alcester Baptist Church • surviving church book](alcester-baptist-history.md) | [`alcester-baptist-history`](alcester-baptist-history.txt) | Context |
+| [Alcester Baptist Church • copy of minutes](alcester-baptist-minutes.md) | [`alcester-baptist-minutes`](alcester-baptist-minutes.txt) | Context |
+| [Alcester Old Chapel Presbyterian baptisms, 1774–1836](alcester-old-chapel-daffen.md) | [`alcester-old-chapel-daffen`](alcester-old-chapel-daffen.txt) | Context |
 | [Genea-Musings · release notice for Ancestry collection 63053](ancestry-63053-locator.md) | [`ancestry-63053-locator`](ancestry-63053-locator.txt) | Context |
 | [Warwickshire • Ancestry collection numbers](ancestry-warwick-collections.md) | [`ancestry-warwick-collections`](ancestry-warwick-collections.txt) | Context |
 | [Worcestershire • collection numbers and titles](ancestry-worcester-collections.md) | [`ancestry-worcester-collections`](ancestry-worcester-collections.txt) | Context |
@@ -29,25 +32,33 @@
 | [Midland Ancestors · Worcestershire wills index dates](midland-ancestors-wills-dates.md) | [`midland-ancestors-wills-dates`](midland-ancestors-wills-dates.txt) | Context |
 | [Midland Ancestors • B409D location list](midland-b409d-coverage.md) | [`midland-b409d-coverage`](midland-b409d-coverage.txt) | [C031](../../research/claims.md#c031), [C032](../../research/claims.md#c032) |
 | [Worcestershire Marriage Index 1660–1837 · route to the unresolved 1693/94 entry](midland-b409d-finding.md) | [`midland-b409d-finding`](midland-b409d-finding.txt) | Context |
+| [Worcestershire Marriage Index • Salford and nearby parishes](midland-b409d-salford.md) | [`midland-b409d-salford`](midland-b409d-salford.txt) | Context |
 | [Midland Ancestors · B409D · Stratford, Alcester, Bidford and Yardley coverage](midland-b409d-stratford.md) | [`midland-b409d-stratford`](midland-b409d-stratford.txt) | Context |
+| [Worcestershire marriage index · Warwickshire places and the Alcester Quaker meeting](midland-b409d-studley.md) | [`midland-b409d-studley`](midland-b409d-studley.txt) | Context |
 | [Midland Ancestors • Hartlebury St James, 1724–54](midland-hartlebury-1724-1754.md) | [`midland-hartlebury-1724-1754`](midland-hartlebury-1724-1754.txt) | [C027](../../research/claims.md#c027), [C169](../../research/claims.md#c169) |
 | [Midland Ancestors • Hartlebury St James transcript listing](midland-hartlebury-m182d.md) | [`midland-hartlebury-m182d`](midland-hartlebury-m182d.txt) | Context |
 | [Midland Ancestors • William Houton and the Hartlebury names](midland-houton-1693.md) | [`midland-houton-1693`](midland-houton-1693.txt) | [C027](../../research/claims.md#c027), [C169](../../research/claims.md#c169) |
 | [Midland Ancestors · Jane Hooton in 1739 and Jane Pitt in five marriage years](midland-jane-hooton-1739.md) | [`midland-jane-hooton-1739`](midland-jane-hooton-1739.txt) | Context |
+| [Midland Ancestors · Kenilworth Booden pointers](midland-kenilworth-booden.md) | [`midland-kenilworth-booden`](midland-kenilworth-booden.txt) | Context |
 | [Midland Ancestors · Margaret Houghton and related Worcestershire index leads](midland-kinlet-licences.md) | [`midland-kinlet-licences`](midland-kinlet-licences.txt) | Context |
 | [Worcestershire • checking L and T surnames around 1696](midland-lt-1696.md) | [`midland-lt-1696`](midland-lt-1696.txt) | Context |
 | [Midland Ancestors · Mamble monument names for Nott, Blount and Throckmorton](midland-mamble-monuments-nott.md) | [`midland-mamble-monuments-nott`](midland-mamble-monuments-nott.txt) | Context |
+| [Phillips · Alcester and comparison of monumental inscriptions](midland-mi-phillips.md) | [`midland-mi-phillips`](midland-mi-phillips.txt) | Context |
 | [Salford Priors · WARP1264D parish register images](midland-salford.md) | [`midland-salford`](midland-salford.txt) | Context |
 | [Midland Ancestors • Thos in Worcestershire marriages, 1751–73](midland-thos-1751-1773.md) | [`midland-thos-1751-1773`](midland-thos-1751-1773.txt) | Context |
 | [Coughton register volumes including DR0034/01](midland-warp1125d.md) | [`midland-warp1125d`](midland-warp1125d.txt) | Context |
+| [Morton Bagot register guide](midland-warp1157d.md) | [`midland-warp1157d`](midland-warp1157d.txt) | Context |
 | [Spernall register volumes](midland-warp1187d.md) | [`midland-warp1187d`](midland-warp1187d.txt) | Context |
 | [Studley register volumes](midland-warp1189d.md) | [`midland-warp1189d`](midland-warp1189d.txt) | Context |
 | [Wootton Wawen register volumes](midland-warp1230d.md) | [`midland-warp1230d`](midland-warp1230d.txt) | Context |
+| [Midland Ancestors · Witton register locators](midland-witton-monks.md) | [`midland-witton-monks`](midland-witton-monks.txt) | [E121](../../research/events.md#e121), [E122](../../research/events.md#e122), [E123](../../research/events.md#e123) |
 | [Midland Ancestors • Worcestershire marriage names in 1723](midland-worbmb-1723.md) | [`midland-worbmb-1723`](midland-worbmb-1723.txt) | [C031](../../research/claims.md#c031), [C032](../../research/claims.md#c032), [E021](../../research/events.md#e021) |
 | [Worcestershire • parish register guide](parishlists.md) | [`parishlists`](parishlists.pdf) | Context |
 | [Salford and Coughton • catalogue checks](salford-archive-checks.md) | [`salford-archive-checks`](salford-archive-checks.txt) | Context |
+| [Alcester Baptist membership outside town](vch-alcester-baptists.md) | [`vch-alcester-baptists`](vch-alcester-baptists.txt) | Context |
 | [Victoria County History • Bayton and the 1669 union](vch-bayton-registers.md) | [`vch-bayton-registers`](vch-bayton-registers.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
 | [Victoria County History · the 1683 inscription at Bayton](vch-bayton-tayler-bell.md) | [`vch-bayton-tayler-bell`](vch-bayton-tayler-bell.txt) | Context |
+| [The earlier spelling of Dunnington in Salford Priors](vch-donington-field.md) | [`vch-donington-field`](vch-donington-field.txt) | Context |
 | [Victoria County History · Kidderminster St Mary and All Saints](vch-kidderminster-book-v.md) | [`vch-kidderminster-book-v`](vch-kidderminster-book-v.txt) | Context |
 | [Victoria County History • Mamble registers](vch-mamble-registers.md) | [`vch-mamble-registers`](vch-mamble-registers.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
 | [Dunnington Heath · Victoria County History of Warwickshire, vol. 3 (1945), pp. 155–165](vch-salford-heath.md) | [`vch-salford-heath`](vch-salford-heath.txt) | Context |

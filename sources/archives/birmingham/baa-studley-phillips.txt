@@ -1,0 +1,5 @@
+Parish filter	Code	Text	Catalogue matches
+Studley, St Mary	59	Phillips	0
+Studley, St Mary	59	Philips	0
+Coughton, SS Peter and Paul and St Elizabeth	214	Phillips	0
+Coughton, SS Peter and Paul and St Elizabeth	214	Philips	0

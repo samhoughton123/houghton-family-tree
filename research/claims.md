@@ -324,7 +324,7 @@ Thomas profile assigns a son born about 1759 to this couple.
 
 **Compare** [family-history · 1](../sources/family/family-history.md#printed-page-1)
 
-Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test. Compare Ann Hubourn and Elizabeth Habourn, also baptised in the parish in 1759. The name lines supply no parents.
+Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test. Compare Ann Hubourn and Elizabeth Habourn, also baptised in the parish in 1759. The name lines supply no parents. The 1757 and 1772 Salford burials need dates, age and relationship. If the 1757 entry is the Arrow bride, she cannot be the mother of a child born in 1759.
 
 [Investigation Q1](questions.md#q1)
 
@@ -354,7 +354,7 @@ Transcript gives Ann Harbone. Sam reports his grandfather named Ann Harbourne as
 
 [fr-001](../sources/freereg/entries/fr-001.md) · [testimony · Ann Harbourne](../sources/family/testimony.md#ann-harbourne) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) · [wcro-arrow-name-check · H pp. 2614 and 12192, banns and marriage](../sources/archives/warwickshire/wcro-arrow-name-check.md) · [wcro-dr0009-4 · 1754–61, manuscript locator](../sources/archives/warwickshire/wcro-dr0009-4.md) · [arrow-witness-comparison · File lines 13 and 32–33, context only](../sources/freereg/searches/arrow-witness-comparison.md) · [fr-5ed233e8f493fdb0aab103ae · Witness comparison, 13 February 1760](../sources/freereg/entries/fr-5ed233e8f493fdb0aab103ae.md)
 
-Neither source establishes the mother at Salford Priors. The witness names recur together as a couple in 1760. Check both entries in DR0009/4. The 1733/34 Bidford baptism could also fit the 1751 Coughton or 1760 Bidford bride. The 1701/02 Cleeve Prior entry and 1724 Cropthorne burial make Elisha’s identity uncertain. Neither identifies the Arrow bride.
+Neither source establishes the mother at Salford Priors. The witness names recur together as a couple in 1760. Check both entries in DR0009/4. The 1733/34 Bidford baptism could also fit the 1751 Coughton or 1760 Bidford bride. The 1701/02 Cleeve Prior entry and 1724 Cropthorne burial make Elisha’s identity uncertain. Neither identifies the Arrow bride. C200 compares the Arrow bride to Anne Harburn separately. C199 tests the 1760 bride, C201 the 1751 bride. These identities do not decide maternity.
 
 [Investigation Q1](questions.md#q1)
 
@@ -2158,7 +2158,7 @@ The earlier family proposal names this pair. Both names appear in the Salford Pr
 
 [wcro-salford-early · H p. 12281 and D p. 3242](../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../sources/archives/warwickshire/wcro-dr0399-2.md) · [family-john-circa-1700 · 2013 proposal only](../sources/family/family-john-circa-1700.md)
 
-These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them. The John buried at Studley in October 1728 cannot be the groom in 1729. Compare a John Howton baptism in Coughton in 1726 before assigning the burial to an earlier John. George was unusual among indexed baptisms in both periods. The two George entries still need named parents. The 2013 account explicitly treated repeated names as a guess.
+These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them. The John buried at Studley in October 1728 cannot be the groom in 1729. Compare a John Howton baptism in Coughton in 1726 before assigning the burial to an earlier John. George was unusual among indexed baptisms in both periods. The two George entries still need named parents. The 2013 account explicitly treated repeated names as a guess. The Mary Dofin marriage in 1724 needs a comparison of Sheldon and Shilton before using the households to identify Rachel.
 
 [Investigation Q4](questions.md#q4)
 
@@ -2172,7 +2172,7 @@ The family proposal names John and Rachel as possible parents of Thomas. A 1730 
 
 [wcro-salford-early · H p. 12281, H p. 12282 and D p. 3237](../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../sources/archives/warwickshire/wcro-dr0399-2.md) · [wcro-salford-households · Compare all eleven baptisms before assigning any children](../sources/archives/warwickshire/wcro-salford-households.md) · [family-john-circa-1700 · 2013 proposal only](../sources/family/family-john-circa-1700.md)
 
-No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism. George was unusual among indexed baptisms in both periods. The two George entries still need named parents. The 2013 account explicitly treated repeated names as a guess.
+No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism. George was unusual among indexed baptisms in both periods. The two George entries still need named parents. The 2013 account explicitly treated repeated names as a guess. The 1734 Mary Dophin and Mary Houghton baptisms provide a second test of whether two families have been conflated.
 
 [Investigation Q4](questions.md#q4)
 
@@ -2375,3 +2375,333 @@ The 1819 groom came from Bidford. His name, parish and a William Houghton witnes
 Maryann and Emma with mother Elizabeth were baptised on either side of George with mother Hannah. Compare original marriages, marital status, settlement and the 1819 order before merging the two fathers.
 
 [Investigation Q2](questions.md#q2)
+
+## C182
+
+[Relationship file](investigations/claims/C182.md)
+
+[Elisha Harbon](../people/elisha-harbon-1727.md) (`elisha-harbon-1727`) married [Alice Hews](../people/alice-hews.md) (`alice-hews`) · **recorded**
+
+Elisha Hasbon of Wetherly and Alice Hews of Bidford married by banns. The county index gives Harbon.
+
+[fr-60717d47f493fdbcef9546e7 · 10 April 1727, HASBON](../sources/freereg/entries/fr-60717d47f493fdbcef9546e7.md) · [wcro-arrow-name-check · Elisha HARBON](../sources/archives/warwickshire/wcro-arrow-name-check.md)
+
+Check the surname and parish in DR0045/2. The 1751 burial and a later Elisha wedding may belong to this couple.
+
+[Investigation Q1](questions.md#q1)
+
+## C183
+
+[Relationship file](investigations/claims/C183.md)
+
+[Elisha Harbon](../people/elisha-harbon-1727.md) (`elisha-harbon-1727`) is a parent of [Thomas Harbon](../people/thomas-harbon-1728.md) (`thomas-harbon-1728`) · **likely**
+
+Thomas Harbon was baptised to Elisha and Alice. Recorded year 1727/28. The parish, parental names and chronology fit the marriage.
+
+[fr-685a329a86557483f7a1b9bc · Bidford baptism](../sources/freereg/entries/fr-685a329a86557483f7a1b9bc.md) · [fr-60717d47f493fdbcef9546e7 · 10 April 1727, HASBON](../sources/freereg/entries/fr-60717d47f493fdbcef9546e7.md) · [wcro-arrow-name-check · Elisha HARBON](../sources/archives/warwickshire/wcro-arrow-name-check.md)
+
+Both parents are named. The mother’s maiden surname is absent. Linking them to the 1727 spouses requires identifying the groom under different readings.
+
+[Investigation Q1](questions.md#q1)
+
+## C184
+
+[Relationship file](investigations/claims/C184.md)
+
+[Alice Hews](../people/alice-hews.md) (`alice-hews`) is a parent of [Thomas Harbon](../people/thomas-harbon-1728.md) (`thomas-harbon-1728`) · **likely**
+
+Thomas Harbon was baptised to Elisha and Alice. Recorded year 1727/28. The parish, parental names and chronology fit the marriage.
+
+[fr-685a329a86557483f7a1b9bc · Bidford baptism](../sources/freereg/entries/fr-685a329a86557483f7a1b9bc.md) · [fr-60717d47f493fdbcef9546e7 · 10 April 1727, HASBON](../sources/freereg/entries/fr-60717d47f493fdbcef9546e7.md) · [wcro-arrow-name-check · Elisha HARBON](../sources/archives/warwickshire/wcro-arrow-name-check.md)
+
+Both parents are named. The mother’s maiden surname is absent. Linking them to the 1727 spouses requires identifying the groom under different readings.
+
+[Investigation Q1](questions.md#q1)
+
+## C185
+
+[Relationship file](investigations/claims/C185.md)
+
+[Elisha Harbon](../people/elisha-harbon-1727.md) (`elisha-harbon-1727`) is a parent of [Richard Harburn](../people/richard-harburn-1731.md) (`richard-harburn-1731`) · **likely**
+
+Richard Harburn was baptised to Elisha and Alice. The parish, parental names and chronology fit the marriage.
+
+[fr-60717ab0f493fdbcef953ae9 · Bidford baptism](../sources/freereg/entries/fr-60717ab0f493fdbcef953ae9.md) · [fr-60717d47f493fdbcef9546e7 · 10 April 1727, HASBON](../sources/freereg/entries/fr-60717d47f493fdbcef9546e7.md) · [wcro-arrow-name-check · Elisha HARBON](../sources/archives/warwickshire/wcro-arrow-name-check.md)
+
+Both parents are named. The mother’s maiden surname is absent. Linking them to the 1727 spouses requires identifying the groom under different readings.
+
+[Investigation Q1](questions.md#q1)
+
+## C186
+
+[Relationship file](investigations/claims/C186.md)
+
+[Alice Hews](../people/alice-hews.md) (`alice-hews`) is a parent of [Richard Harburn](../people/richard-harburn-1731.md) (`richard-harburn-1731`) · **likely**
+
+Richard Harburn was baptised to Elisha and Alice. The parish, parental names and chronology fit the marriage.
+
+[fr-60717ab0f493fdbcef953ae9 · Bidford baptism](../sources/freereg/entries/fr-60717ab0f493fdbcef953ae9.md) · [fr-60717d47f493fdbcef9546e7 · 10 April 1727, HASBON](../sources/freereg/entries/fr-60717d47f493fdbcef9546e7.md) · [wcro-arrow-name-check · Elisha HARBON](../sources/archives/warwickshire/wcro-arrow-name-check.md)
+
+Both parents are named. The mother’s maiden surname is absent. Linking them to the 1727 spouses requires identifying the groom under different readings.
+
+[Investigation Q1](questions.md#q1)
+
+## C187
+
+[Relationship file](investigations/claims/C187.md)
+
+[Elisha Harbon](../people/elisha-harbon-1727.md) (`elisha-harbon-1727`) is a parent of [Anne Harburn](../people/anne-harburn-1734.md) (`anne-harburn-1734`) · **likely**
+
+Anne Harburn was baptised to Elisha and Alice. Recorded year 1733/34. The parish, parental names and chronology fit the marriage.
+
+[fr-685a329d86557483f7a1bc05 · Bidford baptism](../sources/freereg/entries/fr-685a329d86557483f7a1bc05.md) · [fr-60717d47f493fdbcef9546e7 · 10 April 1727, HASBON](../sources/freereg/entries/fr-60717d47f493fdbcef9546e7.md) · [wcro-arrow-name-check · Elisha HARBON](../sources/archives/warwickshire/wcro-arrow-name-check.md)
+
+Both parents are named. The mother’s maiden surname is absent. Linking them to the 1727 spouses requires identifying the groom under different readings.
+
+[Investigation Q1](questions.md#q1)
+
+## C188
+
+[Relationship file](investigations/claims/C188.md)
+
+[Alice Hews](../people/alice-hews.md) (`alice-hews`) is a parent of [Anne Harburn](../people/anne-harburn-1734.md) (`anne-harburn-1734`) · **likely**
+
+Anne Harburn was baptised to Elisha and Alice. Recorded year 1733/34. The parish, parental names and chronology fit the marriage.
+
+[fr-685a329d86557483f7a1bc05 · Bidford baptism](../sources/freereg/entries/fr-685a329d86557483f7a1bc05.md) · [fr-60717d47f493fdbcef9546e7 · 10 April 1727, HASBON](../sources/freereg/entries/fr-60717d47f493fdbcef9546e7.md) · [wcro-arrow-name-check · Elisha HARBON](../sources/archives/warwickshire/wcro-arrow-name-check.md)
+
+Both parents are named. The mother’s maiden surname is absent. Linking them to the 1727 spouses requires identifying the groom under different readings.
+
+[Investigation Q1](questions.md#q1)
+
+## C189
+
+[Relationship file](investigations/claims/C189.md)
+
+[Joseph Phillips](../people/joseph-phillips-1751.md) (`joseph-phillips-1751`) married [Ann Harbone](../people/ann-harbone-1751.md) (`ann-harbone-1751`) · **recorded**
+
+Joseph Phillips and Ann Harbone, both of Studley, married by banns.
+
+[fr-6426909ef493fd6e93a9548e · 24 October 1751](../sources/freereg/entries/fr-6426909ef493fd6e93a9548e.md) · [fr-64d9d7e2f493fd1c4c799cc5 · Parallel reading of the same marriage](../sources/freereg/entries/fr-64d9d7e2f493fd1c4c799cc5.md)
+
+The two transcripts refer to one wedding. No ages, parents or earlier surnames supplied.
+
+[Investigation Q1](questions.md#q1)
+
+## C190
+
+[Relationship file](investigations/claims/C190.md)
+
+[Joseph Phillips](../people/joseph-phillips-1751.md) (`joseph-phillips-1751`) is a parent of [William Phillips](../people/william-phillips-1755.md) (`william-phillips-1755`) · **likely**
+
+William was baptised to Joseph and Ann Phillips. The parish, parental names and chronology fit the marriage.
+
+[fr-5c498a19f493fd81a35e3938 · 7 December 1755](../sources/freereg/entries/fr-5c498a19f493fd81a35e3938.md) · [fr-6426909ef493fd6e93a9548e · 24 October 1751](../sources/freereg/entries/fr-6426909ef493fd6e93a9548e.md) · [fr-64d9d7e2f493fd1c4c799cc5 · Parallel reading of the same marriage](../sources/freereg/entries/fr-64d9d7e2f493fd1c4c799cc5.md)
+
+The mother has no maiden name here. There were multiple men named Joseph. Compare the burial of a wife of Joseph in April 1756.
+
+[Investigation Q1](questions.md#q1)
+
+## C191
+
+[Relationship file](investigations/claims/C191.md)
+
+[Ann Harbone](../people/ann-harbone-1751.md) (`ann-harbone-1751`) is a parent of [William Phillips](../people/william-phillips-1755.md) (`william-phillips-1755`) · **likely**
+
+William was baptised to Joseph and Ann Phillips. The parish, parental names and chronology fit the marriage.
+
+[fr-5c498a19f493fd81a35e3938 · 7 December 1755](../sources/freereg/entries/fr-5c498a19f493fd81a35e3938.md) · [fr-6426909ef493fd6e93a9548e · 24 October 1751](../sources/freereg/entries/fr-6426909ef493fd6e93a9548e.md) · [fr-64d9d7e2f493fd1c4c799cc5 · Parallel reading of the same marriage](../sources/freereg/entries/fr-64d9d7e2f493fd1c4c799cc5.md)
+
+The mother has no maiden name here. There were multiple men named Joseph. Compare the burial of a wife of Joseph in April 1756.
+
+[Investigation Q1](questions.md#q1)
+
+## C192
+
+[Relationship file](investigations/claims/C192.md)
+
+[Ann Harbone](../people/ann-harbone-1751.md) (`ann-harbone-1751`) may be the same person as [Ann Phillips](../people/ann-phillips-1756.md) (`ann-phillips-1756`) · **likely**
+
+Joseph’s wife Ann was buried in their stated parish, 130 days after a baptism naming Joseph and Ann Phillips there.
+
+[fr-6426909ef493fd6e93a9548e · 24 October 1751](../sources/freereg/entries/fr-6426909ef493fd6e93a9548e.md) · [fr-64d9d7e2f493fd1c4c799cc5 · Parallel reading of the same marriage](../sources/freereg/entries/fr-64d9d7e2f493fd1c4c799cc5.md) · [fr-5c498a19f493fd81a35e3938 · 7 December 1755](../sources/freereg/entries/fr-5c498a19f493fd81a35e3938.md) · [fr-5c03d737f493fdac4f93b45d · 15 April 1756, wife of Joseph](../sources/freereg/entries/fr-5c03d737f493fdac4f93b45d.md)
+
+**Compare** [fr-5c03d738f493fdac4f93b48c · Mary, wife of Joseph senior](../sources/freereg/entries/fr-5c03d738f493fdac4f93b48c.md)
+
+No age or birth surname appears. Another Joseph, also a labourer, had a wife Mary who died in 1757. This burial predates the Arrow wedding by 73 days.
+
+[Investigation Q1](questions.md#q1)
+
+## C193
+
+[Relationship file](investigations/claims/C193.md)
+
+[John Daniel](../people/john-daniel-1760.md) (`john-daniel-1760`) married [Ann Harbon](../people/ann-harbon-1760.md) (`ann-harbon-1760`) · **recorded**
+
+John Daniel married Ann Harbon, both of Bidford. Witnesses Thomas Fisher and Richard Harbon.
+
+[fr-5fea33fef493fd3ce52a5fc4 · Entry 39](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fc4.md)
+
+The witnesses do not establish the bride’s parents or her connection to Alice.
+
+[Investigation Q1](questions.md#q1)
+
+## C194
+
+[Relationship file](investigations/claims/C194.md)
+
+[John Smith](../people/john-smith-1760.md) (`john-smith-1760`) married [Alice Harbon](../people/alice-harbon-1760.md) (`alice-harbon-1760`) · **recorded**
+
+John Smith of Hinton married Alice Harbon of Bidford. Witnesses Thomas Fisher and Richard Harbon.
+
+[fr-5fea33fef493fd3ce52a5fcc · Entry 40](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fcc.md)
+
+Hinton needs a county. Look for the return of banns and an identification of Alice’s family.
+
+[Investigation Q1](questions.md#q1)
+
+## C195
+
+[Relationship file](investigations/claims/C195.md)
+
+[John Daniel](../people/john-daniel-1760.md) (`john-daniel-1760`) is a parent of [Richard Daniel](../people/richard-daniel-1764.md) (`richard-daniel-1764`) · **likely**
+
+Richard was baptised to John and Ann Daniel. The transcript queries the surname. The parish, parental names and chronology fit the marriage.
+
+[fr-608ac0f2f493fdb6da7f9f09 · 22 January 1764, DANIEL?](../sources/freereg/entries/fr-608ac0f2f493fdb6da7f9f09.md) · [wcro-daniel-bidford · D leaf 551](../sources/archives/warwickshire/wcro-daniel-bidford.md) · [fr-5fea33fef493fd3ce52a5fc4 · Entry 39](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fc4.md)
+
+The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names.
+
+[Investigation Q1](questions.md#q1)
+
+## C196
+
+[Relationship file](investigations/claims/C196.md)
+
+[Ann Harbon](../people/ann-harbon-1760.md) (`ann-harbon-1760`) is a parent of [Richard Daniel](../people/richard-daniel-1764.md) (`richard-daniel-1764`) · **likely**
+
+Richard was baptised to John and Ann Daniel. The transcript queries the surname. The parish, parental names and chronology fit the marriage.
+
+[fr-608ac0f2f493fdb6da7f9f09 · 22 January 1764, DANIEL?](../sources/freereg/entries/fr-608ac0f2f493fdb6da7f9f09.md) · [wcro-daniel-bidford · D leaf 551](../sources/archives/warwickshire/wcro-daniel-bidford.md) · [fr-5fea33fef493fd3ce52a5fc4 · Entry 39](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fc4.md)
+
+The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names.
+
+[Investigation Q1](questions.md#q1)
+
+## C197
+
+[Relationship file](investigations/claims/C197.md)
+
+[John Daniel](../people/john-daniel-1760.md) (`john-daniel-1760`) is a parent of [Ann Daniel](../people/ann-daniel-1767.md) (`ann-daniel-1767`) · **likely**
+
+Ann was baptised to John and Ann Daniel. The parish, parental names and chronology fit the marriage.
+
+[fr-608ac0f4f493fdb6da7fa04f · 3 February 1767](../sources/freereg/entries/fr-608ac0f4f493fdb6da7fa04f.md) · [fr-5fea33fef493fd3ce52a5fc4 · Entry 39](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fc4.md)
+
+The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names.
+
+[Investigation Q1](questions.md#q1)
+
+## C198
+
+[Relationship file](investigations/claims/C198.md)
+
+[Ann Harbon](../people/ann-harbon-1760.md) (`ann-harbon-1760`) is a parent of [Ann Daniel](../people/ann-daniel-1767.md) (`ann-daniel-1767`) · **likely**
+
+Ann was baptised to John and Ann Daniel. The parish, parental names and chronology fit the marriage.
+
+[fr-608ac0f4f493fdb6da7fa04f · 3 February 1767](../sources/freereg/entries/fr-608ac0f4f493fdb6da7fa04f.md) · [fr-5fea33fef493fd3ce52a5fc4 · Entry 39](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fc4.md)
+
+The marriage identification is inferred. No maiden surname on the baptism and no household assigned to the 1787 memorial names.
+
+[Investigation Q1](questions.md#q1)
+
+## C199
+
+[Relationship file](investigations/claims/C199.md)
+
+[Anne Harburn](../people/anne-harburn-1734.md) (`anne-harburn-1734`) may be the same person as [Ann Harbon](../people/ann-harbon-1760.md) (`ann-harbon-1760`) · **weak**
+
+The child and bride belong to Bidford. A Richard with the same parents was baptised in 1731. A Richard Harbon witnessed both adjacent Harbon marriages in 1760.
+
+[fr-685a329d86557483f7a1bc05 · Anne, 27 January 1733/34](../sources/freereg/entries/fr-685a329d86557483f7a1bc05.md) · [fr-60717ab0f493fdbcef953ae9 · Richard with the same parents, 1731](../sources/freereg/entries/fr-60717ab0f493fdbcef953ae9.md) · [fr-5fea33fef493fd3ce52a5fc4 · Entry 39](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fc4.md) · [fr-5fea33fef493fd3ce52a5fcc · Entry 40](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fcc.md) · [worbmb-daniel-cleeve · Separate index leads only](../sources/archives/worcestershire/worbmb-daniel-cleeve.md)
+
+**Compare** [fr-001 · Arrow, 27 June 1756](../sources/freereg/entries/fr-001.md) · [fr-6426909ef493fd6e93a9548e · 24 October 1751](../sources/freereg/entries/fr-6426909ef493fd6e93a9548e.md)
+
+No relationship stated for Richard. The definite 1756 marriage and earlier Studley bride give other possible identities. Seek married daughters in an estate and the exact text of the 1787 Cleeve Prior inscriptions.
+
+[Investigation Q1](questions.md#q1)
+
+## C200
+
+[Relationship file](investigations/claims/C200.md)
+
+[Anne Harburn](../people/anne-harburn-1734.md) (`anne-harburn-1734`) may be the same person as [Ann Harbourne](../people/ann-harbourne.md) (`ann`) · **unproven**
+
+The family profile assigns 1733 to the Arrow bride. Anne’s baptism was January 1733/34, modern year 1734. Age and region fit.
+
+[fr-685a329d86557483f7a1bc05 · Anne, 27 January 1733/34](../sources/freereg/entries/fr-685a329d86557483f7a1bc05.md) · [fr-001 · Arrow, 27 June 1756](../sources/freereg/entries/fr-001.md) · [thomas-profile · Pages 1–2](../sources/family/thomas-profile.md#page-Pages 1–2)
+
+**Compare** [fr-5fea33fef493fd3ce52a5fc4 · Entry 39](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fc4.md) · [fr-5fea33fef493fd3ce52a5fcc · Entry 40](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fcc.md) · [fr-60717ab0f493fdbcef953ae9 · Richard with the same parents, 1731](../sources/freereg/entries/fr-60717ab0f493fdbcef953ae9.md)
+
+No parent in the wedding transcription. The profile could be relying on this very baptism. The Bidford witness evidence fits another bride. This identity would still leave C023 open.
+
+[Investigation Q1](questions.md#q1)
+
+## C201
+
+[Relationship file](investigations/claims/C201.md)
+
+[Anne Harburn](../people/anne-harburn-1734.md) (`anne-harburn-1734`) may be the same person as [Ann Harbone](../people/ann-harbone-1751.md) (`ann-harbone-1751`) · **unproven**
+
+The Coughton bride has a compatible name and could have been about seventeen at marriage.
+
+[fr-685a329d86557483f7a1bc05 · Anne, 27 January 1733/34](../sources/freereg/entries/fr-685a329d86557483f7a1bc05.md) · [fr-6426909ef493fd6e93a9548e · 24 October 1751](../sources/freereg/entries/fr-6426909ef493fd6e93a9548e.md) · [fr-64d9d7e2f493fd1c4c799cc5 · Parallel reading of the same marriage](../sources/freereg/entries/fr-64d9d7e2f493fd1c4c799cc5.md)
+
+**Compare** [fr-5fea33fef493fd3ce52a5fc4 · Entry 39](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fc4.md)
+
+The couple came from Studley. Nothing in the wedding identifies a Bidford parent. The possible burial in 1756 concerns the adult, without naming her parents.
+
+[Investigation Q1](questions.md#q1)
+
+## C202
+
+[Relationship file](investigations/claims/C202.md)
+
+[Richard Harburn](../people/richard-harburn-1731.md) (`richard-harburn-1731`) may be the same person as [Richard Harbon](../people/richard-harbon-witness-1760.md) (`richard-harbon-witness-1760`) · **weak**
+
+The name, parish and age fit. The witness appears in successive marriages, each involving a Harbon bride.
+
+[fr-60717ab0f493fdbcef953ae9 · Richard with the same parents, 1731](../sources/freereg/entries/fr-60717ab0f493fdbcef953ae9.md) · [fr-5fea33fef493fd3ce52a5fc4 · Entry 39](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fc4.md) · [fr-5fea33fef493fd3ce52a5fcc · Entry 40](../sources/freereg/entries/fr-5fea33fef493fd3ce52a5fcc.md) · [wcro-harbon-baptisms](../sources/archives/warwickshire/wcro-harbon-baptisms.md) · [wcro-harborn-salford](../sources/archives/warwickshire/wcro-harborn-salford.md)
+
+Compare the signatures, then check the 1772 Salford groom and 1791 burial. Another adult could have witnessed either wedding. Neither gives a relationship.
+
+[Investigation Q1](questions.md#q1)
+
+## C203
+
+[Relationship file](investigations/claims/C203.md)
+
+[Richard Daniel](../people/richard-daniel-1790.md) (`richard-daniel-1790`) married [Ann Horton](../people/ann-horton-1790.md) (`ann-horton-1790`) · **recorded**
+
+Richard Daniel and Ann Horton married by licence. Mary Dickins and Thomas Heming witnessed.
+
+[fr-5f23ddcbf493fda432268d30 · 21 July 1790, notes on marks](../sources/freereg/entries/fr-5f23ddcbf493fda432268d30.md) · [fr-634a8f8af493fd00e5607943 · Same wedding, parishes](../sources/freereg/entries/fr-634a8f8af493fd00e5607943.md)
+
+Look for the licence papers. The two readings describe one wedding.
+
+[Investigation Q1](questions.md#q1)
+
+## C204
+
+[Relationship file](investigations/claims/C204.md)
+
+[Richard Daniel](../people/richard-daniel-1764.md) (`richard-daniel-1764`) may be the same person as [Richard Daniel](../people/richard-daniel-1790.md) (`richard-daniel-1790`) · **unproven**
+
+The Bidford child would have been about 26 in July 1790. Both places are local.
+
+[fr-608ac0f2f493fdb6da7f9f09 · 22 January 1764, DANIEL?](../sources/freereg/entries/fr-608ac0f2f493fdb6da7f9f09.md) · [wcro-daniel-bidford · D leaf 551](../sources/archives/warwickshire/wcro-daniel-bidford.md) · [fr-5f23ddcbf493fda432268d30 · 21 July 1790, notes on marks](../sources/freereg/entries/fr-5f23ddcbf493fda432268d30.md) · [fr-634a8f8af493fd00e5607943 · Same wedding, parishes](../sources/freereg/entries/fr-634a8f8af493fd00e5607943.md)
+
+The marriage gives no named parent. Compare the licence with any age, family or address on the Alcester burial indexed in 1844. No direct connection yet.
+
+[Investigation Q1](questions.md#q1)

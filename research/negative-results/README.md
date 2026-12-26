@@ -106,3 +106,10 @@ The [Coughton checks](../investigations/coughton-licence-1748.md) exclude a trav
 ## 26 December 2026 · Salford and Charles
 
 [The 1761–62 count](../investigations/george-eleanor.md) gives six Salford baptism rows and no George. Repeat on the manuscript and diocesan copy, including adjoining years. [The Stratford relief fragments, Charles variants and index omissions](../investigations/tibbs-family.md) do not exclude a second Charles. [Coughton](../investigations/coughton-followup.md) yielded catalogue leads without the licence or any verified Houghton tenant. [Bundle 179](../investigations/diocesan-returns.md) has no dated 1667 return in the 1899 table. Check the undated material before excluding survival.
+
+## 26 December 2026 · Ann, the Daniels and Birmingham
+
+- [The witness sample](../investigations/three-anns.md) contains 16 Bidford entries in 1754–69, with gaps. The [Ann burial comparison](../../sources/archives/warwickshire/wcro-ann-burials.md) returned no exact 1783 Houghton. Retry in the parish and annual returns with ages and relatives.
+- [Studley](../investigations/ann-phillips.md) has very thin marriage indexing in 1755–92 despite the 1899 volume descriptions. A missing indexed wedding cannot exclude a remarriage.
+- [Cleeve Prior](../investigations/cleeve-daniels.md) yielded two Daniel names, no readable inscription in the free results and no 1787 John Daniel in the printed marriages. Check I336D or the 1983 typescript, then the burial book. No tenant identified in the catalogue.
+- [The municipal 1914 index](../investigations/monk-evidence.md) did not identify Edward’s burial. The James Monk and Mary Elizabeth burial matches also need address and family evidence. Compare the specific limitations on [Dofin](../investigations/rachel-dofin.md) and [Edkins](../investigations/edkins.md).

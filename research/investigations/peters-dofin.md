@@ -1,5 +1,7 @@
 # Ann Peters and the different Thomas Houghtons
 
+[Rachel Dofin and the repeated baptism names](rachel-dofin.md) · [John and Jane Edkins in 1668](edkins.md)
+
 [Which names were unusual?](salford-names.md) · [Copies for the 1690s](diocesan-returns.md)
 
 [Compare the tailor with Richard of Sambourn in the 1735 marriage](sambourn-arrow.md). The Coughton baptism of John in 1726 could also explain the Studley burial of a son in 1728. A child who died in 1728 cannot have been the 1729 groom.

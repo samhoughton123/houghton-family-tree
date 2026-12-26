@@ -38,3 +38,6 @@ No claim entered in this graph.
 
 **1891-04-05 · 73 Turner St, Aston**  RG12/2408, folio 110 p. 32. Edward 51, Elizabeth 50, Florence 21, Robert 18, Fred 13, Harry 12 and George 7. Check the M fields for Robert and Florence.  
 [cen-1891-turner-street](../sources/census/cen-1891-turner-street.md)
+
+**1903-07 · Witton Cemetery, Birmingham**  The council lists George, the surname index George Edward. Compare the 1883 birth and death age of twenty. Verify address and grave before assigning.  
+[bcc-george-houghton-1903](../sources/civil/bcc-george-houghton-1903.md) · [midland-witton-monks · Register 233797](../sources/guides/midland-witton-monks.md) · [bmd-cdeath](../sources/civil/bmd-cdeath.md)

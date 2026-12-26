@@ -69,3 +69,7 @@ Test [Anne Harburn of Bidford](../investigations/arrow-witnesses.md) against thr
 ## Charles and the two mothers
 
 [The 1819 husband](../investigations/tibbs-family.md) and the Charles baptised in 1799 might coincide. The 1822, 1823 and 1825 baptisms alternate mothers Elizabeth, Hannah and Elizabeth. Seek birth dates and the marital condition at the second wedding before attributing the sequence to remarriage. In the earlier line [Jane in 1739](../investigations/pitt-family.md) needs a parish and a description as a widow.
+
+## The child and three adult brides
+
+[Anne Harburn](../investigations/three-anns.md) fits the age of the Arrow bride. The local witness favours testing the Daniel bride first. The [1756 Studley burial](../investigations/ann-phillips.md) suggests the Phillips bride could have died before either later wedding. A signed grant, settlement, will or memorial identifying a married daughter or sister can outweigh surname resemblance. A confirmed Daniel identification would remove one proposed childhood for Ann at Arrow. C025 would stand.

@@ -42,7 +42,8 @@ add('research/questions.md')
 add('reports/salford/parents-1759.pdf')
 add('reports/salford/st-matthew-visit.pdf')
 add('reports/salford/st-matthew-visit.md')
-for (const name of ['salford-names', 'diocesan-returns', 'tibbs-family', 'coughton-followup', 'pitt-family',
+for (const name of ['three-anns', 'cleeve-daniels', 'ann-phillips', 'edkins', 'rachel-dofin', 'monk-evidence',
+  'salford-names', 'diocesan-returns', 'tibbs-family', 'coughton-followup', 'pitt-family',
   'salford-neighbours', 'lench-salford', 'mamble-1696', 'weethley', 'nancey',
   'sambourn-arrow', 'adult-thomas', 'george-eleanor', 'kinlet-kin', 'derling-family', 'alcester-session',
   'arrow-witnesses', 'salford-probate', 'hartlebury', 'spragg-heirs',
@@ -50,7 +51,7 @@ for (const name of ['salford-names', 'diocesan-returns', 'tibbs-family', 'cought
   'bayton-households', 'bayton-kinlet', 'studley-younger', 'tenants-and-rates', 'charles-elizabeth']) {
   add('research/investigations/' + name + '.md')
 }
-for (const key of ['worcester-diocese-bundles', 'george-eatington-alderminster', 'worcester-digest-alcester',
+for (const key of ['cleeve-prior-marriages', 'peck-grice-1896', 'worcester-diocese-bundles', 'george-eatington-alderminster', 'worcester-digest-alcester',
   'mamble-monuments', 'phillimore-bradley-1767', 'wcro-salford-hubourn', 'wcro-angel-1742',
   'ludlow-richards-1584-1691', 'chelmarsh-wall-horton', 'lench-howton-marriages', 'neen-savage-haughtons',
   'hartlebury-order-book', 'ludlow-pitt-1716', 'neen-howton-1733-1760', 'ancestry-63053-locator',

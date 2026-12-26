@@ -10,7 +10,7 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Mark Houghton](mark-houghton.md) | `mark` | Father. Reported twin. |
 | [Sidney Houghton](sidney-houghton.md) | `sidney` | Grandfather. Derby registration, 1943. |
 | [Bert Houghton](bert-houghton.md) | `bert` | Great-grandfather. Assembler. Reported born 1906. |
-| [Robert Monk Houghton](robert-monk-houghton.md) | `robert` | Iron moulder, 1872–1936. The 1891 transcript calls Robert a son but marks him married before the 1892 index entry. Check both originals. |
+| [Robert Monk Houghton](robert-monk-houghton.md) | `robert` | Iron moulder, 1872–1936. The 1891 transcript calls Robert a son but marks him married before the 1892 index entry. Check both originals. A February 1936 burial at Brandwood End supports the family account. |
 | [Edward Houghton](edward-houghton-1839.md) | `edward` | Bidford stonemason, 1839-1914. |
 | [Charles Houghton](charles-houghton-1799.md) | `charles` | Bidford labourer, 1799-1872. |
 | [Thomas Houghton](thomas-houghton-bidford-father-1799.md) | `thomas-bidford` | Father of Charles in 1799. Compare the 1842 Bidford burial of a Studley resident aged 85. Test the Thomas Harton marriage indexed at Salford Priors in 1787. His identity and the link to the 1759 child remain open. |
@@ -27,7 +27,7 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Elizabeth Maling](elizabeth-maling.md) | `elizabeth-malin` | Mother of Edward. Maiden name from book. |
 | [Mary Spragg](mary-spragg.md) | `mary-spragg` | Mary is named in the Bidford baptisms. The book supplies Sprage or Spragg. A Mary Sprage marriage is indexed at Salford Priors in 1787. Check DR0399/4 for her spouse before identifying her with the Bidford mother. |
 | [Mary Houghton](mary-houghton-salford-priors-1759.md) | `mary-salford` | Mother named in the family book’s account of 1759. Her surname before marriage is unknown. Compare Mary Derling of Bidford and the competing Ann Harbourne account. |
-| [Ann Harbourne](ann-harbourne.md) | `ann` | The 1756 Arrow bride appears as Ann Harbone in the transcription. Harbourne is the family spelling. Her identification as the mother of Thomas is disputed. |
+| [Ann Harbourne](ann-harbourne.md) | `ann` | The 1756 Arrow bride appears as Ann Harbone in the transcription. Harbourne is the family spelling. Her identification as the mother of Thomas is disputed. See C200 for the proposed baptism. Compare the other Ann at Bidford in C199 before assigning Elisha and Alice as her parents. |
 | [Jane Pitt](jane-pitt.md) | `jane-pitt` | Bride at Mamble, 1723. |
 | [Margaret Houghton](margaret-houghton-bayton-1703.md) | `margaret-bayton` | Executor at Bayton, 1703. |
 | [Thomas Houghton](thomas-houghton-salford-priors-father-1759.md) | `thomas-salford` | Father in the family book’s account of the 1759 baptism. Compare Thomas Howton of Salford in 1748 and Thomas Houghton at Arrow in 1756. |
@@ -77,7 +77,7 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Mary Elizabeth Houghton](mary-elizabeth-houghton.md) | `edward-child-mary-elizabeth` | Collateral branch of Edward Houghton (edward). |
 | [Florence Houghton](florence-houghton.md) | `edward-child-florence` | Collateral branch of Edward Houghton (edward). |
 | [Lizzie Jane Houghton](lizzie-jane-houghton.md) | `edward-child-lizzie-jane` | Collateral branch of Edward Houghton (edward). |
-| [Fred Houghton](fred-houghton.md) | `edward-child-fred` | Collateral branch of Edward Houghton (edward). |
+| [Fred Houghton](fred-houghton.md) | `edward-child-fred` | Family history p. 65 gives 1874. Birth index and census ages favour late 1877. |
 | [Harry Houghton](harry-houghton-son-of-edward.md) | `edward-child-harry` | Collateral branch of Edward Houghton (edward). |
 | [George Edward Houghton](george-edward-houghton.md) | `edward-child-george-edward` | Collateral branch of Edward Houghton (edward). |
 | [Mary Ann Houghton](mary-ann-houghton.md) | `charles-child-mary-ann` | Collateral branch of Charles Houghton (charles). |
@@ -127,3 +127,21 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Hannah Tibbs](hannah-tibbs.md) | `hannah-tibbs` | Of Alcester at marriage in 1819. The Easter court list names Hannah and Charles. It gives no name for the child. |
 | [Henry Houghton](henry-houghton-bidford-1820.md) | `henry-1820` | Baptised after Louisa, daughter of William and Eleanor, on 6 February 1820. Identity with the child in the 1819 order and the seven-year-old buried in 1826 needs evidence. |
 | [George Houghton](george-houghton-bidford-1823.md) | `george-1823` | Baptised at Bidford in 1823 to Charles and Hannah. The Great Alne census entry needs separate proof. |
+| [Elisha Harbon](elisha-harbon-1727.md) | `elisha-harbon-1727` | Groom from Wetherly. The marriage transcription reads Hasbon. The index reads Harbon. His own baptism and later marriage are open. |
+| [Alice Hews](alice-hews.md) | `alice-hews` | Bride of Bidford. Compare the 1751 burial of Alice, wife of Elisha of Barton. The parish does not state the bride’s parents. |
+| [Thomas Harbon](thomas-harbon-1728.md) | `thomas-harbon-1728` | Baptised 25 February 1727/28. Compare with both Thomas entries at Salford Priors in 1770. |
+| [Richard Harburn](richard-harburn-1731.md) | `richard-harburn-1731` | Baptised 7 November 1731. Did he witness the 1760 Daniel and Smith marriages? The 1772 Salford Priors groom is another possible appearance. |
+| [Anne Harburn](anne-harburn-1734.md) | `anne-harburn-1734` | Baptised 27 January 1733/34. Three adult brides are compared separately. Her parents are not yet ancestors of the Houghton family by this evidence. |
+| [Joseph Phillips](joseph-phillips-1751.md) | `joseph-phillips-1751` | Of Studley, married at Coughton. Several men of this name appear locally. |
+| [Ann Harbone](ann-harbone-1751.md) | `ann-harbone-1751` | Of Studley when she married Joseph Phillips at Coughton in 1751. The 1756 Arrow bride has the identical recorded spelling. |
+| [William Phillips](william-phillips-1755.md) | `william-phillips-1755` | Baptism names Joseph and Ann at Studley. The mother’s birth surname is unknown. |
+| [Ann Phillips](ann-phillips-1756.md) | `ann-phillips-1756` | Buried as the wife of Joseph, a labourer, at Studley. Her birth surname is absent. Separate until she can be identified. |
+| [Ann Harbon](ann-harbon-1760.md) | `ann-harbon-1760` | Bride in Bidford entry 39. Richard Harbon witnessed this marriage and Alice’s nine days later. Compare the Ann Daniel memorial index at Cleeve Prior. |
+| [John Daniel](john-daniel-1760.md) | `john-daniel-1760` | Groom of Bidford. A 1763 witness John Daniol (?) deserves comparison. No Cleeve Prior inscription has been assigned. |
+| [Alice Harbon](alice-harbon-1760.md) | `alice-harbon-1760` | Bride in Bidford entry 40. Both witnesses also appear in entry 39. She may have been related to Ann. Her parents are unknown. |
+| [John Smith](john-smith-1760.md) | `john-smith-1760` | Of Hinton. The transcription gives no county. |
+| [Richard Daniel](richard-daniel-1764.md) | `richard-daniel-1764` | The baptism transcription queries DANIEL. The county index has Daniel. A later groom of that name married Ann Horton at Arrow. |
+| [Ann Daniel](ann-daniel-1767.md) | `ann-daniel-1767` | Baptism at Bidford. Like her mother she is a possible namesake for the inscription indexed in 1787. |
+| [Richard Harbon](richard-harbon-witness-1760.md) | `richard-harbon-witness-1760` | Witness in consecutive marriages at Bidford. One working identification across two entries. No relationship is stated. |
+| [Richard Daniel](richard-daniel-1790.md) | `richard-daniel-1790` | Groom of Arrow by licence in 1790. His age and parents are missing. |
+| [Ann Horton](ann-horton-1790.md) | `ann-horton-1790` | Bride of Arrow in 1790. The transcribed surname is Horton. No Houghton identity is assumed. |

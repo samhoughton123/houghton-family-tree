@@ -1,0 +1,13 @@
+PDF file	Page	Surname	Given names	Year	Event	Parish
+SurnamesE.pdf	3060	EWEINGS	Anthony	1706	Baptism	Alcester
+SurnamesE.pdf	2723	EUINS	Antony	1787	Burial	Salford Priors
+SurnamesC.pdf	8719	CORT	John	1710	Marriage	Welford
+SurnamesJ.pdf	1234	JELFS	Anne	1710	Marriage	Welford
+SurnamesJ.pdf	1238	JELFS	Mary	1710	Marriage	Welford
+SurnamesJ.pdf	1935	JOBSON	Edward	1710	Marriage	Welford
+SurnamesM.pdf	191	MACE	John	1710	Marriage	Welford
+SurnamesP.pdf	5051	PITTWAY	Mary	1710	Marriage	Welford
+SurnamesR.pdf	3455	ROBERTS	Edward	1710	Marriage	Welford
+SurnamesR.pdf	3526	ROBERTS	Sarah	1710	Marriage	Welford
+SurnamesS.pdf	6285	SMITH	Ales	1710	Marriage	Welford
+SurnamesS.pdf	9629	STANLEY	Matthew	1710	Marriage	Welford

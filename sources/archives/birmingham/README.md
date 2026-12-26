@@ -10,6 +10,18 @@
 | [Coughton Catholic mission · mixed sacramental volume 1744–1804](baa-coughton-p127-1-1.md) | [`baa-coughton-p127-1-1`](baa-coughton-p127-1-1.txt) | Context |
 | [Coughton Catholic mission · separate baptism index and summary](baa-coughton-p127-1b-1.md) | [`baa-coughton-p127-1b-1`](baa-coughton-p127-1b-1.txt) | Context |
 | [Birmingham Archdiocesan Archives · access to sacramental registers](baa-sacramental-guide.md) | [`baa-sacramental-guide`](baa-sacramental-guide.txt) | Context |
+| [Archdiocese of Birmingham index · Phillips parish checks](baa-studley-phillips.md) | [`baa-studley-phillips`](baa-studley-phillips.txt) | Context |
+| [Library of Birmingham · St Barnabas, Birmingham baptisms 1860–75](bham-barnabas-bap.md) | [`bham-barnabas-bap`](bham-barnabas-bap.txt) | Context |
+| [Library of Birmingham · St Thomas, Bath Row baptisms 1860–67](bham-bath-row-bap.md) | [`bham-bath-row-bap`](bham-bath-row-bap.txt) | Context |
+| [Library of Birmingham · St Thomas, Bath Row private baptisms 1848–78](bham-bath-row-private.md) | [`bham-bath-row-private`](bham-bath-row-private.txt) | Context |
+| [Library of Birmingham · Holy Trinity, Bordesley baptisms 1873–81](bham-bordesley-bap.md) | [`bham-bordesley-bap`](bham-bordesley-bap.txt) | Context |
+| [Library of Birmingham · St Mary, Handsworth marriages 1860–62](bham-handsworth-mar.md) | [`bham-handsworth-mar`](bham-handsworth-mar.txt) | Context |
+| [Library of Birmingham · St Nicolas, Kings Norton marriages 1871–97](bham-kings-norton-mar.md) | [`bham-kings-norton-mar`](bham-kings-norton-mar.txt) | Context |
+| [Library of Birmingham · St John, Ladywood baptisms 1873–80](bham-ladywood-bap.md) | [`bham-ladywood-bap`](bham-ladywood-bap.txt) | Context |
+| [Library of Birmingham · Christ Church, New Street baptisms 1865–97](bham-new-st-bap.md) | [`bham-new-st-bap`](bham-new-st-bap.txt) | Context |
+| [Library of Birmingham · Christ Church, Sparkbrook baptisms 1867–81](bham-sparkbrook-bap1.md) | [`bham-sparkbrook-bap1`](bham-sparkbrook-bap1.txt) | Context |
+| [Library of Birmingham · Christ Church, Sparkbrook baptisms 1881–96](bham-sparkbrook-bap2.md) | [`bham-sparkbrook-bap2`](bham-sparkbrook-bap2.txt) | Context |
+| [Library of Birmingham · Christ Church, Sparkbrook marriages 1896–98](bham-sparkbrook-mar.md) | [`bham-sparkbrook-mar`](bham-sparkbrook-mar.txt) | Context |
 | [Dunnington · October 1747 survey index](brl-311064.md) | [`brl-311064`](brl-311064.txt) | Context |
 | [Salford Priors · the vicar’s claim to tithes](brl-3192-2-227.md) | [`brl-3192-2-227`](brl-3192-2-227.txt) | Context |
 | [Manor of Salford Priors · 1787 title abstract](brl-3197-1-852.md) | [`brl-3197-1-852`](brl-3197-1-852.txt) | Context |

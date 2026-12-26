@@ -33,3 +33,8 @@ No claim entered in this graph.
 ## Possible identity matches
 
 No claim entered in this graph.
+
+## Events
+
+**1867-12 · Witton Cemetery, Birmingham**  The council lists Edward, the surname index Edward Francis. The civil death age of two fits the 1865 birth. Verify address and grave before assigning.  
+[bcc-edward-houghton-1867](../sources/civil/bcc-edward-houghton-1867.md) · [midland-witton-monks · Register 24331](../sources/guides/midland-witton-monks.md) · [bmd-cdeath](../sources/civil/bmd-cdeath.md)
