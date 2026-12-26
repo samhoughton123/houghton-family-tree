@@ -1,0 +1,1597 @@
+<html>
+<head>
+<base>
+<title>Salop</title>
+</head>
+
+<body>
+<a name="top"></a>
+
+<div id="header">
+<div id="logo"></div>
+
+<div id="navbar">
+<ul>
+<li class="item"><a href="./index.html">Home</a></li>
+
+<li class="item">&gt; Salop</li>
+
+</ul>
+</div>
+</div>
+
+<div class="main">
+
+<h3>Salop</h3>
+
+<h3>Background</h3>
+
+<p>I've been able to gain access to a number of Shropshire parish
+registers printed for the Shropshire Parish Register Society
+in the early 20th century. I've decided to re-publish the registers
+from the volumes which are out of copyright in web form to make them more
+accessible to scholars and family researchers.</p>
+
+
+<p>The Shropshire Parish Register Society was amalgamated with the
+Shropshire Archaeological Society on January 1st, 1932. The
+Shropshire Archaeological Society is now the Shropshire Archaeological
+and Historical Society. Their website is hosted by the
+<a href="http://www.discovershropshire.org.uk/">Discovering
+Shropshire's History</a> organisation.</p>
+
+
+<p>The registers of Buildwas, Clive, Hordley, Lee Brockhurst, Weston Under
+Red Castle, and Preston Gubbals (Preston Gobolds), were kindly provided to me
+by Mike Hulme who also provided the transcription of the preface to
+Preston Gubbals and loaned me his copy of this rare volume.</p>
+
+
+<p>The registers published to date are:</p>
+
+
+<div>
+<table>
+
+<tr><td><table>
+<tr><td><b>Hereford</b></td></tr>
+
+<tr><td><a href="./salop/Abdon.html">Abdon</a></td></tr>
+
+<tr><td><a href="./salop/Alberbury.html">Alberbury</a></td></tr>
+
+<tr><td><a href="./salop/Badger.html">Badger</a></td></tr>
+
+<tr><td><a href="./salop/Bedstone.html">Bedstone</a></td></tr>
+
+<tr><td><a href="./salop/Billingsley.html">Billingsley</a></td></tr>
+
+<tr><td><a href="./salop/Bitterley.html">Bitterley</a></td></tr>
+
+<tr><td><a href="./salop/Bromfield.html">Bromfield</a></td></tr>
+
+<tr><td><a href="./salop/Broseley.html">Broseley</a></td></tr>
+
+<tr><td><a href="./salop/Burford.html">Burford</a></td></tr>
+
+<tr><td><a href="./salop/Cardeston.html">Cardeston</a></td></tr>
+
+<tr><td><a href="./salop/Chelmarsh.html">Chelmarsh</a></td></tr>
+
+<tr><td><a href="./salop/Chirbury.html">Chirbury</a></td></tr>
+
+<tr><td><a href="./salop/ChurchStretton.html">Church Stretton</a></td></tr>
+
+<tr><td><a href="./salop/ChurchPreen.html">Church Preen</a></td></tr>
+
+<tr><td><a href="./salop/Claverley.html">Claverley</a></td></tr>
+
+<tr><td><a href="./salop/CleoburyMortimer.html">Cleobury Mortimer</a></td></tr>
+
+<tr><td><a href="./salop/Clunbury.html">Clunbury</a></td></tr>
+
+<tr><td><a href="./salop/DeuxhillAndGlazeley.html">Deuxhill and Glazeley</a></td></tr>
+
+<tr><td><a href="./salop/Diddlebury.html">Diddlebury</a></td></tr>
+
+<tr><td><a href="./salop/Easthope.html">Easthope</a></td></tr>
+
+<tr><td><a href="./salop/EatonUnderHeywood.html">Eaton-under-Heywood</a></td></tr>
+
+<tr><td><a href="./salop/Edgton.html">Edgton</a></td></tr>
+
+<tr><td><a href="./salop/Ford.html">Ford</a></td></tr>
+
+<tr><td><a href="./salop/Greete.html">Greete</a></td></tr>
+
+<tr><td><a href="./salop/Habberley.html">Habberley</a></td></tr>
+
+<tr><td><a href="./salop/Hanwood.html">Hanwood</a></td></tr>
+
+<tr><td><a href="./salop/HopeBagot.html">Hope Bagot</a></td></tr>
+
+<tr><td><a href="./salop/HoptonCastle.html">Hopton Castle</a></td></tr>
+
+<tr><td><a href="./salop/HoptonWafers.html">Hopton Wafers</a></td></tr>
+
+<tr><td><a href="./salop/Hughley.html">Hughley</a></td></tr>
+
+<tr><td><a href="./salop/Kinlet.html">Kinlet</a></td></tr>
+
+<tr><td><a href="./salop/LudlowPart1.html">Ludlow (Part 1)</a></td></tr>
+
+<tr><td><a href="./salop/LudlowPart2.html">Ludlow (Part 2)</a></td></tr>
+
+<tr><td><a href="./salop/Lydham.html">Lydham</a></td></tr>
+
+<tr><td><a href="./salop/MiddletonScriven.html">Middleton Scriven</a></td></tr>
+
+<tr><td><a href="./salop/Milson.html">Milson</a></td></tr>
+
+<tr><td><a href="./salop/MonkHopton.html">Monk Hopton</a></td></tr>
+
+<tr><td><a href="./salop/More.html">More</a></td></tr>
+
+<tr><td><a href="./salop/Munslow.html">Munslow</a></td></tr>
+
+<tr><td><a href="./salop/NeenSavage.html">Neen Savage</a></td></tr>
+
+<tr><td><a href="./salop/NeenSollars.html">Neen Sollars</a></td></tr>
+
+<tr><td><a href="./salop/Neenton.html">Neenton</a></td></tr>
+
+<tr><td><a href="./salop/Oldbury.html">Oldbury</a></td></tr>
+
+<tr><td><a href="./salop/Onibury.html">Onibury</a></td></tr>
+
+<tr><td><a href="./salop/Pontesbury.html">Pontesbury</a></td></tr>
+
+<tr><td><a href="./salop/Ratlinghope.html">Ratlinghope</a></td></tr>
+
+<tr><td><a href="./salop/Shipton.html">Shipton</a></td></tr>
+
+<tr><td><a href="./salop/SibdonCarwood.html">Sibdon Carwood</a></td></tr>
+
+<tr><td><a href="./salop/Sidbury.html">Sidbury</a></td></tr>
+
+<tr><td><a href="./salop/StantonLacy.html">Stanton Lacy</a></td></tr>
+
+<tr><td><a href="./salop/Stokesay.html">Stokesay</a></td></tr>
+
+<tr><td><a href="./salop/Tasley.html">Tasley</a></td></tr>
+
+<tr><td><a href="./salop/Westbury.html">Westbury</a></td></tr>
+
+<tr><td><a href="./salop/Willey.html">Willey</a></td></tr>
+
+<tr><td><a href="./salop/Wistanstow.html">Wistanstow</a></td></tr>
+
+<tr><td><a href="./salop/Wolstaston.html">Wolstaston</a></td></tr>
+
+<tr><td><a href="./salop/Worthen.html">Worthen</a></td></tr>
+
+</table></td>
+
+<td><table>
+<tr><td><b>Lichfield</b></td></tr>
+
+<tr><td><a href="./salop/Adderley.html">Adderley</a></td></tr>
+
+<tr><td><a href="./salop/Albrighton.html">Albrighton</a></td></tr>
+
+<tr><td><a href="./salop/AlbrightonByWolverhampton.html">Albrighton by Wolverhampton</a></td></tr>
+
+<tr><td><a href="./salop/Astley.html">Astley</a></td></tr>
+
+<tr><td><a href="./salop/Atcham.html">Atcham</a></td></tr>
+
+<tr><td><a href="./salop/Battlefield.html">Battlefield</a></td></tr>
+
+<tr><td><a href="./salop/Berrington.html">Berrington</a></td></tr>
+
+<tr><td><a href="./salop/Boningale.html">Boningale</a></td></tr>
+
+<tr><td><a href="./salop/Broughton.html">Broughton</a></td></tr>
+
+<tr><td><a href="./salop/Buildwas.html">Buildwas</a></td></tr>
+
+<tr><td><a href="./salop/Clive.html">Clive</a></td></tr>
+
+<tr><td><a href="./salop/Condover.html">Condover</a></td></tr>
+
+<tr><td><a href="./salop/Cound.html">Cound</a></td></tr>
+
+<tr><td><a href="./salop/Cressage.html">Cressage</a></td></tr>
+
+<tr><td><a href="./salop/Donington.html">Donington</a></td></tr>
+
+<tr><td><a href="./salop/EatonConstantine.html">Eaton Constantine</a></td></tr>
+
+<tr><td><a href="./salop/Edgmond.html">Edgmond</a></td></tr>
+
+<tr><td><a href="./salop/Edstaston.html">Edstaston</a></td></tr>
+
+<tr><td><a href="./salop/Fitz.html">Fitz</a></td></tr>
+
+<tr><td><a href="./salop/Frodesley.html">Frodesley</a></td></tr>
+
+<tr><td><a href="./salop/GreatBolas.html">Great Bolas</a></td></tr>
+
+<tr><td><a href="./salop/Grinshill.html">Grinshill</a></td></tr>
+
+<tr><td><a href="./salop/Harley.html">Harley</a></td></tr>
+
+<tr><td><a href="./salop/Hodnet.html">Hodnet</a></td></tr>
+
+<tr><td><a href="./salop/Hordley.html">Hordley</a></td></tr>
+
+<tr><td><a href="./salop/Kenley.html">Kenley</a></td></tr>
+
+<tr><td><a href="./salop/Leebotwood.html">Leebotwood</a></td></tr>
+
+<tr><td><a href="./salop/LeeBrockhurst.html">Lee Brockhurst</a></td></tr>
+
+<tr><td><a href="./salop/Leighton.html">Leighton</a></td></tr>
+
+<tr><td><a href="./salop/LongdonUponTern.html">Longdon-upon-Tern</a></td></tr>
+
+<tr><td><a href="./salop/Longnor.html">Longnor</a></td></tr>
+
+<tr><td><a href="./salop/Montford.html">Montford</a></td></tr>
+
+<tr><td><a href="./salop/MoretonCorbet.html">Moreton Corbet</a></td></tr>
+
+<tr><td><a href="./salop/MoretonSay.html">Moreton Say</a></td></tr>
+
+<tr><td><a href="./salop/Newtown.html">Newtown</a></td></tr>
+
+<tr><td><a href="./salop/Pitchford.html">Pitchford</a></td></tr>
+
+<tr><td><a href="./salop/PrestonGubbals.html">Preston Gubbals</a></td></tr>
+
+<tr><td><a href="./salop/RuytonInTheElevenTowns.html">Ruyton-in-the-Eleven-Towns</a></td></tr>
+
+<tr><td><a href="./salop/StChadShrewsburyPart1.html">St. Chad's, Shrewsbury, Part 1</a></td></tr>
+
+<tr><td><a href="./salop/StChadShrewsburyPart2.html">St. Chad's, Shrewsbury, Part 2</a></td></tr>
+
+<tr><td><a href="./salop/StMaryShrewsbury.html">St. Mary's, Shrewsbury</a></td></tr>
+
+<tr><td><a href="./salop/Sheinton.html">Sheinton</a></td></tr>
+
+<tr><td><a href="./salop/Sheriffhales.html">Sheriffhales</a></td></tr>
+
+<tr><td><a href="./salop/Smethcote.html">Smethcote</a></td></tr>
+
+<tr><td><a href="./salop/Stapleton.html">Stapleton</a></td></tr>
+
+<tr><td><a href="./salop/Stirchley.html">Stirchley</a></td></tr>
+
+<tr><td><a href="./salop/Tibberton.html">Tibberton</a></td></tr>
+
+<tr><td><a href="./salop/Tong.html">Tong</a></td></tr>
+
+<tr><td><a href="./salop/Uffington.html">Uffington</a></td></tr>
+
+<tr><td><a href="./salop/Uppington.html">Uppington</a></td></tr>
+
+<tr><td><a href="./salop/WatersUpton.html">Waters Upton</a></td></tr>
+
+<tr><td><a href="./salop/WemPart1.html">Wem (Part 1)</a></td></tr>
+
+<tr><td><a href="./salop/WemPart2.html">Wem (Part 2)</a></td></tr>
+
+<tr><td><a href="./salop/WestonUnderRedCastle.html">Weston Under Red Castle</a></td></tr>
+
+<tr><td><a href="./salop/WhiteLadies.html">White Ladies</a></td></tr>
+
+<tr><td><a href="./salop/Withington.html">Withington</a></td></tr>
+
+<tr><td><a href="./salop/Wrockwardine.html">Wrockwardine</a></td></tr>
+
+<tr><td><a href="./salop/Wroxeter.html">Wroxeter</a></td></tr>
+
+</table></td>
+
+<td><table>
+<tr><td><b>St. Asaph</b></td></tr>
+
+<tr><td><a href="./salop/Halston.html">Halston</a></td></tr>
+
+<tr><td><a href="./salop/Kinnerley.html">Kinnerley</a></td></tr>
+
+<tr><td><a href="./salop/Knockin.html">Knockin</a></td></tr>
+
+<tr><td><a href="./salop/Llanyblodwel.html">Llanyblodwel</a></td></tr>
+
+<tr><td><a href="./salop/Llanymynech.html">Llanymynech</a></td></tr>
+
+<tr><td><a href="./salop/Melverley.html">Melverley</a></td></tr>
+
+<tr><td><a href="./salop/OswestryVol1.html">Oswestry, I (1558-1669)</a></td></tr>
+
+<tr><td><a href="./salop/OswestryVol2.html">Oswestry, II (1669-1727)</a></td></tr>
+
+<tr><td><a href="./salop/OswestryVol3.html">Oswestry, III (1727-1812)</a></td></tr>
+
+<tr><td><a href="./salop/OswestryVol4.html">Oswestry, IV (1751-1812)</a></td></tr>
+
+<tr><td><a href="./salop/StMartins.html">St. Martins</a></td></tr>
+
+<tr><td><a href="./salop/Selattyn.html">Selattyn</a></td></tr>
+
+<tr><td><a href="./salop/Whittington.html">Whittington</a></td></tr>
+
+</table></td>
+
+<td><table>
+<tr><td><b>Non-Conformist</b></td></tr>
+
+<tr><td><a href="./salop/BridgnorthCastleStreet.html">Bridgnorth Castle Street Baptist Chapel</a></td></tr>
+
+<tr><td><a href="./salop/BridgnorthStoneway.html">Bridgnorth Stoneway Chapel</a></td></tr>
+
+<tr><td><a href="./salop/BroseleyBirchMeadow.html">Broseley Birch Meadow Chapel</a></td></tr>
+
+<tr><td><a href="./salop/CaynhamCleeHill.html">Clee Hill (Parish of Caynham) Wesleyan Chapel</a></td></tr>
+
+<tr><td><a href="./salop/DittonPriors.html">Ditton Priors Wesleyan Chapel</a></td></tr>
+
+<tr><td><a href="./salop/EllesmereIndependent.html">Ellesmere Independent Chapel</a></td></tr>
+
+<tr><td><a href="./salop/HadnallandClive.html">Hadnall and Clive Independent Chapels</a></td></tr>
+
+<tr><td><a href="./salop/LlanyblodwelSmyrna.html">Llanyblodwell Smyrna Independent Chapel</a></td></tr>
+
+<tr><td><a href="./salop/LudlowCorveStreet.html">Ludlow Corve Street Independent Chapel</a></td></tr>
+
+<tr><td><a href="./salop/LythHillandDorrington.html">Lyth Hill and Dorrington Independent Chapel</a></td></tr>
+
+<tr><td><a href="./salop/MarketDraytonIndependent.html">Market Drayton Independent Chapel</a></td></tr>
+
+<tr><td><a href="./salop/OldburyOldDissenting.html">Oldbury Old Dissenting Chapel</a></td></tr>
+
+<tr><td><a href="./salop/OswestryOld.html">Oswestry Old Chapel</a></td></tr>
+
+<tr><td><a href="./salop/PreesWhixall.html">Prees Whixall Independent Chapel</a></td></tr>
+
+<tr><td><a href="./salop/ShrewsburyClaremontBaptist.html">Shrewsbury Claremont Baptist Meeting-House</a></td></tr>
+
+<tr><td><a href="./salop/ShrewsburyFriends.html">Shrewsbury Society of Friends</a></td></tr>
+
+<tr><td><a href="./salop/ShrewsburyHighStreet.html">Shrewsbury High Street Church</a></td></tr>
+
+<tr><td><a href="./salop/ShrewsburySwanHill.html">Shrewsbury Swan Hill Chapel</a></td></tr>
+
+<tr><td><a href="./salop/WemChapelStreet.html">Wem Chapel Street Independent Chapel</a></td></tr>
+
+<tr><td><a href="./salop/WemPresbyterian.html">Wem Presbyterian Chapel</a></td></tr>
+
+<tr><td><a href="./salop/WestburyMinsterley.html">Westbury Minsterley Independent Chapel</a></td></tr>
+
+<tr><td><a href="./salop/WhitchurchDodingtonPresbyterian.html">Whitchurch Dodington Presbyterian Chapel</a></td></tr>
+
+</table></td>
+
+<td><table>
+<tr><td><b>Roman Catholic</b></td></tr>
+
+<tr><td><a href="./salop/ActonBurnell.html">Acton Burnell</a></td></tr>
+
+<tr><td><a href="./salop/MawleyHall.html">Mawley Hall</a></td></tr>
+
+<tr><td><a href="./salop/NewportSsPeterandPaul.html">Newport, Ss Peter and Paul</a></td></tr>
+
+<tr><td><a href="./salop/PlowdenStFrancis.html">Plowden, St Francis</a></td></tr>
+
+<tr><td><a href="./salop/ShrewsburyStMary.html">Shrewsbury, St Mary</a></td></tr>
+
+</table>
+</td></tr>
+</table>
+</div>
+
+
+<p>The Shropshire Parish Register Society did a great job in
+publishing Shropshire Parish Registers for which all family history
+researchers should be grateful. Their collection is summarised as follows:</p>
+
+
+<div>
+<table>
+
+<tr><td><b>Parish</b></td><td><b>Diocese</b></td><td><b>Volume</b></td><td><b>Part or Sub-Volume</b></td><td><b>Date</b></td></tr>
+
+<tr><td><a href="./salop/Broseley.html">Broseley</a></td><td>Hereford</td><td><a href="#H0">?</a></td><td> </td><td>1889</td></tr>
+
+<tr><td><a href="./salop/Ford.html">Ford</a></td><td>Hereford</td><td><a href="#H1">1</a></td><td>1</td><td>1899</td></tr>
+
+<tr><td><a href="./salop/Hanwood.html">Hanwood</a></td><td>Hereford</td><td><a href="#H1">1</a></td><td>2</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Hughley.html">Hughley</a></td><td>Hereford</td><td><a href="#H1">1</a></td><td>3</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Shipton.html">Shipton</a></td><td>Hereford</td><td><a href="#H1">1</a></td><td>4</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Sidbury.html">Sidbury</a></td><td>Hereford</td><td><a href="#H1">1</a></td><td>5</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Tasley.html">Tasley</a></td><td>Hereford</td><td><a href="#H1">1</a></td><td>6</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Wolstaston.html">Wolstaston</a></td><td>Hereford</td><td><a href="#H1">1</a></td><td>7</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/SibdonCarwood.html">Sibdon Carwood</a></td><td>Hereford</td><td><a href="#H2">2</a></td><td>1</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/HoptonCastle.html">Hopton Castle</a></td><td>Hereford</td><td><a href="#H2">2</a></td><td>2</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/More.html">More</a></td><td>Hereford</td><td><a href="#H2">2</a></td><td>3</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Clunbury.html">Clunbury</a></td><td>Hereford</td><td><a href="#H2">2</a></td><td>4</td><td>1899</td></tr>
+
+<tr><td><a href="./salop/Lydham.html">Lydham</a></td><td>Hereford</td><td><a href="#H3">3</a></td><td>1</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Edgton.html">Edgton</a></td><td>Hereford</td><td><a href="#H3">3</a></td><td>2</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/MonkHopton.html">Monk Hopton</a></td><td>Hereford</td><td><a href="#H3">3</a></td><td>3</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Chelmarsh.html">Chelmarsh</a></td><td>Hereford</td><td><a href="#H3">3</a></td><td>4</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Neenton.html">Neenton</a></td><td>Hereford</td><td><a href="#H3">3</a></td><td>5</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Billingsley.html">Billingsley</a></td><td>Hereford</td><td><a href="#H3">3</a></td><td>6</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/StantonLacy.html">Stanton Lacy</a></td><td>Hereford</td><td><a href="#H4">4</a></td><td>1</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Bitterley.html">Bitterley</a></td><td>Hereford</td><td><a href="#H4">4</a></td><td>2</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Bedstone.html">Bedstone</a></td><td>Hereford</td><td><a href="#H5">5</a></td><td>2</td><td>1909</td></tr>
+
+<tr><td><a href="./salop/Greete.html">Greete</a></td><td>Hereford</td><td><a href="#H5">5</a></td><td>2</td><td>1909</td></tr>
+
+<tr><td><a href="./salop/DeuxhillAndGlazeley.html">Deuxhill and Glazeley</a></td><td>Hereford</td><td><a href="#H5">5</a></td><td>3</td><td>1909</td></tr>
+
+<tr><td><a href="./salop/MiddletonScriven.html">Middleton Scriven</a></td><td>Hereford</td><td><a href="#H5">5</a></td><td>3</td><td>1909</td></tr>
+
+<tr><td><a href="./salop/Habberley.html">Habberley</a></td><td>Hereford</td><td><a href="#H5">5</a></td><td>4</td><td>1909</td></tr>
+
+<tr><td><a href="./salop/Cardeston.html">Cardeston</a></td><td>Hereford</td><td><a href="#H5">5</a></td><td>5</td><td>1909</td></tr>
+
+<tr><td><a href="./salop/Ratlinghope.html">Ratlinghope</a></td><td>Hereford</td><td><a href="#H5">5</a></td><td>5</td><td>1909</td></tr>
+
+<tr><td><a href="./salop/Bromfield.html">Bromfield</a></td><td>Hereford</td><td><a href="#H5">5</a></td><td> </td><td>1909</td></tr>
+
+<tr><td><a href="./salop/Alberbury.html">Alberbury</a></td><td>Hereford</td><td><a href="#H6">6 and 7</a></td><td> </td><td>1902</td></tr>
+
+<tr><td><a href="./salop/Chirbury.html">Chirbury</a></td><td>Hereford</td><td><a href="#H8">8</a></td><td>1</td><td>1911</td></tr>
+
+<tr><td><a href="./salop/ChurchStretton.html">Church Stretton</a></td><td>Hereford</td><td><a href="#H8">8</a></td><td>2</td><td> </td></tr>
+
+<tr><td><a href="./salop/CleoburyMortimer.html">Cleobury Mortimer</a></td><td>Hereford</td><td><a href="#H9">9</a></td><td>1</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/HoptonWafers.html">Hopton Wafers</a></td><td>Hereford</td><td><a href="#H9">9</a></td><td>2</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Claverley.html">Claverley</a></td><td>Hereford</td><td><a href="#H10">10</a></td><td> </td><td>1907</td></tr>
+
+<tr><td><a href="./salop/Worthen.html">Worthen</a></td><td>Hereford</td><td><a href="#H11">11</a></td><td> </td><td>1907</td></tr>
+
+<tr><td><a href="./salop/Westbury.html">Westbury</a></td><td>Hereford</td><td><a href="#H12">12</a></td><td>2</td><td>1909</td></tr>
+
+<tr><td><a href="./salop/Pontesbury.html">Pontesbury</a></td><td>Hereford</td><td><a href="#H12">12</a></td><td>1</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/LudlowPart1.html">Ludlow (Part 1)</a></td><td>Hereford</td><td><a href="#H13">13</a></td><td>1</td><td>1912</td></tr>
+
+<tr><td><a href="./salop/LudlowPart2.html">Ludlow (Part 2)</a></td><td>Hereford</td><td><a href="#H14">14</a></td><td>1</td><td>1915</td></tr>
+
+<tr><td><a href="./salop/Munslow.html">Munslow</a></td><td>Hereford</td><td><a href="#H15">15</a></td><td>1</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Diddlebury.html">Diddlebury</a></td><td>Hereford</td><td><a href="#H15">15</a></td><td>2</td><td>1912</td></tr>
+
+<tr><td><a href="./salop/ChurchPreen.html">Church Preen</a></td><td>Hereford</td><td><a href="#H16">16</a></td><td>1</td><td>1912</td></tr>
+
+<tr><td><a href="./salop/Oldbury.html">Oldbury</a></td><td>Hereford</td><td><a href="#H16">16</a></td><td>2</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Burford.html">Burford</a></td><td>Hereford</td><td><a href="#H16">16</a></td><td>3</td><td>1913</td></tr>
+
+<tr><td><a href="./salop/Badger.html">Badger</a></td><td>Hereford</td><td><a href="#H16">16</a></td><td>4</td><td>1913</td></tr>
+
+<tr><td><a href="./salop/NeenSollars.html">Neen Sollars</a></td><td>Hereford</td><td><a href="#H16">16</a></td><td>5</td><td>1914</td></tr>
+
+<tr><td><a href="./salop/Willey.html">Willey</a></td><td>Hereford</td><td><a href="#H16">16</a></td><td>6</td><td>1914</td></tr>
+
+<tr><td><a href="./salop/Milson.html">Milson</a></td><td>Hereford</td><td><a href="#H16">16</a></td><td>7</td><td>1915</td></tr>
+
+<tr><td><a href="./salop/NeenSavage.html">Neen Savage</a></td><td>Hereford</td><td><a href="#H17">17</a></td><td>1</td><td>1916</td></tr>
+
+<tr><td><a href="./salop/Kinlet.html">Kinlet</a></td><td>Hereford</td><td><a href="#H17">17</a></td><td>2</td><td>1917</td></tr>
+
+<tr><td><a href="./salop/Stokesay.html">Stokesay</a></td><td>Hereford</td><td><a href="#H17">17</a></td><td>3</td><td>1918</td></tr>
+
+<tr><td><a href="./salop/Wistanstow.html">Wistanstow</a></td><td>Hereford</td><td><a href="#H17">17</a></td><td>4</td><td>1919</td></tr>
+
+<tr><td><a href="./salop/Onibury.html">Onibury</a></td><td>Hereford</td><td><a href="#H18">18</a></td><td>1</td><td>1921</td></tr>
+
+<tr><td><a href="./salop/Abdon.html">Abdon</a></td><td>Hereford</td><td><a href="#H19">19</a></td><td>1</td><td>1932</td></tr>
+
+<tr><td><a href="./salop/EatonUnderHeywood.html">Eaton-under-Heywood</a></td><td>Hereford</td><td><a href="#H19">19</a></td><td>2</td><td>1940</td></tr>
+
+<tr><td><a href="./salop/Easthope.html">Easthope</a></td><td>Hereford</td><td><a href="#H19">19</a></td><td>3</td><td>1941</td></tr>
+
+<tr><td>Stoke St Milborough</td><td>Hereford</td><td><a href="#H19">19</a></td><td>4</td><td>1943</td></tr>
+
+<tr><td><a href="./salop/HopeBagot.html">Hope Bagot</a></td><td>Hereford</td><td><a href="#H20">20</a></td><td>1</td><td>1946</td></tr>
+
+<tr><td>Silvington</td><td>Hereford</td><td>21</td><td> </td><td>1986</td></tr>
+
+<tr><td>Acton Scott</td><td>Hereford</td><td>23</td><td> </td><td>1995</td></tr>
+
+<tr><td>Bishops Castle</td><td>Hereford</td><td>24</td><td>1, 3</td><td>2002</td></tr>
+
+<tr><td>Cold Weston</td><td>Hereford</td><td> </td><td> </td><td>1948</td></tr>
+
+<tr><td><a href="./salop/Battlefield.html">Battlefield</a></td><td>Lichfield</td><td><a href="#C1">1</a></td><td> </td><td>1900</td></tr>
+
+<tr><td><a href="./salop/Pitchford.html">Pitchford</a></td><td>Lichfield</td><td><a href="#C1">1</a></td><td> </td><td>1900</td></tr>
+
+<tr><td><a href="./salop/Smethcote.html">Smethcote</a></td><td>Lichfield</td><td><a href="#C1">1</a></td><td> </td><td>1900</td></tr>
+
+<tr><td><a href="./salop/MoretonCorbet.html">Moreton Corbet</a></td><td>Lichfield</td><td><a href="#C1">1</a></td><td> </td><td>1900</td></tr>
+
+<tr><td><a href="./salop/Stapleton.html">Stapleton</a></td><td>Lichfield</td><td><a href="#C1">1</a></td><td> </td><td>1900</td></tr>
+
+<tr><td><a href="./salop/Albrighton.html">Albrighton</a></td><td>Lichfield</td><td><a href="#C1">1</a></td><td> </td><td>1900</td></tr>
+
+<tr><td><a href="./salop/Broughton.html">Broughton</a></td><td>Lichfield</td><td><a href="#C1">1</a></td><td> </td><td>1900</td></tr>
+
+<tr><td><a href="./salop/Harley.html">Harley</a></td><td>Lichfield</td><td><a href="#C2">2</a></td><td>1</td><td>1901</td></tr>
+
+<tr><td><a href="./salop/Sheinton.html">Sheinton</a></td><td>Lichfield</td><td><a href="#C2">2</a></td><td>2</td><td>1901</td></tr>
+
+<tr><td><a href="./salop/Cressage.html">Cressage</a></td><td>Lichfield</td><td><a href="#C2">2</a></td><td>3</td><td>1901</td></tr>
+
+<tr><td><a href="./salop/Kenley.html">Kenley</a></td><td>Lichfield</td><td><a href="#C2">2</a></td><td>4</td><td>1901</td></tr>
+
+<tr><td><a href="./salop/Cound.html">Cound</a></td><td>Lichfield</td><td><a href="#C2">2</a></td><td>5</td><td>1901</td></tr>
+
+<tr><td><a href="./salop/LongdonUponTern.html">Longdon-upon-Tern</a></td><td>Lichfield</td><td><a href="#C2">2</a></td><td>6</td><td>1901</td></tr>
+
+<tr><td><a href="./salop/Grinshill.html">Grinshill</a></td><td>Lichfield</td><td><a href="#C2">2</a></td><td>7</td><td>1901</td></tr>
+
+<tr><td><a href="./salop/AlbrightonByWolverhampton.html">Albrighton by Wolverhampton</a></td><td>Lichfield</td><td><a href="#C3">3</a></td><td>1</td><td>1902</td></tr>
+
+<tr><td><a href="./salop/Boningale.html">Boningale</a></td><td>Lichfield</td><td><a href="#C3">3</a></td><td>2</td><td>1902</td></tr>
+
+<tr><td><a href="./salop/Donington.html">Donington</a></td><td>Lichfield</td><td><a href="#C3">3</a></td><td>3</td><td>1902</td></tr>
+
+<tr><td><a href="./salop/WhiteLadies.html">White Ladies</a></td><td>Lichfield</td><td><a href="#C3">3</a></td><td>4</td><td>1902</td></tr>
+
+<tr><td><a href="./salop/Adderley.html">Adderley</a></td><td>Lichfield</td><td><a href="#C4">4</a></td><td> </td><td>1903</td></tr>
+
+<tr><td><a href="./salop/Fitz.html">Fitz</a></td><td>Lichfield</td><td><a href="#C4">4</a></td><td> </td><td>1903</td></tr>
+
+<tr><td><a href="./salop/Frodesley.html">Frodesley</a></td><td>Lichfield</td><td><a href="#C4">4</a></td><td> </td><td>1903</td></tr>
+
+<tr><td><a href="./salop/Tong.html">Tong</a></td><td>Lichfield</td><td><a href="#C4">4</a></td><td> </td><td>1903</td></tr>
+
+<tr><td><a href="./salop/Uppington.html">Uppington</a></td><td>Lichfield</td><td><a href="#C4">4</a></td><td> </td><td>1903</td></tr>
+
+<tr><td><a href="./salop/Astley.html">Astley</a></td><td>Lichfield</td><td><a href="#C5">5</a></td><td>1</td><td>1905</td></tr>
+
+<tr><td><a href="./salop/Withington.html">Withington</a></td><td>Lichfield</td><td><a href="#C5">5</a></td><td>2</td><td>1905</td></tr>
+
+<tr><td><a href="./salop/Stirchley.html">Stirchley</a></td><td>Lichfield</td><td><a href="#C5">5</a></td><td>3</td><td>1905</td></tr>
+
+<tr><td><a href="./salop/Uffington.html">Uffington</a></td><td>Lichfield</td><td><a href="#C5">5</a></td><td>4</td><td>1905</td></tr>
+
+<tr><td><a href="./salop/RuytonInTheElevenTowns.html">Ruyton-in-the-Eleven-Towns</a></td><td>Lichfield</td><td><a href="#C5">5</a></td><td>5</td><td>1905</td></tr>
+
+<tr><td><a href="./salop/Leebotwood.html">Leebotwood</a></td><td>Lichfield</td><td><a href="#C5">5</a></td><td>6</td><td>1905</td></tr>
+
+<tr><td><a href="./salop/Longnor.html">Longnor</a></td><td>Lichfield</td><td><a href="#C5">5</a></td><td>7</td><td>1905</td></tr>
+
+<tr><td><a href="./salop/Condover.html">Condover</a></td><td>Lichfield</td><td><a href="#C6">6</a></td><td> </td><td>1906</td></tr>
+
+<tr><td><a href="./salop/Montford.html">Montford</a></td><td>Lichfield</td><td><a href="#C7">7</a></td><td>1</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Clive.html">Clive</a></td><td>Lichfield</td><td><a href="#C7">7</a></td><td>2</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Sheriffhales.html">Sheriffhales</a></td><td>Lichfield</td><td><a href="#C7">7</a></td><td>3</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Hordley.html">Hordley</a></td><td>Lichfield</td><td><a href="#C7">7</a></td><td>4</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Wrockwardine.html">Wrockwardine</a></td><td>Lichfield</td><td><a href="#C8">8</a></td><td>1</td><td>1907</td></tr>
+
+<tr><td><a href="./salop/MoretonSay.html">Moreton Say</a></td><td>Lichfield</td><td><a href="#C8">8</a></td><td>2</td><td>1907</td></tr>
+
+<tr><td><a href="./salop/WemPart1.html">Wem (Part 1)</a></td><td>Lichfield</td><td><a href="#C9">9</a></td><td>1</td><td>1908</td></tr>
+
+<tr><td><a href="./salop/WemPart2.html">Wem (Part 2)</a></td><td>Lichfield</td><td><a href="#C10">10</a></td><td>1</td><td>1908</td></tr>
+
+<tr><td><a href="./salop/Edstaston.html">Edstaston</a></td><td>Lichfield</td><td><a href="#C10">10</a></td><td>2</td><td>1908</td></tr>
+
+<tr><td><a href="./salop/Newtown.html">Newtown</a></td><td>Lichfield</td><td><a href="#C10">10</a></td><td>3</td><td>1908</td></tr>
+
+<tr><td><a href="./salop/Wroxeter.html">Wroxeter</a></td><td>Lichfield</td><td><a href="#C11">11</a></td><td>1</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Hodnet.html">Hodnet</a></td><td>Lichfield</td><td><a href="#C11">11</a></td><td>2</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/WestonUnderRedCastle.html">Weston Under Red Castle</a></td><td>Lichfield</td><td><a href="#C11">11</a></td><td>2</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/StMaryShrewsbury.html">St. Mary's, Shrewsbury</a></td><td>Lichfield</td><td><a href="#C12">12</a></td><td> </td><td>1911</td></tr>
+
+<tr><td><a href="./salop/Edgmond.html">Edgmond</a></td><td>Lichfield</td><td><a href="#C13">13</a></td><td>1</td><td>1913</td></tr>
+
+<tr><td><a href="./salop/Tibberton.html">Tibberton</a></td><td>Lichfield</td><td><a href="#C13">13</a></td><td>2</td><td>1913</td></tr>
+
+<tr><td><a href="./salop/WatersUpton.html">Waters Upton</a></td><td>Lichfield</td><td><a href="#C13">13</a></td><td>3</td><td>1913</td></tr>
+
+<tr><td><a href="./salop/GreatBolas.html">Great Bolas</a></td><td>Lichfield</td><td><a href="#C13">13</a></td><td>4</td><td>1913</td></tr>
+
+<tr><td><a href="./salop/EatonConstantine.html">Eaton Constantine</a></td><td>Lichfield</td><td><a href="#C13">13</a></td><td>5</td><td>1913</td></tr>
+
+<tr><td><a href="./salop/Leighton.html">Leighton</a></td><td>Lichfield</td><td><a href="#C14">14</a></td><td>1</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Atcham.html">Atcham</a></td><td>Lichfield</td><td><a href="#C14">14</a></td><td>2</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Buildwas.html">Buildwas</a></td><td>Lichfield</td><td><a href="#C14">14</a></td><td>3</td><td>1917</td></tr>
+
+<tr><td><a href="./salop/Berrington.html">Berrington</a></td><td>Lichfield</td><td><a href="#C14">14</a></td><td>4</td><td>1921</td></tr>
+
+<tr><td><a href="./salop/StChadShrewsburyPart1.html">St. Chad's, Shrewsbury, Part 1</a></td><td>Lichfield</td><td><a href="#C15">15</a></td><td> </td><td>1913</td></tr>
+
+<tr><td><a href="./salop/StChadShrewsburyPart2.html">St. Chad's, Shrewsbury, Part 2</a></td><td>Lichfield</td><td><a href="#C16">16</a></td><td> </td><td>1916</td></tr>
+
+<tr><td>Dawley Magna</td><td>Lichfield</td><td>18</td><td>1</td><td> </td></tr>
+
+<tr><td>Norton-in-Hales</td><td>Lichfield</td><td>18</td><td>2</td><td> </td></tr>
+
+<tr><td>Myddle</td><td>Lichfield</td><td>19</td><td>1</td><td>1926</td></tr>
+
+<tr><td><a href="./salop/LeeBrockhurst.html">Lee Brockhurst</a></td><td>Lichfield</td><td><a href="#C19">19</a></td><td>4</td><td>1930</td></tr>
+
+<tr><td>Acton Burnell</td><td>Lichfield</td><td><a href="#C19">19</a></td><td>5</td><td>1931</td></tr>
+
+<tr><td>High Ercall, Part 1</td><td>Lichfield</td><td>20</td><td>3</td><td>1935</td></tr>
+
+<tr><td>High Ercall, Part 2</td><td>Lichfield</td><td>20</td><td>4</td><td>1936</td></tr>
+
+<tr><td>High Ercall, Part 4</td><td>Lichfield</td><td>20</td><td>5</td><td>1937</td></tr>
+
+<tr><td>Great Ness</td><td>Lichfield</td><td>20</td><td>1, 2</td><td>1934</td></tr>
+
+<tr><td><a href="./salop/PrestonGubbals.html">Preston Gubbals</a></td><td>Lichfield</td><td><a href="#C21">21</a></td><td>1</td><td>1942</td></tr>
+
+<tr><td>Rodington</td><td>Lichfield</td><td>21</td><td>2</td><td>1942</td></tr>
+
+<tr><td><a href="./salop/Melverley.html">Melverley</a></td><td>St Asaph</td><td><a href="#A1">1</a></td><td>1</td><td>1906</td></tr>
+
+<tr><td><a href="./salop/Selattyn.html">Selattyn</a></td><td>St Asaph</td><td><a href="#A1">1</a></td><td>2</td><td>1906</td></tr>
+
+<tr><td><a href="./salop/Halston.html">Halston</a></td><td>St Asaph</td><td><a href="#A2">2</a></td><td> </td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Whittington.html">Whittington</a></td><td>St Asaph</td><td><a href="#A2">2</a></td><td> </td><td> </td></tr>
+
+<tr><td><a href="./salop/Kinnerley.html">Kinnerley</a></td><td>St Asaph</td><td><a href="#A3">3</a></td><td>1</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Knockin.html">Knockin</a></td><td>St Asaph</td><td><a href="#A3">3</a></td><td>2</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/Llanyblodwel.html">Llanyblodwel</a></td><td>St Asaph</td><td><a href="#A3">3</a></td><td>3</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/OswestryVol1.html">Oswestry, I (1558-1669)</a></td><td>St Asaph</td><td><a href="#A4">4</a></td><td>1</td><td>1909</td></tr>
+
+<tr><td><a href="./salop/OswestryVol2.html">Oswestry, II (1669-1727)</a></td><td>St Asaph</td><td><a href="#A5">5</a></td><td>1</td><td>1912</td></tr>
+
+<tr><td><a href="./salop/OswestryVol3.html">Oswestry, III (1727-1812)</a></td><td>St Asaph</td><td><a href="#A6">6</a></td><td>1</td><td>1914</td></tr>
+
+<tr><td><a href="./salop/OswestryVol4.html">Oswestry, IV (1751-1812)</a></td><td>St Asaph</td><td><a href="#A7">7</a></td><td>1</td><td>1914</td></tr>
+
+<tr><td><a href="./salop/Llanymynech.html">Llanymynech</a></td><td>St Asaph</td><td><a href="#A8">8</a></td><td>1</td><td>1898</td></tr>
+
+<tr><td><a href="./salop/StMartins.html">St. Martins</a></td><td>St Asaph</td><td><a href="#A8">8</a></td><td>2</td><td>1898</td></tr>
+
+</table>
+</div>
+
+
+<h3>Transcriptions</h3>
+
+<p>The transcriptions which follow have been made available for private,
+non-profit-making, use subject to the
+<a href="MelockiConditions.html">conditions</a> of use applying to my website.</p>
+
+
+<p>This website is being used to hold the work in progress but as the transcriptions
+are completed they are being archived on the Shropshire pages of
+<a href="http://www.genuki.org.uk/">GENUKI</a> to ensure their long-term security.</p>
+
+
+<p>Note that, during transcription, no attempt has been made to correct or interpret
+entries. Spelling has been left as written in the originals, and unreadable
+characters have been replaced or followed by a query (?). The indexes included
+by the Shropshire Parish Register Society with each parish have been omitted
+(but might be added at a later date if sufficient interest is shown). The
+search facility on this website is sufficiently powerful to avoid the
+need for separate indexes.</p>
+
+
+<p>Benefices (in this case, parishes) in Shropshire, were under the control
+of the dioceses of Lichfield (now Coventry and Lichfield), Hereford, and St.
+Asaph. In most cases, each volume published by the Shropshire Parish Register
+Society contained one or more registers of parishes in one diocese, preceded
+by a short introduction. Where this is the case, I have split the original
+volume so that each parish is published in its own web page, and I have
+added a page containing the introduction written by the Shropshire Parish
+Register Society.</p>
+
+
+<h4><a name="C1"></a>Lichfield Volume 1</h4>
+
+<p>The 1st volume of the Registers of the Diocese of Lichfield contains the
+Registers of Battlefield, Pitchford, Smethcote, Stapleton, Moreton Corbet,
+Albrighton (by Shrewsbury) and Broughton.</p>
+
+
+<ul>
+<li><a href="./salop/C1Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Battlefield.html">Battlefield</a></li>
+
+<li><a href="./salop/Pitchford.html">Pitchford</a></li>
+
+<li><a href="./salop/Stapleton.html">Stapleton</a></li>
+
+<li><a href="./salop/Smethcote.html">Smethcote</a></li>
+
+<li><a href="./salop/Broughton.html">Broughton</a></li>
+
+<li><a href="./salop/Albrighton.html">Albrighton</a></li>
+
+<li><a href="./salop/MoretonCorbet.html">Moreton Corbet</a></li>
+
+</ul>
+
+<h4><a name="C2"></a>Lichfield Volume 2</h4>
+
+<p>The 2nd volume of the Registers of the Diocese of Lichfield contains
+the Registers of Harley, Sheinton, Cressage, Kenley, Cound, Longdon-upon-Tern
+and Grinshill.</p>
+
+
+<ul>
+<li><a href="./salop/C2Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Harley.html">Harley</a></li>
+
+<li><a href="./salop/Cressage.html">Cressage</a></li>
+
+<li><a href="./salop/LongdonUponTern.html">Longdon-upon-Tern</a></li>
+
+<li><a href="./salop/Sheinton.html">Sheinton</a></li>
+
+<li><a href="./salop/Grinshill.html">Grinshill</a></li>
+
+<li><a href="./salop/Kenley.html">Kenley</a></li>
+
+<li><a href="./salop/Cound.html">Cound</a></li>
+
+</ul>
+
+<h4><a name="C3"></a>Lichfield Volume 3</h4>
+
+<p>
+The 3rd volume of the Registers of the Diocese of Lichfield contains the
+Registers of Albrighton (by Wolverhampton), Boningale, Donington and White
+Ladies.</p>
+
+
+<ul>
+<li><a href="./salop/C3Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/WhiteLadies.html">White Ladies</a></li>
+
+<li><a href="./salop/Boningale.html">Boningale</a></li>
+
+<li><a href="./salop/Donington.html">Donington</a></li>
+
+<li><a href="./salop/AlbrightonByWolverhampton.html">Albrighton by Wolverhampton</a></li>
+
+</ul>
+
+<h4><a name="C4"></a>Lichfield Volume 4</h4>
+
+<p> The 4th volume of the Registers of the Diocese of Lichfield contains
+the Registers of Fitz, Frodesley, Uppington, Tong and Adderley.</p>
+
+
+<ul>
+<li><a href="./salop/C4Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Uppington.html">Uppington</a></li>
+
+<li><a href="./salop/Frodesley.html">Frodesley</a></li>
+
+<li><a href="./salop/Adderley.html">Adderley</a></li>
+
+<li><a href="./salop/Fitz.html">Fitz</a></li>
+
+<li><a href="./salop/Tong.html">Tong</a></li>
+
+</ul>
+
+<h4><a name="C5"></a>Lichfield Volume 5</h4>
+
+<p>The 5th volume of the Registers of the Diocese of Lichfield contains
+the Registers of Astley, Ruyton-in-the-Eleven-Towns, Withington, Leebotwood,
+Stirchley, Longnor, and Uffington.</p>
+
+
+<ul>
+<li><a href="./salop/C5Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Astley.html">Astley</a></li>
+
+<li><a href="./salop/Withington.html">Withington</a></li>
+
+<li><a href="./salop/Stirchley.html">Stirchley</a></li>
+
+<li><a href="./salop/Longnor.html">Longnor</a></li>
+
+<li><a href="./salop/Leebotwood.html">Leebotwood</a></li>
+
+<li><a href="./salop/RuytonInTheElevenTowns.html">Ruyton-in-the-Eleven-Towns</a></li>
+
+<li><a href="./salop/Uffington.html">Uffington</a></li>
+
+</ul>
+
+<h4><a name="C6"></a>Lichfield Volume 6</h4>
+
+<p>The 6th volume of the Registers of the Diocese of Lichfield is devoted
+exclusively to the Register of Condover. I have therefore included with the
+Register, the introduction written by the Shropshire Parish Register Society.</p>
+
+
+<ul>
+<li><a href="./salop/Condover.html">Condover</a></li>
+
+</ul>
+
+<h4><a name="C7"></a>Lichfield Volume 7</h4>
+
+<p>The 7th volume of the Registers of the Diocese of Lichfield contains
+the Registers of Montford, Clive, Sheriffhales and Hordley.</p>
+
+
+<ul>
+<li><a href="./salop/C7Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Clive.html">Clive</a></li>
+
+<li><a href="./salop/Hordley.html">Hordley</a></li>
+
+<li><a href="./salop/Montford.html">Montford</a></li>
+
+<li><a href="./salop/Sheriffhales.html">Sheriffhales</a></li>
+
+</ul>
+
+<h4><a name="C8"></a>Lichfield Volume 8</h4>
+
+<p>The 8th volume of the Registers of the Diocese of Lichfield contains
+the Registers of Moreton Say, and Wrockwardine.</p>
+
+
+<ul>
+<li><a href="./salop/C8Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/MoretonSay.html">Moreton Say</a></li>
+
+<li><a href="./salop/Wrockwardine.html">Wrockwardine</a></li>
+
+</ul>
+
+<h4><a name="C9"></a>Lichfield Volume 9</h4>
+
+<p>The 9th volume of the Registers of the Diocese of Lichfield contains
+Part I of the Register of Wem. I have therefore included with the
+Register, the introduction written by the Shropshire Parish Register
+Society which also includes a biographical sketch of the Hon. and Rev.
+Gilbert H.F. Vane.</p>
+
+
+<ul>
+<li><a href="./salop/WemPart1.html">Wem (Part 1)</a></li>
+
+</ul>
+
+<h4><a name="C10"></a>Lichfield Volume 10</h4>
+
+<p>The 10th volume of the Registers of the Diocese of Lichfield contains
+Part II of the Register of Wem, together with the Registers of Edstaston
+and Newtown.</p>
+
+
+<ul>
+<li><a href="./salop/C10Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/WemPart2.html">Wem (Part 2)</a></li>
+
+<li><a href="./salop/Edstaston.html">Edstaston</a></li>
+
+<li><a href="./salop/Newtown.html">Newtown</a></li>
+
+</ul>
+
+<h4><a name="C11"></a>Lichfield Volume 11</h4>
+
+<p>The 11th volume of the Registers of the Diocese of Lichfield contains
+ the Registers of Wroxeter, Hodnet, and Weston Under Red Castle.</p>
+
+
+<ul>
+<li><a href="./salop/C11Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Wroxeter.html">Wroxeter</a></li>
+
+<li><a href="./salop/Hodnet.html">Hodnet</a></li>
+
+<li><a href="./salop/WestonUnderRedCastle.html">Weston Under Red Castle</a></li>
+
+</ul>
+
+<h4><a name="C12"></a>Lichfield Volume 12</h4>
+
+<p>The 12th volume of the Registers of the Diocese of Lichfield contains
+ the Register of St. Mary's, Shrewsbury.</p>
+
+
+<ul>
+<li><a href="./salop/C12Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/StMaryShrewsbury.html">St. Mary's, Shrewsbury</a></li>
+
+</ul>
+
+<h4><a name="C13"></a>Lichfield Volume 13</h4>
+
+<p>The 13th volume of the Registers of the Diocese of Lichfield contains
+ the Registers of Edgmond, Tibberton, Waters Upton, Great Bolas,
+and Eaton Constantine.</p>
+
+
+<ul>
+<li><a href="./salop/C13Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Edgmond.html">Edgmond</a></li>
+
+<li><a href="./salop/Tibberton.html">Tibberton</a></li>
+
+<li><a href="./salop/WatersUpton.html">Waters Upton</a></li>
+
+<li><a href="./salop/GreatBolas.html">Great Bolas</a></li>
+
+<li><a href="./salop/EatonConstantine.html">Eaton Constantine</a></li>
+
+</ul>
+
+<h4><a name="C14"></a>Lichfield Volume 14</h4>
+
+<p>The 14th volume of the Registers of the Diocese of Lichfield contains
+the Registers of Buildwas, Leighton, Atcham and Berrington.</p>
+
+
+<ul>
+<li><a href="./salop/C14Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Atcham.html">Atcham</a></li>
+
+<li><a href="./salop/Leighton.html">Leighton</a></li>
+
+<li><a href="./salop/Buildwas.html">Buildwas</a></li>
+
+<li><a href="./salop/Berrington.html">Berrington</a></li>
+
+</ul>
+
+<h4><a name="C15"></a>Lichfield Volume 15</h4>
+
+<p>The 15th volume of the Registers of the Diocese of Lichfield contains
+the Register of St. Chad's, Shrewsbury (Part 1) (1616-1717).</p>
+
+
+<ul>
+<li><a href="./salop/C15Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/StChadShrewsburyPart1.html">St. Chad's, Shrewsbury, Part 1</a></li>
+
+</ul>
+
+<h4><a name="C16"></a>Lichfield Volume 16</h4>
+
+<p>The 16th volume of the Registers of the Diocese of Lichfield contains
+the Register of St. Chad's, Shrewsbury (Part 2) (1717-1787).</p>
+
+
+<ul>
+<li><a href="./salop/C16Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/StChadShrewsburyPart2.html">St. Chad's, Shrewsbury, Part 2</a></li>
+
+</ul>
+
+<h4><a name="C19"></a>Lichfield Volume 19</h4>
+
+<p>The 19th volume of the Registers of the Diocese of Lichfield contains
+the Registers of Myddle, Lee Brockhurst and Action Burnell.</p>
+
+
+<ul>
+<li><a href="./salop/LeeBrockhurst.html">Lee Brockhurst</a></li>
+
+</ul>
+
+<h4><a name="C21"></a>Lichfield Volume 21</h4>
+
+<p>The 21st volume of the Registers of the Diocese of Lichfield contains
+the Registers of Preston Gubbals and Rodington.</p>
+
+
+<ul>
+<li><a href="./salop/PrestonGubbals.html">Preston Gubbals</a></li>
+
+</ul>
+
+<h4><a name="H0"></a>Hereford (No Volume)</h4>
+
+<p>Although not published by the Shropshire Parish Register Society,
+the Registers of Broseley have been included.</p>
+
+
+<ul>
+<li><a href="./salop/Broseley.html">Broseley</a></li>
+
+</ul>
+
+<h4><a name="H1"></a>Hereford Volume 1</h4>
+
+<p>The 1st volume of the Registers of the Diocese of Hereford contains
+the Registers of Ford, Hanwood, Hughley, Shipton, Sidbury, Tasley
+and Wolstaston.</p>
+
+
+<ul>
+<li><a href="./salop/H1Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Ford.html">Ford</a></li>
+
+<li><a href="./salop/Hanwood.html">Hanwood</a></li>
+
+<li><a href="./salop/Hughley.html">Hughley</a></li>
+
+<li><a href="./salop/Shipton.html">Shipton</a></li>
+
+<li><a href="./salop/Sidbury.html">Sidbury</a></li>
+
+<li><a href="./salop/Tasley.html">Tasley</a></li>
+
+<li><a href="./salop/Wolstaston.html">Wolstaston</a></li>
+
+</ul>
+
+<h4><a name="H2"></a>Hereford Volume 2</h4>
+
+<p>The 2nd volume of the Registers of the Diocese of Hereford contains
+the Registers of Sibdon Carwood, Hopton Castle, More and Clunbury.</p>
+
+
+<ul>
+<li><a href="./salop/H2Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/SibdonCarwood.html">Sibdon Carwood</a></li>
+
+<li><a href="./salop/HoptonCastle.html">Hopton Castle</a></li>
+
+<li><a href="./salop/More.html">More</a></li>
+
+<li><a href="./salop/Clunbury.html">Clunbury</a></li>
+
+</ul>
+
+<h4><a name="H3"></a>Hereford Volume 3</h4>
+
+<p>The 3rd volume of the Registers of the Diocese of Hereford contains
+the Registers of Lydham, Edgton, Monk Hopton, Chelmarsh, Neenton and
+Billingsley.</p>
+
+
+<ul>
+<li><a href="./salop/H3Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Edgton.html">Edgton</a></li>
+
+<li><a href="./salop/MonkHopton.html">Monk Hopton</a></li>
+
+<li><a href="./salop/Billingsley.html">Billingsley</a></li>
+
+<li><a href="./salop/Neenton.html">Neenton</a></li>
+
+<li><a href="./salop/Lydham.html">Lydham</a></li>
+
+<li><a href="./salop/Chelmarsh.html">Chelmarsh</a></li>
+
+</ul>
+
+<h4><a name="H4"></a>Hereford Volume 4</h4>
+
+<p>The 4th volume of the Registers of the Diocese of Hereford contains
+the Registers of Stanton Lacy and Bitterley.</p>
+
+
+<ul>
+<li><a href="./salop/H4Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/StantonLacy.html">Stanton Lacy</a></li>
+
+<li><a href="./salop/Bitterley.html">Bitterley</a></li>
+
+</ul>
+
+<h4><a name="H5"></a>Hereford Volume 5</h4>
+
+<p>The 5th volume of the Registers of the Diocese of Hereford contains
+the Registers of Bromfield, Greete, Bedstone, Middleton Scriven, Deuxhill
+and Glazeley, Habberley, Cardeston, and Ratlinghope.</p>
+
+
+<ul>
+<li><a href="./salop/H5Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Ratlinghope.html">Ratlinghope</a></li>
+
+<li><a href="./salop/Bedstone.html">Bedstone</a></li>
+
+<li><a href="./salop/Bromfield.html">Bromfield</a></li>
+
+<li><a href="./salop/DeuxhillAndGlazeley.html">Deuxhill and Glazeley</a></li>
+
+<li><a href="./salop/MiddletonScriven.html">Middleton Scriven</a></li>
+
+<li><a href="./salop/Habberley.html">Habberley</a></li>
+
+<li><a href="./salop/Cardeston.html">Cardeston</a></li>
+
+<li><a href="./salop/Greete.html">Greete</a></li>
+
+</ul>
+
+<h4><a name="H6"></a>Hereford Volumes 6 and 7</h4>
+
+<p>The 6th and 7th volumes of the Registers of the Diocese of Hereford contain
+the Register of Alberbury (in 2 parts). There is no introduction.</p>
+
+
+<ul>
+<li><a href="./salop/Alberbury.html">Alberbury</a></li>
+
+</ul>
+
+<h4><a name="H8"></a>Hereford Volume 8</h4>
+
+<p>The 8th volume of the Registers of the Diocese of Hereford contains
+the Registers of Chirbury, and Church Stretton.</p>
+
+
+<ul>
+<li><a href="./salop/H8Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Chirbury.html">Chirbury</a></li>
+
+<li><a href="./salop/ChurchStretton.html">Church Stretton</a></li>
+
+</ul>
+
+<h4><a name="H9"></a>Hereford Volume 9</h4>
+
+<p>The 9th volume of the Registers of the Diocese of Hereford contains
+the Registers of Cleobury Mortimer, and Hopton Wafers.</p>
+
+
+<ul>
+<li><a href="./salop/H9Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/CleoburyMortimer.html">Cleobury Mortimer</a></li>
+
+<li><a href="./salop/HoptonWafers.html">Hopton Wafers</a></li>
+
+</ul>
+
+<h4><a name="H10"></a>Hereford Volume 10</h4>
+
+<p>The 10th volume of the Registers of the Diocese of Hereford contains
+the Register of Claverley.</p>
+
+
+<ul>
+<li><a href="./salop/H10Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Claverley.html">Claverley</a></li>
+
+</ul>
+
+<h4><a name="H11"></a>Hereford Volume 11</h4>
+
+<p>The 11th volume of the Registers of the Diocese of Hereford contains
+the Register of Worthen.</p>
+
+
+<ul>
+<li><a href="./salop/H11Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Worthen.html">Worthen</a></li>
+
+</ul>
+
+<h4><a name="H12"></a>Hereford Volume 12</h4>
+
+<p>The 12th volume of the Registers of the Diocese of Hereford contains
+the Registers of Pontesbury, and Westbury.</p>
+
+
+<ul>
+<li><a href="./salop/H12Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Pontesbury.html">Pontesbury</a></li>
+
+<li><a href="./salop/Westbury.html">Westbury</a></li>
+
+</ul>
+
+<h4><a name="H13"></a>Hereford Volume 13</h4>
+
+<p>The 13th volume of the Registers of the Diocese of Hereford contains
+the Register of Ludlow (Part 1) (1558-1719).</p>
+
+
+<ul>
+<li><a href="./salop/H13Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/LudlowPart1.html">Ludlow (Part 1)</a></li>
+
+</ul>
+
+<h4><a name="H14"></a>Hereford Volume 14</h4>
+
+<p>The 14th volume of the Registers of the Diocese of Hereford contains
+the Register of Ludlow (Part 2) (1719-1812).</p>
+
+
+<ul>
+<li><a href="./salop/H14Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/LudlowPart2.html">Ludlow (Part 2)</a></li>
+
+</ul>
+
+<h4><a name="H15"></a>Hereford Volume 15</h4>
+
+<p>The 15th volume of the Registers of the Diocese of Hereford contains
+the Registers of Diddlebury, and Munslow.</p>
+
+
+<ul>
+<li><a href="./salop/H15Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Diddlebury.html">Diddlebury</a></li>
+
+<li><a href="./salop/Munslow.html">Munslow</a></li>
+
+</ul>
+
+<h4><a name="H16"></a>Hereford Volume 16</h4>
+
+<p>The 16th volume of the Registers of the Diocese of Hereford contains
+the Registers of Oldbury, Church Preen, Burford,
+Badger, Willey, Neen Sollars, and Milson</p>
+
+
+<ul>
+<li><a href="./salop/H16Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Oldbury.html">Oldbury</a></li>
+
+<li><a href="./salop/Burford.html">Burford</a></li>
+
+<li><a href="./salop/Badger.html">Badger</a></li>
+
+<li><a href="./salop/Willey.html">Willey</a></li>
+
+<li><a href="./salop/NeenSollars.html">Neen Sollars</a></li>
+
+<li><a href="./salop/ChurchPreen.html">Church Preen</a></li>
+
+<li><a href="./salop/Milson.html">Milson</a></li>
+
+</ul>
+
+<h4><a name="H17"></a>Hereford Volume 17</h4>
+
+<p>The 17th volume of the Registers of the Diocese of Hereford contains
+the Registers of Neen Savage, Kinlet, Stokesay, and Wistanstow.</p>
+
+
+<ul>
+<li><a href="./salop/H17Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/NeenSavage.html">Neen Savage</a></li>
+
+<li><a href="./salop/Kinlet.html">Kinlet</a></li>
+
+<li><a href="./salop/Stokesay.html">Stokesay</a></li>
+
+<li><a href="./salop/Wistanstow.html">Wistanstow</a></li>
+
+</ul>
+
+<h4><a name="H18"></a>Hereford Volume 18</h4>
+
+<p>The 18th volume of the Registers of the Diocese of Hereford contains
+the Register of Onibury.</p>
+
+
+<ul>
+<li><a href="./salop/Onibury.html">Onibury</a></li>
+
+</ul>
+
+<h4><a name="H19"></a>Hereford Volume 19</h4>
+
+<p>The 19th volume of the Registers of the Diocese of Hereford contains
+the Registers of Abdon, Eaton-under-Heywood, Easthope, and Stoke St Milborough.</p>
+
+
+<ul>
+<li><a href="./salop/Abdon.html">Abdon</a></li>
+
+<li><a href="./salop/Easthope.html">Easthope</a></li>
+
+<li><a href="./salop/EatonUnderHeywood.html">Eaton-under-Heywood</a></li>
+
+</ul>
+
+<h4><a name="H20"></a>Hereford Volume 20</h4>
+
+<p>The 20th volume of the Registers of the Diocese of Hereford contains
+the Register of Hope Bagot.</p>
+
+
+<ul>
+<li><a href="./salop/HopeBagot.html">Hope Bagot</a></li>
+
+</ul>
+
+<h4><a name="A1"></a>St. Asaph Volume 1</h4>
+
+<p>The 1st volume of the Registers of the Diocese of St. Asaph contains
+the Registers of Selattyn and Melverley.</p>
+
+
+<ul>
+<li><a href="./salop/A1Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Selattyn.html">Selattyn</a></li>
+
+<li><a href="./salop/Melverley.html">Melverley</a></li>
+
+</ul>
+
+<h4><a name="A2"></a>St. Asaph Volume 2</h4>
+
+<p>The 2nd volume of the Registers of the Diocese of St. Asaph contains
+the Registers of Whittington and Halston.</p>
+
+
+<ul>
+<li><a href="./salop/A2Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Whittington.html">Whittington</a></li>
+
+<li><a href="./salop/Halston.html">Halston</a></li>
+
+</ul>
+
+<h4><a name="A3"></a>St. Asaph Volume 3</h4>
+
+<p>The 3rd volume of the Registers of the Diocese of St. Asaph contains
+the Registers of Kinnerley, Knockin, and Llanyblodwel.</p>
+
+
+<ul>
+<li><a href="./salop/A3Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Kinnerley.html">Kinnerley</a></li>
+
+<li><a href="./salop/Knockin.html">Knockin</a></li>
+
+<li><a href="./salop/Llanyblodwel.html">Llanyblodwel</a></li>
+
+</ul>
+
+<h4><a name="A4"></a>St. Asaph Volume 4</h4>
+
+<p>The 4th volume of the Registers of the Diocese of St. Asaph contains
+Volume I (1558-1669) of the Registers of Oswestry.</p>
+
+
+<ul>
+<li><a href="./salop/A4Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/OswestryVol1.html">Oswestry, Volume I</a></li>
+
+</ul>
+
+<h4><a name="A5"></a>St. Asaph Volume 5</h4>
+
+<p>The 5th volume of the Registers of the Diocese of St. Asaph contains
+Volume II (1669-1727) of the Registers of Oswestry.</p>
+
+
+<ul>
+<li><a href="./salop/A5Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/OswestryVol2.html">Oswestry, Volume II</a></li>
+
+</ul>
+
+<h4><a name="A6"></a>St. Asaph Volume 6</h4>
+
+<p>The 6th volume of the Registers of the Diocese of St. Asaph contains
+Volume III (1727-1812) of the Registers of Oswestry.</p>
+
+
+<ul>
+<li><a href="./salop/A6Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/OswestryVol3.html">Oswestry, Volume III</a></li>
+
+</ul>
+
+<h4><a name="A7"></a>St. Asaph Volume 7</h4>
+
+<p>The 7th volume of the Registers of the Diocese of St. Asaph contains
+Volume IV (1751-1812) of the Registers of Oswestry.</p>
+
+
+<ul>
+<li><a href="./salop/A7Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/OswestryVol4.html">Oswestry, Volume IV</a></li>
+
+</ul>
+
+<h4><a name="A8"></a>St. Asaph Volume 8</h4>
+
+<p> The 8th volume of the Registers of the Diocese of St. Asaph contains
+the Registers of Llanymynech and St. Martins.</p>
+
+
+<ul>
+<li><a href="./salop/A8Introduction.html">Introduction</a></li>
+
+<li><a href="./salop/Llanymynech.html">Llanymynech</a></li>
+
+<li><a href="./salop/StMartins.html">St. Martins</a></li>
+
+</ul>
+
+<h4>Non-Conformist and Roman Catholic Volume</h4>
+
+<p>In addition to diocesan registers, the Shropshire Parish Register Society
+also published a volume of Non-Conformist and Roman Catholic registers.
+I have split this volume so that each church register is published in
+its own web page, and I have added pages containing the introductions
+provided by the Shropshire Parish Register Society for each section.</p>
+
+
+<ul>
+<li><a href="./salop/NCIntroductionPart1.html">Introduction to Non-Conformist Registers, Part 1</a>
+<ul>
+<li><a href="./salop/BridgnorthStoneway.html">Bridgnorth Stoneway Chapel</a></li>
+
+<li><a href="./salop/EllesmereIndependent.html">Ellesmere Independent Chapel</a></li>
+
+<li><a href="./salop/OldburyOldDissenting.html">Oldbury Old Dissenting Chapel</a></li>
+
+<li><a href="./salop/OswestryOld.html">Oswestry Old Chapel</a></li>
+
+<li><a href="./salop/ShrewsburyClaremontBaptist.html">Shrewsbury Claremont Baptist Meeting-House</a></li>
+
+<li><a href="./salop/ShrewsburyFriends.html">Shrewsbury Society of Friends</a></li>
+
+<li><a href="./salop/ShrewsburyHighStreet.html">Shrewsbury High Street Church</a></li>
+
+<li><a href="./salop/ShrewsburySwanHill.html">Shrewsbury Swan Hill Chapel</a></li>
+
+<li><a href="./salop/WemPresbyterian.html">Wem Presbyterian Chapel</a></li>
+
+<li><a href="./salop/WhitchurchDodingtonPresbyterian.html">Whitchurch Dodington Presbyterian Chapel</a></li>
+
+</ul></li>
+
+<li><a href="./salop/NCIntroductionPart2.html">Introduction to Non-Conformist Registers, Part 2</a>
+<ul>
+<li><a href="./salop/BridgnorthCastleStreet.html">Bridgnorth Castle Street Baptist Chapel</a></li>
+
+<li><a href="./salop/BroseleyBirchMeadow.html">Broseley Birch Meadow Chapel</a></li>
+
+<li><a href="./salop/CaynhamCleeHill.html">Clee Hill (Parish of Caynham) Wesleyan Chapel</a></li>
+
+<li><a href="./salop/DittonPriors.html">Ditton Priors Wesleyan Chapel</a></li>
+
+<li><a href="./salop/HadnallandClive.html">Hadnall and Clive Independent Chapels</a></li>
+
+<li><a href="./salop/LlanyblodwelSmyrna.html">Llanyblodwell Smyrna Independent Chapel</a></li>
+
+<li><a href="./salop/LudlowCorveStreet.html">Ludlow Corve Street Independent Chapel</a></li>
+
+<li><a href="./salop/LythHillandDorrington.html">Lyth Hill and Dorrington Independent Chapel</a></li>
+
+<li><a href="./salop/MarketDraytonIndependent.html">Market Drayton Independent Chapel</a></li>
+
+<li><a href="./salop/PreesWhixall.html">Prees Whixall Independent Chapel</a></li>
+
+<li><a href="./salop/WemChapelStreet.html">Wem Chapel Street Independent Chapel</a></li>
+
+<li><a href="./salop/WestburyMinsterley.html">Westbury Minsterley Independent Chapel</a></li>
+
+</ul></li>
+
+<li><a href="./salop/RCIntroduction.html">Introduction to Roman Catholic Registers</a>
+<ul>
+<li><a href="./salop/ActonBurnell.html">Acton Burnell</a></li>
+
+<li><a href="./salop/MawleyHall.html">Mawley Hall</a></li>
+
+<li><a href="./salop/NewportSsPeterandPaul.html">Newport, Ss Peter and Paul</a></li>
+
+<li><a href="./salop/PlowdenStFrancis.html">Plowden, St Francis</a></li>
+
+<li><a href="./salop/ShrewsburyStMary.html">Shrewsbury, St Mary</a></li>
+
+</ul></li>
+
+</ul>
+
+<h3>Parishes and Registration Districts</h3>
+
+<p>To assist researchers, I've added a table showing the cross reference
+between Parishes (or Townships) and
+<a href="./salop/Parishes.html">Registration Districts</a> in Shropshire after 1837.
+(This data was derived originally from that produced by
+<a href="https://ukbmd.org.uk/genuki/reg/sal.html">Brett Langston</a>.)</p>
+
+
+<a class="gotop" href="#top">Return to top of page</a>
+
+</div>
+
+<hr>
+
+<div id="pageis">URL of this page: http://www.melocki.org.uk/MelockiSalop.html</div>
+
+
+<hr>
+<p><b>Copyright notice:</b><br>
+
+All pages at http://www.melocki.org.uk<br>
+
+are Copyright Mel Lockie 2021.<br>
+
+All rights reserved.<br>
+
+For a detailed copyright policy see: <a href="./MelockiConditions.html">
+Conditions of Use</a>.</p>
+
+
+<div id="footer">
+<i>[Last updated 27 Sep 2021 - 14:50 by Mel Lockie]</i>
+</div>
+
+</body>
+</html>

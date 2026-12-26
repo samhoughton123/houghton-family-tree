@@ -1,0 +1,969 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2faf1b57411c58b8a82db3">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2faf1b57411c58b8a82db3/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2faf1b57411c58b8a82db3/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">HO*</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1550</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1810</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">County</dt>
+                <dd class="criteria__value">Warwickshire</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Place</dt>
+                <dd class="criteria__value">Salford Priors</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Include Family Members</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 25  Exact Results and <br>
+            1  Uncertain Result</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2faf1b57411c58b8a82db3/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2faf1b57411c58b8a82db3/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2faf1b57411c58b8a82db3/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2faf1b57411c58b8a82db3/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2faf1b57411c58b8a82db3/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="685ac30786557483f7d97187">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac30786557483f7d97187/robarte-horne-elizabeth-fisher-marriage-warwickshire-salford-priors-1568-07-04">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Robarte HORNE
+                <br>
+                Elizabeth FISHER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            04 Jul 1568
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac35586557483f7d9e663">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac35586557483f7d9e663/anthonye-hodges-baptism-warwickshire-salford-priors-1568-09-28">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anthonye HODGES
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Sep 1568
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac30786557483f7d9718d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac30786557483f7d9718d/rychard-hobson-annie-harrys-marriage-warwickshire-salford-priors-1569-05-04">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Rychard HOBSON
+                <br>
+                Annie HARRYS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            04 May 1569
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac30886557483f7d971b8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac30886557483f7d971b8/richard-pratt-alice-holbone-marriage-warwickshire-salford-priors-1574-11-14">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard PRATT
+                <br>
+                Alice HOLBONE
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            14 Nov 1574
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac35686557483f7d9e6e9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac35686557483f7d9e6e9/elizabeth-hopton-baptism-warwickshire-salford-priors-1577-03-20">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HOPTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            20 Mar 1576/77
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac30886557483f7d971d9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac30886557483f7d971d9/edward-compton-christian-holbone-marriage-warwickshire-salford-priors-1577-06-21">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward COMPTON
+                <br>
+                Christian HOLBONE
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            21 Jun 1577
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac35786557483f7d9e71f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac35786557483f7d9e71f/john-hougynes-baptism-warwickshire-salford-priors-1578-12-19">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUGYNES
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Dec 1578
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac35886557483f7d9e75d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac35886557483f7d9e75d/william-hobbins-baptism-warwickshire-salford-priors-1581-10-08">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HOBBINS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            08 Oct 1581
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac30a86557483f7d97238">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac30a86557483f7d97238/wylliam-hobbins-elizabeth-byshall-marriage-warwickshire-salford-priors-1594-04-02">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Wylliam HOBBINS
+                <br>
+                Elizabeth BYSHALL
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            02 Apr 1594
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac30a86557483f7d97277">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac30a86557483f7d97277/oswalde-hollins-elinore-millarde-marriage-warwickshire-salford-priors-1603-06-27">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Oswalde HOLLINS
+                <br>
+                Elinore MILLARDE
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            27 Jun 1603
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac30c86557483f7d972cc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac30c86557483f7d972cc/isaac-snel-elizabeth-honiborn-marriage-warwickshire-salford-priors-1608-07-17">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Isaac SNEL
+                <br>
+                Elizabeth HONIBORN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            17 Jul 1608
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac2f486557483f7d95ae1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac2f486557483f7d95ae1/lot-horton-burial-warwickshire-salford-priors-1619-01-17">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Lot HORTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            17 Jan 1618/19
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac2f786557483f7d95b41">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac2f786557483f7d95b41/william-hoctham-burial-warwickshire-salford-priors-1631-02-21">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HOCTHAM
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            21 Feb 1630/31
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac30e86557483f7d97374">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac30e86557483f7d97374/john-maser-mary-hopkins-marriage-warwickshire-salford-priors-1663-03-03">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John MASER
+                <br>
+                Mary HOPKINS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            03 Mar 1662/63
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac30f86557483f7d973a1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac30f86557483f7d973a1/richard-hopkins-margaret-yates-marriage-warwickshire-salford-priors-1667-03-30">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HOPKINS
+                <br>
+                Margaret YATES
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            30 Mar 1667
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac30f86557483f7d973b9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac30f86557483f7d973b9/john-houston-jane-edkins-marriage-warwickshire-salford-priors-1668-11-17">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUSTON
+                <br>
+                Jane EDKINS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            17 Nov 1668
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac37486557483f7d9f2fd">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac37486557483f7d9f2fd/john-crips-elizb-horton-marriage-warwickshire-salford-priors-1687-07-24">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John CRIPS
+                <br>
+                Elizb HORTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            24 Jul 1687
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac36486557483f7d9ec76">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac36486557483f7d9ec76/wm-holmes-baptism-warwickshire-salford-priors-1692-11-12">View 18</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Wm HOLMES
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            12 Nov 1692
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac36e86557483f7d9f075">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac36e86557483f7d9f075/john-howard-burial-warwickshire-salford-priors-1711-04-02">View 19</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOWARD
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            02 Apr 1711
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac37786557483f7d9f3a0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac37786557483f7d9f3a0/thos-holyoak-margt-jakeman-marriage-warwickshire-salford-priors-1724-10-29">View 20</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thos HOLYOAK
+                <br>
+                Margt JAKEMAN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            29 Oct 1724
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac37886557483f7d9f3fe">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac37886557483f7d9f3fe/thos-angel-hannah-houghton-marriage-warwickshire-salford-priors-1736-09-23">View 21</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thos ANGEL
+                <br>
+                Hannah HOUGHTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            23 Sep 1736
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac36886557483f7d9ee40">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac36886557483f7d9ee40/mary-holbeck-baptism-warwickshire-salford-priors-1747-02-25">View 22</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HOLBECK
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 Feb 1746/47
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac37986557483f7d9f426">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac37986557483f7d9f426/richd-cottrel-elizb-hommine-marriage-warwickshire-salford-priors-1747-10-26">View 23</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richd COTTREL
+                <br>
+                Elizb HOMMINE
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            26 Oct 1747
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac37b86557483f7d9f4ba">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac37b86557483f7d9f4ba/joseph-alleret-mary-holbud-marriage-warwickshire-salford-priors-1769-06-20">View 24</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph ALLERET
+                <br>
+                Mary HOLBUD
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            20 Jun 1769
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ac37b86557483f7d9f4f7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac37b86557483f7d9f4f7/thos-morgan-mary-hopkins-marriage-warwickshire-salford-priors-1776-06-22">View 25</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thos MORGAN
+                <br>
+                Mary HOPKINS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            22 Jun 1776
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr>
+          <td colspan="6"> Additional possible matches with records containing Uncertain Character Formatting </td>
+        </tr>
+        <tr id="685ac35d86557483f7d9e905">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac35d86557483f7d9e905/-baptism-warwickshire-salford-priors-1611-03-23">View 26</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                ? ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            23 Mar 1610/11
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                      <br>
+                        <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2faf1b57411c58b8a82db3">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2faf1b57411c58b8a82db3/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2faf1b57411c58b8a82db3/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        195,806  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          394  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,408,144  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,497,021  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,461  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,662  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

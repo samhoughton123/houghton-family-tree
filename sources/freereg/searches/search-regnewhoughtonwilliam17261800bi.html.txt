@@ -1,0 +1,689 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ee2df31538b43e96a887e">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ee2df31538b43e96a887e/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee2df31538b43e96a887e/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">First Name</dt>
+                <dd class="criteria__value">WILLIAM</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">HOUGHTON</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1726</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1800</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">County</dt>
+                <dd class="criteria__value">Worcestershire</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Place</dt>
+                <dd class="criteria__value">Bayton</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Include Family Members</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 7  Exact Results and <br>
+            9  Uncertain Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ee2df31538b43e96a887e/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee2df31538b43e96a887e/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee2df31538b43e96a887e/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee2df31538b43e96a887e/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee2df31538b43e96a887e/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="685b3974865574d1458a089b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3974865574d1458a089b/william-houghton-william-houghton-baptism-worcestershire-bayton-1726-03-02">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Mar 1725/26
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec86df493fd5933eba728">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec86df493fd5933eba728/willm-houghton-burial-worcestershire-bayton-1752-06-02">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Willm. HOUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            02 Jun 1752
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9e2f493fd5933ebad96">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9e2f493fd5933ebad96/william-houghton-mary-goodman-marriage-worcestershire-bayton-1757-02-21">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HOUGHTON
+                <br>
+                Mary GOODMAN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            21 Feb 1757
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b3981865574d1458a0f05">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3981865574d1458a0f05/samuel-houghton-samuel-houghton-baptism-worcestershire-bayton-1757-12-27">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Samuel HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 Dec 1757
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b3983865574d1458a0fd1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3983865574d1458a0fd1/hannah-houghton-hannah-houghton-baptism-worcestershire-bayton-1761-07-26">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Jul 1761
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b3989865574d1458a1284">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3989865574d1458a1284/phebe-houghton-phebe-houghton-baptism-worcestershire-bayton-1773-11-08">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Phebe HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            08 Nov 1773
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec890f493fd5933ebab26">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec890f493fd5933ebab26/william-houghton-burial-worcestershire-bayton-1797-11-26">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HOUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            26 Nov 1797
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr>
+          <td colspan="6"> Additional possible matches with records containing Uncertain Character Formatting </td>
+        </tr>
+        <tr id="5deec864f493fd5933eba5c7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec864f493fd5933eba5c7/william-clinton-burial-worcestershire-bayton-1737-11-12">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William CLINTON ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            12 Nov 1737
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec881f493fd5933eba8d1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec881f493fd5933eba8d1/-burial-worcestershire-bayton-1769-09-07">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                * *
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Sep 1769
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec889f493fd5933ebaa2e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec889f493fd5933ebaa2e/william-broth-burial-worcestershire-bayton-1787-01-02">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William BROTH ??
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            02 Jan 1787
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9e3f493fd5933ebadc8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9e3f493fd5933ebadc8/george-crow-joan-wall-marriage-worcestershire-bayton-1758-03-28">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George CROW
+                <br>
+                Joan WALL
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            28 Mar 1758
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9ebf493fd5933ebaefe">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9ebf493fd5933ebaefe/samuel-postance-sarah-brasier-marriage-worcestershire-bayton-1775-12-18">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Samuel POSTANCE
+                <br>
+                Sarah BRASIER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            18 Dec 1775
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9fcf493fd5933ebb05e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9fcf493fd5933ebb05e/thomas-edwards-elizabeth-moul-marriage-worcestershire-bayton-1796-06-30">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas EDWARDS
+                <br>
+                Elizabeth MOUL
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            30 Jun 1796
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b3986865574d1458a1161">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3986865574d1458a1161/william-eglestree-william-eglestree-baptism-worcestershire-bayton-1768-11-20">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William EGLESTREE ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            20 Nov 1768
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b3996865574d1458a1766">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3996865574d1458a1766/james-hill-james-hill-baptism-worcestershire-bayton-1789-03-08">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                James HILL ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            08 Mar 1789
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b3996865574d1458a179e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3996865574d1458a179e/william-oliver-william-oliver-baptism-worcestershire-bayton-1789-06-26">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William OLIVER ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Jun 1789
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

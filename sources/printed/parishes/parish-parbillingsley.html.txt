@@ -1,0 +1,3677 @@
+<html>
+<head>
+<base>
+<title>Billingsley</title>
+</head>
+
+<body>
+<a name="top"></a>
+
+<div id="header">
+<div id="logo"></div>
+
+<div id="navbar">
+<ul>
+<li class="item"><a href="../index.html">Home</a></li>
+
+<li class="item">&gt; <a href="../MelockiSalop.html">Salop</a></li>
+
+<li class="item">&gt; Billingsley</li>
+
+</ul>
+</div>
+</div>
+
+<div class="main">
+
+<p>If Javascript is enabled in your web browser, there should be a box floating
+on this page into which you can enter a page number of the register.
+Clicking "Go" will transfer your web browser to the selected page of the
+register.</p>
+
+
+<p>Searching the register, e.g., for a specific name, can be achieved
+by using your browser's "Find" facilities - depending on your
+browser this might be by Edit --&gt; Find or Ctrl+F.</p>
+
+
+<hr>
+
+<p>The formatting of the following text has been designed to match, as
+closely as a web browser will allow, that of the original. Thus, page
+headings are included with text and page numbers arranged differently
+for left and right facing pages as in the original. However, web browser
+references have been added to all page headings to support direct
+access to specific pages using the format #pnnn where nnn is the page
+number sought.</p>
+
+
+<p>In addition, to assist navigation, web browser references have been added
+to the start of each of the books of the register as follows:<br>
+
+<a href="#PAR">Billingsley</a><br>
+
+<a href="#vI">Vol. I.</a><br>
+
+<a href="#vII">Vol. II.</a></p>
+
+<hr>
+
+<p><a name="PAR" id="PAR"></a></p>
+
+
+<p><b>The Register of<br>
+
+Billingsley.</b></p>
+
+
+<p><b>Billingsley Registers.</b></p>
+
+
+<p>BILLINGSLEY is a parish about six miles south of Bridgnorth, in the diocese of Hereford, archdeaconry of Ludlow, and rural
+deanery and hundred of Stottesdon. Its area is 1,302 acres; and its population, which in 1826 was 176, at the census of
+1891 had dwindled to 111. In 1676 there were 70 " Conformists " above the age of 16 at Billingsley. It appears from the
+Register that the opening of a colliery here about 1796 brought many colliers from the north of England to Billingsley.
+Judging by the number of entries, the population in 1796 onwards must have more than doubled.</p>
+
+
+<p>The Parish Register Abstract, 1837, gives this account of the Register of Billingsley:- " Billingsley R. One Book
+(Parchment). Bap., Bur., Mar., 1739-1812; defective 1747-1753."</p>
+
+
+<p>This account is inaccurate, as there is an earlier Register extant, which extends from 1625 to 1733. It consists of 19
+parchment leaves, 12 inches by 9, in very bad condition, and much faded through damp. Many leaves have been cut out, at
+least 13 or 14 at the beginning, and 3 at the end of the volume. There was originally a parchment cover, but only the back
+of this now remains.</p>
+
+
+<p>The second Register, which extends from 1739 to 1812, is a quarto book of 40 parchment leaves, 10 inches by 8, in a
+leather cover. It is in good condition and well written. A number of blank leaves have been cut out in the middle of this
+volume. The marriages from 1761 to 1812 are entered at the end of this Register.</p>
+
+
+<p>No families of any great importance are entered in the Registers. That of Dallow is styled " Mr. " whilst the families of
+Hotchkis. Harley, Rea. &amp;c., are also of interest.</p>
+
+
+<p>Billingsley at the Domesday Survey was one of the 18 berewicks which were members of the manor of Morville; it contained
+11 hides, and was held by Earl Roger de Montgomery, who granted it to the Abbey of Shrewsbury. About 1147 it passed from
+Shrewsbury Abbey to the Norman Abbey of Seez, by virtue of a composition. The knightly family of Beysin long held it under
+Seez. From the Beysins it passed by marriage to the families of Morehall, Clopton, and Harewell successively.</p>
+
+
+<p>Billingsley Church was originally a chapel subject to Morville, and it was founded and endowed temp. Stephen, by Herbert
+de Castello, lord of Castle Holgate. The old Church is figured in Eyton's Antiquities, i. 66. The present Church, which is
+dedicated to St. Mary, is a stone building in the Early English style, and consists of chancel, nave, south porch, and
+bell-turret containing two bells. It was rebuilt in 1875, at the cost of about £1,000. Lord Barnard is lord of the manor
+and patron of the rectory. By an Order in Council dated 12th December, 1874, the benefices of Billingsley and Sidbury were
+united, and have since been held together.</p>
+
+
+<p>The patronage of the rectory has frequently changed hands. In 1623, Bonham Norton, esq., presented; in 1632, the Bishop of
+Hereford; in</p>
+
+
+<p>iv BILLINGSLEY REGISTERS.</p>
+
+
+<p>1662, Sir George Horton, knight; in 1659. Richard Creswell, esq.; in 1677. the Bishop of Hereford; in 1679, Sir George
+Norton, Bart. More recently the patronage passed to the Earls of Shrewsbury and the Dukes of Cleveland, and from them to
+Lord Barnard.</p>
+
+
+<p>In 1322, Feb. 27. Ralph Sagon, priest, was presented to the rectory by the Abbot and Convent of Salop.</p>
+
+
+<p>In 1350, Walter parson of Billingsley occurs.</p>
+
+
+<p>The following is a list of the Rectors of Billingsley, during the period covered by the Registers:-</p>
+
+
+<p>1623. March 19. Ralph Hyde. M.A. St. John's College, Cambridge; incorporated at Oxford 1622; rector of Sidbury 1631.<br>
+
+1632. Jan. 29. Francis Pigott.<br>
+
+1653. William Martyn.<br>
+
+1662. July 3. Edward Gouldney; died 14, and buried 16 Feb. 1669-70.<br>
+
+1669. March 11. Richard Eaton.<br>
+
+1677. Jan. II. Francis Smith.<br>
+
+1679. April 2. John Darrall; buried 23 Dec.. 1715.<br>
+
+1715. John Hassall. B.A. Magdalen Hall, Oxford; buried April, 1739.<br>
+
+1739, Aug. 4. Richard Penry, M.A. Wadham College. Oxford.<br>
+
+1777. June 15. Thomas Moses Lyster, also rector of Oldbury.<br>
+
+1819. John Purcell.<br>
+
+1823. Thomas Vaughan. M.A. Jesus College. Oxford. Rector of Hope Bagot 1817, and of Llandevailog 1830. Died 3 Jan.<br>
+
+1855-1855. William Lewis Janes. B.A. Jesus College. Oxford; also rector of Sidbury 1875-1894.<br>
+
+1894. John Lewis Williams, the present rector. Also rector of Sidbury.</p>
+
+
+<p>The following is a list of the Curates that occur in the Registers: John Pierce, 1673-6; Ralph Woolley, 1716-30; John
+Reynolds, 1739-40; William Dalton, 1741; Lancelot Taylor, 1746-51; John Lewis, 1752-3; W. Parry, 1754; Thomas Edwards,
+1755; Edmund Pryce, 1757; John Purcell, 1759-86; Robert Edwards, 1806-8; Samuel Burrows, 1822; John Fevrall, 1825; John
+Janes, 1828; William David, 1847; William Lewis Jones, 1851.</p>
+
+
+<p>Dr. Thomas Hyde, the orientalist, professor of Arabic and Hebrew at Oxford, and Bodleian Librarian, was born at
+Billingsley 29 June, 1636, and baptized 24 July. He was son of Ralph Hyde, rector, and died 12 Feb., 1702-3. (See Dict.
+Nat. Biog.. xxviii., 401-2.)</p>
+
+
+<p>The Registers were copied by Mr. T.R. Horton, and the transcript has since been collated with the original registers, and
+the proofs passed through the press, by the Rev. W.G.D. Fletcher, F S.A. They are here printed by the kind permission of
+the Rev. John Lewis Williams, the present rector of Billingsley.</p>
+
+
+<p>W. G. D. FLETCHER.<br>
+
+March. 1901.</p>
+
+
+<p><a name="p001" id="p001"></a>
+<a name="vI" id="vI"></a>
+</p>
+<p><b>Billingsley Parish Registers.</b></p>
+
+
+<p>VOLUME I.</p>
+
+
+<p>
+[At the commencement of this Register several leaves have been cut off, possibly 13 or 14.]</p>
+
+
+<p>1625, Apr. 10. John [rest torn off] ... bur.<br>
+
+" June 15. Margaret Browne[ ?] ... bur.<br>
+
+" Mar. 5. Dorothey, d. of John Rea &amp; Elizabeth ... bap.<br>
+
+1626, Feb. 9. Richard Wyer, of the Lea, in the p. of Clibury Mortimor ... bur.<br>
+
+" Mar. 10. Francis, s. of John Rea, of p. of Billingsley ... bur.<br>
+
+" June 4. Anne, the child of Humfrey Holland ... bap.<br>
+
+1627, Aug. 28. William, s. of John Smeethes, of p. of Billingsley ... bur.<br>
+
+1628, May 13. Thomas Browne and Elizabeth Lawley were mar, in the Parish Church of Billingsley, the Banes being thrice asked three Sundays before.<br>
+
+" June 9. Francis Didlick &amp; Mary Craftes, in the p. Church of Billingsley ... mar.<br>
+
+" Itim, the eleventh of June, was bur, in the p. of Billingsley, a stranger, one Evan Price, who died in the parish.<br>
+
+" Feb. 2. Johannes Smeethes, f. Roberti Smethes &amp; Annae uxoris eius ... bap.</p>
+
+
+<p>JOHN SMYTHES, EDWARD REA, Churchwardens.</p>
+
+
+<p>1629, Mar. 25. Francis, s. of Frauncis Didlicke &amp; Marye ... bap.<br>
+
+" [?] 2. William Walters ... bur.<br>
+
+" [?] 2. Thomas Dudlicke, p. of Billingsley, &amp; Elizabeth Welles[?], p. of Deuxill ... mar.<br>
+
+" Mar. 3. John[?] Miles, his sonne ... bur.<br>
+
+John Gamon, no churchwarden [sic, erased].</p>
+
+
+<p>THOMAS REA, EDWARD [blank], Churchwardens, anno 1630.<br>
+
+R.H., Rect.</p>
+
+
+<p>1630, May 1. A d. of John Rea, dyeing as sone as borne ... bur.<br>
+
+" Apr. 25. Margaret, d. of Thomas Didlicke &amp; Elizabeth ... bap.<br>
+
+" Oct. 27. Elizabeth Perkes ... bur.</p>
+
+
+<p>327</p>
+
+
+<h4><a name="p002" id="p002">2 Shropshire Parish Registers. [1631</a></h4>
+
+<p>1631, Oct. 3. Margaret, w, of Edward Rea ... bur.<br>
+
+" Dec. 12. Dorothy, d. of Thomas Dudlicke &amp; Elizabeth ... bap.<br>
+
+" Feb. 9. Jane, d. of John Gammon, the younger, &amp; Alice ... bap. and was bur, the 11th of the same month.<br>
+
+" Feb. 25. Dorothy, d. of Thomas Dudlicke &amp; Elizabeth ... bur.</p>
+
+
+<p>WILLIAM WYAR, THOMAS WATERS, Churchwardens.<br>
+
+RAD. HIDE, Rector.</p>
+
+
+<p>1632, May 7. Thomas Morris &amp; Elizabeth [sic] ... mar.<br>
+
+" Feb. 27. Anne, w. of Humphrey Dallowe ... bur.<br>
+
+1633, Apr. 7. Anne, d. of Tho. Dudlicke &amp; Elizabeth... bap.<br>
+
+" Apr. 28. Sarah, d. of Thomas &amp; Elizabeth Morris ... bap.<br>
+
+" June 29. Rebecca, d. of Edward Rea &amp; Anne ... bap.<br>
+
+" Sep. 24. Thomas Hill, of Kiddermuster, &amp; Rebecca Green ... mar.<br>
+
+" Dec. 8. William, s. of John &amp; Elizabeth Rea ... bap.<br>
+
+" Dec. 21. Edward Gammon &amp; Elizabeth [sic] ... mar. (St. Tho: day).<br>
+
+1634, Mar. 25. Thomas Dallow, s. of Humfrey &amp; Joane... bap.<br>
+
+" May 28. Robbert Waters ... bur.<br>
+
+" Jan. 22. John Simpson[?] &amp; Joyce Hubbald ... mar.<br>
+
+1635, May 19. Thomas, s. of Edward Rea &amp; Ann ... bap.<br>
+
+" Sep. 6. John, s. of Thomas &amp; Elizabeth Morrice ... bap.<br>
+
+" Oct. 4. Humfrey Dallow, s. of Humfrey &amp; Jone... bap.<br>
+
+" Nov. 8. Alse, d. of John Gamon &amp; Alse ... bap.<br>
+
+" Nov. 14. John Ree ... bur.<br>
+
+" Nov. 17. Elizabeth, d. of Katheren Walters ... bur.<br>
+
+" Nov. 27. John Hodgkins ... bur.<br>
+
+" Dec. 30. Jeoyse, w, of John Hodgkins ... bur.<br>
+
+" Jan. 1. John, s. of John Rea &amp; Elizabeth ... bap.<br>
+
+" Jan. 28. Elianor Rea ... bur.<br>
+
+" Mar. 2. Elizbeth Rea ... bur.<br>
+
+" Mar. 21. William Perkes ... bur.<br>
+
+1636, July 2. Richard Hayward &amp; Margaret Warall ... mar.<br>
+
+" July 24. Thomas, s. of Raffe Hide &amp; Anne ... bap.<br>
+
+" Feb. 27. Hanna, d. of Thomas Morrice &amp; Elizabeth ... bap.<br>
+
+" Mar. 13. Richard, s. of Humfrey Dallow &amp; Jone ... bap.<br>
+
+" Mar. 13. Richard Freeman &amp; Margeret Geist ... mar.</p>
+
+
+<p>328</p>
+
+
+<h4><a name="p003" id="p003">1645] Billingsley. 3</a></h4>
+
+<p>RADULPHUS HIDE, Rectr.,<br>
+
+WILLIAM WYAR, THOMAS WATERS, Churchwardens.</p>
+
+
+<p>1637, May 3. Jane Bradely ... bur.<br>
+
+" Oct. 29. Anne Milles, d. of William &amp; Elizabeth... bap.<br>
+
+" Nov. 2. William Hubbal &amp; Joane Nicolls ... mar.<br>
+
+1638, Feb. 24. George Dallow, s. of Humfrey &amp; Joane... bap.<br>
+
+1639, Sep. 22. Sammuel Morisse, s. of Thomas &amp; Elizabeth ... bap.<br>
+
+" Feb. 25. Sammuel Morisse, s. of Thomas &amp; Elizabeth ... bur.<br>
+
+1640, Apr. 19. Margery, d. of John Gammon &amp; Alce ... bap.<br>
+
+" Apr. 20. Elizabeth, w, of John Rea ... bur.<br>
+
+" Nov. 1. John, s. of William Rea &amp; Elizabeth ... bap.<br>
+
+" Jan. 31. Jane Morrice, d. of Thomas &amp; Elizabeth ... bap.<br>
+
+1641, Apr. 8. Anne Dudlick, wid. ... bur.<br>
+
+" June 16. John Rea ... bur.<br>
+
+" July 7. Richard Brinly &amp; Ester Rea ... mar.<br>
+
+1642, May 6. Edward Rea ... bur.<br>
+
+" May 12. Thomas Miles ... bur.<br>
+
+" May 5. William, s. of John Miles &amp; Elenor ... bap.<br>
+
+1643, May 31. Humpfray Dallow &amp; Johane his w, had a child bap., and Child name was called Elizeabeth.<br>
+
+" Oct. 29. Thomas Didlick, ye Smith ... bur.<br>
+
+" Feb. 4. Matthew Didlick ... bur.<br>
+
+" Feb. 11. William Perks &amp; Allis Watmore ... mar.</p>
+
+
+<p>RICHARD POUNTNEY &amp; ROBERT SMYTHES, Churchwardens.</p>
+
+
+<p>1644, Apr. 21. Ester, d. of Thomas Morris &amp; Elizabeth... bap.<br>
+
+" Dec. 25. Jane, d. of William Rea &amp; Elizabeth ... bap.<br>
+
+" Jan. 12. Anne, d. of John Miles &amp; Elizabeth ... bap.<br>
+
+1645, - - In the year Ano. Dom., 1645. Ann, d. of Thomas Miles &amp; Margeri, was ... bur.<br>
+
+" - - Margery Miles, wid., was b'red the yeare aforesd.<br>
+
+" - - Richard Grindell &amp; Ester his w, had a Child bap., and the Child name was ealled Estear.<br>
+
+" - - Edward Gaman was bured the yeare aforesd.<br>
+
+" - - John Gaman &amp; Ales his w, had a Child bur, the yeare aforesd., and the Child name was Ann.<br>
+
+1647, Mar. 8. Martha, d. of Francis Beynon &amp; Elinor ... bap.<br>
+
+1645, - - Margery, d. of Abraham Oliver &amp; Elizabeth, was borne upon Whitsundy Even, and bap, ye Los. day followinge, being in ye yeare of our Lord 1645.</p>
+
+
+<p>329</p>
+
+
+<h4><a name="p004" id="p004">4 Shropshire Parish Registers. [1645</a></h4>
+
+<p>1645, May 12. Elizabeth, w, of Thomas Ramsbed ... bur.<br>
+
+1646, - - Item, Abraham Oliver &amp; Elizabeth his w., had a d. bap, the 15th Nov., &amp; named Elizabeth.<br>
+
+Item, John Hotchkis &amp; Elizabeth his w., had a s. bap, the 7th Dec., &amp; named Richard, Ano ut supra.<br>
+
+" Feb. 19. Farman, s. of Willm. Bateman &amp; Margery ... bap.<br>
+
+1648, Aug. 20. John, s. of John Miles &amp; Elinor ... bap.<br>
+
+" Aug. 27. Margaret, d. of George Willmore &amp; Anne ... bap.<br>
+
+" Aug. 28. Sarah Waters ... bur.<br>
+
+" Oct. 15. John, s. of William Barker &amp; Rachell ... bap.<br>
+
+" Nov. 26. Thomas, s. of Abrham Oliver &amp; Jone ... bap. &amp; ... bur. Dec. 15th.<br>
+
+" Jan. 21. Arthur, s. of John Hotchkis &amp; Elizabeth ... bap.<br>
+
+" Jan. 29. Jone, d. of William Batman &amp; Margery... bap.<br>
+
+1649, Dec. 30. Sarah, d. of Abraham Oliver &amp; Joane ... bap.<br>
+
+" Feb. 14. John Rea ... bur.<br>
+
+" Apr. 8. Elinor Gamon ... bur.<br>
+
+1650, Oct. 15. William, s. of George Wilmntt &amp; Anne... bap.<br>
+
+" June 12. Richard, s. of William Bateman &amp; Margery ... bap.<br>
+
+1651, July 1. Edward, s. of John Hotchkis &amp; Elizabeth ... bap.<br>
+
+1652, Aug. 28. Thomas Morris ... bur.<br>
+
+" Feb. 28. John Gamon ... bur.<br>
+
+1653, Aug. 15. John Barker ... bur.<br>
+
+" Aug. 21. Joane Rea ... bur.</p>
+
+
+<p>Gathered by the Minister and the Church-officers in the parish of Billingsley, August the 28th, 1653, the sume of sixe shillings and foure pence for Malborrough.</p>
+
+
+<p>WILLIAM MARTYN, Minister.<br>
+
+JOHN SMYTHES. JOHN HOTCHKIS, Church-officers.</p>
+
+
+<p>" Dec. 18. Anne, d. of George Wilmot &amp; Anne ... born.<br>
+
+" Mar. 14. Margaret, d. of William Bateman &amp; Margery ... born.<br>
+
+1654, Jan. 13. Elizabeth, d. of Solomon Humphreye &amp; Anne, was ... bap. [sic] ... born.<br>
+
+1656, Aug. 22. John Farmer ... bur.<br>
+
+" Sep. 9. Rachel, d. of William Barker &amp; Rachel ... born.</p>
+
+
+<p>330</p>
+
+
+<h4><a name="p005" id="p005">1661] Billingsley. 5</a></h4>
+
+<p>1656, Sep. 18. Rachel Barker ... bur.<br>
+
+1655, Aug. 9. John Smeeths, the father of Robert Smeeths ... bur.<br>
+
+Thomas, s. of Thomas Angel, of ye p. of Stotesdon, &amp; Sarah Morris, ye d. of Elizabeth Morris, of ye p. of Billingsley, were Published three Sabbath daies, December the 14th, the 21th, &amp; 28th, &amp; Married the Tuesday following, in the year 1656.<br>
+
+1657, Sep. 18. Elinor, d. of Solomon Humphreys &amp; Ann ... born.<br>
+
+" Nov. 2. Mary, d. of Thomas Angel &amp; Sarah ... born.<br>
+
+" Mar. 30. Katherin, d. of William Bateman &amp; Margery ... born.<br>
+
+Gathered towards the re-building of ye p'ish Church of High Erchal, by the Church Wardens &amp; Overseers of the poore, Aug. 1, in ye year 1658, the sum of 5s. 1d.<br>
+
+Gathered towards a briefe for fire in Wealch Poole, Aug. 29, 1658, in Sudbury &amp; Billingsley, the su' of three shillings &amp; nyne pence - 3s. 9d.<br>
+
+1658, Oct. 21. Robert Smeeths ... bur.<br>
+
+Gathered towards the re-building of the Church of Oswestree, in ye p'ish of Billingsley, October 21, 1658, the sume of 4s. 11d. Is given to Justic Lee.<br>
+
+1659, May 17. William, s. of John Myles &amp; Ellenor ... bur.<br>
+
+" Feb. 13. George Wilmore, deceased.<br>
+
+1660, Aug. 27. Marie Humphryes ... bap.</p>
+
+
+<p>
+[The above two entries are in the margin].</p>
+
+
+<p>1659, May 23. Elizabeth Morris, wid. ... bur.<br>
+
+" Feb. 11. George Willmot, died or deceased the 10th day of February, &amp; was buried ye 11th in ye year 1659.<br>
+
+1660, Aug. 27. Mary, d. of Solomon Humphreys &amp; Ann ... bap.<br>
+
+Gathered by the Churchwarden of Billingsley towards the rebuilding of the Church of Condover, Mch. 24th, 1660, in ye 13th year of ye King Charls ye Second, his Raign, by Letters Patents, the sume of sixe shillings and six pence.<br>
+
+1661, Apr. 1. John, s. of William Rea &amp; Hannah ... bap.<br>
+
+Left in the hands of Abraham Oliver, June the fifth, 1661, A Brief for the inhabitants of the Town of Emeley-Casfle, in the County of Worcester, to be collected and Registred in this book, which I give to him, beinge Church-warden.</p>
+
+
+<p>332</p>
+
+
+<h4><a name="p006" id="p006">6 Shropshire Parish Registers. [1661</a></h4>
+
+<p>1661, - - Anne, d. of Wm. Bateman &amp; Margery his wife, was ... bap., Bartholomew Eve, 1661.<br>
+
+1662, - - Gerrard, the sone of John Evans &amp; Margery his w., was bap, in the Easter week, viz., Ap. 4th, &amp; bur, the next Sabbath day after, 1662, April ye 6th.<br>
+
+" May 26. Margery, w, of Thomas Rea ... bur.<br>
+
+" Sep. 3. Georg Pountny (fil.) ... bur.<br>
+
+" Sep. 12. John Hoskeys (fil. Joh. Hoskeys) ... bur.<br>
+
+1663, July 6. Richard, s. of Solomon Humphreyes &amp; Anne ... bap.<br>
+
+" Jan. 28. Humphry, s. of Thomas &amp; Margery Dallow ... bap.<br>
+
+" Feb. 16. William, s. of Wm. Bateman &amp; Margery... bap.<br>
+
+1664, July 24. John, s. of Mr. John Morris &amp; Jean ... bap.<br>
+
+" Oct. 4. Wm., the reputed s. of Thomas Perks &amp; Bridged Benet ... bap.<br>
+
+" Nov. 4. And the sd. Willia' was ... bur.<br>
+
+" Dec. 24. Humphry, s. of Tho. Dallow &amp; Margery ... bur.<br>
+
+" Jan. 24. Richard Hoskeys, of Huley, &amp; Elinor Hoskes, of Billingsley ... mar.<br>
+
+" Jan. 28. John Child &amp; Elizabeth Beynon, of Sudbury ... mar.<br>
+
+1665, Apr. 9. Thomas Baynom &amp; Cicily Gardner, of Sudbury ... mar.<br>
+
+" Apr. 29. Thomas Rea ... bur.<br>
+
+" June 29. William Rea ... bur.<br>
+
+1666, May 5. Richard Grove, of ye p. of Kindlet, &amp; Jean Morris, of this p. (banes asked) ... mar.<br>
+
+" May 21. Jean, d. of Solomon Humphrys &amp; Ane ... bap.<br>
+
+" Sep. 18. Marie, d. of Humphry Dallow &amp; Hester... bap.<br>
+
+" Oct. 23. Willia' Wyer ... bur.<br>
+
+" Nov. 20. Thomas, s. of Thomas Dallow &amp; Margerie ... bap.<br>
+
+" Nov. 25. John Brodfeild. of Bridg North, &amp; Margerie Sims, of this p. ... mar.<br>
+
+" Mar. 9. Elizabeth Gamon, a poor woman, wid. ... bur.<br>
+
+1667, May 8. Thomas Head, servant ... bur.<br>
+
+" Oct. 22. Elizabeth, d. of John Morris &amp; Jean ... bap.<br>
+
+1668, June 2. Thomas, s. of William Rea &amp; Hana ... bap.</p>
+
+
+<p>332</p>
+
+
+<h4><a name="p007" id="p007">1670] Billingsley. 7</a></h4>
+
+<p>1667, Nov. 30, John Sherwin &amp; Anne Ible ... mar.<br>
+
+1668, July 24. Humphry, s. of Humphry Dallow &amp; Hester ... bap.<br>
+
+" Mar. 15. Francis, s. of Richard Oliver &amp; Marie ... bap.<br>
+
+1669, Apr. 9. Francis Hancock, poore man ... bur.<br>
+
+" May 17. Edward, s. of Solomon Humphries &amp; Anne ... bap.</p>
+
+
+<p>EDWARD GOULDNEY, Rector.<br>
+
+JOHN SMYTHES, THO. PEARKS, Church Wardens.</p>
+
+
+<p>Ricardus Eaton, Institutus est in ecclesiam parochialem de Billingsley, decimo 7 mo die mensis Martij., Anno Dom'i, 1669, cum omnibus membris[?] et appertinentijs per<br>
+
+RICARDU' HAYES, vic, de Chelmarsh.<br>
+
+Testes: JOHN SMYTHES, WILLIAM REA.</p>
+
+
+<p>These to certifie all who' it may concern that upo' 27 day of March, Anno Dom'i, 1670. Ri: Eaton, Rector of Bilingsley, did, in the p'ish Church of Billingsley aforsd., read all ye service required to be read in the booke infituld, the booke of Common prayer, and administracon of ye Sacra: acknowleginge his assent &amp; consent thereto, &amp;c.; And also at Easter folowinge did read the 39 Articles agreed upo' by the Arch-Bishop, &amp;c., in the presence of</p>
+
+
+<p>THOMAS DALLOWE, HUMFREY DALLOWE,<br>
+
+JOHN SMYTHES, THO. PEARKES, Churchwardens.</p>
+
+
+<p>1669, July 8. William, s. of William Rea &amp; Elizabeth ... bap.<br>
+
+" Nov. 6. Anne, d. of Thomas Dallow &amp; Margery ... bap.<br>
+
+" Feb. 16. Edwardus Gouldney, Rector de Billingsley, obit mortem in die quarto decimo ffebruarii, &amp; sepultus fuit decimo sexto.<br>
+
+" Feb. 2. Thomas, s. of John York, de Aula Bill, &amp; Anne ... bap.<br>
+
+" Mar. 14. Richard, s. of Humphry &amp; Hester Dallow ... bap.</p>
+
+
+<p>RI. EATON, Rector.<br>
+
+JOHN SMYTHES &amp; WILL. REA. Churchwardens.</p>
+
+
+<p>1670, Mar. 29. Thomas, s. of John Morris, de Aula Bill, &amp; Jane ... bap.<br>
+
+" Apr. 5. Arden, s. of William Rea &amp; Hannah ... bap.<br>
+
+" Apr. 13. William Turner &amp; Margery Oliver ... mar.<br>
+
+" May 7. George, the reputed s. of George Lem &amp; Eliz. Rea ... bap.<br>
+
+" Sep. 18. John Gamon &amp; Anne Waters ... mar.<br>
+
+" Oct. 20. Jane, d. of Thomas Perks &amp; Anne ... bap.</p>
+
+
+<p>333</p>
+
+
+<h4><a name="p008" id="p008">8 Shropshire Parish Registers. [1670</a></h4>
+
+<p>1670, Feb. 21. Elizabeth, d. of John Gamon &amp; Anne ... bap.<br>
+
+" Mar. 14. Hannah, d. of William Turne1 &amp; Margery ... bap.</p>
+
+
+<p>RI. EATON, Rector.<br>
+
+WILLIA' REA &amp; JoHN SMYTHES, Church Wardens.</p>
+
+
+<p>1671, Apr. 21. John, s. of Tho. Angel &amp; Sarah ... bur.<br>
+
+" June 26. Samuel, s. of Willia' Rea &amp; Hannah ... bap.<br>
+
+" Nov. 27. Thomas Pauten, of Boningall, &amp; Elizabeth Grove, of this p. ... mar.<br>
+
+" Jan. 23. William, s. of John Morris (de Aula Bill), &amp; Jane ... bap.<br>
+
+" Mar. 12. Thomas, s. of Willia' Rea, of the Greene, &amp; Eliz. ... bap.</p>
+
+
+<p>R. E., Rector de Billingsley.</p>
+
+
+<p>1672, July 9. John, s. of Humphrey Dallow &amp; Hester... bap.<br>
+
+" July 17. Anne, w, of John Gamon, junior ... bur.<br>
+
+" Aug. 22. Francis Dudlick ... bur.<br>
+
+" Sep. 30. George, s. of John York &amp; Anne ... bap.<br>
+
+" Mar. 4. Allice, d. of John Gamon &amp; Allke ... bur.<br>
+
+" Mar. 22[?]. William, s. of Richard Child &amp; Margaret ... bap.<br>
+
+1673, Apr. 7. William, s. of Ri. Child &amp; Margaret ... bur.<br>
+
+" Apr. 9. Eliz. Dudlick, wid. ... bur.<br>
+
+" July 31. Samuele Waters ... bur.<br>
+
+" Sep. 16. Eliz., d. of Willia' Rea &amp; Hannah ... bap.<br>
+
+" Sep. 29. Sarah, d. of Benjamin Evans &amp; Sarah ... bap.<br>
+
+" Nov. 4. Richard, s. of John Morris &amp; Jane ... bap.<br>
+
+" Dec. 2. Anne, d. of John Yorke &amp; Anne ... bur.<br>
+
+" Mar. 23. Anne, d. of Solomon Humphreys &amp; Anne ... bap.</p>
+
+
+<p>JOHN PIERCE, Curate.</p>
+
+
+<p>1674, Apr. 7. Thomas, s. of Humphrey Dallowe &amp; Ester ... bap.<br>
+
+" Apr. 13. Timothy, s. of Richard Childe &amp; Margaret ... bap.<br>
+
+" May 7. Thomas, s. of William Rea &amp; Elizabeth ... bur.<br>
+
+" May 17. Elizabeth Wilson, a poore woeman ... bur.<br>
+
+" June 27. Elizabeth, w, of William Rea ... bur.<br>
+
+" Jan. 25. Thomas, s. of John Morris &amp; Jane ... bur.</p>
+
+
+<p>JOHN PIERCE, Curate.</p>
+
+
+<p>1675, [?] Thomas, s. of [the rest faded by damp)... bap.<br>
+
+" Sep. 5. Sarah, d. of Humphrey Salmon &amp; Anne ... bur.<br>
+
+" Sep. 21. Die scti Matthai. Thomas, s. of John Morris &amp; Jane ... bap.</p>
+
+
+<p>334</p>
+
+
+<h4><a name="p009" id="p009">1678] Billingsley. 9</a></h4>
+
+<p>1675, Nov. 11. Wm. Rea, als. Cadwallader, &amp; Margaret Evans, of this p. (banes asked) ... mar.<br>
+
+" Nov. 25. Alice, w. of John Gamon ... bur.<br>
+
+" Feb. 15. George, s. of William Rea &amp; Hannah.</p>
+
+
+<p>JOHN PIERCE, Curate.</p>
+
+
+<p>1676, Apr. 25. Ester, d. of Humphry Dallow &amp; Ester... bap.<br>
+
+" Oct. 3. Ester, d. of Wm. Rea, als. Cutt, &amp; Margaret ... bap.<br>
+
+" Oct. 23. Margaret, d. of Richard Childe &amp; Margaret ... bap.<br>
+
+" Jan. 7. John Pierce. Curat of Billingsley . bur.<br>
+
+" Mar. 6. Mary, d. of Benjamin Evans &amp; Sarah... bap.<br>
+
+1677, Apr. 11. Mary, d. of Benjamin Evans &amp; Sarah... bur.<br>
+
+" May 4. Jane, d. of William Rea &amp; Hannah ... bap.<br>
+
+" May 17. John Morris d Rebeckah Rees, both of p. Sudbury. Banner publish thrice there first ... mar.<br>
+
+" May 25. Elionor, w. of John Miles ... bur.<br>
+
+" Jan. 29. John, s. of Thomas Dallowe &amp; Khatherine ... bap.<br>
+
+" Feb. 4. Charles, s. of Richard Childe &amp; Margaret ... bap.<br>
+
+" Feb. [?] Anne, d. of Widdow Reignolds, of p. of Kinlett ... bur.</p>
+
+
+<p>JOHN DARRALL, Rector by presentation.<br>
+
+THO. DALLOWE, ABRAHAM OLIVER, Churchwardens, 1677.<br>
+
+JON. YORK[?], Sidesman.</p>
+
+
+<p>1676, Dec. 8[?]. Humphrey, s. of Thomas Dallow &amp; Margerie[?] ... bap.<br>
+
+1678, Apr. 4. Jone, w. of Abraham Oliver ... . bur.<br>
+
+" Apr. 8. Elizabeth, d. of Beniamin Evans &amp; Sarah ... bap.<br>
+
+" Apr. 25. Edward, s. of John Morris &amp; Jane ... bap.<br>
+
+" May 22. Jone Dallow, wid. ... bur.<br>
+
+" July 4. William Pearkes ... bur.<br>
+
+" July 28. Ester, d. of Thomas Cuerton &amp; Minerva ... bap. &amp; bur, the 30th of the same month.<br>
+
+" Mar. 2. Abraham Oliver, of this p., &amp; Sarah Hughes, p. Higley, lic. ... mar.<br>
+
+" Mar. 23. Dorothy Mason, servant to John York (of the Haul of Billingsley) ... bur.<br>
+
+" Mar. 24. Ann Waters, of p. of Stottesdon ... bur.</p>
+
+
+<p>JOHN DARRALL, Rector.<br>
+
+[He signs, with the Church wardens and Sidesman, each year to 1714].</p>
+
+
+<p>335</p>
+
+
+<h4><a name="p010" id="p010">10 Shropshire Parish Registers. [1679</a></h4>
+
+<p>THOMAS DALLOW, THOMAS PARCKS, Churchwardens.<br>
+
+ABRA. OLIVER, Sidesman.</p>
+
+
+<p>Anno D'm', 1679. Johannes Darrall, Clericus, inductus fuit in realem et Corporalem possessionem Ecclesiae de Billingsley, Diocesis Herefordensis, septimo die Aprilis, Anno Domini, 1679, per me, CHR. STOCK, Vic. de Kinlett.</p>
+
+
+<p>In presentijs norum, WILLIAM REA, JOHN GAMON.</p>
+
+
+<p>
+[Here follows a memorandum, which is much faded through damp, and can now only partly be made out].</p>
+
+
+<p>John Darrall<br>
+
+of Billingsley<br>
+
+Order prsent. directed by ye Book intituled The Booke of<br>
+
+Common Prayer[-]ye Sacramts. &amp; other Rites &amp; Ceremonies of ye Church of England[-]together wth. ye Psalter or Psalms of David, printed as they are to be[-]ye Forme or manner of making &amp; Ordaining of Bps., Priests, &amp; Deacons[-] (according to ye Statute), read ye 39 Articles of Religion</p>
+
+
+<p>Prayers &amp; before ... was ... as also in them &amp; theire Real &amp; C<br>
+
+ye hand &amp; seale of Herbert Ld. Bp, of Hereford, testifying his [-] subscription and[-]of Parliament, as or ackwledgmt, in &amp; by ye said Aet of [-].</p>
+
+
+<p>Witness our hands:<br>
+
+WILLIAM REA,<br>
+
+RICHARD POWNTNEY,<br>
+
+JOHN SMYTHES,<br>
+
+de Billingsley.</p>
+
+
+<p>1679, Apr. 8. Elizabt., d. of Humphrey Dallowe &amp; Ester ... bap.<br>
+
+" July 14. Alice, d. of John Darrall, Clre., &amp; Hannah, born June 14 ... bap.<br>
+
+" Sep. 26. Alice Pearks, wid., of this p. ... bur.<br>
+
+" Oct. 14. Margarett, d. of Thomas Dallowe &amp; Catherin ... bap.<br>
+
+" Jan. 28. Thomas Owens, of p. Stottesdon, &amp; Frances Norncot, of p. Chelmarsh, lic, ... mar.<br>
+
+" Feb. 5. Katherine, d. of William Mosely &amp; Hannah, being travelling people ... bap.<br>
+
+" Feb. 7. Griffith Germon, of p. Broseley, &amp; Ann Tolly, of p. Stottesdon, lic, first had ... mar.</p>
+
+
+<p>JOHN SMYTHES, THOMAS PERKS, Ch. W.<br>
+
+THOMAS DALLOWE, Sidesman.</p>
+
+
+<p>1680, [?] 1. [name faded] &amp; Katherine Bakester[?] ... mar.</p>
+
+
+<p>336</p>
+
+
+<h4><a name="p011" id="p011">1685] Billingsley. 11</a></h4>
+
+<p>1680, July 31. [name faded], d. of Humphrey Dallowe &amp; Ester ... bap.<br>
+
+" Nov. 27. John, s. of Richard Childes &amp; Mary ... bap.<br>
+
+" Feb. 8. Christopher, s, a John Darrall, Cler., &amp; Hannah ... bap.</p>
+
+
+<p>JOHN SMYTHES, WILLIAM REA, Churchwardens.<br>
+
+THOMAS PARKES, Sidesman.</p>
+
+
+<p>1681, May 31. Thomas Roberts &amp; Ann Wilmott, wid. ... mar.<br>
+
+" June 6. William, s. of William Malpas &amp; Katherine ... bap.<br>
+
+" Aug. 16. John, s. of John Miles ... bur.<br>
+
+" [blank]. Rachell, d. of John &amp; Rachell Gamon, was, in the year of our Lord 1681 ... bap.<br>
+
+" Sep. 23. John, s. of Edward Powntney &amp; Ann ... bap.<br>
+
+" June 25. Cornelius, the reputed s. of Edward &amp; Judith Cope ... bap.</p>
+
+
+<p>WILLIAM REA, JOHN MORRIS, Churchwardens.<br>
+
+JOHN SMYTHES, Sidesman.</p>
+
+
+<p>1682, Oct. 7[?]. Cornelius, bastard s. of Judith Cope ... bur.</p>
+
+
+<p>JOHN MORRIS, HUMPHREY DALLOWE, Ch. W.<br>
+
+WILLIAM REA, Sidesman.</p>
+
+
+<p>1683, May 3. Elizabeth Rea (servant at the Hook) ... bur.<br>
+
+" Sep. 22. Roger Wheeler, of p. Billingsley, &amp; Elizabeth Taylor, of p. Ditton Priors... mar.<br>
+
+" Oct. 5. Abigail, d. of Richard Childe &amp; Margarett ... bap.<br>
+
+" Oct. 31. J[?], s. of Humphry Dallowe &amp; Ester ... bap.</p>
+
+
+<p>HUMPHREY DALLOWE, ROGER WHEELER, Ch. W.<br>
+
+JOHN MORRIS, Sidesman.</p>
+
+
+<p>1684, Aug. 11. Anne, d. of William Malpass &amp; Katherine ... bap.<br>
+
+" Oct. 54. Thomas, s. of Thomas Dallowe (de Bine) ... bur.<br>
+
+" Nov. 10. Jane, d. of John Morris &amp; Jane ... bap.<br>
+
+" Dec. 27. Anne, d. of Edward Powntney &amp; Anne... bap.<br>
+
+" Feb. 25. Edward, s. of John Gamon &amp; Rachel ... bap.</p>
+
+
+<p>ROGER WHEELER, EDWARD POUNTNEY, Ch. W.<br>
+
+HUMPHREY DALLOWE, Sidesman.</p>
+
+
+<p>1685, May 2. Richard Powntney ... bur.<br>
+
+" July 26. Anne, d. of William Malpass &amp; Katherine ... bur.<br>
+
+" Sep. 4. Jonathan Waters ... bur.<br>
+
+" Feb. 12. Mary, d. of Hugh Davis &amp; Catherine (of p. of Cleobury Mortymar, being born at the Lower Haule of Billingsley) ... bap.</p>
+
+
+<p>337</p>
+
+
+<h4><a name="p012" id="p012">12 Shropshire Parish Registers. [1685</a></h4>
+
+<p>1685, Feb. 12. Edward, s. of Humphrey Dallowe &amp; Ester ... bap.<br>
+
+" Mar. 14. John Miles ... bur.</p>
+
+
+<p>EDWARD POUNTNEY, THO. BUTCHER, Ch. W.<br>
+
+ROGER WHEELER, Sidesman.</p>
+
+
+<p>1687, Jan. 7. John Massey &amp; Ann Bateman ... mar.<br>
+
+1693, July 18. William, s. of John &amp; Ann Massey ... bap. The old parish cleark.<br>
+
+1686, May 21. Elizabeth, d. of Robert Stringer &amp; Sarah ... bur.<br>
+
+" May 29. William Barker ... bur.<br>
+
+" Aug. 18. Catherine, w, of William Malpasse ... bur.<br>
+
+" Jan. 5. Elizabeth, d. of Richard Childe &amp; Margarett ... bap.<br>
+
+" Mar. 7. Anne, d. of Robert Stringer &amp; Sarah ... bap. Tetes nos summus aut per nos testatur.</p>
+
+
+<p>THOMAS BUTCHER, JOHN YORKE, Churchwardens.<br>
+
+EDWARD POWNTNEY, Sidesman.</p>
+
+
+<p>1687, May 22. Anne, w, of Thomas Roberts ... bur.<br>
+
+" Nov. 18. Sarah, the bastard childe of Elizabt. Hanmore &amp; Peter Medlicott, the reputed father ... bap.<br>
+
+" Jan. 16. John Massey &amp; Anne Bateman ... mar. per nos testatur.</p>
+
+
+<p>JOHN YORKE, THOMAS DALLOWE, Ch. W.<br>
+
+THOMAS BUTCHER, Sidesman.</p>
+
+
+<p>1688, Apr. 2. John, s. of John Gamon &amp; Rachell ... bap.<br>
+
+" May 28. Sarah, d. of Robert Stringer &amp; Sarah ... bap.<br>
+
+" Oct. 12. Sarah, d. of Robert Stringer &amp; Sarah ... bur.<br>
+
+" Nov. 28. Anne, d. of John Massey &amp; Anne ... bap.<br>
+
+" Jan. [?]. J [torn], of Billingsley, &amp; E [torn], p. Sidbury ... mar.</p>
+
+
+<p>THOMAS DALLOWE, JOHN SMYTHES, Ch. W.<br>
+
+JOHN YORK, Sidesman.</p>
+
+
+<p>1689, June 30. John Walker, of Ludlow, &amp; Mary Poole, of Taseley ... mar.<br>
+
+" Aug. 18. Richard, s. of Richard Childe &amp; Margrett ... bap.<br>
+
+" July 16. Anne, d. of Richard Dewce &amp; Jane ... bap.</p>
+
+
+<p>JOHN SMYTHES, WILLIAM REA, Ch. W.<br>
+
+THOMAS DALLOWE, Sidesman.</p>
+
+
+<p>1690, Apr. 30. Richard, s. of Richard Childe &amp; Margrett ... bur.<br>
+
+" June 23. Elizabeth Hotchkis, wid. ... bur.</p>
+
+
+<p>338</p>
+
+
+<h4><a name="p013" id="p013">1694] Billingsley. 13</a></h4>
+
+<p>1690, July 1. Mary, the bastard child of Margarett Jefferies &amp; John Harris, of p. of Kinlett, the reputed father ... bap.<br>
+
+" Sep. 19. Thomas Dallowe (of the Binde) ... bur.<br>
+
+" Oct. 12. Anne, d. of Richard Humphris &amp; Joyce... bap.<br>
+
+" Oct. 19. John Gamon ... bur.<br>
+
+" Jan. 23. John, s. of John Massey &amp; Anne ... bap.<br>
+
+" Feb. 26. Hannah, w, of Wilham Rea ... bur.<br>
+
+" Mar. 8. Anne, d. of Rachell Gamon, wid. ... bap.</p>
+
+
+<p>WILLIAM REA, JOHN MASSEY, Churchwardens.<br>
+
+JOHN SMYTHES, Sidesman.</p>
+
+
+<p>1691, May 12. George, of John York &amp; Anne ... bur.<br>
+
+" Aug. 2. Richard, s. of Richard Childe &amp; Margrett ... bap.<br>
+
+" Dec. 6. George, s. of George Dallowe &amp; Joan ... bap.</p>
+
+
+<p>JOHN MASSEY, RICHARD HUMPHRIS, Ch. W.<br>
+
+WILLIAM REA, Sidesman.</p>
+
+
+<p>1692, Apr. 18. Richard, s. of Richard Dewce &amp; Jane ... bap.<br>
+
+" Apr. 22. William Taylor ... bur.<br>
+
+" July 2. Timothy Smyth &amp; Katherine Rushbury, both of p. Stottesdon, lic. ... mar.<br>
+
+" Sep. 25. Matthew Stary &amp; Mary Woodward ... mar.<br>
+
+" Nov. 24. Margaret Spencer ... bur.<br>
+
+" Dec. 5. Jane, d. of George Dallowe &amp; Joan ... bap.</p>
+
+
+<p>RICHARD HUMPHREYS, HUMPHRY DALLOWE, Ch. W.<br>
+
+JOHN MASSEY, Sidesman.</p>
+
+
+<p>1693, June 23. John, s. of Matthew Stary &amp; Mary ... bap.<br>
+
+" June 26. Richard, s. of Richard Humphris &amp; Joyce ... bap.<br>
+
+" July 6. John, s. of Matthew Stary &amp; Mary ... bur.<br>
+
+" Dec. 6. John, s. of William Rea (pauper) ... bur.<br>
+
+" Dec. 17. Mary, d. of Richard Childe &amp; Margarett ... bap.<br>
+
+" July 18. William, s. of John Massey &amp; Anne ... bap.</p>
+
+
+<p>GEORGE DALLOWE, THOMAS BUTCHER, Ch. W.<br>
+
+RICHARD HUMPHRIS, Sidesman.</p>
+
+
+<p>1694, Apr. 3. Susanna, d. of John Butler, jun., &amp; Martha ... bap.<br>
+
+" Apr. 9. John Smythes . bur.<br>
+
+" Apr. 29. John &amp; Thomas, sons &amp; twins of George Dallowe &amp; Joane ... bap.<br>
+
+" May 13. Jane, d. of Richard Dewce &amp; Jane ... bap.<br>
+
+" May 27. Thomas, s. &amp; twin of George Dallowe &amp; Joane ... bur.</p>
+
+
+<p>339</p>
+
+
+<h4><a name="p014" id="p014">14 Shropshire Parish Registers. [1694</a></h4>
+
+<p>1694, July 25. John, s. &amp; twin of George Dallowe &amp; Joane ... bur.<br>
+
+" Feb. 10. Matthew, s. of Matthew Stary &amp; Mary ... bap.</p>
+
+
+<p>THOMAS BUTCHER, JOHN REYNOLDS, Ch. W.<br>
+
+GEORGE DALLOWE, Sidesman.</p>
+
+
+<p>1695, Oct. 1. Elizabeth, d. of John Renyols &amp; Elizabeth ... bap.<br>
+
+" Jan. 10. Elizabeth, d. William Jacob &amp; Elizabeth ... bap.<br>
+
+" Jan. 21. Mary, d. of John Butle1 &amp; Martha ... bap.<br>
+
+" Jan. 28. Joane, d. of George Dallowe &amp; Joane ... bap.<br>
+
+" Jan. 29. Joane, d. of George Dallowe &amp; Joane ... bur.</p>
+
+
+<p>JOHN REYNOLS, THOMAS REA, Ch. W.<br>
+
+THOMAS BUTCHER, Sidesman, 1695.</p>
+
+
+<p>1696, May 13. Dorothy Pountney, wid. (pauper) ... bur.<br>
+
+" June 14. James, s. of John Massey &amp; Anne ... bap.<br>
+
+" Nov. 2. Jane, d. of Richard Child &amp; Margarett... bap.<br>
+
+" Nov. 17. Thomas Parkes ... bur.<br>
+
+" Dec. 28. Mary, d. of Richard Dewce &amp; Jane ... bap.</p>
+
+
+<p>JOHN REYNOLS, JOHN YORK, Ch. W.<br>
+
+HUMPRHEY DALLOWE, Side-man,</p>
+
+
+<p>of the Bine p'cured for Southall-farme.</p>
+
+
+<p>1697, May 24. [torn off] Rea, alias Cuttis, pauper ... bur.<br>
+
+" July 18. Joyce, d. of Richard Humphris &amp; Joyce ... bap.<br>
+
+" Dec. 9. Anne, d. of George Dallowe &amp; Joan ... bap.<br>
+
+" Jan. 13. William, s. of William Jacob &amp; Elizabeth ... bap.<br>
+
+" Feb. 4. Mary, d. of John Reynols &amp; Elizabeth... bap.</p>
+
+
+<p>JOHN YORK, RICH. HUMPHRIS, Ch. W.<br>
+
+JOHN REYNOLS, Side-man.</p>
+
+
+<p>1698, Mar. 27. George, s. of Matthew Starye &amp; Mary ... bap.<br>
+
+" May 23. John Everill (vagrant) ... bur.<br>
+
+" July 17. William, s. of John Butler, junior, &amp; Martha ... bap.<br>
+
+" July 17. Mary, d. of George Keysall &amp; Mary ... bap.<br>
+
+" Nov. 12. Jane Rea ... bur.<br>
+
+" Dec. 16. Humphrey, s. of Humphry Dallowe, junior, of the Wood, &amp; Elizabeth ... bap.<br>
+
+" Mar. 12. Elizabeth, d. of John Massey &amp; Anne... bap.</p>
+
+
+<p>RICHARD HUMPHRIS, WILL. JACOB, Ch. W.<br>
+
+JOHN YORK, Side-man.</p>
+
+
+<p>1699, Mar. 29. Joyce, d. of Richard Dewce &amp; Jane ... bap.<br>
+
+" May 29. Thomas, s. of Richard Child &amp; Margaret ... bap.</p>
+
+
+<p>340</p>
+
+
+<h4><a name="p015" id="p015">1702] Billingsley. 15</a></h4>
+
+<p>1699, Oct. 14. Richard, s. of Humphrey &amp; Ester Dallowe ... bur.<br>
+
+" Oct. 20. Mary Taylor, wid. (de Norton-Banck) ... bur.<br>
+
+" Dec. 27. George, s. of George Keysall [&amp; Mary ?] ... bap.<br>
+
+" Jan. 17. Margaret, w, of Richard Child ... bur.<br>
+
+" Feb. 9. Richard, s. of Richard Child ... bur.<br>
+
+" Mar. 19. Diana, d. of Ricbard Humphris &amp; Joyce... bap.</p>
+
+
+<p>WILLM. JACOB, JOHN MASSEY, Ch. W.<br>
+
+RICHARD HUMPHRIS, Sidesman.</p>
+
+
+<p>1700, Apr. 4. George Dallowe, the elder, of the Hook... bur.<br>
+
+" Apr. 8. Humphrey Barker, p. Kinlett, &amp; Margarett Hill, of this p. ... mar. Banes thrice asked first in both p'ish churches.<br>
+
+" May 11. Diana, d. of Richard Humphris &amp; Joyce ... bur.<br>
+
+" May 12. William Bateman ... bur.<br>
+
+" May 29. Margarett, w, of John Butler ... bur.<br>
+
+" July 6. John Gamon ... bur.<br>
+
+" July 25. Mary, d. of Willm. Jacob &amp; Elizabeth .... bap.<br>
+
+" Dec. 30. Joyce, d. of Richard Humphris &amp; Joyce ... bur.<br>
+
+" Jan. 22. John Darrall, senior (the father of John Darrall, Rector) ... bur.<br>
+
+" Feb. 9. Elizabeth, d. of John Butler &amp; Martha... bap.<br>
+
+" Mar. 26. Thomas Lewis, als Brown ... bur.</p>
+
+
+<p>JOHN MASSEY, RICHARD HUMPHRIS, for Lower Hall, Ch. W.<br>
+
+WILLIAM JACOB, Sidesman.</p>
+
+
+<p>1701, Nov. 3. John, s. of Richard Dewce &amp; Jane ... bap.<br>
+
+" Jan. 12. Elizabeth, d. of George Keysall &amp; Mary... bap.</p>
+
+
+<p>JOHN MORRIS, WILLI. SHINETON, Ch. W.<br>
+
+JOHN MASSEY, Sidesman, 1701.</p>
+
+
+<p>1702, June 11. Elizabeth, d. of Richard Right &amp; Susanna his wife (said to be), was ... bap. The said Susanna being a sojourner with John Butler, junr., pd.<br>
+
+" June 14. Mary, d. of Matthew Stary &amp; Mary, pauper ... bap.<br>
+
+" June 30. Margarett, d. of John Darrall, junior, &amp; Margarett, p. r. ... bap.<br>
+
+" July 7. Thomas, s. of John Massey &amp; Anne, pauper ... bap.<br>
+
+" Oct. 2. Christopher, s. of William Jacob &amp; Elizabeth, pd. ... bap.</p>
+
+
+<p>341</p>
+
+
+<h4><a name="p016" id="p016">16 Shropshire Parish Registers. [1702</a></h4>
+
+<p>1702, Dec. 30. Anne, d. of William Shineton &amp; Anne, pd, ... bap.</p>
+
+
+<p>
+[An entry erased here].</p>
+
+
+<p>" Feb. 19. Christopher Darrall (the son of John Darrall, Rector of Billingsley) ... bur.<br>
+
+" Mar. 8. Anne, w, of Solomon Humphris ... bur.<br>
+
+" Mar. 15. Margarett, w, of John Darrall, junior ... bur.</p>
+
+
+<p>WILLIAM SHINETON, JOHN THOMAS, Ch. W.<br>
+
+JOHN MORRIS, junior, Sidesman.</p>
+
+
+<p>1703, [?] 9. John Taylor, of p. Kinlett (torn].<br>
+
+" Sep. 15. Margarett, d. of George Keysall &amp; Mary... bap.<br>
+
+" Sep. 19. John Matthews, junior, &amp; Sarah Pountney, of p. Higley ... mar.<br>
+
+" Oct. 6. Solomon Humphris ... bur.<br>
+
+" Nov. 4. Timothy Child &amp; Sarah Dossett ... mar.</p>
+
+
+<p>JON. THOMAS, GEORGE KEYSALL, Ch. W.<br>
+
+WILLIAM SHINETON, Side-man.</p>
+
+
+<p>Exam, p' Chas. Jones, Surveyor.</p>
+
+
+<p>1704, Apr. 2. Anne, d. of John Butler, junior, &amp; Martha ... bap.<br>
+
+" May 9. Rebeckah, w, of John Thomas ... bur.<br>
+
+" Oct. 9. Samuel Shepherd, p. of Worfield, &amp; Jane Morris, the younger, p. of Billingsley... mar.<br>
+
+" Nov. 10. John Childe, p. of Chelmarsh, &amp; Sarah Chapman, p. of Billingsley ... mar.<br>
+
+" Nov. 19. John, the reputed s. of John Nichols &amp; Sarah Pugh ... bap.<br>
+
+" Nov. 27. John, the reputed s. of John Nicholls &amp; Sarah Pugh ... bur.<br>
+
+" Jan. 13. John, s. of William Hanmore &amp; Alice, p. of Stottesdon ... bur.</p>
+
+
+<p>GEORGE KEYSALL, JOHN THOMAS, Ch. W.<br>
+
+GEORGE THOMAS, Sidesman, 1704.</p>
+
+
+<p>1705, Apr. 9. Jane, d. of George Keysall &amp; Mary ... bap.<br>
+
+" May 1. Henry Wilks, p. of Higley, &amp; Rachell Gamon, of this p. ... mar.<br>
+
+" Nov 26. Hannah, d. of William Jacob &amp; Elizabeth ... bap.<br>
+
+" Nov. 27. Daniel Barret, p. of Kederminster, &amp; Margaret Bolt, p. of Stottesdon, ... mar., lic, first recd. &amp; granted by &amp; to me, JOHN DARRALL, Rector.<br>
+
+" Dec. 27. Eliz[abeth], d. of William Shineton &amp; Ann ... bap.</p>
+
+
+<p>342</p>
+
+
+<h4><a name="p017" id="p017">1709] Billingsley. 17</a></h4>
+
+<p>1705, Jan. 28. Elizabeth, d. of John Thomas, junior, &amp; Hannah ... bur.<br>
+
+" Feb. 18. Joan Dallowe, wid. of George Dallowe, of the Hooke, pauper ... bur.</p>
+
+
+<p>HUMPHREY DALLOWE, JAMES WINNALL, Ch. W.<br>
+
+GEORGE KEYSALL, Sides-man.</p>
+
+
+<p>1706, Jan. 7. Jane, d. of Thomas Lane &amp; Hannah, being of the p. of Kinlett ... bap.<br>
+
+" Jan. 17. Jane, d. of Thomas Lane &amp; Hannah, of the p. of Kinlett ... bur.<br>
+
+" Mar. 14. Sarah, d. of George Keysall &amp; Mary ... bap.</p>
+
+
+<p>JAMES WINNALL, RICHD. HUMPHREYS, Ch. W.<br>
+
+HUMPHREY DALLOWE, Sides-man.</p>
+
+
+<p>1707, May 16. Francis Jenkin &amp; Ester Rea, both p. of Billingsley ... mar.<br>
+
+" June 4. Elizabeth, the reputed d. of George Butcher &amp; Jane Humphris ... bap.<br>
+
+" July 18. John Morris (the elder), of the Haul of Billingsley ... bur.<br>
+
+" July 23. Margery Bateman ... bur.</p>
+
+
+<p>RICHARD OLDBURY, WILLIAM JACOB, Ch. W.<br>
+
+JAMES WINNALL, Sides-man.</p>
+
+
+<p>1708, [?] 30. Richard, s. of William Sh[ineton &amp; Mary ?] ... bap.<br>
+
+" Nov. 17. Elizabeth, w, of William Jacob ... bur.<br>
+
+" Dec. 15. Margaret Rea (alias Cuttis), wid. ... bur.<br>
+
+" Jan. 12. Hannah, d. of George Keysall &amp; Mary... bap.</p>
+
+
+<p>WILLIAM JACOB, JON. MASSEY, Ch. W.<br>
+
+RICHD. OLDBURY, Side-man.</p>
+
+
+<p>1709, May 1. Charles, s. of Charles Shawe (coal miner), &amp; Martha ... bap.<br>
+
+" May 29. John, s. of John Butler &amp; Martha ... bap.<br>
+
+" June 1. William Rea (alias Cuttis) ... bur.<br>
+
+" Sep. 1. Samuel, s. of Richard Oldbury &amp; Sarah... bap.<br>
+
+" Jan. 3. Margaret, d. of Francis Jenkin &amp; Esther ... bap.<br>
+
+" Jan. 15. Francis, the reputed s. of Francis Lewis, of p. of Stottesdon, &amp; Margaret Wilks, ... bap. &amp; ... bur.</p>
+
+
+<p>RICHARD OLDBURY, for Jon. Massey, ye first year,<br>
+
+JAMES WINNALL, Ch. W.<br>
+
+WILLIAM JACOB, Side-man, 1709.</p>
+
+
+<p>343</p>
+
+
+<h4><a name="p018" id="p018">18 Shropshire Parish Registers. [1710</a></h4>
+
+<p>1710, Ocr. 12. Thomas, s. of Edward Dallow &amp; Mary ... bap.<br>
+
+" Feb. 5. John Massey (the elder) ... bur.<br>
+
+" Feb. 26. George Keysall (the elder) ... bur.<br>
+
+" Mar. 2. Thomas, s. of Mary Keysall, wid. ... bap.<br>
+
+" Mar. 22. Anne, w, of John Yorke ... bur.</p>
+
+
+<p>JAMES WINNALL &amp; WILLIAM DAVIS, Ch. W., 1710.<br>
+
+WILLIAM JACOB, Sideman.</p>
+
+
+<p>1711, Apr. 15. Elizabeth Gamon ... bur.<br>
+
+" [?] 1. [torn off] Jenkin ... bur.<br>
+
+" May 12. Mary [Jeffe]ris, &amp; her d., Mary Jefferis ... bur.<br>
+
+" July 31. Elizabeth Right ... bur.<br>
+
+" Aug. 24. Jane Morris ... bur.<br>
+
+" Aug. 31. George Holley ... bur.<br>
+
+" Oct. 2. Jane, d. of William Jacob &amp; Elizabeth... bap.<br>
+
+" Oct. 19. Martha, d. of John Butler ... bap.</p>
+
+
+<p>WILLIAM DAVIS, THOMAS DAVIS, Ch. W.<br>
+
+JAMES WINNALL, Sidesman, 1711.</p>
+
+
+<p>1712, May 25. Francis Jenkin &amp; Margaret Higgs ... mar.<br>
+
+" May 27. Mary, d. of Mary Keysall, wid. ... bur.<br>
+
+" June 13. Elizabeth, w, of George Detton ... bur.<br>
+
+" June 14. Mary, w, of Francis Overton ... bur.<br>
+
+" Aug. 30. Martha, d. of John Butler &amp; Martha ... bur.<br>
+
+" Nov. 7. Anne Pearks, wid. ... bur.<br>
+
+" Dec. 2. Elizabeth, d. of Charles Shawe &amp; Martha ... bap.<br>
+
+" Feb. 24. John Butler, the elder ... bur.</p>
+
+
+<p>THOMAS DAVIS, GEORGE DETTON, Ch. W.<br>
+
+WILLIAM DAVIS, Sidesman.</p>
+
+
+<p>1713, July 11. Thomas Harris, p. Bill[ingsley &amp; Anne ?] Dewce, at Billingsley ... mar.<br>
+
+" Mar. 16. Thomas, s. of John York &amp; Amy ... bap.</p>
+
+
+<p>GEORGE DETTON, JOHN MORRIS, Ch. W.</p>
+
+
+<p>1714, June 22. Thomas, s. of Thomas Davis &amp; Mary ... bap.<br>
+
+" July 21. Francis, s. of Francis Floyd &amp; Mary ... bap.<br>
+
+" Aug. 12. Abigail, d. of Richard Bateman &amp; Abigail ... bur.<br>
+
+" Sep. 23. Francis Jenkin ... bur.<br>
+
+" Nov. 20. Francis, s. of Francis Floyd &amp; Mary ... bur.<br>
+
+" Jan. 3. Thomas, s. of Thomas Harris &amp; Anne ... bap.</p>
+
+
+<p>JOHN DARRALL, Rector Ibidem.<br>
+
+RICHARD FLETCHER, JAMES WINNALL, Ch. W.<br>
+
+GEORGE DETTON, Side-man, 1714.</p>
+
+
+<p>344</p>
+
+
+<h4><a name="p019" id="p019">1721] Billingsley. 19</a></h4>
+
+<p>1715, May 6. Jane Dallowe (pauper) ... bur.<br>
+
+" Nov. 4. John, s. of James Winnall &amp; Ann ... bap.</p>
+
+
+<p>
+[Upper part of next leaf of Register cut out].</p>
+
+
+<p>" Dec. 23. John Darrall, Rector of Billingsley, was ... bur.</p>
+
+
+<p>JOHN HASSALL, Rector, Ibidm.<br>
+
+JAMES WINNALL, JOHN YORK, Ch. W.<br>
+
+RICHARD FLETCHER, Sidesman, 1715.</p>
+
+
+<p>1716, Apr. 2. William, s. of Thomas Davis &amp; Mary ... bap.<br>
+
+" July 24. George Munslow. of Bridgnorth, &amp; Margaret Jenkin, of this p. ... mar.<br>
+
+" Dec. 30. Jane, d. of Peter Prichard &amp; Elizabeth ... bap.<br>
+
+" Jan. 1. Francis Harper, of Uper Arley, &amp; Mary Lee, of this p. ... mar.<br>
+
+" Jan. 16. Ann, d. of Richard Francis &amp; Joyce ... bap.</p>
+
+
+<p>RALPH WOOLLEY, Curate. [Signs to 1730].<br>
+
+JOHN YORKE, HENRY FOSBROOK, Ch. W.</p>
+
+
+<p>
+[Top of the leaf of Register cut off].</p>
+
+
+<p>1717, Apr. 2. Sarah, d. of James Winnall &amp; Ann ... bap.<br>
+
+" Aug. 11. Richard Child ... bur.<br>
+
+" Oct. 15. Margaret, d. of John Yorke &amp; Amy ... bap.</p>
+
+
+<p>HENRY FOSBROOOK, RICHARD FRANCIS, Ch. W.</p>
+
+
+<p>1718, Apr. 11. Henry, s. of Thomas Davies &amp; Mary .. bap.<br>
+
+" Apr. 20. Jane, d. of Thomas Harris &amp; Ann ... bap.<br>
+
+" Aug. 7. William, a base s. of Ann Jefferis ... bap.<br>
+
+" Oct. 25. Mr. John Dallow, of this p.. &amp; Mrs. Ann Nicols, vidua, of p. of Chelmarsh, lic, ... mar.<br>
+
+" Nov. 25. Sarah, d. of Richard Francis &amp; Joyce ... bap.<br>
+
+" Jan. 9. John Yorke ... bur.<br>
+
+" Feb. 15. John, s. of Peter Pritchard &amp; Elizabeth... bap.<br>
+
+" Mar. 3. James, s. of James Wynnall &amp; Ann ... bap.<br>
+
+1719, Oct. 9. Humphry Pallow ... bur.</p>
+
+
+<p>THOMAS DAVIES, FRANCIS OVERTON, Ch. W.</p>
+
+
+<p>1720, Nov. 3. Richard Bateman ... bur.<br>
+
+" Dec. 13. Isabel, d. of John Winnall &amp; Ann ... bap.<br>
+
+" Dec. 29. John, s. of Thomas Davies &amp; Mary ... bap.<br>
+
+" Dec. 29. Thomas, s. of Thomas Powell &amp; Dorothy ... bap.<br>
+
+" Feb. 8. William, s. of Thomas Harris &amp; Ann ... bap.</p>
+
+
+<p>FRANCIS OVERTON, THOMAS DAVIES, Ch. W.</p>
+
+
+<p>1721, May 6. Meredeth Evans ... bur.<br>
+
+" Sep. 5. Thomas, s. of William Massey &amp; Elizabeth ... bap.</p>
+
+
+<p>345</p>
+
+
+<h4><a name="p020" id="p020">20 Shropshire Parish Registers. [1721</a></h4>
+
+<p>1721, Sep, 22. Richard, s. of Richard Bennet &amp; Amy ... bap.<br>
+
+" Oct. 13. Mary, d. of Peter Pritchard &amp; Elizabeth... bap.</p>
+
+
+<p>THOMAS DAVIES, RICHARD FLETCHER, Ch. W.</p>
+
+
+<p>1722, May 5. Amy, w, of Richard Bennet ... bur.<br>
+
+" June 28. Margaret, a natural d. of Elizabeth Massey ... bap.<br>
+
+" Oct. 14. John, a natural s. of Elizabeth Hall ... bap.<br>
+
+" Oct. 18. Samuell, s. of James Wynnall &amp; Ann ... bap.<br>
+
+" Jan. 3. James, s. of John Massey &amp; Sarah ... bap.<br>
+
+" Mar. 1. Mary, d. of William Massey &amp; Elizabeth... bap.<br>
+
+" Mar. 15. Elianor, d. of Richard Francis &amp; Joyce... bap.<br>
+
+" Mar. 25. Ann Massey ... bur.</p>
+
+
+<p>RICHARD FLETCHER, JAMES WYNNALL, Ch. W.</p>
+
+
+<p>1723, Apr. 5. Thomas Harris ... bur.<br>
+
+" Apr. 26. Margaret, a natural d. of Elizabeth Massey ... bur.<br>
+
+" Apr. 28. Mary, d. of Thomas Davis &amp; Mary ... bap.<br>
+
+" Aug. 1. Mary, d. of William Pugh &amp; Mary ... bap.</p>
+
+
+<p>JAMES WYNNALL, JOHN YORKE, Ch. W.</p>
+
+
+<p>1724, Apr. 15. John Bennit, senior ... bur.<br>
+
+" May 17. Peter, s. of Peter Pritchard &amp; Elizabeth... bap.<br>
+
+" June 20. Sarah, w, of John Massey ... bur.<br>
+
+" Nov. 11. Mary Dallow ... bur.<br>
+
+" Dec. 21. James Francis ... bur.<br>
+
+" Feb. 9. Sarah, d. of Wiliam Massey &amp; Elizabeth ... bap.<br>
+
+" Mar. 18. Richard, s. of Roger Goff &amp; Sarah ... bap.</p>
+
+
+<p>JOHN YORKE, FRANCIS OVERTON, Ch. W.</p>
+
+
+<p>1725, Apr. 1. Elizabeth, d. of William Bagley &amp; Joyce ... bap.<br>
+
+" May 25. Mary, d. of John Yorke &amp; Mary ... bap.<br>
+
+" May 26. William, s. of James Wynnall &amp; Ann ... bap.<br>
+
+" Dec. 27. Jane Perkes, sp. ... bur.<br>
+
+" Jan. 22. Mary Butcher, vidua ... bur.<br>
+
+1726, May 13. John, s. of John Yorke &amp; Mary ... bap.<br>
+
+" May 15. John, s. of. John Bennit &amp; Ann ... bap.<br>
+
+" Oct. 14. Margaret Bateman ... bur.<br>
+
+" Nov. 10. Abigail Bateman, vidua ... bur.<br>
+
+" Feb. 28. Mary, d. of Peter Pritchard &amp; Elizabeth... bap.<br>
+
+" Mar. 19. George a naturall s. of Elizabeth Hall ... bap.<br>
+
+1727, Apr. 10. Francis Street, of the p. of Chetton, &amp; Rebeka Cox, of this p. ... mar.<br>
+
+" May 30. Ann, d. of William Massey &amp; Elizabeth... bap.</p>
+
+
+<p>346</p>
+
+
+<h4><a name="p021" id="p021">1733] Billingsley. 21</a></h4>
+
+<p>1727, June 15. Elizabeth, d. of Samuel Shaw &amp; [blank], his w. ... bur.<br>
+
+" Sep. 13. Francis Overton ... bur.<br>
+
+" Oct. 25. Diana, d. of Richard Francis &amp; Joyce ... bap.<br>
+
+" Nov. 3. John, a natural s. of Elizabeth Hail ... bur.<br>
+
+" Jan. 11. Margaret Harper ... bur.<br>
+
+" Feb. 11. Thomas, s. of John Yorke &amp; Mary ... bap.<br>
+
+" Feb. 23. The same Thomas Yorke ... bur.<br>
+
+1728, May 3. John Massey &amp; Abigall Perry ... mar.</p>
+
+
+<p>THOMAS OVERTON, JOHN BENNIT, Ch. W.</p>
+
+
+<p>" Nov. 8. Sarah, w, of Timofhy Child ... bur.<br>
+
+1729, Apr. 8. William Malpas ... bur.<br>
+
+" Apr. 8. Elizabeth, w, of Peter Pritchard ... bur.<br>
+
+1730, Apr 9. James Yates &amp; Elizabeth Shinton, both of p, of Chelmarsh, lic. ... mar.<br>
+
+" May 1 1. Ann, d. of John Yorke &amp; Mary ... bap.<br>
+
+" June 16. Mary d. of Thomas Child &amp; Mary ... bap.<br>
+
+" July 15. Mary, w, of Edward Adams ... bur.<br>
+
+" Aug. 22. George Detton, senir. ... bur.<br>
+
+" Aug. 25. Francis Davies ... bur.<br>
+
+" Oct. 3. Mathew Stary ... bur.<br>
+
+" Oct. 12. George, s. of John Bennitt &amp; Ann ... bap.<br>
+
+" Sep. 9. Sarah, d. of John Massey &amp; Elizabeth... bap.</p>
+
+
+<p>RALPH WOOLLEY, Curate.<br>
+
+JAMES WYNNALL. Churchwarden.</p>
+
+
+<p>1731, Apr. 4. John Morris ... bur.<br>
+
+" July 15. Margery, d. of Thomas Child &amp; Mary ... bap.<br>
+
+" Sep. 16. Margaret, d. of William Massey &amp; Elizabeth ... bap.<br>
+
+" Nov. 30. John Hammonds, p. Assley, &amp; Elizeth. Green, p. Kinlet, lic. ... mar.<br>
+
+" Dec. 27. George Detton &amp; Elizabeth Foshrooke... mar.<br>
+
+" Jan. 25. Mary, d. of John Reynolds &amp; Elizabeth... bap.<br>
+
+" Feb. 15. Elizabeth, d. of James Detton &amp; Jane... bap.<br>
+
+" Feb. 28. Jane, d. of John Cleton &amp; Elizabeth ... bap.<br>
+
+1732, Jan. 1. Mary, d. of William Bagley &amp; Ann ... bap.<br>
+
+" Jan. 24. Georg, s. of George Detton &amp; Mary ... bap.<br>
+
+1733, Apr. 6. James, s. of Thomas Beamon &amp; Ann ... bap.<br>
+
+" Apr. 17. Peter Pritchard &amp; Elizabeth Jone ... mar.<br>
+
+" May 26. John, s. of John Bishop &amp; Jane ... bap.</p>
+
+
+<p>347</p>
+
+
+<h4><a name="p022" id="p022">22 Shropshire Parish Registers. [1733</a></h4>
+
+<p>1733, May 26. Jane, w, of John Bishop ... bur.<br>
+
+" Aug. 9. Thomas, s. of Thomas Child &amp; Mary .. bap.<br>
+
+" Oct. 16. William, s. of John Raynolds &amp; Elizabeth ... bap.<br>
+
+" Nov. 4. Thomas Bennit ... bur.<br>
+
+" Nov. 5. Catherine Richards, wid. ... bur.<br>
+
+" Nov. 14. Elizabeth, d. of William Massey &amp; Elizabeth ... bap.<br>
+
+" Feb. 11. John Nicols, senr. ... bur.<br>
+
+" Feb. 19. Mary, d. of Edward Milward &amp; Mary ... bap.</p>
+
+
+<p>
+[After this entry three leaves have been cut out].</p>
+
+
+<p><a name="vII" id="vII"></a>
+
+</p>
+<p>VOLUME II.</p>
+
+
+<p>
+[On the cover].</p>
+
+
+<p>The Revd. Thos. Lyster (Brent Street, Hendon, Middlesex), was inducted into the Parish Church of Billingsley, on Sunday, ye 15 of June, 1777, with all the Rights and apurtenances there unto belonging, by me, JOHN PURCELL, Curate of the same.</p>
+
+
+<p>Mary, d. of Sarah Junes, is ... bap., June 21.<br>
+
+Wm., s. of Wm. Ann Rowley, was ... bap., Aug. 10.</p>
+
+
+<p>
+... Holloway, a Cooper at Billingsley, had the permission of the Rector to put up a small pew at his own expence, &amp; with his own materials, in the Chancel; but was informed at the time that the permission of the then Incumbent could extend to his own life only, July 10th, 1809.</p>
+
+
+<p>THOS. M. LYSTER, Rector.<br>
+
+J. PURCELL, 1785.</p>
+
+
+<p>BILLINGSLEY REGISTER BOOK, BEGINNING<br>
+
+ANNO DOMINI, 1739.</p>
+
+
+<p>1739, Apr. 3. Margarett Munsloe, of ye p. of Stotesdon ... bur.<br>
+
+" Apr. [blank]. John Hassall, Rect, of Billingsley, bur. at Ribbenhall.</p>
+
+
+<p>348</p>
+
+
+<h4><a name="p023" id="p023">1742] Billingsley. 23</a></h4>
+
+<p>1739, May 13. James, a natural s. of Grace Tolley ... bap.<br>
+
+" Aug. 20. Edward Hotchkiss, of ye p. of Quatford... bur.</p>
+
+
+<p>Richard Penny Inducted into the Rectory of Billingsley, August 4th. Read ye Common Prayer, 39 Arts. of Rel., Declaration. &amp;c., Sept. 2nd.</p>
+
+
+<p>" Oct. 21. John, s. of George Steward &amp; Hannah... bap.<br>
+
+" Nov. 5. Henry Forsbrooke &amp; Mary Francis ... mar.<br>
+
+" Jan. 6. Jane Duce, of p. of Chetton ... bur.<br>
+
+" Mar. 23. John, s. of George Steward &amp; Hannah... bur.</p>
+
+
+<p>JOHN REYNOLDS, Curate.<br>
+
+WILLM. PERRY, RICHD. FRANCIS, Ch. W.</p>
+
+
+<p>1740, Apr. 6. Anne, d. of John Massey &amp; Abigail ... bap.<br>
+
+" Apr. 28. Mr. Humphry Dallow &amp; Hannah Colebatch, ... mar.<br>
+
+" May 4. William, s. of Will. Massey &amp; Eliz. ... bap.<br>
+
+" June 1. Richard, s. of John Butler &amp; Mary ... bap.<br>
+
+" June 11. Timothy, s. of Tim. Childe &amp; Eleanor ... bap.<br>
+
+" Oct. 31. Richard, s. of John Butler &amp; Mary ... bur.<br>
+
+" Nov. 3. John, s. of John Butler &amp; Mary ... bur.<br>
+
+" Nov. 9. Sarah, d. of Peter Pritchard &amp; Eliz. ... bap.<br>
+
+" Dec. 30 Thomas, s. of John Reynolds &amp; Eliz. ... bap.<br>
+
+" Jan. 7. Hannah, w, of George Steward ... bur.<br>
+
+" Jan. 25. Mary, d. of Henry Forsbrooke &amp; Mary... bap.<br>
+
+" Feb. 7. Thomas, s. of Geo. Steward &amp; ye late Hannah, his w. ... bur.</p>
+
+
+<p>JOHN REYNOLDS, Curate.<br>
+
+RICHD. FRANCIS, HEN. FORSBROOKE, Ch. W.</p>
+
+
+<p>1741, Apr. 19. John Adams &amp; Mary Holland ... mar.<br>
+
+" June 1. Humphry, s. of Mr. Hump. Dallow &amp; Hannah ... bap.<br>
+
+" Sep. 22. Thomas, s. of Henn Forsbrooke ... bur.<br>
+
+" Oct. 25. Jane, w, of George Butcher ... bur.<br>
+
+" Dec. 5. Mary, w, of John Butler ... bur.<br>
+
+" Mar. 15. Thomas Hawkes, pauper ... bur.</p>
+
+
+<p>WILL. DALTON, Curate.<br>
+
+HENRY FORSBROOKE, ROBERT ADAMS, Ch. W.</p>
+
+
+<p>1742, Apr. 24. Edward Adams, farmer ... bur.<br>
+
+" June 15. Elizabeth, d. of Henry Forsbrooke &amp; Mary ... bap.<br>
+
+" Aug. 26. Elizabeth, d. of the said Henry Forsbrooke, &amp;c. ... bur.</p>
+
+
+<p>349</p>
+
+
+<h4><a name="p024" id="p024">24 Shropshire Parish Registers. [1743</a></h4>
+
+<p>RIC. PENNY, Rect.<br>
+
+ROBT. ADAMS, TIM. CHILDE, Ch. W.</p>
+
+
+<p>1743, Apr. 8. John, s. of Mr. Hump. Dallow &amp; Hannah ... bap.<br>
+
+" Apr. 13. Samuel, s. of James Winnall &amp; Anne ... bur.<br>
+
+" May 29. Mary, d. of Tim. Childe &amp; Eleanor ... bap.<br>
+
+" June 22. Richard, s. of John Butler &amp; Mary ... bap.<br>
+
+" July 31. Sarah, d. of Henry Forsbrooke &amp; Mary... bap.<br>
+
+" Aug. 7. John, s of John Reynolds &amp; Eliz. ... bap.<br>
+
+" Oct. 1. Mr. John Purcell, Clerk, Curate of Stotesdon, &amp; Miss Sally Monoux, of ye same, ... mar.<br>
+
+" Dec. 20. Susanna, a natural d. of [blank] ... bap.<br>
+
+" Jan. 27. Alice, d. of George Vaughan &amp; Eliz. ... bap.<br>
+
+" Feb. 29. Mary Forsbrooke, wid. ... bur.<br>
+
+" Feb. 28. Ralph Sheward, wood-cutter ... bur.</p>
+
+
+<p>RIC. PENNY, Rect.<br>
+
+HUMP. DALLOW, TIMOTHY CHILDE, Ch. W.</p>
+
+
+<p>1744, Apr. 11. Richard, a natural s. of Hester Adams ... bap. &amp; April 12 ... bur.<br>
+
+" Apr. 14. Hester Adams, his mother ... bur.<br>
+
+" Apr. 29. Thomas Kircombe &amp; Sarh. Rutter, p. of Sidbury ... mar.<br>
+
+" May 2. Thomas Adams, farmer, brother to ye above Hester ... bur.<br>
+
+" Aug. 24. Mary, d. of Robert Adams &amp; Sarah ... bap.<br>
+
+" Oct. 29. George Butcher, sojourner, of p. of Stotesdon ... bur.<br>
+
+" Oct. 31. John, s. of George Detton &amp; Mary ... bap. &amp; Nov. 2 ... bur.<br>
+
+" Dec. 16. Sarah, d. of John Watmore &amp; Sarah ... bap.<br>
+
+" Feb. 9. Mary Adams, sp., sister to, ye above Hester ... bur.<br>
+
+" Feb. 12. Joyce, d. of Henry Forsbrooke &amp; Mary... bap.</p>
+
+
+<p>RIC. PENNY, Rect.<br>
+
+HUMP. DALLOW, GEO. STUART, Ch. W.</p>
+
+
+<p>1745, June 22. Thomas Wier, p. Stotesdon, b., &amp; Eliz. Hammond, p. Sidbury, sp. ... mar.<br>
+
+" Oct. 28. James, s. of John Butler &amp; Mary ... bap.<br>
+
+" Nov. 2. Margarett Jones, sp. ... bur.<br>
+
+" Dec. 27. Richard, s. of Rich. Lowe &amp; Sarah ... bap.<br>
+
+" Jan. 27. Edward, s. of Robert Adams &amp; Sarah.... bap.</p>
+
+
+<p>RIC. PENNY, Rect.</p>
+
+
+<p>350</p>
+
+
+<h4><a name="p025" id="p025">1750] Billingsley. 25</a></h4>
+
+<p>GEORGE STUART, JOHN WINNALL, Ch. W.</p>
+
+
+<p>1746, Apr. 22. Francis, s. of Francis Street &amp; Eliz. ... bap.<br>
+
+" May 24. Thomas Bradley (servant at Southall bank) ... bur.<br>
+
+" July 25. Anne, d. of Henry Forsbrooke &amp; Mary ... bap.<br>
+
+" Feb. 1. John Dallow, gent., of p. Chelmarsh ... bur.<br>
+
+" Feb. 2. George, s. of George Stuart &amp; Mary ... bap.<br>
+
+" Feb. 28. Frances, d. of William Perry &amp; Susanna... bap.<br>
+
+" Mar. 2. Richard Harley, b., p. Chetton, &amp; Margt. Jenkins, sp., of this p. ... mar.</p>
+
+
+<p>L. TAYLER, Curate.<br>
+
+JOHN WINNALL, WILLIAM PERRY, Ch. W.</p>
+
+
+<p>1747, June 9. Sarah, d. of Robert Adams &amp; Sarah ... bap.<br>
+
+" Aug. 11. Thomas, s. of Mr. Hump. Dallow &amp; Hannah ... bap.<br>
+
+" Dec. 2. Anne, d. of George Vaughan &amp; Eliz. ... bap.<br>
+
+" Jan. 6. Anne, d. of Lanct. Tayler, Cl.. &amp; Hannah ... bap.<br>
+
+" Jan. 19. John, s. of Richard Lowe &amp; Sarah ... bap.<br>
+
+" Jan. 23. Edward, s. of Henry Forsbrooke &amp; Mary ... bap.</p>
+
+
+<p>LANCELOT TAYLER, Curate.<br>
+
+WILLM. PERRY, RICH. FRANCIS, Ch. W.</p>
+
+
+<p>N.B.- From the year above-written, 1747, untill the year 1753, there has been no regular Register kept in this Parish. Therefore Recourse must be had to Hereford, notwithstanding there were some loose Registry carelessly pin'd to the leaves of the Book, which I inserted acc'dg, to their annual order.</p>
+
+
+<p>1748, Apr. 34 Humphry Dallow, of the Bine, gentleman ... bur.<br>
+
+" Apr. 7. Edward Ffosbrooke, infant ... bur.<br>
+
+" June 10. Thomas Dallow, infant ... bur.<br>
+
+" June 15. William, s. of Peter Prichard &amp; Elizabeth ... bap.<br>
+
+" Oct. 31. Catharine, d. of Hannah Dallow, wid. ... bur.<br>
+
+" Dec. 2. Ann, d. of Robert &amp; Sarah Adams ... bap.<br>
+
+" Feb. 6. George, a bastard s. of Elizabeth Bennett ... bap.<br>
+
+1749, Feb. 11. John Butler, of Higley ... bur.<br>
+
+" Nov. 11. Elizabeth Reynolds ... bur.<br>
+
+" Jan. 7. Richard Low ... bur.<br>
+
+" Mar. 15. Thomas, s. of George &amp; Mary Steward ... bap.<br>
+
+1750, May 7. Francis Reynolds, p. Quatford, &amp; Sarah Fosbrooke, p. Sidbury ... mar.<br>
+
+" June 21. Mary, d. of Sarah Low ... bap.</p>
+
+
+<p>351</p>
+
+
+<h4><a name="p026" id="p026">26 Shropshire Parish Registers. [1750</a></h4>
+
+<p>1750, Sep. 3. Robert, s. of Robert &amp; Sarah Adams ... bap.<br>
+
+" Oct. 28. Hannah, d. of Edward &amp; Hannah Broadfield ... bap.<br>
+
+1751, June 2. Martha, d. of Jno. &amp; Sarah Watmore ... bap.<br>
+
+" June 4. Eleanor, d. of Henry &amp; Mary Fosbrook ... bap.<br>
+
+" Oct. 17. The Revd. Mr. Lancelot Tayler ... bur.<br>
+
+" Dec. 15. Mary, d. of William &amp; Mary Low ... bap.<br>
+
+" Feb. 12. Eleanor, d. of George &amp; Elizabeth Vaughan ... bap.<br>
+
+" Feb. 19. Ann, w, of James Winnal ... bur.<br>
+
+1752, May 22. Sarah, a base child of Ann Baldwin, by Matthew Colebateh, the reputed father ... bap.<br>
+
+" June 15. Thomas Wheeler, p. Kinlett, &amp; Margt. Massy, alias Carter, p. Billingsley ... mar.<br>
+
+" June 25. Ann, d. of Mr. Edward Broadfield, by Elizabeth ... bap.<br>
+
+" Dec. 12. John Lewis, Clk., Curate of this p., &amp; Mary Haddocks, p. Kinnerley, were mar. by lic., in the Church of St. Julian, Salop, &amp; registered there.<br>
+
+1753, Sep. 2. Uriah Andrews, p. Stotesdon, &amp; Elizabeth Bennet, of this p. ... mar.<br>
+
+" [blank]. Andrew, s. of Henry &amp; Mary Ffosbrook ... bap.<br>
+
+" Nov. 27. John, s. of the Revd. Mr. John Lewis &amp; Mary, born 16 Oct. ... bap.<br>
+
+" Nov. 12. Thomas Griffin, p. Astley, &amp; Elizabeth Francis, of this p., lic. ... mar.<br>
+
+" Dec. 6. George Crow, of Neen Savage. &amp; Ann Francis, of this p., lic. ... mar.<br>
+
+" Dec. 12. Mary, d. of Edward Broadfield &amp; Elizabeth ... bap.</p>
+
+
+<p>JNO. LEWIS, Curate.<br>
+
+EDWARD BROADFIELD, GEORGE STEWARD, Ch. W.</p>
+
+
+<p>1754, Mar. - Matthew Colebatch ... bur.<br>
+
+" July 23. Mary Caysal ... bur.<br>
+
+" Oct. 7. William, s. of William Lowe &amp; Mary ... bap.</p>
+
+
+<p>W. PARRY, Curate.<br>
+
+JOHN WINNALL, Ch. W.</p>
+
+
+<p>1755, Jan. 12. Margaret, base d. of Ann Cane &amp; Walter Colebatch ... bap.<br>
+
+" Mar. 31. Hannah, d. of George Steward &amp; Mary ... bap.<br>
+
+" Apr. 22. Diana, d. of Henry Fosbrook &amp; Mary ... bap.</p>
+
+
+<p>352</p>
+
+
+<h4><a name="p027" id="p027">1760] Billingsley. 27</a></h4>
+
+<p>1755, May 1. Mary, d. of Thomas Rowley &amp; [blank] ... bap.<br>
+
+" May 12. Elizabeth, d. of Edward Broadfield &amp; Elizabeth ... bap.</p>
+
+
+<p>THOS. EDWARDS, Curate.<br>
+
+WM. PERRY, Ch. W.</p>
+
+
+<p>1756, Feb. 26. Margaret Shamm ... bur.<br>
+
+" Apr. 11. Thomas Steward, a young child ... bur.<br>
+
+" Sep. 26. Margaret Cane, an infant ... bur.<br>
+
+" Dec. 31. Edward, s. of Edward &amp; Eliz. Broadfield ... bap.<br>
+
+" Dec. 29. Eliz. Bennet ... bur.<br>
+
+1757, Feb. 22. James Reynolds, p. Stoddesdon, &amp; Diana Francis, p. Billingsley, lic., mar, by me, EDM. PRYCE. Test: Francis Reynolds, Edwd. Broadfield.<br>
+
+" Apr. 11. Samuel Nock, p. Trysal, co. Stafford, &amp; Hannah Massey, p. Billingsley, co. Salop, were three several times published in the Church of Billingsley, &amp; afterwards married by me, EDM. PRYCE, Cur, of Billingsley. Test: Samuel Kirkham, Jno. Massey.<br>
+
+" Dec. 29. Elizabeth, w, of John Benett ... bur.<br>
+
+" Dec. 31. Edward, s. of Edward Broadfield &amp; Elizabeth ... bap.<br>
+
+" Jan. 2. Elizabeth, d. of William Lowe &amp; Mary ... bap.<br>
+
+" Apr. 17. Ann, w, of Thomas Coalbach ... bur.<br>
+
+" Apr. 19. Joyes, w. of Richard Frances ... bur.<br>
+
+" July 14. Elizabeth, d. of Henery Fosbrook &amp; Mary ... bap.<br>
+
+" Jan. 31. Mary, d. of Samuel Reynoles &amp; Diana ... bap.<br>
+
+" Feb. 24. Martha, d. of Thomas Rowley &amp; Elizabeth ... bap.<br>
+
+" Mar. 15. Ruth Lowe, of p. Chetton ... bur.<br>
+
+1758, Nov. 19. Mary, d. of Thomas &amp; Mary Davies ... bap.<br>
+
+" Dec. 28. Thomas, s. of Edward Brodfield &amp; Elizabeth ... bap.<br>
+
+1759, Dec. 27. Robert, s. of George &amp; Mary Stewart... bap.</p>
+
+
+<p>JOHN PURCELL, Curate. [Signs to 1786].</p>
+
+
+<p>1760, Jan. 3. John Massey ... bur.<br>
+
+" Mar. 21. Thomas Davis ... bur.<br>
+
+" Mar. 23. Martha, d. of Thomas &amp; Mary Davis ... bap.<br>
+
+" May 12. Elizabeth, d. of William Low ... bur.<br>
+
+" July 26. Ann, d. of Samuel &amp; Diana Reynolds ... bap.<br>
+
+" Oct. 16. John Reynolds ... bur.<br>
+
+" Nov. 23. William, s. of William &amp; Mary Low ... bap.</p>
+
+
+<p>353</p>
+
+
+<h4><a name="p028" id="p028">28 Shropshire Parish Registers. [1761</a></h4>
+
+<p>1761, Mar. 16. Thomas, s. of Francis Dallow &amp; Sarah ... bap.<br>
+
+" Mar. 29. Elizabeth, base d. of Mary Powel ... bap.<br>
+
+" Aug. 21. Mary, cl, of Mary Vaughan ... bur.<br>
+
+" Sep. 28. Thomas Bemman, of p. Eldersfield, co. Worcester, &amp; Elizabeth Evans, of this p., lic. ... mar.<br>
+
+" Oct. 19. Thomas Massey &amp; Jone Lane, both of this p. ... mar.<br>
+
+" Nov. 28. Richard Francis ... bur.<br>
+
+" Dec. 29. John, s. of Edward &amp; Elizabeth Broadfield ... bap.<br>
+
+1762, Feb. 15. Mary, w, of John Butler ... bur.<br>
+
+" Mar. 14. Mary, d. of Francis &amp; Sarah Dallow ... bap.<br>
+
+" June 9. John Brees &amp; Mary Vaughan, both of this p., lic. ... mar.<br>
+
+" July 5. John Butler &amp; Elizabeth Andrews, both of this p., lic. ... mar.<br>
+
+" Aug. 25. Thomas, s. of Samuel &amp; Diana Reynolds ... bap.<br>
+
+" Sep. 17. Mary, w, of William Low<br>
+
+" Sep. 26. Edward, s. of John &amp; Mary Brees ... bap.<br>
+
+1763, Jan. 4. George Onslow &amp; Sarah Vaughan ... mar.<br>
+
+" Feb. 21. John, s. of Sarah Wolley ... bap.<br>
+
+" May 5. John, s. of Francis &amp; Sarah Dallow ... bap.<br>
+
+" May 23. William Kidson, of Loughton, in p. of Chetton, &amp; Mary Fosbrooke, of this p., lic. ... mar.<br>
+
+" Sep. 6. John Bennet ... bur.<br>
+
+" Sep. 20. William Low &amp; Mary Powell, both of this p. ... mar.<br>
+
+" Nov. 16. Samuel, s. of Edward Broadfield &amp; Elizabeth ... bap.<br>
+
+1764, Mar. 4. John, s. of John &amp; Mary Brees ... bap.<br>
+
+" Mar. 22. Mary, d. of James &amp; Ann Dallow ... bap. &amp; bur, ye 25th.<br>
+
+" Apr. 20. Edward, s. of William &amp; Mary Low ... bap.<br>
+
+" July 22. George, base s. of Sarah Evans ... bap.<br>
+
+" Nov. 6. Elizabeth, w. of George Voughan ... bur.<br>
+
+" Nov. 13. Thomas Dallow, of this p., &amp; Mary Davis, p. Stotesdon, lic. ... mar.<br>
+
+" Nov. 15. Joyce, d. of Samuel &amp; Diana Reynolds... bap.<br>
+
+1765, Jan. 29. James, s. of Francis &amp; Sarah Dallow ... bap.</p>
+
+
+<p>354</p>
+
+
+<h4><a name="p029" id="p029">1770] Billingsley. 29</a></h4>
+
+<p>1765, Apr. 1. Ann, d. of Thomas &amp; Abigal Jones ... bap.<br>
+
+" May 21. Francis Corfield, s. of Thomas &amp; Mary Dallow ... bap.<br>
+
+" May 29. Elizabeth, w, of Edward Broadfield ... bur.<br>
+
+1766, Jan. 15. George, s. of John &amp; Mary Brees ... bap.<br>
+
+" Feb. 24. James Winnal ... bur.<br>
+
+" Mar. 9. Tbomas, s. of William &amp; Mary Low ... bap.<br>
+
+" June 24. Hannah, d. of Thomas &amp; Mary Dallow ... bap.<br>
+
+" Dec. 14. Sarah, d. of William Barker, of p. Sidbury ... bur.<br>
+
+1767, Feb. 8. Francis, s. of Francis &amp; Sarah Dallow ... bap.<br>
+
+" Mar. 8. Thomas, s. of William &amp; Elizabeth Massey ... bap.<br>
+
+" Apr. 26. George Vaughan ... bur.<br>
+
+" May 17. Elizabeth, d. of Samuel &amp; Diana Reynolds ... bap.<br>
+
+" July 28. Mary, d. of Thomas &amp; Mary Dallow ... bap.<br>
+
+" Aug. 23. Joseph Watmore, p. Cleobury Mortimer, &amp; Sarah Fostbrook, p. Billingsley, ... mar.<br>
+
+" Oct. 30. John, s. of John &amp; Mary Brees ... bur.<br>
+
+1768, Feb. 6. Abigall, d. of Thomas &amp; Abigal Jones ... bap.<br>
+
+" Mar. 14. Francis, s. of Francis &amp; Sarah Dallow... bur.<br>
+
+" Mar. 28. Richard Harley ... bur.<br>
+
+" Mar. 31. William Wellings, infant, of p. of Hopton in the Hole ... bur.<br>
+
+" June 26. Samuel, s. of John &amp; Mary Bres ... bap.<br>
+
+" Oct. 6. Thomas, s. of Thomas &amp; Mary Dallow... bap.<br>
+
+" Oct. 21. Richard, s. of William &amp; Mary Low ... bap.<br>
+
+1769, Jan. 2. Sarah, d. of Francis &amp; Sarah Dallow ... bap.<br>
+
+" Feb. 25. Samuel, s. of Samuel &amp; Diana Reynolds ... bap.<br>
+
+" Mar. 26. Mary, d. of William &amp; Elizabeth Massey ... bap.<br>
+
+" Oct. 29. Elizabeth, d. of Thomas &amp; Jane Barker... bap.<br>
+
+" Dec. 10. Jane, w, of Thomas Barker ... bur.<br>
+
+" Dec. 21. Elizabeth, d. of Thomas Barker ... bur.<br>
+
+1770, Jan. 21. Catharina, d. of Richard &amp; Elizabeth Yates ... bap.<br>
+
+" Feb. 25. William Perry ... bur.<br>
+
+" Mar. 7. Ann Trumper, wid. ... bur.<br>
+
+" June 4. William, s. of Edward &amp; Elizabeth Bradfield ... bap.<br>
+
+" June 4. John Brown, p. Chelmarsh, &amp; Mary Steward. of this p., lic. ... mar.<br>
+
+" July 20. Edward Bradfield ... bur.</p>
+
+
+<p>355</p>
+
+
+<h4><a name="p030" id="p030">30 Shropshire Parish Registers. [1770</a></h4>
+
+<p>1770, Sep. 6. Richard Fostbrook ... bur.<br>
+
+" Oct 15. Thomas Semer &amp; Margaret Harley, both of this p. ... mar.<br>
+
+1771, Jan. 20. William, s. of John &amp; Mary Brees ... bap.<br>
+
+" Feb. 17. John, s. of Henry &amp; Ann Fostbrook ... bap.<br>
+
+" Mar. 11. Samuel, s. of William Sr Mary Low ... bap. &amp; ... bur. 14th.<br>
+
+" Mar. 20. Thomas Wellings, of Hopton in the Hole ... bur.<br>
+
+" Mar. 23. Elizabeth, d. of Francis &amp; Sarah Dallow ... bap.<br>
+
+" Mar. 23. John, s. of Tbomas &amp; Abigal Jones ... bap.<br>
+
+" Mar. 23. Elizabeth Hall, a poor woman ... bur.<br>
+
+" May 25. George Detton ... bur.<br>
+
+" July 21. Elizabeth, d. of William &amp; Elizabeth Massey ... bap.<br>
+
+" July 29. Peter Pritchards ... bur.<br>
+
+" Aug. 21. Eleanor, d. of Samuel &amp; Diana Reynolds ... bap.<br>
+
+" Sep. 22. Sarah, d. of John &amp; Frances Rowley ... bap.<br>
+
+1772, Feb. 16. Elizabeth, d. of Richard &amp; Elizabeth Yates ... bap.<br>
+
+" Feb. 21. William &amp; Tbomas, twins, sons of William &amp; Sarah Pritchard ... bap.<br>
+
+" Mar. 13. Mary, d. of Thomas &amp; Mary Barker, otherwise Barnet ... bap.<br>
+
+" May 28. Dorothy, d. of William &amp; Mary Low ... bap.<br>
+
+" June 8. Peter Butler ... bur.<br>
+
+" Oct. 17. Margaret, base d. of Eleanor Fostbrook... bap.<br>
+
+" Oct. 25. William, s. of John &amp; Ann Basset ... bap.<br>
+
+" Nov. 8. William Low, a lahouring man ... bur.<br>
+
+1773, Apr. 12. William, s. of Francis &amp; Sarah Dallow ... bap.<br>
+
+" May 6. John, s. of John &amp; Mary Brees ... bap.<br>
+
+" Nov. 28. Matthew Bembow &amp; Shewsanna Perry, wid., both of this p., mar, by lic, in this Church.<br>
+
+" Dec. 20. William &amp; Elizabeth, twins, s. &amp; d. of John &amp; Frances Rowley ... bap.<br>
+
+1774, Jan. 23. Jane, d. of Thomas &amp; Mary Barker ... bap.<br>
+
+" Jan. 30. Jane, d. of Richard &amp; Elizabeth Yates... bap.<br>
+
+" Feb. 3. Widow Brodfield ... bur.<br>
+
+" June 19. Ann, d. of William &amp; Sarah Pritchard... bap.<br>
+
+" Sep. 2. Elizabeth Massey ... bur.<br>
+
+" Oct. 2. Joseph, base s. of Mary Barker ... bap.</p>
+
+
+<p>356</p>
+
+
+<h4><a name="p031" id="p031">1779] Billingsley. 31</a></h4>
+
+<p>1774, Oct. 17. Thomas Horton &amp; Hannah Steward, both of this p., lic. ... mar.<br>
+
+" Nov. 10. Thomas, base s. of Elizabeth Fostbrook... bap.<br>
+
+1775, Apr. 17. Thomas Detton, of p. of Stotesdon ... bur.<br>
+
+" Aug. 6. Jane, d. of Francis &amp; Sarah Dallow ... bap.<br>
+
+" Aug. 27. Thos., s. of John &amp; Mary Breese ... bap.<br>
+
+" Oct. 15. Thos., s. of Thos. &amp; Abigail Jones ... bap.<br>
+
+" Nov. 12. Susanna, d. of Thos. &amp; Mary Barker ... bap. was ... bur., April ye 5, 1776.<br>
+
+" Nov. 19. Benjamin, base s. of Ann Tart ... bap.<br>
+
+1776, Apr. 1. Shusannah, d. of Thomas Barker ... bur.<br>
+
+" May 18. Thomas Williams, a poor man ... bur.<br>
+
+" Aug. 7. William Massey, the Old Clark ... bur.<br>
+
+" Sep. 2. Thomas Powney, p. Higley, &amp; Elizabeth Fostbrook, of this p. ... mar.<br>
+
+" Sep. 11. Edward, s. of John &amp; Frances Rowley ... bap.<br>
+
+1777, Jan. 31. Shusanna, d. of Thomas &amp; Mary Barker... bap.<br>
+
+" June 4. William Low, a servant lad ... bur.<br>
+
+" June 29. Shusanna, d. of Thomas &amp; Mary Barker... bur.<br>
+
+" Aug. 20. Robert, s. of Francis &amp; Sarah Dallow ... bap.<br>
+
+" Sep. 3. William, s. of Elizabeth Broadfield ... bur.<br>
+
+" Oct. 19. Peter, s. of 11.iiliarn &amp; Sarah Pritchard... bap.<br>
+
+" Dec. 11. Margaret, w, of Thomas Semer ... bur.<br>
+
+1778, Jan. 11. Elizabeth, d. of John &amp; Mary Brees ... bap.<br>
+
+" Mar. 6. Mary Williams, a poor gairld b<br>
+
+" Feb. 23. Samuel Broom, sojourner in this p., &amp; Eeleanor Fosbrook, of this p. ... mar.<br>
+
+" May 12. Ann, d. of Thomas &amp; Mary Barker ... bap.<br>
+
+" June 17. Richard Rowley, p. Middleton Scrivens, &amp; Diana Fosbrook, of this p. ... mar.<br>
+
+" June 22. John, s. of Samuel &amp; Eleanor Broom ... bap.<br>
+
+1779, Mar. 3. William &amp; Thomas, sons of John &amp; Mary Brees ... bur.<br>
+
+" Mar. 4. John Cock, of p. of Stotesdon ... bur.<br>
+
+" Mar. 5. Thomas, s. of Mary Low, wid. ... bur.<br>
+
+" Mar. 20. Thomas, s. of Thomas Jones ... bur.<br>
+
+" Apr. 8. Mary Detton, wid. ... bur.<br>
+
+" Apr. 26. Edward Fostbrook, p. Aston Bottrel, &amp; Ann Rowley, p. Billingsley, in the Parish Church of B. ... mar.</p>
+
+
+<p>357</p>
+
+
+<h4><a name="p032" id="p032">32 Shropshire Parish Registers. [1779</a></h4>
+
+<p>1779, May 31. William Wyer, p. Billingsley, &amp; Eleanor Overfield. of St. Mary Magdalens, in Bridgnorth, in the parish Church of Billingsley ... mar.<br>
+
+" July 14. Peter, s. of William Pritchards ... bur.<br>
+
+" Aug. 15. Mary, d. of Edward &amp; Elizabeth Clinton ... bap.<br>
+
+" Aug. 26. Hannah, w, of Thomas Orton, of p. Stottesdon ... bur.<br>
+
+" Sep. 17. Thomas Rowley ... bur.<br>
+
+" Dec. 10. Elizabeth, w, of John Butler ... bur.<br>
+
+" Dec. 19. Eleanor, d. of Samuel &amp; Eleanor Broom... bap.<br>
+
+" Dec. 30. John, s. of John &amp; Frances Rowley ... bap.<br>
+
+1780, Jan. 20. Jane Cock, wid., of p. of Stotesdon ... bur.<br>
+
+" Jan. 31. John Longmore &amp; Mary Glasebrook, both of this p. ... mar.<br>
+
+" Mar. 14. Shusanna, d. of William &amp; Sarah Pritchards ... bap.<br>
+
+" Mar. 15. Thomas, s. of Thomas &amp; Mary Barker... bap.<br>
+
+" Aug. 2. Henry Detton &amp; Sarah Riehards, both of this p., lic. ... mar.<br>
+
+" Sep. 25. Thomas Semer, a husbandman ... bur.<br>
+
+" Oct. 9. William, s. of Henry &amp; Sarah Detton ... bap.<br>
+
+" Oct. 30. Allen Rowley, of this p., &amp; Mary Fostbrook, of p. Sidbury, in this ch. ... mar.<br>
+
+" Nov. 4. Ann, base d. of Elizabeth Powel ... bap. &amp; ... bur., November the 12.<br>
+
+" Dec. 5. Richard, s. of John &amp; Mary Brees ... bap.<br>
+
+1781, Jan. 15. Ann, base d. of Elizabeth Ingley ... bap.<br>
+
+" Mar. 3. Henry Fosbrook ... bur.<br>
+
+" Apr. 16. John, s. of John &amp; Mary Longmore, of p. Quatford ... bap.<br>
+
+" May 9. Thomas Brown &amp; Elizabeth Lucas, both of this p. ... mar.<br>
+
+" May 21. Mary, d. of Edward &amp; Elizabeth Clinton, of p. Stotesdon ... bap.</p>
+
+
+<p>JOHN PURCELL, Curate.</p>
+
+
+<p>1782, Mar. 4 Hannah, d. of John &amp; Frances Rowley... bap.<br>
+
+" Mar. 10. Timothy, s. of Samuel &amp; Eleanor Broom ... bap.<br>
+
+" Mar. 17. Thomas Barker ... bur.<br>
+
+" Apr. 27. Thomas, s. of Peter &amp; Mary Detton ... bap.</p>
+
+
+<p>358</p>
+
+
+<h4><a name="p033" id="p033">1788] Billingsley. 33</a></h4>
+
+<p>1782, Oct. 27. Sarah, d. of William &amp; Sarah Pritchard... bap.</p>
+
+
+<p>
+[An entry is cut from top of leaf].</p>
+
+
+<p>" Nov. 3. Edward, s. of Henry &amp; Sarah Dutton ... bap.<br>
+
+" Dec. 29. Dorothy, d. of Andrew &amp; Ann Fosbrook... bap.<br>
+
+1783, June 21. Mary, d. of Sarah Jones (a base child)... bap.<br>
+
+" July 25. Job, s. of Norgrove &amp; Margaret Evans ... bap.<br>
+
+" Aug. 10. William, s. of William &amp; Ann Rowley ... bap.<br>
+
+" Apr. 28. Robert Steward &amp; Martha Harris, both of this p., in this ch. ... mar.<br>
+
+1784, Feb. 23. Jahn Winnal ... bur.<br>
+
+" Apr. 4. Mary, d. of Henry &amp; Sarah Detton ... bap.<br>
+
+" June 6. John, s. of John &amp; Susan Shurnock ... bap.<br>
+
+" Sep. 26. Thomas Pugh, s. of Dorothy Harris (a base childe) ... bap.</p>
+
+
+<p>
+[The top of the leaf is cut off here].</p>
+
+
+<p>Exd., W.H.</p>
+
+
+<p>" Nov. 26. Martha, d. of Thomas &amp; Sarah Clinton ... bap.<br>
+
+" Dec. 10. Mary, d. of Robert &amp; Martha Steward ... bap.<br>
+
+1785, Feb. 7. Thomas Detton, paupr. ... bur.<br>
+
+" Feb. 23. Abigail Carter ... bur.<br>
+
+" May 16. Ann, d. of William &amp; Mary Winnal ... bap.<br>
+
+" June 5. Richard, s. of Andrew &amp; Ann Fosbrook ... bap.<br>
+
+" July 17. Peter, s. of William &amp; Sarah Pritchet ... bap.<br>
+
+" July 22. Mary Williams ... bur.<br>
+
+" July 31. John Butler ... bur.<br>
+
+1786, May 4. Ann, d. of Henry &amp; Sarah Detton ... bap.<br>
+
+" July 21. Benjamin, s. of Mary Head (a base childe) ... bap.<br>
+
+" Sep. 24. Mary, d. of Samuel &amp; Elizabeth Thomas ... bap.<br>
+
+" Dec. 3. John, s. of Robert &amp; Martha St,:ward ... bap.<br>
+
+1787, Jan. 22. Elizabeth, d. of Francis &amp; Abigail Head... bap.<br>
+
+" July 5. John, s. of Wiliam Winnall &amp; Mary, born Ap. 19 ... bap.<br>
+
+1788, Jan. 20. Richard Wood ... bur.<br>
+
+" Feb. 4. George Stewart ... bur.<br>
+
+" Feb. 12. Hannah &amp; Elizabeth Clinton, twin infants ... bur.<br>
+
+" Apr. 13. John, s. of Joseph Harris &amp; Margaret ... bap.<br>
+
+" June 22. John, s. of Samuel Thomason &amp; Elizabeth ... bap.<br>
+
+" June 25. Sarah, d. of Peter Detton &amp; Mary ... bap.<br>
+
+" June 29. Elizabeth, d. of Andrew Fosbrooke &amp; Anne ... bap.<br>
+
+" Aug. 6. Margaret Rowley, aged 81 ... bur.</p>
+
+
+<p>359</p>
+
+
+<h4><a name="p034" id="p034">34 Shropshire Parish Registers. [1788</a></h4>
+
+<p>1788, Sep. 7. Mary, d. of William Pritchard &amp; Sarah, born Aug. 11 ... bap.<br>
+
+" Oct. 11. Thomas Coltbach, an old pauper ... bur.</p>
+
+
+<p>Duty paid for this in 1788.</p>
+
+
+<p>1789, Jan. 10. Mary Fosbrooke, aged 85 ... bur.<br>
+
+" Jan. 18. Thomas, s. of Richard Turner &amp; Martha, born Dec. 3 or 4 ... bap.<br>
+
+" Mar. 11. William Winnall, an infant ... bur.</p>
+
+
+<p>THOMAS M. LYSTER, Rector. [Signs to 1872].</p>
+
+
+<p>" Mar. 15. George, s. of John Rowley &amp; [" Elizabeth " erased] Frances, born Nov. 16, 1787... bap.<br>
+
+" May 5. Edmund, s. of Robert Stewart &amp; Martha, born Feb. 4 ... bap.<br>
+
+" June 14. Edward, s. of Thomas Clinton &amp; Sarah, born May 9 ... bap.<br>
+
+" Aug. 2. Benjamin, s. of Joseph Fletcher &amp; Anne, born Nov. 11 ... bap.<br>
+
+" Sep. 20. John Wood, an infant ... bur.<br>
+
+" Oct. 4. Mary Stewart, aged 72 ... bur.<br>
+
+" Oct. 25. George, s. of William Rowley &amp; Anne, born Ap. 4 ... bap.</p>
+
+
+<p>Duty paid for this in 1789.</p>
+
+
+<p>" Nov. 29. Mary Lowe ... bur.<br>
+
+1790, Feb. 26. Mary, d. of William Winnall &amp; Mary, born Feb. 24 ... bap.<br>
+
+" Feb. 27. John, s. of Richard Turner &amp; Martha, born Jan. 1 ... bap.<br>
+
+" June 13. John, s. of Francis Head &amp; Abigail, born Mar. 25 ... bap.<br>
+
+" June 20. George, s. of Peter Detton &amp; Mary, born June 3 ... bap.<br>
+
+" June 27. Edward, s. of George Barker &amp; Dorothea, born May 3 ... bap.<br>
+
+" July 4. Sarah, d. of Andrew Fosbrooke &amp; Anne, born May 7 ... bap.<br>
+
+" July 18. Elizabeth, d. of Thomas Norgrove &amp; Elizabeth, born Ap. 25 ... bap.<br>
+
+" Aug. 29. Mary, d. of Richard Wood &amp; Margaret, born Aug. 13 ... bap.</p>
+
+
+<p>360</p>
+
+
+<h4><a name="p035" id="p035">1793] Billingsley. 35</a></h4>
+
+<p>1790, Sep. 5. Sarah Brown, illegitimate d. of Isabella Jones, by Benjamin Brown, born Sep. 1 ... bap.</p>
+
+
+<p>Paid in 1790.</p>
+
+
+<p>" Dec. 12. d. of William Pritchard &amp; Sarah, born Dec. 4 ... bap.<br>
+
+1791, May 8. Stephen, illegitimate s. of Susannah Angel, by Stephen Humphreys ... bap.<br>
+
+" Aug. 7. John, s. of Thomas Berry &amp; Anne, born Jan. 19 ... bap.<br>
+
+" Sep. 25. Thomas, s. of Thomas Norgrove &amp; Elizabeth, born Sep. 23 ... bap.</p>
+
+
+<p>Duty paid in 1791.</p>
+
+
+<p>" Oct. 16. Sarah, d. of Joseph Fletcher &amp; Anne... bap.<br>
+
+" Dec. 23. Richard Brown, aged 80 &amp; upwards, pauper ... bur.<br>
+
+" Dec. 29. Robert, s. of Robert Stewart &amp; Martha ... bap.<br>
+
+1792, Feb. 16. Anne, d. of John Harris &amp; Sarah ... bap.<br>
+
+" Feb. 23. Anne Harris, the above-named infant ... bur.<br>
+
+" Feb. 29. Anne, d. of Peter Detton &amp; Mary ... bap.<br>
+
+" Aug. 26. Elizabeth, d. of Edward Berry &amp; Martha ... bap.<br>
+
+" Sep. 16. Robert Stewart, an infant ... bur.</p>
+
+
+<p>Paid in 1792.</p>
+
+
+<p>" Oct. 14. Anne, illegitimate d. of Susannah Angel, by Samuel Norgrove ... bap.<br>
+
+" Nov. 6. Richard Lowe, a young man, about 23, burst blood vessel, &amp; was ... bur.<br>
+
+" Nov. 25. John, s. of George Barker &amp; Dorothea, born Nov. 23 ... bap.<br>
+
+" Jan. 11. Chrisfiana, d. of Edward Walker &amp; Mary. born Dec. 25, 1792 ... bap.<br>
+
+1793, [blank]. Mary, d. of Joseph &amp; Elizabeth Wotten ... bap.<br>
+
+" Feb. 23. Henry, s. of Andrew Fosbrook &amp; Anne, born &amp; ... bap.<br>
+
+" Mar. 17. James, s. of William &amp; Mary Winnal, born Mar. 13 ... bap.<br>
+
+" Apr. 14. Jane, d. of Francis Head &amp; Abigail, born Ap. 11 ... bap.<br>
+
+" June 28. Edward, s. of Henry &amp; Sarah Detton (aged 11) ... bur.<br>
+
+" Nov. 23. Susanna Detfon, aged 77 ... bur.</p>
+
+
+<p>361</p>
+
+
+<h4><a name="p036" id="p036">36 Shropshire Parish Registers. [1793</a></h4>
+
+<p>Paid in 1793.</p>
+
+
+<p>1793, Dec. 15. Elizabeth, d. of Thomas Preese &amp; Elizabeth, born Dec. 12 ... bap.<br>
+
+1794, Jan. 21. Thomas, s. of Richard Chidley &amp; Sarah, born July 13, 1793 ... bap.<br>
+
+" Feb. 2. George Harris, s. of Richard Wood &amp; Margarett ... bap.<br>
+
+" Apr. 6. Thomas, s. of Thomas Berry &amp; Anne ... bap.<br>
+
+" Apr. 10. Henry Detton, died of a decline, &amp; was... bur.<br>
+
+" June 24. Bernard Griffitbs, an infant ... bur.<br>
+
+" Dec. 14. Elizabeth, d. of William Winnal &amp; Mary, born Dec. 1 ... bap.<br>
+
+1795, Jan. 18. Thomas, s. of John Jones &amp; Elizabeth, born Jan. 16 ... bap.<br>
+
+" May 10. William, s. of George Barker &amp; Dorothea, born Ap. 9 ... bap.<br>
+
+" May 10. James, s., &amp; Jane, d., being twin children of Peter Detton &amp; Mary, born May 3... bap.<br>
+
+" June 25. Edmund Rowley, a labourer, aged 60 ... bur.<br>
+
+" July 9. Francis Dallow ... bur.<br>
+
+" Oct. 25. William, s. of Edward Berry &amp; Martha, born Sep. 22 ... bap.<br>
+
+" Nov. 1. Mary, d. of John Price &amp; Jane, born Sep. 27 ... bap.<br>
+
+1796, Mar. 1. Mary Harris (w, of George Harris), aged 66 ... bur.<br>
+
+" Apr. 24. Cornelius, s. of John Brown &amp; Mary (at this time resident in the parish of Billingsley, with many others, who came from the North of England to attempt Opening a Colliery), born Mar. 31 ... bap.<br>
+
+" May 8. Mary, d. of Andrew Fosbrooke &amp; Anne, born Ap. 25 ... bap.<br>
+
+" June 3. John, s. of Thomas Preese &amp; Elizabeth, born May 29 ... bap.<br>
+
+" June 3. James Detton, an infant ... bur.<br>
+
+" June 26. Anne, d. of Richard Page &amp; Mary, born June 19 ... bap.<br>
+
+" June 28. Elizabeth Pritchard, aged 90 ... bur.</p>
+
+
+<p>362</p>
+
+
+<h4><a name="p037" id="p037">1798] Billingsley. 37</a></h4>
+
+<p>1796, July 16. Elizabeth, d. of George Miles &amp; Emma, born June 25 ... bap.<br>
+
+" Aug. 14. Martha, d. of John Bowdens &amp; Mary, born July 30 ... bap.<br>
+
+" Sep. 25. Sarah, d. of Richard Griffithes &amp; Mary, born Sep. 11 ... bap.<br>
+
+" Oct. 16. Francis, s. of Francis Head &amp; Abigail, born Oct. 9 ... bap.<br>
+
+" Oct. 19. Diana Reynolds, aged 68 ... bur.<br>
+
+" Nov. 6. Elizabeth Winnal, an infant ... bur.<br>
+
+" Dec. 25. Mary, d. of John Jones &amp; Elizabeth, born Dec. 22 ... bap.<br>
+
+1797, Mar. 19. John, s. of John Grovesnor &amp; Anne, born Mar. 16 ... bap.<br>
+
+" Sep. 3. Eleanor, d. of William Winnal &amp; Mary, born Aug. 28 ... bap.<br>
+
+" Sep. 10. Joseph, illegitimate s. of Susannah Angel, by Joseph Fletcher, born July 3 ... bap.<br>
+
+" Dec. 31. Samuel, s. of Thomas Berry &amp; Ann, born Dec. 16 ... bap.<br>
+
+1798, Jan. 14. Thomas, s. of Thomas Painter &amp; Phcebe, born Dec. 30, 1797 ... bap.<br>
+
+" Feb. 1. Ann Berry, aged 36, died (it is to be feared), of neglect, &amp; was ... bur.<br>
+
+" Feb, 18. Elizabeth, d. of Richard Wood &amp; Margarett, born Feb. 6 ... bap.<br>
+
+" Mar. 4. Hannah, d. of Thomas Buteher &amp; Margarett, born Feb. 23 ... bap.<br>
+
+" Mar. 25. John, s. of Richard Turner &amp; Elizabeth, born Mar. 15 ... bap.<br>
+
+" July 8. Elizabeth, d. of George Barker &amp; Dorothea, born June 24 ... bap.<br>
+
+" July 22. Thomas, s. of Thomas Preece &amp; Elizabeth, born July 7 ... bap.<br>
+
+" July 26. Samuel Berry, an infant ... bur.<br>
+
+" Aug. 12. Thomas, s. of John Price &amp; Jane, born Aug. 3 ... bap.<br>
+
+" Aug. 19. James, s. of Edward Humfries &amp; Anne, born July 21 ... bap.</p>
+
+
+<p>363</p>
+
+
+<h4><a name="p038" id="p038">38 Shropshire Parish Registers. [1798</a></h4>
+
+<p>1798, Nov. 18. Benjamin, s. of George Smith &amp; Phoebe, born Oct. 28 ... bap.<br>
+
+1799, Jan. 13. Sarah, d. of John Jones &amp; Elizabeth, born Jan. 7 ... bap.<br>
+
+" Jan. 27. Anne Jordan (aged 47) ... bur.<br>
+
+" Mar. 31. Amy, d. of Samuel Winwood &amp; Elizabeth, born Feb. 27 ... bap.<br>
+
+" May 26. Thomas, s. of Andrew Fosbrooke &amp; Anne, born May 22 ... bap.<br>
+
+" June 30. Emanuel, s. of George Mantle &amp; Mary, born May 19 ... bap.<br>
+
+" Aug. 11. William, s. of George Kirkman &amp; Mary, born Aug. 6 ... bap.<br>
+
+" Aug. 19. George Harris (aged 78) ... bur.<br>
+
+" Sep. 15. Mary, d. of Thomas Painter &amp; Phoebe, born Aug. 2 ... bap.<br>
+
+" Sep. 29. George, s. of Tbomas Garbatt &amp; Elizabeth, born July 7 ... bap.<br>
+
+" Oct. ,4. Elizabefh, d. of George Thorney &amp; Elizabeth, born Oct. 7 ... bap.<br>
+
+" Oct. 27. Mary Winyard (aged 30) ... bur.<br>
+
+" Dec. 1. Mary, d. of William Griffithes &amp; Mary, born Nov. 29 ... bap.<br>
+
+" Dec. 15. William, s. of LeWis Jones &amp; Rosanna, born May 26 ... bap.<br>
+
+" Dec. 22. Mary, d. of John Grovesnor &amp; Anne, born Dec. 19 ... bap.<br>
+
+" Dec. 29. Mary Grovesnor an infant ... bur.<br>
+
+1800, Feb. 3. William, s. of William Winnall &amp; Mary, born Feb. 1 ... bap.<br>
+
+" Feb. 3. Elizabeth Rowley, aged 85 ... bur.<br>
+
+" Mar. 9. John, s. of Richard Dallow &amp; Elizabeth, born Feb. 9 ... bap.<br>
+
+" Apr. 20. George, s. of Thomas Butcher &amp; Margaret, born Ap. 20 ... bap.<br>
+
+" Apr. 27. Amy, d. of Wiliam Cowper &amp; Anne, born April 11 ... bap.<br>
+
+" Apr. 27. William, s. of Francis Head &amp; Abigail, born Ap. 23 ... bap.</p>
+
+
+<p>364</p>
+
+
+<h4><a name="p039" id="p039">1801] Billingsley. 39</a></h4>
+
+<p>1800, Apr. 29. George Johnston, of Biker, near Newcastle-upon-Tyne ... bur.<br>
+
+" May 25. Elizabeth, d. of Joseph Barker &amp; Mary, born May 24 ... bap.<br>
+
+" May 25. Francis, s. of Thomas Lancet &amp; Phoebe, born May 17 ... bap.<br>
+
+" June 3. Francis Lancett, an infant ... bur.<br>
+
+" July 27. Mary, d. of Richard Chidley &amp; Sarah, born July 5 ... bap.<br>
+
+" Aug. 13. Thomas Jones (parish Clerk) ... bur.<br>
+
+" Aug. 24. Edward, s. of Edward Berry &amp; Martha, born July 25 ... bap.<br>
+
+" Aug. 31. Anne, d. of Tbomas Asfon &amp; Sarah, born Aug. 16 ... bap.<br>
+
+1801, Feb. 1. Lydia, d. of George Smith &amp; Phoebe, born Jan. 4 ... bap.<br>
+
+" Feb. 8. Mary, d. of George Barker &amp; Dorothea, born Jan. 3 ... bap.<br>
+
+" Feb. 15. Jane, d. of John Price &amp; Jane, born Jan. 29 ... bap.<br>
+
+" Feb. 22. Anne, d. of John Coxson &amp; Mary, born Jan. 23 ... bap.<br>
+
+" Mar. 8. William, s. of Thomas Freese &amp; Elizabeth, born Feb. 11 ... bap.<br>
+
+" Apr. 10. Robert Shelton (aged 12), thrown down a coal-pit by the Engine, died &amp; was ... bur.<br>
+
+" Apr. 12. Maria, d. of John Grovesnor &amp; Anne, born Ap. 6 ... bap.<br>
+
+" May 17. Anne, d. of John Jones &amp; Elizabeth, born May 6 ... bap.<br>
+
+" July 5. Joseph, s. of Joseph Winwood &amp; Jane, born Feb. .. bap.<br>
+
+" Aug. 17. Thomas Davey ... bur.<br>
+
+" Sep. 13. Richard, s. of John Hitchcock &amp; Dorothea, born Sep. ... bap.<br>
+
+" Dec. 6. John, s. of Lewis Jones &amp; Rosanna, born Nov. 17 ... bap.<br>
+
+" Dec. 13. William, illegitimate s. of Hannah Rowley, by William Garbett, born Dec. ... bap.<br>
+
+" Dec. 16 William Rowley (the above-named infant) ... bur.</p>
+
+
+<p>365</p>
+
+
+<h4><a name="p040" id="p040">40 Shropshire Parish Registers. [1801</a></h4>
+
+<p>1801, Dec. 20. Elizabeth Thorney (aged 34) ... bur.<br>
+
+1802, Jan. 8. Joseph Lewis (aged 34) ... bur.<br>
+
+" Jan. 8. Jane, illegitimate d. of Margaret Green, born Dec. 4, 1801 ...bap.<br>
+
+" Jan. 17. Anne, d. of William Griffiths &amp; Mary, born Jan. 10 ... bap.<br>
+
+" Feb. 9. Samuel Reynolds (aged 70) ... bur.<br>
+
+" Feb. 21. Thomas, s. of William Badger &amp; Sarah, born Feb. 4bap.<br>
+
+" Feb. 28. John, s. of Richard Davis &amp; Mary, born. Jan. 29 ... bap.<br>
+
+" Mar. 7. Joseph, s. of George Mantle &amp; Mary, born Feb. 9 ... bap.<br>
+
+" May 23. Martha, d. of Thomas Butcher &amp; Margaret, born May 22 ... bap.<br>
+
+" June 6. Martha, d. of Samuel Winwood &amp; Elizabeth, b. Ap. 27 ... bap.<br>
+
+" Aug. 22. Samuel, s. of Joseph Winwood &amp; Jane, b. July 17 ... bap.<br>
+
+" Aug. 29. Martha, d. of Thomas Massey &amp; Anne, b. Aug. 17 ... bap.<br>
+
+" Aug. 29. Benjamin, illegitimate s. of Mary Breakwell, b. Aug. 15 ... bap.<br>
+
+" Sep. 12. William, s. of James Lloyd &amp; Jane, b. Aug. 1 ... bap.<br>
+
+" Sep. 26. Sarah, d. of Robert Shelton &amp; Mary, b. Aug. 7 ... bap.<br>
+
+" Dec. 9. Mary Pountney (aged 63) ... bur.<br>
+
+1803, Feb. 13. Susanna, d. of Peter Detton &amp; Mary, b. Jan. 27 ... bap.<br>
+
+" Apr. 3. Amy [" Sarah Anne " erased], d. of John Hitchcock &amp; Dorothea, b. Mar. 25 ... bap.<br>
+
+" May 1. Hannah, d. of John Jones &amp; Elizabeth, b. Mar. 12 ... bap.<br>
+
+" May 29. Edward, s. of Richard Dallow &amp; Elizabeth ... bap.<br>
+
+" June 5. Richard, s. of Thomas Garbett &amp; Elizabeth, b. May 8 ... bap.<br>
+
+" July 31. Thomas, s. of Thos. Painter &amp; Phoebe, b. July 12 ... bap.</p>
+
+
+<p>366</p>
+
+
+<h4><a name="p041" id="p041">1805] Billingsley. 41</a></h4>
+
+<p>1803, Aug. 21. Richard, s. of Richard Chidley &amp; Sarah, b. Nov. 15 ... bap.<br>
+
+" Aug. 31. William Davies (a poor man, aged 45), was found dead in the fields, &amp; ... bur.<br>
+
+" Sep. 25. Mary, d. of Benjamin Andrews &amp; Elizabeth, b. Sep. 6... ... bap.<br>
+
+" Dec. 4. Mary Ann, d. of William Garbett &amp; Hannah, b. Oct. 21 ... bap.<br>
+
+" Dec. 31. Mary, d. of William Cowper &amp; Anne, b. Oct. 31 ... bap.<br>
+
+1804, Jan. 29. Thomas, s. of Edward Walker &amp; Mary, b. Sep. 3, 1803 ... bap.<br>
+
+" Feb. 16. Thomas Bateman, an infant ... bur.<br>
+
+" Mar, 11. Thomas, s. of Francis Head &amp; Abigail, b. Dec. 2, 1803 ... bap.<br>
+
+" John, s. of Lewis Jones &amp; Rosanna, b. Nov. 17, 1801 [since erased].<br>
+
+" Apr. 8. Thomas, s. of Lewis Jones &amp; Rosanna, b. Mar. 5 ... bap.<br>
+
+" Apr. 15. Anne, d. of John Price &amp; Jane, b. Ap. 6... bap.<br>
+
+" July 15. Thomas, s. of Richard Davis &amp; Mary, b. June 27 ... bap.<br>
+
+" Aug. 26. John, s. of Joseph Winwood &amp; Jane, b. July 22 ... bap.<br>
+
+" Oct. 25. George Chidley, an infant ... bur.<br>
+
+1805, Feb. 20. Thomas, s. of Thomas Barker &amp; Esther, b. Oct. 31, 2804 ... bap.<br>
+
+" Mar. 31. William, s. of John Rowley &amp; Elizabeth, b. Nov. 1. 1804 ... bap.<br>
+
+" May 5. John, s. of William Green &amp; Anne, b. May 4 ... bap.<br>
+
+" May 26. William, s. of Thomas Painter &amp; Phoebe, b. Ap. 8 ... bap.<br>
+
+" May 26. John, s. of John Jones &amp; Elizabeth, b. May 7 ... bap.<br>
+
+" June 2. Martha, d. of George Thorney &amp; Anne, b. Feb. 8... bap.<br>
+
+" June 2. Jeremiah, s. of Thomas Massey &amp; Anne, b. Ap. 21 ... bap.</p>
+
+
+<p>367</p>
+
+
+<h4><a name="p042" id="p042">42 Shropshire Parish Registers. [1805</a></h4>
+
+<p>1805, Aug. 4. Jane, d. of Richard Dallow &amp; Elizabeth, b. June 5 ... bap.<br>
+
+" Nov. 17. Elizabeth Davis (aged 29, fell into a coal-pit, was killed) ... bur.<br>
+
+1806, Feb. 16. Isabella, d. of John Aston &amp; Martha, b. Jan. 22 ... bap.<br>
+
+" Mar. 16. Cicely, d. of John Hitchcock &amp; Dorothea, b. Mar. ... bap.<br>
+
+" Mar. 27. William, s. of John Rowley, an infant ... bur.<br>
+
+" Apr. 30. Anna-Maria, d. of Benjamin Andrews &amp; Elizabeth, privately ... bap.<br>
+
+" May 11. Harriet, d. of Thomas Coles &amp; Catherina, b. Ap. 22 ... bap.<br>
+
+" May 18. Mary, d. of James Asbury &amp; Mary, b. May 12 ... bap.<br>
+
+" June 8. Margaret, d. of William Garbet &amp; Hannah, b. May 11 ... bap.<br>
+
+" June 22. Sarah Lloyd, sp. (aged 23) ... bur.<br>
+
+" July 6. Harriet Coles, an infant ... bur.<br>
+
+" July 13. John Pemberton, s. of William Oliver &amp; Martha, b. July 5 ... bap.<br>
+
+" July 17. Samuel, s. of Samuel Bateman (aged 14), kill'd in a coal-pit ... bur.<br>
+
+" Aug. 3. William, s. of Edward Walker &amp; Mary, b. Aug. ... bap.<br>
+
+" Sep. 6. Dorothy Low, sp. (aged 35) ... bur.<br>
+
+" Sep. 14. Nelly, d. of William Griffiths &amp; Mary, b. Sep. 11 ... bap.</p>
+
+
+<p>ROBT. EDWARDS, A.M., Cur. [Signs to 1808].</p>
+
+
+<p>" Sep. 14. Elizabeth, d. of Thomas Haneox &amp; Mary, b. Aug. 19 ... bap.<br>
+
+" Oct. 12. John, s of William Poles &amp; Elizabeth, b. Oct. 4 ... bap.<br>
+
+" Oct. 31. Joseph Rowley, a Collier (aged abt. 30), died from being bruised in an affray ... bur.<br>
+
+" Nov. 6. Elizabeth, w, of William Poles (aged 24) ... bur.<br>
+
+" Dec. 16. Elizabeth, an infant d. of Hannah Taylor ... bur.<br>
+
+1807, Jan. 2. John, an infant s. of William Poles ... bur.<br>
+
+" Jan. 2. Anne, an infant d. of Thomas Aston ... bur.</p>
+
+
+<p>368</p>
+
+
+<h4><a name="p043" id="p043">1807] Billingsley. 43</a></h4>
+
+<p>1807, Jan. 25. Elizabeth, d. of Lewis Jones &amp; Rosanna, b. Dec. 26, 1806 ... bap.<br>
+
+" Feb. 15. Samuel, s. of Edward Humphreyson &amp; Rosanna, b. Jan, 12 ... bap.<br>
+
+" Feb. 15. Mary, d. of William Green &amp; Anne, b. 11, privately ... bap.<br>
+
+" Mar. 1. Thomas, s. of Richard Roberts &amp; Mary, b. Feb. 15 ... bap.<br>
+
+" Mar. 27. Emma, d. of Thomas Massey &amp; Anne, b. Feb. 28 ... bap.<br>
+
+" Apr. 5. Anne, d. of Cordelia Lane, illeg., of Stoddesdon p., b. Mar. 26 ... bap.<br>
+
+" Apr. 19. Thomas, s. of Thomas Chaloner &amp; Mary, b. Aug. 31, 1805, publicly ... bap.<br>
+
+" Apr. 19. Jahn, s. of William Williams &amp; Julia, b. Mar. 20 ... bap.<br>
+
+" June 28. Mary, d. of George Thorney &amp; Anne, born May 10 ... bap.<br>
+
+" June 28. Richard Harrington, aged 13, killed in a coal-pit ... bur.<br>
+
+" July 26. Thomas, s. of Jonathan Hatherley &amp; Phoebe, b. July 12 ... bap.<br>
+
+" Aug. 16. Elizabeth, d. of William Williams &amp; Julia, b. July 4, 1796, admitted Aug. 16, 1807 ... bap.<br>
+
+" Aug. 16. Edward, s. of William Williams &amp; Julia, b. Sept. 25, 1800 ... bap.<br>
+
+" Aug. 18. James Jones (hurt in a coal-pit), aged 27 ... bur.<br>
+
+" Oct. 18. Eliza, d. of John Allen Griffiths &amp; Sarah, b. Sep. 16 ... bap.<br>
+
+" Nov. 1. Albert, s. of John Norman, officer of Excise, &amp; Mary, b. Oct. 26 ... bap.<br>
+
+" Nov. 7. Jane, d. of John &amp; Jane Howard, aged 3 ... bur.<br>
+
+" Nov. 22. Mary, d. of Thomas Aston &amp; Anne, b. 14, privately ... bap.<br>
+
+" Nov. 29. James, an infant s. of Thomas &amp; Elizabeth Preese ... bur.<br>
+
+" Dec. 6. Richard Williams, a collier ,aged 26 ... bur.<br>
+
+" Dec. 6. Mary, an infant d. of James Asbury ... bur.</p>
+
+
+<p>369</p>
+
+
+<h4><a name="p044" id="p044">44 Shropshire Parish Registers. [1807</a></h4>
+
+<p>1807, Dec, 20. Margaret, w. of William Preese, (Stoddesdon p.), aged 31 ... bur.<br>
+
+1808, Jan. 10. Elizabeth, d. of Ricbard Lowe &amp; Mary, b. Dec. 28, 1807 ... bur.<br>
+
+" Feb. 3. Drusilla Bury, aged 18 ... bur.<br>
+
+" Feb. 12. Mary, infant d. of George Thomey ... bur.<br>
+
+" Feb. 14. Felicia, d. of George Leadbetter &amp; Jane, b. Feb. 11 ... bap.<br>
+
+" Feb. 17. Elizabeth Wood, wid., aged 84 ... bur.<br>
+
+" Feb. 21. Jane, d. of Jonathan Hatherley, aged 5... bur.<br>
+
+" Feb. 21. James, s. of James Lloyd, aged 8 ... bur.<br>
+
+" Mar. 20. Mary, d. of James Asbury &amp; Mary, b. Mar. 5 ... bap.<br>
+
+" Apr. 4. Susanna, d. of Mary Davies, aged 2 ... bur.<br>
+
+" May 1. John, s. of George Poyner &amp; Martha, b. Ap. 27 ... bap.<br>
+
+" May 17. Rebecca Botfield, aged 51 ... bur.<br>
+
+" May 22. George, s. of Francis Head &amp; Abigail, b. Mar. 21 ... bap.<br>
+
+" May 31. George Poyner, an infant ... bur.<br>
+
+" June 5. Thomas, s. of Richard Dallow &amp; b. Mar. 15 ... bap.<br>
+
+" June 5. John, s. of John Rowley &amp; Elizabeth, b. May 13 ... bap.<br>
+
+" June 19. Elizabeth, d. of James Arnold &amp; Mary, b. May 17 ... bap.<br>
+
+" July 24. Mary, d. of George Wire &amp; Elizabeth, b. at Wolverhampton, Nov. 20, 1805, &amp; privately ... bap.; publicly ... chr.<br>
+
+" Aug. 21. William, s. of William Green &amp; Anne, b Aug. 13 ... bap.<br>
+
+" Sep. 25. Martha, d. of George Rigby &amp; Mary, b. Sep. 19 ... bap.<br>
+
+" Oct. 7. Martha Painter, an infant ... bur.<br>
+
+" Nov. 7. Elizabeth Turner, an infant ... bur.<br>
+
+" Dec. 3. Emma, d. of Richard Bate &amp; Phillis, b. Nov. 15 ... bap.<br>
+
+" Dec. 16. Abigail Garbett, an infant, died of the small-pox in the natural way, &amp; was ... bur.</p>
+
+
+<p>THOS. M. LYSTER, Rector.</p>
+
+
+<p>370</p>
+
+
+<h4><a name="p045" id="p045">1809] Billingsley. 45</a></h4>
+
+<p>1809, Jan. 15. Ellen Bate, an infant, died of the small-pox in the natural way, &amp; was ... bur.<br>
+
+" Jan. 17. Elizabeth Atherley (aged four years) ... bur.<br>
+
+" Feb. 12. Anne, d. of John Glover &amp; Joyce, b., Feb. 3 ... bap.<br>
+
+" Feb. 12. Mary, illegitimate d. of Elizabeth Head, b. Feb. 11 ... bap.<br>
+
+" Mar. 26. Elizabeth Lowe, an infant ... bur.<br>
+
+" May 21. Benjamin, s. of Thomas Ball &amp; Margaret, b. Mar. 17 ... bap.<br>
+
+" June 23. Ann Floyd ... bur.<br>
+
+" June 11. William, s. of Thos. Shelton &amp; Sarah ... bap.<br>
+
+" July 9. Hugh, s. of Lewis Jones &amp; Rosanna, b. June 19 ... bap.<br>
+
+" July 16. Thomas Painter (aged 36), died of a decline, &amp; was ... bur.<br>
+
+" July 16. Mary, d. of William Dawes &amp; Mary, b. July 15 ... bap.<br>
+
+" July 19. Ann Colley, was killed by the beam of a pr. of scales (aged 13), &amp; was ... bur.<br>
+
+" Aug. 13. Abigail, d. of Thomas Davis &amp; Sarah, b. Aug. 5 ... bap.<br>
+
+" Aug. 18. Joseph Rolles (aged 14), was killed in a coal-pit, &amp; was ... bur.<br>
+
+" Sep. 17. Jonathan, s. of Jonathan Atherley &amp; Phoebe, b. Sep. 3 ... bap.<br>
+
+" Sep. 24. Mary, d. of Richd. Lowe &amp; Mary, b. Aug. 21 ... bap.<br>
+
+" Sep. 30. James Asprey, or Asbury, fell from a stage in a coal-pit, was killed, &amp; ... bur.<br>
+
+" Oct. 15. Thomas, s. of Francis Lane &amp; Hannah, b. Sep. 20 ... bap.<br>
+
+" Oct. 29. Jane, d. of John Wallett &amp; Esther, b. July 18 ... bap.<br>
+
+" Nov. 19. Sarah, illegitimate d. of Sarah Vickars, by John Wallett, living in Highley, b. Nov. 13 ... bap.<br>
+
+" Nov. 26. Anne, d. of Thomas Painter &amp; Phcebe, b. Oct. 30 ... bap.</p>
+
+
+<p>371</p>
+
+
+<h4><a name="p046" id="p046">46 Shropshire Parish Registers. [1809</a></h4>
+
+<p>1809, Dec. 19. Thomas, s. of George Poyner &amp; Martha, b. Dec. 7 ... bap.<br>
+
+" Dec. 17. Elizabeth, illegitimate d. of Ann Hinsley, b. Dec. 5 ... bap.<br>
+
+" Dec. 17. Hannah Asprey, or Asbury, an infant ... bur.<br>
+
+1810, Jan. 14. Thomas, s. of Francis Shelton &amp; Susanna, born Dec. 15, 1809 ... bap.<br>
+
+" Feb. 4. John, s. of William Martin &amp; Martha, b. Jan. 22 ... bap.<br>
+
+" Feb. 28. Joseph, s. of William Green &amp; Ann, b. Jan. 7 ... bap.<br>
+
+" Apr. 20. Amy Wire (aged 4 years), was burnt to death ... bur.<br>
+
+" May 6. Elizabeth Garbett (aged -) ... bur.<br>
+
+" May 27. Alice, d. of George Rigby &amp; Mary, b. May 17 ... bap.<br>
+
+" Apr. 25. William, s. of John Aston &amp; Martha ... bap.<br>
+
+" June 10. William, s. of William Garbatt &amp; Hannah ... bap.<br>
+
+" June 10. Thomas, s. of Thomas Botfield &amp; Sarah... bap.<br>
+
+" June 10. Robert, s. of Robert Lyddle &amp; Mary ... bap.<br>
+
+" June 24. Mary Wall ... bur.<br>
+
+" July 13. Ann, d. of Richard Dallow &amp; Elizabeth... bap.<br>
+
+" Aug. 2. Mary Pope ... bur.<br>
+
+" Aug. 13. John Lowe ... bur.<br>
+
+" Aug. 22. Jonathan Adderley ... bur.<br>
+
+" Sep. 30. John, s. of John Shelton &amp; Mary, b. June 6 ... bap.<br>
+
+" Nov. 28. Robert, s. of Thomas Shelton &amp; Sarah, b. Nov. 21 ... bap.<br>
+
+" Dec. 16. Anna Maria Andrews (a child) ... bur.<br>
+
+" Dec. 28. Mary Ann, illegitimate d. of Elizabeth Lane ... bap.<br>
+
+1811, Jan. 13. Thomas, s. of John Glover &amp; Joyce, b. Dec. 21, 1810 ... bap.<br>
+
+" Feb. 3. Mary Anne, d. of Edward Lawley &amp; Elizabeth, b. Jan. 19 ... bap.<br>
+
+" Feb. 6. Susanna, d. of George Thomey &amp; Anne, b. Dec. 6, 1810 ... bap.<br>
+
+" Feb. 10. John, s. of James Arnold &amp; Mary, b. Jan. 23 ... bap.</p>
+
+
+<p>372</p>
+
+
+<h4><a name="p047" id="p047">1812] Billingsley. 47</a></h4>
+
+<p>1811, Feb. 19. John, s. of Thom s Frost &amp; Sarah, b. Feb. 16 ... bap.<br>
+
+" Mar. 8. Sarah Dainty (aged 22) ... bur.<br>
+
+" Apr. 18. Susanna Colley (aged five years) ... bur.<br>
+
+" May 9. Thomas Shelton, an infant ... bur.<br>
+
+" May 12. Ann Dallow, an infant ... bur.<br>
+
+" May 15. John Pritchard (aged five) ... bur.<br>
+
+" May 19. Mary, cl, of William Dutton &amp; Mary, b. May ... bap.<br>
+
+" May 23. Maria Bate (an infant) ... bur.<br>
+
+" June 2. William Lawley (aged three years), was drowned, &amp; ... bur.<br>
+
+" June 2. Richard, s. of Edward Williams &amp; Mary, b. Ap. 8 ... bap.<br>
+
+" June 27. Elizabeth Powel (an infant) .. ... bur.<br>
+
+" June 23. Anne, d. of Arthur Williams &amp; Elizabeth, b. Sep. 14, 1810 ... bap.<br>
+
+" June 14. Elizaheth, d. of John Powell &amp; Mary, b. June 7 ... bap.<br>
+
+" June 18. Elizabeth, d. of Samuel Prince &amp; Mary, b. June 14 ... bap.<br>
+
+" July 6. Elizabeth Prince (the above-named infant) ... bur.<br>
+
+" July 2o. Anne Mansell ... bur.<br>
+
+" July 21. Dorothy Fosbrooke (aged 30) ... bur.<br>
+
+" July 26. Mary Price (aged 16) ... bur.<br>
+
+" Sep. 8. Mary Griffiths (aged 11) ... bur.<br>
+
+" Sep. 8. Henry, s. of William &amp; Ann Green, b. Aug. 29 ... bap.<br>
+
+" Sep. 15. Nelly Griffiths (aged 5) ... bur.<br>
+
+" Nov. 27. Mary Lucas (aged 28) ... bur.<br>
+
+" Dec. 1. Edward, illegitimate s. of Hannah Bourton, by George Wood, born Nov. 11 ... bap.<br>
+
+1812, Jan. 5. Benjamin, s. of Tbomas Lawley &amp; Elizabeth, b. Jan. 4 ... bap.<br>
+
+" Jan. 12. Thomas, s. of Thomas Hancox &amp; Mary, b. Dec. 20, 1811 ... bap.<br>
+
+" Jan. 12. William, s. of Benjamin Winwood &amp; Mary, b. Dec. 11, 1811 ... bap.<br>
+
+" Mar. 2. Robert Steward (aged 53) ... bur.</p>
+
+
+<p>373</p>
+
+
+<h4><a name="p048" id="p048">48 Shropshire Parish Registers. [1812.]</a></h4>
+
+<p>1812, Mar. 15. Edmund, s. of John Rowley &amp; Elizabeth, b. Feb. 28 ... bap.<br>
+
+" Mar. 29. Anne, d. of John Middleton &amp; Susanna, b. Mar. 9 ... bap.<br>
+
+" Apr. 29. Mary Detton (aged 26) ... bur.<br>
+
+" May 3. Samuel, s. of Lewis Jones &amp; Rosanna, b. Apl. 11 ... bap.<br>
+
+" May 9. Elizabeth Bateman (aged 16), died of a Decline, &amp; was ... bur.<br>
+
+" May 17. William, s. of William Martin &amp; Martha, b. Feb. 28 ... bap.<br>
+
+" May 28. Jane Price (aged 37) ... bur.<br>
+
+" May 31. John, s. of Edward Brasier &amp; Elizabeth, b. May 54 ... bap.<br>
+
+" June 19. Robert, s. of Richard Dallow &amp; Elizabeth, b. June 17 ... bap.<br>
+
+" June 21. William, s. of Francis Lane &amp; Hannah, b. May 30 ... bap.<br>
+
+" June 21. Harriet, d. of John Sherridan [Charding erased], &amp; Anne, b. May 26 ... bap.<br>
+
+" July 5. Johanna, d. of James Vickars &amp; Susanna, b. &amp; ... bap.<br>
+
+" July 8. Johanna Vickars (an infant) ... bur.<br>
+
+" July 24. Jane Detton (aged 17) ... bur.<br>
+
+" Oct. 4. Anne, d. of Edward Walker &amp; Mary, b. Sep. 15 ... bap.<br>
+
+" Dec. 27. Edward, s. of Francis [Thomas erased] Shelton &amp; Susanna, b. Mar. 31 ... bap.</p>
+
+
+<p>THOS. M. LYSTER, Rector.</p>
+
+
+<p>
+[The following entries are made on the back cover of the Register].</p>
+
+
+<p>Feb. 25. Rich'd Hamond, aged 80, Afft, eod, die ... bur.<br>
+
+Aug. 22. Sarah, d. of Young Kircum &amp; Sarah, privately ... bap.<br>
+
+Aug. 26. Samuel &amp; Peter, sons of Mary &amp; John Butler ... bap.<br>
+
+2 in the Morning.</p>
+
+
+<p>374</p>
+
+
+<h4><a name="p049" id="p049">[1761-1770] Billingsley. 49</a></h4>
+
+<p>Nov. 12. Elizth. Reynolds, afft, die sequent., 49 ... bur.<br>
+
+Dec. 1. Martha Jones, infant, Afft, die proxim. ... bur.<br>
+
+Dec. 26. Tho., s. of Jac. &amp; Margry Smith, privately ... bap.<br>
+
+had surities, Dec. 13.<br>
+
+Mar. 15. Tho., s of Tho. &amp; Jane Scottuck ... bap<br>
+
+Mar. 15. Hannah, d. of Geo. &amp; Eliz. Vaugh'n ... bap.<br>
+
+Jan. 7. R'd Low, aff, die sequent. ... bur.<br>
+
+Jan. 27. Tho., s. of Geo. &amp; Mary Stewd. ... bap.<br>
+
+Apr. 25. Ber., s. of Wm. &amp; Susannah Perry ... bap<br>
+
+bur. 27, Afft.<br>
+
+Sep. 29. Rd., s. of John &amp; Mary Butler, Aff. ... bur.<br>
+
+Aug. 26. Sam. &amp; Peter, sons of Abm., ... bap. [erased].</p>
+
+
+<p>MARRIAGES.</p>
+
+
+<p>
+[The following marriages are entered at the end of the Register].</p>
+
+
+<p>
+[The parties are of Billingsley unless otherwise stated].</p>
+
+
+<p>1761, Sep. 23. Thomas Bemman, p. Eldersfield, co. Worcester, &amp; Elizabeth Evans, lic., by JOHN PURCELL, Curate. [Signs to 1812, as "Curate" to 1786 only].<br>
+
+" Oct. 19. Thomas Massey &amp; Jone Lane.<br>
+
+1762, June 9. John Brees &amp; Mary Vougban, lic.<br>
+
+" July 5. John Butler &amp; Eliz. Andrews, p. Stotesdon, lic. By JOHN BELL, Vicar of Stotesdon.<br>
+
+1763, Jan. 4. George Onslow &amp; Sarah Voughan.<br>
+
+" May 23. William Kidson, of Loughton, p. Chetton, &amp; Mary Fosbrook, lic.<br>
+
+" Sep. 20. William Low [signs Lowe], &amp; Mary Powel.<br>
+
+1764, Nov. 23. Thos. Dallow &amp; Mary Davis, p. Stottesdon, lic.<br>
+
+1767, Aug. 3. Joseph Watmore, p. Cleobury Mortimer, &amp; Sarah Fostbrook, lic.<br>
+
+1770, June 4. John Brown, p. Chelinarsh, blacksmith, &amp; Mary Steward, sp., lic.<br>
+
+" Oct. 15. Thomas Semore [signs Semur], &amp; Margaret Harley.</p>
+
+
+<p>375</p>
+
+
+<h4><a name="p050" id="p050">50 Shropshire Parish Registers. [1772</a></h4>
+
+<p>1772, June 11. John Basset &amp; Ann Barker.<br>
+
+1773, Nov. 8. Mathew Benbow &amp; Shusanna Perrey, wid., lic.<br>
+
+1774, Oct. 17. Thomas Horton [signs Orton], &amp; Hannah Stewart, lic.<br>
+
+1776, Sep. 2. Thomas Pouney, p. Higley, &amp; Elizabeth Fostbrook.<br>
+
+1778, Feb. 23. Samuel Broom, sogerner in this p., &amp; Eleanor Fosbrook.<br>
+
+" June 18. Richard Rowley, p. Midleton Scrivens, &amp; Diana Fostbrook.<br>
+
+1779, Apr. 26. Edward Fostbrook, p. Aston Bottrel, &amp; Ann Rowley.<br>
+
+" May 31. William Wyer &amp; Eleanor Overfield, p. St. Mary Magdalens in Bridgnorth.<br>
+
+1780, Jan. 31. John Longmore &amp; Mary Glasebrook.<br>
+
+" Aug. 2. Henry Detton &amp; Sarah Richards, lic.<br>
+
+" Oct. 30. Allen Rowley &amp; Mary Fostbrook, p. Sidbury.<br>
+
+1781, May 9. Thomas Brown &amp; Elizabeth Lucas.<br>
+
+1782, Sep. 20. Andrew Fosbrook &amp; Ann Wood, lic.<br>
+
+" Oct. 19. John Pouney, p. Stotesdon, &amp; Mary Barker, lic.<br>
+
+1783, Apr. 28. Robert Steward &amp; Martha Harris [signs Harrise].<br>
+
+1784, June 17. William Winnall &amp; Mary Reynolds, lic.<br>
+
+1786, May 7. John Wheeler, p. Stotesdon, &amp; Sarah Guest.<br>
+
+" May 21. Francis Head &amp; Abigail Jones.<br>
+
+1787, Dec. 10. George Barker, b., &amp; Dorothy Harris, sp., lic.<br>
+
+1789, Oct. 16. Thomas Norgrove &amp; Elizabeth Beddas.</p>
+
+
+<p>Duty paid for this in 1789.</p>
+
+
+<p>1790, Nov. 10. Thomas Berry &amp; Ann Jones.<br>
+
+1792, Dec. 3. Thomas Freese &amp; Elizabeth Low.<br>
+
+1793, Apr. 30. Edward Botfield, b., &amp; Sarah Cox., sp., by J. PURCELL, Minister.<br>
+
+1794, Oct. 5. John Jones &amp; Elizabeth Charles.<br>
+
+1795, May 21. Benjamin Brown &amp; Elizabeth Dutton, by J. PURCELL, Rector of Sidbury.<br>
+
+1796, Mar. 13. Richard Page, b., &amp; Mary Edwards, sp. THOS. M. LYSTER, Rector. [Signs to 1811].<br>
+
+" July 12. John Cargill, b., &amp; Sarah Brough sp., lic.<br>
+
+" Aug. 3. Moses Lloyd, b., &amp; Ann Trumper, sp.<br>
+
+1797, May 16. Richard Turner, b., &amp; Elizabeth Brees, sp.<br>
+
+1798, May 28. Benjamin Butcher, widr., &amp; Betty Mantle, sp.</p>
+
+
+<p>376</p>
+
+
+<h4><a name="p051" id="p051">1812] Billingsley. 51</a></h4>
+
+<p>1799, May 26. Joseph Slack, b., &amp; Isabella Wilson, sp., lic.<br>
+
+1800, July 23. John Elcock, p. Chelmarsh, b., &amp; Elizabeth Trumper, sp., lic.<br>
+
+2803, Apr. 28. William Green &amp; Ann Barker, lic.<br>
+
+" Dec. 21. William Wilks Yeates, p. Wombowrn &amp; Hannah Thomas, p. Billingsley.<br>
+
+1804, Jan. 27. John Williams &amp; Mary Breckwell.<br>
+
+" May 31. Thomas Penney &amp; Hanah Charles.<br>
+
+" Aug. 20. John Rowley &amp; Elizabeth Yeates.<br>
+
+1805, Aug. 31. William Floyd, p. Duke's Hill, &amp; Anne Pugh.<br>
+
+1806, June 9. William Breckwell &amp; Hannah Goodman. By ROBT. EDWARDS, M.A., Cur. [Signs to 1808].<br>
+
+" Sep. 8. William Poles &amp; Elizabeth Detton.<br>
+
+" Nov. 17. Richard Roberts &amp; Mary Betteney<br>
+
+1807, July 6. George Poyner &amp; Martha Bennet.<br>
+
+" Apr. 30. Mr. George Rigby, p. Stotesdon, &amp; Miss Mary Steward, lic.<br>
+
+1809, Jan. 5. Thomas Botfield &amp; Sarah Davies.<br>
+
+" Feb. 27. William Dawes &amp; Mary Barratt.<br>
+
+" Mar. 13. John Shelton &amp; Mary Smith.<br>
+
+" Mar. 13. Thomas Sbelton &amp; Sarah Andrews.<br>
+
+" May 15. William Martin &amp; Martha Clinton.<br>
+
+" June 26. Francis Shelton &amp; Susanna Garbet.<br>
+
+" Oct. 2. James Wickers &amp; Susanna Howls.<br>
+
+" Dec. 25. Robert Liddell &amp; Mary Davies.<br>
+
+1810, Jan. 15. James Dainty &amp; Sarah Garbet.<br>
+
+" Mar. 26. Winiant Barrington &amp; Rutb Clarke.<br>
+
+" Apr. 30. Joshua Butcher &amp; Jane Nash.<br>
+
+" July 8. Arthur Williams &amp; Elizabeth Harris.<br>
+
+1811, Feb. 8. William Detton, b.. &amp; Mary Astbury, wid., lic.<br>
+
+" Feb. 18. John Powell, b., &amp; Mary Turner, sp.<br>
+
+" Apr. 15. Joseph Tonikis, b., &amp; Cordelia Lane, sp.<br>
+
+" June 9. John Middleton, b., &amp; Susanna Meredith, sp.<br>
+
+" Dec. 16. John Davis, widr., &amp; Sarah Maund, sp.<br>
+
+1812, June 29. William Howels &amp; Mary Pritchard.</p>
+
+
+<p>377</p>
+
+
+<a class="gotop" href="#top">Return to top of page</a>
+
+</div>
+
+<hr>
+
+<div id="pageis">URL of this page: http://www.melocki.org.uk/diocese/Billingsley.html</div>
+
+
+<hr>
+<p><b>Copyright notice:</b><br>
+All pages at
+http://www.melocki.org.uk<br>
+are Copyright Mel Lockie 2021.<br>
+
+All rights reserved.<br>
+For a detailed copyright policy see:
+<a href="../MelockiConditions.html">Conditions of Use</a>.</p>
+
+
+<div id="footer">
+<i>[Last updated 27 Sep 2021 - 14:50 by Mel Lockie]</i>
+</div>
+
+</body>
+</html>

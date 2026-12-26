@@ -1,0 +1,1630 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed966ddb7f137dc0d6796">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed966ddb7f137dc0d6796/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed966ddb7f137dc0d6796/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">PITT</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1680</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1712</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">Baptism</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">County</dt>
+                <dd class="criteria__value">Worcestershire</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 54  Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ed966ddb7f137dc0d6796/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed966ddb7f137dc0d6796/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed966ddb7f137dc0d6796/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed966ddb7f137dc0d6796/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed966ddb7f137dc0d6796/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="5eb9418ef493fd8bbd6690c3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb9418ef493fd8bbd6690c3/thomas-pitt-baptism-worcestershire-dudley-1680-10-31">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            31 Oct 1680
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eb941d0f493fd8bbd6694e3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb941d0f493fd8bbd6694e3/elinor-pitt-baptism-worcestershire-dudley-1682-11-12">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elinor PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            12 Nov 1682
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eb9421cf493fd8bbd669a19">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb9421cf493fd8bbd669a19/edward-pitt-baptism-worcestershire-dudley-1685-04-15">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Apr 1685
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5f49531ef493fd66c21e3038">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f49531ef493fd66c21e3038/elizabeth-pitt-baptism-worcestershire-oldswinford-1686-05-15">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 May 1686
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eb9424ef493fd8bbd669cd0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb9424ef493fd8bbd669cd0/william-pitt-baptism-worcestershire-dudley-1686-07-24">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            24 Jul 1686
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="63cbee26f493fdde2041beaf">
+            <td>
+              <a class="btn  btn--small" href="/search_records/63cbee26f493fdde2041beaf/mary-pitt-baptism-worcestershire-dudley-1686-12-06">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            6 Dec 1686
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5f495334f493fd66c21e316a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f495334f493fd66c21e316a/mary-pitt-baptism-worcestershire-oldswinford-1686-12-26">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Dec 1686
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bef8e865574d145d5a958">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bef8e865574d145d5a958/william-pitt-william-symonds-baptism-worcestershire-pendock-1687-01-30">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William PITT
+                <br>
+                William SYMONDS
+
+              <span class="tooltip-icon" title="Two surnames are shown because both the mother's and father's surnames were recorded in the original register.">
+                ⓘ
+              </span>
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            30 Jan 1686/7
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Pendock : The Old Church :  Other Transcript
+          </td>
+        </tr>
+        <tr id="5f4955c0f493fd66c21e32bd">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f4955c0f493fd66c21e32bd/mary-pitt-baptism-worcestershire-oldswinford-1687-05-02">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 May 1687
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eb94267f493fd8bbd669eb1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb94267f493fd8bbd669eb1/mary-pitt-baptism-worcestershire-dudley-1687-05-25">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 May 1687
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eb94268f493fd8bbd669ed0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb94268f493fd8bbd669ed0/ann-pitt-baptism-worcestershire-dudley-1687-06-26">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Jun 1687
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b4e8f865574d145939afd">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b4e8f865574d145939afd/elizabeth-pitt-elizabeth-pitt-baptism-worcestershire-bockleton-1687-09-24">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            24 Sep 1687
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bockleton : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bd292865574d145ccc2bc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd292865574d145ccc2bc/sarah-pitt-baptism-worcestershire-oldswinford-1688-03-14">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            14 Mar 1687/88
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eb94298f493fd8bbd66a17d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb94298f493fd8bbd66a17d/hannah-pitt-baptism-worcestershire-dudley-1688-09-23">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            23 Sep 1688
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bd29c865574d145ccc475">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd29c865574d145ccc475/sarah-pitt-baptism-worcestershire-oldswinford-1689-03-04">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 Mar 1688/89
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eb942ddf493fd8bbd66a571">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb942ddf493fd8bbd66a571/william-pitt-baptism-worcestershire-dudley-1690-07-23">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            23 Jul 1690
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eb942eaf493fd8bbd66a670">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb942eaf493fd8bbd66a670/elizabeth-pitt-baptism-worcestershire-dudley-1691-04-13">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            13 Apr 1691
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="600ee59df493fd7762e7af60">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee59df493fd7762e7af60/mary-pitt-baptism-worcestershire-dudley-1692-06-17">View 18</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Jun 1692
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5f495673f493fd66c21e4105">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f495673f493fd66c21e4105/thomas-pitt-baptism-worcestershire-oldswinford-1692-12-30">View 19</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            30 Dec 1692
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bd2c1865574d145cccc05">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd2c1865574d145cccc05/george-pitt-baptism-worcestershire-oldswinford-1693-02-06">View 20</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            06 Feb 1692/93
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbaaacbf493fd26bf2c77de">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbaaacbf493fd26bf2c77de/john-pitt-baptism-worcestershire-oldswinford-1694-10-06">View 21</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            06 Oct 1694
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bd638865574d145cdf120">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd638865574d145cdf120/john-pitt-baptism-worcestershire-oldswinford-1695-02-21">View 22</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Feb 1694/95
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bd639865574d145cdf12d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd639865574d145cdf12d/joseph-pitt-baptism-worcestershire-oldswinford-1695-02-21">View 23</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Feb 1694/95
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bb07b865574d145bd7f6e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bb07b865574d145bd7f6e/john-pitt-baptism-worcestershire-hanley-william-1695-05-02">View 24</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 May 1695
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Hanley William : All Saints :  Other Transcript
+          </td>
+        </tr>
+        <tr id="600ee596f493fd7762e7acb8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee596f493fd7762e7acb8/ruth-pitt-baptism-worcestershire-dudley-1695-06-19">View 25</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ruth PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Jun 1695
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b7e0a865574d145aa1e0e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b7e0a865574d145aa1e0e/mark-pitt-baptism-worcestershire-dudley-1697-03-03">View 26</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mark PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            03 Mar 1696/97
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="62462763f493fdcb99c140c3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/62462763f493fdcb99c140c3/wintour-pitt-baptism-worcestershire-claines-1697-06-02">View 27</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Wintour PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Jun 1697
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Claines : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="600ee5aaf493fd7762e7b45c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee5aaf493fd7762e7b45c/margaret-pitt-baptism-worcestershire-dudley-1697-10-24">View 28</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            24 Oct 1697
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b7de2865574d145aa0c26">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b7de2865574d145aa0c26/job-pitt-baptism-worcestershire-dudley-1699-03-08">View 29</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Job PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            08 Mar 1698/99
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bf914865574d145da66df">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf914865574d145da66df/john-pitt-baptism-worcestershire-staunton-1699-07-17">View 30</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Jul 1699
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Staunton : St James :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bf915865574d145da6721">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf915865574d145da6721/thomas-pitt-baptism-worcestershire-staunton-1700-12-22">View 31</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Dec 1700
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Staunton : St James :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bd661865574d145cdfab4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd661865574d145cdfab4/mary-pitt-baptism-worcestershire-oldswinford-1701-01-21">View 32</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Jan 1700/1
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b7dda865574d145aa0857">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b7dda865574d145aa0857/thomas-pitt-baptism-worcestershire-dudley-1701-01-26">View 33</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Jan 1700/1
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b7dde865574d145aa0a6e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b7dde865574d145aa0a6e/ruth-pitt-baptism-worcestershire-dudley-1701-03-12">View 34</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ruth PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            12 Mar 1700/1
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="600ee54cf493fd7762e79e41">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee54cf493fd7762e79e41/ann-pitt-baptism-worcestershire-dudley-1701-09-21">View 35</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Sep 1701
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbaab9af493fd26bf2c88cb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbaab9af493fd26bf2c88cb/anne-pitt-baptism-worcestershire-oldswinford-1701-11-12">View 36</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            12 Nov 1701
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="600ee55ff493fd7762e7a493">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee55ff493fd7762e7a493/mary-pitt-baptism-worcestershire-dudley-1703-05-27">View 37</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 May 1703
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbaabccf493fd26bf2c8e27">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbaabccf493fd26bf2c8e27/robart-pitt-baptism-worcestershire-oldswinford-1703-10-01">View 38</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Robart PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            01 Oct 1703
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bf916865574d145da67b2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf916865574d145da67b2/joane-pitt-baptism-worcestershire-staunton-1704-02-21">View 39</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joane PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Feb 1703/4
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Staunton : St James :  Other Transcript
+          </td>
+        </tr>
+        <tr id="600ee561f493fd7762e7a542">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee561f493fd7762e7a542/william-pitt-baptism-worcestershire-dudley-1704-03-26">View 40</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Mar 1704
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="600ee730f493fd7762e7c839">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee730f493fd7762e7c839/thomas-pitt-baptism-worcestershire-dudley-1704-07-27">View 41</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 Jul 1704
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b453c865574d1458ec40a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b453c865574d1458ec40a/mary-pitt-baptism-worcestershire-berrow-1705-03-11">View 42</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Mar 1704/5
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Berrow : St Faith :  Other Transcript
+          </td>
+        </tr>
+        <tr id="600ee730f493fd7762e7c83e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee730f493fd7762e7c83e/edward-pitt-baptism-worcestershire-dudley-1705-07-24">View 43</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            24 Jul 1705
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="600ee730f493fd7762e7c820">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee730f493fd7762e7c820/hannah-pitt-baptism-worcestershire-dudley-1706-05-05">View 44</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            05 May 1706
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="600ee730f493fd7762e7c82a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee730f493fd7762e7c82a/thomas-pitt-baptism-worcestershire-dudley-1706-09-01">View 45</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            01 Sep 1706
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bf916865574d145da6807">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf916865574d145da6807/joseph-pitt-baptism-worcestershire-staunton-1706-10-20">View 46</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            20 Oct 1706
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Staunton : St James :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685b7ecc865574d145aa7518">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b7ecc865574d145aa7518/john-pitt-baptism-worcestershire-dudley-1708-03-07">View 47</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            07 Mar 1707/8
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="600ee703f493fd7762e7b96d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee703f493fd7762e7b96d/mary-pitt-baptism-worcestershire-dudley-1708-08-11">View 48</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Aug 1708
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b7ecc865574d145aa751d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b7ecc865574d145aa751d/william-pitt-baptism-worcestershire-dudley-1709-01-23">View 49</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            23 Jan 1708/9
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b7ecc865574d145aa7507">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b7ecc865574d145aa7507/edward-pitt-baptism-worcestershire-dudley-1709-03-13">View 50</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            13 Mar 1708/9
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b4e97865574d145939f8b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b4e97865574d145939f8b/james-pitt-james-pitt-baptism-worcestershire-bockleton-1709-06-15">View 51</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                James PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Jun 1709
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bockleton : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bf917865574d145da68a0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf917865574d145da68a0/philip-pitt-baptism-worcestershire-staunton-1709-09-18">View 52</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Philip PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Sep 1709
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Staunton : St James :  Other Transcript
+          </td>
+        </tr>
+        <tr id="600ee730f493fd7762e7c816">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee730f493fd7762e7c816/margaret-pitt-baptism-worcestershire-dudley-1711-06-03">View 53</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            03 Jun 1711
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bf918865574d145da6937">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf918865574d145da6937/william-pitt-baptism-worcestershire-staunton-1712-09-23">View 54</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            23 Sep 1712
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Staunton : St James :  Other Transcript
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                      <br>
+                        <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed966ddb7f137dc0d6796">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed966ddb7f137dc0d6796/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed966ddb7f137dc0d6796/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

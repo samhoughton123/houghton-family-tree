@@ -1,0 +1,261 @@
+<html>
+<head><title>
+	Search Results
+</title></head>
+<body class="layout-with-side-nav">
+    
+    
+<span></span>
+     <header class="header">
+
+        <div class="container header__container">
+            <div class="header__row">
+
+                <div class="header__brand-container">
+                    <div class="brand">
+                        <a href="default.aspx" class="brand__link">
+                            <span class="sr-only">Homepage</span>
+                            </a>
+                    </div>
+
+                </div>
+
+
+                <div class="header__navbar-container">
+                    <nav class="navbar navbar-expand-md navbar-light container header__navbar">
+                        <div id="navbarNav" class="collapse navbar-collapse header__navbar-collapse">
+                            
+                        <ul class="navbar-nav"><li class="nav-item"><a class="top-nav-link" href="default.aspx">Home</a></li>
+<li class="nav-item"><a class="top-nav-link" href="advanced.aspx?src=CalmView.Catalog">Search</a></li>
+<li class="nav-item"><a class="top-nav-link" href="aboutcatalogue.aspx">About the catalogue</a></li>
+<li class="nav-item"><a class="top-nav-link" href="showcase.aspx">Collections</a></li>
+<li class="nav-item nav-item--has-submenu"><div class="nav-item__submenu-container"><a class="top-nav-link" href="FAQs.aspx">Help</a></div>
+<div class="dropdown dropdown-4"><div class="dropdown-menu"><a class="nav-submenu__item-link dropdown-item" href="FAQs.aspx">FAQs</a><a class="nav-submenu__item-link dropdown-item" href="glossary.aspx">Glossary</a><a class="nav-submenu__item-link dropdown-item" href="searches.aspx">How to search</a></div>
+</div>
+</li>
+<li class="nav-item"><a class="top-nav-link" href="contact.aspx">Contact</a></li>
+</ul></div>
+
+                    </nav>
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+    </header>
+
+        <div class="main">
+            <div id="content" class="content">                
+                
+
+   <main class="main main--content-page">
+        <div class="container">
+            <div class="main__content">
+                <div class="main__content-main">
+                   <div id="ctl00_main_BreadCrumb" class="bcrumb">
+	<h1>Related Results</h1>
+
+</div>
+   
+                   <div class="PageHeader">
+                           
+                   </div>
+  
+                   <div class="MiscBtn">
+                    </div>
+
+                   <div class="sr-only">Changing Items Per Page will refresh the search results page.</div>
+ 
+                   
+                   <div id="ctl00_main_Overview1" class="overview">
+	<p>There was a problem searching the database. The database may be down for maintenance. Please try again later. </p>
+
+</div>
+
+                   
+      
+                   <div class="PageFooter">
+                           
+                   </div>
+
+                </div>
+
+                <div class="sidebar main__content-sidebar">
+                   
+
+<a href="#main__content" class="skipsidebar">Skip to main content</a>
+<div id="ctl00_main_ctl00_ctl00_showCaseCard" class="card sidebar__card card--showcase">
+
+<a href="./Record.aspx?src=Catalog&amp;id=14753%2f1"><div class="card-img-top"></div>
+<div class="card-body"><p class="card-text">Bromsgrove Court Leet and Bromsgrove Manor Records</p>
+</div>
+</a></div>
+
+
+
+<div id="ctl00_main_ctl00_ctl01_usefullinks" class="card sidebar__card sidebar__nav-card">
+    <div class="card-body">
+        <h2 class="sidebar__card-title card-title sidebar__nav-card-title">Useful Links</h2>
+
+        <nav id="ctl00_main_ctl00_ctl01_usefulLinksNav" class="nav flex-column">
+        <a href="https://discovery.nationalarchives.gov.uk/" class="nav-link sidebar__card-link sidebar__nav-card-link">The National Archives: Discovery</a><a href="https://www.explorethepast.co.uk/" class="nav-link sidebar__card-link sidebar__nav-card-link">Explore The Past Website</a><a href="https://www.explorethepast.co.uk/services/archive-advice-information/our-collections/" class="nav-link sidebar__card-link sidebar__nav-card-link">Worcestershire Archive and Archaeology Service online indexes and handlists</a><a href="https://www.explorethepast.co.uk/contact-us/" class="nav-link sidebar__card-link sidebar__nav-card-link">Visiting or contacting Worcestershire Archive and Archaeology Service</a></nav>
+    </div>
+
+</div>
+
+
+
+
+
+    <div id="ctl00_main_ctl00_ctl02_twittercard" class="card sidebar__card card--twitter">
+    <div class="nav-enable"><a href="#nav-start">Enable Twitter Navigation</a></div>
+
+        <a id="nav-start">Start of twitter navigation</a>
+    
+        <a href="https://twitter.com/ExploreThePast?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" id="ctl00_main_ctl00_ctl02_twitterContent" class="twitter-timeline">
+            Tweets by theRCN
+        </a>
+
+        <div class="nav-end"><a href="#">End of twitter navigation</a></div>
+
+        </div>
+
+
+<div id="ctl00_main_ctl00_ctl03_instagramcard2" class="sidebar__card card--instagram">
+        <blockquote id="ctl00_main_ctl00_ctl03_instagramContent" class="instagram-media">
+                        <div>
+                            <a href="https://www.instagram.com/p/BojTPXFDMYP/?utm_source=ig_embed&amp;utm_medium=loading">
+                                <div>
+                                    <div></div>
+
+                                    <div> <div></div>
+
+                                        <div>
+
+                                        </div>
+</div>
+</div>
+
+                                <div></div>
+<div></div>
+<div> <div> View this post on Instagram</div>
+</div>
+<div></div>
+ <div><div> <div></div>
+ <div></div>
+ <div></div>
+</div>
+<div> <div></div>
+ <div></div>
+</div>
+<div> <div></div>
+ <div></div>
+ <div></div>
+</div>
+</div>
+</a> <p> <a href="https://www.instagram.com/p/BojTPXFDMYP/?utm_source=ig_embed&amp;utm_medium=loading">Thank you Central and North West London NHS Foundation Trust for helping us #BeatTheFlu this winter by giving three of our RCN professional leads their flu vaccine. We’re calling on all nursing staff to get their flu vaccine to protect themselves and their patients too 💉 #flu #fluvaccine #fluseason #winter #nursing #nurses #patients #studentnurse</a></p>
+ <p>A post shared by <a href="https://www.instagram.com/thercn/?utm_source=ig_embed&amp;utm_medium=loading"> Royal College of Nursing</a> (@thercn) on <time>Oct 5, 2018 at 5:33am PDT</time></p>
+</div>
+</blockquote> </div>
+
+
+
+                </div>
+
+            </div>
+
+       </div>
+
+       <section id="ctl00_main_ctl01_whatsnew" class="whats-new content-section content-section--alt">
+            <div class="whats-new__inner content-section__inner">
+                <div class="whats-new__content">
+
+                    <div class="whats-new__header">
+                        <h2 id="ctl00_main_ctl01_whatsNewTitle" class="whats-new__title">Showcase items</h2>
+
+                        <p id="ctl00_main_ctl01_whatNewSummaryText" class="whats-new__desc">A list of our latest and most exciting new items.</p>
+
+                    </div>
+
+
+                    <div id="ctl00_main_ctl01_whatsnewimages" class="whats-new__items">
+
+                        
+
+                    <div class="whats-new__item"><a href="./Record.aspx?src=Catalog&amp;id=350%2f4%2f15%2f3%2f14%2f1" class="whats-new__item-link"><div class="whats-new__img-container"></div>
+<div class="whats-new__img-title">Map of the Pirton Estates</div>
+</a></div>
+<div class="whats-new__item"><a href="./Record.aspx?src=Catalog&amp;id=4294%2f6%2f9%2f4%2f1" class="whats-new__item-link"><div class="whats-new__img-container"></div>
+<div class="whats-new__img-title">Humphry Littelton Warrant</div>
+</a></div>
+<div class="whats-new__item"><a href="./Record.aspx?src=Catalog&amp;id=57%2f3" class="whats-new__item-link"><div class="whats-new__img-container"></div>
+<div class="whats-new__img-title">A Seal attached to a Deed in the Vernon family collection.</div>
+</a></div>
+<div class="whats-new__item"><a href="./Record.aspx?src=Catalog&amp;id=17028%2f1%2f2%2f10" class="whats-new__item-link"><div class="whats-new__img-container"></div>
+<div class="whats-new__img-title">Gabriel Pippet's Nativity Scene Cartoon</div>
+</a></div>
+</div>
+
+
+                    <div class="whats-new__more">
+                        <a href="showcase.aspx" id="ctl00_main_ctl01_whatNewButton" class="btn btn-primary">Explore Showcase</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+   </main>
+
+            </div>
+    
+        </div>
+
+
+        <div class="bottom">
+             <footer class="footer">
+                <div class="container">
+
+                    <ul class="footer__links">
+                        <li><a href="sitemap.aspx" id="ctl00_siteMap">Sitemap</a></li>
+
+                        <li><a href="https://www.worcestershire.gov.uk/info/20569/how_we_use_your_information/1915/archives_and_archaeology_privacy_notice" id="ctl00_privacy">Privacy Notice</a></li>
+
+                        <li><a href="#" id="ctl00_terms"></a></li>
+
+                    </ul>
+
+                    <div class="row footer__social-links">
+                        <div id="ctl00_socialLinksDiv" class="col-12">
+                        <a href="https://www.facebook.com/WorcsAAS" class="footer__social-link"><i class="fab fa-facebook-square fa-2x"></i><span class="sr-only">facebook</span></a><a href="https://twitter.com/ExploreThePast?s=20&amp;t=8Jhz6o-EsolD10Cr-jpGKw" class="footer__social-link"><i class="fab fa-twitter-square fa-2x"></i><span class="sr-only">twitter</span></a><a href="https://www.instagram.com/explore_thepast/" class="footer__social-link"><i class="fab fa-instagram fa-2x"></i><span class="sr-only">instagram</span></a><a href="https://www.youtube.com/@Explorethepast" class="footer__social-link"><i class="fab fa-youtube fa-2x"></i><span class="sr-only">youtube</span></a></div>
+
+                    </div>
+
+                    
+                    <div class="row text-muted">
+                        <div class="col-12 col-md-6">
+                            <p id="ctl00_globalFooterText">
+	  <a href="https://www.worcestershire.gov.uk/"></a></p>
+
+                        </div>
+
+                        <div class="col-12 col-md-6 text-md-right">
+                            <p>© CalmView </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+             </footer> 
+        </div>
+                     
+     
+    </body>
+</html>

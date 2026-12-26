@@ -1,0 +1,708 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed70477275c6711c716a1">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed70477275c6711c716a1/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed70477275c6711c716a1/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">HOWTON</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1650</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1720</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">County</dt>
+                <dd class="criteria__value">Worcestershire</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 17  Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ed70477275c6711c716a1/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed70477275c6711c716a1/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed70477275c6711c716a1/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed70477275c6711c716a1/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed70477275c6711c716a1/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="5e5bea5ef493fd3df0feb53f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e5bea5ef493fd3df0feb53f/john-howton-baptism-worcestershire-cofton-hackett-1666-02-18">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Feb 1665/66
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Cofton Hackett : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e5bea64f493fd3df0feb5a5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e5bea64f493fd3df0feb5a5/margaret-howton-baptism-worcestershire-cofton-hackett-1670-03-19">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Mar 1669/70
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Cofton Hackett : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e5bea6bf493fd3df0feb5e3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e5bea6bf493fd3df0feb5e3/-as-howton-baptism-worcestershire-cofton-hackett-1673-03-">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                *as HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            * Mar 1672/3
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Cofton Hackett : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e22e255f493fd537928fe2c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e22e255f493fd537928fe2c/mary-howton-baptism-worcestershire-beoley-1688-01-30">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            30 Jan 1687/88
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+        </tr>
+        <tr id="670636fdb18f7c58f7be6449">
+            <td>
+              <a class="btn  btn--small" href="/search_records/670636fdb18f7c58f7be6449/hannah-howton-hannah-howton-baptism-worcestershire-church-lench-1703-03-23">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            23 Mar 1702/3
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5df4429ef493fde51579499a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5df4429ef493fde51579499a/william-howton-burial-worcestershire-bayton-1703-10-30">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HOWTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            30 Oct 1703
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="670635f2b18f7c58f7be579f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/670635f2b18f7c58f7be579f/thomas-howton-burial-worcestershire-church-lench-1704-12-20">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HOWTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            20 Dec 1704
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39d7865574d1458a4d8e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39d7865574d1458a4d8e/john-howton-john-howton-baptism-worcestershire-bayton-1706-05-03">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            03 May 1706
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5df443def493fde515794aa4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5df443def493fde515794aa4/john-howton-joyce-pennell-marriage-worcestershire-bayton-1708-11-01">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOWTON
+                <br>
+                Joyce PENNELL
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            01 Nov 1708
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39d8865574d1458a4e0c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39d8865574d1458a4e0c/john-howton-john-howton-baptism-worcestershire-bayton-1709-09-14">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            14 Sep 1709
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="670635f6b18f7c58f7be588a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/670635f6b18f7c58f7be588a/hannah-howton-burial-worcestershire-church-lench-1711-09-24">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah HOWTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            24 Sep 1711
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="6638cb12f493fd3d837c9654">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6638cb12f493fd3d837c9654/job-nicolls-anne-howton-marriage-worcestershire-church-honeybourne-1711-09-30">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Job NICOLLS
+                <br>
+                Anne HOWTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            30 Sep 1711
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Church Honeybourne : St Ecgwyn :  Parish Register
+          </td>
+        </tr>
+        <tr id="67063705b18f7c58f7be684b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/67063705b18f7c58f7be684b/elizabeth-howton-elizabeth-howton-baptism-worcestershire-church-lench-1714-01-27">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 Jan 1713/14
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b6a1d865574d145a1108e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b6a1d865574d145a1108e/ganfola-adams-jane-howton-marriage-worcestershire-church-lench-1714-07-20">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ganfola ADAMS
+                <br>
+                Jane HOWTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            20 Jul 1714
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Church Lench : All Saints :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="67063789b18f7c58f7be71e5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/67063789b18f7c58f7be71e5/gansela-adams-jane-howton-marriage-worcestershire-church-lench-1714-07-20">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Gansela ? ADAMS
+                <br>
+                Jane HOWTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            20 Jul 1714
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="67063708b18f7c58f7be69da">
+            <td>
+              <a class="btn  btn--small" href="/search_records/67063708b18f7c58f7be69da/thomas-howton-thomas-howton-baptism-worcestershire-church-lench-1719-06-19">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Jun 1719
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="670635fab18f7c58f7be59ce">
+            <td>
+              <a class="btn  btn--small" href="/search_records/670635fab18f7c58f7be59ce/thomas-howton-burial-worcestershire-church-lench-1720-11-17">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HOWTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            17 Nov 1720
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Church Lench : All Saints :  Parish Register
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                      <br>
+                        <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed70477275c6711c716a1">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed70477275c6711c716a1/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed70477275c6711c716a1/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

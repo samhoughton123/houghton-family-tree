@@ -1,0 +1,762 @@
+<html>
+<head>
+  <title>Resources | SFHS Website</title>
+  </head>
+<body class="responsive">
+
+
+
+
+<div id="SITE_CONTAINER"><div id="main_MF" class="main_MF"><div id="SCROLL_TO_TOP" class="qe3oTb ignore-focus SCROLL_TO_TOP"><span class="TvbeET">top of page</span></div>
+<div id="site-root" class="site-root"><div id="masterPage" class="masterPage css-editing-scope"><div id="SITE_PAGES" class="Y3K28_ SITE_PAGES"><div id="uur8h" class="ETqrjz theme-vars uur8h"><div class="g0IvTF wixui-page"></div>
+<div><div class="uur8h-overflow-wrapper ku1hVK"><div class="uur8h-container"><header id="comp-luv42n05" class="comp-luv42n05 S829f_ comp-luv42n05-container"><section id="comp-luv42n05_r_comp-kbgajy18" class="ke5pl1 comp-luv42n05_r_comp-kbgajy18-container comp-luv42n05_r_comp-kbgajy18 ke5pl1 wixui-header undefined fwXYgt"><div id="bgLayers_comp-luv42n05_r_comp-kbgajy18" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-luv42n05_r_comp-kbgajy18" class="ROWgFb"></div>
+</div>
+<div id="comp-luv42n05_r_CONTROLLER_COMP_CUSTOM_ID"></div>
+<div id="comp-luv42n05_r_comp-lraj2280" class="comp-luv42n05_r_comp-lraj2280"></div>
+<div id="comp-luv42n05_r_comp-lsix7k5w" class="HFEOE3 NaeT1r comp-luv42n05_r_comp-lsix7k5w-container comp-luv42n05_r_comp-lsix7k5w wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n05_r_comp-liu7a4zw" class="comp-luv42n05_r_comp-liu7a4zw wixui-vector-image"><a href="https://www.sfhs.org.uk" class="IT88M3"><div class="iL7Pq5">
+</div>
+</a></div>
+<div id="comp-luv42n05_r_comp-lj2tel67" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n05_r_comp-lj2tel67 wixui-rich-text"><h3 class="font_3 wixui-rich-text__text"><a href="https://www.sfhs.org.uk" class="wixui-rich-text__text">Shropshire Family<br class="wixui-rich-text__text">
+
+History Society</a></h3></div>
+</div>
+<div id="comp-luv42n05_r_comp-lxipkn5s" class="comp-luv42n05_r_comp-lxipkn5s I9v6Rw wZrAIE"><nav class="StylableHorizontalMenu3372578893__root StylableHorizontalMenu3372578893---menuMode-4-wrap comp-luv42n05_r_comp-lxipkn5s-styleId__root comp-luv42n05_r_comp-lxipkn5s-container wixui-horizontal-menu"><ul class="StylableHorizontalMenu3372578893__menu"><li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Home</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/about" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">About Us</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/join" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Join Us</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/group/shropshire-family-history-society-forum/discussion" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Forum</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/events" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Events</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/news" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">News</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/membersarea" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Members Only</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/resources" class="itemDepth02233374943__root itemDepth02233374943--isCurrentPage StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Resources</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/shop" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Shop</span></div>
+</a></div>
+</li>
+</ul></nav></div>
+<div id="comp-luv42n05_r_comp-lufi0atl" class="HFEOE3 NaeT1r comp-luv42n05_r_comp-lufi0atl-container comp-luv42n05_r_comp-lufi0atl wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n05_r_comp-lufi0atn2" class="HFEOE3 NaeT1r comp-luv42n05_r_comp-lufi0atn2 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-luv42n05_r_comp-lufi0atn2-container"><div id="comp-luv42n05_r_comp-ltr5q5z3" class="comp-luv42n05_r_comp-ltr5q5z3-container comp-luv42n05_r_comp-ltr5q5z3"><div id="comp-luv42n05_r_comp-ltr5q5za" class="wixui-login-social-bar login-social-bar RCu3LN comp-luv42n05_r_comp-ltr5q5za"></div>
+</div>
+</div>
+</div>
+<div id="comp-luv42n05_r_comp-lufi0ato4" class="HFEOE3 NaeT1r comp-luv42n05_r_comp-lufi0ato4-container comp-luv42n05_r_comp-lufi0ato4 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-luv42n05_r_comp-lufhx9sz lIkFMb" id="comp-luv42n05_r_comp-lufhx9sz"><a class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Register for Forum</span></a></div>
+<div id="comp-luv42n05_r_comp-mb58mpne" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n05_r_comp-mb58mpne wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text">MemText</span></p>
+</div>
+</div>
+</div>
+<div id="comp-luv42n05_r_comp-memqdzqr" class="HFEOE3 NaeT1r comp-luv42n05_r_comp-memqdzqr-container comp-luv42n05_r_comp-memqdzqr wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n05_r_comp-memvab7d" class="HFEOE3 NaeT1r comp-luv42n05_r_comp-memvab7d-container comp-luv42n05_r_comp-memvab7d wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n05_r_comp-memvab7i" class="HFEOE3 NaeT1r comp-luv42n05_r_comp-memvab7i-container comp-luv42n05_r_comp-memvab7i wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n05_r_comp-memu4iua" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n05_r_comp-memu4iua wixui-rich-text"><h6 class="font_6 wixui-rich-text__text"><span class="color_11 wixui-rich-text__text"><span class="wixui-rich-text__text">Are you a paying member, here for the first time?</span><br class="wixui-rich-text__text">
+
+Learn how to set up a password.</span></h6></div>
+</div>
+<div id="comp-luv42n05_r_comp-memvab7j" class="HFEOE3 NaeT1r comp-luv42n05_r_comp-memvab7j-container comp-luv42n05_r_comp-memvab7j wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n05_r_comp-memx5ff7" class="HFEOE3 NaeT1r comp-luv42n05_r_comp-memx5ff7-container comp-luv42n05_r_comp-memx5ff7 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n05_r_comp-memx5ffb2" class="HFEOE3 NaeT1r comp-luv42n05_r_comp-memx5ffb2-container comp-luv42n05_r_comp-memx5ffb2 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-luv42n05_r_comp-memuc7ef lIkFMb" id="comp-luv42n05_r_comp-memuc7ef"><a href="https://www.sfhs.org.uk/legacystartpage" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Set Up Site Password</span></a></div>
+</div>
+<div id="comp-luv42n05_r_comp-memx5ffc4" class="HFEOE3 NaeT1r comp-luv42n05_r_comp-memx5ffc4-container comp-luv42n05_r_comp-memx5ffc4 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-luv42n05_r_comp-memulnks lIkFMb" id="comp-luv42n05_r_comp-memulnks"><a href="https://www.sfhs.org.uk/legacystartpage" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Don't Show Again</span></a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section></header><main id="PAGE_SECTIONSuur8h" class="PAGE_SECTIONSuur8h ooGRUo"><section id="comp-luv42n1619" class="ke5pl1 comp-luv42n1619-container comp-luv42n1619 wixui-section undefined fwXYgt"><div id="bgLayers_comp-luv42n1619" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-luv42n1619" class="ROWgFb"></div>
+</div>
+<div id="comp-luv42n176" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n176 wixui-rich-text"><h1 class="font_0 wixui-rich-text__text"><span class="wixui-rich-text__text">Resources</span></h1>
+</div>
+</section><section id="comp-luv42n06" class="ke5pl1 comp-luv42n06 wixui-section fwXYgt"><div id="bgLayers_comp-luv42n06" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-luv42n06" class="ROWgFb"></div>
+</div>
+<div class="comp-luv42n06-container max-width-container"><div id="comp-luv42n08" class="HFEOE3 NaeT1r comp-luv42n08-container comp-luv42n08 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n0u19" class="HFEOE3 NaeT1r comp-luv42n0u19 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-luv42n0u19-container"><div id="comp-luv42n0v8" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n0v8 wixui-rich-text"><h4 class="font_4 wixui-rich-text__text">Non-member Resources</h4></div>
+<div id="comp-luv42n0w10" class="HFEOE3 NaeT1r comp-luv42n0w10-container comp-luv42n0w10 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n0x" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n0x wixui-rich-text"><p class="font_7 wixui-rich-text__text wixui-rich-text__text">We want to make this site useful for non-members, which is why we let you use the forum and provide the resources on this page. However, you can access a far greater array of Shropshire-focused family history research resources on the "Members Only" page, if you subscribe to our paid service for just £10.</p>
+</div>
+<div id="comp-luv42n0x14" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n0x14 wixui-rich-text"><p class="font_8 wixui-rich-text__text">To subscribe click here:</p>
+</div>
+<div class="comp-m69jub1r lIkFMb" id="comp-m69jub1r"><a href="https://www.sfhs.org.uk/join" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Join Us</span></a></div>
+</div>
+</div>
+</div>
+<div id="comp-luv42n098" class="HFEOE3 NaeT1r comp-luv42n098-container comp-luv42n098 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n0a6" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n0a6 wixui-rich-text"><h4 class="font_4 wixui-rich-text__text">Useful Genealogy Websites</h4></div>
+<div id="comp-luv42n0s4" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n0s4 wixui-rich-text"><p class="font_7 wixui-rich-text__text">Below are some great resources for researching your family history. The blue blocks below are all clickable to expand a list of links, which will open the relevant website in another tab of your browser.</p>
+</div>
+<div class="comp-m37eucbm-container AccordionContainer1266025101__container comp-m37eucbm" id="comp-m37eucbm"><ul class="AccordionContainer1266025101__root style-m37eucbv2__root wixui-accordion"><li class="AccordionContainer1266025101__accordion wixui-accordion__item"><div></div>
+<div class="AccordionContainer1266025101__animationBox"><div class="AccordionContainer1266025101__accordionContent AccordionContainer1266025101--isContentHidden wixui-accordion__container"><div id="comp-m37eucbx" class="comp-m37eucbx-container comp-m37eucbx ResponsiveSkinskin1758278258__root"><div id="comp-luv42n0b13" class="ArRNfA comp-luv42n0b13 wixui-repeater"><div class="comp-luv42n0b13-container"><div id="comp-luv42n0d5__c107adda-5cfe-4199-8b13-985e1af98033" class="HFEOE3 NaeT1r comp-luv42n0d5-container comp-luv42n0d5 comp-luv42n0d5__c107adda-5cfe-4199-8b13-985e1af98033 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-luv42n0e2__c107adda-5cfe-4199-8b13-985e1af98033" class="HFEOE3 NaeT1r comp-luv42n0e2-container comp-luv42n0e2 comp-luv42n0e2__c107adda-5cfe-4199-8b13-985e1af98033 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-luv4pp4g comp-luv4pp4g__c107adda-5cfe-4199-8b13-985e1af98033 lIkFMb" id="comp-luv4pp4g__c107adda-5cfe-4199-8b13-985e1af98033"><a href="https://www.ancestry.com" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Ancestry</span></a></div>
+</div>
+</div>
+<div id="comp-luv42n0d5__93330eaa-7d0a-442d-889c-635de68d686e" class="HFEOE3 NaeT1r comp-luv42n0d5-container comp-luv42n0d5 comp-luv42n0d5__93330eaa-7d0a-442d-889c-635de68d686e wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-luv42n0e2__93330eaa-7d0a-442d-889c-635de68d686e" class="HFEOE3 NaeT1r comp-luv42n0e2-container comp-luv42n0e2 comp-luv42n0e2__93330eaa-7d0a-442d-889c-635de68d686e wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-luv4pp4g comp-luv4pp4g__93330eaa-7d0a-442d-889c-635de68d686e lIkFMb" id="comp-luv4pp4g__93330eaa-7d0a-442d-889c-635de68d686e"><a href="https://www.findmypast.co.uk" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">FindMyPast</span></a></div>
+</div>
+</div>
+<div id="comp-luv42n0d5__63f28907-42ff-4dbe-b07c-0b6f8bc0f295" class="HFEOE3 NaeT1r comp-luv42n0d5-container comp-luv42n0d5 comp-luv42n0d5__63f28907-42ff-4dbe-b07c-0b6f8bc0f295 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-luv42n0e2__63f28907-42ff-4dbe-b07c-0b6f8bc0f295" class="HFEOE3 NaeT1r comp-luv42n0e2-container comp-luv42n0e2 comp-luv42n0e2__63f28907-42ff-4dbe-b07c-0b6f8bc0f295 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-luv4pp4g comp-luv4pp4g__63f28907-42ff-4dbe-b07c-0b6f8bc0f295 lIkFMb" id="comp-luv4pp4g__63f28907-42ff-4dbe-b07c-0b6f8bc0f295"><a href="https://www.myheritage.com" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">My Heritage</span></a></div>
+</div>
+</div>
+<div id="comp-luv42n0d5__13219c9b-0e73-4a56-9c12-a2a91d5b0683" class="HFEOE3 NaeT1r comp-luv42n0d5-container comp-luv42n0d5 comp-luv42n0d5__13219c9b-0e73-4a56-9c12-a2a91d5b0683 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-luv42n0e2__13219c9b-0e73-4a56-9c12-a2a91d5b0683" class="HFEOE3 NaeT1r comp-luv42n0e2-container comp-luv42n0e2 comp-luv42n0e2__13219c9b-0e73-4a56-9c12-a2a91d5b0683 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-luv4pp4g comp-luv4pp4g__13219c9b-0e73-4a56-9c12-a2a91d5b0683 lIkFMb" id="comp-luv4pp4g__13219c9b-0e73-4a56-9c12-a2a91d5b0683"><a href="https://www.thegenealogist.co.uk" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">The Genealogist</span></a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</li>
+<li class="AccordionContainer1266025101__accordion wixui-accordion__item"><div></div>
+<div class="AccordionContainer1266025101__animationBox"><div class="AccordionContainer1266025101__accordionContent AccordionContainer1266025101--isContentHidden wixui-accordion__container"><div id="comp-m37eucc7" class="comp-m37eucc7-container comp-m37eucc7 ResponsiveSkinskin1758278258__root"><div id="comp-m37j4hb0" class="ArRNfA comp-m37j4hb0 wixui-repeater"><div class="comp-m37j4hb0-container"><div id="comp-m37j4hb75__ba068fcb-f0b1-4506-8a4b-d0aa007a10c0" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__ba068fcb-f0b1-4506-8a4b-d0aa007a10c0 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__ba068fcb-f0b1-4506-8a4b-d0aa007a10c0" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__ba068fcb-f0b1-4506-8a4b-d0aa007a10c0 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__ba068fcb-f0b1-4506-8a4b-d0aa007a10c0 lIkFMb" id="comp-m37j4hbb2__ba068fcb-f0b1-4506-8a4b-d0aa007a10c0"><a href="https://billiongraves.com/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Billion Graves</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__b3844810-c11c-49e1-9954-bf57512f9609" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__b3844810-c11c-49e1-9954-bf57512f9609 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__b3844810-c11c-49e1-9954-bf57512f9609" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__b3844810-c11c-49e1-9954-bf57512f9609 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__b3844810-c11c-49e1-9954-bf57512f9609 lIkFMb" id="comp-m37j4hbb2__b3844810-c11c-49e1-9954-bf57512f9609"><a href="https://www.britisharmyservicenumbers.co.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">British Army Service Number Search - how to research Military Service Numbers </span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__138c941b-9482-442d-81cd-a614c44f8099" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__138c941b-9482-442d-81cd-a614c44f8099 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__138c941b-9482-442d-81cd-a614c44f8099" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__138c941b-9482-442d-81cd-a614c44f8099 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__138c941b-9482-442d-81cd-a614c44f8099 lIkFMb" id="comp-m37j4hbb2__138c941b-9482-442d-81cd-a614c44f8099"><a href="https://www.cwgc.org/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Commonwealth War Graves Commission</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__56215b2c-f18f-464a-8c8f-7b6906179ef7" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__56215b2c-f18f-464a-8c8f-7b6906179ef7 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__56215b2c-f18f-464a-8c8f-7b6906179ef7" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__56215b2c-f18f-464a-8c8f-7b6906179ef7 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__56215b2c-f18f-464a-8c8f-7b6906179ef7 lIkFMb" id="comp-m37j4hbb2__56215b2c-f18f-464a-8c8f-7b6906179ef7"><a href="https://www.cyndislist.com/uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Cyndi’s List</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__26646a02-a8a9-4ddc-a713-005effbde5e9" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__26646a02-a8a9-4ddc-a713-005effbde5e9 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__26646a02-a8a9-4ddc-a713-005effbde5e9" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__26646a02-a8a9-4ddc-a713-005effbde5e9 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__26646a02-a8a9-4ddc-a713-005effbde5e9 lIkFMb" id="comp-m37j4hbb2__26646a02-a8a9-4ddc-a713-005effbde5e9"><a href="https://www.exploreyourgenealogy.co.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Explore Your Genealogy</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__c2539f54-ef13-4e34-adc2-1b461225d475" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__c2539f54-ef13-4e34-adc2-1b461225d475 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__c2539f54-ef13-4e34-adc2-1b461225d475" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__c2539f54-ef13-4e34-adc2-1b461225d475 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__c2539f54-ef13-4e34-adc2-1b461225d475 lIkFMb" id="comp-m37j4hbb2__c2539f54-ef13-4e34-adc2-1b461225d475"><a href="https://www.familyhistoryfederation.com/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Family History Federation</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__54362295-aecf-486a-a281-80d2858c8dba" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__54362295-aecf-486a-a281-80d2858c8dba wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__54362295-aecf-486a-a281-80d2858c8dba" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__54362295-aecf-486a-a281-80d2858c8dba wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__54362295-aecf-486a-a281-80d2858c8dba lIkFMb" id="comp-m37j4hbb2__54362295-aecf-486a-a281-80d2858c8dba"><a href="https://www.familysearch.org/en/united-kingdom/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">FamilySearch</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__b8d9b5f2-2576-4ebb-9a73-042c5d084f1c" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__b8d9b5f2-2576-4ebb-9a73-042c5d084f1c wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__b8d9b5f2-2576-4ebb-9a73-042c5d084f1c" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__b8d9b5f2-2576-4ebb-9a73-042c5d084f1c wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__b8d9b5f2-2576-4ebb-9a73-042c5d084f1c lIkFMb" id="comp-m37j4hbb2__b8d9b5f2-2576-4ebb-9a73-042c5d084f1c"><a href="https://www.findagrave.com/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Find A Grave</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__2dfa264c-667c-4f58-bb8c-82426abb5b7b" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__2dfa264c-667c-4f58-bb8c-82426abb5b7b wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__2dfa264c-667c-4f58-bb8c-82426abb5b7b" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__2dfa264c-667c-4f58-bb8c-82426abb5b7b wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__2dfa264c-667c-4f58-bb8c-82426abb5b7b lIkFMb" id="comp-m37j4hbb2__2dfa264c-667c-4f58-bb8c-82426abb5b7b"><a href="https://probatesearch.service.gov.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Find a Will (free to search - cost to obtain copies)</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__52cec8dd-6318-4758-aab1-a6f7fe31a139" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__52cec8dd-6318-4758-aab1-a6f7fe31a139 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__52cec8dd-6318-4758-aab1-a6f7fe31a139" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__52cec8dd-6318-4758-aab1-a6f7fe31a139 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__52cec8dd-6318-4758-aab1-a6f7fe31a139 lIkFMb" id="comp-m37j4hbb2__52cec8dd-6318-4758-aab1-a6f7fe31a139"><a href="https://www.freebmd.org.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Free BMD</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__44cc7921-31fe-411f-970b-5fa5d498ac8a" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__44cc7921-31fe-411f-970b-5fa5d498ac8a wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__44cc7921-31fe-411f-970b-5fa5d498ac8a" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__44cc7921-31fe-411f-970b-5fa5d498ac8a wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__44cc7921-31fe-411f-970b-5fa5d498ac8a lIkFMb" id="comp-m37j4hbb2__44cc7921-31fe-411f-970b-5fa5d498ac8a"><a href="https://www.freecen.org.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">FreeCen</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__75c6d41f-d41b-4007-b8c5-981335a7ce26" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__75c6d41f-d41b-4007-b8c5-981335a7ce26 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__75c6d41f-d41b-4007-b8c5-981335a7ce26" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__75c6d41f-d41b-4007-b8c5-981335a7ce26 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__75c6d41f-d41b-4007-b8c5-981335a7ce26 lIkFMb" id="comp-m37j4hbb2__75c6d41f-d41b-4007-b8c5-981335a7ce26"><a href="https://www.freereg.org.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">FreeReg</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__3117dcc7-bb6a-4c86-8506-5fca1eb1b02e" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__3117dcc7-bb6a-4c86-8506-5fca1eb1b02e wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__3117dcc7-bb6a-4c86-8506-5fca1eb1b02e" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__3117dcc7-bb6a-4c86-8506-5fca1eb1b02e wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__3117dcc7-bb6a-4c86-8506-5fca1eb1b02e lIkFMb" id="comp-m37j4hbb2__3117dcc7-bb6a-4c86-8506-5fca1eb1b02e"><a href="https://friendsofshropshirearchives.org/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Friends of Shropshire Archives</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__3dc72071-48ea-40dc-92aa-cd26f7ea1a0f" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__3dc72071-48ea-40dc-92aa-cd26f7ea1a0f wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__3dc72071-48ea-40dc-92aa-cd26f7ea1a0f" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__3dc72071-48ea-40dc-92aa-cd26f7ea1a0f wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__3dc72071-48ea-40dc-92aa-cd26f7ea1a0f lIkFMb" id="comp-m37j4hbb2__3dc72071-48ea-40dc-92aa-cd26f7ea1a0f"><a href="https://gazetteer.org.uk/index" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Gazetteer of of British Place Names</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__dbebdaef-57e3-4c99-aa76-6403d866880f" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__dbebdaef-57e3-4c99-aa76-6403d866880f wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__dbebdaef-57e3-4c99-aa76-6403d866880f" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__dbebdaef-57e3-4c99-aa76-6403d866880f wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__dbebdaef-57e3-4c99-aa76-6403d866880f lIkFMb" id="comp-m37j4hbb2__dbebdaef-57e3-4c99-aa76-6403d866880f"><a href="https://geneohub.com/genealogy-resources" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Genealogy Research Atlas</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__ae2d69e5-51df-4e75-a201-e95a4498b56c" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__ae2d69e5-51df-4e75-a201-e95a4498b56c wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__ae2d69e5-51df-4e75-a201-e95a4498b56c" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__ae2d69e5-51df-4e75-a201-e95a4498b56c wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__ae2d69e5-51df-4e75-a201-e95a4498b56c lIkFMb" id="comp-m37j4hbb2__ae2d69e5-51df-4e75-a201-e95a4498b56c"><a href="https://www.gro.gov.uk/gro/content/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">General Register Office</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__8e0b1913-0e0e-45b1-bf99-d7d2d26a5864" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__8e0b1913-0e0e-45b1-bf99-d7d2d26a5864 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__8e0b1913-0e0e-45b1-bf99-d7d2d26a5864" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__8e0b1913-0e0e-45b1-bf99-d7d2d26a5864 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__8e0b1913-0e0e-45b1-bf99-d7d2d26a5864 lIkFMb" id="comp-m37j4hbb2__8e0b1913-0e0e-45b1-bf99-d7d2d26a5864"><a href="https://www.genuki.org.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Genuki</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__480fe553-fbeb-4aca-a6d1-4411a17bb661" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__480fe553-fbeb-4aca-a6d1-4411a17bb661 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__480fe553-fbeb-4aca-a6d1-4411a17bb661" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__480fe553-fbeb-4aca-a6d1-4411a17bb661 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__480fe553-fbeb-4aca-a6d1-4411a17bb661 lIkFMb" id="comp-m37j4hbb2__480fe553-fbeb-4aca-a6d1-4411a17bb661"><a href="https://one-name.org/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Guild of One-Name Studies</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__8d235258-1e3b-4ce0-ae59-bc2e00fe3fa5" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__8d235258-1e3b-4ce0-ae59-bc2e00fe3fa5 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__8d235258-1e3b-4ce0-ae59-bc2e00fe3fa5" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__8d235258-1e3b-4ce0-ae59-bc2e00fe3fa5 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__8d235258-1e3b-4ce0-ae59-bc2e00fe3fa5 lIkFMb" id="comp-m37j4hbb2__8d235258-1e3b-4ce0-ae59-bc2e00fe3fa5"><a href="https://www.ihgs.ac.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Institute of Heraldic and Genealogical Studies</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__b16cb2a7-2355-41f5-aa59-3793b8217813" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__b16cb2a7-2355-41f5-aa59-3793b8217813 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__b16cb2a7-2355-41f5-aa59-3793b8217813" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__b16cb2a7-2355-41f5-aa59-3793b8217813 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__b16cb2a7-2355-41f5-aa59-3793b8217813 lIkFMb" id="comp-m37j4hbb2__b16cb2a7-2355-41f5-aa59-3793b8217813"><a href="https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/methodist-archives-and-research-collections/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Methodist Archives and Research Collections</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__75e2d0b5-662f-4ea2-b824-714415c3d069" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__75e2d0b5-662f-4ea2-b824-714415c3d069 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__75e2d0b5-662f-4ea2-b824-714415c3d069" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__75e2d0b5-662f-4ea2-b824-714415c3d069 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__75e2d0b5-662f-4ea2-b824-714415c3d069 lIkFMb" id="comp-m37j4hbb2__75e2d0b5-662f-4ea2-b824-714415c3d069"><a href="https://maps.nls.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">National Library of Scotland: Maps (covers beyond Scotland)</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__36cac387-6920-4b7e-a036-6f0d8fbc1be0" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__36cac387-6920-4b7e-a036-6f0d8fbc1be0 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__36cac387-6920-4b7e-a036-6f0d8fbc1be0" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__36cac387-6920-4b7e-a036-6f0d8fbc1be0 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__36cac387-6920-4b7e-a036-6f0d8fbc1be0 lIkFMb" id="comp-m37j4hbb2__36cac387-6920-4b7e-a036-6f0d8fbc1be0"><a href="https://www.medievalgenealogy.org.uk/index.html" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Notes on Medieval English Genealogy</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__3674528a-b709-4569-868e-30041b4bfd30" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__3674528a-b709-4569-868e-30041b4bfd30 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__3674528a-b709-4569-868e-30041b4bfd30" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__3674528a-b709-4569-868e-30041b4bfd30 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__3674528a-b709-4569-868e-30041b4bfd30 lIkFMb" id="comp-m37j4hbb2__3674528a-b709-4569-868e-30041b4bfd30"><a href="https://www.ons.gov.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Office of National Statistics</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__0259979e-436a-4d16-982f-bc5079d37ad5" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__0259979e-436a-4d16-982f-bc5079d37ad5 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__0259979e-436a-4d16-982f-bc5079d37ad5" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__0259979e-436a-4d16-982f-bc5079d37ad5 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__0259979e-436a-4d16-982f-bc5079d37ad5 lIkFMb" id="comp-m37j4hbb2__0259979e-436a-4d16-982f-bc5079d37ad5"><a href="https://www.nationalarchives.gov.uk/currency-converter/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Old Currency Converter: 1270-2017</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__8e3b2590-680b-4856-93b9-884d8ba23df0" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__8e3b2590-680b-4856-93b9-884d8ba23df0 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__8e3b2590-680b-4856-93b9-884d8ba23df0" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__8e3b2590-680b-4856-93b9-884d8ba23df0 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__8e3b2590-680b-4856-93b9-884d8ba23df0 lIkFMb" id="comp-m37j4hbb2__8e3b2590-680b-4856-93b9-884d8ba23df0"><a href="https://rmhh.co.uk/illness.html" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Old Medical Terminology</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__f05e73bf-523f-4ce1-8e02-6ac216203a56" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__f05e73bf-523f-4ce1-8e02-6ac216203a56 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__f05e73bf-523f-4ce1-8e02-6ac216203a56" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__f05e73bf-523f-4ce1-8e02-6ac216203a56 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__f05e73bf-523f-4ce1-8e02-6ac216203a56 lIkFMb" id="comp-m37j4hbb2__f05e73bf-523f-4ce1-8e02-6ac216203a56"><a href="https://www.oswestrycemeteryproject.org.uk/home.html" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Oswestry Cemetery Project</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__7b6fbb42-7106-4142-86cc-0366f963fefb" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__7b6fbb42-7106-4142-86cc-0366f963fefb wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__7b6fbb42-7106-4142-86cc-0366f963fefb" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__7b6fbb42-7106-4142-86cc-0366f963fefb wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__7b6fbb42-7106-4142-86cc-0366f963fefb lIkFMb" id="comp-m37j4hbb2__7b6fbb42-7106-4142-86cc-0366f963fefb"><a href="https://www.parishchest.com/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Parish Chest - Family History Research Aids from the Experts</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__7174b7ff-8b96-459b-af83-da41d07ecaac" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__7174b7ff-8b96-459b-af83-da41d07ecaac wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__7174b7ff-8b96-459b-af83-da41d07ecaac" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__7174b7ff-8b96-459b-af83-da41d07ecaac wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__7174b7ff-8b96-459b-af83-da41d07ecaac lIkFMb" id="comp-m37j4hbb2__7174b7ff-8b96-459b-af83-da41d07ecaac"><a href="https://www.railwayaccidents.port.ac.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Railway Work, Life and Death</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__26ab457a-bc26-47c5-b1f0-91e2ab4c9ee6" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__26ab457a-bc26-47c5-b1f0-91e2ab4c9ee6 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__26ab457a-bc26-47c5-b1f0-91e2ab4c9ee6" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__26ab457a-bc26-47c5-b1f0-91e2ab4c9ee6 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__26ab457a-bc26-47c5-b1f0-91e2ab4c9ee6 lIkFMb" id="comp-m37j4hbb2__26ab457a-bc26-47c5-b1f0-91e2ab4c9ee6"><a href="https://www.shropshirearchives.org.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Shropshire Archives</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__c738a38f-cf49-4f52-8c60-7d94d05da087" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__c738a38f-cf49-4f52-8c60-7d94d05da087 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__c738a38f-cf49-4f52-8c60-7d94d05da087" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__c738a38f-cf49-4f52-8c60-7d94d05da087 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__c738a38f-cf49-4f52-8c60-7d94d05da087 lIkFMb" id="comp-m37j4hbb2__c738a38f-cf49-4f52-8c60-7d94d05da087"><a href="https://www.shropshirebmd.info/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Shropshire BMD (note it does not cover Telford and Wrekin area of the County)</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__1d7ebfc5-c8cb-4c8a-9f6f-18fb206a54a3" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__1d7ebfc5-c8cb-4c8a-9f6f-18fb206a54a3 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__1d7ebfc5-c8cb-4c8a-9f6f-18fb206a54a3" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__1d7ebfc5-c8cb-4c8a-9f6f-18fb206a54a3 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__1d7ebfc5-c8cb-4c8a-9f6f-18fb206a54a3 lIkFMb" id="comp-m37j4hbb2__1d7ebfc5-c8cb-4c8a-9f6f-18fb206a54a3"><a href="https://www.one-place-studies.org/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Society for One-Place Studies</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__eddddde5-a7cc-410f-8780-aea3a5db6e62" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__eddddde5-a7cc-410f-8780-aea3a5db6e62 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__eddddde5-a7cc-410f-8780-aea3a5db6e62" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__eddddde5-a7cc-410f-8780-aea3a5db6e62 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__eddddde5-a7cc-410f-8780-aea3a5db6e62 lIkFMb" id="comp-m37j4hbb2__eddddde5-a7cc-410f-8780-aea3a5db6e62"><a href="https://www.sog.org.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Society of Genealogists</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__9c0baf8d-d729-4a1e-9a8b-2ab060b25d91" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__9c0baf8d-d729-4a1e-9a8b-2ab060b25d91 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__9c0baf8d-d729-4a1e-9a8b-2ab060b25d91" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__9c0baf8d-d729-4a1e-9a8b-2ab060b25d91 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__9c0baf8d-d729-4a1e-9a8b-2ab060b25d91 lIkFMb" id="comp-m37j4hbb2__9c0baf8d-d729-4a1e-9a8b-2ab060b25d91"><a href="https://www.library.wales/discover-learn/digital-exhibitions/archives/st-asaph-notitiae" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">St Asaph Notitiae (census) of 1681 - digital images of each parish list</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__3cc2fe13-4838-4ab3-a9a6-d824a80e3614" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__3cc2fe13-4838-4ab3-a9a6-d824a80e3614 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__3cc2fe13-4838-4ab3-a9a6-d824a80e3614" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__3cc2fe13-4838-4ab3-a9a6-d824a80e3614 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__3cc2fe13-4838-4ab3-a9a6-d824a80e3614 lIkFMb" id="comp-m37j4hbb2__3cc2fe13-4838-4ab3-a9a6-d824a80e3614"><a href="https://www.longlongtrail.co.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">The Long, Long Trail. Researching soldiers of the British Army in the Great War of 1914-1918</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__e28c7e73-c6fc-4901-988b-ac39dd4d4043" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__e28c7e73-c6fc-4901-988b-ac39dd4d4043 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__e28c7e73-c6fc-4901-988b-ac39dd4d4043" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__e28c7e73-c6fc-4901-988b-ac39dd4d4043 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__e28c7e73-c6fc-4901-988b-ac39dd4d4043 lIkFMb" id="comp-m37j4hbb2__e28c7e73-c6fc-4901-988b-ac39dd4d4043"><a href="https://www.nationalarchives.gov.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">The National Archives</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__9fe497e3-e616-4448-985a-71ba7a6dc70a" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__9fe497e3-e616-4448-985a-71ba7a6dc70a wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__9fe497e3-e616-4448-985a-71ba7a6dc70a" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__9fe497e3-e616-4448-985a-71ba7a6dc70a wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__9fe497e3-e616-4448-985a-71ba7a6dc70a lIkFMb" id="comp-m37j4hbb2__9fe497e3-e616-4448-985a-71ba7a6dc70a"><a href="https://theoldreckoner.co.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">The Old Reckoner - Tools to convert all types of historical dates and measurement units </span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__1c83d187-aa35-4000-bdf9-50d12e140bc3" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__1c83d187-aa35-4000-bdf9-50d12e140bc3 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__1c83d187-aa35-4000-bdf9-50d12e140bc3" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__1c83d187-aa35-4000-bdf9-50d12e140bc3 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__1c83d187-aa35-4000-bdf9-50d12e140bc3 lIkFMb" id="comp-m37j4hbb2__1c83d187-aa35-4000-bdf9-50d12e140bc3"><a href="https://www.history.uk.com/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">UK History Archive</span></a></div>
+</div>
+</div>
+<div id="comp-m37j4hb75__72a4b09f-d104-4dcf-a1f5-1e0e5f80122c" class="HFEOE3 NaeT1r comp-m37j4hb75-container comp-m37j4hb75 comp-m37j4hb75__72a4b09f-d104-4dcf-a1f5-1e0e5f80122c wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j4hb92__72a4b09f-d104-4dcf-a1f5-1e0e5f80122c" class="HFEOE3 NaeT1r comp-m37j4hb92-container comp-m37j4hb92 comp-m37j4hb92__72a4b09f-d104-4dcf-a1f5-1e0e5f80122c wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j4hbb2 comp-m37j4hbb2__72a4b09f-d104-4dcf-a1f5-1e0e5f80122c lIkFMb" id="comp-m37j4hbb2__72a4b09f-d104-4dcf-a1f5-1e0e5f80122c"><a href="https://www.history.ac.uk/research/victoria-county-history" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Victoria County History</span></a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</li>
+<li class="AccordionContainer1266025101__accordion wixui-accordion__item"><div></div>
+<div class="AccordionContainer1266025101__animationBox"><div class="AccordionContainer1266025101__accordionContent AccordionContainer1266025101--isContentHidden wixui-accordion__container"><div id="comp-m37eucc87" class="comp-m37eucc87-container comp-m37eucc87 ResponsiveSkinskin1758278258__root"><div id="comp-m37j9r08" class="ArRNfA comp-m37j9r08 wixui-repeater"><div class="comp-m37j9r08-container"><div id="comp-m37j9r0j1__492b43eb-8749-4c62-b8f6-8ec99e275b1a" class="HFEOE3 NaeT1r comp-m37j9r0j1-container comp-m37j9r0j1 comp-m37j9r0j1__492b43eb-8749-4c62-b8f6-8ec99e275b1a wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j9r0k5__492b43eb-8749-4c62-b8f6-8ec99e275b1a" class="HFEOE3 NaeT1r comp-m37j9r0k5-container comp-m37j9r0k5 comp-m37j9r0k5__492b43eb-8749-4c62-b8f6-8ec99e275b1a wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j9r0l3 comp-m37j9r0l3__492b43eb-8749-4c62-b8f6-8ec99e275b1a lIkFMb" id="comp-m37j9r0l3__492b43eb-8749-4c62-b8f6-8ec99e275b1a"><a href="https://www.family-tree.co.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Family History</span></a></div>
+</div>
+</div>
+<div id="comp-m37j9r0j1__09be38fb-3019-4a4d-9a7e-f6f477fbc3ce" class="HFEOE3 NaeT1r comp-m37j9r0j1-container comp-m37j9r0j1 comp-m37j9r0j1__09be38fb-3019-4a4d-9a7e-f6f477fbc3ce wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37j9r0k5__09be38fb-3019-4a4d-9a7e-f6f477fbc3ce" class="HFEOE3 NaeT1r comp-m37j9r0k5-container comp-m37j9r0k5 comp-m37j9r0k5__09be38fb-3019-4a4d-9a7e-f6f477fbc3ce wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37j9r0l3 comp-m37j9r0l3__09be38fb-3019-4a4d-9a7e-f6f477fbc3ce lIkFMb" id="comp-m37j9r0l3__09be38fb-3019-4a4d-9a7e-f6f477fbc3ce"><a href="https://www.whodoyouthinkyouaremagazine.com/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Who Do You Think You Are</span></a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</li>
+<li class="AccordionContainer1266025101__accordion wixui-accordion__item"><div></div>
+<div class="AccordionContainer1266025101__animationBox"><div class="AccordionContainer1266025101__accordionContent AccordionContainer1266025101--isContentHidden wixui-accordion__container"><div id="comp-m37f58ys" class="comp-m37f58ys-container comp-m37f58ys ResponsiveSkinskin1758278258__root"><div id="comp-m37jhkom" class="ArRNfA comp-m37jhkom wixui-repeater"><div class="comp-m37jhkom-container"><div id="comp-m37jhkox__51f5b166-fef9-4568-a1f2-b83bec3fbcd8" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__51f5b166-fef9-4568-a1f2-b83bec3fbcd8 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__51f5b166-fef9-4568-a1f2-b83bec3fbcd8" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__51f5b166-fef9-4568-a1f2-b83bec3fbcd8 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__51f5b166-fef9-4568-a1f2-b83bec3fbcd8 lIkFMb" id="comp-m37jhkoz__51f5b166-fef9-4568-a1f2-b83bec3fbcd8"><a href="https://allstrettonhistory.org.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">All Stretton History Society</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__06fa977e-82ca-4911-abfb-488ec11f300a" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__06fa977e-82ca-4911-abfb-488ec11f300a wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__06fa977e-82ca-4911-abfb-488ec11f300a" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__06fa977e-82ca-4911-abfb-488ec11f300a wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__06fa977e-82ca-4911-abfb-488ec11f300a lIkFMb" id="comp-m37jhkoz__06fa977e-82ca-4911-abfb-488ec11f300a"><a href="https://www.bictonvillage.co.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Bicton Village</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__9d3a1b58-7b34-4cce-8493-201adf9534f1" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__9d3a1b58-7b34-4cce-8493-201adf9534f1 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__9d3a1b58-7b34-4cce-8493-201adf9534f1" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__9d3a1b58-7b34-4cce-8493-201adf9534f1 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__9d3a1b58-7b34-4cce-8493-201adf9534f1 lIkFMb" id="comp-m37jhkoz__9d3a1b58-7b34-4cce-8493-201adf9534f1"><a href="https://www.bchrc.co.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Bishop's Castle Heritage Resource Centre</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__a697e7ec-db26-47c2-b809-b59549f5086a" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__a697e7ec-db26-47c2-b809-b59549f5086a wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__a697e7ec-db26-47c2-b809-b59549f5086a" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__a697e7ec-db26-47c2-b809-b59549f5086a wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__a697e7ec-db26-47c2-b809-b59549f5086a lIkFMb" id="comp-m37jhkoz__a697e7ec-db26-47c2-b809-b59549f5086a"><a href="https://bomereheath.weebly.com/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Bomere Heath</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__9476d48e-692e-4a78-9257-b29df17a12a9" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__9476d48e-692e-4a78-9257-b29df17a12a9 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__9476d48e-692e-4a78-9257-b29df17a12a9" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__9476d48e-692e-4a78-9257-b29df17a12a9 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__9476d48e-692e-4a78-9257-b29df17a12a9 lIkFMb" id="comp-m37jhkoz__9476d48e-692e-4a78-9257-b29df17a12a9"><a href="http://www.bridgnorth-lists.co.uk/index.php" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Bridgnorth Lists</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__e3dc5824-4276-4c38-a80b-84f35c3c6017" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__e3dc5824-4276-4c38-a80b-84f35c3c6017 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__e3dc5824-4276-4c38-a80b-84f35c3c6017" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__e3dc5824-4276-4c38-a80b-84f35c3c6017 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__e3dc5824-4276-4c38-a80b-84f35c3c6017 lIkFMb" id="comp-m37jhkoz__e3dc5824-4276-4c38-a80b-84f35c3c6017"><a href="https://www.broseley.org.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Broseley Local History Society</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__6b4c6884-2942-48a3-bc84-ec763095e7e3" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__6b4c6884-2942-48a3-bc84-ec763095e7e3 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__6b4c6884-2942-48a3-bc84-ec763095e7e3" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__6b4c6884-2942-48a3-bc84-ec763095e7e3 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__6b4c6884-2942-48a3-bc84-ec763095e7e3 lIkFMb" id="comp-m37jhkoz__6b4c6884-2942-48a3-bc84-ec763095e7e3"><a href="https://www.churchstrettonhistory.com/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Church Stretton Area Local History Group</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__0818f6ff-7cf6-4f98-9da2-6fb1060f2d17" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__0818f6ff-7cf6-4f98-9da2-6fb1060f2d17 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__0818f6ff-7cf6-4f98-9da2-6fb1060f2d17" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__0818f6ff-7cf6-4f98-9da2-6fb1060f2d17 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__0818f6ff-7cf6-4f98-9da2-6fb1060f2d17 lIkFMb" id="comp-m37jhkoz__0818f6ff-7cf6-4f98-9da2-6fb1060f2d17"><a href="https://cleoburymortimerhistory.co.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Cleobury Mortimer and District History Society</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__a6735c49-985d-4e12-8bed-35bfa9956f88" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__a6735c49-985d-4e12-8bed-35bfa9956f88 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__a6735c49-985d-4e12-8bed-35bfa9956f88" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__a6735c49-985d-4e12-8bed-35bfa9956f88 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__a6735c49-985d-4e12-8bed-35bfa9956f88 lIkFMb" id="comp-m37jhkoz__a6735c49-985d-4e12-8bed-35bfa9956f88"><a href="https://clivegrinshillhistory.wordpress.com/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Clive and Grinshill History Group</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__e12811c1-67d0-4710-985d-965f72886399" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__e12811c1-67d0-4710-985d-965f72886399 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__e12811c1-67d0-4710-985d-965f72886399" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__e12811c1-67d0-4710-985d-965f72886399 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__e12811c1-67d0-4710-985d-965f72886399 lIkFMb" id="comp-m37jhkoz__e12811c1-67d0-4710-985d-965f72886399"><a href="http://www.archelou.co.uk/index.html" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Ercall Magna - a brief journey through time</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__126b14ab-6c3b-4b08-bfbf-38424c384b01" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__126b14ab-6c3b-4b08-bfbf-38424c384b01 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__126b14ab-6c3b-4b08-bfbf-38424c384b01" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__126b14ab-6c3b-4b08-bfbf-38424c384b01 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__126b14ab-6c3b-4b08-bfbf-38424c384b01 lIkFMb" id="comp-m37jhkoz__126b14ab-6c3b-4b08-bfbf-38424c384b01"><a href="http://www.telford.org.uk/index.html" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Exploring Telford - canals and principle railways</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__c48aad3e-0b20-41cf-9910-cd42c0ec51f7" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__c48aad3e-0b20-41cf-9910-cd42c0ec51f7 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__c48aad3e-0b20-41cf-9910-cd42c0ec51f7" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__c48aad3e-0b20-41cf-9910-cd42c0ec51f7 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__c48aad3e-0b20-41cf-9910-cd42c0ec51f7 lIkFMb" id="comp-m37jhkoz__c48aad3e-0b20-41cf-9910-cd42c0ec51f7"><a href="https://www.hadnall.org.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Hadnall</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__14ed4e87-ca36-40aa-be59-cb8a6777bdb8" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__14ed4e87-ca36-40aa-be59-cb8a6777bdb8 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__14ed4e87-ca36-40aa-be59-cb8a6777bdb8" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__14ed4e87-ca36-40aa-be59-cb8a6777bdb8 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__14ed4e87-ca36-40aa-be59-cb8a6777bdb8 lIkFMb" id="comp-m37jhkoz__14ed4e87-ca36-40aa-be59-cb8a6777bdb8"><a href="https://hodnet.org.uk/main/index.php/local-history/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Hodnet (incl Marchamley, Wollerton &amp; Peplow) - local history</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__be5ad320-7e5d-443a-a9b4-a9f3a9202ddc" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__be5ad320-7e5d-443a-a9b4-a9f3a9202ddc wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__be5ad320-7e5d-443a-a9b4-a9f3a9202ddc" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__be5ad320-7e5d-443a-a9b4-a9f3a9202ddc wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__be5ad320-7e5d-443a-a9b4-a9f3a9202ddc lIkFMb" id="comp-m37jhkoz__be5ad320-7e5d-443a-a9b4-a9f3a9202ddc"><a href="https://www.soldiersofshropshire.co.uk/ksli-affiliated-regiments/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Kings Shropshire Light Infantry and its Affiliated Regiments</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__518fb5f6-389d-4aac-b9fa-aac39bc78066" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__518fb5f6-389d-4aac-b9fa-aac39bc78066 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__518fb5f6-389d-4aac-b9fa-aac39bc78066" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__518fb5f6-389d-4aac-b9fa-aac39bc78066 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__518fb5f6-389d-4aac-b9fa-aac39bc78066 lIkFMb" id="comp-m37jhkoz__518fb5f6-389d-4aac-b9fa-aac39bc78066"><a href="https://www.loppingtonvillagehall.co.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Loppington</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__23f12f95-1947-4133-ac8a-328e826bc9a6" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__23f12f95-1947-4133-ac8a-328e826bc9a6 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__23f12f95-1947-4133-ac8a-328e826bc9a6" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__23f12f95-1947-4133-ac8a-328e826bc9a6 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__23f12f95-1947-4133-ac8a-328e826bc9a6 lIkFMb" id="comp-m37jhkoz__23f12f95-1947-4133-ac8a-328e826bc9a6"><a href="http://loppingtonhistory.co.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Loppington Local History</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__33c852ee-f64b-471f-a1ed-2bf65319ae34" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__33c852ee-f64b-471f-a1ed-2bf65319ae34 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__33c852ee-f64b-471f-a1ed-2bf65319ae34" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__33c852ee-f64b-471f-a1ed-2bf65319ae34 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__33c852ee-f64b-471f-a1ed-2bf65319ae34 lIkFMb" id="comp-m37jhkoz__33c852ee-f64b-471f-a1ed-2bf65319ae34"><a href="https://friends-of-ludlow-museum.com/index.html" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Ludlow History Society</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__24336f4e-0ffe-4f30-af2b-a1e3eb6e8dcc" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__24336f4e-0ffe-4f30-af2b-a1e3eb6e8dcc wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__24336f4e-0ffe-4f30-af2b-a1e3eb6e8dcc" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__24336f4e-0ffe-4f30-af2b-a1e3eb6e8dcc wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__24336f4e-0ffe-4f30-af2b-a1e3eb6e8dcc lIkFMb" id="comp-m37jhkoz__24336f4e-0ffe-4f30-af2b-a1e3eb6e8dcc"><a href="https://newporthistorysociety.org/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Newport and District History Society</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__31fc759a-5d46-454e-9c75-f28b53a201ef" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__31fc759a-5d46-454e-9c75-f28b53a201ef wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__31fc759a-5d46-454e-9c75-f28b53a201ef" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__31fc759a-5d46-454e-9c75-f28b53a201ef wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__31fc759a-5d46-454e-9c75-f28b53a201ef lIkFMb" id="comp-m37jhkoz__31fc759a-5d46-454e-9c75-f28b53a201ef"><a href="https://preen.org.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Preen Family History Study Group</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__ea43fb57-d96f-4011-a15c-fbc2ddb6e4b1" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__ea43fb57-d96f-4011-a15c-fbc2ddb6e4b1 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__ea43fb57-d96f-4011-a15c-fbc2ddb6e4b1" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__ea43fb57-d96f-4011-a15c-fbc2ddb6e4b1 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__ea43fb57-d96f-4011-a15c-fbc2ddb6e4b1 lIkFMb" id="comp-m37jhkoz__ea43fb57-d96f-4011-a15c-fbc2ddb6e4b1"><a href="https://www.rafmuseum.org.uk/midlands/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">RAF Cosford Museum</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__7a28b7bd-47f6-43f0-b0a0-a868bf493ef6" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__7a28b7bd-47f6-43f0-b0a0-a868bf493ef6 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__7a28b7bd-47f6-43f0-b0a0-a868bf493ef6" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__7a28b7bd-47f6-43f0-b0a0-a868bf493ef6 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__7a28b7bd-47f6-43f0-b0a0-a868bf493ef6 lIkFMb" id="comp-m37jhkoz__7a28b7bd-47f6-43f0-b0a0-a868bf493ef6"><a href="https://www.ruytonxitowns-history.org/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Ryton XI Towns Local History Society</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__7cfcd14c-72b2-4cae-afe6-b7896cc0b1bc" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__7cfcd14c-72b2-4cae-afe6-b7896cc0b1bc wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__7cfcd14c-72b2-4cae-afe6-b7896cc0b1bc" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__7cfcd14c-72b2-4cae-afe6-b7896cc0b1bc wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__7cfcd14c-72b2-4cae-afe6-b7896cc0b1bc lIkFMb" id="comp-m37jhkoz__7cfcd14c-72b2-4cae-afe6-b7896cc0b1bc"><a href="https://shropshireunion.org.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Shropshire Union Canal Society</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__5813a130-9793-4221-8dbe-6715e647b555" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__5813a130-9793-4221-8dbe-6715e647b555 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__5813a130-9793-4221-8dbe-6715e647b555" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__5813a130-9793-4221-8dbe-6715e647b555 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__5813a130-9793-4221-8dbe-6715e647b555 lIkFMb" id="comp-m37jhkoz__5813a130-9793-4221-8dbe-6715e647b555"><a href="https://www.mywesleyanmethodists.org.uk/content/chapels/shropshire/shropshires-non-conformist-chapels" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Shropshire's Nonconformist Chapels</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__8236fcb3-5741-4fdd-b557-25f7b7501047" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__8236fcb3-5741-4fdd-b557-25f7b7501047 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__8236fcb3-5741-4fdd-b557-25f7b7501047" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__8236fcb3-5741-4fdd-b557-25f7b7501047 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__8236fcb3-5741-4fdd-b557-25f7b7501047 lIkFMb" id="comp-m37jhkoz__8236fcb3-5741-4fdd-b557-25f7b7501047"><a href="https://www.myprimitivemethodists.org.uk/content/category/chapels/shropshire" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Shropshire's Primitive Methodist Chapels</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__0fc22879-a943-498b-92e6-ff5c758a65cb" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__0fc22879-a943-498b-92e6-ff5c758a65cb wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__0fc22879-a943-498b-92e6-ff5c758a65cb" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__0fc22879-a943-498b-92e6-ff5c758a65cb wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__0fc22879-a943-498b-92e6-ff5c758a65cb lIkFMb" id="comp-m37jhkoz__0fc22879-a943-498b-92e6-ff5c758a65cb"><a href="https://wellcomecollection.org/works/wyermza3" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Smethcote Registers 1609-1812</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__120a1893-8c63-4644-b9d1-3e2412f59e72" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__120a1893-8c63-4644-b9d1-3e2412f59e72 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__120a1893-8c63-4644-b9d1-3e2412f59e72" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__120a1893-8c63-4644-b9d1-3e2412f59e72 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__120a1893-8c63-4644-b9d1-3e2412f59e72 lIkFMb" id="comp-m37jhkoz__120a1893-8c63-4644-b9d1-3e2412f59e72"><a href="http://www.stanwardine.com/StanwardineHistory.htm" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Stanwardine in the Wood - a history</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__b435be79-9176-4991-adac-70825e1bae47" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__b435be79-9176-4991-adac-70825e1bae47 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__b435be79-9176-4991-adac-70825e1bae47" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__b435be79-9176-4991-adac-70825e1bae47 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__b435be79-9176-4991-adac-70825e1bae47 lIkFMb" id="comp-m37jhkoz__b435be79-9176-4991-adac-70825e1bae47"><a href="https://thestiperstones.uk" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">The Stiperstones</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__3a2ae5b5-57a3-449d-b543-9405ef9d8e4b" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__3a2ae5b5-57a3-449d-b543-9405ef9d8e4b wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__3a2ae5b5-57a3-449d-b543-9405ef9d8e4b" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__3a2ae5b5-57a3-449d-b543-9405ef9d8e4b wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__3a2ae5b5-57a3-449d-b543-9405ef9d8e4b lIkFMb" id="comp-m37jhkoz__3a2ae5b5-57a3-449d-b543-9405ef9d8e4b"><a href="http://www.vchshropshire.org/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">VCH Shropshire </span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__52b1c49c-889b-4c10-85d1-91fa3ed30976" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__52b1c49c-889b-4c10-85d1-91fa3ed30976 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__52b1c49c-889b-4c10-85d1-91fa3ed30976" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__52b1c49c-889b-4c10-85d1-91fa3ed30976 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__52b1c49c-889b-4c10-85d1-91fa3ed30976 lIkFMb" id="comp-m37jhkoz__52b1c49c-889b-4c10-85d1-91fa3ed30976"><a href="https://www.broseley.org.uk/registers/willey%20registers.pdf" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Village of Willey Registers</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__965191cb-64ff-4881-aedc-5b6bf19cdd2d" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__965191cb-64ff-4881-aedc-5b6bf19cdd2d wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__965191cb-64ff-4881-aedc-5b6bf19cdd2d" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__965191cb-64ff-4881-aedc-5b6bf19cdd2d wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__965191cb-64ff-4881-aedc-5b6bf19cdd2d lIkFMb" id="comp-m37jhkoz__965191cb-64ff-4881-aedc-5b6bf19cdd2d"><a href="https://waters-upton.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Waters Upton One-Place- Study</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__bed0c278-597c-48bb-a9a3-66aa76f8ea50" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__bed0c278-597c-48bb-a9a3-66aa76f8ea50 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__bed0c278-597c-48bb-a9a3-66aa76f8ea50" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__bed0c278-597c-48bb-a9a3-66aa76f8ea50 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__bed0c278-597c-48bb-a9a3-66aa76f8ea50 lIkFMb" id="comp-m37jhkoz__bed0c278-597c-48bb-a9a3-66aa76f8ea50"><a href="https://wellingtonhistorygroup.wordpress.com/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Wellington History Group</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__dce344e5-4d81-4e01-bad3-1d2dc5ec76d3" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__dce344e5-4d81-4e01-bad3-1d2dc5ec76d3 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__dce344e5-4d81-4e01-bad3-1d2dc5ec76d3" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__dce344e5-4d81-4e01-bad3-1d2dc5ec76d3 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__dce344e5-4d81-4e01-bad3-1d2dc5ec76d3 lIkFMb" id="comp-m37jhkoz__dce344e5-4d81-4e01-bad3-1d2dc5ec76d3"><a href="https://forebears.io/news/west-felton-pcc-will-abstracts" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">West Felton PCC Will Abstracts</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__dc06fb02-42c7-41b1-812e-9ee8464f8c80" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__dc06fb02-42c7-41b1-812e-9ee8464f8c80 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__dc06fb02-42c7-41b1-812e-9ee8464f8c80" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__dc06fb02-42c7-41b1-812e-9ee8464f8c80 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__dc06fb02-42c7-41b1-812e-9ee8464f8c80 lIkFMb" id="comp-m37jhkoz__dc06fb02-42c7-41b1-812e-9ee8464f8c80"><a href="http://www.stanwardine.com/weston/index.htm" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Weston Lullingfields Graveyard Survey</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__994d1614-a39e-403c-896d-47a116379276" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__994d1614-a39e-403c-896d-47a116379276 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__994d1614-a39e-403c-896d-47a116379276" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__994d1614-a39e-403c-896d-47a116379276 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__994d1614-a39e-403c-896d-47a116379276 lIkFMb" id="comp-m37jhkoz__994d1614-a39e-403c-896d-47a116379276"><a href="https://whitchurchcemetery.uk/Index_a/Index.html" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Whitchurch Cemetery Grave Index 1895-present</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__a39965c7-3eca-49fb-bbb0-b5f4fcfb1bbd" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__a39965c7-3eca-49fb-bbb0-b5f4fcfb1bbd wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__a39965c7-3eca-49fb-bbb0-b5f4fcfb1bbd" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__a39965c7-3eca-49fb-bbb0-b5f4fcfb1bbd wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__a39965c7-3eca-49fb-bbb0-b5f4fcfb1bbd lIkFMb" id="comp-m37jhkoz__a39965c7-3eca-49fb-bbb0-b5f4fcfb1bbd"><a href="http://whitchurch.histarch.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Whitchurch History and Archaelogy Society</span></a></div>
+</div>
+</div>
+<div id="comp-m37jhkox__89fed0cf-8f81-481c-ab6c-48be40649394" class="HFEOE3 NaeT1r comp-m37jhkox-container comp-m37jhkox comp-m37jhkox__89fed0cf-8f81-481c-ab6c-48be40649394 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jhkoy2__89fed0cf-8f81-481c-ab6c-48be40649394" class="HFEOE3 NaeT1r comp-m37jhkoy2-container comp-m37jhkoy2 comp-m37jhkoy2__89fed0cf-8f81-481c-ab6c-48be40649394 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jhkoz comp-m37jhkoz__89fed0cf-8f81-481c-ab6c-48be40649394 lIkFMb" id="comp-m37jhkoz__89fed0cf-8f81-481c-ab6c-48be40649394"><a href="https://wrekinhg.weebly.com/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Wrekin Historical Group (previously Telford Historical and Archaeological Society)</span></a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</li>
+<li class="AccordionContainer1266025101__accordion wixui-accordion__item"><div></div>
+<div class="AccordionContainer1266025101__animationBox"><div class="AccordionContainer1266025101__accordionContent AccordionContainer1266025101--isContentHidden wixui-accordion__container"><div id="comp-m37f5naa" class="comp-m37f5naa-container comp-m37f5naa ResponsiveSkinskin1758278258__root"><div id="comp-m37jw6bm" class="ArRNfA comp-m37jw6bm wixui-repeater"><div class="comp-m37jw6bm-container"><div id="comp-m37jw6c25__da7b2e90-3b61-499a-96ed-94d8d4159084" class="HFEOE3 NaeT1r comp-m37jw6c25-container comp-m37jw6c25 comp-m37jw6c25__da7b2e90-3b61-499a-96ed-94d8d4159084 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jw6c4__da7b2e90-3b61-499a-96ed-94d8d4159084" class="HFEOE3 NaeT1r comp-m37jw6c4-container comp-m37jw6c4 comp-m37jw6c4__da7b2e90-3b61-499a-96ed-94d8d4159084 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jw6c48 comp-m37jw6c48__da7b2e90-3b61-499a-96ed-94d8d4159084 lIkFMb" id="comp-m37jw6c48__da7b2e90-3b61-499a-96ed-94d8d4159084"><a href="https://www.family-historian.co.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Family Historian</span></a></div>
+</div>
+</div>
+<div id="comp-m37jw6c25__e5890645-3e7c-4b3c-9699-f484f4d1ad43" class="HFEOE3 NaeT1r comp-m37jw6c25-container comp-m37jw6c25 comp-m37jw6c25__e5890645-3e7c-4b3c-9699-f484f4d1ad43 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jw6c4__e5890645-3e7c-4b3c-9699-f484f4d1ad43" class="HFEOE3 NaeT1r comp-m37jw6c4-container comp-m37jw6c4 comp-m37jw6c4__e5890645-3e7c-4b3c-9699-f484f4d1ad43 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jw6c48 comp-m37jw6c48__e5890645-3e7c-4b3c-9699-f484f4d1ad43 lIkFMb" id="comp-m37jw6c48__e5890645-3e7c-4b3c-9699-f484f4d1ad43"><a href="https://www.mackiev.com/ftm/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Family Tree Maker</span></a></div>
+</div>
+</div>
+<div id="comp-m37jw6c25__f9362924-8751-4d3a-b9e8-7ef39e9df7e2" class="HFEOE3 NaeT1r comp-m37jw6c25-container comp-m37jw6c25 comp-m37jw6c25__f9362924-8751-4d3a-b9e8-7ef39e9df7e2 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jw6c4__f9362924-8751-4d3a-b9e8-7ef39e9df7e2" class="HFEOE3 NaeT1r comp-m37jw6c4-container comp-m37jw6c4 comp-m37jw6c4__f9362924-8751-4d3a-b9e8-7ef39e9df7e2 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jw6c48 comp-m37jw6c48__f9362924-8751-4d3a-b9e8-7ef39e9df7e2 lIkFMb" id="comp-m37jw6c48__f9362924-8751-4d3a-b9e8-7ef39e9df7e2"><a href="https://www.heredis.com/en/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Heredis</span></a></div>
+</div>
+</div>
+<div id="comp-m37jw6c25__71f2b7cb-7b72-4dd8-b012-9552d0403c29" class="HFEOE3 NaeT1r comp-m37jw6c25-container comp-m37jw6c25 comp-m37jw6c25__71f2b7cb-7b72-4dd8-b012-9552d0403c29 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jw6c4__71f2b7cb-7b72-4dd8-b012-9552d0403c29" class="HFEOE3 NaeT1r comp-m37jw6c4-container comp-m37jw6c4 comp-m37jw6c4__71f2b7cb-7b72-4dd8-b012-9552d0403c29 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jw6c48 comp-m37jw6c48__71f2b7cb-7b72-4dd8-b012-9552d0403c29 lIkFMb" id="comp-m37jw6c48__71f2b7cb-7b72-4dd8-b012-9552d0403c29"><a href="https://legacyfamilytree.com/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Legacy</span></a></div>
+</div>
+</div>
+<div id="comp-m37jw6c25__0086d0cf-125f-4050-b377-404d8cfce738" class="HFEOE3 NaeT1r comp-m37jw6c25-container comp-m37jw6c25 comp-m37jw6c25__0086d0cf-125f-4050-b377-404d8cfce738 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-m37jw6c4__0086d0cf-125f-4050-b377-404d8cfce738" class="HFEOE3 NaeT1r comp-m37jw6c4-container comp-m37jw6c4 comp-m37jw6c4__0086d0cf-125f-4050-b377-404d8cfce738 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m37jw6c48 comp-m37jw6c48__0086d0cf-125f-4050-b377-404d8cfce738 lIkFMb" id="comp-m37jw6c48__0086d0cf-125f-4050-b377-404d8cfce738"><a href="https://rootsmagic.co.uk/" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">RootsMagic</span></a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</li>
+</ul></div>
+</div>
+<div id="comp-m9k02zte" class="HFEOE3 NaeT1r comp-m9k02zte wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m9k02zte-container"><div id="comp-m9k02ztn" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m9k02ztn wixui-rich-text"><h4 class="font_4 wixui-rich-text__text">Parish Maps</h4></div>
+<div id="comp-m9k02ztr" class="HFEOE3 NaeT1r comp-m9k02ztr-container comp-m9k02ztr wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-m9k02zts6" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m9k02zts6 wixui-rich-text"><p class="font_7 wixui-rich-text__text">These maps show the Salop/Shropshire Ancient Parishes (before 1837) and Modern Parishes (after 1837). This resource is free to non-members to download. A reference guide to these maps is available to our members on the Members Only page, together with more detailed maps of the county.</p>
+</div>
+<div class="comp-m9k02ztt9 lIkFMb" id="comp-m9k02ztt9"><a href="https://www.sfhs.org.uk/_files/ugd/9f9938_27fa6c75205e44e487c63d1b32405f76.pdf" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Download Map</span></a></div>
+</div>
+</div>
+</div>
+<div id="comp-m69jleo3" class="HFEOE3 NaeT1r comp-m69jleo3 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m69jleo3-container"><div id="comp-m69jleob1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m69jleob1 wixui-rich-text"><h4 class="font_4 wixui-rich-text__text">Members Interests</h4></div>
+<div id="comp-m69jleod6" class="HFEOE3 NaeT1r comp-m69jleod6-container comp-m69jleod6 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-m69jleoe5" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m69jleoe5 wixui-rich-text"><p class="font_7 wixui-rich-text__text">Subscribers to our full service can enter their "Members Interests" which involves entering a name, location and time period combination that they are interested in. As a non-member, you can search these records to see if they interest you. If you want to contact the owner, you will need to take a out a subscription for our services.</p>
+</div>
+<div id="comp-m9k0e9sf" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m9k0e9sf wixui-rich-text"><p class="font_7 wixui-rich-text__text">You must search a name and when you search for partial names you will see full names that include the search term. e.g. Mas will return Mason &amp; Massey. Location is optional.</p>
+</div>
+<div id="comp-m9k0ak6x" class="Yz8ZCc comp-m9k0ak6x wixui-text-input pZqgsf TqroEf"><label class="QyrExM wixui-text-input__label">Name</label><div class="nuFEsg"></div>
+</div>
+<div id="comp-m9k0c4mr" class="Yz8ZCc comp-m9k0c4mr wixui-text-input pZqgsf"><label class="QyrExM wixui-text-input__label">Location</label><div class="nuFEsg"></div>
+</div>
+<div id="comp-madxp3c6" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-madxp3c6 wixui-rich-text"><p class="font_7 wixui-rich-text__text">Error message.</p>
+</div>
+<div class="comp-m6uu2c12 lIkFMb" id="comp-m6uu2c12"></div>
+<div id="comp-mady8l2f" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-mady8l2f wixui-rich-text"><h4 class="font_4 wixui-rich-text__text"><span class="wixui-rich-text__text">Matches Found</span></h4></div>
+<div id="comp-mady4j2w" class="ArRNfA comp-mady4j2w wixui-repeater"><div class="comp-mady4j2w-container"><div id="comp-mady4j32__item1" class="HFEOE3 NaeT1r comp-mady4j32-container comp-mady4j32 comp-mady4j32__item1 wixui-repeater__item"><div class="jdJeEr NYfD3h inner-box wixui-repeater__item"></div>
+<div id="comp-madybqch__item1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-madybqch comp-madybqch__item1 wixui-rich-text"><p class="font_7 wixui-rich-text__text">Member:</p>
+</div>
+<div id="comp-madygf5f__item1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-madygf5f comp-madygf5f__item1 wixui-rich-text"><p class="font_8 wixui-rich-text__text">Surname:</p>
+</div>
+<div id="comp-madyh2so__item1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-madyh2so comp-madyh2so__item1 wixui-rich-text"><p class="font_8 wixui-rich-text__text">Location:</p>
+</div>
+<div id="comp-madylwp4__item1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-madylwp4 comp-madylwp4__item1 wixui-rich-text"><p class="font_8 wixui-rich-text__text">Dates:</p>
+</div>
+<div id="comp-madyrjk6__item1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-madyrjk6 comp-madyrjk6__item1 wixui-rich-text"><p class="font_8 wixui-rich-text__text">memNum</p>
+</div>
+<div id="comp-madyhs82__item1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-madyhs82 comp-madyhs82__item1 wixui-rich-text"><p class="font_8 wixui-rich-text__text">name</p>
+</div>
+<div id="comp-madyhs47__item1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-madyhs47 comp-madyhs47__item1 wixui-rich-text"><p class="font_8 wixui-rich-text__text">Location</p>
+</div>
+<div id="comp-madyum01__item1" class="HFEOE3 NaeT1r comp-madyum01-container comp-madyum01 comp-madyum01__item1 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-madynbg9__item1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-madynbg9 comp-madynbg9__item1 wixui-rich-text"><p class="font_8 wixui-rich-text__text">From</p>
+</div>
+<div id="comp-madyodqw__item1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-madyodqw comp-madyodqw__item1 wixui-rich-text"><p class="font_8 wixui-rich-text__text"> - </p>
+</div>
+<div id="comp-madyonqi__item1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-madyonqi comp-madyonqi__item1 wixui-rich-text"><p class="font_8 wixui-rich-text__text">To</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="comp-mdg1yi0a" class="HFEOE3 NaeT1r comp-mdg1yi0a wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-mdg1yi0a-container"><div id="comp-mdg1yi36" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-mdg1yi36 wixui-rich-text"><h4 class="font_4 wixui-rich-text__text">Family History Federation Really Useful Bulletins</h4></div>
+<div id="comp-mdg1yi3o" class="HFEOE3 NaeT1r comp-mdg1yi3o-container comp-mdg1yi3o wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-mdg1yi3t" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-mdg1yi3t wixui-rich-text"><p class="font_7 wixui-rich-text__text">The Family History Federation publishes a regular Bulletin with lots of useful information for family historians. To access them please follow the link below. </p>
+</div>
+<div class="comp-mdg1yi3w lIkFMb" id="comp-mdg1yi3w"><a href="http://www.exploreyourgenealogy.co.uk/bulletins" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">FHF Really Useful Bulletins</span></a></div>
+</div>
+</div>
+</div>
+<div id="comp-mhafgdjv" class="HFEOE3 NaeT1r comp-mhafgdjv wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-mhafgdjv-container"><div id="comp-mhafgdnc" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-mhafgdnc wixui-rich-text"><h4 class="font_4 wixui-rich-text__text">Shropshire Inns of 1828</h4></div>
+<div id="comp-mhafgdnz" class="HFEOE3 NaeT1r comp-mhafgdnz-container comp-mhafgdnz wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-mhafgdo3" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-mhafgdo3 wixui-rich-text"><p class="font_7 wixui-rich-text__text">A file giving details of the Maltsters, Liquor Dealers, Inns, Taverns and Public Houses, and Wine and Spirit Merchants taken from the Salop Directory published by Tibham &amp; Co. Shrewsbury 1828. Please note all names and addresses are spelt as per the original document. </p>
+</div>
+<div class="comp-mhafgdo7 lIkFMb" id="comp-mhafgdo7"><a href="https://www.sfhs.org.uk/_files/ugd/af13ea_3a125c9a8b6443ca8eccfa02325efb26.pdf" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Dowload directory</span></a></div>
+</div>
+</div>
+</div>
+<div id="comp-mhg9vmi2" class="HFEOE3 NaeT1r comp-mhg9vmi2 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-mhg9vmi2-container"><div id="comp-mhg9vmjq" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-mhg9vmjq wixui-rich-text"><h4 class="font_4 wixui-rich-text__text">War Dead from Shropshire</h4></div>
+<div id="comp-mhg9vmk1" class="HFEOE3 NaeT1r comp-mhg9vmk1-container comp-mhg9vmk1 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-mhg9vmk26" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-mhg9vmk26 wixui-rich-text"><p class="font_8 wixui-rich-text__text">Details of those who died in the service of their country during WW1 and WW2 as commemorated in a number of parishes within the county. (File updated on 24 August 2026)</p>
+
+
+<p class="font_8 wixui-rich-text__text"> </p>
+</div>
+<div class="comp-mhg9vmk4 lIkFMb" id="comp-mhg9vmk4"><a href="https://www.sfhs.org.uk/_files/ugd/af13ea_76bddc09ec4444a196c59a0d0bee0a27.pdf" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Download file</span></a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section></main><footer id="comp-luv42n1814" class="comp-luv42n1814 S829f_ comp-luv42n1814-container"><section id="comp-luv42n1814_r_comp-kbgakgyt" class="ke5pl1 comp-luv42n1814_r_comp-kbgakgyt-container comp-luv42n1814_r_comp-kbgakgyt wixui-footer undefined fwXYgt"><div id="bgLayers_comp-luv42n1814_r_comp-kbgakgyt" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-luv42n1814_r_comp-kbgakgyt" class="ROWgFb"></div>
+</div>
+<div id="comp-luv42n1814_r_comp-kd5pdf7t" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n1814_r_comp-kd5pdf7t wixui-rich-text"><p class="font_9 wixui-rich-text__text"><span class="wixui-rich-text__text"><a href="http://www.designbysimon.co.uk" class="wixui-rich-text__text">Site architected &amp; designed by DesignbySimon</a></span></p>
+</div>
+<div id="comp-luv42n1814_r_comp-m6uw9qxr" class="HFEOE3 NaeT1r comp-luv42n1814_r_comp-m6uw9qxr-container comp-luv42n1814_r_comp-m6uw9qxr wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n1814_r_comp-m6uw9qxt" class="HFEOE3 NaeT1r comp-luv42n1814_r_comp-m6uw9qxt-container comp-luv42n1814_r_comp-m6uw9qxt wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n1814_r_comp-m69iypha" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n1814_r_comp-m69iypha wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text">Shropshire Family History Society</span><br class="wixui-rich-text__text">
+
+c/o 48 Oakley Street</p>
+
+
+<p class="font_8 wixui-rich-text__text">SHREWSBURY</p>
+
+
+<p class="font_8 wixui-rich-text__text">SY3 7JY</p>
+
+
+<p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text"><a href="mailto:secretary@sfhs.org.uk" class="wixui-rich-text__text">secretary@sfhs.org.uk</a></span></p>
+</div>
+</div>
+<div id="comp-luv42n1814_r_comp-mb85cpsr" class="HFEOE3 NaeT1r comp-luv42n1814_r_comp-mb85cpsr-container comp-luv42n1814_r_comp-mb85cpsr wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n1814_r_comp-mb85bi8o" class="HFEOE3 NaeT1r comp-luv42n1814_r_comp-mb85bi8o-container comp-luv42n1814_r_comp-mb85bi8o wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n1814_r_comp-mb85bi9l1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n1814_r_comp-mb85bi9l1 wixui-rich-text"><p class="font_7 wixui-rich-text__text"><span class="wixui-rich-text__text">Follow Us</span></p>
+</div>
+<div id="comp-luv42n1814_r_comp-mb85bi9q" class="HFEOE3 NaeT1r comp-luv42n1814_r_comp-mb85bi9q-container comp-luv42n1814_r_comp-mb85bi9q wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n1814_r_comp-mb85bi9r9" class="HFEOE3 NaeT1r comp-luv42n1814_r_comp-mb85bi9r9-container comp-luv42n1814_r_comp-mb85bi9r9 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n1814_r_comp-mb85bi9v4" class="comp-luv42n1814_r_comp-mb85bi9v4 wixui-vector-image"><a href="https://x.com/shropshirefhs" class="IT88M3"><div class="iL7Pq5 gx51wo">
+</div>
+</a></div>
+</div>
+<div id="comp-luv42n1814_r_comp-mb85bia3" class="HFEOE3 NaeT1r comp-luv42n1814_r_comp-mb85bia3-container comp-luv42n1814_r_comp-mb85bia3 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n1814_r_comp-mb85bia4" class="comp-luv42n1814_r_comp-mb85bia4 wixui-vector-image"><a href="https://www.facebook.com/ShropshireFHS" class="IT88M3"><div class="iL7Pq5 gx51wo">
+</div>
+</a></div>
+</div>
+<div id="comp-luv42n1814_r_comp-mb85bia523" class="HFEOE3 NaeT1r comp-luv42n1814_r_comp-mb85bia523-container comp-luv42n1814_r_comp-mb85bia523 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n1814_r_comp-mb85bia67" class="comp-luv42n1814_r_comp-mb85bia67 wixui-vector-image"><a href="https://bsky.app/profile/shropshireFHS.bsky.social" class="IT88M3"><div class="iL7Pq5 gx51wo">
+</div>
+</a></div>
+</div>
+</div>
+<div id="comp-luv42n1814_r_comp-mb85bia817" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n1814_r_comp-mb85bia817 wixui-rich-text"><p class="font_7 wixui-rich-text__text"><span class="wixui-rich-text__text">Icon</span></p>
+</div>
+</div>
+</div>
+<div id="comp-luv42n1814_r_comp-m6uw9qxt5" class="HFEOE3 NaeT1r comp-luv42n1814_r_comp-m6uw9qxt5-container comp-luv42n1814_r_comp-m6uw9qxt5 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luv42n1814_r_comp-m6uvr3an" class="HFEOE3 NaeT1r comp-luv42n1814_r_comp-m6uvr3an-container comp-luv42n1814_r_comp-m6uvr3an wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-luv42n1814_r_comp-lugrkts0 lIkFMb" id="comp-luv42n1814_r_comp-lugrkts0"><a href="https://www.sfhs.org.uk/privacy" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Privacy Policy</span></a></div>
+<div class="comp-luv42n1814_r_comp-m6uvff41 lIkFMb" id="comp-luv42n1814_r_comp-m6uvff41"><a href="https://www.sfhs.org.uk/constitution" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">SFHS Constitution</span></a></div>
+<div class="comp-luv42n1814_r_comp-miytnz6p lIkFMb" id="comp-luv42n1814_r_comp-miytnz6p"><a href="https://www.sfhs.org.uk/privacy-1" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Safeguarding Policy</span></a></div>
+<div class="comp-luv42n1814_r_comp-m6uvqkk5 lIkFMb" id="comp-luv42n1814_r_comp-m6uvqkk5"><a href="https://www.sfhs.org.uk/annualreport" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Annual Report &amp; Accounts</span></a></div>
+<div id="comp-luv42n1814_r_comp-ma9x8iwk" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luv42n1814_r_comp-ma9x8iwk wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text">© Shropshire Family History Society 2025</span></p>
+</div>
+</div>
+</div>
+</div>
+</section></footer><div id="comp-luv42n194-pinned-layer" class="comp-luv42n194-pinned-layer QED8q1"><div id="comp-luv42n194" class="comp-luv42n194 S829f_ comp-luv42n194-container"><div id="comp-luv42n194_r_comp-kd5px9hr" class="vO4l6e comp-luv42n194_r_comp-kd5px9hr"><div id="overlay-comp-luv42n194_r_comp-kd5px9hr" class="KyTZlx"></div>
+<div id="container-comp-luv42n194_r_comp-kd5px9hr" class="V1WvhC"><div class="qINwWP"></div>
+<div id="inlineContentParent-comp-luv42n194_r_comp-kd5px9hr" class="dz6k8U"><div class="comp-luv42n194_r_comp-kd5px9hr-overflow-wrapper dz6k8U wixui-mobile-menu ku1hVK"><div class="comp-luv42n194_r_comp-kd5px9hr-container"><nav id="comp-luv42n194_r_comp-kd5px9kk" class="d2V6sy comp-luv42n194_r_comp-kd5px9kk wixui-vertical-menu"><ul class="OXEw4D"><li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk" class="G7GdaI wixui-vertical-menu__item-label">Home</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/about" class="G7GdaI wixui-vertical-menu__item-label">About Us</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/join" class="G7GdaI wixui-vertical-menu__item-label">Join Us</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/group/shropshire-family-history-society-forum/discussion" class="G7GdaI wixui-vertical-menu__item-label">Forum</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/events" class="G7GdaI wixui-vertical-menu__item-label">Events</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/news" class="G7GdaI wixui-vertical-menu__item-label">News</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/membersarea" class="G7GdaI wixui-vertical-menu__item-label">Members Only</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item jqR3kU"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/resources" class="G7GdaI wixui-vertical-menu__item-label">Resources</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/shop" class="G7GdaI wixui-vertical-menu__item-label">Shop</a></span></div>
+</li>
+</ul></nav></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="comp-luv4b0qz-pinned-layer" class="comp-luv4b0qz-pinned-layer QED8q1"><div id="comp-luv4b0qz"></div>
+</div>
+<div id="comp-m37j6jv3-pinned-layer" class="comp-m37j6jv3-pinned-layer QED8q1"><div id="comp-m37j6jv3"></div>
+</div>
+<div id="comp-m37jbjz7-pinned-layer" class="comp-m37jbjz7-pinned-layer QED8q1"><div id="comp-m37jbjz7"></div>
+</div>
+<div id="comp-m37jokty-pinned-layer" class="comp-m37jokty-pinned-layer QED8q1"><div id="comp-m37jokty"></div>
+</div>
+<div id="comp-m37jxl9g-pinned-layer" class="comp-m37jxl9g-pinned-layer QED8q1"><div id="comp-m37jxl9g"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="SCROLL_TO_BOTTOM" class="qe3oTb ignore-focus SCROLL_TO_BOTTOM"><span class="TvbeET">bottom of page</span></div>
+</div>
+</div>
+
+
+</body>
+</html>

@@ -1,0 +1,998 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed621927fcf733f4e96db">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed621927fcf733f4e96db/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed621927fcf733f4e96db/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">First Name</dt>
+                <dd class="criteria__value">JANE</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">HOUGHTON</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">No</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1724</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1765</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Counties</dt>
+                <dd class="criteria__value">Warwickshire or Worcestershire or Gloucestershire</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 28  Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ed621927fcf733f4e96db/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed621927fcf733f4e96db/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed621927fcf733f4e96db/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed621927fcf733f4e96db/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed621927fcf733f4e96db/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="68371c668655745105d30e25">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68371c668655745105d30e25/john-haughten-mary-fowler-marriage-gloucestershire-willersey-1725-02-16">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HAUGHTEN
+                <br>
+                Mary FOWLER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            16 Feb 1724/5
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Willersey : St Peter :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="685b3975865574d1458a08f9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3975865574d1458a08f9/john-houghton-john-houghton-baptism-worcestershire-bayton-1727-10-28">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Oct 1727
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="68d88a41b18f7c5634758f14">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68d88a41b18f7c5634758f14/john-haughton-baptism-worcestershire-halesowen-1729-02-02">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Feb 1728/29
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a22b086557483f7983082">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a22b086557483f7983082/john-houghton-burial-warwickshire-arrow-1729-04-16">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            16 Apr 1729
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Arrow : Holy Trinity :  Unspecified
+          </td>
+        </tr>
+        <tr id="63176153f493fd3ff2826348">
+            <td>
+              <a class="btn  btn--small" href="/search_records/63176153f493fd3ff2826348/john-houghton-burial-warwickshire-arrow-1729-04-16">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            16 Apr 1729
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Arrow : Holy Trinity :  Parish Register
+          </td>
+        </tr>
+        <tr id="68be48e4b18f7cdb8259980d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68be48e4b18f7cdb8259980d/john-houghton-burial-worcestershire-tardebigge-1730-01-02">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            02 Jan 1729/30
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Tardebigge : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec85ff493fd5933eba517">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec85ff493fd5933eba517/john-houghton-burial-worcestershire-bayton-1730-01-15">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            15 Jan 1729/30
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a1e1186557483f7961f9d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a1e1186557483f7961f9d/john-hasting-anne-dutton-marriage-warwickshire-allesley-1730-03-20">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HASTING
+                <br>
+                Anne DUTTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            20 Mar 1729/30
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Allesley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="685ac84486557483f7dc6355">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ac84486557483f7dc6355/john-hastins-burial-warwickshire-shustoke-1730-04-15">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HASTINS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            15 Apr 1730
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Shustoke : St Cuthbert :  Parish Register
+          </td>
+        </tr>
+        <tr id="685af01c86557483f7eca349">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685af01c86557483f7eca349/jane-houghton-jane-houghton-baptism-warwickshire-warwick-1731-05-02">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jane HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 May 1731
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a1c6986557483f795ab4d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a1c6986557483f795ab4d/john-hasting-baptism-warwickshire-allesley-1732-04-16">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HASTING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            16 Apr 1732
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Allesley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5f79ae79f493fd796d278c7a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f79ae79f493fd796d278c7a/john-haughton-sarah-patchet-marriage-worcestershire-oldswinford-1740-12-29">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HAUGHTON
+                <br>
+                Sarah PATCHET
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            29 Dec 1740
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="6836d7e18655745105b19610">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6836d7e18655745105b19610/john-hosoden-baptism-gloucestershire-charlton-kings-1742-05-09">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOSODEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            9 May 1742
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Charlton Kings : St Mary :  Unspecified
+          </td>
+        </tr>
+        <tr id="5e275187f493fd00351ac09a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e275187f493fd00351ac09a/john-haughton-burial-worcestershire-northfield-1744-07-01">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            01 Jul 1744
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a2eb086557483f7a05240">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a2eb086557483f7a05240/john-busby-john-hastings-baptism-warwickshire-berkswell-1747-11-16">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John BUSBY
+                <br>
+                John HASTINGS
+
+              <span class="tooltip-icon" title="Two surnames are shown because both the mother's and father's surnames were recorded in the original register.">
+                ⓘ
+              </span>
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            16 Nov 1747
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Berkswell : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a2fc886557483f7a0c782">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a2fc886557483f7a0c782/john-hastings-burial-warwickshire-berkswell-1747-12-03">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HASTINGS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            03 Dec 1747
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Berkswell : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a897f86557483f7c19d0b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a897f86557483f7c19d0b/john-hastings-baptism-warwickshire-hampton-in-arden-1751-05-19">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HASTINGS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 May 1751
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a897f86557483f7c19cd8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a897f86557483f7c19cd8/john-hastings-baptism-warwickshire-hampton-in-arden-1751-05-19">View 18</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HASTINGS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 May 1751
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685c00a3865574d145dd092f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685c00a3865574d145dd092f/john-houghton-baptism-worcestershire-wribbenhall-1751-08-28">View 19</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Aug 1751
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Wribbenhall : Christchurch :  Other Transcript
+          </td>
+        </tr>
+        <tr id="5f9a9e1bf493fde39e95d10e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f9a9e1bf493fde39e95d10e/john-haughton-baptism-worcestershire-oldswinford-1751-10-27">View 20</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 Oct 1751
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="6426909ff493fd6e93a954ab">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6426909ff493fd6e93a954ab/john-houghton-ann-brag-marriage-warwickshire-coughton-1752-03-31">View 21</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUGHTON
+                <br>
+                Ann BRAG
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            31 Mar 1752
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coughton : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="64d9d7e3f493fd1c4c799ce1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/64d9d7e3f493fd1c4c799ce1/john-houghton-ann-brfag-marriage-warwickshire-coughton-1752-03-31">View 22</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUGHTON
+                <br>
+                Ann BRFAG
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            31 Mar 1752
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coughton : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="68faa1d5b18f7c0f9b0fc0cd">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68faa1d5b18f7c0f9b0fc0cd/john-haughton-sarah-jackson-marriage-worcestershire-halesowen-1752-10-29">View 23</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HAUGHTON
+                <br>
+                Sarah JACKSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            29 Oct 1752
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="62768f4df493fd3f5828883a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/62768f4df493fd3f5828883a/jane-houghton-burial-warwickshire-warwick-1755-03-22">View 24</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jane HOUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            22 Mar 1755
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685afdff86557483f7f25022">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685afdff86557483f7f25022/jane-houghton-burial-warwickshire-warwick-1755-03-22">View 25</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jane HOUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            22 Mar 1755
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Warwick : St Nicholas :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685add4686557483f7e4fe90">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685add4686557483f7e4fe90/john-highden-sarah-shirley-marriage-warwickshire-stratford-upon-avon-1755-08-10">View 26</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HIGHDEN
+                <br>
+                Sarah SHIRLEY
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            10 Aug 1755
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="68ffe05db18f7c2125c5df76">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68ffe05db18f7c2125c5df76/john-haughton-burial-worcestershire-halesowen-1760-05-13">View 27</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            13 May 1760
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a318e86557483f7a14e12">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a318e86557483f7a14e12/john-hastings-baptism-warwickshire-bickenhill-1762-09-18">View 28</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HASTINGS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Sep 1762
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bickenhill : St Peter :  Parish Register
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                      <br>
+                        <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed621927fcf733f4e96db">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed621927fcf733f4e96db/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed621927fcf733f4e96db/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

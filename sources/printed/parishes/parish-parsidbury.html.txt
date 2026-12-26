@@ -1,0 +1,2512 @@
+<html>
+<head>
+<base>
+<title>Sidbury</title>
+</head>
+
+<body>
+<a name="top"></a>
+
+<div id="header">
+<div id="logo"></div>
+
+<div id="navbar">
+<ul>
+<li class="item"><a href="../index.html">Home</a></li>
+
+<li class="item">&gt; <a href="../MelockiSalop.html">Salop</a></li>
+
+<li class="item">&gt; Sidbury</li>
+
+</ul>
+</div>
+</div>
+
+<div class="main">
+
+<p>If Javascript is enabled in your web browser, there should be a box floating
+on this page into which you can enter a page number of the register.
+Clicking "Go" will transfer your web browser to the selected page of the
+register.</p>
+
+
+<hr>
+
+<p>The formatting of the following text has been designed to match, as
+closely as a web browser will allow, that of the original. Thus, page
+headings are included with text and page numbers arranged differently
+for left and right facing pages as in the original. However, web browser
+references have been added to all page headings to support direct
+access to specific pages using the format #pnnn where nnn is the page
+number sought.</p>
+
+
+<p>In addition, to assist navigation, web browser references have been added
+to the start of each of the volumes of the register as follows:<br>
+
+<a href="#vI">Volume I.</a><br>
+
+<a href="#vII">Volume II.</a><br>
+
+<a href="#vIII">Volume III.</a><br>
+
+<a href="#vIV">Volume IV.</a></p>
+
+
+<hr>
+
+<p><b>The Register<br>
+
+of<br>
+
+Sidbury.</b></p>
+
+
+<p><b>Sidbury Registers.</b></p>
+
+
+<p>SIDBURY is a parish 6 miles south-west of Bridgnorth, in the diocese of
+Hereford, and rural deanery and hundred of Stottesdon. Its area is 1,272
+acres, and the population in 1891 was 73. In 1676 there were at Sidbury 63
+' Conformists ' above the age of 16, which shows there has been a
+considerable decrease in the population in 200 years. Charles Richard
+Estcourt Cresswell, Esq., is lord of the manor, and the patronage of the
+rectory is vested in Lord Barnard.</p>
+
+
+<p>The Parish Resister Abstract, 1831, gives this account of the Sidbury
+registers:- " Sidbury R., No. I Register, 1731, 1735-1740, 1748-1804,
+1806-1809, 1811-1812. No. II, Bap. 1811-1812. No. III, Marr. 1754-1812."</p>
+
+
+<p>Fortunately, since 1831 an earlier register has been recovered, which
+extends from 1560 to 1717. This is an early eighteenth-century copy of the
+original register, and is written in a good engrossing hand, evidently by
+one person. It consists of 16 leaves of parchment, measuring 14 inches by
+6 inches, in a parchment cover, and is in excellent condition and very
+legible. A few of the entries are in Latin. Unfortunately the entries from
+1623 to 1658, which probably filled four leaves, are missing, and all
+entries after 1717. This lost register was found in a box at Middleton
+Scriven in 1852, and was restored to the parish.</p>
+
+
+<p>The second volume is a small square book, 9 inches by 7½ inches, containing
+15 parchment leaves in a parchment cover, which is lettered "Sidbury
+Register, 175-. On the flyleaf at the end of the book are seven entries.
+It extends from 1731 to 1811, and is in various handwritings, and mostly
+legible. Vol. III contains only seven entries for the years 1811 and 1812;
+it is a paper book in a brown leather cover, which is lettered "
+Christening Register," and measures 15 inches by 9½ inches. It contains
+forms to be filled up, stating when the child was "Born," " Christened,"
+and " Registered."</p>
+
+
+<p>Vol. IV contains 45 entries of marriages from 1754 to 1811. It is a paper
+book in the usual printed form, in a parchment cover lettered "Sidbury
+Register, 1754." Only 15 pages of this register are filled.</p>
+
+
+<p>The principal families that occur in the register are those of Purslowe and
+Creswell, who are styled " esq.," as also is Scrope. The families of
+Hotchkis (formerly of Hawkswood), Smith, Wredenhall, Berkly, Winwood,
+Browne, Lowe, and Page are styled " gent." or " Mr." The entries relating
+to the families of Okely, Jenkin, Fosbrooke, and Broughton are also of
+interest. The patronage of the rectory has frequently changed hands. In
+1689, the Earl of Shrewsbury was patron; in 1753, Edward Hale; in 1770,
+John Purcell; in 1819, Thomas Wood; in 1851, Walter Stubbs; in 1875, the
+Earl of Shrewsbury. By an Order in Council dated 12 December, 1874, the
+benefices of Sidbury and Billingsley were united, and have since been held
+together.</p>
+
+
+<p>iv SIDBURY REGISTERS.</p>
+
+
+<p>The rectors and curates named in the register are as follows</p>
+
+
+<p>1565-73. John Hamond, clerk.<br>
+
+1604-21. John Piper, parson.<br>
+
+1631. Randle Hyde, rector; M.A. St. John's College, Cambridge.<br>
+
+1662. William Corfield, curate.<br>
+
+16-. John Bury, rector; buried 20 June, 1668.<br>
+
+1668. William Broughton, M.A., rector.<br>
+
+1670-75. Joseph Woolley, curate.<br>
+
+1679. Ralph Woolley, curate; rector 1689.<br>
+
+1740. John Jandrell, rector.<br>
+
+1753. William Hale, rector.<br>
+
+1754. John Reynolds, curate.<br>
+
+1758. William Hale, M.A., rector.<br>
+
+1758-59. Edmund Pryce, curate.<br>
+
+1760. John Purcell, curate.<br>
+
+1770. John Purcell, rector.<br>
+
+1819. Robert Maddocks, rector; B.A. Pembroke College, Oxford; also vicar of Leighton; died 2 August, 1851.<br>
+
+18-. W. H. Awdrey, curate. [? M.A. Magdalen Hall, Oxford.]<br>
+
+1851. Richard Periam Thursfield, rector.<br>
+
+1872. George Edison Morris, M.A. Worcester College, Oxford.<br>
+
+1875-94. William Lewis Jones, B.A. Jesus College, Oxford; also rector of Billingsley.<br>
+
+1894. John Lewis Williams, also rector of Billingsley.</p>
+
+
+<p>The Church, which is dedicated to the Holy Trinity, is an Early English
+stone building, and consists of chancel, nave, south porch, and western
+bell-turret, and was restored in the year 1878. Its ancient font is figured
+in Eyton's Antiquities (vol. iii, p. 61).</p>
+
+
+<p>At Domesday, Sudburie (i.e. South-borough) was held of Earl Roger de
+Montgomery by Ralph de Mortimer. A family who took their name from the
+place were Mortimer's tenants here. Before 1240 it came to Ralph d'Arraz,
+possibly through his wife Joan, and continued in his descendants, who also
+were lords of Neenton. The manor was afterwards long held by the Purslowe
+family. Rowland Purslow, in the seventeenth century, devised it to his
+half-sister Anne, the wife of Richard Cresswell, of Barnehurst, who was
+High Sheriff of Shropshire in 1670, and in whose descendants it has
+remained for upwards of 200 years.</p>
+
+
+<p>The present transcript of the register was made by Mr. T. R. Horton, and
+has since been collated with the original registers by the Rev. W. G. D.
+Fletcher, F. S. A., who has also seen the proofs through the press. It is
+here printed by kind permission of the Rev. John Lewis Williams, the
+present rector.</p>
+
+
+<p>Sidbury Parish Registers.</p>
+
+
+<h4><a name="p001" id="p001"></a></h4>
+<a name="vI" id="vI"></a>
+
+<p>VOLUME I.</p>
+
+
+<p>[On the cover.]</p>
+
+
+<p>THE REGISTER OF THE PARISH CHURCH OF SIDBURY.<br>
+
+ANNO DNI M.D.L.X.</p>
+
+
+<p>The Register of the parish Church of Sidbury of the Christenings, Weddings, &amp; Burialls, begining in the year of our Lorb One thousand five hundred &amp; sixty.</p>
+
+
+<p>Impris. Thomas ffarner &amp; Mary Heriots were wedded the sixteenth day of June.<br>
+
+Margaret Jeffres, the daughter of William Jeffres, was christened the twelfth day of July.<br>
+
+Margaret ffoyle, the daughter of William ffoyle, was buried the twentieth day of September.<br>
+
+Margaret aforesaid was buried the two &amp; twentieth day of September.<br>
+
+Anne Jennyts, the daughter of Humfrey Jennyts, was christened the nine &amp; twentieth day of September.<br>
+
+Anne Burnell, the daughter of John Burnell, was christened the three &amp; twentieth day of October.<br>
+
+Anne Bransell, the daughter of Ralph Bransell, was christened the eighth of March.<br>
+
+Nicholas Briscowe, the son of Thomas Briscowe, was christened the twentieth day of March.</p>
+
+
+<p>The yeare of our Lord God 1561.</p>
+
+
+<p>311</p>
+
+
+<h4><a name="p002" id="p002">2 Shropshire Parish Registers. [1561</a></h4>
+
+<p>1561, April 14. Impris. William [blank] &amp; Joyce Purslow ... mar.<br>
+
+" April 20. Humfrey Idwenes ... bur.<br>
+
+" May 27. Joyce, d. of Edward Purslowe ... chr.<br>
+
+" Aug. 20. Margaret, d. of William Jeffres ... chr.<br>
+
+" Aug. 31. Humfrey, s. of Richard Wynne, als. Hankyne ... chr.<br>
+
+" Nov. 29. John Burnell ... bur.<br>
+
+" Jan. 21. Roger Northwoode ... chr.<br>
+
+" Mar. 13. Nicholas, s. of Richard Foyle ... chr.<br>
+
+1562, May 5. Humfrey, s. of Humfrey Jenets ... chr.<br>
+
+" Aug. 7. The aforesaid Humfrey Jenets ... bur.<br>
+
+" Aug. 16. Margaret, d. of Richard Walker ... chr.<br>
+
+" Nov. 23. Francis Brace &amp; Mary Newport ... mar.<br>
+
+1563, Mar. 30. Elizabeth, d. of William Burnell ... chr.<br>
+
+" June 1. The same Elizabeth was ... bur.<br>
+
+" June 17. Mary, d. of Humfrey Jenets ... chr.<br>
+
+" Aug. 24. Humfrey, s. of Thomas Briscowe ... chr.<br>
+
+1564, June 25. Agnes, d. of William Burnell ... chr.<br>
+
+" July 4. John Heaycocks, a base son ... chr.<br>
+
+" July 8. John, s. of Edward Purslowe ... chr.<br>
+
+" Sept. 10. Edward, s. of Ralph Bransell ... chr.<br>
+
+" Oct. 20. Jerrom, d. of William Jeffres ... chr.<br>
+
+" Oct. 25. John Hamond &amp; Bridget Rea ... mar.<br>
+
+1565, May 8. Richard, s. of Thomas Briscowe ... chr.<br>
+
+" June 24. Frances, d. of Richard Foyle ... chr.<br>
+
+" June 25. Thomas Jeffres &amp; Johan Walker ... mar.<br>
+
+" Sept. 30. Anne, d. of Richard Wynne, alias Hankyne<br>
+
+" Nov. 4. Thomas Streford &amp; Margaret Purslowe ... mar.<br>
+
+" Nov. 7. Anne, d. of John Hamond, clerke ... chr.<br>
+
+" Nov. 10. Richard Wall &amp; Elizabeth Boilton ... mar.<br>
+
+" Feb. 9. Richard Holland &amp; Alice Loughton ... mar.<br>
+
+1566, May 6. John Purslowe, esq.,&amp; Constance Newporte ... mar.<br>
+
+" Sept. 22. Richard Grettan &amp; Elizabeth Weaver ... mar.<br>
+
+" Nov. 19. Constance, d. of William Burnell ... chr.<br>
+
+" Dec. 1. Humfrey, s. of Richard Walker ... chr.<br>
+
+" Dec. 22. Anne, d. of Thomas Briscowe [blank]<br>
+
+" Dec. 26. Thomas, a base s. of James Briscowe ... chr.<br>
+
+" Jan. 23. John Smythe &amp; Anne Purslowe ... mar.<br>
+
+" Mar. 10. Constance, d. of Edward Purslowe ... chr.<br>
+
+1567, June 10. John Wheler &amp; Anne Purslowe ... mar.</p>
+
+
+<p>312</p>
+
+
+<h4><a name="p003" id="p003">1574] Sidbury. 3</a></h4>
+
+<p>1567, June 10. Mary, d. of Edward Purslowe ... bur.<br>
+
+" July 2. Constance, d. of William Jeffres ... chr.<br>
+
+" July 10. The aforesaid Constance was ... bur.<br>
+
+" Dec. 14. John, s. of William Burnell ... chr.<br>
+
+" Dec. 17. Margaret, d. of John Hamond, clerke ... chr.<br>
+
+" Jan. 12. Robert, s. of John Purslowe ... chr.<br>
+
+" Jan. 15. John, s. of Richard Foyle ... chr.<br>
+
+" Feb. 17. Thomas Backer &amp; Anne Tyndell ... mar.<br>
+
+1568, April 26. Humfrey Dallowe &amp; Abowe Sowthall ... mar.<br>
+
+" Oct. 21. Thomas Dodson &amp; Elizabeth Croft ... mar.<br>
+
+" Mar. 3. William, s. of Thomas Briscowe ... chr.<br>
+
+" June 10. John, s. of William Jeffres ... chr.<br>
+
+" June 14. The aforesaid John ... bur.<br>
+
+1569, May 22. Mary, d. of William Burnell ... chr.<br>
+
+" May 29. Thomas, s. of John Purslowe, esq. chr.<br>
+
+" July 25. Johan, d. of John Hamond, clerke ... chr.<br>
+
+" Oct. 17. Robert Glase &amp; Margery Colyer ... mar.<br>
+
+1570, June 5. William, s. of Thomas Briscowe ... bur.<br>
+
+" June 16. John, s. of Richard Wynne, alias Hankyne ... chr.<br>
+
+" Aug. 20. Anne, d. of Richard Wynne, alias Hankyne ... bur.<br>
+
+" Sept. 21. Anne, d. of John Purslowe, esq. chr.<br>
+
+" Oct. 13. Richard, s. of Edward Purslowe ... chr.<br>
+
+1571, Aug. 5. Jane, d. of Richard Foyle ... chr.<br>
+
+" Dec. 31. Robert Purslowe, esq. ... bur.<br>
+
+1572, April 30. John, s. of John Hamond, clerke ... chr.<br>
+
+" July 3. Francs Burnell ... chr. &amp; ... bur.<br>
+
+" Nov. 5. William Burnell ... bur.<br>
+
+" Nov. 23. Thomas Symones &amp; Elizabeth Hamond ... mar.<br>
+
+" Nov. 23. Mary, d. of Thomas Briscowe ... chr.<br>
+
+" Dec. 28. Thomas, s. of William Jeffres ... chr.<br>
+
+" Jan. 6. The aforesaid Thomas Jeffres was ... bur.<br>
+
+" Jan. 27. Edward Purslowe ... bur.<br>
+
+1573, May 13. Edward, s. of Edward Purslowe ... chr.<br>
+
+" July 6. Ursula, d. of John Purslowe, esq. chr.<br>
+
+" Aug. 16. Constance, d. of Richard Wynne ... chr.<br>
+
+" Sept. 4. The aforesaid Ursula Purslowe ... bur.<br>
+
+" Sept. 6. Richard, s. of Richard Walker ... chr.<br>
+
+" Nov. 24. Sarah, d. of John Hamond, clerke ... chr.<br>
+
+1574, July 21. Richard, s. of Reynold Bawghe ... chr.<br>
+
+" July 25. James Barret, alias Jeffres ... chr.</p>
+
+
+<p>313</p>
+
+
+<h4><a name="p004" id="p004">4 Shropshire Parish Registers. [1574</a></h4>
+
+<p>1574, Aug. 8. The aforesaid James was ... bur.<br>
+
+" Oct. 24. Walter, s. of John Purslowe, esq. chr.<br>
+
+1575, Jan. 24. Walter Purslowe, above named ... bur.<br>
+
+" Jan. 27. Constance, w. of John Purslowe, esq. ... bur.<br>
+
+" Feb. 4. Thomas Lawe ... bur.<br>
+
+1576, Sept. 14. William, s. of William Jeffres ... chr.<br>
+
+" Sept. 25. Johan, d. of Reynold Bawgh ... chr.<br>
+
+" Feb. 14. John Purslowe, esq., and Dorothy Blunt ... mar.<br>
+
+" Mar. 11. Robert, s. of Richard Wynne, alias Hankyne ... chr.<br>
+
+1577, Jan. 2. Joyce Walker ... bur.<br>
+
+" Mar. 12. William Backer, a base son ... bur.<br>
+
+" Mar. 21. Richard, s. of Robet Hamon ... bur.<br>
+
+1578, April 28. Thomas Piper ... bur.<br>
+
+" Nov. 30. John, s. of John Smethes ... chr.<br>
+
+" Dec. 21. Constance Barret ... chr.<br>
+
+" Dec. 29. The same Constance ... bur.<br>
+
+1579, Aug. 14. Edward, s. of Reynold Bawgh ... chr.<br>
+
+" Nov. 10. Margaret Hardy ... bur.<br>
+
+1580, May 15. Impris. here was buried a poor man.<br>
+
+" July 10. William Hall &amp; Anne Bishopp ... mar.<br>
+
+" Aug. 14. Joyce. d. of Thomas Percks ... chr.<br>
+
+" Oct. 25. Edward Morgan &amp; Eleanor Higgynson ... mar.<br>
+
+" Jan. 29. John Walbridg &amp; Margaret Broocke ... mar.<br>
+
+1581, June 26. William Estopp &amp; Johan Elcoke ... mar.<br>
+
+" Oct. 8. Robert, s. of Reynold Bawgh ... chr.<br>
+
+" Feb. 5. Rowland, s. of John Purslowe, esq. chr.<br>
+
+1582, Jan. 6. Maurice Olyver &amp; Johan Gyles ... mar.<br>
+
+" Mar. 5. Katharine, d. of John Purslowe, esq. chr.<br>
+
+1583, Mar. 25. Dorothy, d. of Richard Raignoldes ... chr.<br>
+
+" Sept. 22. Thomas Nicollson &amp; Frances Dovy ... mar.<br>
+
+" Jan. 31. John Rogerson &amp; Anne Percks ... mar.<br>
+
+1584, June 6. Richard Walker ... bur.<br>
+
+" Sept. 13. Jerrom, d. of Reynold Bawgh ... chr.<br>
+
+" Nov. 27. Joyce Briscowe ... bur.<br>
+
+" Feb. 21. Richard, s. of John Rogerson ... chr.<br>
+
+1585, May 9. Robert, s. of William Levington ... chr.<br>
+
+" Feb. 20. Anne, d. of Richard Raignoldes ... chr.<br>
+
+1586, Dec. 1. Margery, w. of Richard Walker ... bur.<br>
+
+1587, April 4. Anne Abbats ... bur.</p>
+
+
+<p>314</p>
+
+
+<h4><a name="p005" id="p005">1596] Sidbury. 5</a></h4>
+
+<p>1587, April 27. Rowland, s. of James Willmes ... chr.<br>
+
+" July 16. John Malpasse ... bur.<br>
+
+" Nov. 26. Jerome, s. of Robert Briscowe ... bur.<br>
+
+" Mar. 8. Isabel, w. of Thomas Piper ... bur.<br>
+
+1588, May 6. John Gamon &amp; Margery Jeffres ... mar.<br>
+
+" Sept. 11. Nicolas, s. of Robert Briscowe ... chr.<br>
+
+" Nov. 13. Richard, s. of Edward Rea ... chr.<br>
+
+1589, Mar. 30. Dorothy, d. of Humfrey Walker ... chr.<br>
+
+" July 21. Katharine, d. of Francis Overton ... chr.<br>
+
+" Oct. rz. Robert Abbots &amp; Eleanor ap Rece ... mar.<br>
+
+" Nov. 23. Margaret, d. of Reynold Bawgh ... chr.<br>
+
+1590, July 15. Johan, d. of Richard Raignolds ... chr.<br>
+
+1391, April 22. William James &amp; Joyce Purslowe ... mar.<br>
+
+" May 5. Thomas, s. of William Wyer ... chr.<br>
+
+" May 26. Thomas, s. of Robert Purslowe ... bur.<br>
+
+" Sept. 8. Franc. Westwood ... bap.<br>
+
+" Sept. 29. Robert Daye &amp; Sibyll Webbe ... mar.<br>
+
+" Oct. 10. Robert, s. of William James ... chr.<br>
+
+" Nov. 28. Jane, d. of Humfrey Walker ... chr.<br>
+
+1592, Sept. 27. Margaret Purslowe, widow ... bur.<br>
+
+" Mar. 9. Isabel, d. of Richard Raignolds ... chr.<br>
+
+1593, Mar. 29. John, s. of Edward Purslowe ... bur.<br>
+
+" April 21. John Woss, servant to Mr. Purslowe ... bur.<br>
+
+" June 1. John, s. of Richard ffoyle ... bur.<br>
+
+" July 9. Richard Mantell &amp; Johan Tumkys ... mar.<br>
+
+" Oct. 8. Henry Malpas &amp; Elizabeth Raignolds ... mar.<br>
+
+" Dec. 4. Anne, w. of Robert Purslowe, gent. ... bur.<br>
+
+" Dec. 23. Thomas, s. of Robert Purslowe ... bur.<br>
+
+" Feb. 17. Nicolas, s. of Henry Malpas ... chr.<br>
+
+" Mar. 3. Richard, s. of Humfrey Walker ... chr.<br>
+
+" Mar. 13. John Purslowe, esq. ... bur.<br>
+
+1594, May 25. Eleanor Lawe ... bur.<br>
+
+" Feb. 13. Humfrey Dale &amp; Mary Piggott ... mar.<br>
+
+1595, April 6. Jane ffoyle ... chr.<br>
+
+" July 13. Anne, d. of Walter Nicolles ... chr.<br>
+
+" Aug. 9. William Cocke ... bur.<br>
+
+" Sept. 21. Jane, d. of Henry Vawghan ... chr.<br>
+
+1596, Mar. 28. Jane, d. of John Cocke ... bap.<br>
+
+" April 9. Robert, s. of John Rea ... chr.<br>
+
+" July 5. Francis, s. of James Willmes ... chr.</p>
+
+
+<p>315</p>
+
+
+<h4><a name="p006" id="p006">6 Shropshire Parish Registers. [1596</a></h4>
+
+<p>1596, Aug. 24.. Mary, a poor child ... bur.<br>
+
+" Sept. 23. Joan, d. of Thomas Briscowe ... bur.<br>
+
+" Mar. 6. Margery, d. of Humfrey Walker ... chr.<br>
+
+" Mar. 24.. Edward, s. of Richard Farmer ... chr.<br>
+
+1597, April 17. Mary, d. of Robert Purslowe, esq. ... chr.<br>
+
+" April 25. George, s. of William Wyer ... chr.<br>
+
+" April 27. John, a base s. of one Anne Fyrking ... chr.<br>
+
+" June 9. George, s. of William Wyer ... bur.<br>
+
+" Oct. 6. John Gryffes &amp; Frances Pigott ... mar.<br>
+
+" Dec. 13. Richard, s. of Thomas Cocke ... chr.<br>
+
+" Feb. 12. Sarah Lawes ... chr.<br>
+
+1598, April 12. Nicolas, s. of Thomas Smythe ... bap.<br>
+
+" April 18. Jerrom, d. of James Willmes ... bap.<br>
+
+" July 15. Elizabeth Powell, a poor woman ... bur.<br>
+
+" July 18. Richard, s. of Nicolas Voyle ... chr.<br>
+
+" July 20. Jerrom Willmes ... bur.<br>
+
+" Dec. 3. Margaret, d. of Robert Purslowe, esq. ... chr.<br>
+
+" Jan. 6. Item, the same Margaret ... bur.<br>
+
+" Jan. 12. Thomas, a poor boy ... bur.<br>
+
+1599, April 1. John, s. of John Rea ... bap.<br>
+
+" April 4. Jane, d. of John Cocke ... bap.<br>
+
+" April 9. Elizabeth, d. of Roger Gefferis ... bap.<br>
+
+" July 4. Humfrey Wynne, alias Hankin ... bur.<br>
+
+" Oct. 21. Mary, d. of Humfrey Walker ... bap.<br>
+
+" Nov. 16. Margaret, d. of Richard Purslow ... bap,<br>
+
+" Nov. 23. Katharine, d. of Edward Pakeman ... bap.<br>
+
+" Mar. 5. Dorothy, d. of George Rowland, alias Stedman ... bap.<br>
+
+" Mar. 10. Edward Pakeman ... bur.<br>
+
+1600, April 6. Richard, s. of William Wyer ... bap.<br>
+
+" April 13. Roger, s. of James Williams ... bap.<br>
+
+" May 7. Jane, d. of John Smith, gent .... bap.<br>
+
+" Aug. 31. Mary, d. of Edmund Grove ... bap.<br>
+
+" Oct. 1. Francis Voyle, s. of Nicolas Voile ... bap.<br>
+
+1601, April 5. Arthur, s. of Robert Purslowe, esq. ... bap.<br>
+
+" July 20. Margaret, w. of Richard Wynne ... bur.<br>
+
+" Jan. 8. Anne, w. of Richard Foile ... bur.<br>
+
+" Jan. 19. John Wotmor &amp; Mary Briscoe ... mar.<br>
+
+1602, April 22. Isabel, w. of John Allen ... bur.<br>
+
+" May 15. Edward Benbowe ... bur.</p>
+
+
+<p>316</p>
+
+
+<h4><a name="p007" id="p007">1607] Sidbury. 7</a></h4>
+
+<p>1602, May 23. William, s. of Roger Jefferes ... chr.<br>
+
+" Aug. 1. Anne, d. of Robert Purslowe, esq. ... bap.<br>
+
+" Aug. 16. William Gower ... bur.<br>
+
+" Oct. 3. Edward, s. of Richard Purslowe ... bap.<br>
+
+" Oct. 13. Anne Benwin ... bur.<br>
+
+" Oct. 28. Jane, d. of Roger Botfield ... bap.<br>
+
+" Jan. 1. Joyce, d. of John Wotmor ... bap.<br>
+
+1603, May 16. William Comber &amp; Frances Foile ... mar.<br>
+
+" June 10. Arthur, s. of Nicolas Foile ... bap.<br>
+
+" July 10. Helen, d. of William Bruce ... bap.<br>
+
+" Nov. 22. William Lewes ... bur.<br>
+
+" Jan. 16. John Wynne, alias Hankin ... bur.<br>
+
+" Feb. 18. Jane, w. of Robert Purslow, esq. ... bur.<br>
+
+1604, May 13. Isaac, s. of Richard Purslow ... bap.<br>
+
+" July 1. Sarah, d. of William Waters ... bap.<br>
+
+" Oct. 21. John, s. of James Wheler ... bap.<br>
+
+" Jan. 8. Thomas Briskowe ... bur.<br>
+
+" Jan. 11. Jane Briskowe ... bur.<br>
+
+" Jan. 13. Richard Foile ... bur.<br>
+
+" Jan. 20. Alice, d. of John Wotmor ... bap.<br>
+
+" Jan. 27. Alice, d. of Roger Jefferes ... bap.</p>
+
+
+<p>JOHN PIPER, Parson.<br>
+
+RICHARD PURSLOW, ROGER JEFFRRES, Churchwardens.</p>
+
+
+<p>1605, April 15. John Wyer, alias Gilbert, &amp; Anne Lane ... mar.<br>
+
+" Aug. 19. Thomas Bradshawe &amp; Alice Lewes ... mar.<br>
+
+" Sept. 25. Walter, s. of Richard Purslow ... bap.<br>
+
+" Dec. 22. Sarah, d. of William Jefferes ... bap.<br>
+
+" Feb. 16. Nathaniel, s. of John Piper, clerke ... bap.<br>
+
+" Mar. 21. Dorothya, base d. of Margery Pakeman, wid. ... bap.<br>
+
+1606, Mar. 25. John, s. of Nicolas Foile ... bap.<br>
+
+" July 7. Francis Pakeman &amp; Elizabeth Holland ... mar.<br>
+
+" July 27. Eudocia, d. of John Wynne ... bap.<br>
+
+" Dec. 17. William Jefferes ... bur.<br>
+
+" Feb. 25. John Walker ... bur.<br>
+
+1607, May 20. William, s. of William Wyer ... bap.<br>
+
+" June 4. The aforesaid William Wyer, the younger ... bur.<br>
+
+" Dec. 27. Samuel, s. of John Piper, clerke ... bap.<br>
+
+" Jan. 1. Philip, s. of William Davies ... bap.<br>
+
+" Feb. 14. Thomas, s. of John Wotmor ... bap.<br>
+
+" Feb. 21. Josias, s. of William Jefferes ... bap.</p>
+
+
+<p>317</p>
+
+
+<h4><a name="p008" id="p008">8 Shropshire Parish Registers. [1607</a></h4>
+
+<p>1607, Mar. 8. Richard Wynne ... bur.<br>
+
+1608, April 2. Edward Hulet &amp; Susan Northwod ... mar.<br>
+
+" April 11. John, s. of Roger Jefferes ... bap.<br>
+
+" May 25. German Bateman &amp; Katharine Davies ... mar.<br>
+
+" May 25. James Grove &amp;Anne Hodgkis ... mar.<br>
+
+" June 5. Susan, d. of John Wynne ... bap.<br>
+
+" July 1. Joan Levington ... bur.<br>
+
+" Sept. 14. The aforesaid Susan Wynne ... bur.<br>
+
+" Jan. 20. Margaret Jefferes ... bur.<br>
+
+1609, Nov. 5. Susan, d. of John Wynne ... bap.<br>
+
+" Feb. 18. Joyce, d. of Thomas Price ... bap.<br>
+
+" Mar. 12. John Whistones ... bur.</p>
+
+
+<p>JOHN PIPER, parson.<br>
+
+JOHN WYNNE, JOHN WOTMOR, Churchwardens.</p>
+
+
+<p>1610, June 21. A base s. of Joan Dawley ... bur.<br>
+
+" July 11. Dorothy Rainolds ... bur.<br>
+
+" July 11. Judith, d. of William Jefferes ... bap.<br>
+
+" July 29. Anne, d. of John Piper, clerke ... bap.<br>
+
+" Sept. 16. Jane, d. of John Wotmor ... bap.<br>
+
+" Oct. 2. Roger Jefferes &amp; Anne Wyer ... mar.<br>
+
+" Oct. 7. Elizabeth, d. of William Davies ... bap.<br>
+
+" Dec. 28. William Talbot ... bur.<br>
+
+1612, April 26. Francis, s. of John Overton ... bap.<br>
+
+" April 27. David, a base s. of Joan Lowe ... bur.<br>
+
+" May 2 9. Francis Overton, aforesaid ... bur.<br>
+
+" Oct. 11. Elizabeth, d. of John Wynne ... bap.<br>
+
+" Feb. 19. Richard Purslowe, esq. ... bur.<br>
+
+" Mar. 3. James Wynne ... bur.<br>
+
+1613, May 10. Jane Foile ... bur.<br>
+
+" May 13. Timothy, s. of John Piper, clerke ... bap.<br>
+
+" June 24. Anne, d. of John Overton ... bap.<br>
+
+" Dec. 10. Alice, a poor woman ... bur.<br>
+
+" Mar. 13. Francis, s. of John Wotmor ... bap.<br>
+
+1614, May 3. [blank] Rainolds ... bur.<br>
+
+" Jan. 11. Richard, s. of Richard Walker ... bap.<br>
+
+" Feb. 19. Mary, d. of Thomas Rainolds ... bap.<br>
+
+" Mar. 19. Gressam, s. of Rowland Williams ... bap.<br>
+
+1615, July 18. Alice Cooke ... bur.<br>
+
+" July 27. Margaret Jefferes ... bur.</p>
+
+
+<p>318</p>
+
+
+<h4><a name="p009" id="p009">1659] Sidbury. 9</a></h4>
+
+<p>1615, Sept. 17. John, s. of William Jefferes ... bap.<br>
+
+" Nov. 13. Lewes Howell &amp; Eleanor Falles ... mar.<br>
+
+" Jan. 14. Richard, s. of John Wynne ... bap.<br>
+
+" Jan. 16. Thomas Jenkin &amp; Joan Rainolds ... mar.<br>
+
+" Feb. 25. Theophilus, s. of John Piper, clerke ... bap.<br>
+
+1616, Aug. 8. Edward Overton ... bur.<br>
+
+" Oct. 20. Richard, s. of Thomas Jenkin ... bap.<br>
+
+" Dec. 28. Richard, a base s. of Mary Hemming ... bap.<br>
+
+" Jan. 13. John Wynne ... bur.<br>
+
+1617, Mar. 27. Joan Bright ... bur.<br>
+
+" April 3. Elizabeth Martin ... bur.<br>
+
+" Aug. 17. Frances, d. of John Wynne ... bap.<br>
+
+" Aug. 24. Joan, d. of John Overton ... bap.<br>
+
+" Dec. 7. Richard, s. of John Higley ... bap.<br>
+
+1618, May 7. Hugh Davies &amp; Dorothy Cocke ... mar.<br>
+
+" May 10. Susan, a base d. of Anne Farmer ... bap.<br>
+
+" Sept. 28. Anne Overton ... bur.<br>
+
+1619, Mar. 30. Beniamin, s. of John Piper, clerke ... bap.<br>
+
+" April 20. Anne Jefferes ... bur.<br>
+
+" May 27. Richard Sommer ... bur.<br>
+
+" Oct. 15. Richard Rainolds ... bur.<br>
+
+" Dec. 14. Dorothy Purslow ... bur.<br>
+
+" Mar. 10. Alice Jefferes ... bur.<br>
+
+1620, Aug. 27. Mary, d. of Robert Wynne ... bap.<br>
+
+" Feb. 25. Elizabeth, d. of Thomas Jenkin ... bap.<br>
+
+1621, Aug. 6. Elizabeth Walker ... bur.<br>
+
+" Oct. 28. Anne, d. of John Higley ... bap.<br>
+
+" Mar. 3. John, s. of John Piper, clerke ... bap.<br>
+
+1622, Nov. 5. Samuel Dunne ... bur.<br>
+
+" Jan. 19. George, s. of Robert Wynne ... bap.<br>
+
+1623, [blank]. Rowland, s. of Rowland Williams ... [P]</p>
+
+
+<p>[From this entry until May 23,1658, several leaves from the Register are missing.]</p>
+
+
+<p>1658, May 23. [missing] wife was ... born<br>
+
+" Aug. 16. Roger Jefferes ... bur.<br>
+
+" Feb. 2. William Benbowe &amp; Margaret Milman ... mar.<br>
+
+" Mar. 6. Joseph Churchman ... bur.<br>
+
+1659, May [blank]. Frances Dudlik &amp; Elizabeth Piper ... mar.<br>
+
+" May 1. Richard Walker, the elder ... bur.</p>
+
+
+<p>319</p>
+
+
+<h4><a name="p010" id="p010">10 Shropshire Parish Registers. [1659</a></h4>
+
+<p>1659, May 11. Mrs. Anne Wredenhall, widow ... died.<br>
+
+" Aug. 24. Purslowe, s. of Richard Creswell, esq., &amp; Mrs. Anne his wife ... bap.<br>
+
+" Mar. 24. John, s. of John Westwood &amp; Elizabeth ... born.<br>
+
+1660, June 15. Margaret Wynne, wid. ... bur.<br>
+
+" Sept. 18. Joan, d. of Richard Walker &amp; Joan ... bap.<br>
+
+" [blank] 20. Bridget Jefferis ... bur.<br>
+
+1652, June 24.. Richard, s. of Richard Creswell, esq., &amp; Anne ... bap.<br>
+
+" July 3. Richard, s. of Richard Wredenhall &amp; Elizabeth ... bap.<br>
+
+" Sept. 15. John, s. of John Yorke &amp; Anne ... bap.<br>
+
+" Nov. 9. Richard, s. of Francis Watmore &amp; Sarah ... bap.<br>
+
+" Dec. 26. George, s. of George Hotchkis &amp; Jane ... bap.</p>
+
+
+<p>WILL. CORFIELD, Curate.<br>
+
+TIMOTHY CHILDE, Churchwarden.</p>
+
+
+<p>1663, April 7. William, s. of William Rea &amp; Hannah ... bap.<br>
+
+" May 11. Humfrey Farmer &amp; Margaret Walker ... mar.<br>
+
+" July 2. Thomas, s. of Richard Creswell, esq., &amp; Anne ... bap.<br>
+
+" Nov. 1. Richard, s. of Richard Walker &amp; Joan ... bap.<br>
+
+" Jan. 30. Michael, s. of Richard Wredenhall &amp; Elizabeth ... bap.<br>
+
+" Feb. 11. Richard, s. of Richard Walker &amp; Joan ... bur.<br>
+
+" Mar. 9. Isabel, w. of Josias Jeffris ... bur.<br>
+
+1664, June 18. Thomas Squire &amp; Dorothy Simons ... mar.<br>
+
+" June 20. Nicolas, s. of Richard Voyle ... bur.<br>
+
+" Jan. 4. Edward, s. of William Rea &amp; Hannah ... bap.<br>
+
+" Feb. 20. Jane, d. of Richard Walker &amp; Joan ... bap.<br>
+
+1665, April 7. Elinor Churchman, wid. ... bur.<br>
+
+" April 20. William, s. of Josias Jeffris ... bur.<br>
+
+" April 25. Richard Reynolds &amp; Jane, d. of Richard Voyle, of the p. of Sidbury ... mar.<br>
+
+" April 28. Beniamin Child, p. Sidbury, &amp; Mary Grove, p. Stottesdon ... mar.<br>
+
+" April 29. Josias Jeffris &amp; Mary Davies, both p. of Sidbury ... mar.<br>
+
+" May 12. James Simms ... bur.<br>
+
+" July 20. Richard Bateman &amp; Jane Moor, both p. of Tasley, lic. ... mar.</p>
+
+
+<p>320</p>
+
+
+<h4><a name="p011" id="p011">1668] Sidbury. 11</a></h4>
+
+<p>1665, Sept. 4. Mrs Elianor Hanmer ... bur.<br>
+
+" Oct. 24. Elizabeth, d. of Richard Wredenhall &amp; Elizabeth ... bap.<br>
+
+" Feb. 5. Robert Hewes &amp; Susan Barker ... mar.<br>
+
+1666, April 16. A poor travelling man's child was ... bap.<br>
+
+" May 2. Hugh Morris &amp; Elizabeth Price, both of p. Sidbury ... mar.<br>
+
+" June 9. Mrs Margaret Hanmer ... bur.<br>
+
+" July 24. Mary, d. of John Westwood &amp; Elizabeth ... bap.<br>
+
+" Aug. 21. Michael, s. of Richard Wredenhall &amp; Elizabeth ... bur.<br>
+
+" Oct. 12. Anne Walker, wid. ... bur.<br>
+
+" Dec. 12. Jane, w. of John Sherring ... bur.<br>
+
+" Jan. 3. John, s. of John Child &amp; Elizabeth ... chr.<br>
+
+ and buried Feb. 3.<br>
+
+" Feb. 21. Richard Voyle ... bur.<br>
+
+" Mar. 11. David Thomas ... bur.<br>
+
+" Mar. 18. Jane, d. of John Yorke &amp; Anne ... bap.<br>
+
+1667, May 4. Michael Dunne ... bur.<br>
+
+" Sept. 10. George, s. of Josua Jefferies &amp; Mary ... bap.<br>
+
+" Nov. 2. Richard, s. of George Hotchkis, gent., &amp; Jane ... bur.<br>
+
+" Dec. 19. Richard, s. of Richard Walker &amp; Joan ... bap.<br>
+
+" Dec. 21. Anthony Surrill ... bur.<br>
+
+" Jan. 14. Richard Wredenhall, s. of Richard ... bur.<br>
+
+" Jan. 26. Joyce, d. of Thomas Wall &amp; Gertrude ... bap.<br>
+
+1668, Georgius Wynne &amp; Martha Ball, introivere sanctum matrimonij vinculum vicesimo sexto die Martij apud Quatford per CHRISTOPHERUM LAWSON, Artium Magistrum, presbyterum.<br>
+
+" April 19. Elizabeth, d. of Richard Wredenhall, gent., &amp; Elizabeth ... bur.<br>
+
+" April 20. Anne, d. of Richard Wredenhall, gent., &amp; Elizabeth ... bap.<br>
+
+" May 20. Thomas, s. of John Childe &amp; Elizabeth ... bap.<br>
+
+" June 13. William Rea &amp; Elizabeth Jeffris, both of p. of Sidbury ... mar.<br>
+
+" June 20. John Bursey, Rector of Sidbury ... bur.</p>
+
+
+<p>RI. EATON, Curate.</p>
+
+
+<p>321</p>
+
+
+<h4><a name="p012" id="p012">12 Shropshire Parish Registers. [1668</a></h4>
+
+<p>1668, Oct. 5. Anne, d. of John Sherwin &amp; Anne ... bap.<br>
+
+ Guilielmus Broughton, Clericus, in Artibus Magister, inductus fuit in realem &amp; corporalem possessionem Ecclesiae de Sudbury, Dioecese Hereford, per Edwardum Gouldney, Clericum, Rectorem de Billingsley, primo die Decembris. Testibus Richardo Eaton, Clerico, Johanne Sherwin.<br>
+
+" Mar. 18. Elianor Evans, a poor travelling woman, was ... bur.<br>
+
+1669, April 2. Priscilla, filia Georgij Wynne &amp; Martha uxoris eius ... bap.<br>
+
+" May 19. Arthurus Voyle, senior ... sep.<br>
+
+" June 29. Sarah, d. of Richard Wredenhall, gent., &amp; Elizabeth ... bap.<br>
+
+ &amp; ... bur. July 15.<br>
+
+" Oct. 28. Thomas Walker ... bur.<br>
+
+" Dec. 7. Alice, d. of John Sherwin &amp; Anne ... bap.<br>
+
+" Feb. 27. Martha, an illegitimate child, the d. of Mary Wilde ... bap.<br>
+
+1670, May 4. Rice Thomas &amp; Anne Potter ... mar.<br>
+
+" June 21. William, s. of John Child &amp; Elizabeth ... bap.<br>
+
+" July 9. Joseph Jeffris ... bur.<br>
+
+" July 10. Francis, s. of Robert Hare &amp; Joyce ... bap.<br>
+
+" Aug. 24. Deborah, d. of Richard Wredenhall, gent., &amp; Elizabeth ... bap.<br>
+
+" Sept. 11. Francis, s. of Francis Jenkin &amp; Joan ... bap.<br>
+
+" Oct. 2. Francis, s. of Robert Hare &amp; Joyce ... bur.<br>
+
+" Jan. 30. Mrs. Priscilla Maunsell, wid. ... bur.<br>
+
+" Jan. 30. Drusilla, d. of George Wynne &amp; Martha ... bap.</p>
+
+
+<p>JOSEPH WOOLLEY, Curate.<br>
+
+ROWLAND WILLIAMS, Churchwarden.</p>
+
+
+<p>1671, July 18. Robert, s. of John Wynne &amp; Margaret ... bap.<br>
+
+" Dec. 5. Francis, s. of Robert Hare &amp; Joyce ... bap.<br>
+
+" Feb. 19. Robert, s. of John Sherwin &amp; Anne ... bap.<br>
+
+" Mar. 11. John, s. of Francis Jenkin &amp; Joan ... bap.</p>
+
+
+<p>322</p>
+
+
+<h4><a name="p013" id="p013">1679] Sidbury. 13</a></h4>
+
+<p>1672, Jan. 28. Joyce, w. of Robert Hare ... bur.<br>
+
+1673, May 25. Robertus, f. Georgij Wynne &amp; Marthae ... bap.<br>
+
+" Sept. 5. Jane, d. of John Sherwin &amp; Anne ... bap.<br>
+
+" Sept. 22. Richard, s. of John Wynne &amp; Margaret ... bap.<br>
+
+1674, April 22. Nathaniel Donne ... died<br>
+
+" June 14. Richardus Owen ... sep.<br>
+
+" Sept. 19. Martha Baynam ... bur.<br>
+
+" Sept. 23. Mary, d. of Joseph Woolley, clerke, &amp; Mary ... bap.<br>
+
+" Oct. 10. Mr. John Potter &amp; Mrs. Joyce Berkly ... mar.<br>
+
+" Jan. 17. John, s. of Humfrey Butler &amp; Anne ... bap.<br>
+
+" Jan. 31. Thomas, s. of Robert Hare &amp; Frances ... bap.<br>
+
+1675, Oct. 3. Ursula, d. of George Wynne &amp; Martha ... bap.<br>
+
+" Oct. 29. Maria, f. Josephi Woolley &amp; Mariw sep.<br>
+
+" Dec. 14. Arthur Winwood, late of Ludlowe, co. Salop, gent., was buried in the Chauncell at Sidbury.<br>
+
+" Dec. 29. Joseph, s. of Joseph Woolley, clerke, &amp; Mary ... bap.<br>
+
+" Mar. 13. Alice, d. of Francis Jenkin &amp; Joan ... bap.<br>
+
+" Mar. 14. Hannah, d. of John Ockly &amp; Elianor ... bap.</p>
+
+
+<p>JOSEPH WOOLLEY, Curate.<br>
+
+MICHAEL BOLT, Churchwarden.</p>
+
+
+<p>1676, July 3. Ursula, d. of George Wynne &amp; Martha ... bur.<br>
+
+" July [blank]. Margery, w. of Thomas Lowe, late of Higley, gent. ... bur.<br>
+
+" Sept. 19. Edward, s. of John Wynne &amp; Margaret ... bap.<br>
+
+" Feb. 11. Mary, d. of Humfrey Butler &amp; Anne ... bap.<br>
+
+1677, May 17. John Morrise &amp; Rebecca Reice ... mar.<br>
+
+" July 1. William Shipman &amp; Mary Voyle ... mar.<br>
+
+" Oct. 9. Elizabeth, d. of John Oakeley &amp; Elianor ... bap.<br>
+
+" Oct. 22. Sarah, d. of Robert Hare &amp; Frances ... bap.<br>
+
+" Nov. 7. Mrs. Anne Purslowe, wid. ... bur.<br>
+
+" Mar. 10. Elizabeth, d. of Francis Jenkin &amp; Joan ... bap.<br>
+
+1678, Sept. 22. George, s. of John Wynne &amp; Margaret ... bap.<br>
+
+" Dec. 16. Elizabeth Jenkin ... bur.<br>
+
+" Feb. 16. Roger Wheler &amp; Mary Griffen ... mar.<br>
+
+1679, April 8. William, s. of John Okely &amp; Elianor ... bap.<br>
+
+" May 23. John Browne, gent. ... bur.<br>
+
+" Nov. 1. Frances, w. of Robert Hare ... bur.</p>
+
+
+<p>323</p>
+
+
+<h4><a name="p014" id="p014">14 Shropshire Parish Registers. [1679</a></h4>
+
+<p>1679, Dec. 3. Joshua, s. of Beniamin Baxter &amp; Elianor ... bap.<br>
+
+" Dec. 30. Thomas, s. of Richard Creswell, esq. ... bur.</p>
+
+
+<p>RALPH WOOLLEY, Curate.<br>
+
+ROWLAND WILLIAMS, Churchwarden.</p>
+
+
+<p>1680, Nov. 23. Thomas, s. of Francis Jenkin &amp; Joan bap.<br>
+
+" Jan. 1. Elianor Owens ... bur.<br>
+
+" Jan. 11. Eleanor, d. of John Okely &amp; Elianor ... bap.<br>
+
+1681, Sept. 29. Robert Hare ... bur.<br>
+
+" Jan. 22. Joshua, s. of Beniamin Baxter ... bur.<br>
+
+" Mar. 4.. Anna, d. of Beniamin Baxter &amp; Elianor ... born.<br>
+
+1682, Dec. 14. Purslowe, s. of Richard Creswell, esq. ... bur.<br>
+
+1683, May 27. Josias Jefferies ... bur.<br>
+
+" Aug. 30. John Okeley ... bur.<br>
+
+" Oct. 16. Jane, d. of John Okeley ... bur.<br>
+
+1685, Sept. 8. Beniamin, s. of Beniamin Baxter &amp; Elianor ... bap.<br>
+
+1687, Jan. 29. Frances, w. of George Hill ... bur.<br>
+
+" Feb. 1. John Vaughan, gent., &amp; Ellen Hotchkis ... mar.<br>
+
+" Feb. 24.. Elizabeth, d. of Beniamin Baxter &amp; Elianor ... bap.</p>
+
+
+<p>RALPH WOOLLEY; Curate.<br>
+
+BENIAMIN BAXTER, ARTHUR VOILE, Churchwardens.</p>
+
+
+<p>1688, Oct. 7. Richard Garbet, of Heighton in the p. of Stanton Lacy, &amp; Anne Hotchkis, of p. of Sidbury ... mar.<br>
+
+" Mar. 7. William [written over " Thomas " ] Lane &amp; Elizabeth Pugh, both of p. of Chelmarsh. ... mar.<br>
+
+1689, Sept. 24. John, s. of John Jones &amp; Margaret ... bap.<br>
+
+" Oct. 7. Richard, s. of Richard Garbet &amp; Anne ... bap.<br>
+
+ Rodulphus Woolley, Clericus, inductus fuit in realem &amp; corporalem possessionem Ecclesiae de Sidbury, per Johannem Burton, Vicarium de Higley, vicesimo septimo die Novembris. Testibus Josepho Woolley, Johanne Wynn, &amp; Michaele Bolt.</p>
+
+
+<p>324</p>
+
+
+<h4><a name="p015" id="p015">1695] Sidbury. 15</a></h4>
+
+<p>Memorandum. That on the first day of December Ralph Woolley, Rector of<br>
+
+Sidbury, read the Common Prayer according to the use of the Church of<br>
+
+England ; And in the presence of the Congregation did testify &amp; give his<br>
+
+unfeigned assent &amp; consent thereunto in the form &amp; words according to Law<br>
+
+in that case provided. Also on the said first day of December, he the said<br>
+
+Ralph Woolley, after the reading of the said Common Prayer, &amp;c., in the<br>
+
+parish Church of Sidbury, did read the whole book of Articles, commonly<br>
+
+called the Articles of Religion, in the presence of the whole Congregation.<br>
+
+Witnesses : John Wynn, Christopher Moore, Robert Wynn.</p>
+
+
+<p>1689, Feb. 11. John, s. of William Reynolds &amp; Jane ... bap.<br>
+
+1690, Oct. 30. Jane Jefferis, wid. ... bur.<br>
+
+" Nov. 30. Francis Watmore ... bur.<br>
+
+" Feb. 1. James Smith ... bur.<br>
+
+1691, April 21. Thomas Reynolds &amp; Dorothy Williams ... mar.<br>
+
+" April 26. Susanna, d. of John Jones &amp; Margaret ... bap.<br>
+
+" Feb. 4. Richardus Smith, de Brewood, in Comitatu Staffordiae, generosus, &amp; Katharina Kettilby,de parochia de Neene Savage in Comitatu Salopiae, in sancto matrimonij vinculo coniuncti sunt.<br>
+
+" Mar. 1. Dorothea, f. Thomae Reynolds &amp; Dorothea ... bap.<br>
+
+" Mar. 7. Mary Voile, wid. ... bur.<br>
+
+1692, Aug. 15. Richard Hamms, a wandering person ... bur.<br>
+
+" Aug. 18. Mrs Frances Winwood, spinster ... bur.<br>
+
+1693, Dec. 10. Amy, d. of John Jones &amp; Margaret ... bap.<br>
+
+" Dec. 28. Jane, d. of John Wall &amp; Mary ... bap.<br>
+
+" Jan. 17. Mary, w. of John Wall ... bur.<br>
+
+" Jan. 22. Thomas Jones, p. Stottesdon, &amp; Dorothy Seamore ... mar.<br>
+
+" Feb. 21. Joan, w. of Francis Jenkin ... bur.<br>
+
+1695, April 11. Humfrey Poulter, p. Stottesdon, &amp; Alice Jenken, p. Sidbury ... mar.<br>
+
+" April 25. Francis Holland, p. Stottesdon, &amp; Anne Sherwin, p. Sidhury ... mar.</p>
+
+
+<p>325</p>
+
+
+<h4><a name="p016" id="p016">16 Shropshire Parish Registers. [1695</a></h4>
+
+<p>1695, May 13. Sarah, d. of Edward Hotchkis &amp; Jane ... bap.<br>
+
+" Mar. 13. John, s. of Francis Holland &amp; Anne ... bap.<br>
+
+1696, May 3. Edward Pinches, p. Stottesdon, &amp; Alice Powell, p. Sidbury ... mar.<br>
+
+" May 29. Jane, d. of John Wall ... bur.<br>
+
+" June 14. William, s. of John Jones &amp; Anne ... bap.<br>
+
+" Feb. 15. Jane Simms, spinster ... bur.<br>
+
+1697, June 10. Christopher Moore &amp; Sarah Grove ... mar.<br>
+
+" Sept. 14. Richard, s. of Edward Hotchkis &amp; Jane ... bap.<br>
+
+" Nov. 6. Thomas Burgess ... bur.<br>
+
+" Nov. 13. Joan, w. of Michael Bolt ... bur.<br>
+
+" Mar. 20. Anne, d. of John Jones &amp; Anne ... bap.<br>
+
+1698, Nov. 6. Susanna Browne, an infant, of the p. of St. [blank] in Bridgnorth ... bur.<br>
+
+" Jan. 10. Jane Walker, sp. ... bur.<br>
+
+" Feb. 4. Sarah Walker, sp. ... bur.<br>
+
+1699, May 7. Richard Tolley, p. Stottesdon, &amp; Mary Hall, p. Sidbury ... mar.<br>
+
+1700, April 24. Edward Barret, a wandering person, ... bur. in Woollen. Affidavit was made the same day according to the Law in that case provided.<br>
+
+" June 9. Edward, s. of Edward Hotchkis &amp; Jane ... bap.<br>
+
+" June 10. The same Edward ... bur.<br>
+
+" Nov. 27. Margaret, d. of John Jones &amp; Anne ... bap.<br>
+
+" Feb. 27. Elizabeth Dewxell ... bur.<br>
+
+" Mar. 11. Christopher Moore ... bur.<br>
+
+1701, May 22. Richardus Starie, de parochia de Neene Sollers, &amp; Drusilla Wynn, de parochia de Sidbury, introivere sanctum matrimonij vinculum.<br>
+
+" Feb. 1. Thomas, a base s. of Mary Owen ... bap.<br>
+
+1702, Sept. 4. Martha, w. of George Wynne ... bur.<br>
+
+" Sept. 24. Thomas Bromley ... bur.<br>
+
+" Sept. 29. Richard, s. of Richard Milward &amp; Elianor ... bap.<br>
+
+" Mar. 24. David James ... bur.<br>
+
+1703, April 17. Edward Millward &amp; Mary Butler ... mar.<br>
+
+" Jan. 30. Ursula, a base d. of Bridget Townsend ... bap.<br>
+
+1704, May 5. Samuel Clemson ... bur.<br>
+
+" May 29. Mary Nash, of p. of Cainham, widow ... bur.</p>
+
+
+<p>326</p>
+
+
+<h4><a name="p017" id="p017">1710] Sidbury. 17</a></h4>
+
+<p>1704, June 30. William &amp; Mary, s. &amp; d. of William Broughton &amp; Mary ... bap.<br>
+
+" July 22. Charles Hinksman, Rector of Aston Botterell, clerke, &amp; Margaret Kynnersley, of p. of Stottesdon ... mar.<br>
+
+" July 31. George Wynne ... bur.<br>
+
+" Aug. 7. Jane Bolt ... bur.<br>
+
+" Sept. 1. Mary, d. of Edward Millward &amp; Mary ... bap.<br>
+
+" Dec. 27. Michael Bolt ... bur.<br>
+
+" Jan. 16. Mary, d. of Richard Millward &amp; Elianor ... bap.<br>
+
+" Mar. 18. Mary, a natural] d. of Anne Doughty ... bap.<br>
+
+" Mar. 21. The same Mary was ... bur.<br>
+
+1705, June 16. Thomas Thomas ... bur.<br>
+
+" Oct. 5. Anne, d. of John Jones &amp; Anne ... bur.<br>
+
+" Nov. 27. Margaret, w. of John Wynne ... bur.<br>
+
+" Nov. 28. Margaret, d. of William Hayward &amp; Anne ... bap.<br>
+
+" Dec. 21. Edward Morris ... bur.<br>
+
+" Jan. 16. Anne Sowthall ... bur.<br>
+
+" Feb. 4. Anne, w. of Richard Creswell, esq. ... bur.<br>
+
+" Feb. 11. Richard, s. of William Reynolds &amp; Joyce ... bap.<br>
+
+" Feb. 12. Elizabeth, d. of Edward Millward &amp; Mary ... bap.<br>
+
+1706, Mar. 31. John, s. of William Broughton &amp; Mary ... bap.<br>
+
+" June 16. Mary, d. of Richard Shrawley &amp; Elizabeth ... bap.<br>
+
+1707, Sept. 10. Elizabeth, w. of Richard Shrawley ... bur.<br>
+
+" Sept. 17. Elianor, d. of John Jones &amp; Anne ... bap.<br>
+
+" Feb. 25. Richard Creswell, esq. ... bur.<br>
+
+" Mar. 12. Elianor, d. of William Hayward &amp; Anne ... bap.<br>
+
+1708, Sept. 17. Lucy Williams, wid. ... bur.<br>
+
+" Jan. 21. Jane Hare, wid. ... bur.<br>
+
+" Feb. 21. John, s. of Francis Fosbrook &amp; Mary ... bap.<br>
+
+" Mar. 13. Anne, d. of Edward Beaumont &amp; Mary ... bap.<br>
+
+1709, Aug. 7. Elizabeth, d. of George Jeffries &amp; Elizabeth ... bap.<br>
+
+" Aug. 16. Edward, s. of Edward Milward &amp; Mary ... bap.<br>
+
+" Oct. 22. John Thomas ... bur.<br>
+
+1710, Aug. 9. Gervase Scrope, of Cockrington, co. Lincoln, esquire, &amp; Elizabeth Creswell, of Sudbury, co. Salop, spinster ... mar.<br>
+
+" Oct. 24. Richard E[blank], s. of Richard Creswell, the younger, esquire, &amp; Elizabeth ... bap,<br>
+
+" Dec. 14. John Jones ... bur.</p>
+
+
+<p>327</p>
+
+
+<h4><a name="p018" id="p018">18 Shropshire Parish Registers. [1710</a></h4>
+
+<p>1710, Dec. 27. Elizabeth, d. of Rowland Williams, the younger, &amp; Elizabeth ... bur.<br>
+
+" Dec. 28. Anne Jones, wid. ... bur.<br>
+
+" Feb. 2. Elizabeth, d. of William Semor &amp; Anne ... bap.<br>
+
+" Feb. 4. The same Elizabeth was ... bur.<br>
+
+1711, April 29. Mary, d. of William Hayward &amp; Anne<br>
+
+" June 4. Adrian, s. of Gervase Scrope, esquire, &amp; Elizabeth ... bap.<br>
+
+" Dec. 7. Thomas, s. of William Semor &amp; Anne ... bur.<br>
+
+" Jan. 26. John, s. of Edward Milward &amp; Mary ... bap.<br>
+
+1712, June 8. Mary, d. of George Jeffries &amp; Elizabeth ... bap.<br>
+
+" June 12. Richard Walker ... bur.<br>
+
+" June 27. Martha Reynolds ... bur.<br>
+
+" Aug. 10. Martha, d. of John Reynolds &amp; Margaret ... bap.<br>
+
+" Nov. 12. Thomas Palmer, p. of Wheathill, &amp; Elizabeth Hawkins, p. of Sudbury ... mar.<br>
+
+" Jan. 1. Joseph, s. of William Semor &amp; Anne ... bap.<br>
+
+" Feb. 19. Joan Walker, wid. ... bur.<br>
+
+1713, Aug. 2. Thomas, s. of Richard Amias &amp; Elizabeth ... bap.<br>
+
+" Nov. 12. Mary Williams, of Overton, in the p. of Stottesdon ... bur.<br>
+
+1714, June 11. Elizabeth, d. of William Hayward &amp; Anne ... bap.<br>
+
+" Dec. 18. John Reynolds ... bur.<br>
+
+" Feb. 17. John Wynn ... bar.<br>
+
+1715, Mar. 28. Anne, d. of George Jeffries &amp; Elizabeth ... bap.<br>
+
+" June 5. Arthur Voyle ... bur.<br>
+
+" June 6. John, s. of John Reynolds, deceased, &amp; Margaret ... bap.<br>
+
+" Feb. 2. Francis Jenkin ... bur.<br>
+
+" Feb. 5. Richard, s. of Richard Amias &amp; Elizabeth ... bap.<br>
+
+1716, April 26. Edward Reynolds, p. Stottesdon, &amp; Mary Francis, p. Sudbury ... mar.<br>
+
+" July 17. Richard, s. of Richard Amias, aforesaid ... bur.<br>
+
+" Sept. 16. Sarah, a natural d. of Mary Higs ... bap.<br>
+
+" Sept. 25. John, s. of Rowland Williams &amp; Elizabeth ... bap.<br>
+
+" Oct. 23. Richard Hammond &amp; Elizabeth Jenkin ... mar.<br>
+
+1717, June 23. George Vaughan &amp; Theophila Jones, both of the p. of Ludlow ... mar.<br>
+
+" June 23. John Wilden, p. Chetton, &amp; Helena Vaughan, p. Aston Botterell ... mar.</p>
+
+
+<p>328</p>
+
+
+<h4><a name="p019" id="p019">1738] Sidbury. 19</a></h4>
+
+<p>1717, July 4. Helena, w. of Ralph Woolley, clerk, Rector of Sudbury ... bur.<br>
+
+" Sept. 20. William, s. of William Perry &amp; Margaret ... bap.<br>
+
+" Nov. 24. Margaret, d. of Thomas Kirkham &amp; Susanna ... bap.</p>
+
+
+<p>[On the inside of the cover is written the following.]</p>
+
+
+<p>This Copy of the Old Register of the Parish of Sidbury was given to me in<br>
+
+the year 1852 by Dr. Rowley, then Rector of Middleton Scriven, and formerly<br>
+
+Curate of this Parish, who said it was found not long previous in his<br>
+
+house, in an old box, and that he had no recollection of having seen it<br>
+
+until it was so found. It is evidently a Copy of the Old Original Register,<br>
+
+and contained when delivered to me only sixteen leaves, or thirty-two<br>
+
+pages. I immediately, on seeing it, pointed out the deficiency of four<br>
+
+leaves between 1623 &amp; 1659, and again another deficiency after 1717 at the<br>
+
+end, and have since endeavoured, but without success, to recover the lost<br>
+
+portions. Of the Original nothing is known. August 12, 1853.</p>
+
+
+<p>R. P. THURSFIELD.</p>
+
+
+<a name="vII" id="vII"></a>
+<p>VOLUME II.</p>
+
+
+<p>[On cover.]</p>
+
+
+<p>SIDBURY REGISTER, 1752.</p>
+
+
+<p>William Hale, A M., Chaplain to the Right Honble Richard Earle of Anglesey,<br>
+
+was inducted into the reall actuall and corporall possession of the Rectory<br>
+
+of the Parish Church of Sidbury, with all its rights, members, &amp;<br>
+
+appertenances, this tenth day of June, 1758, by me<br>
+
+ANDREW BALDWIN, Rector of Coreley &amp; Sylvington, in the presence of<br>
+
+JACOB SMITH, WM. BARKER, WM. BARKER, Churchwardens.</p>
+
+
+<p>1731, Sept. 15. Elizabeth, d. of John &amp; Sarah Forsbrook ... born.<br>
+
+1735, Sept. 22. Anne, d. of John &amp; Sarah Forsbrook ... born.<br>
+
+1737, Jan. 15. Susanah, d. of William &amp; Elizabeth Barker ... born.<br>
+
+1738, [blank]</p>
+
+
+<p>329</p>
+
+
+<h4><a name="p020" id="p020">20 Shropshire Parish Registers. [1739</a></h4>
+
+<p>1739, April 22. William, s. of William &amp; Elizabeth Barker ... born.<br>
+
+" Nov. 24. John, s. of John &amp; Sarah Forsbrook ... born.<br>
+
+1740, [blank]<br>
+
+1741, Feb. 17. Sarah, d. of William &amp;Elizabeth Barker ... born.<br>
+
+1742, Mar. 19. William, s. of Thomas &amp; Margaret Pugh ... born.<br>
+
+" June 9. Richard, s. of John Lewis &amp; Martha ... bur.<br>
+
+" June 25. Elizabeth Baylis, wid., of p. of Stottesdon ... bur.<br>
+
+" Nov. 23. Sarah, d. of Thomas Russell &amp; Abigail ... bap.<br>
+
+" Feb. 17. Thomas, s. of Thomas Rowley &amp; Elizabeth ... bap.<br>
+
+" Mar. 20. William, s. of Thomas Pugh &amp; Margarett ... bap.<br>
+
+1743, Mar. 27. Thomas Dunstan,ofp.ofMiddleton Scriven ... bur.<br>
+
+" July 13. George, s. of George &amp; Sarah Cole ... bap.<br>
+
+" Oct. 10. Edward Hitchcott &amp; Dorothy Wood ... mar.<br>
+
+" Oct. 15. Joan Sheward, wid., of p. of Stottesdon, aged 92 ... bur.<br>
+
+" Jan. 20. Dorothy, w. of Thomas Powell ... bur.<br>
+
+" Feb. 23. Francis Tomkiss, wid. ... bur.<br>
+
+" Feb. 25. Phebe, w. of Robert Lawley ... bur.<br>
+
+1744, June 25. Margaret, d. of Thomas &amp; Margaret Pugh ... born.<br>
+
+" April 29. Allen, s. of Thomas Hammond &amp; Eliza ... bap.<br>
+
+ &amp; ... bur. May 3.<br>
+
+" Aug. 22. Eliza Wood, of p. of Sharhill, co. Stafford ... bur.<br>
+
+" Feb. 13. Elizabeth, w. of Rowland Williams, p. of Stottesden [?] ... bur.<br>
+
+" Feb. 25. John Keen, of p. of ye Rock, &amp; Elizabeth Lewis, of this p. ... mar.<br>
+
+1745, April 15. Thomas, s. of Thomas &amp; Elizabeth Hammons ... bap.<br>
+
+" July 23. Margaret, d. of Thomas Pugh &amp; Margarett ... bap.<br>
+
+" Aug. 23. Margaret, d. of Thomas Baylis &amp; Elisa, born Sept. 11 [sic]. . . ... bap.<br>
+
+" Sept. 29. Eleanor, d. of Thos. Rowley &amp; Elisa ... bap.<br>
+
+" Nov. 26. John Fowler &amp; Mary Choloner ... mar.<br>
+
+" Dec. 11. Ann Southall ... bur.<br>
+
+" Dec. 13. Thomas, s. of Thomas Hircombe &amp; Sarah ... bap.<br>
+
+" Feb. 10. Hannah, d. of Thomas Russell &amp; Abigail ... bap.<br>
+
+" Mar. 10. Elisa., d. of Thomas &amp; Eliza. Wyer ... bap.<br>
+
+1746, Dec. 12. Thomas, s. of Thomas &amp; Sarah Kirkham ... born.<br>
+
+1747, [blank.]<br>
+
+1748, Aug. 16. Elizabeth, d. of William &amp; Anne Amies ... born.</p>
+
+
+<p>330</p>
+
+
+<h4><a name="p021" id="p021">1756] Sidbury. 21</a></h4>
+
+<p>1748, Sept. 10. Richard, s. of Thomas &amp; Elizabeth Hammonds ... bap.<br>
+
+1749, Aug. 21. Sarah, d. of Thomas &amp; Sarah Kirkham ... born<br>
+
+" Dec. 13. Thomas, s. of Jacob &amp; Margery Smith ... bap.<br>
+
+1750, June 5. Margaret, d. of Thomas &amp; Elizabeth Rowley ... bap.<br>
+
+" June 22. Anne, d. of Solomon &amp; Mary Wilks ... bap.<br>
+
+" June 26. Margaret, w. of Thomas Pugh ... bur.<br>
+
+1751, Mar. 31. Mary, d. of Jacob &amp; Margery Smith ... bap.<br>
+
+" Sept. 15. Margery, d. of Thomas &amp; Elizabeth Hammond ... bap.<br>
+
+" Nov. 3. Jane, d. of Solomon &amp; Mary Wilks ... bap.</p>
+
+
+<p>According to the Act of Parliament, 1752, New Style.</p>
+
+
+<p>1752, N.S., Feb. 23. Thomas, s. of Robert &amp; Mary Reece ... bap.<br>
+
+" May 29. William, s. of Thomas 8z Elizabeth Wier ... bap.<br>
+
+" May 31. Jacob, s. of Jacob &amp; Margery Smith ... bap.<br>
+
+" Aug. 23. Thomas Powell ... bur.<br>
+
+" Oct. 1. Elizabeth, d. of Thomas &amp; Sarah Kirkham ... bap.<br>
+
+" Dec. 4. Jacob, s. of Jacob &amp; Margery Smith ... bur.<br>
+
+1753, N.S., Jan. 4. Thomas, s. of Thomas &amp; Elizabeth Francis ... bap.<br>
+
+" Mar. 18. Mary, d. of Solomon &amp; Mary Wilks ... bap.<br>
+
+" June 22. Edward Wynne ... bur.<br>
+
+1754, July 21. Elizabeth, d. of Robert &amp; Mary Reece ... bap.<br>
+
+" Aug. 18. Jacob Child, s. of Jacob &amp; Margery Smith ... bap.<br>
+
+" Sept. 29. Mary, d. of Thomas &amp; Mary Child ... bap.<br>
+
+" Oct. 1. Mary, d. of Thomas &amp; Mary Child ... bur.<br>
+
+" Aug. 26. Susannah, d. of John &amp; Mary Elcock ... bap.</p>
+
+
+<p>JOHN REYNOLDS, Curate.<br>
+
+THOMAS CHILD &amp; JOHN ELCOCK, Churchwardens.</p>
+
+
+<p>1755, Feb. 11. Joseph, s. of John &amp; Martha Edwards ... bap.<br>
+
+" Mar. 2. Joseph, s. of John &amp; Martha Edwards ... bur.<br>
+
+" Mar. 16. John, s. of Francis &amp; Elizabeth Francis ... bap.<br>
+
+" July 13. Elizabeth, d. of Solomon &amp; Mary Wilks ... bap.<br>
+
+" Dec. 25. John &amp; Mary, s. &amp; d. of Samuel &amp; Martha Kirkham ... bap.<br>
+
+1756, Mar. 7. Mrs Catherine Farmer, of Bridgnorth ... bur.<br>
+
+" May 2. Mrs Smith, from Warwick ... bur.<br>
+
+" June 5. Amia Jones ... bur.</p>
+
+
+<p>331</p>
+
+
+<h4><a name="p022" id="p022">22 Shropshire Parish Registers. [1756</a></h4>
+
+<p>1756, Sept. 11. Benjamin, s. of John &amp; Mary Elcock ... bap.<br>
+
+" Nov. 24. Mary, d. of Thos. &amp; Elizabeth Pugh ... bap.</p>
+
+
+<p>WILLIAM HALE, Rector.<br>
+
+[blank], Churchwardens.</p>
+
+
+<p>1757, May 28. Richard Wynne, of p. of Stoddesdon ... bur.<br>
+
+" June 3. Eliz. Hammond ... bur.<br>
+
+" June 11. Ann, d. of John &amp; Sarah Forsbrook ... bur.<br>
+
+" June 12. William, s. of Wm. Davis &amp; Martha ... bap.<br>
+
+" Dec. 4. John, s. of Arthur Trow &amp; Mary ... bap.<br>
+
+1758, Jan. 8. Mary, base born d. of Jane Filpot ... bap.<br>
+
+" Jan. 13. Eliz., d. of Tho. Pugh &amp; Eliz. ... bap.<br>
+
+" Jan. 11. Mary, d. of John &amp; Sarah Fosbrook ... bur.<br>
+
+" Jan. 15. Thomas Booten ... bur.<br>
+
+" April 21. Elizabeth Hanmons ... bur.<br>
+
+" May 18. Thomas Scoltock, senr. ... bur.<br>
+
+" May 22. Sarah, d. of Jacob &amp; Margery Smith ... bap.<br>
+
+" June 28. John Harris ... bur.<br>
+
+" Nov. 19. Richard, s. of Samuel &amp; Martha Kirkham ... bap.<br>
+
+" Nov. 26. Mary Millard ... bur.</p>
+
+
+<p>WM. HALE, Rector.<br>
+
+THOS. CHILD &amp; JOHN FOSBROKE, Churchwardens.</p>
+
+
+<p>1759, April 22. Robert, s. of Robt. &amp; Mary Rees ... bap.<br>
+
+" June 17. Susan, d. of Thomas &amp; Sarah Kirkham ... bap.<br>
+
+" Aug. 8. Thos., s. of Thomas &amp; Elizabeth Pugh ... bap.<br>
+
+" Oct. 28. Richard, s. of Mary Downton, illegitimate ... bap.</p>
+
+
+<p>EDM. PRYCE, Curate.<br>
+
+JACOB SMITH, Ch:wardens.</p>
+
+
+<p>1760, May 26. Sarah, d. of Elizabeth Kirkham, a base child ... bap.<br>
+
+" May 19. William Owens, otherwise Roberts, &amp; Mary Jones, both of this p. ... mar.<br>
+
+" June 24. Margaret, d. of Thomas Pugh ... bur.<br>
+
+" July 6. Benjamin, s. of Samuel &amp; Martha Kirkham ... bap.<br>
+
+1751, Feb. 2. Richard Wheeler, p. Kinlet, &amp; Elizabeth Barker, of the p., lic. ... mar.<br>
+
+" Mar. 3. William, s. of William &amp; Mary Owens, otherwise Roberts ... bap.<br>
+
+" Mar. 10. George, s. of Jacob &amp; Margaret Smith ... bap.<br>
+
+" Aug. 9. Sarah, d. of Thomas &amp; Elizabeth Pugh ... bap.<br>
+
+" Oct. 4. Mary, w. of Thomas Childes ... bur.</p>
+
+
+<p>332</p>
+
+
+<h4><a name="p023" id="p023">1766] Sidbury. 23</a></h4>
+
+<p>1761, Nov. 9. Edward Smith, p. Aston Bottrell, &amp; Mary Wall, of this p. ... mar.</p>
+
+
+<p>JOHN PURCELL, curate. [Signs to 1772.]</p>
+
+
+<p>1762, Feb. 14. Edward Milward ... bur.<br>
+
+" July 16. Elizabeth, w. of William Longmore, of p. of Alveley ... bur.<br>
+
+" Nov. 24. Margaret, d. of Thomas &amp; Elizabeth Pugh ... bap.<br>
+
+" Nov. 24. Ann, d. of William &amp; Isabel Barker ... bap.<br>
+
+" Dec. 29. William, s. of Joseph &amp; Eleanor Jukes, of p. of Stotesdon ... bap.<br>
+
+1763, Mar. 15. Jane, d. of Hercules &amp; Sarah Lane ... bap.<br>
+
+" June 29. Benjomin, s. of Samuel &amp; Martha Kirkham ... bur.<br>
+
+" July 6. Martha, w. of Samuel Kirkham ... bur.<br>
+
+" July 24. Thomas, s. of Thomas &amp; Jone Massey ... bap.<br>
+
+" Aug. 4. Sarah, d. of Elizabeth Kirkham ... bur.<br>
+
+" Sept. 26. Thomas Childes &amp; Amy Ryder, both of this p., lic. ... mar.<br>
+
+" Oct. 19. John Fostbrook ... bur.<br>
+
+1764, Feb. 26. Mary, d. of John &amp; Sarah Fostbrook ... bur.<br>
+
+" May 8. John Jones &amp; Sarah Butcher, both of this p. ... mar.<br>
+
+" May 9. James Cartwright, p. Much Wenlock, &amp; Sarah Hand, of this p. ... mar.<br>
+
+" July 31. George, s. of Thomas &amp; Amy Childs ... bap.<br>
+
+" Sept. 23. John, s. of William &amp; Mary Owens, otherwise Roberts ... bap.<br>
+
+" Nov. 21. Ann, d. of Thomas &amp; Elizabeth Pugh ... bap.<br>
+
+1765, Jan. 15. Mary, d. of William &amp; Isabell Barker ... bap.<br>
+
+" April 21. Sarah, base d. of Elizabeth Kirkham ... bap.<br>
+
+" July 28. Elizabeth, d. of John &amp; Sarah Jones ... bap.<br>
+
+" Sept. 8. Mary, d. of Thomas &amp; Amy Childs ... bap.<br>
+
+1766, Jan. 19. Mary, d. of William &amp; Mary Owens, otherwise Robertts ... bap.<br>
+
+" Jan. 20. John Brown ... bur.<br>
+
+" Feb. 21. Mary, d. of Thomas &amp; Sarah Kirkham ... bap.<br>
+
+" April 13. James, son of Thomas &amp; Jone Massey ... bap.<br>
+
+" Sept. 29. William Gough, p. Chelmarsh, &amp; Martha Bagley, of this p. ... mar.<br>
+
+" Oct. 2. Thomas Pugh ... bur.<br>
+
+" Oct. 19. William, s. of Thomas &amp; Amy Childes ... bap.</p>
+
+
+<p>333</p>
+
+
+<h4><a name="p024" id="p024">24 Shropshire Parish Registers. [1766</a></h4>
+
+<p>1766, Nov. 16. Richard Yates, of this p., &amp; Elizabeth Wainwright, p. of Middleton Scrivens, lic. ... mar.<br>
+
+" Dec. 3. Elizabeth, d. of John &amp; Sarah Fostbrook ... bap.<br>
+
+" Dec. 27. Hannah, d. of Elizabeth Pugh, wid. ... bap.<br>
+
+1767, Jan. 27. Sarah, d. of William &amp; Isabel Barker ... bap.<br>
+
+" May 7. Samuel Filpot, p. Morvel, &amp; Ann Williams, of this parish ... mar.<br>
+
+" July 26. William, s. of Mr. Jacob &amp; Margaret Smith ... bap.<br>
+
+1768, Jan. 28. Elizabeth, d. of Thomas Kirkham ... bur.<br>
+
+" May 31. Ann, d. of Thomas &amp; Amy Childes ... bap.<br>
+
+" Aug. 14. Ann, d. of John &amp; Sarah Jones ... bap.<br>
+
+" Nov. 24. Thomas, the base s. of Catherine Powel ... bap.<br>
+
+ and was ... bur. Nov. 25.<br>
+
+7769, Feb. 21. William, s. of William &amp; Isabel Barker ... bap.<br>
+
+" Mar. 27. John, s. of John &amp; Sarah Fostbrook ... bap.<br>
+
+1770, Sept. 29. Samuel Kirkham &amp; Dorothy Williams, both of this p. ... mar.<br>
+
+" Dec. 2. Joseph, s. of Samuel &amp; Dorothy Kirkham ... bap.</p>
+
+
+<p>JOHN PURCELL, Rector.</p>
+
+
+<p>1771, Jan. 22. John, s. of William &amp; Isabel Barker ... bap.<br>
+
+" Feb. 22. Richard, base s. of Catherine Powel ... bap.<br>
+
+ and was ... bur. April 7.<br>
+
+" Mar. 20. John, s. of John Fostbrook ... bur.<br>
+
+" Sept. 29. John, s. of John &amp; Sarah Jones ... bap.<br>
+
+1772, Jan. 5. John, s. of John &amp; Sarah Fostbrook ... bap.<br>
+
+" Jan. 9. Edward, s. of Edward &amp; Mary Powel ... bap.<br>
+
+ and ... bur. Jan. 12.<br>
+
+" April 30. Mr. Thomas Childs ... bur.<br>
+
+" May 6. Shusan Kirkham ... bur.<br>
+
+" Nov. 29. Elizabeth, d. of William &amp; Isabel Barker ... bap.<br>
+
+" Dec. 1. Thomas, s. of Edward &amp; Mary Powel ... bap.<br>
+
+ and ... bur. ye 3rd.<br>
+
+1773, Jan. 31. Edward Hitchcok ... bur.<br>
+
+" April 4. Robert, s. of John &amp; Mary Lawley ... bap.<br>
+
+" Aug. 9. Benjamin Wellings &amp; Elizabeth Wyer, both of this p., lic. ... mar.<br>
+
+" Aug. 22. Mary, d. of Wm. &amp; Martha Davies, of p. of Stottesdon ... bap.<br>
+
+" Sept. 5. George, s. of Samuel &amp; Dorothy Kirkham, of p. of Middleton Scrivens ... bap.</p>
+
+
+<p>334</p>
+
+
+<h4><a name="p025" id="p025">1779] Sidbury. 25</a></h4>
+
+<p>1773, Nov. 7. Sarah, d. of Wm. &amp; Mary Owens ... bap.<br>
+
+" Nov. 7. Wm. Pugh &amp; Eleanor Rowley, both of this p. ... mar.</p>
+
+
+<p>JOHN PURCELL, Rector.</p>
+
+
+<p>1774, Jan. 30. Jane Scaddock ... bur.<br>
+
+" Mar. 20. Margerey, w. of Mr. Jacob Smith ... bur.<br>
+
+" April 19. Elizabeth, d. of Edward &amp; Mary Powel ... bap.<br>
+
+" April 19. Margaret, d. of Thos. &amp; Jane Massey ... bap.<br>
+
+" Aug. 9. Elizabeth Kirkham ... bur.<br>
+
+" Aug. 9. Betty, d. of the above Elizabeth Kirkham ... bap.<br>
+
+" Aug. 31. Mary, d. of William &amp; Eleanor Pugh ... bap.<br>
+
+" Sept. 11. Nancy, d. of John &amp; Elizabeth Tedstil ... bap.<br>
+
+" Sept. 18. Jane, d. of Richd. &amp; Ann Cox ... bap.<br>
+
+" Sept. 25. Mary, d. of John &amp; Sarah Jones ... bap.</p>
+
+
+<p>[The last ten entries are repeated on the next page, and afterwards erased.]</p>
+
+
+<p>1775, Jan. 1. Thomas, s. of William &amp; Isabel Barker ... bap.<br>
+
+" April 23. Eleanor, d. of John &amp; Mary Lawley ... bap.<br>
+
+" May 4. Mary, w. of Thomas Reece, of p. of Stotesdon ... bur.<br>
+
+1776, May 19. Thomas, s. of Edward &amp; Mary Powel ... bap.<br>
+
+1777, Feb. 25. William, s. of John &amp; Sarah Fosbrook ... bap.<br>
+
+" Mar. 5. Mary, d. of John &amp; Elizabeth Tedstil ... bap.<br>
+
+" Mar. 31. Richd. Radnor &amp; Ann Reynold, both of this p. ... mar.<br>
+
+" May 25. John, s. of John &amp; Mary Lawley ... bap.<br>
+
+" May 29. Henry Page &amp; Amy Childe, both of this p., ... mar.<br>
+
+" Oct. 5. Thomas, s. of Henry &amp; Amy Page ... bap.<br>
+
+" Nov. 9. John, s. of John &amp; Sarah Jones ... bap.</p>
+
+
+<p>JOHN PURCELL, Rector.</p>
+
+
+<p>1778, Aug. 4. Mary, d. of Edward &amp; Mary Powel ... bap.<br>
+
+" Sept. 28. Elizabeth, d. of William &amp; Eleanor Pugh ... bap.<br>
+
+" Oct. 25. Thomas, s. of William &amp; Isabel Barker ... bur.</p>
+
+
+<p>JOHN PURCELL, Curate.</p>
+
+
+<p>1779, Jan. 31. John, s. of Richard &amp; Shusan Jones ... bap.<br>
+
+" April 24. Thomas Scoddock ... bur.<br>
+
+" Nov. 12. John, s. of John &amp; Sara Jones ... bur.<br>
+
+" Dec. 20. Margaret, d. of John &amp; Elizabeth Tedstil ... bap.</p>
+
+
+<p>JOHN PURCELL, Curate.</p>
+
+
+<p>335</p>
+
+
+<h4><a name="p026" id="p026">26 Shropshire Parish Registers. [1780</a></h4>
+
+<p>1780, May 14. William, s. of John &amp; Mary Lawley ... bap.<br>
+
+" Aug. 28. Sarah, d. of Edward &amp; Mary Powel ... bap.<br>
+
+" Aug. 30. Edward, s. of John &amp; Sarah Fosbrook ... bap.<br>
+
+" Dec. 31. Edward, s. of Henry &amp; Amy Page ... bap.</p>
+
+
+<p>JOHN PURCELL, Rector.</p>
+
+
+<p>1781, Jan. 5. Sarah, d. of Allen &amp; Mary Rowley ... bap.<br>
+
+" May 2. John Morgan ... bur.<br>
+
+1782, Feb. 25. Elizabeth Barker ... bur.<br>
+
+" July 7. Thomas, s. of David &amp; Susan Jones ... bap.<br>
+
+" Sept. 17. Catharine Mumford ... bur.<br>
+
+" Sept. 22. Elizabeth Pugh ... bur.<br>
+
+" Dec. 1. John, s. of Sarah Guest, a base childe ... bap.<br>
+
+" Dec. 15. Letitia, d. of Richard &amp; Susanna Jones ... bap.<br>
+
+1783, Mar. 11. Ann, d. of Thomas &amp; Amy Childe ... bur.<br>
+
+" Mar. 14. Elizabeth Brown ... bur.<br>
+
+" April 5. Mary Lucas ... bur.<br>
+
+" April 6. Mary, d. of Mary Lucas ... bap.<br>
+
+" July 6. Edward, s. of John &amp; Mary Lawley ... bap.<br>
+
+1784, April 9. Mary, d. of Sarah Painter, a base child, paupr. ... bap.<br>
+
+" April 18. William Barker ... bur.<br>
+
+" April 25. Jane, d. of William &amp; Mary Botwood ... bap.<br>
+
+" Oct. 7. Elizabeth Milward, paupr. ... bur.</p>
+
+
+<p>Exd. W. H.</p>
+
+
+<p>1785, Feb. 7. Sarah, d. of Elizabeth Hooper, a base child, pr. ... bap.<br>
+
+" Mar. 21. Sarah Hooper, pr. ... bur.<br>
+
+" April 10. Thomas, s. of Edward &amp; Martha Berry ... bap.<br>
+
+1786, Feb. 12. Sarah Fosbrook ... bur.<br>
+
+" June 4. George, s. of John &amp; Mary Lawley ... bap.<br>
+
+" July 9. Mary, d. of Wm. &amp; Mary Botwood ... bap.<br>
+
+" Sept. 17. John, s. of Sarah Painter, a base childe ... bap.<br>
+
+" Dec. 5. John, s. of Allain &amp; Mary Rowley ... bap.<br>
+
+1787, Feb. 25. John, s. of Edward &amp; Martha Berry ... bap.<br>
+
+1788, Feb. 3. Elizabeth, d. of Andrew Fosbrook &amp; Ann ... bap.<br>
+
+" July 6. Francis, s. of Francis &amp; Ann Preese ... bap.<br>
+
+1789, Jan. 18. Mary, d. of Joice Powel, a base child ... bap.<br>
+
+" Feb. 21. William, s. of William &amp; Mary Botwood ... bap.<br>
+
+" Mar. 31. Mary, d. of George &amp; Elizabeth Smith ... bap.<br>
+
+" May 10. George, s. of Joseph &amp; Mary Monday ... bap.</p>
+
+
+<p>336</p>
+
+
+<h4><a name="p027" id="p027">1793] Sidbury. 27</a></h4>
+
+<p>1789, July 19. Drusilla, d. of Edward &amp; Martha Berry ... bap.<br>
+
+1790, Aug. 1. Elizabeth Watts, d. of George &amp; Elizabeth Smith ... bap.<br>
+
+" Nov. 7. John, s. of Richard &amp; Martha Hammond ... bap.<br>
+
+" Nov. 25. John, s. of Richd. &amp; Martha Hammond ... bur.<br>
+
+" Dec. 9. Sarah, d. of Richd. &amp; Martha Hammond ... bur.<br>
+
+1791, May 5. John, s. of John &amp; Elizabeth Pugh ... bap.<br>
+
+" May 15. Wm., s. of Thos. &amp; Susanna Massey ... bap.<br>
+
+" June 22. James, s. of Thomas &amp; Elizabeth Tomkis ... bap.<br>
+
+" Sept. 13. Sarah Barker ... bur.<br>
+
+" Oct. 16. Mary, d. of Francis &amp; Ann Preese ... bap.<br>
+
+" Nov. 16. Elizabeth, d. of Joseph &amp; Mary Monday ... bap.<br>
+
+1792, Feb. 11. Sarah, d. of Thos. &amp; Ann Lawley ... bur.<br>
+
+" April 22. Harriet, d. of George &amp; Elizabeth Smith ... bap.<br>
+
+" Sept. 9. Sarah, d. of Thos. &amp; Mary Heywood ... bap.<br>
+
+1793, Jan. 13. Thomas, s. of John &amp; Elizabeth Pugh ... bap.<br>
+
+" Jan. 27. Thomas, s. of William &amp; Mary Botwood ... bap.<br>
+
+" April 21. George, s. of George &amp; Elizabeth Smith ... bap.<br>
+
+" May 5. Thos., s. of Thos. &amp; Susanna Massey ... bap.<br>
+
+" May 24. Sarah Painter ... bur.<br>
+
+1794, Sept. 13. John, s. of John &amp; Mary Barker ... bap.<br>
+
+" Jan. 5. William Haycox Massey, a base childe ... bap.<br>
+
+" Jan. 11. Joseph, s. of Joseph &amp; Mary Monday ... bap.<br>
+
+" July 13. Thomas Hammond ... bur.<br>
+
+" Aug. 17. Charlotte, d. of Geo. &amp; Elizabeth Smith ... bap.<br>
+
+1795, Feb. 2. John, s. of William Badger &amp; Sarah ... bap.<br>
+
+" April 16. Jacob Smith ... bur.<br>
+
+" April 19. Charlotte, d. of George &amp; Elizabeth Smith ... bur.<br>
+
+" May 31. Benjamin Caldwell ... bur.<br>
+
+" Dec. 13. Edward, s. of Willm. &amp; Mary Botwood ... bap.<br>
+
+1796, Jan. 3. Sophia, d. of Geo. &amp; Elizabeth Smith ... bap.<br>
+
+" May 27. Elizabeth, d. of Thomas &amp; Elizabeth Rea, of Wrickton, in the p. of Stotesdon ... bur.<br>
+
+" June 19. Willm., s. of John &amp; Mary Barker ... bap,<br>
+
+" Aug. 27. Sarah, d. of Joseph &amp; Mary Monday ... bap.<br>
+
+1797, Feb. 16. Sarah Kirkham ... bur.<br>
+
+1798, Feb. 25. Thomas Jacob, s. of George &amp; Elizabeth Smith ... bap.<br>
+
+" April 1. George, s. of Geo. &amp; Elizabeth Smith ... bur.<br>
+
+" June 26. William Owens ... bur.</p>
+
+
+<p>337</p>
+
+
+<h4><a name="p028" id="p028">28 Shropshire Parish Registers. [1798</a></h4>
+
+<p>1798, July 8. Thomas Pugh, of p. of Neen-Savage ... bur.<br>
+
+" Nov. 18. William, s. of Richd. &amp; Elizabeth Reynolds ... bap.<br>
+
+1799, Jan. 13. Harriet, d. of Joseph &amp; Mary Monday ... bap.<br>
+
+" Feb. 9. Thomas, s. of John &amp; Elizabeth Pugh ... bur.<br>
+
+" June 23. Maria, d. of George &amp; Elizabeth Smith ... bap.<br>
+
+1800, April 20. Edward, s. of James &amp; Jane Snow ... bap.<br>
+
+" June 4. Thos., s. of Thos. &amp; Sarah Page ... bap.<br>
+
+" June 24. Henry Page ... bur.<br>
+
+" Oct. 10. William Childe ... bur.<br>
+
+" Nov. 23. Elizabeth, illegitimate d. of Elizabeth Tomkis ... bap.<br>
+
+1801, Feb. 3. Edward Page ... bur.<br>
+
+" Feb. 8. Caroline, d. of George &amp; Elizabeth Smith ... bap.<br>
+
+" Mar. 31. Richard, s. of Richd. &amp; Elizabeth Reynolds ... bap.<br>
+
+" Oct. 6. Alice, d. of Joseph &amp; Mary Monday ... bap.<br>
+
+" Oct. 21. Thomas Reece, of p. of Stotesdon ... bur.<br>
+
+" Nov. 8. Benjamin, s. of William &amp; Mary Botwood ... bap.<br>
+
+" Nov. 20. Thomas Kirkham ... bur.<br>
+
+1802, Feb. 17. Mary, d. of Thos. &amp; Sarah Page ... bap.<br>
+
+" Feb. 27. Mr. George Smith ... bur.<br>
+
+" May 24. Willm. Barker ... bur.<br>
+
+" Aug. 8. Fanny, d. of John &amp; Hannah Lane ... bap.<br>
+
+" Aug. 31. Thomas Page ... bur.<br>
+
+1803, Jan. 2. Sarah, illegitimate d. of Fanny Brewer ... bap.<br>
+
+" Jan. 23. Catharine Powel ... bur.<br>
+
+1804, Feb. 11. Elizabeth Pugh, of p. of Stotesdon ... bur.<br>
+
+" June 3. John, s. of Joseph &amp; Mary Monday ... bap.<br>
+
+" Sept. 2. Thomas, s. of Thos. &amp; Susanna Sheward ... bap.<br>
+
+" Sept. 9. Sally, d. of John &amp; Mary Higgins ... bap.<br>
+
+" Oct. 7. Elenor, d. of John &amp; Hannah Lane ... bap.<br>
+
+" April 30. Benjamin, s. of Benjamin &amp; Mary Davies ... bap.<br>
+
+1806, Aug. 1. Thos., s. of William &amp; Mary Botwood ... bur.<br>
+
+" Nov. 16. John, s. of Thos. &amp; Susanna Sheward ... bap.<br>
+
+1807, Feb. 22. James, s. of John &amp; Mary Harris ... bap.<br>
+
+" Oct. 19. Jemima, natural d. of Martha Monday ... bap.<br>
+
+1808, April 9. Thomas, s. of John &amp; Mary Higgins ... bap.<br>
+
+" April 13. MaryAnn, d. of George &amp; Margaret Corfield ... bap.<br>
+
+" Nov. 7. Ann, d. of Joseph &amp; Mary Monday ... bap.<br>
+
+" Dec. 26. Mary Owens ... bur.<br>
+
+1809, Feb. 21. Elizabeth Pugh, wid. ... bur.</p>
+
+
+<p>338</p>
+
+
+<h4><a name="p029" id="p029">1812] Sidbury. 29</a></h4>
+
+<p>1809, Mar. 23. Joice Powel ... bur.<br>
+
+" April 9. Joice, d. of John &amp; Sarah Deverel ... bap.<br>
+
+" April 30. Jane, d. of John &amp; Mary Harris ... bap.<br>
+
+1810, Mar. 5. Sarah, d. of George &amp; Margaret Corfield ... bap.<br>
+
+" June 23. Thomas Reese ... bur.<br>
+
+" Nov. 30. Martha, d. of John &amp; Ann Angel ... bap.<br>
+
+1811, April 25. Ann, d. of Thos. &amp; Sarah Fowler ... bap.<br>
+
+" Feb. 25. Mrs. Amy Page ... bur.<br>
+
+" May 21. John, illegitimate s. of Elizabeth Rowley ... bap.<br>
+
+" June 20. Mary, d. of Joseph &amp; Hannah Oakley ... bap.<br>
+
+" July 15. Edward Smith, illegitimate s. of Hannah Richards ... bap.</p>
+
+
+<p>See Christening Register in Brown Leather Cover. R.P.T.</p>
+
+
+<a name="vIII" id="vIII"></a>
+<p>VOLUME III.</p>
+
+
+<p>CHRISTENING REGISTER.</p>
+
+
+<p>(The year 1811.)</p>
+
+
+<p>Mary, illegitimate Daughter of Elizabeth Ann Peach, was Born the first and Christened the eighth of December.<br>
+
+Registered the 8th of December by me, JOHN PURCELL, Rector.</p>
+
+
+<p>1811, Dec. 9. George, s. of George &amp; Margaret Corfield, b. Dec. 3, ... chr. Regd. Dec. 9th.<br>
+
+1812, Feb. 20. Elizabeth, d. of John &amp; Mary IIarris, b. Feb. 4, ... chr. Regd. Feb. 20th.<br>
+
+" May 7, Elizabeth, d. of Francis &amp; Sarah Price, b. May 5, ... chr. Regd. May 7th.<br>
+
+" May 22. Thomas, s. of John &amp; Sarah Deverel, b. April 24, ... chr. Regd. May 23rd.<br>
+
+" Sept. 20. John, s. of William &amp; Ann Peters, b. Sept. 16, ... chr. Regd. Sept. 20th.<br>
+
+" Oct. 11. William, illegitimate s. of Ann Bristow, b. Sept. 29, ... chr. Regd. Oct. 11th.</p>
+
+
+<p>339</p>
+
+
+<h4><a name="p030" id="p030">30 Shropshire Parish Registers. [1754</a></h4>
+
+<a name="vIV" id="vIV"></a>
+<p>VOLUME IV.</p>
+
+
+<p>SIDEURY REGISTER, 1754.<br>
+
+MARRIAGES, 1754-1811.</p>
+
+
+<p>[The parties are of Sidbury unless otherwise stated.]</p>
+
+
+<p>1754, June 3. Richard Downton, p. Aston Botterell, paper-man, &amp; Sarah Rea, sp. By JOHN REYNOLDS, Curate.<br>
+
+1755, May 26. William Longmore, p. Alvely, husbandman, &amp; Elizabeth Forsbrooke, sp.<br>
+
+1759, May 4. John Ingly, p. Stotesdon, servant, &amp; Hannah Parsons, sp. By EDMUND PRICE, Curate.<br>
+
+" Dec. 16. John Barker, p. Stotesdon, &amp; Anne Barker, lic.<br>
+
+1760, May 19. William Owens, otherwise Roberts, &amp; Mary Jones. By JOHN PURCELL, Curate.<br>
+
+1761, Feb. 2. Richard Wheeler, p. Kinlet, &amp; Elizabeth Barker, lic.<br>
+
+" Nov. 9. Edward Smith, p. Aston Bottrell, &amp; Mary Wall.<br>
+
+1763, Sept. 26. Thos. Childs &amp; Amy Dyor, lic. By JOHN BELL, Vicar of Stottesdon.<br>
+
+1764, May 8. John Jones &amp; Sarah Butcher. By JOHN PURCELL, Curate [signs as curate to 1781].<br>
+
+" May 9. James Cartwright, p. Much Wenlock, &amp; Sarah Hand.<br>
+
+1766, Sept. 29. William Goff, p. Chelmarsh, &amp; Martha Bagley.<br>
+
+" Nov. 16. Richard Yates &amp; Elizabeth Wainwright, p. of Scrivens Midleton, lic.<br>
+
+1767, May 8. Samuel Filpot, p. Morvil, &amp; Ann Williams.<br>
+
+1770, Aug. 29. Samuel Kirkham &amp; Dorothy Williams.<br>
+
+1771, Dec. 30. Edward Powel &amp; Mary Pugh, lic. By JOHN PURCELL, Rector [signs to 1811].<br>
+
+1773, Aug. 9. Benjamin Wellings &amp; Elizabeth Wyer, lic.<br>
+
+" Nov. 17. William Pugh &amp; Eleanor Rowley.<br>
+
+1777, Mar. 31. Richard Radnor &amp; Ann Reynolds.<br>
+
+" May 29. Henry Page &amp; Amy Childes, lic.<br>
+
+1781, Feb. 27. John Cole, p. Stotesdon, &amp; Hannah Clinton.</p>
+
+
+<p>340</p>
+
+
+<h4><a name="p031" id="p031">1811] Sidbury. 31</a></h4>
+
+<p>1781, Nov. 26. George White, p. Upper Neen, &amp; Ann Farmer, lic.<br>
+
+1782, Oct. 20. William Botwood &amp; Mary Painter.<br>
+
+1783, April 14. James Shepley, p. Old Swinford, &amp; Ann Reynolds, lic.<br>
+
+" July 24. Joseph Smith, p. St. Leonard's in Bridgenorth, &amp; Sarah Smith, lic.<br>
+
+1784, June 28. Joseph Munday &amp; Mary Roberts.<br>
+
+" Dec. 20. Edward Crump, p. Stotesdon, &amp; Ann Barker, lic.<br>
+
+1785, Feb. 7. Edward Bury &amp; Martha Rowley.<br>
+
+1788, Feb. 14. Thomas Lawley, p. Chetton, &amp; Ann Pugh, lic.<br>
+
+" April 24. Thomas Preese &amp; Ann Davies.<br>
+
+1792, Oct. 14. Francis Bache &amp; Mary Lane.<br>
+
+1794, Feb. 23. Thomas Richards &amp; Elizabeth Edwards.<br>
+
+" Feb. 26. John Barker &amp; Mary Pugh, lic.<br>
+
+" April 21. William Badger &amp; Sarah Roberts.<br>
+
+" Sept. 24. Thomas Ray, p. Stotesdon, &amp; Elizabeth Barker, lic.<br>
+
+1798, May 14. William Humphries &amp; Mary Jones.<br>
+
+" Sept. 24. John Baker &amp; Frances Bache.<br>
+
+1799, Feb. 4. William Barker &amp; Sarah Corser, p. St. Leonard's in Bridgnorth, lic.<br>
+
+" Aug. 26. Thomas Page &amp; Sarah Purcell, lic. By T. G. JOHNSTONE, Recr. of Aston Botterel.<br>
+
+1800, Jan. 13. John Corser, p. Stockton, &amp; Mary Barker, lic.<br>
+
+1808, Feb. 23. James Jones, p. Stotesdon, &amp; Elizabeth Pugh, lic.<br>
+
+1809, Jan. 2. John Pratt &amp; Elizabeth Lane.<br>
+
+" June 19. Thomas Farmer &amp; Sarah Preece.<br>
+
+1811, May 7. William Pritchard, p. Middleton Scriven, &amp; Mary Giles.<br>
+
+" May 8. Francis Price &amp; Sarah Page, wid., lic.<br>
+
+" July 28. William Peters &amp; Ann Stokes.</p>
+
+
+<p>341</p>
+
+
+<a class="gotop" href="#top">Return to top of page</a>
+
+</div>
+
+<hr>
+
+<div id="pageis">URL of this page: http://www.melocki.org.uk/diocese/Sidbury.html</div>
+
+
+<hr>
+<p><b>Copyright notice:</b><br>
+All pages at
+http://www.melocki.org.uk<br>
+are Copyright Mel Lockie 2021.<br>
+
+All rights reserved.<br>
+For a detailed copyright policy see:
+<a href="../MelockiConditions.html">Conditions of Use</a>.</p>
+
+
+<div id="footer">
+<i>[Last updated 27 Sep 2021 - 14:50 by Mel Lockie]</i>
+</div>
+
+</body>
+</html>

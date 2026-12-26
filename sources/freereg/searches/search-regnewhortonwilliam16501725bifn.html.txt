@@ -1,0 +1,920 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ee0c608d8128094d4b50b">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ee0c608d8128094d4b50b/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee0c608d8128094d4b50b/narrow?search_id=6b2ee0c608d8128094d4b50b">Narrow Search</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee0c608d8128094d4b50b/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">First Name</dt>
+                <dd class="criteria__value">WILLIAM</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">HORTON</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">No</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1650</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1725</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">County</dt>
+                <dd class="criteria__value">Worcestershire</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Place</dt>
+                <dd class="criteria__value">Bayton (including 100 additional places within
+            17.6
+            miles )</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Include Family Members</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 25  Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ee0c608d8128094d4b50b/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0c608d8128094d4b50b/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0c608d8128094d4b50b/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0c608d8128094d4b50b/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0c608d8128094d4b50b/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="5e067492f493fd67993e6c88">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e067492f493fd67993e6c88/william-horton-baptism-worcestershire-belbroughton-1658-01-16">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            16 Jan 1657/58
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Belbroughton : Holy Trinity :  Parish Register
+          </td>
+        </tr>
+        <tr id="6a624eb47a912395b5726a7e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6a624eb47a912395b5726a7e/william-horton-baptism-staffordshire-kinver-1672-12-27">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 Dec 1672
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kinver : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="5edcd719f493fd803d51c509">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5edcd719f493fd803d51c509/alice-harden-baptism-shropshire-ludlow-1673-09-09">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Alice HARDEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            09 Sep 1673
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5efde305f493fde4fe8c0ced">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5efde305f493fde4fe8c0ced/anne-harding-burial-shropshire-ludlow-1675-07-13">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne HARDING
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            13 Jul 1675
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5ec2a90ef493fd3ea24d77f6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ec2a90ef493fd3ea24d77f6/william-harding-anne-morris-marriage-shropshire-ludlow-1675-11-27">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HARDING
+                <br>
+                Anne MORRIS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            27 Nov 1675
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5ee60876f493fdd736e9cfbd">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ee60876f493fdd736e9cfbd/catherine-harding-baptism-shropshire-ludlow-1677-07-14">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Catherine HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            14 Jul 1677
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="685bd4d7865574d145cd820d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd4d7865574d145cd820d/elizabeth-horton-baptism-worcestershire-oldswinford-1679-03-19">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Mar 1678/79
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685430ae8655747a9714d1b1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685430ae8655747a9714d1b1/william-hardin-baptism-staffordshire-kingswinford-1681-01-02">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HARDIN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            2 Jan 1680/1
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="6854329b8655747a97161ca7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6854329b8655747a97161ca7/william-hardin-baptism-staffordshire-kingswinford-1681-01-02">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HARDIN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            2 Jan 1680/1
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="684f68508655745a790f7ef0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f68508655745a790f7ef0/william-horton-burial-shropshire-kinlet-1681-10-03">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HORTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            03 Oct 1681
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="5ee608eff493fdd736e9d700">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ee608eff493fdd736e9d700/william-harden-baptism-shropshire-ludlow-1682-04-11">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HARDEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Apr 1682
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="684f67a68655745a790f2b61">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f67a68655745a790f2b61/george-horton-baptism-shropshire-kinlet-1682-04-17">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Apr 1682
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="6854362f8655747a9717b25a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6854362f8655747a9717b25a/william-hardin-burial-staffordshire-kingswinford-1685-01-11">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HARDIN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            11 Jan 1684/5
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="6854362f8655747a9717b267">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6854362f8655747a9717b267/hannah-hardin-burial-staffordshire-kingswinford-1685-01-18">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah HARDIN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            18 Jan 1684/5
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="684f67a88655745a790f2cdb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f67a88655745a790f2cdb/sarah-horton-baptism-shropshire-kinlet-1685-05-25">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 May 1685
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f67ae8655745a790f3010">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f67ae8655745a790f3010/william-horton-baptism-shropshire-kinlet-1691-03-15">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Mar 1690/1
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f67b18655745a790f31cd">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f67b18655745a790f31cd/john-horton-baptism-shropshire-kinlet-1694-05-06">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            06 May 1694
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f68598655745a790f8144">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f68598655745a790f8144/william-horton-burial-shropshire-kinlet-1694-12-03">View 18</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HORTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            03 Dec 1694
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="5d10a354f493fd44890e38a6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d10a354f493fd44890e38a6/william-hardman-baptism-worcestershire-areley-kings-1698-01-09">View 19</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HARDMAN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            09 Jan 1697/98
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Areley Kings : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="6a739c78aa107330be4eef52">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6a739c78aa107330be4eef52/willm-horton-baptism-staffordshire-kinver-1712-07-04">View 20</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Willm HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 Jul 1712
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kinver : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="684f5de58655745a790b2323">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f5de58655745a790b2323/william-harding-baptism-shropshire-bromfield-1718-08-17">View 21</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Aug 1718
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Bromfield : St Mary the Virgin :  Unspecified
+          </td>
+        </tr>
+        <tr id="685bd3f0865574d145cd3709">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd3f0865574d145cd3709/mary-horton-baptism-worcestershire-oldswinford-1721-10-29">View 22</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            29 Oct 1721
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="6016d27bf493fd0440d4732a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6016d27bf493fd0440d4732a/william-harding-mary-howells-marriage-shropshire-ludlow-1722-07-28">View 23</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HARDING
+                <br>
+                Mary HOWELLS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            28 Jul 1722
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="6023f4fef493fdf732bd21ba">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6023f4fef493fdf732bd21ba/hannah-maria-harding-baptism-shropshire-ludlow-1723-08-15">View 24</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah Maria HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Aug 1723
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="600ad508f493fd3dfd3eb797">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ad508f493fd3dfd3eb797/mary-anne-horton-baptism-staffordshire-wordsley-1840-11-01">View 25</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary Anne HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            01 Nov 1840
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Wordsley : Holy Trinity :  Parish Register
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                      <br>
+                        <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ee0c608d8128094d4b50b">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ee0c608d8128094d4b50b/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee0c608d8128094d4b50b/narrow?search_id=6b2ee0c608d8128094d4b50b">Narrow Search</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee0c608d8128094d4b50b/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

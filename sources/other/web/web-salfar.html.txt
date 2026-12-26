@@ -1,0 +1,167 @@
+<html>
+<head><title>
+	Search Results
+</title><discovery:include></discovery:include>
+</head>
+<body class="layout-with-side-nav">
+    
+<header class="header">
+
+        <div class="container header__container">
+            <div class="header__row">
+
+                <div class="header__brand-container">
+                    <div class="brand">
+                        <a href="default.aspx" class="brand__link">
+                            <span class="sr-only">Homepage</span>
+                            </a>
+                    </div>
+
+                </div>
+
+
+                <div class="header__navbar-container">
+                    <nav class="navbar navbar-expand-md navbar-light container header__navbar">
+                        <div id="navbarNav" class="collapse navbar-collapse header__navbar-collapse">
+                            
+                        <ul class="navbar-nav"><li class="nav-item"><a class="top-nav-link" href="default.aspx">Home</a></li>
+<li class="nav-item nav-item--has-submenu"><div class="nav-item__submenu-container"><a class="top-nav-link" href="advanced.aspx?src=CalmView.Catalog">Advanced Search</a></div>
+<div class="dropdown dropdown-1"><div class="dropdown-menu"><a class="nav-submenu__item-link dropdown-item" href="advanced.aspx?src=CalmView.Catalog">Archive Search</a><a class="nav-submenu__item-link dropdown-item" href="../WCROLibrary/advanced.aspx?src=Calmview.Catalog">WCRO Library Search</a><a class="nav-submenu__item-link dropdown-item" href="advanced.aspx?src=CalmView.Persons">People Search</a><a class="nav-submenu__item-link dropdown-item" href="advanced.aspx?src=CalmView.Places">Place Search</a></div>
+</div>
+</li>
+<li class="nav-item nav-item--has-submenu"><div class="nav-item__submenu-container"><a class="top-nav-link" href="showcase.aspx">Collections</a></div>
+<div class="dropdown dropdown-2"><div class="dropdown-menu"><a class="nav-submenu__item-link dropdown-item" href="showcase.aspx">Document of the Month</a><a class="nav-submenu__item-link dropdown-item" href="imagegallery.aspx">Image Gallery</a></div>
+</div>
+</li>
+<li class="nav-item nav-item--has-submenu"><div class="nav-item__submenu-container"><a class="top-nav-link" href="help.aspx">Help</a></div>
+<div class="dropdown dropdown-3"><div class="dropdown-menu"><a class="nav-submenu__item-link dropdown-item" href="how.aspx">Getting started</a><a class="nav-submenu__item-link dropdown-item" href="searches.aspx">Search tips</a><a class="nav-submenu__item-link dropdown-item" href="placecodes.aspx">Placecodes</a><a class="nav-submenu__item-link dropdown-item" href="glossary.aspx">Glossary</a></div>
+</div>
+</li>
+<li class="nav-item"><a class="top-nav-link" href="contact.aspx">Contact</a></li>
+</ul></div>
+
+                    </nav>
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+    </header>
+
+        <div class="main">
+            <div id="content" class="content">                
+                
+
+   <main class="main main--content-page">
+        <div class="container">
+            <div class="main__content">
+                <div class="main__content-main">
+                   <div id="ctl00_main_BreadCrumb" class="bcrumb">
+	<h1>Related Results</h1>
+
+</div>
+   
+                   <div class="PageHeader">
+                           
+                   </div>
+  
+                   <div class="MiscBtn">
+                    </div>
+
+                   <div class="sr-only">Changing Items Per Page will refresh the search results page.</div>
+ 
+                   
+                   <div id="ctl00_main_Overview1" class="overview">
+	<p>There was a problem searching the database. The database may be down for maintenance. Please try again later. </p>
+
+</div>
+
+                   
+      
+                   <div class="PageFooter">
+                           
+                   </div>
+
+                </div>
+
+                <div class="sidebar main__content-sidebar">
+                   
+
+<a href="#main__content" class="skipsidebar">Skip to main content</a>
+
+
+
+<div id="ctl00_main_ctl00_ctl01_usefullinks" class="card sidebar__card sidebar__nav-card">
+    <div class="card-body">
+        <h2 class="sidebar__card-title card-title sidebar__nav-card-title">Useful Links</h2>
+
+        <nav id="ctl00_main_ctl00_ctl01_usefulLinksNav" class="nav flex-column">
+        <a href="https://heritage.warwickshire.gov.uk/warwickshire-county-record-office" class="nav-link sidebar__card-link sidebar__nav-card-link">Warwickshire County Record Office</a><a href="https://www.ourwarwickshire.org.uk/" class="nav-link sidebar__card-link sidebar__nav-card-link">Our Warwickshire</a><a href="https://discovery.nationalarchives.gov.uk" class="nav-link sidebar__card-link sidebar__nav-card-link">National Archives Discovery catalogue</a></nav>
+    </div>
+
+</div>
+
+
+
+
+
+    </div>
+
+            </div>
+
+       </div>
+
+       
+
+   </main>
+
+            </div>
+    
+        </div>
+
+
+        <div class="bottom">
+             <footer class="footer">
+                <div class="container">
+
+                    <ul class="footer__links">
+                        <li><a href="sitemap.aspx" id="ctl00_siteMap">Sitemap</a></li>
+
+                        <li><a href="privacy.aspx" id="ctl00_privacy">Privacy</a></li>
+
+                        <li><a id="ctl00_terms"></a></li>
+
+                    </ul>
+
+                    <div class="row footer__social-links">
+                        <div id="ctl00_socialLinksDiv" class="col-12">
+                        <a href="https://www.facebook.com/warwickshirecountyrecordoffice" class="footer__social-link"><i class="fab fa-facebook-square fa-2x"></i><span class="sr-only">facebook</span></a><a href="https://twitter.com/warwickshirecro" class="footer__social-link"><i class="fab fa-twitter-square fa-2x"></i><span class="sr-only">twitter</span></a><a href="https://www.instagram.com/heritageandculturewarwickshire/?hl=en" class="footer__social-link"><i class="fab fa-instagram fa-2x"></i><span class="sr-only">instagram</span></a><a href="https://www.youtube.com/channel/UCC5W81crKd7hGu6R_cNCYfA/featurede" class="footer__social-link"><i class="fab fa-youtube fa-2x"></i><span class="sr-only">youtube</span></a></div>
+
+                    </div>
+
+                    
+                    <div class="row text-muted">
+                        <div class="col-12 col-md-6">
+                            <p id="ctl00_globalFooterText">(C) Copyright Warwickshire County Record Office</p>
+
+                        </div>
+
+                        <div class="col-12 col-md-6 text-md-right">
+                            <p>© CalmView </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+             </footer> 
+        </div>
+                     
+     
+
+    </body>
+</html>

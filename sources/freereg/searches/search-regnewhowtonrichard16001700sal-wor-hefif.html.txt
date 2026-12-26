@@ -1,0 +1,2103 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ee0b26c1e905d74d50e07">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ee0b26c1e905d74d50e07/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee0b26c1e905d74d50e07/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">First Name</dt>
+                <dd class="criteria__value">RICHARD</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">HOWTON</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">No</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1600</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1700</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Counties</dt>
+                <dd class="criteria__value">Shropshire or Worcestershire or Herefordshire</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Include Family Members</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 72  Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ee0b26c1e905d74d50e07/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0b26c1e905d74d50e07/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0b26c1e905d74d50e07/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0b26c1e905d74d50e07/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0b26c1e905d74d50e07/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="685b4863865574d14590141a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b4863865574d14590141a/willm-hatton-willm-hatton-baptism-worcestershire-birtsmorton-1600-09-10">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Willm. HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            10 Sep 1600
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Birtsmorton : St Peter and St Paul :  Parish Register
+          </td>
+        </tr>
+        <tr id="61cdac77f493fd9b2b11d56e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/61cdac77f493fd9b2b11d56e/john-hatton-baptism-shropshire-claverley-1602-07-17">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Jul 1602
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="61cdaa5df493fd9b2b11cf63">
+            <td>
+              <a class="btn  btn--small" href="/search_records/61cdaa5df493fd9b2b11cf63/john-hattone-burial-shropshire-claverley-1602-08-06">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HATTONE
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            06 Aug 1602
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="623754fdf493fddb200481d7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/623754fdf493fddb200481d7/richard-hutton-burial-worcestershire-claines-1602-09-02">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HUTTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            02 Sep 1602
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Claines : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="684f615a8655745a790ca705">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f615a8655745a790ca705/margaret-hattone-baptism-shropshire-claverley-1604-01-15">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret HATTONE
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Jan 1603/4
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e136219f493fde7853aae7d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e136219f493fde7853aae7d/mary-heyton-burial-shropshire-ludlow-1605-01-17">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HEYTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            17 Jan 1604/5
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5d31ec1df493fd2f822b0e64">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d31ec1df493fd2f822b0e64/margaret-heyton-baptism-shropshire-ludlow-1605-11-24">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret HEYTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            24 Nov 1605
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5d31ec2af493fd2f822b0f6c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d31ec2af493fd2f822b0f6c/margaret-heyton-baptism-shropshire-ludlow-1606-10-08">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret HEYTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            08 Oct 1606
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5e1c7fe9f493fd46d13a0c98">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e1c7fe9f493fd46d13a0c98/mary-heyton-burial-shropshire-ludlow-1606-12-07">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HEYTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Dec 1606
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5e1c7ff7f493fd46d13a0d89">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e1c7ff7f493fd46d13a0d89/margaret-heyton-burial-shropshire-ludlow-1607-08-13">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret HEYTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            13 Aug 1607
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5d31ec33f493fd2f822b109c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d31ec33f493fd2f822b109c/richard-heyton-baptism-shropshire-ludlow-1607-09-13">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HEYTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            13 Sep 1607
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="61cdac7bf493fd9b2b11d764">
+            <td>
+              <a class="btn  btn--small" href="/search_records/61cdac7bf493fd9b2b11d764/frances-hattone-baptism-shropshire-claverley-1608-07-17">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Frances HATTONE
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Jul 1608
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d31ec40f493fd2f822b123e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d31ec40f493fd2f822b123e/emily-heyton-baptism-shropshire-ludlow-1608-12-31">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Emily HEYTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            31 Dec 1608
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5e1c801df493fd46d13a0ffa">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e1c801df493fd46d13a0ffa/richard-heyton-burial-shropshire-ludlow-1609-06-26">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HEYTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            26 Jun 1609
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5d31ec53f493fd2f822b13b9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d31ec53f493fd2f822b13b9/margaret-heyton-baptism-shropshire-ludlow-1610-04-15">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret HEYTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Apr 1610
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="685b820b865574d145ac6d0a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b820b865574d145ac6d0a/richard-haden-baptism-worcestershire-dudley-1611-02-03">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            03 Feb 1610/11
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="68e1a0acb18f7cfd5ece6952">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68e1a0acb18f7cfd5ece6952/richard-haden-burial-worcestershire-dudley-1611-05-11">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HADEN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            11 May 1611
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e29dfd9f493fd007345c8dc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e29dfd9f493fd007345c8dc/margery-heyton-burial-shropshire-ludlow-1611-06-22">View 18</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margery HEYTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            22 Jun 1611
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5d418dd5f493fd26d0e46545">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d418dd5f493fd26d0e46545/edward-hawton-baptism-shropshire-ludlow-1613-03-30">View 19</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward HAWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            30 Mar 1613
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5d4eb742f493fd150072672a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d4eb742f493fd150072672a/richard-howton-baptism-shropshire-ludlow-1618-10-28">View 20</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Oct 1618
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5e3049aff493fdd61cad4df4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e3049aff493fdd61cad4df4/richard-howton-burial-shropshire-ludlow-1618-10-29">View 21</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HOWTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            29 Oct 1618
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5d5ea1bff493fddb94afd85d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d5ea1bff493fddb94afd85d/thomas-heyton-baptism-shropshire-ludlow-1621-03-04">View 22</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HEYTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 Mar 1620/1
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="685bbdcb865574d145c3aa19">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bbdcb865574d145c3aa19/richard-hatton-baptism-worcestershire-longdon-1622-09-15">View 23</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Sep 1622
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Longdon : St Mary :  Other Transcript
+          </td>
+        </tr>
+        <tr id="684f7ecb8655745a791927cc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f7ecb8655745a791927cc/cicily-hatton-burial-shropshire-wem-1622-12-26">View 24</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Cicily HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            26 Dec 1622
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Wem : St Peter and St Paul :  Unspecified
+          </td>
+        </tr>
+        <tr id="5ba1428ff493fd2ea06d1663">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ba1428ff493fd2ea06d1663/richard-hatton-joane-longden-marriage-shropshire-wem-1623-04-21">View 25</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HATTON
+                <br>
+                Joane LONGDEN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            21 Apr 1623
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Wem : St Peter and St Paul : Unspecified
+          </td>
+        </tr>
+        <tr id="684f7ecd8655745a79192891">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f7ecd8655745a79192891/richard-hatton-burial-shropshire-wem-1624-08-04">View 26</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            04 Aug 1624
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Wem : St Peter and St Paul :  Unspecified
+          </td>
+        </tr>
+        <tr id="6237550bf493fddb20048804">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6237550bf493fddb20048804/richard-hutton-burial-worcestershire-claines-1626-04-09">View 27</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HUTTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            09 Apr 1626
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Claines : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d6fd87bf493fd67b1ac3fed">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d6fd87bf493fd67b1ac3fed/robert-howton-baptism-shropshire-ludlow-1627-04-01">View 28</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Robert HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            01 Apr 1627
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="61eeb6c6f493fd99ad21e55c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/61eeb6c6f493fd99ad21e55c/richard-hatton-burial-shropshire-claverley-1630-06-01">View 29</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            01 Jun 1630
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d766dd8f493fd6c9ab62102">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d766dd8f493fd6c9ab62102/anne-hawton-baptism-shropshire-ludlow-1631-09-10">View 30</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne HAWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            10 Sep 1631
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="6421501bf493fd38e6852221">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6421501bf493fd38e6852221/ann-howton-burial-worcestershire-broadway-1634-04-07">View 31</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HOWTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Apr 1634
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Broadway : St Michael and all Angels :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d84d20df493fd2d854c17f0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d84d20df493fd2d854c17f0/richard-howton-baptism-shropshire-ludlow-1635-02-15">View 32</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Feb 1634/5
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="685bae3c865574d145bca75d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bae3c865574d145bca75d/richard-hadon-alice-dowler-marriage-worcestershire-halesowen-1637-11-28">View 33</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HADON
+                <br>
+                Alice DOWLER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            28 Nov 1637
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Other Transcript
+          </td>
+        </tr>
+        <tr id="60b0d1a0f493fddf035bdd3f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60b0d1a0f493fddf035bdd3f/maildlin-hatton-burial-worcestershire-birtsmorton-1638-07-12">View 34</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Maildlin HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            12 Jul 1638
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Birtsmorton : St Peter and St Paul :  Parish Register
+          </td>
+        </tr>
+        <tr id="6b01438a7fba6790b835ed71">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6b01438a7fba6790b835ed71/ricus-howton-baptism-worcestershire-bromsgrove-1640-01-">View 35</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ricus HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            Jan 1639/40
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bromsgrove : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="65ddf651f493fd2cfa1c726e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65ddf651f493fd2cfa1c726e/ricardus-hatton-baptism-shropshire-pontesbury-1640-03-05">View 36</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ricardus HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            05 Mar 1639/40
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Pontesbury : St George :  Other Register
+          </td>
+        </tr>
+        <tr id="685b48a8865574d145902b6b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b48a8865574d145902b6b/richard-hatton-burial-worcestershire-birtsmorton-1641-02-24">View 37</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            24 Feb 1640/41
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Birtsmorton : St Peter and St Paul :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bf07e865574d145d6257f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf07e865574d145d6257f/richard-heydon-burial-worcestershire-pershore-1642-11-15">View 38</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HEYDON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            15 Nov 1642
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+        </tr>
+        <tr id="685baae6865574d145bbd98b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685baae6865574d145bbd98b/margery-haden-baptism-worcestershire-halesowen-1643-04-16">View 39</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margery HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            16 Apr 1643
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Other Transcript
+          </td>
+        </tr>
+        <tr id="64b714c5f493fdf0ef5df553">
+            <td>
+              <a class="btn  btn--small" href="/search_records/64b714c5f493fdf0ef5df553/richard-hadon-baptism-worcestershire-dudley-1645-01-26">View 40</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HADON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Jan 1644/45
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="64b714c7f493fdf0ef5df5fe">
+            <td>
+              <a class="btn  btn--small" href="/search_records/64b714c7f493fdf0ef5df5fe/richard-hattum-baptism-worcestershire-dudley-1645-07-05">View 41</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HATTUM
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            05 Jul 1645
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="63cc0b9af493fd3ca94f3cc1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/63cc0b9af493fd3ca94f3cc1/richard-hadon-elisabeth-reade-marriage-worcestershire-dudley-1651-10-19">View 42</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HADON
+                <br>
+                Elisabeth READE
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            19 Oct 1651
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="643d828bf493fd37a95a3288">
+            <td>
+              <a class="btn  btn--small" href="/search_records/643d828bf493fd37a95a3288/richard-hadon-elisabeth-reade-marriage-worcestershire-dudley-1651-10-19">View 43</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HADON
+                <br>
+                Elisabeth READE
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            19 Oct 1651
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eb9513df493fdf35473e883">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb9513df493fdf35473e883/elnor-haden-baptism-worcestershire-dudley-1655-01-21">View 44</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elnor HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Jan 1654/5
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b2d0f865574d14584fe8a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b2d0f865574d14584fe8a/richard-hawtenne-ann-baker-marriage-worcestershire-alderminster-1656-10-03">View 45</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HAWTENNE
+                <br>
+                Ann BAKER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            3 Oct 1656
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Alderminster : St Mary and Holy Cross :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="685b2cfd865574d14584fa13">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b2cfd865574d14584fa13/richard-hawtenne-ann-baker-marriage-worcestershire-alderminster-1656-10-03">View 46</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HAWTENNE
+                <br>
+                Ann BAKER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            3 Oct 1656
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Alderminster : St Mary and Holy Cross :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5eb951ddf493fdf35473f3cc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb951ddf493fdf35473f3cc/john-haden-baptism-worcestershire-dudley-1660-03-04">View 47</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            4 Mar 1659/60
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="684f618f8655745a790cb95e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f618f8655745a790cb95e/richard-hatton-baptism-shropshire-claverley-1662-03-19">View 48</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Mar 1661/62
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="62021142f493fd9493786fe1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/62021142f493fd9493786fe1/richard-hatton-burial-shropshire-claverley-1662-04-19">View 49</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            19 Apr 1662
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eb9522ff493fdf35473f9cc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb9522ff493fdf35473f9cc/thomas-haden-baptism-worcestershire-dudley-1663-12-13">View 50</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            13 Dec 1663
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="65fede78f493fd9c02a98ba6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65fede78f493fd9c02a98ba6/thomas-hatton-baptism-shropshire-pontesbury-1666-02-06">View 51</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            06 Feb 1665/66
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Pontesbury : St George :  Other Register
+          </td>
+        </tr>
+        <tr id="5f46447ff493fd7db35e466d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f46447ff493fd7db35e466d/richard-hawton-baptism-worcestershire-oldswinford-1666-10-27">View 52</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HAWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 Oct 1666
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eb95292f493fdf354740084">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb95292f493fdf354740084/margrey-hadon-baptism-worcestershire-dudley-1667-12-22">View 53</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margrey HADON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Dec 1667
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5f464499f493fd7db35e4955">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f464499f493fd7db35e4955/edward-hawton-baptism-worcestershire-oldswinford-1668-10-06">View 54</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward HAWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            06 Oct 1668
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="660ad4fdf493fdad61a80505">
+            <td>
+              <a class="btn  btn--small" href="/search_records/660ad4fdf493fdad61a80505/marth-hatton-baptism-shropshire-pontesbury-1668-12-12">View 55</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Marth: HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            12 Dec 1668
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Pontesbury : St George :  Other Register
+          </td>
+        </tr>
+        <tr id="685ba567865574d145b99ee2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ba567865574d145b99ee2/richard-hatton-baptism-worcestershire-eldersfield-1669-04-28">View 56</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Apr 1669
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Eldersfield : St John the Baptist :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="660ad508f493fdad61a80726">
+            <td>
+              <a class="btn  btn--small" href="/search_records/660ad508f493fdad61a80726/ricardus-hattne-baptism-shropshire-pontesbury-1672-04-21">View 57</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ricardus HATTNE
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Apr 1672
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Pontesbury : St George :  Other Register
+          </td>
+        </tr>
+        <tr id="6208e114f493fd57f28a5917">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6208e114f493fd57f28a5917/richard-haden-mary-faryer-marriage-worcestershire-oldswinford-1673-09-01">View 58</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HADEN
+                <br>
+                Mary FARYER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            01 Sep 1673
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e075ef2f493fd28733b0881">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e075ef2f493fd28733b0881/richard-hatton-martha-carter-marriage-worcestershire-mamble-1674-11-28">View 59</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HATTON
+                <br>
+                Martha CARTER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            28 Nov 1674
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043e9ef493fd1c5fef5bcb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043e9ef493fd1c5fef5bcb/richard-hatton-martha-carter-marriage-worcestershire-bayton-1674-11-28">View 60</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HATTON
+                <br>
+                Martha CARTER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            28 Nov 1674
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="660ad511f493fdad61a809bf">
+            <td>
+              <a class="btn  btn--small" href="/search_records/660ad511f493fdad61a809bf/ellenora-hatton-baptism-shropshire-pontesbury-1676-01-19">View 61</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ellenora HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Jan 1675/76
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Pontesbury : St George :  Other Register
+          </td>
+        </tr>
+        <tr id="685bbdf0865574d145c3ba0d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bbdf0865574d145c3ba0d/richard-hatton-baptism-worcestershire-longdon-1676-11-14">View 62</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            14 Nov 1676
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Longdon : St Mary :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bbeca865574d145c41229">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bbeca865574d145c41229/richard-hatton-burial-worcestershire-longdon-1676-11-28">View 63</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            28 Nov 1676
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Longdon : St Mary :  Other Transcript
+          </td>
+        </tr>
+        <tr id="660ad516f493fdad61a80be4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/660ad516f493fdad61a80be4/margareta-hatton-baptism-shropshire-pontesbury-1679-10-05">View 64</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margareta HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            05 Oct 1679
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Pontesbury : St George :  Other Register
+          </td>
+        </tr>
+        <tr id="5f315d2ff493fdf3c33d984e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f315d2ff493fdf3c33d984e/richard-haddon-burial-shropshire-ludlow-1684-07-03">View 65</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HADDON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            03 Jul 1684
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5e22e255f493fd537928fe2c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e22e255f493fd537928fe2c/mary-howton-baptism-worcestershire-beoley-1688-01-30">View 66</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            30 Jan 1687/88
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Beoley : St Leonard :  Parish Register
+          </td>
+        </tr>
+        <tr id="5cb4c2a1f493fd1003c541a1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5cb4c2a1f493fd1003c541a1/elioner-hatton-burial-shropshire-shrewsbury-1688-08-09">View 67</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elioner HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            09 Aug 1688
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Shrewsbury : St Chad :  Unspecified
+          </td>
+        </tr>
+        <tr id="5f495b47f493fd66c21e57cb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f495b47f493fd66c21e57cb/richard-hawten-sarah-beaver-marriage-worcestershire-oldswinford-1688-11-25">View 68</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HAWTEN
+                <br>
+                Sarah BEAVER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            25 Nov 1688
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eff517ef493fdba467e6bb2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eff517ef493fdba467e6bb2/elizabeth-hadon-burial-worcestershire-dudley-1690-12-10">View 69</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HADON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            10 Dec 1690
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5f495645f493fd66c21e3cf2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f495645f493fd66c21e3cf2/sarah-hauton-baptism-worcestershire-oldswinford-1691-05-01">View 70</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HAUTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            01 May 1691
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e0aaf83f493fd671f87ac05">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e0aaf83f493fd671f87ac05/martha-hatton-burial-worcestershire-mamble-1693-01-21">View 71</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Martha HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            21 Jan 1692/93
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="600ee5a2f493fd7762e7b0e7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee5a2f493fd7762e7b0e7/richard-haden-baptism-worcestershire-dudley-1693-05-18">View 72</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 May 1693
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                      <br>
+                        <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ee0b26c1e905d74d50e07">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ee0b26c1e905d74d50e07/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee0b26c1e905d74d50e07/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

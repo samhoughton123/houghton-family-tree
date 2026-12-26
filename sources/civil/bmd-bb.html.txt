@@ -1,0 +1,110 @@
+<html>
+<head>
+<title>FreeBMD - Search</title>
+</head>
+<body>
+<div id="non_mobile_advert"><table><tr><td><a href="/"></a></td><td><center>
+<div class="bmd_advert" title="Advertisement that supports FreeBMD but is not connected with FreeBMD">
+<font><b>Advertisement</b></font><br>
+<ins class="dcmads">
+  </ins>
+</div>
+</center>
+</td></tr></table></div><div id="mobile_advert"><center>
+<div class="bmd_advert" title="Advertisement that supports FreeBMD but is not connected with FreeBMD">
+<font><b>Advertisement</b></font><br>
+<ins class="dcmads">
+  </ins>
+
+</div>
+</center>
+</div><hr><div class="" id="form_grid"><div class="" id="form_div"><table><tr><td><h1>Search</h1></td> <td class="searchinstr">To search FreeBMD for Births, Marriages or Deaths enter the details below and click on the Find button</td></tr></table><div id="find_advert" colspan="3"><div><font>Advertisement</font></div><div></div></div><br>'<font><b>To search FreeBMD enter the details of the
+search below.</b></font> To get a fuller explanation of how to
+get the most out of your search click on the Help button. <br>To select and deselect multiple choices hold down CTRL as you click the mouse.
+For information on the years for which we have data please see our <a href="/progress.shtml">coverage</a> information.
+<table>
+<tr><td>Type</td> <td><table><tr><td><label></label>
+<label>All</label>
+<br><label></label>
+<label>Births</label>
+<br><label></label>
+<label>Deaths</label>
+<br><label></label>
+<label>Marriages</label>
+
+</td> <td><a href="/search-help.shtml"></a><br><font>Click for help <br>on using FreeBMD</font></td></tr></table></td> 
+ <td class="" rowspan="6">Districts <div><div></div><div id="districtvis"><font><i><span id="districtmultiple">One district</span> selected - <a>select all</a></i></font></div>
+</div></td></tr>
+<tr><td>Surname</td><td></td><td> </td></tr>
+<tr><td>First name(s)</td><td></td><td> </td></tr>
+<tr><td>Spouse/Mother surname</td><td></td></tr>
+<tr><td>Spouse first name(s)</td><td></td><td> </td></tr>
+<tr><td>Death age/DoB</td><td></td></tr>
+<tr><td>Date range from</td><td></td></tr>
+<tr><td>Date range to</td><td></td></tr>
+<tr><td>Volume/Page</td><td></td><td class="" rowspan="5">Counties<div></div><div id="countyvis"><font><i><span id="countymultiple">One county</span> selected - <a>select all</a></i></font></div>
+</td></tr>
+<tr><td rowspan="5">Options</td><td><label></label></td><td> </td></tr><tr><td><label></label></td><td> </td></tr>
+<tr><td><label></label></td><td> </td></tr>
+<tr><td><label></label></td><td> </td></tr>
+<tr><td><label></label></td><td> </td></tr>
+<tr><td id="find_advert" colspan="3"><div><font>Advertisement</font></div><div></div></td></tr><br><tr><td colspan="2"><br>
+<br><font>FreeBMD will <u>never</u> ask for credit<br> card details to search - if you get such<br> a request please take a screenshot<br> and send to <a href="/iindex.shtml#reporting">FreeBMD Support</a></font><p></p><a href="/advanced-facilities.html">Advanced Facilities</a></td>
+
+</tr><tr>
+
+</tr></table>
+</div><div class="grid__item desk-wide-one-third desk-one-third float--right" id="advert_div"><div id="advert_publift"></div></div></div><hr><table>
+<tr><td><font>Search engine, layout and database
+Copyright © 1998-2026 Free UK Genealogy CIO, a charity registered in England and Wales, Number 1167484.
+<br>We make no warranty whatsoever as to the accuracy or completeness of the FreeBMD data. <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view">Privacy Notice</a>
+<br>Use of the FreeBMD website is conditional upon acceptance of the <a href="/terms.html">Terms and Conditions</a><br>
+<br><br><br><br><br><br><div id="overlay"></div>
+  <dialog id="myDialog">
+  <div class="donation_dialog" id="donate_cta_pops">
+    <div class="donate_cta__header__nav text--center">
+        <p id="top_banner_text">Support the work of our Free UK Genealogy volunteers</p>
+    </div>
+    <div class="grid">
+        <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole" id="thank_you">
+            <div class="" id="main_box">
+                <div class="grid__item desk-wide-three-quarters desk-three-quarters lap-one-whole palm-one-whole logo_div">
+                  </div>
+                <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole" id="text">
+                    <p id="" class="weight--semibold push--right charity_text">We're a registered charity and we need your support.</p>
+                    <p class="push--right">It's our mission to provide free access to family history <span><b>for everyone, forever.</b></span></p>
+                    <p class="push--right">Our data is free <span>‐</span> but running our databases is not. Your donations enable us to support our volunteer transcribers to produce <span>high-quality</span> transcriptions to grow your family tree.</p>
+                </div>
+            </div>
+        </div>
+           <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole push-quarter--bottom">
+            <div class="grid__item desk-wide-three-quarters desk-two-thirds lap-one-whole palm-one-whole">
+                <div class="" id="request_box">
+                   <p class="charity_text weight--semibold push-half--bottom">Help us keep your family history free.</p>
+                    <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole hard--left">
+                        <div class="grid__item desk-wide-one-half desk-one-half lap-one-half palm-one-whole hard--left palm-push-half--bottom" id="read_more_div">
+                            <a href="https://www.freeukgenealogy.org.uk/why-donate" class="text--center btn btn--small sans_pro" id="read_more">Read more</a>
+                        </div>
+                        <div class="grid__item desk-wide-one-half desk-one-half lap-one-half palm-one-whole" id="donate_div">
+                            <a href="https://donate.kindlink.com/free-uk-genealogy/5007" class="freeREG btn btn--small weight--semibold" id="donate_now_button">Donate now</a>
+                        </div>
+                    </div>
+                </div>
+           </div>
+        </div>
+        <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole text--center push-half--bottom">
+	    <a href="https://forms.gle/SggExkuKUiSvAo4e9" class="" id="remind_me">Remind me later</a>
+            </div>
+         <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole">
+	     <small class="float--left">If the links don't work, please clear your browser cookies.</small>
+            <small class="float--right push--right">Send any feedback to <span>feedback@freeukgenealogy.org.uk</span></small>
+         </div>
+    </div>
+</div>
+</dialog>
+ <br><br><br></font></td>
+<td><a href="/cgi/Explore.pl"></a></td></tr></table>
+
+<table><tr>
+ <td><a href="http://validator.w3.org/check?uri=referer"></a></td>
+</tr></table></body></html>

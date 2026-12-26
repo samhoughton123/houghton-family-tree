@@ -1,0 +1,1021 @@
+<html>
+  <head>
+    <title>Welcome to Worcestershire | Worcestershire County Council</title>
+    </head>
+
+  <body class="exclude-node-title path-frontpage page-node-type-homepage">
+        <a href="#main-content" class="visually-hidden focusable skip-link">
+      Skip to main content
+    </a>
+      <div class="dialog-off-canvas-main-canvas">
+    
+<div id="page-wrapper" class="homepage path-homepage clearfix">
+      <div id="top-header-outer-wrapper" class="outer-wrapper clearfix">
+        <div class="region region-top-header">
+    <div id="block-alert-panel-block" class="block block-bbd-blocks block-bbd-blocks-alert-panel">
+  
+    
+
+  <div class="block-content">
+          </div>
+
+</div>
+
+
+  </div>
+
+
+    </div>
+
+      <header id="header-outer-wrapper" class="outer-wrapper clearfix">
+      <div class="region region-header">
+    <div id="block-bbd-classy-branding" class="block block-system block-system-branding-block">
+  
+    
+
+  <div class="block-content">
+          <a href="/" class="site-logo">
+      </a>
+        </div>
+
+</div>
+
+<nav id="block-bbd-classy-main-menu">
+            
+  <h2 class="block-title visually-hidden" id="block-bbd-classy-main-menu-menu">Main navigation</h2>
+
+  
+
+        
+
+              <ul class="menu main-megamenu">
+              
+                        <li class="menu-item menu-item-top">
+                          
+      
+      
+      <a href="/news" class="menu-item-link">News</a>
+
+            </li>
+
+          
+                        <li class="menu-item menu-item-top">
+                          
+      
+      
+      <a href="/events" class="menu-item-link">Events</a>
+
+            </li>
+
+          
+                        <li class="menu-item menu-item--collapsed menu-item-top menu-white-button">
+                          
+      
+      
+      <a href="/council-services" class="menu-item-link">Council services</a>
+
+            </li>
+
+          
+                        <li class="menu-item menu-item--collapsed menu-item-top">
+                          
+      
+      
+      <a href="/jobs-and-careers" class="menu-item-link">Jobs and careers</a>
+
+            </li>
+
+          
+                        <li class="menu-item menu-item-top">
+                          
+      
+      
+      <a href="/my-account" class="menu-item-link">My account</a>
+
+            </li>
+
+        </ul>
+  
+
+  </nav>
+<div class="bbd-header-search-block block block-bbd-blocks block-bbd-blocks-header-search-block" id="block-header-search-block">
+  
+    
+
+  <div class="block-content">
+          
+  <div class="form--inline clearfix">
+  <div class="js-form-item form-item js-form-type-textfield form-type-textfield js-form-item-search-api-fulltext form-item-search-api-fulltext">
+      <label>Search</label>
+        </div>
+
+<div class="form-actions js-form-wrapper form-wrapper" id="edit-header-search-actions"></div>
+
+
+</div>
+
+
+
+
+      </div>
+
+</div>
+
+
+  </div>
+
+
+
+    <span id="nav-opener" class="button">
+      <span class="visually-hidden">Open or close navigation</span>
+      <span id="main-menu-toggle">
+        <span class="hambuger-bar hambuger-bar-1"></span>
+        <span class="hambuger-bar hambuger-bar-2"></span>
+        <span class="hambuger-bar hambuger-bar-3"></span>
+      </span>
+    </span>
+
+    <div id="main-menu-sidebar">
+      <nav id="block-bbd-classy-main-menu-sidebar">
+            
+  <h2 class="block-title visually-hidden" id="block-bbd-classy-main-menu-sidebar-menu">Sidebar Main navigation</h2>
+
+  
+
+        
+
+              <ul class="menu main-megamenu">
+              
+                        <li class="menu-item menu-item-top">
+                          
+      
+      
+      <a href="/news" class="menu-item-link">News</a>
+
+            </li>
+
+          
+                        <li class="menu-item menu-item-top">
+                          
+      
+      
+      <a href="/events" class="menu-item-link">Events</a>
+
+            </li>
+
+          
+                        <li class="menu-item menu-item--collapsed menu-item-top menu-white-button">
+                          
+      
+      
+      <a href="/council-services" class="menu-item-link">Council services</a>
+
+            </li>
+
+          
+                        <li class="menu-item menu-item--collapsed menu-item-top">
+                          
+      
+      
+      <a href="/jobs-and-careers" class="menu-item-link">Jobs and careers</a>
+
+            </li>
+
+          
+                        <li class="menu-item menu-item-top">
+                          
+      
+      
+      <a href="/my-account" class="menu-item-link">My account</a>
+
+            </li>
+
+        </ul>
+  
+
+  </nav>
+
+      
+      
+      
+      
+      
+    </div>
+
+  </header>
+  
+  <main id="main-content" class=" clearfix">
+      <div class="region region-help">
+    <div id="block-wccbanner" class="block block-bbd-wcc-notice">
+  
+    
+
+  <div class="block-content">
+          <div id="wcc-popup-wrapper"><div class="wcc-alert-block"><a href="https://capublic.worcestershire.gov.uk/WCCWebsitePublic/HighwaysAlerts.aspx">Emergency Road Closures in Worcestershire</a></div>
+
+</div>
+
+
+      </div>
+
+</div>
+
+<div id="block-bbd-classy-sitewidealert" class="block block-sitewide-alert-block">
+  
+    
+
+  <div class="block-content">
+          <div></div>
+
+
+      </div>
+
+</div>
+
+<div class="hidden"></div>
+
+
+  </div>
+
+
+          <div id="content-main-wrapper" class="outer-wrapper clearfix">
+          <div class="region region-content">
+    <div id="block-bbd-classy-content" class="block block-system block-system-main-block">
+  
+    
+
+  <div class="block-content">
+          
+<article class="node node--type-homepage node--view-mode-full">
+
+  
+    
+
+  
+  <div class="node__content">
+    
+      <div class="field field--name-field-content-sections field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+  <div class="paragraph paragraph--type--welcome-to-worcestershire clearfix paragraph--view-mode--default" id="33924">
+    <div class="paragraph-inner-holder inner-wrapper">
+              
+<div class="column-wrapper">
+    
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item"><h1>Welcome to Worcestershire</h1>
+
+</div>
+
+      
+            <div class="field field--name-field-search-block field--type-block-field field--label-hidden field__item"><div class="views-exposed-form bef-exposed-form block block-views block-views-exposed-filter-blocksite-search-block-2" id="block-exposedformsite-searchblock-2">
+  
+    
+
+  <div class="block-content">
+          
+  <div class="form--inline clearfix">
+  <div class="js-form-item form-item js-form-type-textfield form-type-textfield js-form-item-search-api-fulltext form-item-search-api-fulltext">
+      <label>Search</label>
+        </div>
+
+<div class="form-actions js-form-wrapper form-wrapper" id="edit-actions"></div>
+
+
+</div>
+
+
+
+
+      </div>
+
+</div>
+
+</div>
+
+      
+  </div>
+
+  <div class="field field--name-field-link field--type-link field--label-above">
+    <div class="field__label">Popular services:</div>
+
+          <div class="field__items">
+              <div class="field__item"><div class="item-list"><ul><li><a href="/council-services/travel-and-highways/parking-and-blue-badge/blue-badge-scheme">Blue badge</a></li>
+<li><a href="/council-services/council-and-democracy/council-finance/council-tax-and-budgets">Council tax</a></li>
+<li><a href="/worcestershire-libraries">Libraries</a></li>
+<li><a href="/council-services/council-and-democracy/council-finance/make-payment">Make a payment</a></li>
+<li><a href="/report-abuse-or-neglect">Report abuse or neglect</a></li>
+<li><a href="/council-services/travel-and-highways/report-road-or-path-issue">Report a road or path issue</a></li>
+<li><a href="/council-services/schools-education-and-learning/apply-school-place/school-term-dates">School term dates</a></li>
+</ul></div>
+</div>
+
+              </div>
+
+      </div>
+
+<div class="block-bbd-social-media-block"><h2 class="block-title">Follow us for updates</h2>
+
+  <div class="social-media-wrapper">
+    <div class="icons-wrapper">
+      <ul>
+              <li><a href="https://www.linkedin.com/company/worcestershire-county-council/" class="icon icon-linkedin"></a></li>
+
+              <li><a href="https://www.youtube.com/@worcscc" class="icon icon-youtube"></a></li>
+
+              <li><a href="https://twitter.com/worcscc" class="icon icon-twitter"></a></li>
+
+              <li><a href="https://www.facebook.com/YourWorcestershire/" class="icon icon-facebook"></a></li>
+
+              <li><a href="https://www.instagram.com/yourworcestershire/" class="icon icon-instagram"></a></li>
+
+            </ul>
+    </div>
+
+  </div>
+
+</div>
+
+
+          </div>
+
+  </div>
+
+</div>
+
+              <div class="field__item">
+  <div class="paragraph paragraph--type--homepage-carousel clearfix paragraph--view-mode--default" id="33930">
+    <div class="paragraph-inner-holder inner-wrapper">
+              
+      <div class="field field--name-field-carousel-slide field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+  <div class="paragraph paragraph--type--carousel-slide clearfix paragraph--view-mode--default" id="33929">
+    <div class="paragraph-inner-holder inner-wrapper">
+              
+            <div class="field field--name-field-image field--type-entity-reference field--label-hidden field__item"><article class="media media--type-image media--view-mode-homepage">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">    <picture>
+                  <source></source>
+              <source></source>
+              <source></source>
+                  </picture>
+
+</div>
+
+      
+  </article>
+</div>
+
+      
+          </div>
+
+  </div>
+
+</div>
+
+          </div>
+
+  
+          </div>
+
+  </div>
+
+</div>
+
+              <div class="field__item">
+  <div class="paragraph paragraph--type--three-column-large-card-carousel clearfix paragraph--view-mode--default" id="33928">
+    <div class="paragraph-inner-holder inner-wrapper">
+              
+<div class="carousel-content-wrapper">
+    
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item"><h2 class="carousel-title">What's happening in the county?</h2>
+
+</div>
+
+      
+  </div>
+
+      <div class="field field--name-field-large-cards field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+  <div class="image-card-top paragraph paragraph--type--large-carousel-card clearfix paragraph--view-mode--default" id="33926">
+    <div class="paragraph-inner-holder inner-wrapper">
+              
+            <div class="field field--name-field-image field--type-entity-reference field--label-hidden field__item">  </div>
+
+      
+<div class="content-wrapper">
+    
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item"><h3 class="card-title">A message from the Chairman of Worcestershire County Council</h3>
+</div>
+
+      
+            <div class="clearfix text-formatted field field--name-field-description field--type-text-long field--label-hidden field__item"><p>Councillor Paul Bennett, Chairman of Worcestershire County Council, has shared a festive message.</p>
+
+</div>
+
+      
+            <div class="field field--name-field-card-link field--type-link field--label-hidden field__item"><a href="/news/message-chairman-worcestershire-county-council-0">Read the full message</a></div>
+
+      
+  </div>
+
+          </div>
+
+  </div>
+
+</div>
+
+              <div class="field__item">
+  <div class="image-card-top paragraph paragraph--type--large-carousel-card clearfix paragraph--view-mode--default" id="49181">
+    <div class="paragraph-inner-holder inner-wrapper">
+              
+            <div class="field field--name-field-image field--type-entity-reference field--label-hidden field__item">  </div>
+
+      
+<div class="content-wrapper">
+    
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item"><h3 class="card-title">Apply for a primary or first school place</h3>
+</div>
+
+      
+            <div class="clearfix text-formatted field field--name-field-description field--type-text-long field--label-hidden field__item"><p>The closing date for primary and first school applications starting school in September 2027 is <strong>Friday 15 January 2027.</strong></p>
+
+</div>
+
+      
+            <div class="field field--name-field-card-link field--type-link field--label-hidden field__item"><a href="/council-services/schools-education-and-learning/apply-school-place/apply-primary-or-first-school-place">More on applying for a school place</a></div>
+
+      
+  </div>
+
+          </div>
+
+  </div>
+
+</div>
+
+              <div class="field__item">
+  <div class="image-card-top paragraph paragraph--type--large-carousel-card clearfix paragraph--view-mode--default" id="33925">
+    <div class="paragraph-inner-holder inner-wrapper">
+              
+            <div class="field field--name-field-image field--type-entity-reference field--label-hidden field__item">  </div>
+
+      
+<div class="content-wrapper">
+    
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item"><h3 class="card-title">Have your say</h3>
+</div>
+
+      
+            <div class="clearfix text-formatted field field--name-field-description field--type-text-long field--label-hidden field__item"><p>On the future of Worcestershire's country parks and greenspaces</p>
+
+</div>
+
+      
+            <div class="field field--name-field-card-link field--type-link field--label-hidden field__item"><a href="/news/have-your-say-future-worcestershires-country-parks-and-greenspaces">More on the consultation</a></div>
+
+      
+  </div>
+
+          </div>
+
+  </div>
+
+</div>
+
+          </div>
+
+  
+          </div>
+
+  </div>
+
+</div>
+
+              <div class="field__item">
+  <div class="paragraph paragraph--type--simple-text clearfix paragraph--view-mode--default" id="47930">
+    <div class="paragraph-inner-holder inner-wrapper">
+              
+            <div class="clearfix text-formatted field field--name-field-text field--type-text-long field--label-hidden field__item"><h2><span>Features</span></h2>
+
+</div>
+
+      
+          </div>
+
+  </div>
+
+</div>
+
+              <div class="field__item">
+  <div class="paragraph paragraph--type--in-page-two-column-panel clearfix paragraph--view-mode--default" id="47929">
+    <div class="paragraph-inner-holder inner-wrapper">
+              
+      <div class="field field--name-field-cards field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+  <div class="paragraph paragraph--type--card-narrow clearfix paragraph--view-mode--default" id="47926">
+    <div class="paragraph-inner-holder inner-wrapper">
+              <a href="/council-services/communities/worcestershire-winters-well" class="field-group-link">
+            <div class="field field--name-field-image field--type-entity-reference field--label-hidden field__item">  </div>
+
+      
+<div class="text-wrapper">
+    
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item">Worcestershire Winters Well</div>
+
+      
+            <div class="clearfix text-formatted field field--name-field-description field--type-text-long field--label-hidden field__item"><p>Advice and support to stay safe, prepared and well this winter.</p>
+
+</div>
+
+      
+  </div>
+</a>
+          </div>
+
+  </div>
+
+</div>
+
+              <div class="field__item">
+  <div class="paragraph paragraph--type--card-narrow clearfix paragraph--view-mode--default" id="60971">
+    <div class="paragraph-inner-holder inner-wrapper">
+              <a href="/council-services/libraries/warm-welcome-our-libraries" class="field-group-link">
+            <div class="field field--name-field-image field--type-entity-reference field--label-hidden field__item">  </div>
+
+      
+<div class="text-wrapper">
+    
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item">A warm welcome in our libraries</div>
+
+      
+            <div class="clearfix text-formatted field field--name-field-description field--type-text-long field--label-hidden field__item"><p>Our Libraries provide a warm and welcoming space.</p>
+
+</div>
+
+      
+  </div>
+</a>
+          </div>
+
+  </div>
+
+</div>
+
+              <div class="field__item">
+  <div class="paragraph paragraph--type--card-narrow clearfix paragraph--view-mode--default" id="58767">
+    <div class="paragraph-inner-holder inner-wrapper">
+              <a href="/council-services/communities/community-services-directory" class="field-group-link">
+            <div class="field field--name-field-image field--type-entity-reference field--label-hidden field__item">  </div>
+
+      
+<div class="text-wrapper">
+    
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item">Community Services Directory</div>
+
+      
+            <div class="clearfix text-formatted field field--name-field-description field--type-text-long field--label-hidden field__item"><p>Search for groups, services or organisations who can offer help and support in your local area.</p>
+
+</div>
+
+      
+  </div>
+</a>
+          </div>
+
+  </div>
+
+</div>
+
+              <div class="field__item">
+  <div class="paragraph paragraph--type--card-narrow clearfix paragraph--view-mode--default" id="53381">
+    <div class="paragraph-inner-holder inner-wrapper">
+              <a href="/council-services/childrens-social-care/worcestershire-fostering" class="field-group-link">
+            <div class="field field--name-field-image field--type-entity-reference field--label-hidden field__item">  </div>
+
+      
+<div class="text-wrapper">
+    
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item">Could I foster?</div>
+
+      
+            <div class="clearfix text-formatted field field--name-field-description field--type-text-long field--label-hidden field__item"><p><span>We’re looking for more foster carers to provide stable and loving homes for children in Worcestershire.</span></p>
+
+</div>
+
+      
+  </div>
+</a>
+          </div>
+
+  </div>
+
+</div>
+
+          </div>
+
+  
+          </div>
+
+  </div>
+
+</div>
+
+              <div class="field__item">
+  <div class="paragraph paragraph--type--paragraph-homepage-news-listing clearfix paragraph--view-mode--default" id="33938">
+    <div class="paragraph-inner-holder inner-wrapper">
+              
+<div class="title-section">
+    
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item"><h2 class="title-field news-homepage-title">Latest news</h2>
+
+</div>
+
+      
+  </div>
+
+            <div class="field field--name-field-news-view field--type-viewsreference field--label-hidden field__item"><div class="views-element-container"><div class="view view-news view-id-news view-display-id-news_homepage_listing js-view-dom-id-830a82d63c44e9dfa50280d18078c514c1360978596271ff694d528bf4e98676">
+  
+    
+      
+      <div class="view-content">
+          <div class="views-row"><div class="views-field views-field-field-image"><div class="field-content">  </div>
+</div>
+<div class="views-field views-field-nothing-1"><span class="field-content"><div class="news-content-wrapper">
+  <div class="news-header">
+  <div class="news-date"><time class="datetime">22 Dec 2026</time>
+</div>
+
+</div>
+
+  <div class="field-news-title"><a href="/news/over-50-home-energy-improvements-completed-through-worcestershires-warm-homes-scheme">Over 50 home energy improvements completed through Worcestershire's Warm Homes scheme</a></div>
+
+  <div class="field-news-description"><p>More households across Wychavon, Malvern Hills and Worcester City districts are enjoying warmer, more energy-efficient homes, with over 50 installations now completed through the Warm Homes: Local Grant scheme.</p>
+
+</div>
+ 
+</div>
+</span></div>
+</div>
+
+    <div class="views-row"><div class="views-field views-field-field-image"><div class="field-content">  </div>
+</div>
+<div class="views-field views-field-nothing-1"><span class="field-content"><div class="news-content-wrapper">
+  <div class="news-header">
+  <div class="news-date"><time class="datetime">22 Dec 2026</time>
+</div>
+
+</div>
+
+  <div class="field-news-title"><a href="/news/make-friends-and-get-fitter-2027-healthy-worcestershire">Make friends and get fitter in 2027 with Healthy Worcestershire</a></div>
+
+  <div class="field-news-description"><p>If getting fitter is one of your New Year's resolutions, Healthy Worcestershire could be just the place to start.</p>
+
+</div>
+ 
+</div>
+</span></div>
+</div>
+
+    <div class="views-row"><div class="views-field views-field-field-image"><div class="field-content">  </div>
+</div>
+<div class="views-field views-field-nothing-1"><span class="field-content"><div class="news-content-wrapper">
+  <div class="news-header">
+  <div class="news-date"><time class="datetime">22 Dec 2026</time>
+</div>
+
+</div>
+
+  <div class="field-news-title"><a href="/news/christmas-thanks-independence-home-volunteers-who-help-worcestershire-residents-after-hospital-stay">Christmas thanks for Independence at Home volunteers who help Worcestershire residents after a hospital stay</a></div>
+
+  <div class="field-news-description"><p>Hundreds of Worcestershire residents are being supported to get back on their feet and maintain their independence following a hospital stay, thanks to a service commissioned by Worcestershire County Council.</p>
+
+</div>
+ 
+</div>
+</span></div>
+</div>
+
+    <div class="views-row"><div class="views-field views-field-field-image"><div class="field-content">  </div>
+</div>
+<div class="views-field views-field-nothing-1"><span class="field-content"><div class="news-content-wrapper">
+  <div class="news-header">
+  <div class="news-date"><time class="datetime">22 Dec 2026</time>
+</div>
+
+</div>
+
+  <div class="field-news-title"><a href="/news/staying-connected-christmas"> Staying connected this Christmas</a></div>
+
+  <div class="field-news-description"><p>With Christmas bringing more streaming, online gaming and video calls to family and friends, a reliable broadband connection is more important than ever.</p>
+
+</div>
+ 
+</div>
+</span></div>
+</div>
+
+
+    </div>
+
+  
+          <div class="more-link"><a href="/news">View all news</a></div>
+
+
+      </div>
+
+</div>
+
+</div>
+
+      
+          </div>
+
+  </div>
+
+</div>
+
+          </div>
+
+  
+  </div>
+
+
+</article>
+
+      </div>
+
+</div>
+
+
+  </div>
+
+
+      </div>
+
+    
+      </main>
+
+  <footer id="footer-wrap" class="footer-layout">
+          <div class="bottom-holder">
+          <div class="region region-bottom">
+    <nav id="block-councilservices">
+      
+  <h2 class="block-title" id="block-councilservices-menu">Council services</h2>
+
+  
+
+        
+              <ul class="menu">
+                    <li class="menu-item">
+        <a href="/council-services/adult-social-care">Adult Social Care</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/archive-and-archaeology-service">Archive and archaeology</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/business">Business</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/childrens-social-care">Children's social care</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/communities">Communities</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/council-and-democracy">Council and democracy</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/environment">Environment</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/health-and-wellbeing">Health and wellbeing</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/learning-skills-and-employability">Learning, skills and employability</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/libraries">Libraries</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/planning-and-developments">Planning and developments</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/schools-education-and-learning">Schools, education and learning</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/travel-and-highways">Travel and highways</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/waste-and-recycling">Waste and recycling</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/jobs-and-careers/worcestershire-pension-fund">Worcestershire Pension Fund</a>
+              </li>
+
+        </ul>
+  
+
+
+  </nav>
+<div class="footer-sub-group-1 block block-blockgroup block-block-groupfooter-sub-group-1" id="block-footersubgroup1">
+  
+    
+
+  <div class="block-content">
+          <nav id="block-footer">
+            
+  <h2 class="block-title visually-hidden" id="block-footer-menu">Footer</h2>
+
+  
+
+        
+              <ul class="menu">
+                    <li class="menu-item">
+        <a href="/contact">Contact</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/events">Events</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/jobs-and-careers">Jobs and careers</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/council-and-democracy/council-finance/make-payment">Make a payment</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="https://capublic.worcestershire.gov.uk/MemberEnquirySystem/HomePage.aspx">Member Portal</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="https://e-services.worcestershire.gov.uk/MyLocalArea/?_gl=1*32r1bn*_ga*MTkxOTM5NTE0NS4xNzU2MTk1NTgw*_ga_RSBCTX039R*czE3Njk0MTg5MjAkbzMzOSRnMSR0MTc2OTQxOTY2NSRqNDkkbDAkaDA.">My area</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/news">News</a>
+              </li>
+
+        </ul>
+  
+
+
+  </nav>
+<div id="block-bbd-classy-gtranslatecustom" class="block block-bbd-blocks block-bbd-blocks-gtranslate-custom">
+  
+    
+
+  <div class="block-content">
+          
+<div class="gtranslate_wrapper"></div>
+</div>
+
+</div>
+
+
+      </div>
+
+</div>
+
+
+  </div>
+
+
+      </div>
+
+    
+          <div class="footer-holder">
+          <div class="region region-footer">
+    <div id="block-socialmedialinks" class="block-social-media-links block block-social-media-links-block">
+  
+      <h2 class="block-title">Follow us on</h2>
+
+    
+
+  <div class="block-content">
+          
+
+<ul class="social-media-links--platforms platforms inline horizontal">
+            <li>
+        <a class="social-media-link-icon--linkedin" href="https://www.linkedin.com/company/worcestershire-county-council/">
+          <span></span>
+          <span class="fab fa-linkedin fa-2x"></span>
+        </a>
+
+              </li>
+
+                <li>
+        <a class="social-media-link-icon--youtube" href="https://www.youtube.com/c/worcscc">
+          <span></span>
+          <span class="fab fa-youtube fa-2x"></span>
+        </a>
+
+              </li>
+
+                <li>
+        <a class="social-media-link-icon--twitter" href="https://x.com/worcscc">
+          <span></span>
+          <span class="fab fa-x-twitter fa-2x"></span>
+        </a>
+
+              </li>
+
+                <li>
+        <a class="social-media-link-icon--facebook" href="https://www.facebook.com/YourWorcestershire/">
+          <span></span>
+          <span class="fab fa-facebook fa-2x"></span>
+        </a>
+
+              </li>
+
+                <li>
+        <a class="social-media-link-icon--instagram" href="https://www.instagram.com/yourworcestershire/">
+          <span></span>
+          <span class="fab fa-instagram fa-2x"></span>
+        </a>
+
+              </li>
+
+      </ul>
+
+      </div>
+
+</div>
+
+<nav id="block-footersecondarymenu">
+            
+  <h2 class="block-title visually-hidden" id="block-footersecondarymenu-menu">Footer secondary menu</h2>
+
+  
+
+        
+              <ul class="menu">
+                    <li class="menu-item">
+        <a href="/accessibility-statement">Accessibility</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/cookies">Cookies</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/terms-and-disclaimer">Disclaimer</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/council-and-democracy/data-protection-and-access-information/information-use-and-privacy-statements">Privacy policy</a>
+              </li>
+
+                <li class="menu-item">
+        <a href="/council-services/communities/website-photography">Website photography</a>
+              </li>
+
+        </ul>
+  
+
+
+  </nav>
+
+  </div>
+
+
+      </div>
+
+      </footer>
+  
+  <div id="block-ebowebchatblock" class="block block-bbd-web-chat block-bbd-web-chat-block">
+  
+    
+
+  <div class="block-content">
+          
+      </div>
+
+</div>
+
+
+</div>
+
+
+  </div>
+
+
+      
+      </body>
+</html>

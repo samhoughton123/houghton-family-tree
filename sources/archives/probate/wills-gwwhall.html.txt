@@ -1,0 +1,508 @@
+<html class="no-js">
+<head>
+  <title>Wills search - Herefordshire Council</title>
+  </head>
+<body class="[ js-modal-overlay ] c-modal-overlay">
+
+      <div class="[ js-cookies-module ] [ c-cookies-module ]">
+
+        <div class="c-cookies-module__content">
+
+          <h1 class="c-cookies-module__heading">Our use of cookies</h1>
+
+
+          <div class="c-cookies-module__body">
+            <p>We use necessary cookies to make our site work. We’d also like to set analytics cookies to help us understand how our site is used.</p>
+
+
+              <p>For more information about the cookies we use, see our <a href="https://www.herefordshire.gov.uk/site-information/privacy/cookies-used-on-this-website/">cookies</a> page.</p>
+
+          </div>
+
+
+          
+
+            <div class="c-cookies-module__buttons-wrapper">
+
+              </div>
+
+
+          
+
+          <hr>
+
+          <h2 class="c-cookies-module__heading">Cookie settings</h2>
+
+
+          <div class="c-cookies-module__body">
+           
+                <p>To change cookie settings at anytime, see our <a href="https://www.herefordshire.gov.uk/site-information/privacy/cookies-settings/?ReturnUrl=/things-to-do/herefordshire-archive-and-records-centre/wills-search/#content">cookie settings</a> page.</p>
+
+
+          </div>
+
+
+          <hr>
+
+          <h2 class="c-cookies-module__heading">Necessary cookies</h2>
+
+
+          <div class="c-cookies-module__body">
+
+            <p>We need to use some cookies to provide essential functionality, such as, security and accessibility. These are called necessary cookies. You can disable them by changing your browser preferences, but our site might not function correctly without them.</p>
+
+
+          </div>
+
+
+        </div>
+
+
+      </div>
+
+
+
+  <a href="#content" class="[ js-skip-to-content ] [ c-skip-to-content ]">Skip to main content</a>
+
+  <header class="[ js-page-header ] [ c-page-header   ]">
+    
+  <nav class="c-page-header-links">
+    <div class="c-inner-wrapper c-content-wrapper">
+      <ul class="c-page-header-links__list">
+        <li class="c-page-header-links__list-item">
+          <a href="https://my.herefordshire.gov.uk/" class="[ c-page-header-links__list-link c-page-header-links__list-link-account ] [ b-button b-button--rita b-button--medium b-button--icon ]">
+            My Account 
+          </a>
+        </li>
+
+      </ul>
+    </div>
+
+  </nav>
+
+    <div class="c-top-bar">
+      <div class="c-inner-wrapper c-content-wrapper">
+        <div class="[ o-row o-row--aic ]">
+          <div class="[ o-col o-col--2 ]">
+            <a href="https://www.herefordshire.gov.uk/" class="c-top-bar__logo">
+              <picture>
+                <source>
+                </source></picture>
+            </a>
+          </div>
+
+          <div class="[ o-col o-col--2 ]">
+            
+              <label class="visually-hidden">Search</label>
+              
+          </div>
+
+        </div>
+
+      </div>
+</div>
+<picture class="c-page-banner">
+    <source>
+    <source>
+    <source>
+    <source>
+    <source>
+    </source></source></source></source></source></picture>
+
+
+
+
+  </header><nav class="[ js-breadcrumb ] [ c-breadcrumb ]">
+
+    <div class="c-inner-wrapper c-content-wrapper">
+
+      <ol class="c-breadcrumb__list">
+
+          <li class="c-breadcrumb__item">
+            <a href="https://www.herefordshire.gov.uk/" class="c-breadcrumb__link">
+              Home
+            </a>
+          </li>
+
+          <li class="c-breadcrumb__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/" class="c-breadcrumb__link">
+              Things to do
+            </a>
+          </li>
+
+          <li class="c-breadcrumb__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/" class="c-breadcrumb__link">
+              Herefordshire Archive and Records Centre
+            </a>
+          </li>
+
+
+        <li class="c-breadcrumb__item">
+          <span class="c-breadcrumb__current">
+            Wills search
+          </span>
+        </li>
+
+
+      </ol>
+
+    </div>
+
+
+  </nav>
+
+
+  <main id="content" class="[ js-content ] [ c-inner-wrapper ]">
+
+    
+
+  
+  <div class="[ c-soft-content-wrapper ] [ c-site-notification-wrapper ]">
+
+      <div class="c-site-notification">
+
+        <h1 id="technical-problem-with-online-forms-0" class="c-site-notification__heading">Technical problem with online forms</h1>
+
+
+        <div class="c-site-notification__body">
+
+          <p>We are currently experiencing a technical problem with online forms, including My Account. The issue is being investigated, and we apologise for any inconvenience caused.</p>
+<h2>Opening times</h2>
+<p>View the <a href="/news/2026/december/christmas-2026-opening-times/" title="Christmas 2026 opening times">Christmas 2026 opening times</a> to find out what's open when over the festive period.</p>
+
+
+        </div>
+
+
+      </div>
+
+
+  </div>
+
+
+
+
+
+  <div class="[ js-navigation-box-placeholder ] [ c-hard-header-wrapper ]">
+
+    <h1>Wills search</h1>
+
+
+  </div>
+
+
+  
+<div class="umb-block-grid">
+    
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item">
+
+
+<div class="[ c-hard-content-wrapper ]">
+
+  
+<div class="umb-block-grid__area-container">
+
+<div class="umb-block-grid__area">
+    
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item">
+
+<div class="[ js-editor s-editor ]">
+
+  <p>The wills index comprises about 77,000 entries taken from a manual listing of probate records of the Diocese of Hereford, 1428 - 1700; the Diocese of Hereford Probate Act Books 1700-1858, and Hereford Deanery Probate Act Books 1660-1858. The early probate listing includes wills (W), letters of administration (A), inventories (I) and other associated documents. Information given includes name of testator, parish, occupation and original document reference. The Act Books contain a summary record of each grant, including: the names of the testator and executor(s), the parish they were from, the value of each estate and the date of the probate grant. In some cases, all of the original documents have been lost and the Act Book holds the only surviving record of a will.</p>
+
+<p>Historically, the Diocese of Hereford included most of the modern county of Herefordshire, southern Shropshire and some bordering parishes in Powys, Monmouthshire, Gloucestershire and Worcestershire. Visit the <a href="https://www.hereford.anglican.org/">Diocese of Hereford website</a> for coverage of the Diocese of Hereford and Deanery of Hereford.</p>
+
+<p>You can order copies of wills and letters of administrations for £12 each, or four for the price of three, from the Herefordshire Archive Service's research service. Copies will be sent via email. Alternatively, we can post paper copies for which we will charge postage. To order, complete a <a href="https://my.herefordshire.gov.uk/en/AchieveForms/?form_uri=sandbox-publish://AF-Process-575710b6-3322-4cc9-8db9-df50ad1a283d/AF-Stage-5d47673c-ca58-4d72-918c-af24f9f851cf/definition.json&amp;redirectlink=%2Fen&amp;cancelRedirectLink=%2Fen&amp;consentMessage=yes">research request form</a> - remember to include details on the testator and date of probate on the form. For further information visit the <a href="/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/research-and-copying-service/">research and copying service page</a>.</p>
+
+<h2>Using the wills search</h2>
+
+<p>If you are uncertain about a name, you can use wildcards:</p>
+
+<ul>
+<li>'*' will match any characters</li>
+
+<li>'_' will match any single character</li>
+
+</ul>
+<p>For example, 'J_n' would match Jon but not John, and 'J*n' would match both.</p>
+
+<h3>Search for a will</h3>
+
+</div>
+
+        </div>
+
+        <div class="umb-block-grid__layout-item">
+
+
+  <p class="b-form__control">
+    <label class="b-form__label">Forename</label>
+    </p>
+
+  <p class="b-form__control">
+    <label class="b-form__label">Surname</label>
+    </p>
+
+  <p class="b-form__control">
+    <label class="b-form__label">Parish</label>
+    </p>
+
+  <p class="b-form__control">
+    <label class="b-form__label">Executor(s) name(s)</label>
+    </p>
+
+  <p class="b-form__control">
+    <label class="b-form__label">Year From</label>
+    </p>
+
+  <p class="b-form__control">
+    <label class="b-form__label">Year To</label>
+    </p>
+
+  <div class="b-form__footer">
+    </div>
+
+
+
+  <p>Your search for [ Forename: George ] [ Surname: Whall ] returned no results</p>
+
+  <div id="results-container">
+
+  </div>
+
+  <div id="results-per-page-container" class="results-per-page-buttons">
+    <a href="/things-to-do/herefordshire-archive-and-records-centre/wills-search/?forename=George&amp;surname=Whall&amp;parish=&amp;executornames=&amp;from=1590&amp;to=1710&amp;submit=Submit&amp;resultsperpage=25#results-container" class="b-button b-button--crimson">
+      25 Results per page
+    </a>
+    <a href="/things-to-do/herefordshire-archive-and-records-centre/wills-search/?forename=George&amp;surname=Whall&amp;parish=&amp;executornames=&amp;from=1590&amp;to=1710&amp;submit=Submit&amp;resultsperpage=50#results-container" class="b-button b-button--crimson">
+      50 Results per page
+    </a>
+    <a href="/things-to-do/herefordshire-archive-and-records-centre/wills-search/?forename=George&amp;surname=Whall&amp;parish=&amp;executornames=&amp;from=1590&amp;to=1710&amp;submit=Submit&amp;resultsperpage=100#results-container" class="b-button b-button--crimson">
+      100 Results per page
+    </a>
+  </div>
+
+
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<div class="umb-block-grid__area">
+    
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item">
+
+  <nav class="[ js-navigation-box ] [ c-navigation-box ]">
+
+    <h2 id="pages-in-heading" class="c-navigation-box__heading">In this section</h2>
+
+
+    <ul id="navigation-box" class="[ js-navigation-box-list c-navigation-box__list ]">
+
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/" class="c-navigation-box__link">
+              About Herefordshire Archive and Records Centre
+            </a>
+          </li>
+
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/family-history-research/" class="c-navigation-box__link">
+              Family history research
+            </a>
+          </li>
+
+          <li class="c-navigation-box__item is-active">
+            <span class="c-navigation-box__link is-active">
+              <strong class="visually-hidden">You are here:</strong>
+              Wills search
+            </span>
+          </li>
+
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/the-rotherwas-rof-front-line-duty-project/" class="c-navigation-box__link">
+              The Rotherwas ROF Front Line Duty Project
+            </a>
+          </li>
+
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/herefordshire-archive-index-search/" class="c-navigation-box__link">
+              Herefordshire Archive index search
+            </a>
+          </li>
+
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/researching-house-history/" class="c-navigation-box__link">
+              Researching house history
+            </a>
+          </li>
+
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/archive-service-library-catalogue-search/" class="c-navigation-box__link">
+              Archive Service Library Catalogue Search
+            </a>
+          </li>
+
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/herefordshire-prison-register-index-1849-1915/" class="c-navigation-box__link">
+              Herefordshire prison register index, 1849 -1915
+            </a>
+          </li>
+
+
+    </ul>
+
+  </nav>
+        </div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+</div>
+
+        </div>
+
+</div>
+
+
+</div>
+
+
+
+
+  
+
+  
+  
+
+
+
+
+
+  </main>
+
+  <footer class="[ js-page-footer ] [ c-page-footer ]">
+    <div class="c-inner-wrapper c-content-wrapper c-page-footer__grid">
+      <h2 class="visually-hidden">Site information</h2>
+
+
+      <nav class="c-page-footer__social">
+        <ul class="c-page-footer__social-list">
+          <li class="c-page-footer__social-list-item">
+            <a class="[ c-page-footer__social-list-link c-page-footer__social-list-link--facebook ]" href="https://www.facebook.com/hfdscouncil" title="Find us on Facebook"><span class="o-icon c-icon--social c-icon--social-facebook-white-32"></span><span class="visually-hidden">Find us on Facebook - opens in a new window</span></a>
+          </li>
+
+          <li class="c-page-footer__social-list-item">
+            <a class="[ c-page-footer__social-list-link c-page-footer__social-list-link--x ]" href="https://x.com/HfdsCouncil" title="Follow us on X"><span class="o-icon c-icon--social c-icon--social-x-white-32"></span><span class="visually-hidden">Follow us on X - opens in a new window</span></a>
+          </li>
+
+          <li class="c-page-footer__social-list-item">
+            <a class="[ c-page-footer__social-list-link c-page-footer__social-list-link--instagram ]" href="https://www.instagram.com/hfdscouncil/" title="Follow us on Instagram"><span class="o-icon c-icon--social c-icon--social-instagram-white-32"></span><span class="visually-hidden">Follow us on Instagram - opens in a new window</span></a>
+          </li>
+
+          <li class="c-page-footer__social-list-item">
+            <a class="[ c-page-footer__social-list-link c-page-footer__social-list-link--whatsapp ]" href="https://whatsapp.com/channel/0029VbAySmX7j6g42jl2U81C" title="Join our group on WhatsApp"><span class="o-icon c-icon--social c-icon--social-whatsapp-white-32"></span><span class="visually-hidden">Join our group on WhatsApp - opens in a new window</span></a>
+          </li>
+
+        </ul>
+      </nav>
+
+      <div class="c-page-footer__content">
+
+        
+  <nav class="c-page-footer__links">
+
+    <h2 class="visually-hidden">Links</h2>
+
+
+    <ul class="c-page-footer__links-list">
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/terms/" class="c-page-footer__links-list-link">
+              Terms 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/privacy/" class="c-page-footer__links-list-link">
+              Privacy 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/disclaimer/" class="c-page-footer__links-list-link">
+              Disclaimer 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/copyright/" class="c-page-footer__links-list-link">
+              Copyright 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="https://my.herefordshire.gov.uk/en/AchieveForms/?form_uri=sandbox-publish://AF-Process-b58dc5d6-dc7c-49a3-ad39-dbb1d63fa370/AF-Stage-2e98c314-0d0b-4839-bd78-132aa061d5ae/definition.json&amp;redirectlink=%2Fen&amp;cancelRedirectLink=%2Fen&amp;consentMessage=yes" class="c-page-footer__links-list-link">
+              Feedback 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/accessibility/" class="c-page-footer__links-list-link">
+              Accessibility 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/your-council/contact-us/" class="c-page-footer__links-list-link">
+              Contact us 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-map/" class="c-page-footer__links-list-link">
+              Sitemap 
+            </a>
+          </li>
+
+
+    </ul>
+
+  </nav>
+
+
+        <p class="c-page-footer__content-text">All content © Herefordshire Council. All Rights Reserved.</p>
+
+
+      </div>
+
+
+      <div class="c-footer__logo">
+        <a href="https://www.herefordshire.gov.uk/" class="identity__link" title="Herefordshire Council Home Page">
+          <picture>
+            <source>
+            </source></picture>
+          <span class="visually-hidden">Herefordshire Council</span>
+        </a>
+      </div>
+
+
+    </div>
+
+  </footer>
+
+  
+  </body>
+</html>

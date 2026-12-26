@@ -1,0 +1,350 @@
+<html>
+<head>
+    <title>Herefordshire History</title>        </head>
+<body class=" ">
+                    <header>
+                    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <div class="container flex-lg-wrap position-relative">
+                        <div id="header-top" class="d-flex justify-content-between align-items-center w-xl-100 position-relative">
+        <a id="pv-essentials-organisation-brand" class="navbar-brand" href="https://herefordshirehistory.org.uk">
+            <div class="d-none pv-organisation-title">Herefordshire<br>
+History</div>
+
+        </a>
+        <div id="tagline" class="position-absolute d-none d-xl-block">
+            <p>Herefordshire History is a local history project run by Herefordshire Libraries</p>
+
+        </div>
+
+    </div>
+
+    <div id="menu-social">
+        <a href="https://www.instagram.com/hfdslibraries">
+            <i class="fab fa-instagram"></i>
+        </a><a href="https://x.com/HfdsLibraries">
+            <i class="fab fa-twitter"></i>
+        </a><a href="https://www.facebook.com/HfdsLibraries/">
+            <i class="fab fa-facebook"></i>
+        </a>
+    </div>
+
+                        <div class="d-flex d-lg-none flex-row align-items-center">
+        <div id="hereford-mobile-account" class="d-lg-none">
+                    </div>
+
+        <div id="pv-essentials-mobile-basket" class="d-lg-none">
+                            <div class="dropdown basket-nav">
+    <a class="btn btn-light dropdown-toggle" href="https://herefordshirehistory.org.uk/basket">
+                <span class="fas fa-shopping-cart"></span>
+            </a>
+    <div class="dropdown-menu dropdown-menu-right py-0 basket-nav-dropdown">
+        <a class="dropdown-item">
+            <ul class="navbar-nav">
+                <li>
+        <div class="dropdown-item">
+            <em>Your basket is empty</em>
+        </div>
+
+    </li>
+
+            </ul>
+        </a>
+    </div>
+
+</div>
+
+                    </div>
+
+        <div class="d-xl-none mobile-search-button">
+            <div id="mobile-search-nav-dropdown" class="dropdown-menu py-0">
+                
+                    <div class="input-group">
+                        <div class="input-group-append">
+                            </div>
+
+                    </div>
+
+                
+            </div>
+
+        </div>
+
+                                <label class="accessibility-hidden">Menu</label>
+                        </div>
+
+                        <div class="collapse navbar-collapse justify-content-between" id="navbar">
+        <ul class="navbar-nav">
+                        <li class="nav-item">
+    <a class="nav-link" href="/archive">
+    Collections
+        </a>
+
+</li>
+
+<li class="nav-item">
+    <a class="nav-link" href="/contribute">
+    Contribute
+        </a>
+
+</li>
+
+<li class="nav-item">
+    <a class="nav-link" href="https://herefordshirehistory.org.uk/collection/herefordshire-books?">
+    eBooks
+        </a>
+
+</li>
+
+<li class="nav-item">
+    <a class="nav-link" href="/contact">
+    Contact
+        </a>
+
+</li>
+
+<li class="nav-item">
+    <a class="nav-link" href="/about">
+    About
+        </a>
+
+</li>
+
+
+        </ul>
+    </div>
+
+                        <div id="hereford-mobile-menu-account" class="d-none d-lg-block">
+                    </div>
+
+    <div id="pv-essentials-mobile-menu-basket" class="d-none d-lg-block">
+                    <div class="dropdown basket-nav">
+    <a class="btn btn-light dropdown-toggle" href="https://herefordshirehistory.org.uk/basket">
+                <span class="fas fa-shopping-cart"></span>
+            </a>
+    <div class="dropdown-menu dropdown-menu-right py-0 basket-nav-dropdown">
+        <a class="dropdown-item">
+            <ul class="navbar-nav">
+                <li>
+        <div class="dropdown-item">
+            <em>Your basket is empty</em>
+        </div>
+
+    </li>
+
+            </ul>
+        </a>
+    </div>
+
+</div>
+
+            </div>
+
+    <div id="pv-essentials-search" class="d-none d-xl-block">
+        
+            <div class="input-group">
+                <div class="input-group-append">
+                    </div>
+
+            </div>
+
+        
+    </div>
+
+    <div id="pv-herefordshire-mobile-search" class="d-none d-lg-block d-xl-none">
+        <ul class="navbar-nav">
+            <li class="nav-item" id="search-nav">
+                <a class="nav-link" href="#">
+                    <span class="fas fa-search"></span>
+                </a>
+            </li>
+
+            <div id="search-nav-dropdown" class="dropdown-menu py-0">
+                
+                    <div class="input-group">
+                        <div class="input-group-append">
+                            </div>
+
+                    </div>
+
+                
+            </div>
+
+        </ul>
+    </div>
+
+                </div>
+
+            </nav>
+            </header>
+    <main class="container pv-essentials-container">
+                            <div class="row">
+        <div class="col-12 homepage-text">
+            <span class="snippet snippet-text-html" id="snippet-homepage-text"><p>Photographs, newspapers and other resources illustrating the history of Herefordshire</p>
+</span>
+        </div>
+
+    </div>
+
+    <div class="row">
+        <div class="col-lg-6">
+            <section class="slider-container">
+                <div class="snippet snippet-slideshow-slideshow" id="snippet-newspapers-slider"><div id="newspapers-slider" class="carousel slide"><div class="carousel-inner"><div class="carousel-item active"></div>
+</div>
+</div>
+</div>
+
+                <div class="slider-overlay d-flex flex-column">
+                    <div class="slider-overlay-header">
+                        <a href="/archive/herefordshire-newspapers">
+                            <h2 id="newspapers-label" class="my-0">Newspapers</h2>
+
+                            <p class="d-none d-xl-block mt-0 mb-1">Search or browse Herefordshire newspapers</p>
+
+                        </a>
+                    </div>
+
+                    
+                        <div class="input-group">
+                            <div class="input-group-append">
+                                </div>
+
+                        </div>
+
+                    
+                </div>
+
+            </section>
+        </div>
+
+        <div class="col-lg-6">
+            <section class="slider-container">
+                <div class="snippet snippet-slideshow-slideshow" id="snippet-photographs-slider"><div id="photographs-slider" class="carousel slide"><div class="carousel-inner"><div class="carousel-item active"></div>
+</div>
+</div>
+</div>
+
+                <div class="slider-overlay d-flex flex-column">
+                    <div class="slider-overlay-header">
+                        <a href="/archive/herefordshire-images">
+                            <h2 id="photographs-label" class="my-0">Photographs</h2>
+
+                            <p class="d-none d-xl-block mt-0 mb-1">Explore photographs, prints and postcards</p>
+
+                        </a>
+                    </div>
+
+                    
+                        <div class="input-group">
+                            <div class="input-group-append">
+                                </div>
+
+                        </div>
+
+                    
+                </div>
+
+            </section>
+        </div>
+
+    </div>
+
+    <div class="row">
+        <div class="col-lg-6">
+            <section class="slider-container">
+                <div class="snippet snippet-slideshow-slideshow" id="snippet-ebooks-slider"><div id="ebooks-slider" class="carousel slide"><div class="carousel-inner"><div class="carousel-item active"><a href="https://herefordshirehistory.org.uk/archive/herefordshire-books"></a></div>
+</div>
+</div>
+</div>
+
+                <div class="slider-overlay d-flex flex-column">
+                    <div class="slider-overlay-header">
+                        <a href="/archive/herefordshire-books">
+                            <h2 id="ebooks-label" class="my-0">eBooks</h2>
+
+                            <p class="d-none d-xl-block mt-0 mb-1">Local titles available to view online</p>
+
+                        </a>
+                    </div>
+
+                </div>
+
+            </section>
+        </div>
+
+        <div class="col-lg-6">
+            <section>
+                <div class="featured-collections-header">
+                    <h2 id="featured-label">Featured Collections</h2>
+
+                    <p class="d-none d-xl-block mt-0 mb-1">Browse our archive</p>
+
+                </div>
+
+                <div class="snippet snippet-collections-collections" id="snippet-featured-collections"><div id="featured-collections" class="thumbnails snippet snippet-collections"><div class="row"><div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 col-12 archive-collection archive-list-item"><a href="https://herefordshirehistory.org.uk/collection/herefordshire-images?" class="archive-collection-link archive-list-item-link"><div class="archive-collection-image archive-list-item-image"><div class="collection-image-overlay"></div>
+</div>
+<div class="archive-collection-name archive-list-item-title">Images from across Herefordshire</div>
+</a></div>
+<div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 col-12 archive-collection archive-list-item"><a href="https://herefordshirehistory.org.uk/collection/herefordshire-life-through-a-lens?" class="archive-collection-link archive-list-item-link"><div class="archive-collection-image archive-list-item-image"><div class="collection-image-overlay"></div>
+</div>
+<div class="archive-collection-name archive-list-item-title">Herefordshire Life Through a Lens - Derek Evans Studio collection</div>
+</a></div>
+<div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 col-12 archive-collection archive-list-item"><a href="https://herefordshirehistory.org.uk/collection/aerial-views-of-herefordshire?" class="archive-collection-link archive-list-item-link"><div class="archive-collection-image archive-list-item-image"><div class="collection-image-overlay"></div>
+</div>
+<div class="archive-collection-name archive-list-item-title">Aerial views of Herefordshire</div>
+</a></div>
+</div>
+</div>
+</div>
+
+            </section>
+        </div>
+
+    </div>
+
+
+    </main>
+
+    <a href="https://forms.gle/rZML793QNhJ9rB6j7" class="btn btn-primary pastview-feedback-button">
+    <span>
+        Feedback
+            <i class="fas fa-external-link"></i>
+    </span>
+</a>
+
+    <footer id="footer">
+        <div class="footer mt-5">
+            <div id="pv-essentials-footer" class="container">
+                <div class="d-flex flex-row justify-content-between">
+                    <p>© Herefordshire Council 2026 |
+                        <a href="https://herefordshirehistory.org.uk/terms-conditions">Terms &amp; conditions</a>
+                        |
+                        <a href="https://herefordshirehistory.org.uk/privacy-policy">Privacy policy</a>
+                        |
+                        <a href="/contact">Contact us</a>
+                        |
+                        <a href="/contribute">Contribute</a>
+                        <br>
+
+                        Powered by
+                        <a href="https://pastview.com" title="PastView"><span class="brand-wrapper"><span class="brand-emblem"></span><span class="brand-pastview">Past<span class="brand-view">View</span></span></span></a>
+                    </p>
+
+                    <div class="footer-logos">
+                        </div>
+
+                </div>
+
+                <div class="d-flex flex-row">
+                    <p>
+                        </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+            </body>
+</html>

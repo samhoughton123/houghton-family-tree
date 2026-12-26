@@ -1,0 +1,2 @@
+<html class="govuk-template"><head><title>Search probate records for documents and wills (England and Wales)</title></head><body class="govuk-template__body"><div id="app"></div>
+</body></html>

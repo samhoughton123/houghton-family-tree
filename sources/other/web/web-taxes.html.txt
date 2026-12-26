@@ -1,0 +1,99 @@
+<html><head><title>Hearth Tax Digital</title></head><body><header><div class="container"><div class="row flex"><div class="col-6"><h1>Hearth Tax Digital</h1>
+<h2></h2>
+</div>
+<div class="col-6"><div class="unilogo d-flex"><a href="https://www.britac.ac.uk"></a><a href="https://www.roehampton.ac.uk"></a><a href="http://www.marcfitchfund.org.uk/"></a><a href="http://www.uni-graz.at"></a></div>
+</div>
+</div>
+</div>
+</header><nav class="hearthtax navbar navbar-expand-md navbar-dark sticky-top"><div class="container"><a class="navbar-brand d-md-none" href="#">Navigation</a><div id="navbarCollapse" class="collapse navbar-collapse"><ul class="hearthtax navbar-nav mr-auto"><li class="nav-item"><a class="nav-link" href="/context:htx">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="/archive/objects/context:htx/methods/sdef:Context/get?mode=about">About</a></li>
+<li class="nav-item active"><a class="nav-link" href="/archive/objects/context:htx/methods/sdef:Context/get?mode=records">Records</a></li>
+<li class="nav-item"><a class="nav-link" href="/archive/objects/context:htx/methods/sdef:Context/get?mode=advanced_search">Advanced Search</a></li>
+<li class="nav-item"><a class="nav-link" href="/archive/objects/context:htx/methods/sdef:Context/get?mode=databasket" title="Your own selection of entries">Databasket<span class="badge-pill badge-light" id="daba_length"></span></a></li>
+<li class="nav-item"><a class="nav-link" href="/query:htx.map">Map</a></li>
+</ul><div class="input-group"></div>
+</div>
+</div>
+</nav><main class="container"><section class="row"><article class="col-md-12 records"><div class="card"><div class="card-body"><h3>Records</h3><div class="alert alert-dismissible">Hearth Tax Digital
+                            currently contains 394123
+                                entries.</div>
+<ul class="nav nav-tabs recordtabs col-6"><li class="nav-item col-6 shadow recordtab" title="render the text close to their appearance in the original"><a class="nav-link active" href="/archive/objects/context:htx/methods/sdef:Context/get?mode=records">Transcripts</a></li>
+<li class="nav-item col-6 shadow recordtab" title="render text after a conversion in tabular form, therefore, do not necessarily keep original order or document palaeographical observations"><a class="nav-link" href="/archive/objects/context:htx/methods/sdef:Context/get?mode=dbentries">Returns in Database format</a></li>
+</ul><ul class="list-group shadow"><li class="list-group-item"><span class="results"><a href="/o:htx.bristol">Tax Assessment Bristol - 1670</a></span><span class="icon-span"><a href="/o:htx.bristol/TEI_SOURCE"></a><a href="/o:htx.bristol/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.chshr">Tax Assessment Cheshire - 1664</a></span><span class="icon-span"><a href="/o:htx.chshr/TEI_SOURCE"></a><a href="/o:htx.chshr/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.chstr">Tax Assessment Chester City - 1664</a></span><span class="icon-span"><a href="/o:htx.chstr/TEI_SOURCE"></a><a href="/o:htx.chstr/RDF"></a><a href="/o:htx.chstr/sdef:IIIF/getMirador"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.coventry">Tax Assessment Coventry City - Lady Day 1666</a></span><span class="icon-span"><a href="/o:htx.coventry/TEI_SOURCE"></a><a href="/o:htx.coventry/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.Durham">Tax Assessment Durham County - Lady Day 1666</a></span><span class="icon-span"><a href="/o:htx.Durham/TEI_SOURCE"></a><a href="/o:htx.Durham/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.Hull">Tax Assessment East Riding of Yorkshire - Kingston upon Hull - Lady Day 1673</a></span><span class="icon-span"><a href="/o:htx.Hull/TEI_SOURCE"></a><a href="/o:htx.Hull/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.EastRiding">Tax Assessment East Riding of Yorkshire - Lady Day 1672</a></span><span class="icon-span"><a href="/o:htx.EastRiding/TEI_SOURCE"></a><a href="/o:htx.EastRiding/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.essex">Tax Assessment Essex - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.essex/TEI_SOURCE"></a><a href="/o:htx.essex/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.hrtfrdshr">Tax Assessment Hertfordshire - 1662-1663</a></span><span class="icon-span"><a href="/o:htx.hrtfrdshr/TEI_SOURCE"></a><a href="/o:htx.hrtfrdshr/RDF"></a><a href="/o:htx.hrtfrdshr/sdef:IIIF/getMirador"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.Kent">Tax Assessment Kent - Lady Day 1664</a></span><span class="icon-span"><a href="/o:htx.Kent/TEI_SOURCE"></a><a href="/o:htx.Kent/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.lnc2">Tax Assessment Lancashire - Amounderness Hundred - Lady Day 1664</a></span><span class="icon-span"><a href="/o:htx.lnc2/TEI_SOURCE"></a><a href="/o:htx.lnc2/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.lnc3">Tax Assessment Lancashire - Blackburn Hundred - Lady Day 1664</a></span><span class="icon-span"><a href="/o:htx.lnc3/TEI_SOURCE"></a><a href="/o:htx.lnc3/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.lnc7">Tax Assessment Lancashire - Lady Day 1664 (walled up hearths)</a></span><span class="icon-span"><a href="/o:htx.lnc7/TEI_SOURCE"></a><a href="/o:htx.lnc7/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.lnc4">Tax Assessment Lancashire - Leyland Hundred - Lady Day 1664</a></span><span class="icon-span"><a href="/o:htx.lnc4/TEI_SOURCE"></a><a href="/o:htx.lnc4/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.lnc1">Tax Assessment Lancashire - Lonsdale Hundred - Lady Day 1664</a></span><span class="icon-span"><a href="/o:htx.lnc1/TEI_SOURCE"></a><a href="/o:htx.lnc1/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.lnc6">Tax Assessment Lancashire - Salford Hundred - Lady Day 1664</a></span><span class="icon-span"><a href="/o:htx.lnc6/TEI_SOURCE"></a><a href="/o:htx.lnc6/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.lnc5">Tax Assessment Lancashire - West Derby Hundred - Lady Day 1664</a></span><span class="icon-span"><a href="/o:htx.lnc5/TEI_SOURCE"></a><a href="/o:htx.lnc5/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.nrflk">Tax Assessment Norfolk - 1672</a></span><span class="icon-span"><a href="/o:htx.nrflk/TEI_SOURCE"></a><a href="/o:htx.nrflk/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.nrwch-bk1">Tax Assessment Norwich, City - 1671 - Book 1</a></span><span class="icon-span"><a href="/o:htx.nrwch-bk1/TEI_SOURCE"></a><a href="/o:htx.nrwch-bk1/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.nrwch-bk2">Tax Assessment Norwich, City - 1671 - Book 2 (reconstruction)</a></span><span class="icon-span"><a href="/o:htx.nrwch-bk2/TEI_SOURCE"></a><a href="/o:htx.nrwch-bk2/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.nrwch-bk3">Tax Assessment Norwich, City - 1671 - Book 3</a></span><span class="icon-span"><a href="/o:htx.nrwch-bk3/TEI_SOURCE"></a><a href="/o:htx.nrwch-bk3/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.nrwch-bk4">Tax Assessment Norwich, City - 1671 - Book 4</a></span><span class="icon-span"><a href="/o:htx.nrwch-bk4/TEI_SOURCE"></a><a href="/o:htx.nrwch-bk4/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.ssx">Tax Assessment Sussex - Lady Day 1670</a></span><span class="icon-span"><a href="/o:htx.ssx/TEI_SOURCE"></a><a href="/o:htx.ssx/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-15">Tax Assessment Warwickshire - Barlichway Hundred (Alcester Division) - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-15/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-15/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-14">Tax Assessment Warwickshire - Barlichway Hundred (Bidford Division) - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-14/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-14/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-13">Tax Assessment Warwickshire - Barlichway Hundred (Henley Division) - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-13/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-13/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-12">Tax Assessment Warwickshire - Barlichway Hundred (Stratford Division) - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-12/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-12/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-21">Tax Assessment Warwickshire - Hemlingford Hundred (Atherstone Division) - Michaelmas 1671</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-21/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-21/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-23">Tax Assessment Warwickshire - Hemlingford Hundred (Atherstone and Tamworth Divisions) - Michaelmas 1671</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-23/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-23/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-22">Tax Assessment Warwickshire - Hemlingford Hundred (Birmingham and Tamworth Divisions) - Michaelmas 1671</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-22/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-22/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-20">Tax Assessment Warwickshire - Hemlingford Hundred (Solihull Division) - Michaelmas 1671</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-20/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-20/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-10">Tax Assessment Warwickshire - Kineton Hundred (Brailes Division) - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-10/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-10/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-8">Tax Assessment Warwickshire - Kineton Hundred (Kineton Division) - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-8/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-8/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-9">Tax Assessment Warwickshire - Kineton Hundred (Priors Marston Division) - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-9/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-9/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-11">Tax Assessment Warwickshire - Kineton Hundred (Tamworth Division) - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-11/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-11/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-19">Tax Assessment Warwickshire - Kingthlow Hundred (Monks Kirby Division) - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-19/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-19/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-18">Tax Assessment Warwickshire - Knightlow Hundred (Kenilworth Division) - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-18/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-18/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-16">Tax Assessment Warwickshire - Knightlow Hundred (Rugby Division) - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-16/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-16/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-17">Tax Assessment Warwickshire - Knightlow Hundred (Southam Division) - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-17/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-17/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.warwick.QS11-7">Tax Assessment Warwickshire - Warwick Borough - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.warwick.QS11-7/TEI_SOURCE"></a><a href="/o:htx.warwick.QS11-7/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.WR3">Tax Assessment West Riding of Yorkshire - Agbrigg and Morley wapentakes - Lady Day 1672</a></span><span class="icon-span"><a href="/o:htx.WR3/TEI_SOURCE"></a><a href="/o:htx.WR3/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.WR7">Tax Assessment West Riding of Yorkshire - Barkston Ash wapentake - Lady Day 1672</a></span><span class="icon-span"><a href="/o:htx.WR7/TEI_SOURCE"></a><a href="/o:htx.WR7/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.WR1">Tax Assessment West Riding of Yorkshire - Claro and Ainsty wapentakes - Lady Day 1672</a></span><span class="icon-span"><a href="/o:htx.WR1/TEI_SOURCE"></a><a href="/o:htx.WR1/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.WR6">Tax Assessment West Riding of Yorkshire - Osgoldcross wapentake - Lady Day 1673</a></span><span class="icon-span"><a href="/o:htx.WR6/TEI_SOURCE"></a><a href="/o:htx.WR6/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.WR4">Tax Assessment West Riding of Yorkshire - Skyrack wapentake - Lady Day 1672</a></span><span class="icon-span"><a href="/o:htx.WR4/TEI_SOURCE"></a><a href="/o:htx.WR4/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.WR5">Tax Assessment West Riding of Yorkshire - Staincliffe and Ewcross wapentakes - Lady Day 1672</a></span><span class="icon-span"><a href="/o:htx.WR5/TEI_SOURCE"></a><a href="/o:htx.WR5/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.WR2">Tax Assessment West Riding of Yorkshire - Staincross wapentake - Lady Day 1672</a></span><span class="icon-span"><a href="/o:htx.WR2/TEI_SOURCE"></a><a href="/o:htx.WR2/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.WR8">Tax Assessment West Riding of Yorkshire - Strafforth and Tickhill wapentake - Lady Day 1672</a></span><span class="icon-span"><a href="/o:htx.WR8/TEI_SOURCE"></a><a href="/o:htx.WR8/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.WM1">Tax Assessment Westmorland - Bottom of Westmorland and Kendal Barony hundreds - Michaelmas 1670</a></span><span class="icon-span"><a href="/o:htx.WM1/TEI_SOURCE"></a><a href="/o:htx.WM1/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.WM2">Tax Assessment Westmorland - Kendal and Kirkland survey - Michaelmas 1674</a></span><span class="icon-span"><a href="/o:htx.WM2/TEI_SOURCE"></a><a href="/o:htx.WM2/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.WM3">Tax Assessment Westmorland - Westmorland - Michaelmas 1674</a></span><span class="icon-span"><a href="/o:htx.WM3/TEI_SOURCE"></a><a href="/o:htx.WM3/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.wltshr1">Tax Assessment Wiltshire - 1662</a></span><span class="icon-span"><a href="/o:htx.wltshr1/TEI_SOURCE"></a><a href="/o:htx.wltshr1/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.YC1670">Tax Assessment York City - 1670</a></span><span class="icon-span"><a href="/o:htx.YC1670/TEI_SOURCE"></a><a href="/o:htx.YC1670/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.YC1665">Tax Assessment York City - Lady Day 1665</a></span><span class="icon-span"><a href="/o:htx.YC1665/TEI_SOURCE"></a><a href="/o:htx.YC1665/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.YC1674">Tax Assessment York City - Lady Day 1674</a></span><span class="icon-span"><a href="/o:htx.YC1674/TEI_SOURCE"></a><a href="/o:htx.YC1674/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.yc1672">Tax Assessment York, City - 1672</a></span><span class="icon-span"><a href="/o:htx.yc1672/TEI_SOURCE"></a><a href="/o:htx.yc1672/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.ykshrnr">Tax Assessment Yorkshire, North Riding - 1673</a></span><span class="icon-span"><a href="/o:htx.ykshrnr/TEI_SOURCE"></a><a href="/o:htx.ykshrnr/RDF"></a><a href="/o:htx.ykshrnr/sdef:IIIF/getMirador"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.norfex.E179-338">Tax exemption certificates Norfolk towns 1670-1671 (E 179/338)</a></span><span class="icon-span"><a href="/o:htx.norfex.E179-338/TEI_SOURCE"></a><a href="/o:htx.norfex.E179-338/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.norfex.E179-335">Tax exemption certificates Norfolk towns 1671-1672 (E 179/335)</a></span><span class="icon-span"><a href="/o:htx.norfex.E179-335/TEI_SOURCE"></a><a href="/o:htx.norfex.E179-335/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.norfex.E179-337">Tax exemption certificates Norfolk towns 1672-1674 (E 179/337)</a></span><span class="icon-span"><a href="/o:htx.norfex.E179-337/TEI_SOURCE"></a><a href="/o:htx.norfex.E179-337/RDF"></a></span></li>
+<li class="list-group-item"><span class="results"><a href="/o:htx.norfex.E179-336">Tax exemption certificates Norfolk towns 1673-1674 (E 179/336)</a></span><span class="icon-span"><a href="/o:htx.norfex.E179-336/TEI_SOURCE"></a><a href="/o:htx.norfex.E179-336/RDF"></a></span></li>
+</ul></div>
+</div>
+</article></section></main><footer class="footer"><div class="container"><div class="row"><div class="col-md-6"><h6>Further Informations</h6><p><a href="/archive/objects/context:htx/methods/sdef:Context/get?mode=imprint">Imprint</a><br>
+<a href="https://gams.uni-graz.at/archive/objects/context:gams/methods/sdef:Context/get?mode=dataprotection&amp;locale=en">Privacy</a></p>
+<div class="icons"><a href="https://gams.uni-graz.at/context:gams"></a><a href="https://informationsmodellierung.uni-graz.at/"></a><a href="http://creativecommons.org/licenses/by-nc/4.0/"></a></div>
+</div>
+<div class="col-md-6 contact"><h6>Contact</h6><p>Dr Andrew Wareham<br>
+British Academy Hearth Tax Project &amp;
+									Department of Humanities<br>
+
+									University of Roehampton<br>
+ London SW15 5PU<br>
+<a href="mailto:a.wareham@roehampton.ac.uk">a.wareham@roehampton.ac.uk</a></p>
+</div>
+</div>
+</div>
+</footer></body></html>

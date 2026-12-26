@@ -1,0 +1,84 @@
+# sources / civil
+
+[Catalogue](../README.md) · [Claim and event IDs](../../data/tree.json)
+
+| Text | Preserved file | Cited by |
+|---|---|---|
+| [FreeBMD • type=Births · surname=Houghton · eq=4 · sq=1 · start=1906 · districtid=428 · districtid=872 · districtid=743 · end=1906](bmd-allb.md) | [`bmd-allb`](bmd-allb.html.txt) | Context |
+| [FreeBMD - Search • bb](bmd-bb.md) | [`bmd-bb`](bmd-bb.html.txt) | Context |
+| [FreeBMD • eq=4 · exactgiven=1 · surname=Houghton · end=1915 · sq=1 · type=Births · start=1890 · given=Bert](bmd-bbi.md) | [`bmd-bbi`](bmd-bbi.html.txt) | Context |
+| [FreeBMD • given=Bert · start=1930 · surname=Houghton · sq=1 · end=1999 · eq=4 · type=Deaths](bmd-bd.md) | [`bmd-bd`](bmd-bd.html.txt) | [E062](../../research/events.md#e062) |
+| [FreeBMD • eq=4 · sq=1 · districtid=744 · districtid=241 · end=1999 · surname=Houghton · type=Deaths · given=Ethel · start=1946](bmd-bde.md) | [`bmd-bde`](bmd-bde.html.txt) | Context |
+| [FreeBMD • type=Births · surname=Houghton · eq=4 · given=Bert · start=1905 · sq=1 · end=1907](bmd-ber.md) | [`bmd-ber`](bmd-ber.html.txt) | [C008](../../research/claims.md#c008), [C009](../../research/claims.md#c009), [E053](../../research/events.md#e053) |
+| [FreeBMD • end=1980 · type=Marriages · sq=1 · start=1949 · given=Bert W · surname=Houghton · eq=4](bmd-bert.md) | [`bmd-bert`](bmd-bert.html.txt) | Context |
+| [FreeBMD • surname=Houghton · end=1949 · given=Bert · sq=1 · start=1906 · eq=4 · type=Deaths](bmd-bert2.md) | [`bmd-bert2`](bmd-bert2.html.txt) | Context |
+| [FreeBMD • start=1911 · type=Births · end=1925 · sq=1 · s_surname=Booden · eq=4 · surname=Houghton](bmd-boo.md) | [`bmd-boo`](bmd-boo.html.txt) | [C008](../../research/claims.md#c008), [C009](../../research/claims.md#c009), [C088](../../research/claims.md#c088), [C089](../../research/claims.md#c089), [E054](../../research/events.md#e054) |
+| [FreeBMD • end=1906 · vol=6d · eq=2 · start=1906 · pgno=625 · sq=2 · type=Births](bmd-bp.md) | [`bmd-bp`](bmd-bp.html.txt) | Context |
+| [FreeBMD • type=Deaths · eq=4 · districtid=428 · districtid=743 · districtid=872 · districtid=241 · surname=Houghton · sq=1 · end=1906 · start=1863](bmd-cdeath.md) | [`bmd-cdeath`](bmd-cdeath.html.txt) | [C106](../../research/claims.md#c106), [C107](../../research/claims.md#c107) |
+| [FreeBMD • given=Michael · sq=1 · surname=Houghton · start=1969 · type=Deaths · eq=4 · end=1999](bmd-de.md) | [`bmd-de`](bmd-de.html.txt) | Context |
+| [FreeBMD • sq=1 · type=Deaths · given=Edward · surname=Houghton · start=1914 · end=1914 · eq=4](bmd-deathedward1914.md) | [`bmd-deathedward1914`](bmd-deathedward1914.html.txt) | [E055](../../research/events.md#e055) |
+| [FreeBMD • type=Deaths · sq=1 · eq=4 · given=Edward · end=1931 · surname=Houghton · start=1931](bmd-deathedward1931.md) | [`bmd-deathedward1931`](bmd-deathedward1931.html.txt) | Context |
+| [FreeBMD • type=Deaths · surname=Houghton · given=Fred · eq=4 · sq=1 · end=1932 · start=1932](bmd-deathfred1932.md) | [`bmd-deathfred1932`](bmd-deathfred1932.html.txt) | Context |
+| [FreeBMD • start=1929 · sq=1 · end=1929 · type=Deaths · eq=4 · given=George · surname=Houghton](bmd-deathgeorge1929.md) | [`bmd-deathgeorge1929`](bmd-deathgeorge1929.html.txt) | Context |
+| [FreeBMD • type=Deaths · eq=4 · surname=Houghton · sq=1 · given=Harry · end=1946 · start=1946](bmd-deathharry1946.md) | [`bmd-deathharry1946`](bmd-deathharry1946.html.txt) | Context |
+| [FreeBMD • sq=1 · surname=Houghton · end=1913 · type=Deaths · given=James · start=1913 · eq=4](bmd-deathjames1913.md) | [`bmd-deathjames1913`](bmd-deathjames1913.html.txt) | Context |
+| [FreeBMD • sq=1 · start=1936 · eq=4 · end=1936 · surname=Houghton · given=Robert · type=Deaths](bmd-deathrobert1936.md) | [`bmd-deathrobert1936`](bmd-deathrobert1936.html.txt) | [E058](../../research/events.md#e058) |
+| [FreeBMD • end=1950 · type=Marriages · s_surname=Dowell · sq=1 · surname=Houghton · start=1912 · eq=4](bmd-dm.md) | [`bmd-dm`](bmd-dm.html.txt) | Context |
+| [FreeBMD • type=Births · s_surname=Dowell · sq=1 · start=1911 · end=1970 · eq=4 · surname=Houghton](bmd-dow.md) | [`bmd-dow`](bmd-dow.html.txt) | [C005](../../research/claims.md#c005), [C006](../../research/claims.md#c006), [C064](../../research/claims.md#c064), [C065](../../research/claims.md#c065), [C066](../../research/claims.md#c066), [C067](../../research/claims.md#c067), [C068](../../research/claims.md#c068), [C069](../../research/claims.md#c069), [C070](../../research/claims.md#c070), [C071](../../research/claims.md#c071), [E057](../../research/events.md#e057), [E059](../../research/events.md#e059) |
+| [FreeBMD • end=1901 · surname=Houghton · sq=1 · type=Deaths · given=Elizabeth · eq=4 · start=1898](bmd-ealt.md) | [`bmd-ealt`](bmd-ealt.html.txt) | Context |
+| [FreeBMD • start=1865 · eq=4 · sq=1 · surname=Houghton · end=1865 · given=Edward · type=Births](bmd-edcov.md) | [`bmd-edcov`](bmd-edcov.html.txt) | Context |
+| [FreeBMD • end=1910 · surname=Houghton · given=Edward Francis · sq=1 · type=Deaths · start=1865 · eq=4](bmd-edd.md) | [`bmd-edd`](bmd-edd.html.txt) | Context |
+| [FreeBMD • surname=Dowell · type=Deaths · end=1930 · start=1906 · eq=4 · given=Ethel · sq=1](bmd-eddeath.md) | [`bmd-eddeath`](bmd-eddeath.html.txt) | Context |
+| [FreeBMD • type=Births · sq=1 · eq=4 · end=1866 · surname=Houghton · start=1864 · given=Edward](bmd-edj.md) | [`bmd-edj`](bmd-edj.html.txt) | Context |
+| [FreeBMD • start=1861 · end=1861 · type=Marriages · surname=Houghton · given=Edward · sq=1 · eq=4](bmd-edmar.md) | [`bmd-edmar`](bmd-edmar.html.txt) | Context |
+| [FreeBMD • type=Marriages · surname=Houghton · districtid=241 · districtid=428 · districtid=743 · districtid=872 · start=1884 · sq=1 · end=1910 · eq=4](bmd-edson.md) | [`bmd-edson`](bmd-edson.html.txt) | Context |
+| [FreeBMD • eq=4 · surname=Houghton · type=Deaths · sq=1 · end=1970 · start=1906 · given=El · districtid=744 · districtid=746 · districtid=745 · districtid=241 · districtid=743 · districtid=42](bmd-elidx.md) | [`bmd-elidx`](bmd-elidx.html.txt) | Context |
+| [FreeBMD • type=Deaths · sq=1 · eq=4 · given=Ellena · end=1970 · surname=Houghton · start=1906](bmd-ell.md) | [`bmd-ell`](bmd-ell.html.txt) | Context |
+| [FreeBMD • eq=4 · surname=Monk · type=Marriages · sq=1 · given=Elizabeth · start=1861 · end=1861](bmd-elmar.md) | [`bmd-elmar`](bmd-elmar.html.txt) | Context |
+| [FreeBMD • start=1889 · eq=4 · sq=1 · surname=Houghton · end=1911 · given=Ellena · type=Marriages](bmd-elmar2.md) | [`bmd-elmar2`](bmd-elmar2.html.txt) | Context |
+| [FreeBMD • sq=1 · end=1925 · given=Elizabeth · surname=Houghton · start=1901 · districtid=743 · districtid=428 · districtid=241 · districtid=872 · districtid=873 · eq=4 · type=Deaths](bmd-elyd.md) | [`bmd-elyd`](bmd-elyd.html.txt) | Context |
+| [FreeBMD • end=1853 · surname=Monk · type=Marriages · start=1853 · eq=4 · given=Elizabeth · sq=1](bmd-em53.md) | [`bmd-em53`](bmd-em53.html.txt) | Context |
+| [FreeBMD • vol=6b · eq=3 · start=1861 · type=Marriages · sq=3 · end=1861 · pgno=655](bmd-ep.md) | [`bmd-ep`](bmd-ep.html.txt) | Context |
+| [FreeBMD • type=Deaths · eq=4 · start=1969 · end=1999 · sq=1 · given=Ethel · surname=Houghton](bmd-etdeath.md) | [`bmd-etdeath`](bmd-etdeath.html.txt) | Context |
+| [FreeBMD • type=Births · start=1898 · end=1915 · given=Ethel · sq=1 · surname=Dowell · eq=4](bmd-ethd.md) | [`bmd-ethd`](bmd-ethd.html.txt) | Context |
+| [FreeBMD • sq=1 · type=Births · eq=4 · start=1932 · districtid=744 · surname=Houghton · end=1960](bmd-fam.md) | [`bmd-fam`](bmd-fam.html.txt) | Context |
+| [FreeBMD • start=1870 · given=Florence · type=Births · surname=Booden · eq=4 · sq=1 · end=1876](bmd-flor.md) | [`bmd-flor`](bmd-flor.html.txt) | Context |
+| [FreeBMD Home Page • free](bmd-free.md) | [`bmd-free`](bmd-free.html.txt) | Context |
+| [FreeBMD • sq=1 · type=Births · surname=Houghton · given=George Edward · eq=4 · end=1885 · start=1881](bmd-geb.md) | [`bmd-geb`](bmd-geb.html.txt) | [C106](../../research/claims.md#c106), [C107](../../research/claims.md#c107) |
+| [FreeBMD • start=1882 · surname=Houghton · sq=1 · eq=4 · end=1883 · type=Births · given=George Edward](bmd-geb2.md) | [`bmd-geb2`](bmd-geb2.html.txt) | Context |
+| [FreeBMD • sq=1 · start=1883 · end=1950 · type=Deaths · given=George E · eq=4 · surname=Houghton](bmd-geord.md) | [`bmd-geord`](bmd-geord.html.txt) | Context |
+| [FreeBMD • start=1932 · type=Births · sq=1 · eq=4 · end=1965 · given=Michael · districtid=744 · surname=Houghton](bmd-get.md) | [`bmd-get`](bmd-get.html.txt) | Context |
+| [FreeBMD • start=1880 · given=Harry · eq=4 · surname=Houghton · end=1881 · type=Births · sq=1](bmd-ha.md) | [`bmd-ha`](bmd-ha.html.txt) | Context |
+| [FreeBMD • end=1884 · start=1862 · districtid=428 · districtid=743 · districtid=872 · eq=4 · sq=1 · type=Births · surname=Houghton](bmd-kids.md) | [`bmd-kids`](bmd-kids.html.txt) | Context |
+| [FreeBMD • sq=1 · eq=4 · start=1853 · type=Marriages · end=1853 · given=Edward · surname=Houghton](bmd-m53.md) | [`bmd-m53`](bmd-m53.html.txt) | Context |
+| [FreeBMD • surname=Houghton · sq=1 · type=Marriages · eq=4 · start=1945 · given=Michael · districtid=744 · districtid=241 · districtid=309 · districtid=569 · districtid=239 · districtid=745 ·](bmd-mar.md) | [`bmd-mar`](bmd-mar.html.txt) | Context |
+| [FreeBMD • start=1891 · sq=1 · surname=Houghton · given=Fred · end=1913 · eq=4 · type=Marriages](bmd-mfred.md) | [`bmd-mfred`](bmd-mfred.html.txt) | Context |
+| [FreeBMD • type=Marriages · end=1913 · start=1891 · given=George E · sq=1 · surname=Houghton · eq=4](bmd-mgeorge-e.md) | [`bmd-mgeorge-e`](bmd-mgeorge-e.html.txt) | Context |
+| [FreeBMD • end=1913 · start=1891 · type=Marriages · eq=4 · given=Harry · surname=Houghton · sq=1](bmd-mharry.md) | [`bmd-mharry`](bmd-mharry.html.txt) | Context |
+| [FreeBMD • sq=1 · eq=4 · given=Michael · start=1920 · end=1972 · districtid=744 · districtid=241 · districtid=309 · districtid=569 · districtid=239 · districtid=745 · districtid=746 · surname](bmd-mid.md) | [`bmd-mid`](bmd-mid.html.txt) | Context |
+| [FreeBMD • end=1985 · given=Mark · type=Births · surname=Houghton · sq=1 · eq=4 · districtid=744 · districtid=241 · districtid=309 · districtid=569 · districtid=239 · districtid=745 · distric](bmd-mk.md) | [`bmd-mk`](bmd-mk.html.txt) | Context |
+| [FreeBMD • given=Michael S · sq=1 · surname=Houghton · eq=4 · type=Marriages · end=1990 · start=1940](bmd-mm.md) | [`bmd-mm`](bmd-mm.html.txt) | Context |
+| [FreeBMD • eq=4 · type=Marriages · start=1890 · given=Robert · end=1911 · sq=1 · surname=Monk](bmd-mon.md) | [`bmd-mon`](bmd-mon.html.txt) | Context |
+| [FreeBMD • given=Bert · sq=1 · eq=4 · surname=Houghton · start=1906 · end=1930 · type=Deaths](bmd-mort.md) | [`bmd-mort`](bmd-mort.html.txt) | Context |
+| [FreeBMD • sq=4 · start=1930 · type=Marriages · vol=6d · end=1930 · pgno=35 · eq=4](bmd-mp.md) | [`bmd-mp`](bmd-mp.html.txt) | [C007](../../research/claims.md#c007), [E056](../../research/events.md#e056) |
+| [FreeBMD • given=Robert M · type=Marriages · sq=1 · eq=4 · start=1891 · end=1913 · surname=Houghton](bmd-mrobert-m.md) | [`bmd-mrobert-m`](bmd-mrobert-m.html.txt) | Context |
+| [FreeBMD • given=Michael S · end=1968 · type=Births · eq=4 · surname=Houghton · start=1915 · sq=1](bmd-ms.md) | [`bmd-ms`](bmd-ms.html.txt) | Context |
+| [FreeBMD • sq=1 · start=1964 · eq=4 · s_surname=Willmoth · surname=Houghton · type=Births · end=1970](bmd-mt.md) | [`bmd-mt`](bmd-mt.html.txt) | Context |
+| [FreeBMD • surname=Houghton · end=1965 · start=1932 · given=Michael · type=Births · sq=1 · districtid=744 · eq=4](bmd-post.md) | [`bmd-post`](bmd-post.html.txt) | Context |
+| [FreeBMD • pgno=627 · sq=1 · end=1853 · start=1853 · eq=1 · type=Marriages · vol=8e](bmd-pres.md) | [`bmd-pres`](bmd-pres.html.txt) | [C013](../../research/claims.md#c013) |
+| [FreeBMD • sq=2 · start=1892 · vol=6c · end=1892 · pgno=697 · type=Marriages · eq=2](bmd-r1892.md) | [`bmd-r1892`](bmd-r1892.html.txt) | [C010](../../research/claims.md#c010), [E052](../../research/events.md#e052) |
+| [FreeBMD • start=1906 · eq=4 · sq=4 · pgno=122 · end=1906 · type=Marriages · vol=6d](bmd-r1906.md) | [`bmd-r1906`](bmd-r1906.html.txt) | Context |
+| [FreeBMD • sq=4 · eq=4 · end=1910 · vol=6d · type=Marriages · pgno=141 · start=1910](bmd-r1910.md) | [`bmd-r1910`](bmd-r1910.html.txt) | Context |
+| [FreeBMD • eq=4 · type=Marriages · sq=1 · given=Robert · start=1890 · surname=Haughton · end=1911](bmd-rah.md) | [`bmd-rah`](bmd-rah.html.txt) | Context |
+| [FreeBMD • type=Births · sq=1 · given=Robert · surname=Houghton · end=1872 · start=1872 · eq=4](bmd-rb.md) | [`bmd-rb`](bmd-rb.html.txt) | [C011](../../research/claims.md#c011), [C012](../../research/claims.md#c012), [E049](../../research/events.md#e049) |
+| [FreeBMD • end=1936 · eq=4 · start=1912 · given=Robert · sq=1 · surname=Houghton · type=Marriages](bmd-rma.md) | [`bmd-rma`](bmd-rma.html.txt) | Context |
+| [FreeBMD • eq=4 · sq=1 · given=Robert · type=Marriages · surname=Houghton · start=1890 · end=1911](bmd-rmidx.md) | [`bmd-rmidx`](bmd-rmidx.html.txt) | Context |
+| [FreeBMD • type=Deaths · start=1969 · end=1999 · given=Sidney · surname=Houghton · eq=4 · sq=1](bmd-sdm.md) | [`bmd-sdm`](bmd-sdm.html.txt) | Context |
+| [FreeBMD • eq=4 · surname=Houghton · sq=1 · end=1960 · given=Sidney · type=Births · start=1915](bmd-si.md) | [`bmd-si`](bmd-si.html.txt) | Context |
+| [FreeBMD • surname=Houghton · start=1950 · given=Sidney M · end=1999 · eq=4 · sq=1 · type=Marriages](bmd-sm.md) | [`bmd-sm`](bmd-sm.html.txt) | [C004](../../research/claims.md#c004), [E060](../../research/events.md#e060) |
+| [FreeBMD • eq=4 · type=Births · sq=1 · surname=Houghton · start=1895 · districtid=241 · end=1920](bmd-sol.md) | [`bmd-sol`](bmd-sol.html.txt) | Context |
+| [FreeBMD • start=1915 · sq=1 · surname=Houghton · type=Births · given=Sydney · eq=4 · end=1960](bmd-syd.md) | [`bmd-syd`](bmd-syd.html.txt) | Context |
+| [FreeBMD • pgno=1474 · eq=4 · sq=4 · vol=6b · type=Marriages · end=1910 · start=1910](bmd-west10.md) | [`bmd-west10`](bmd-west10.html.txt) | Context |
+| [FreeBMD • eq=4 · sq=1 · surname=Dowell · start=1930 · s_surname=Houghton · end=1930 · type=Marriages](bmd-wife.md) | [`bmd-wife`](bmd-wife.html.txt) | Context |
+| [FreeBMD • eq=4 · type=Births · surname=Houghton · end=1975 · sq=1 · s_surname=Wil\*moth · start=1964](bmd-wil.md) | [`bmd-wil`](bmd-wil.html.txt) | [C002](../../research/claims.md#c002), [C003](../../research/claims.md#c003), [C060](../../research/claims.md#c060), [C061](../../research/claims.md#c061), [E061](../../research/events.md#e061) |
+| [FreeBMD • sq=1 · eq=4 · surname=Willmoth · start=1964 · end=1964 · s_surname=Houghton · type=Marriages](bmd-wm.md) | [`bmd-wm`](bmd-wm.html.txt) | [C004](../../research/claims.md#c004), [E060](../../research/events.md#e060) |

@@ -1,0 +1,1327 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ee2f8ebbe428cb2258038">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ee2f8ebbe428cb2258038/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee2f8ebbe428cb2258038/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">HOUGHTON</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1700</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1810</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">County</dt>
+                <dd class="criteria__value">Worcestershire</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Place</dt>
+                <dd class="criteria__value">Mamble</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Include Family Members</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 4  Exact Results and <br>
+            37  Uncertain Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ee2f8ebbe428cb2258038/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee2f8ebbe428cb2258038/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee2f8ebbe428cb2258038/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee2f8ebbe428cb2258038/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee2f8ebbe428cb2258038/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="5e293db9f493fd0849828d79">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e293db9f493fd0849828d79/george-mapp-elizabeth-houghton-marriage-worcestershire-mamble-1755-05-17">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George MAPP
+                <br>
+                Elizabeth HOUGHTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            17 May 1755
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e18958ef493fd642ba43408">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e18958ef493fd642ba43408/jane-houghton-burial-worcestershire-mamble-1791-03-09">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jane HOUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            09 Mar 1791
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc0e7865574d145c54cec">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc0e7865574d145c54cec/john-houghton-baptism-worcestershire-mamble-1807-02-22">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Feb 1807
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e3c5012f493fd03a1e7a077">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e3c5012f493fd03a1e7a077/john-houghton-burial-worcestershire-mamble-1807-03-13">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            13 Mar 1807
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr>
+          <td colspan="6"> Additional possible matches with records containing Uncertain Character Formatting </td>
+        </tr>
+        <tr id="5e0aaf87f493fd671f87ac61">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e0aaf87f493fd671f87ac61/john-clows-burial-worcestershire-mamble-1714-10-18">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John CLOWS ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            18 Oct 1714
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e0aaf88f493fd671f87ac84">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e0aaf88f493fd671f87ac84/a-pill-burial-worcestershire-mamble-1716-10-17">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                A* PILL ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            17 Oct 1716
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e0aaf8cf493fd671f87ad08">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e0aaf8cf493fd671f87ad08/richard-jeffry-burial-worcestershire-mamble-1721-">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard JEFFRY ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            1721
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e0aaf8df493fd671f87ad20">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e0aaf8df493fd671f87ad20/joyce-burial-worcestershire-mamble-1722-06-27">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joyce *
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            27 Jun 1722
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e0aaf8ff493fd671f87ad44">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e0aaf8ff493fd671f87ad44/elizabeth-burial-worcestershire-mamble-1727-08-22">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth *
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            22 Aug 1727
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e0aaf90f493fd671f87ad68">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e0aaf90f493fd671f87ad68/thomas-mason-burial-worcestershire-mamble-1729-03-">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas MASON ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            Mar 1728/9
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e0aaf91f493fd671f87ad78">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e0aaf91f493fd671f87ad78/elizabeth-phillips-burial-worcestershire-mamble-1729-04-07">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth PHILLIPS ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Apr 1729
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e0aaf94f493fd671f87adf4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e0aaf94f493fd671f87adf4/john-glazard-burial-worcestershire-mamble-1732-02-06">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John GLAZARD ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            06 Feb 1731/32
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e0ab0caf493fd671f87ae42">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e0ab0caf493fd671f87ae42/william-carter-marjory-poslax-marriage-worcestershire-mamble-1715-11-07">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William CARTER
+                <br>
+                Marjory POSLAX ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            07 Nov 1715
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e0ab0cff493fd671f87ae90">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e0ab0cff493fd671f87ae90/ro-n-margarett-ri-marriage-worcestershire-mamble-1735-06-09">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ro* *N
+                <br>
+                Margarett RI*
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            09 Jun 1735
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e1893edf493fd642ba4292a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e1893edf493fd642ba4292a/-bury-baptism-worcestershire-mamble-1793-04-14">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                 BURY ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            14 Apr 1793
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e18940cf493fd642ba42bdb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e18940cf493fd642ba42bdb/esther-keast-baptism-worcestershire-mamble-1783-11-09">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Esther KEAST ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            09 Nov 1783
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e189573f493fd642ba43152">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e189573f493fd642ba43152/alice-dalloway-burial-worcestershire-mamble-1757-10-05">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Alice DALLOWAY ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            05 Oct 1757
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e189578f493fd642ba43219">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e189578f493fd642ba43219/susanna-boraston-burial-worcestershire-mamble-1764-09-14">View 18</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Susanna BORASTON ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            14 Sep 1764
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e189578f493fd642ba4322c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e189578f493fd642ba4322c/mary-nanklin-burial-worcestershire-mamble-1765-05-26">View 19</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary NANKLIN ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            26 May 1765
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e189579f493fd642ba43240">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e189579f493fd642ba43240/william-palling-burial-worcestershire-mamble-1766-01-16">View 20</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William PALLING ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            16 Jan 1766
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e189579f493fd642ba43249">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e189579f493fd642ba43249/james-humphreys-burial-worcestershire-mamble-1766-03-23">View 21</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                James HUMPHREYS ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            23 Mar 1766
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e18958df493fd642ba433e9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e18958df493fd642ba433e9/john-gille-burial-worcestershire-mamble-1789-08-27">View 22</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John GILLE ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            27 Aug 1789
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e189591f493fd642ba43476">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e189591f493fd642ba43476/susanna-bendbow-burial-worcestershire-mamble-1794-09-07">View 23</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Susanna BENDBOW ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Sep 1794
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e1896c3f493fd642ba434c5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e1896c3f493fd642ba434c5/joseph-crundall-sarah-tiler-marriage-worcestershire-mamble-1743-02-07">View 24</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph CRUNDALL
+                <br>
+                Sarah TILER ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            07 Feb 1742/43
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e1896c7f493fd642ba4352f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e1896c7f493fd642ba4352f/william-catsby-elizabeth-drapier-marriage-worcestershire-mamble-1795-05-03">View 25</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William CATSBY ?
+                <br>
+                Elizabeth DRAPIER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            03 May 1795
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc094865574d145c526a8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc094865574d145c526a8/hannah-wilkey-hannah-wilkey-baptism-worcestershire-mamble-1709-11-27">View 26</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah WILKEY ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 Nov 1709
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc094865574d145c526bb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc094865574d145c526bb/thomas-ll-thomas-ll-baptism-worcestershire-mamble-1709-12-27">View 27</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas *LL ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 Dec 1709
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc094865574d145c526da">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc094865574d145c526da/ann-trostill-ann-trostill-baptism-worcestershire-mamble-1710-03-05">View 28</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann TROSTILL ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            05 Mar 1709/10
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc095865574d145c5274c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc095865574d145c5274c/thos-holden-thos-holden-baptism-worcestershire-mamble-1715-08-">View 29</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thos. HOLDEN ??
+                <br>
+                Thos. HOLDEN
+
+              <span class="tooltip-icon" title="Two surnames are shown because both the mother's and father's surnames were recorded in the original register.">
+                ⓘ
+              </span>
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            Aug 1715
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc095865574d145c52759">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc095865574d145c52759/n-thomas-n-thomas-baptism-worcestershire-mamble-1715-09-25">View 30</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                N* THOMAS ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 Sep 1715
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc096865574d145c527db">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc096865574d145c527db/thomas-thomas-baptism-worcestershire-mamble-1719-02-06">View 31</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas *
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            06 Feb 1718/19
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc097865574d145c52807">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc097865574d145c52807/sarah-jileyse-sarah-jileyse-baptism-worcestershire-mamble-1721-04-30">View 32</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah JILEYSE ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            30 Apr 1721
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc097865574d145c52842">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc097865574d145c52842/susanna-susanna-baptism-worcestershire-mamble-1722-10-14">View 33</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Susanna *
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            14 Oct 1722
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc098865574d145c52896">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc098865574d145c52896/elizabeth-herlon-elizabeth-herlon-baptism-worcestershire-mamble-1723-02-02">View 34</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HERLON ?
+                <br>
+                Elizabeth HERLON
+
+              <span class="tooltip-icon" title="Two surnames are shown because both the mother's and father's surnames were recorded in the original register.">
+                ⓘ
+              </span>
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Feb 1722/23
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc099865574d145c5290a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc099865574d145c5290a/john-pitt-john-pitt-baptism-worcestershire-mamble-1729-01-22">View 35</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PITT ?
+                <br>
+                John PITT
+
+              <span class="tooltip-icon" title="Two surnames are shown because both the mother's and father's surnames were recorded in the original register.">
+                ⓘ
+              </span>
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Jan 1728/29
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc09a865574d145c529e4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc09a865574d145c529e4/john-plant-john-plant-baptism-worcestershire-mamble-1733-02-04">View 36</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PLANT ??
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 Feb 1732/33
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc09b865574d145c52a25">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc09b865574d145c52a25/margratt-niap-margratt-niap-baptism-worcestershire-mamble-1733-12-18">View 37</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margratt NIAP ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Dec 1733
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc0e4865574d145c54b94">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc0e4865574d145c54b94/benjamin-blount-baptism-worcestershire-mamble-1799-02-28">View 38</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Benjamin BLOUNT ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Feb 1799
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc0e4865574d145c54bd1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc0e4865574d145c54bd1/ann-einett-baptism-worcestershire-mamble-1800-02-22">View 39</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann EINETT ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Feb 1800
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc0e5865574d145c54c4e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc0e5865574d145c54c4e/elizabeth-inton-baptism-worcestershire-mamble-1803-06-25">View 40</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth INTON ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 Jun 1803
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc0e9865574d145c54d88">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc0e9865574d145c54d88/john-catestry-baptism-worcestershire-mamble-1809-09-10">View 41</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John CATESTRY ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            10 Sep 1809
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

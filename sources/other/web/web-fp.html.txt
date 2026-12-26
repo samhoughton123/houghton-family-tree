@@ -1,0 +1,25 @@
+<html>
+  <head>
+    <title>Findmypast</title>
+    </head>
+
+  <body>
+    <header>
+      <nav>
+        </nav>
+    </header>
+    <main>
+      <div>
+        <h1>Checking if the site connection is secure</h1>
+
+        <p>Just a moment - Findmypast needs to review the security of your connection before continuing.</p>
+
+        <h2><div class="main-wrapper"><div class="main-content"></div>
+</div>
+</h2>
+
+      </div>
+
+    </main>
+  </body>
+</html>

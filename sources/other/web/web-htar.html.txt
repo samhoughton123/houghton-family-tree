@@ -1,0 +1,85 @@
+<html><head><title>Hearth Tax Digital</title></head><body><header><div class="container"><div class="row flex"><div class="col-6"><h1>Hearth Tax Digital</h1>
+<h2></h2>
+</div>
+<div class="col-6"><div class="unilogo d-flex"><a href="https://www.britac.ac.uk"></a><a href="https://www.roehampton.ac.uk"></a><a href="http://www.marcfitchfund.org.uk/"></a><a href="http://www.uni-graz.at"></a></div>
+</div>
+</div>
+</div>
+</header><nav class="hearthtax navbar navbar-expand-md navbar-dark sticky-top"><div class="container"><a class="navbar-brand d-md-none" href="#">Navigation</a><div id="navbarCollapse" class="collapse navbar-collapse"><ul class="hearthtax navbar-nav mr-auto"><li class="nav-item active"><a class="nav-link" href="/context:htx">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="/archive/objects/context:htx/methods/sdef:Context/get?mode=about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="/archive/objects/context:htx/methods/sdef:Context/get?mode=records">Records</a></li>
+<li class="nav-item"><a class="nav-link" href="/archive/objects/context:htx/methods/sdef:Context/get?mode=advanced_search">Advanced Search</a></li>
+<li class="nav-item"><a class="nav-link" href="/archive/objects/context:htx/methods/sdef:Context/get?mode=databasket" title="Your own selection of entries">Databasket<span class="badge-pill badge-light" id="daba_length"></span></a></li>
+<li class="nav-item"><a class="nav-link" href="/query:htx.map">Map</a></li>
+</ul><div class="input-group"></div>
+</div>
+</div>
+</nav><main class="container"><section class="row"><article class="col-md-6 teaser-img"><div class="card"><div class="card-body"><div id="home_carousel" class="carousel slide carousel-fade"><div class="carousel-inner"><div class="carousel-item active"><div class="carousel-caption"> Ⓒ TNA </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article><article class="col-md-6 teaser-text"><div class="card"><div class="card-body">
+    
+      <h2>Hearth Tax</h2>
+
+      <p>Hearth taxes were levied in medieval and early modern Europe, notably in France and the
+            Low Countries, but were not levied in the British Isles until the late seventeenth
+            century. Following the Restoration of the Stuart monarchy in 1660, the hearth tax was
+            levied in England and Wales from 1662 until 1689 (it continued to be collected in
+            Ireland until the early nineteenth century). It was charged according to the number of
+            fireplaces in dwellings, and it was collected twice each year at one shilling per
+            hearth. It was also levied in Scotland in 1691 with collection lasting until 1695.</p>
+
+
+      <p>Hearth Tax Digital enables curious members of the general public, students, scholars, family
+        historians, and genealogists to explore the information in the records on individuals' names,
+        communities, whether heads of households were men or women, their titles (e.g. Mr, Mrs, widow), and
+        for some their roles in society, including medical (e.g. doctor, midwife, apothecary) and military professionals (e.g. captain, lieutenant). 
+        As such this digital 'assertive edition' (<a href="#Vogeler2019">Vogeler 2019</a>) provides insights into the cultural, social and economic history of Restoratian England, 
+        the history of early modern taxation, and uses of Latin, English, Arabic and Roman numerals in local government.
+        A further advantage of digital access is that as the documents deteriorate, the original texts remain available for research purposes (<a href="#Roehampton2014">Roehampton 2014</a>).
+      </p>
+
+
+      <p>
+        The documents are published unabridged and set out according to the layout in the original manuscripts. The editors have dated the documents and they are 
+        available without having to search through catalogues. The records are also available to browse and search without early modern palaeography skills, and Latin text is transcribed, with indications
+        of abbreviations and translation into English. The Hearth Tax Digital team has used <a href="https://logeion.uchicago.edu/Logeion">Logeion</a>, 
+        (University of Chicago) for its translations, and professional palaeographers and records consultants to find, date, and 
+        check the transcripts undertaken by the volunteer transcribers of the British Academy Hearth Tax Research Project. Thus, Hearth Tax Digital enables remote access not only to <a href="https://www.nationalarchives.gov.uk/">The National Archives</a>, 
+        (Kew, London), but also to local archives from Bristol to Kendal (Cumbria), providing perspectives from national to household levels upon English society and its relationship with the state during the Restoration period. New records will be added to Hearth Tax Digital on a regular basis until 2026.
+      </p>
+
+      <p>To access the data, <a href="?mode=records">browse the list of records</a> or <a href="?mode=advanced_search">search single entries</a>, and collect the entries of your interest into the <a href="?mode=databasket">data basket</a>.</p>
+
+      <p>Project Directors: Dr Andrew Wareham and Professor Georg Vogeler</p>
+
+      <p>Project Team: Theresa Dellinger, Dr Simon Dixon, Duncan Harrington, Alasdair Hawkyard, Simon Neal, Sue Parkinson, and Jakob Sonnberger</p>
+
+      <p>Project Transcribers: Andrew Brent, Gwyn de Jong, Mary Fraser, Anne George, Paul Hodges, Averil Harper-Smith, Tom Jackson, Chris Potter, John Read, Peter Seaman, Jane Walker, and Laurie Woods</p>
+
+      <p> Hints and improvements to: <br>
+
+        <a href="mailto:A.Wareham@roehampton.ac.uk">A.Wareham@roehampton.ac.uk</a>
+      </p>
+
+    
+  </div>
+</div>
+</article></section></main><footer class="footer"><div class="container"><div class="row"><div class="col-md-6"><h6>Further Informations</h6><p><a href="/archive/objects/context:htx/methods/sdef:Context/get?mode=imprint">Imprint</a><br>
+<a href="https://gams.uni-graz.at/archive/objects/context:gams/methods/sdef:Context/get?mode=dataprotection&amp;locale=en">Privacy</a></p>
+<div class="icons"><a href="https://gams.uni-graz.at/context:gams"></a><a href="https://informationsmodellierung.uni-graz.at/"></a><a href="http://creativecommons.org/licenses/by-nc/4.0/"></a></div>
+</div>
+<div class="col-md-6 contact"><h6>Contact</h6><p>Dr Andrew Wareham<br>
+British Academy Hearth Tax Project &amp;
+									Department of Humanities<br>
+
+									University of Roehampton<br>
+ London SW15 5PU<br>
+<a href="mailto:a.wareham@roehampton.ac.uk">a.wareham@roehampton.ac.uk</a></p>
+</div>
+</div>
+</div>
+</footer></body></html>

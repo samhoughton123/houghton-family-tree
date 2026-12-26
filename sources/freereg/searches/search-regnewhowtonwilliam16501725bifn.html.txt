@@ -1,0 +1,2355 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ee0c1a4a82d6d7a81b319">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ee0c1a4a82d6d7a81b319/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee0c1a4a82d6d7a81b319/narrow?search_id=6b2ee0c1a4a82d6d7a81b319">Narrow Search</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee0c1a4a82d6d7a81b319/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">First Name</dt>
+                <dd class="criteria__value">WILLIAM</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">HOWTON</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">No</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1650</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1725</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">County</dt>
+                <dd class="criteria__value">Worcestershire</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Place</dt>
+                <dd class="criteria__value">Bayton (including 100 additional places within
+            17.6
+            miles )</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Include Family Members</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 82  Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ee0c1a4a82d6d7a81b319/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0c1a4a82d6d7a81b319/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0c1a4a82d6d7a81b319/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0c1a4a82d6d7a81b319/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0c1a4a82d6d7a81b319/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="684f62858655745a790d0de6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f62858655745a790d0de6/william-hatton-elizabeth-hill-marriage-shropshire-claverley-1650-01-31">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTON
+                <br>
+                Elizabeth HILL
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            31 Jan 1649/50
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4c407f493fd88745ea39f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4c407f493fd88745ea39f/thomas-haden-burial-staffordshire-kingswinford-1652-08-06">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HADEN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            6 Aug 1652
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="6af6633886c8f1032ac089c9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6af6633886c8f1032ac089c9/anne-hattin-baptism-staffordshire-enville-1657-02-17">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne HATTIN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Feb 1656/57
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Enville : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="6202113ff493fd9493786ef4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6202113ff493fd9493786ef4/william-hatton-burial-shropshire-claverley-1659-05-26">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            26 May 1659
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="6a0bf145b18f7c9498f5cb55">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6a0bf145b18f7c9498f5cb55/mary-hatton-baptism-worcestershire-droitwich-1664-04-02">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Apr 1664
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Droitwich : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="6217b57af493fd6c65346fef">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6217b57af493fd6c65346fef/john-hatton-baptism-shropshire-claverley-1665-10-26">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Oct 1665
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="6853bc498655747a97dd7b1c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6853bc498655747a97dd7b1c/william-haden-margery-wakeman-marriage-staffordshire-clent-1666-02-17">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+                <br>
+                Margery WAKEMAN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            17 Feb 1665/66
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Clent : St Leonard :  Parish Register
+          </td>
+        </tr>
+        <tr id="684f61928655745a790cba68">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f61928655745a790cba68/william-hatton-baptism-shropshire-claverley-1666-02-20">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            20 Feb 1665/66
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5f46447ff493fd7db35e466d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f46447ff493fd7db35e466d/richard-hawton-baptism-worcestershire-oldswinford-1666-10-27">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HAWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 Oct 1666
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="6217b57df493fd6c6534710c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6217b57df493fd6c6534710c/hesther-hatton-baptism-shropshire-claverley-1668-06-23">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hesther HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            23 Jun 1668
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="6217b57ef493fd6c653471a3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6217b57ef493fd6c653471a3/katherine-hatton-baptism-shropshire-claverley-1669-11-30">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Katherine HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            30 Nov 1669
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4b7ecf493fd88745dfa68">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4b7ecf493fd88745dfa68/william-haden-baptism-staffordshire-kingswinford-1671-04-15">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Apr 1671
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="6217b580f493fd6c653472d7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6217b580f493fd6c653472d7/elizabeth-hatton-baptism-shropshire-claverley-1672-06-06">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            06 Jun 1672
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="6217b581f493fd6c65347336">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6217b581f493fd6c65347336/anne-hatton-baptism-shropshire-claverley-1673-08-10">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            10 Aug 1673
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5efde30cf493fde4fe8c0d3a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5efde30cf493fde4fe8c0d3a/margaret-hayton-burial-shropshire-ludlow-1675-08-20">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret HAYTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            20 Aug 1675
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5efde31bf493fde4fe8c0d7f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5efde31bf493fde4fe8c0d7f/william-hayton-burial-shropshire-ludlow-1675-09-21">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HAYTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            21 Sep 1675
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="684f619b8655745a790cbdff">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f619b8655745a790cbdff/katherine-hatton-baptism-shropshire-claverley-1676-02-17">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Katherine HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Feb 1675/76
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4c58cf493fd88745ead27">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4c58cf493fd88745ead27/ann-hatton-burial-staffordshire-kingswinford-1676-04-27">View 18</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            27 Apr 1676
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4c58cf493fd88745ead39">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4c58cf493fd88745ead39/william-hatton-burial-staffordshire-kingswinford-1676-05-20">View 19</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            20 May 1676
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="6a624ec57a912395b5726ea1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6a624ec57a912395b5726ea1/william-hatton-baptism-staffordshire-kinver-1677-06-25">View 20</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 Jun 1677
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kinver : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="6217b585f493fd6c65347549">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6217b585f493fd6c65347549/clementia-hatton-baptism-shropshire-claverley-1677-11-22">View 21</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Clementia HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Nov 1677
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="6208deaaf493fd57f28a3d59">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6208deaaf493fd57f28a3d59/thomas-hawton-burial-worcestershire-oldswinford-1678-07-11">View 22</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HAWTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            11 Jul 1678
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="6871d520b18f7cbf1eacc31e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6871d520b18f7cbf1eacc31e/william-haden-burial-worcestershire-wolverley-1678-09-07">View 23</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Sep 1678
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Wolverley : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="684f61a08655745a790cbf66">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f61a08655745a790cbf66/margaret-hatton-baptism-shropshire-claverley-1680-03-04">View 24</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 Mar 1679/80
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="684f6c6b8655745a79113426">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f6c6b8655745a79113426/william-howton-burial-shropshire-ludlow-1682-01-11">View 25</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HOWTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            11 Jan 1681/2
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="6a624ece7a912395b5727227">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6a624ece7a912395b5727227/john-hatton-baptism-staffordshire-kinver-1683-04-17">View 26</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Apr 1683
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kinver : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="685430b68655747a9714d502">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685430b68655747a9714d502/john-hatton-baptism-staffordshire-kingswinford-1685-02-09">View 27</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            9 Feb 1684/5
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="684f623e8655745a790cfa0f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f623e8655745a790cfa0f/william-hatton-burial-shropshire-claverley-1685-03-08">View 28</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            08 Mar 1684/85
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Claverley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4bac2f493fd88745e0f09">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4bac2f493fd88745e0f09/jane-hatton-baptism-staffordshire-kingswinford-1687-09-19">View 29</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jane HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Sep 1687
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685432a88655747a97162396">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685432a88655747a97162396/mary-hatton-baptism-staffordshire-kingswinford-1689-02-24">View 30</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            24 Feb 1688/9
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5f495b49f493fd66c21e57f7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f495b49f493fd66c21e57f7/william-hawton-ann-moodey-marriage-worcestershire-oldswinford-1689-06-08">View 31</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HAWTON
+                <br>
+                Ann MOODEY
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            08 Jun 1689
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5f495621f493fd66c21e3a2f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f495621f493fd66c21e3a2f/elizabeth-hawten-baptism-worcestershire-oldswinford-1690-03-29">View 32</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HAWTEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            29 Mar 1690
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685432ae8655747a971626a7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685432ae8655747a971626a7/william-hatton-baptism-staffordshire-kingswinford-1691-03-02">View 33</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            2 Mar 1690/1
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5f495650f493fd66c21e3e48">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f495650f493fd66c21e3e48/phebe-hawten-baptism-worcestershire-oldswinford-1691-10-26">View 34</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Phebe HAWTEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Oct 1691
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e067505f493fd67993e7c91">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e067505f493fd67993e7c91/william-hatton-baptism-worcestershire-belbroughton-1692-10-15">View 35</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Oct 1692
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Belbroughton : Holy Trinity :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbaaac3f493fd26bf2c770b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbaaac3f493fd26bf2c770b/william-hawten-baptism-worcestershire-oldswinford-1694-08-04">View 36</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HAWTEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 Aug 1694
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbaa8d5f493fd26bf2c6e53">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbaa8d5f493fd26bf2c6e53/william-hawton-burial-worcestershire-oldswinford-1702-10-25">View 37</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HAWTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            25 Oct 1702
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5df4429ef493fde51579499a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5df4429ef493fde51579499a/william-howton-burial-worcestershire-bayton-1703-10-30">View 38</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HOWTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            30 Oct 1703
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685436858655747a9717ce81">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685436858655747a9717ce81/william-haden-burial-staffordshire-kingswinford-1705-02-12">View 39</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            12 Feb 1704/5
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="685436358655747a9717b48b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685436358655747a9717b48b/william-haden-burial-staffordshire-kingswinford-1705-02-12">View 40</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            12 Feb 1704/5
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="685436368655747a9717b4d1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685436368655747a9717b4d1/william-hadden-burial-staffordshire-kingswinford-1705-02-14">View 41</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADDEN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            14 Feb 1704/5
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="6854337c8655747a9716b5f4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6854337c8655747a9716b5f4/william-hadden-baptism-staffordshire-kingswinford-1706-01-11">View 42</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADDEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Jan 1705/6
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="685433118655747a97166c78">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685433118655747a97166c78/william-hadden-baptism-staffordshire-kingswinford-1706-01-11">View 43</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADDEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Jan 1705/6
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39d7865574d1458a4d8e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39d7865574d1458a4d8e/john-howton-john-howton-baptism-worcestershire-bayton-1706-05-03">View 44</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOWTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            03 May 1706
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="684f6a998655745a7910865e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f6a998655745a7910865e/sarah-hattam-baptism-shropshire-ludlow-1712-02-07">View 45</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HATTAM
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            07 Feb 1711/2
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5fea3983f493fd3ce52a71d2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fea3983f493fd3ce52a71d2/john-hattam-burial-shropshire-ludlow-1714-09-19">View 46</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HATTAM
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            19 Sep 1714
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5ff4ca24f493fd88745ed9a1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4ca24f493fd88745ed9a1/william-hatton-burial-staffordshire-kingswinford-1715-05-20">View 47</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            20 May 1715
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="5ff4c898f493fd88745ecca1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4c898f493fd88745ecca1/william-hatton-burial-staffordshire-kingswinford-1715-05-20">View 48</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            20 May 1715
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4d716f493fd88745f3294">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4d716f493fd88745f3294/william-haden-elinor-little-marriage-staffordshire-kingswinford-1715-08-04">View 49</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+                <br>
+                Elinor LITTLE
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            4 Aug 1715
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="5ff4d170f493fd88745f11d1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4d170f493fd88745f11d1/william-haden-elinor-little-marriage-staffordshire-kingswinford-1715-08-04">View 50</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+                <br>
+                Elinor LITTLE
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            4 Aug 1715
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fea383cf493fd3ce52a70ed">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fea383cf493fd3ce52a70ed/walter-hattam-baptism-shropshire-ludlow-1715-09-13">View 51</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Walter HATTAM
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            13 Sep 1715
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="6abff5f1b88738d0674e53de">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6abff5f1b88738d0674e53de/william-hatten-baptism-staffordshire-wombourne-1716-06-02">View 52</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Jun 1716
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Wombourne : St Benedict Biscop :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4be9cf493fd88745e4f3a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4be9cf493fd88745e4f3a/william-haden-baptism-staffordshire-kingswinford-1716-09-29">View 53</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            29 Sep 1716
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="5ff4bcdef493fd88745e3283">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4bcdef493fd88745e3283/william-haden-baptism-staffordshire-kingswinford-1716-09-29">View 54</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            29 Sep 1716
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4c89ef493fd88745ece46">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4c89ef493fd88745ece46/william-haden-burial-staffordshire-kingswinford-1716-12-27">View 55</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            27 Dec 1716
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4ca28f493fd88745edb33">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4ca28f493fd88745edb33/william-haden-burial-staffordshire-kingswinford-1716-12-27">View 56</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            27 Dec 1716
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="5ff4bce9f493fd88745e350e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4bce9f493fd88745e350e/william-haden-baptism-staffordshire-kingswinford-1717-12-02">View 57</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            2 Dec 1717
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4bea1f493fd88745e51ba">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4bea1f493fd88745e51ba/william-haden-baptism-staffordshire-kingswinford-1717-12-02">View 58</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            2 Dec 1717
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="5ffb07e3f493fd65704cda28">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ffb07e3f493fd65704cda28/ann-hattam-baptism-shropshire-ludlow-1717-12-13">View 59</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HATTAM
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            13 Dec 1717
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5ffb0a5ff493fd65704cdc8e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ffb0a5ff493fd65704cdc8e/ann-hattam-burial-shropshire-ludlow-1717-12-17">View 60</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HATTAM
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            17 Dec 1717
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5e06767df493fd67993e83d0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e06767df493fd67993e83d0/william-hattonn-ann-pearkes-marriage-worcestershire-belbroughton-1719-04-">View 61</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTONN
+                <br>
+                Ann PEARKES
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            Apr 1719
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Belbroughton : Holy Trinity :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4beabf493fd88745e560c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4beabf493fd88745e560c/ann-haden-baptism-staffordshire-kingswinford-1719-09-10">View 62</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            10 Sep 1719
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="5ff4bcfaf493fd88745e3965">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4bcfaf493fd88745e3965/ann-haden-baptism-staffordshire-kingswinford-1719-09-10">View 63</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            10 Sep 1719
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e067015f493fd67993e533d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e067015f493fd67993e533d/elizabeth-hattonn-baptism-worcestershire-belbroughton-1720-02-11">View 64</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HATTONN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Feb 1719/20
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Belbroughton : Holy Trinity :  Parish Register
+          </td>
+        </tr>
+        <tr id="60084131f493fd7f9ee4e20e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60084131f493fd7f9ee4e20e/thomas-hattam-baptism-shropshire-ludlow-1720-07-13">View 65</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HATTAM
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            13 Jul 1720
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5ff4bd0af493fd88745e3db9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4bd0af493fd88745e3db9/sarah-haden-baptism-staffordshire-kingswinford-1721-07-09">View 66</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            9 Jul 1721
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4becdf493fd88745e5a60">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4becdf493fd88745e5a60/sarah-haden-baptism-staffordshire-kingswinford-1721-07-09">View 67</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            9 Jul 1721
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="685bd3f0865574d145cd3725">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd3f0865574d145cd3725/richard-cornelius-hatton-baptism-worcestershire-oldswinford-1721-11-03">View 68</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard Cornelius HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            03 Nov 1721
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bd3f0865574d145cd372d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd3f0865574d145cd372d/elizabeth-hatton-baptism-worcestershire-oldswinford-1721-11-03">View 69</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            03 Nov 1721
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e067029f493fd67993e5446">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e067029f493fd67993e5446/william-hattonn-baptism-worcestershire-belbroughton-1722-04-15">View 70</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTONN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Apr 1722
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Belbroughton : Holy Trinity :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4bed6f493fd88745e5e4a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4bed6f493fd88745e5e4a/mary-haden-baptism-staffordshire-kingswinford-1723-05-04">View 71</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            4 May 1723
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="5ff4bd19f493fd88745e41af">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4bd19f493fd88745e41af/mary-haden-baptism-staffordshire-kingswinford-1723-05-04">View 72</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            4 May 1723
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bd40d865574d145cd3f50">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd40d865574d145cd3f50/samuel-hatten-baptism-worcestershire-oldswinford-1723-12-18">View 73</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Samuel HATTEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Dec 1723
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685433a38655747a9716cdc3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685433a38655747a9716cdc3/william-hatton-baptism-staffordshire-kingswinford-1724-02-01">View 74</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            1 Feb 1723/4
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="6854334e8655747a97168c9a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6854334e8655747a97168c9a/william-hatton-baptism-staffordshire-kingswinford-1724-02-01">View 75</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            1 Feb 1723/4
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685433a48655747a9716ce0c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685433a48655747a9716ce0c/william-haden-baptism-staffordshire-kingswinford-1724-02-17">View 76</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Feb 1723/4
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="6854334f8655747a97168ce2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6854334f8655747a97168ce2/william-haden-baptism-staffordshire-kingswinford-1724-02-17">View 77</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Feb 1723/4
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e067031f493fd67993e55a8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e067031f493fd67993e55a8/anne-hattonn-baptism-worcestershire-belbroughton-1724-05-11">View 78</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne HATTONN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 May 1724
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Belbroughton : Holy Trinity :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bd419865574d145cd42ef">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd419865574d145cd42ef/william-hadon-baptism-worcestershire-oldswinford-1724-10-26">View 79</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HADON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Oct 1724
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="6853bc528655747a97dd7d62">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6853bc528655747a97dd7d62/william-hotham-sarah-tanner-marriage-staffordshire-clent-1725-04-01">View 80</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HOTHAM
+                <br>
+                Sarah TANNER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            01 Apr 1725
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Clent : St Leonard :  Parish Register
+          </td>
+        </tr>
+        <tr id="60a05d83f493fd58a4aac60c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60a05d83f493fd58a4aac60c/george-hatten-baptism-worcestershire-oldswinford-1725-09-06">View 81</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George HATTEN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            06 Sep 1725
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bdf1a865574d145d0b448">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bdf1a865574d145d0b448/william-hatton-burial-worcestershire-oldswinford-1725-12-25">View 82</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HATTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            25 Dec 1725
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                      <br>
+                        <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ee0c1a4a82d6d7a81b319">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ee0c1a4a82d6d7a81b319/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee0c1a4a82d6d7a81b319/narrow?search_id=6b2ee0c1a4a82d6d7a81b319">Narrow Search</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee0c1a4a82d6d7a81b319/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

@@ -1,0 +1,6550 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed62e980b692cc035763a">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed62e980b692cc035763a/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed62e980b692cc035763a/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">HENGINTON</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">No</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1720</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1748</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Counties</dt>
+                <dd class="criteria__value">Warwickshire or Worcestershire or Gloucestershire</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 244  Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ed62e980b692cc035763a/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed62e980b692cc035763a/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed62e980b692cc035763a/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed62e980b692cc035763a/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed62e980b692cc035763a/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="60717d45f493fdbcef95466b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60717d45f493fdbcef95466b/william-hudson-mary-hanson-marriage-warwickshire-bidford-on-avon-1720-08-25">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HUDSON
+                <br>
+                Mary HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            25 Aug 1720
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bca46865574d145c91783">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bca46865574d145c91783/jane-hanson-burial-worcestershire-oldbury-1720-08-29">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jane HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            29 Aug 1720
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldbury : Christ Church :  Other Transcript
+          </td>
+        </tr>
+        <tr id="5e9ad12ff493fdc343a3aaf7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e9ad12ff493fdc343a3aaf7/ann-hunsman-baptism-worcestershire-redmarley-d-abitot-1721-01-19">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HUNSMAN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Jan 1720/21
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bf371865574d145d782ba">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf371865574d145d782ba/ann-hunsman-baptism-worcestershire-redmarley-d-abitot-1721-01-19">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HUNSMAN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Jan 1720/1
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bf47a865574d145d821c2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf47a865574d145d821c2/ann-hunsman-burial-worcestershire-redmarley-d-abitot-1721-01-22">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HUNSMAN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            22 Jan 1720/1
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="5e9ad37ef493fdc343a3c14f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e9ad37ef493fdc343a3c14f/ann-hunsman-burial-worcestershire-redmarley-d-abitot-1721-01-22">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HUNSMAN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            22 Jan 1720/21
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="6837088d8655745105c99836">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6837088d8655745105c99836/james-whithorn-katherine-hancksman-marriage-gloucestershire-prestbury-1721-01-30">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                James WHITHORN
+                <br>
+                Katherine HANCKSMAN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            30 Jan 1720/1
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Prestbury : St Mary :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="68a9844ab18f7cdad56f049b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68a9844ab18f7cdad56f049b/penelope-hanson-burial-warwickshire-coventry-1721-04-19">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Penelope HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            19 Apr 1721
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+        </tr>
+        <tr id="68a9d822b18f7c1a0b3afd3f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68a9d822b18f7c1a0b3afd3f/eliz-hamson-burial-warwickshire-coventry-1721-11-09">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Eliz HAMSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            09 Nov 1721
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685a25b486557483f79a6686">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a25b486557483f79a6686/abraham-hankinson-burial-warwickshire-astley-1722-03-20">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Abraham HANKINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            20 Mar 1721/22
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e2751d4f493fd00351ac5ec">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e2751d4f493fd00351ac5ec/john-hanson-burial-worcestershire-northfield-1722-03-26">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            26 Mar 1722
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="685aa0b386557483f7cbd79c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685aa0b386557483f7cbd79c/thomas-anderton-catherine-hensson-marriage-warwickshire-little-packington-1722-04-06">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas ANDERTON
+                <br>
+                Catherine HENSSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            06 Apr 1722
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Little Packington : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="687b5962b18f7c6c6daa72cb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/687b5962b18f7c6c6daa72cb/mary-hanson-john-fry-marriage-warwickshire-coventry-1722-05-15">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+                <br>
+                John FRY
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            15 May 1722
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+        </tr>
+        <tr id="5d613214f493fdad4fc798ba">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d613214f493fdad4fc798ba/jonas-hinson-burial-worcestershire-king-s-norton-1722-08-16">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jonas HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            16 Aug 1722
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            King's Norton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5cb2b9caf493fd7a4dcc27c2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5cb2b9caf493fd7a4dcc27c2/robert-hinson-sarah-jennins-marriage-warwickshire-solihull-1722-09-29">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Robert HINSON
+                <br>
+                Sarah JENNINS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            29 Sep 1722
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="5cb277c6f493fd4011b20726">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5cb277c6f493fd4011b20726/robert-hinson-burial-warwickshire-solihull-1722-10-15">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Robert HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            15 Oct 1722
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a160e86557483f793bd40">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a160e86557483f793bd40/edward-hankins-baptism-warwickshire-alcester-1723-01-21">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward HANKINS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Jan 1722/3
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Alcester : St Nicholas :  Unspecified
+          </td>
+        </tr>
+        <tr id="68aae868b18f7c49b59ab24d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68aae868b18f7c49b59ab24d/catherine-hanson-burial-warwickshire-coventry-1723-02-12">View 18</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Catherine HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            12 Feb 1722/23
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685a1e1086557483f7961f34">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a1e1086557483f7961f34/elineser-hankins-mary-avenant-marriage-warwickshire-allesley-1723-03-26">View 19</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elineser HANKINS
+                <br>
+                Mary AVENANT
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            26 Mar 1723
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Allesley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e0ab0ccf493fd671f87ae63">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e0ab0ccf493fd671f87ae63/thos-henginton-jane-pitt-marriage-worcestershire-mamble-1723-04-04">View 20</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thos. HENGINTON
+                <br>
+                Jane PITT
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            04 Apr 1723
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc28a865574d145c61688">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc28a865574d145c61688/joseph-hanson-joseph-hanson-baptism-worcestershire-northfield-1723-05-15">View 21</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 May 1723
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="683718bf8655745105d0f67f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/683718bf8655745105d0f67f/henry-hinchman-elizabeth-powel-marriage-gloucestershire-todenham-1723-06-04">View 22</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Henry HINCHMAN
+                <br>
+                Elizabeth POWEL
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            4 Jun 1723
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Todenham : St Thomas a Becket :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5cb2b9cef493fd7a4dcc27df">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5cb2b9cef493fd7a4dcc27df/robert-cotterell-alice-hinson-marriage-warwickshire-solihull-1723-06-06">View 23</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Robert COTTERELL
+                <br>
+                Alice HINSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            06 Jun 1723
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="63e0205ff493fd048a679c09">
+            <td>
+              <a class="btn  btn--small" href="/search_records/63e0205ff493fd048a679c09/thomas-hinson-mary-langham-marriage-warwickshire-monks-kirby-1723-06-14">View 24</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HINSON
+                <br>
+                Mary LANGHAM
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            14 Jun 1723
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d68b8dff493fdfa28169624">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d68b8dff493fdfa28169624/anne-hanson-burial-worcestershire-king-s-norton-1723-08-01">View 25</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            01 Aug 1723
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            King's Norton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5cb27515f493fd4011b1f58d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5cb27515f493fd4011b1f58d/joseph-hinson-baptism-warwickshire-solihull-1723-08-04">View 26</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 Aug 1723
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="5bd063f6f493fd0ab8a22731">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5bd063f6f493fd0ab8a22731/james-hinson-baptism-warwickshire-newbold-on-avon-1723-09-01">View 27</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                James HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            01 Sep 1723
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Newbold on Avon : St Botolph :  Parish Register
+          </td>
+        </tr>
+        <tr id="6836e7688655745105ba21dd">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6836e7688655745105ba21dd/william-carter-elizabeth-hanson-marriage-gloucestershire-dursley-1723-11-24">View 28</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William CARTER
+                <br>
+                Elizabeth HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            24 Nov 1723
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Dursley : St James :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="61979418f493fde9b01052b7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/61979418f493fde9b01052b7/john-hankenson-burial-warwickshire-astley-1723-12-18">View 29</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HANKENSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            18 Dec 1723
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bc42d865574d145c6b8ff">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc42d865574d145c6b8ff/thomas-hanson-baptism-worcestershire-oldbury-1724-01-01">View 30</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            01 Jan 1723/4
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldbury : Christ Church :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bf51f865574d145d850e3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf51f865574d145d850e3/thomas-dugmore-christian-hunsman-marriage-worcestershire-redmarley-d-abitot-1724-02-18">View 31</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas DUGMORE
+                <br>
+                Christian HUNSMAN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            18 Feb 1723/4
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bf51f865574d145d850e6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf51f865574d145d850e6/john-dugmore-sarah-hansman-marriage-worcestershire-redmarley-d-abitot-1724-04-07">View 32</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John DUGMORE
+                <br>
+                Sarah HANSMAN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            07 Apr 1724
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685a3a8f86557483f7a4e2b1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3a8f86557483f7a4e2b1/william-elton-mary-hanson-marriage-warwickshire-birmingham-1724-05-15">View 33</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William ELTON
+                <br>
+                Mary HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            15 May 1724
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685a3c4886557483f7a57807">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3c4886557483f7a57807/william-elton-mary-hanson-marriage-warwickshire-birmingham-1724-05-15">View 34</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William ELTON
+                <br>
+                Mary HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            15 May 1724
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="6197948df493fde9b010575b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6197948df493fde9b010575b/joseph-hankinson-elizabeth-hankinson-marriage-warwickshire-astley-1724-05-27">View 35</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph HANKINSON
+                <br>
+                Elizabeth HANKINSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            27 May 1724
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="6836f7848655745105c19aa3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6836f7848655745105c19aa3/gulielmus-dimock-margaretta-hansen-marriage-gloucestershire-long-marston-1724-06-10">View 36</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Gulielmus DIMOCK
+                <br>
+                Margaretta HANSEN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            10 Jun 1724
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Long Marston : St James :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="687c0440b18f7c45f99f4ab4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/687c0440b18f7c45f99f4ab4/jane-hanson-thos-berridge-marriage-warwickshire-coventry-1724-07-12">View 37</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jane HANSON
+                <br>
+                Thos BERRIDGE
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            12 Jul 1724
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+        </tr>
+        <tr id="655458f9f493fd4942883a92">
+            <td>
+              <a class="btn  btn--small" href="/search_records/655458f9f493fd4942883a92/mary-hanson-baptism-warwickshire-warwick-1724-08-23">View 38</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            23 Aug 1724
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Warwick : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bae6b865574d145bcb4bc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bae6b865574d145bcb4bc/william-hanson-phebe-whithouse-marriage-worcestershire-halesowen-1724-09-28">View 39</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HANSON
+                <br>
+                Phebe WHITHOUSE
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            28 Sep 1724
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Other Transcript
+          </td>
+        </tr>
+        <tr id="61979418f493fde9b01052d3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/61979418f493fde9b01052d3/john-hankenson-burial-warwickshire-astley-1724-10-02">View 40</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HANKENSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            02 Oct 1724
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="64053032f493fd306918e15a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/64053032f493fd306918e15a/tho-hinson-baptism-warwickshire-monks-kirby-1725-01-10">View 41</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Tho HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            10 Jan 1724/5
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a253f86557483f79a4077">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a253f86557483f79a4077/sarah-hankinson-sarah-hankinson-baptism-warwickshire-astley-1725-06-15">View 42</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HANKINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Jun 1725
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e60afddf493fd0c0c62be69">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e60afddf493fd0c0c62be69/john-hamson-mary-milward-marriage-worcestershire-northfield-1725-10-26">View 43</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HAMSON
+                <br>
+                Mary MILWARD
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            26 Oct 1725
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="62d14d8ff493fd6ffc4e47fc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/62d14d8ff493fd6ffc4e47fc/william-joyce-eliz-hanson-marriage-warwickshire-warwick-1725-12-28">View 44</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William JOYCE
+                <br>
+                Eliz. HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            28 Dec 1725
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Warwick : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e2751caf493fd00351ac500">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e2751caf493fd00351ac500/jos-hanson-burial-worcestershire-northfield-1726-03-02">View 45</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jos. HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            02 Mar 1725/26
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="68ad7765b18f7c12c4ca6904">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68ad7765b18f7c12c4ca6904/norton-hanson-burial-warwickshire-coventry-1726-04-13">View 46</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Norton HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            13 Apr 1726
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+        </tr>
+        <tr id="687cc230b18f7c9710952d9f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/687cc230b18f7c9710952d9f/eliz-hanson-wm-friswell-marriage-warwickshire-coventry-1726-08-14">View 47</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Eliz HANSON
+                <br>
+                Wm FRISWELL
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            14 Aug 1726
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coventry : St Michael :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bc290865574d145c6187b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc290865574d145c6187b/sarah-hanson-sarah-hanson-baptism-worcestershire-northfield-1726-09-02">View 48</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Sep 1726
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="5cb2751ff493fd4011b1f80f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5cb2751ff493fd4011b1f80f/edward-hinson-baptism-warwickshire-solihull-1726-10-03">View 49</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            03 Oct 1726
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e9ad387f493fdc343a3c192">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e9ad387f493fdc343a3c192/ann-hunsman-burial-worcestershire-redmarley-d-abitot-1726-10-16">View 50</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HUNSMAN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            16 Oct 1726
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bf47c865574d145d8227a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf47c865574d145d8227a/ann-hunsman-burial-worcestershire-redmarley-d-abitot-1726-10-16">View 51</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HUNSMAN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            16 Oct 1726
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="5d6133f3f493fdad4fc7b144">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d6133f3f493fdad4fc7b144/william-hanson-hester-johnson-marriage-worcestershire-king-s-norton-1726-12-09">View 52</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HANSON
+                <br>
+                Hester JOHNSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            09 Dec 1726
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            King's Norton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685addd886557483f7e52837">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685addd886557483f7e52837/judith-parker-john-hankins-marriage-warwickshire-stratford-upon-avon-1727-01-15">View 53</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Judith PARKER
+                <br>
+                John HANKINS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            15 Jan 1726/7
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="60acdf39f493fd2e18e25286">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60acdf39f493fd2e18e25286/joseph-hanson-ann-seals-marriage-warwickshire-kenilworth-1727-04-22">View 54</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph HANSON
+                <br>
+                Ann SEALS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            22 Apr 1727
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="600ee25af493fd7762e78abf">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee25af493fd7762e78abf/john-hinksman-rebecka-evans-marriage-worcestershire-dudley-1727-04-30">View 55</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HINKSMAN
+                <br>
+                Rebecka EVANS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            30 Apr 1727
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="64053036f493fd306918e2d3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/64053036f493fd306918e2d3/william-hinson-baptism-warwickshire-monks-kirby-1727-05-07">View 56</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            07 May 1727
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d68b8ebf493fdfa2816980b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d68b8ebf493fdfa2816980b/eliz-hanson-burial-worcestershire-king-s-norton-1727-08-07">View 57</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Eliz. HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Aug 1727
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            King's Norton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d68b8ebf493fdfa28169828">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d68b8ebf493fdfa28169828/eliz-hinson-burial-worcestershire-king-s-norton-1727-08-27">View 58</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Eliz. HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            27 Aug 1727
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            King's Norton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="6836f3438655745105bf7e1c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6836f3438655745105bf7e1c/robert-hewenson-sarah-jones-marriage-gloucestershire-kemerton-1727-10-01">View 59</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Robert HEWENSON
+                <br>
+                Sarah JONES
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            01 Oct 1727
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Kemerton : St Nicholas :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="685a3c5586557483f7a57bdf">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3c5586557483f7a57bdf/joseph-stanley-mary-hanson-marriage-warwickshire-birmingham-1727-11-16">View 60</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph STANLEY
+                <br>
+                Mary HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            16 Nov 1727
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685a3a9c86557483f7a4e867">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3a9c86557483f7a4e867/joseph-stanley-mary-hanson-marriage-warwickshire-birmingham-1727-11-16">View 61</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph STANLEY
+                <br>
+                Mary HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            16 Nov 1727
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bfd92865574d145dbe738">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bfd92865574d145dbe738/d-auenant-hankins-baptism-worcestershire-worcester-1727-12-19">View 62</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                D'auenant HANKINS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Dec 1727
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Worcester : Angel Street Chapel (Ind) :  Other Register
+          </td>
+        </tr>
+        <tr id="685bace3865574d145bc5a6f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bace3865574d145bc5a6f/mary-hinkinson-burial-worcestershire-halesowen-1728-01-07">View 63</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HINKINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Jan 1727/8
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685a8ec186557483f7c3bd49">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a8ec186557483f7c3bd49/mary-hanson-baptism-warwickshire-kenilworth-1728-01-14">View 64</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            14 Jan 1727/8
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bb457865574d145bfc9f5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bb457865574d145bfc9f5/mary-hanson-mary-hanson-baptism-worcestershire-king-s-norton-1728-01-20">View 65</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            20 Jan 1727/28
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            King's Norton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a8fd386557483f7c45667">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a8fd386557483f7c45667/mary-hanson-burial-warwickshire-kenilworth-1728-01-25">View 66</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            25 Jan 1727/28
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685addda86557483f7e528a8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685addda86557483f7e528a8/elizabeth-barber-john-hankins-marriage-warwickshire-stratford-upon-avon-1728-04-25">View 67</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth BARBER
+                <br>
+                John HANKINS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            25 Apr 1728
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="659c6e8af493fd00bc4479d0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/659c6e8af493fd00bc4479d0/joseph-hinksman-burial-worcestershire-alfrick-1728-05-28">View 68</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph HINKSMAN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            28 May 1728
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Alfrick : St Mary Magdelene :  Parish Register
+          </td>
+        </tr>
+        <tr id="659c6e8af493fd00bc4479d7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/659c6e8af493fd00bc4479d7/benj-hinksman-burial-worcestershire-alfrick-1728-05-28">View 69</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Benj HINKSMAN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            28 May 1728
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Alfrick : St Mary Magdelene :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d68b8f8f493fdfa2816992b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d68b8f8f493fdfa2816992b/john-hanson-burial-worcestershire-king-s-norton-1728-08-22">View 70</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            22 Aug 1728
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            King's Norton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="6836daf18655745105b329fb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6836daf18655745105b329fb/anne-hannoson-burial-gloucestershire-chedworth-1728-10-07">View 71</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne HANNOSON ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Oct 1728
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Chedworth : St Andrew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685a3a9e86557483f7a4e975">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3a9e86557483f7a4e975/john-peroye-martha-hanson-marriage-warwickshire-birmingham-1728-10-16">View 72</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PEROYE
+                <br>
+                Martha HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            16 Oct 1728
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685a3c5886557483f7a57c95">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3c5886557483f7a57c95/john-peroye-martha-hanson-marriage-warwickshire-birmingham-1728-10-16">View 73</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PEROYE
+                <br>
+                Martha HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            16 Oct 1728
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="68d6e109b18f7c44eca3a337">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68d6e109b18f7c44eca3a337/walter-hanson-burial-worcestershire-halesowen-1729-01-05">View 74</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Walter HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            05 Jan 1728/29
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d68b8faf493fdfa2816998f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d68b8faf493fdfa2816998f/edward-hanson-burial-worcestershire-king-s-norton-1729-01-31">View 75</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            31 Jan 1728/29
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            King's Norton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d372749f493fd9ad954380a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d372749f493fd9ad954380a/tho-hankinson-elizabeth-hatton-marriage-warwickshire-nuneaton-1729-02-02">View 76</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Tho HANKINSON
+                <br>
+                Elizabeth HATTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            02 Feb 1728/29
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Nuneaton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bb459865574d145bfcab5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bb459865574d145bfcab5/sarah-hanson-sarah-hanson-baptism-worcestershire-king-s-norton-1729-02-15">View 77</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Feb 1728/29
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            King's Norton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a25b586557483f79a6717">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a25b586557483f79a6717/widow-hankenson-burial-warwickshire-astley-1729-03-23">View 78</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Widow HANKENSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            23 Mar 1728/29
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="6151e9c0f493fd3464be99b8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6151e9c0f493fd3464be99b8/ann-hanson-baptism-warwickshire-kenilworth-1729-04-04">View 79</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            4 Apr 1729
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="659c6e89f493fd00bc44797d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/659c6e89f493fd00bc44797d/john-hinchman-burial-worcestershire-alfrick-1729-04-09">View 80</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HINCHMAN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            09 Apr 1729
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Alfrick : St Mary Magdelene :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a254286557483f79a411f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a254286557483f79a411f/mary-mills-mary-hankenson-baptism-warwickshire-astley-1729-04-19">View 81</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary MILLS
+                <br>
+                Mary HANKENSON
+
+              <span class="tooltip-icon" title="Two surnames are shown because both the mother's and father's surnames were recorded in the original register.">
+                ⓘ
+              </span>
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Apr 1729
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="6197948ef493fde9b0105773">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6197948ef493fde9b0105773/john-mills-sarah-hankinson-marriage-warwickshire-astley-1729-04-19">View 82</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John MILLS
+                <br>
+                Sarah HANKINSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            19 Apr 1729
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="640614bff493fd4a2bad413b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/640614bff493fd4a2bad413b/mary-hanson-burial-warwickshire-mancetter-1729-05-01">View 83</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            01 May 1729
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Mancetter : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bca50865574d145c919d7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bca50865574d145c919d7/john-hanson-burial-worcestershire-oldbury-1729-08-11">View 84</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            11 Aug 1729
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldbury : Christ Church :  Other Transcript
+          </td>
+        </tr>
+        <tr id="6197941af493fde9b010539b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6197941af493fde9b010539b/elizabeth-hankenson-burial-warwickshire-astley-1729-09-02">View 85</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HANKENSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            02 Sep 1729
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a254286557483f79a4126">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a254286557483f79a4126/mary-hankenson-mary-hankenson-baptism-warwickshire-astley-1729-09-02">View 86</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANKENSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Sep 1729
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bf15f865574d145d65fb7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf15f865574d145d65fb7/william-hankins-burial-worcestershire-pershore-1729-09-12">View 87</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HANKINS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            12 Sep 1729
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Pershore : St Andrew :  Unspecified
+          </td>
+        </tr>
+        <tr id="685bfd92865574d145dbe735">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bfd92865574d145dbe735/william-hankins-baptism-worcestershire-worcester-1729-10-01">View 88</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HANKINS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            01 Oct 1729
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Worcester : Angel Street Chapel (Ind) :  Other Register
+          </td>
+        </tr>
+        <tr id="6197941af493fde9b01053a6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6197941af493fde9b01053a6/elizabeth-hankenson-burial-warwickshire-astley-1729-11-28">View 89</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HANKENSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            28 Nov 1729
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345841f493fdcd2c9f9c8f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345841f493fdcd2c9f9c8f/robert-hinson-baptism-warwickshire-solihull-1729-12-26">View 90</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Robert HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Dec 1729
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e0ab0ccf493fd671f87ae73">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e0ab0ccf493fd671f87ae73/samuell-jones-sarah-hincksman-marriage-worcestershire-mamble-1730-">View 91</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Samuell JONES
+                <br>
+                Sarah HINCKSMAN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            1730
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Mamble : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345a4bf493fdcd2c9fb117">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345a4bf493fdcd2c9fb117/robert-hinson-burial-warwickshire-solihull-1730-01-23">View 92</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Robert HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            23 Jan 1729/30
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="65a712d0f493fde616884cde">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65a712d0f493fde616884cde/sarah-hinkwin-baptism-gloucestershire-king-s-stanley-1730-02-22">View 93</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HINKWIN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Feb 1729/30
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            King's Stanley : St George :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345a4cf493fdcd2c9fb14e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345a4cf493fdcd2c9fb14e/elizabeth-hinson-burial-warwickshire-solihull-1730-05-13">View 94</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            13 May 1730
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a325286557483f7a1979b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a325286557483f7a1979b/william-hinson-mary-callow-marriage-warwickshire-bickenhill-1730-08-31">View 95</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HINSON
+                <br>
+                Mary CALLOW
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            31 Aug 1730
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bickenhill : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d68b903f493fdfa28169b36">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d68b903f493fdfa28169b36/joseph-hanson-burial-worcestershire-king-s-norton-1730-12-08">View 96</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            08 Dec 1730
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            King's Norton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a263486557483f79adc2e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a263486557483f79adc2e/john-brown-sarah-hankenson-marriage-warwickshire-astley-1731-03-02">View 97</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John BROWN
+                <br>
+                Sarah HANKENSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            02 Mar 1730/31
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a8a9086557483f7c20007">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a8a9086557483f7c20007/anne-hanson-burial-warwickshire-hampton-in-arden-1731-03-12">View 98</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            12 Mar 1730/1
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bbe18865574d145c3cf14">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bbe18865574d145c3cf14/hannah-hankins-baptism-worcestershire-longdon-1731-03-25">View 99</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah HANKINS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 Mar 1731
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Longdon : St Mary :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bc294865574d145c61a95">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc294865574d145c61a95/samuell-hanson-samuell-hanson-baptism-worcestershire-northfield-1731-04-13">View 100</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Samuell HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            13 Apr 1731
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="64053277f493fd3c944b056a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/64053277f493fd3c944b056a/mary-hinson-baptism-warwickshire-monks-kirby-1731-05-02">View 101</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 May 1731
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d45c378f493fd616c9d7297">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d45c378f493fd616c9d7297/john-ward-hannah-hanson-marriage-worcestershire-alvechurch-1731-05-12">View 102</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John WARD
+                <br>
+                Hannah HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            12 May 1731
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Alvechurch : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d581666f493fdda978b4dfb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d581666f493fdda978b4dfb/thomas-hankinson-burial-warwickshire-nuneaton-1731-08-20">View 103</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HANKINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            20 Aug 1731
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Nuneaton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="6197941bf493fde9b01053d1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6197941bf493fde9b01053d1/susan-hankenson-burial-warwickshire-astley-1731-08-24">View 104</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Susan HANKENSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            24 Aug 1731
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="68d6df3db18f7c44eca39d6f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68d6df3db18f7c44eca39d6f/thomas-stamps-ann-hanson-marriage-worcestershire-halesowen-1731-12-27">View 105</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas STAMPS
+                <br>
+                Ann HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            27 Dec 1731
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bd09d865574d145cc04ef">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd09d865574d145cc04ef/anne-hn-ickson-baptism-worcestershire-oldswinford-1732-01-02">View 106</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne [HN]ICKSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Jan 1731/32
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="683701a88655745105c67123">
+            <td>
+              <a class="btn  btn--small" href="/search_records/683701a88655745105c67123/thomas-hankin-hester-window-marriage-gloucestershire-nympsfield-1732-02-15">View 107</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HANKIN
+                <br>
+                Hester WINDOW
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            15 Feb 1731/2
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Nympsfield : St Bartholomew :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="685a2adc86557483f79dd303">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a2adc86557483f79dd303/isaac-fisher-anne-hou-n_-sen-marriage-warwickshire-barston-1732-02-21">View 108</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Isaac FISHER
+                <br>
+                Anne HOU[N_]SEN?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            21 Feb 1731/2
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Barston : St Swithin :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345850f493fdcd2c9f9deb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345850f493fdcd2c9f9deb/elizabeth-hinson-baptism-warwickshire-solihull-1732-03-19">View 109</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Mar 1731/2
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="6a0bf308b18f7c9498f5e14b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6a0bf308b18f7c9498f5e14b/mary-hanson-baptism-worcestershire-droitwich-1732-03-29">View 110</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            29 Mar 1732
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Droitwich : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345851f493fdcd2c9f9e07">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345851f493fdcd2c9f9e07/-blank-hinson-baptism-warwickshire-solihull-1732-04-25">View 111</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                [BLANK] HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 Apr 1732
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bf480865574d145d8236e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf480865574d145d8236e/isabell-hunsman-burial-worcestershire-redmarley-d-abitot-1732-05-05">View 112</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Isabell HUNSMAN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            05 May 1732
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ae05d86557483f7e5fa2b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ae05d86557483f7e5fa2b/george-hanson-burial-warwickshire-studley-1732-05-10">View 113</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            10 May 1732
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="649d2b5cf493fdd6f64a21d8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/649d2b5cf493fdd6f64a21d8/john-hanckings-elianor-birchley-marriage-worcestershire-castlemorton-1732-06-19">View 114</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HANCKINGS
+                <br>
+                Elianor BIRCHLEY
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            19 Jun 1732
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Castlemorton : St Gregory :  Parish Register
+          </td>
+        </tr>
+        <tr id="6151e9c4f493fd3464be9b76">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6151e9c4f493fd3464be9b76/joseph-hanson-baptism-warwickshire-kenilworth-1732-09-12">View 115</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph HANSON?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            12 Sep 1732
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345855f493fdcd2c9f9e5f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345855f493fdcd2c9f9e5f/ann-hanson-baptism-warwickshire-solihull-1732-10-08">View 116</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            8 Oct 1732
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d581314f493fdda978b4166">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d581314f493fdda978b4166/abraham-hankinson-baptism-warwickshire-nuneaton-1732-11-01">View 117</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Abraham HANKINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            01 Nov 1732
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Nuneaton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345856f493fdcd2c9f9e8b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345856f493fdcd2c9f9e8b/mary-hinson-baptism-warwickshire-solihull-1733-01-17">View 118</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Jan 1732/3
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e27519ff493fd00351ac2c0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e27519ff493fd00351ac2c0/richard-hanson-burial-worcestershire-northfield-1733-01-26">View 119</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            26 Jan 1732/33
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d68b90af493fdfa28169c6a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d68b90af493fdfa28169c6a/mary-hanson-burial-worcestershire-king-s-norton-1733-02-14">View 120</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            14 Feb 1732/33
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            King's Norton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="67d03c1eb18f7c7b2b002e30">
+            <td>
+              <a class="btn  btn--small" href="/search_records/67d03c1eb18f7c7b2b002e30/ann-hankinson-burial-warwickshire-bedworth-1733-04-06">View 121</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HANKINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            06 Apr 1733
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="5d345a56f493fdcd2c9fb2a3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345a56f493fdcd2c9fb2a3/alice-hinson-burial-warwickshire-solihull-1733-05-23">View 122</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Alice HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            23 May 1733
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="6197941bf493fde9b01053f5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6197941bf493fde9b01053f5/joseph-hankenson-burial-warwickshire-astley-1733-06-10">View 123</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph HANKENSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            10 Jun 1733
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="624628caf493fdcb99c1751e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/624628caf493fdcb99c1751e/edward-hanson-elianor-yarnold-marriage-worcestershire-claines-1733-10-02">View 124</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward HANSON
+                <br>
+                Elianor YARNOLD
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            02 Oct 1733
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Claines : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="6a0bf30ab18f7c9498f5e205">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6a0bf30ab18f7c9498f5e205/anne-hanson-baptism-worcestershire-droitwich-1734-01-09">View 125</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            09 Jan 1733/34
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Droitwich : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d581322f493fdda978b4403">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d581322f493fdda978b4403/ann-hankinson-baptism-warwickshire-nuneaton-1734-09-22">View 126</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HANKINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Sep 1734
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Nuneaton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="6836ea1d8655745105bb68c5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6836ea1d8655745105bb68c5/francis-tombs-allis-hanksman-marriage-gloucestershire-elmstone-hardwicke-1734-10-15">View 127</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Francis TOMBS
+                <br>
+                Allis HANKSMAN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            15 Oct 1734
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Elmstone Hardwicke : St Mary Magdalene : Unspecified
+          </td>
+        </tr>
+        <tr id="685a3abb86557483f7a4f45f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3abb86557483f7a4f45f/thomas-freeth-ann-hanson-marriage-warwickshire-birmingham-1734-11-06">View 128</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas FREETH
+                <br>
+                Ann HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            06 Nov 1734
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685a3c7786557483f7a583fa">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3c7786557483f7a583fa/thomas-freeth-ann-hanson-marriage-warwickshire-birmingham-1734-11-06">View 129</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas FREETH
+                <br>
+                Ann HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            06 Nov 1734
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="5d345a5cf493fdcd2c9fb365">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345a5cf493fdcd2c9fb365/sarah-hinson-burial-warwickshire-solihull-1735-01-15">View 130</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            15 Jan 1734/5
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a8eca86557483f7c3c005">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a8eca86557483f7c3c005/thomas-hanson-baptism-warwickshire-kenilworth-1735-02-28">View 131</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Feb 1734/5
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345862f493fdcd2c9fa01d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345862f493fdcd2c9fa01d/diana-hanson-baptism-warwickshire-solihull-1735-03-09">View 132</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Diana HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            9 Mar 1734/5
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bf377865574d145d78632">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf377865574d145d78632/thomas-hunsman-baptism-worcestershire-redmarley-d-abitot-1735-04-26">View 133</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HUNSMAN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Apr 1735
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="5e9ad145f493fdc343a3ad2f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e9ad145f493fdc343a3ad2f/thomas-hunsman-baptism-worcestershire-redmarley-d-abitot-1735-04-26">View 134</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HUNSMAN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Apr 1735
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bf481865574d145d823ac">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf481865574d145d823ac/john-hunsman-burial-worcestershire-redmarley-d-abitot-1735-05-05">View 135</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HUNSMAN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            05 May 1735
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bf481865574d145d823b1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf481865574d145d823b1/thomas-hunsman-burial-worcestershire-redmarley-d-abitot-1735-05-22">View 136</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HUNSMAN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            22 May 1735
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bf481865574d145d823b3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf481865574d145d823b3/richard-hunsman-burial-worcestershire-redmarley-d-abitot-1735-05-24">View 137</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HUNSMAN
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            24 May 1735
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bc441865574d145c6bd5e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bc441865574d145c6bd5e/katherine-hanson-baptism-worcestershire-oldbury-1735-06-08">View 138</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Katherine HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            08 Jun 1735
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldbury : Christ Church :  Other Transcript
+          </td>
+        </tr>
+        <tr id="5d345871f493fdcd2c9fa0c5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345871f493fdcd2c9fa0c5/thomas-hinson-baptism-warwickshire-solihull-1735-12-26">View 139</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Dec 1735
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e275197f493fd00351ac21a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e275197f493fd00351ac21a/mary-hanson-burial-worcestershire-northfield-1736-01-28">View 140</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            28 Jan 1735/36
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="6a0bf30cb18f7c9498f5e2f9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6a0bf30cb18f7c9498f5e2f9/samuel-hanson-baptism-worcestershire-droitwich-1736-02-04">View 141</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Samuel HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 Feb 1735/36
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Droitwich : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345a5ef493fdcd2c9fb3d1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345a5ef493fdcd2c9fb3d1/thomas-hinson-burial-warwickshire-solihull-1736-02-06">View 142</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            6 Feb 1735/6
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345a5ef493fdcd2c9fb3da">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345a5ef493fdcd2c9fb3da/william-hinson-burial-warwickshire-solihull-1736-02-16">View 143</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            16 Feb 1735/6
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345873f493fdcd2c9fa115">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345873f493fdcd2c9fa115/phebe-hanson-baptism-warwickshire-solihull-1736-04-22">View 144</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Phebe HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Apr 1736
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d58133bf493fdda978b46e1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d58133bf493fdda978b46e1/thomas-hankinson-baptism-warwickshire-nuneaton-1736-08-22">View 145</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HANKINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Aug 1736
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Nuneaton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d58148ff493fdda978b4c63">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d58148ff493fdda978b4c63/john-cary-mary-hankinson-marriage-warwickshire-nuneaton-1737-01-07">View 146</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John CARY
+                <br>
+                Mary HANKINSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            07 Jan 1736/37
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Nuneaton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345a62f493fdcd2c9fb45c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345a62f493fdcd2c9fb45c/rachel-hinson-burial-warwickshire-solihull-1737-05-25">View 147</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Rachel HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            25 May 1737
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="6a0bf567b18f7c9498f62366">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6a0bf567b18f7c9498f62366/john-hanson-burial-worcestershire-droitwich-1737-11-27">View 148</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            27 Nov 1737
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Droitwich : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345888f493fdcd2c9fa25a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345888f493fdcd2c9fa25a/john-hinson-baptism-warwickshire-solihull-1737-12-23">View 149</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            23 Dec 1737
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d58149cf493fdda978b4cc9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d58149cf493fdda978b4cc9/john-hankinson-elizabeth-smith-marriage-warwickshire-nuneaton-1738-02-15">View 150</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HANKINSON
+                <br>
+                Elizabeth SMITH
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            15 Feb 1737/38
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Nuneaton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a8ece86557483f7c3c157">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a8ece86557483f7c3c157/william-hanson-baptism-warwickshire-kenilworth-1738-02-17">View 151</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Feb 1737/8
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="65f3206df493fdca2d64983e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65f3206df493fdca2d64983e/ann-hinson-baptism-warwickshire-monks-kirby-1738-02-26">View 152</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Feb 1737/38
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+        </tr>
+        <tr id="65f322def493fdca2d64b86d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65f322def493fdca2d64b86d/anne-hinson-burial-warwickshire-monks-kirby-1738-03-28">View 153</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            28 Mar 1738
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d34588bf493fdcd2c9fa2cd">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d34588bf493fdcd2c9fa2cd/jane-hanson-baptism-warwickshire-solihull-1738-07-16">View 154</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jane HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            16 Jul 1738
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="667cf7f8b18f7c80cd45a7b6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/667cf7f8b18f7c80cd45a7b6/john-silvester-eleaner-hanson-marriage-warwickshire-warwick-1738-11-06">View 155</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John SILVESTER
+                <br>
+                Eleaner HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            06 Nov 1738
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Warwick : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="683701788655745105c65932">
+            <td>
+              <a class="btn  btn--small" href="/search_records/683701788655745105c65932/sarah-hankin-baptism-gloucestershire-nympsfield-1738-11-19">View 156</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HANKIN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Nov 1738
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Nympsfield : St Bartholomew :  Unspecified
+          </td>
+        </tr>
+        <tr id="62e941d3f493fdb78f751a02">
+            <td>
+              <a class="btn  btn--small" href="/search_records/62e941d3f493fdb78f751a02/william-hanson-sarah-burnel-marriage-warwickshire-tanworth-in-arden-1738-11-20">View 157</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HANSON
+                <br>
+                Sarah BURNEL
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            20 Nov 1738
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d2340f2f493fd42f55653e9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d2340f2f493fd42f55653e9/thomas-green-ester-hanson-marriage-warwickshire-solihull-1739-01-09">View 158</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas GREEN
+                <br>
+                Ester HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            9 Jan 1738/9
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="63ee3692f493fd4615ff1853">
+            <td>
+              <a class="btn  btn--small" href="/search_records/63ee3692f493fd4615ff1853/thomas-hanson-burial-warwickshire-mancetter-1739-05-31">View 159</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            31 May 1739
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Mancetter : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="65f3206ff493fdca2d6498fd">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65f3206ff493fdca2d6498fd/ann-hinson-baptism-warwickshire-monks-kirby-1739-08-12">View 160</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            12 Aug 1739
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a896b86557483f7c19563">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a896b86557483f7c19563/mary-hanson-baptism-warwickshire-hampton-in-arden-1739-12-03">View 161</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            3 Dec 1739
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a896a86557483f7c1954a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a896a86557483f7c1954a/mary-hanson-baptism-warwickshire-hampton-in-arden-1739-12-03">View 162</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            3 Dec 1739
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345a68f493fdcd2c9fb55a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345a68f493fdcd2c9fb55a/sarah-hinson-burial-warwickshire-solihull-1739-12-07">View 163</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            7 Dec 1739
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a8abd86557483f7c20bcf">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a8abd86557483f7c20bcf/mary-hanson-burial-warwickshire-hampton-in-arden-1739-12-29">View 164</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            29 Dec 1739
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Hampton in Arden : SS Mary and Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b85d4865574d145ae5f45">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b85d4865574d145ae5f45/moses-hamson-baptism-worcestershire-dudley-1740-03-02">View 165</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Moses HAMSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Mar 1739/40
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="624628cef493fdcb99c1765b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/624628cef493fdcb99c1765b/clement-horniblow-sarah-hincksman-marriage-worcestershire-claines-1740-03-25">View 166</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Clement HORNIBLOW
+                <br>
+                Sarah HINCKSMAN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            25 Mar 1740
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Claines : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="62627eccf493fd2d0e4fea44">
+            <td>
+              <a class="btn  btn--small" href="/search_records/62627eccf493fd2d0e4fea44/clement-horniblow-sarah-hinckman-marriage-worcestershire-claines-1740-03-25">View 167</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Clement HORNIBLOW
+                <br>
+                Sarah HINCKMAN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            25 Mar 1740
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Claines : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="64269090f493fd6e93a9515c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/64269090f493fd6e93a9515c/thomas-hanson-ann-godwin-marriage-warwickshire-coughton-1740-04-08">View 168</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HANSON
+                <br>
+                Ann GODWIN
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            08 Apr 1740
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coughton : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a3c8c86557483f7a58aca">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3c8c86557483f7a58aca/edward-hanson-elizabeth-hunt-marriage-warwickshire-birmingham-1740-10-16">View 169</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward HANSON
+                <br>
+                Elizabeth HUNT
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            16 Oct 1740
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685a3ad786557483f7a4fe77">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3ad786557483f7a4fe77/edward-hanson-elizabeth-hunt-marriage-warwickshire-birmingham-1740-10-16">View 170</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward HANSON
+                <br>
+                Elizabeth HUNT
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            16 Oct 1740
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="5e9ad152f493fdc343a3aee3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e9ad152f493fdc343a3aee3/john-hankings-baptism-worcestershire-redmarley-d-abitot-1740-10-22">View 171</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HANKINGS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Oct 1740
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bf37a865574d145d78803">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bf37a865574d145d78803/john-hankings-baptism-worcestershire-redmarley-d-abitot-1740-10-22">View 172</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HANKINGS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Oct 1740
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Redmarley D'Abitot : St Bartholomew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="63c2d61bf493fd475692149c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/63c2d61bf493fd475692149c/sarah-hinkeman-baptism-worcestershire-leigh-1740-11-05">View 173</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HINKEMAN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            05 Nov 1740
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Leigh : St Eadburga :  Parish Register
+          </td>
+        </tr>
+        <tr id="612fe099f493fd988f6fe44a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/612fe099f493fd988f6fe44a/james-hanson-burial-warwickshire-kenilworth-1740-11-12">View 174</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                James HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            12 Nov 1740
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="6151e9cff493fd3464bea0b7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6151e9cff493fd3464bea0b7/elizabeth-hanson-baptism-warwickshire-kenilworth-1740-12-03">View 175</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            3 Dec 1740
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="6151e9cff493fd3464bea0bb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6151e9cff493fd3464bea0bb/sarah-hanson-baptism-warwickshire-kenilworth-1740-12-07">View 176</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            7 Dec 1740
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b85d7865574d145ae6214">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b85d7865574d145ae6214/edward-hamson-baptism-worcestershire-dudley-1741-02-22">View 177</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward HAMSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Feb 1740/41
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="677b27b6b18f7ca541422519">
+            <td>
+              <a class="btn  btn--small" href="/search_records/677b27b6b18f7ca541422519/valentine-hanson-sarah-gould-marriage-warwickshire-bedworth-1741-03-30">View 178</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Valentine HANSON
+                <br>
+                Sarah GOULD
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            30 Mar 1741
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="5d68b92bf493fdfa2816a05c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d68b92bf493fdfa2816a05c/tho-hinson-burial-worcestershire-king-s-norton-1741-05-29">View 179</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Tho. HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            29 May 1741
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            King's Norton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="65f32072f493fdca2d6499e5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65f32072f493fdca2d6499e5/john-hinson-baptism-warwickshire-monks-kirby-1741-07-19">View 180</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Jul 1741
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e27518ff493fd00351ac141">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e27518ff493fd00351ac141/thomas-hanson-burial-worcestershire-northfield-1741-10-15">View 181</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            15 Oct 1741
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Northfield : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="683701978655745105c66ac5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/683701978655745105c66ac5/hester-hankins-burial-gloucestershire-nympsfield-1741-12-08">View 182</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hester HANKINS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            08 Dec 1741
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Nympsfield : St Bartholomew :  Unspecified
+          </td>
+        </tr>
+        <tr id="5f79ae7df493fd796d278cda">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f79ae7df493fd796d278cda/edmund-elwell-frances-hemson-marriage-worcestershire-oldswinford-1741-12-26">View 183</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edmund ELWELL
+                <br>
+                Frances HEMSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            26 Dec 1741
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a8fe586557483f7c45c6d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a8fe586557483f7c45c6d/jos-hanson-burial-warwickshire-kenilworth-1742-01-13">View 184</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jos: HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            13 Jan 1741/42
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="677b27b7b18f7ca54142254a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/677b27b7b18f7ca54142254a/thomas-hanson-mary-clark-marriage-warwickshire-bedworth-1742-01-24">View 185</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HANSON
+                <br>
+                Mary CLARK
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            24 Jan 1741/2
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="65f322e2f493fdca2d64b9b0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65f322e2f493fdca2d64b9b0/john-hinson-burial-warwickshire-monks-kirby-1742-02-">View 186</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            Feb 1741/42
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+        </tr>
+        <tr id="612fe09bf493fd988f6fe579">
+            <td>
+              <a class="btn  btn--small" href="/search_records/612fe09bf493fd988f6fe579/elizabeth-hanson-burial-warwickshire-kenilworth-1742-03-25">View 187</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            25 Mar 1742
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="68ffdfebb18f7c2125c5c592">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68ffdfebb18f7c2125c5c592/elizabeth-hanson-burial-worcestershire-halesowen-1742-03-30">View 188</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            30 Mar 1742
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a1ab586557483f795163b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a1ab586557483f795163b/roburt-hanson-mary-dickason-marriage-warwickshire-alcester-1742-04-19">View 189</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Roburt HANSON
+                <br>
+                Mary DICKASON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            19 Apr 1742
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Alcester : St Nicholas : Unspecified
+          </td>
+        </tr>
+        <tr id="677b27b7b18f7ca54142255f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/677b27b7b18f7ca54142255f/joseph-hanson-susannah-butler-marriage-warwickshire-bedworth-1742-04-26">View 190</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph HANSON
+                <br>
+                Susannah BUTLER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            26 Apr 1742
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="6836ea1e8655745105bb6906">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6836ea1e8655745105bb6906/james-bailiss-elizabeth-hincham-marriage-gloucestershire-elmstone-hardwicke-1742-06-07">View 191</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                James BAILISS
+                <br>
+                Elizabeth HINCHAM
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            07 Jun 1742
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Elmstone Hardwicke : St Mary Magdalene : Unspecified
+          </td>
+        </tr>
+        <tr id="6197941df493fde9b0105490">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6197941df493fde9b0105490/thomas-hankenson-burial-warwickshire-astley-1742-09-01">View 192</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HANKENSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            01 Sep 1742
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Astley : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="683701918655745105c66786">
+            <td>
+              <a class="btn  btn--small" href="/search_records/683701918655745105c66786/sarah-hankins-burial-gloucestershire-nympsfield-1742-09-15">View 193</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HANKINS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            15 Sep 1742
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Nympsfield : St Bartholomew :  Unspecified
+          </td>
+        </tr>
+        <tr id="65f32074f493fdca2d649a65">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65f32074f493fdca2d649a65/sarah-hinson-baptism-warwickshire-monks-kirby-1742-11-28">View 194</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Nov 1742
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a3c9186557483f7a58ce3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3c9186557483f7a58ce3/hillarniay-dailey-jane-hanson-marriage-warwickshire-birmingham-1742-12-05">View 195</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hillarniay DAILEY
+                <br>
+                Jane HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            05 Dec 1742
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685a3ae086557483f7a5019b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3ae086557483f7a5019b/hillarniay-dailey-jane-hanson-marriage-warwickshire-birmingham-1742-12-05">View 196</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hillarniay DAILEY
+                <br>
+                Jane HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            05 Dec 1742
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="63ac0832f493fd5fbcdb67bb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/63ac0832f493fd5fbcdb67bb/shusanna-hinkemann-baptism-worcestershire-leigh-1743-01-04">View 197</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Shusanna HINKEMANN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 Jan 1742/43
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Leigh : St Eadburga :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a8ed586557483f7c3c3da">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a8ed586557483f7c3c3da/john-hanson-baptism-warwickshire-kenilworth-1743-03-18">View 198</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Mar 1742/3
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Kenilworth : St Nicholas :  Parish Register
+          </td>
+        </tr>
+        <tr id="67d03c2cb18f7c7b2b0034c1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/67d03c2cb18f7c7b2b0034c1/valentine-hanson-burial-warwickshire-bedworth-1743-06-26">View 199</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Valentine HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            26 Jun 1743
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="68777746b18f7c1f039f5771">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68777746b18f7c1f039f5771/sarah-greswold-jonas-hinson-marriage-warwickshire-sheldon-1743-10-01">View 200</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah GRESWOLD
+                <br>
+                Jonas HINSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            01 Oct 1743
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Sheldon : St Giles :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d5956a8f493fddf2eb11ebf">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d5956a8f493fddf2eb11ebf/jonas-hinson-sarah-greswold-marriage-warwickshire-sheldon-1743-10-01">View 201</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jonas HINSON
+                <br>
+                Sarah GRESWOLD
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            1 Oct 1743
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Sheldon : St Giles :  Parish Register
+          </td>
+        </tr>
+        <tr id="68ffdffcb18f7c2125c5c882">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68ffdffcb18f7c2125c5c882/hannah-hanson-burial-worcestershire-halesowen-1743-10-24">View 202</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            24 Oct 1743
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685adf9486557483f7e5b917">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685adf9486557483f7e5b917/george-hanson-baptism-warwickshire-studley-1743-10-24">View 203</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            24 Oct 1743
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a3ae686557483f7a50331">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3ae686557483f7a50331/john-fisher-martha-hanson-marriage-warwickshire-birmingham-1743-11-13">View 204</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John FISHER
+                <br>
+                Martha HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            13 Nov 1743
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685a3c9486557483f7a58dfa">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3c9486557483f7a58dfa/john-fisher-martha-hanson-marriage-warwickshire-birmingham-1743-11-13">View 205</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John FISHER
+                <br>
+                Martha HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            13 Nov 1743
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="6425744df493fd607bb93e57">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6425744df493fd607bb93e57/humphrey-clark-esther-hanson-marriage-warwickshire-ansley-1744-04-05">View 206</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Humphrey CLARK
+                <br>
+                Esther HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            05 Apr 1744
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Ansley : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="66bd56b9b18f7c2cf75ae99c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/66bd56b9b18f7c2cf75ae99c/humphrey-clark-esther-hanson-marriage-warwickshire-ansley-1744-04-05">View 207</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Humphrey CLARK
+                <br>
+                Esther HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            05 Apr 1744
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Ansley : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ec60efdf493fd832c0ed151">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ec60efdf493fd832c0ed151/bartholomew-hanco-nu-cks-burial-warwickshire-knowle-1744-04-09">View 208</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Bartholomew HANCO[NU]CKS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            9 Apr 1744
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Knowle : St John, St Lawrence and St Anne :  Parish Register
+          </td>
+        </tr>
+        <tr id="685adf9586557483f7e5b965">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685adf9586557483f7e5b965/frances-hanson-baptism-warwickshire-studley-1744-05-30">View 209</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Frances HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            30 May 1744
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="64fd5aeff493fd7ffba31ab6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/64fd5aeff493fd7ffba31ab6/willm-hancom-burial-warwickshire-bubbenhall-1744-10-27">View 210</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Willm HANCOM
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            27 Oct 1744
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bubbenhall : St Giles :  Parish Register
+          </td>
+        </tr>
+        <tr id="600eed99f493fd7762e82e0f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600eed99f493fd7762e82e0f/elizabeth-hanson-baptism-worcestershire-dudley-1744-11-11">View 211</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Nov 1744
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="68faa1b7b18f7c0f9b0fbaf9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68faa1b7b18f7c0f9b0fbaf9/william-hanson-hannah-robinson-marriage-worcestershire-halesowen-1745-06-26">View 212</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HANSON
+                <br>
+                Hannah ROBINSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            26 Jun 1745
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="67c32ee7b18f7c38aa6c826a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/67c32ee7b18f7c38aa6c826a/elizabeth-hanson-baptism-warwickshire-bedworth-1746-">View 213</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HANSON ??
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            1746
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="685adf9686557483f7e5ba5c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685adf9686557483f7e5ba5c/thomas-hanson-baptism-warwickshire-studley-1746-02-06">View 214</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            06 Feb 1745/46
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="69853fc7b18f7c88a6bd144e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/69853fc7b18f7c88a6bd144e/john-hanson-baptism-worcestershire-halesowen-1746-02-16">View 215</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            16 Feb 1745/46
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345a9af493fdcd2c9fb91f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345a9af493fdcd2c9fb91f/eliz-hinson-burial-warwickshire-solihull-1746-03-09">View 216</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Eliz: HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            9 Mar 1745/6
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="63bef23df493fd2c1aa7155b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/63bef23df493fd2c1aa7155b/elizabeth-hanson-burial-worcestershire-dudley-1746-04-01">View 217</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            01 Apr 1746
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d345a9bf493fdcd2c9fb930">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d345a9bf493fdcd2c9fb930/william-hinson-burial-warwickshire-solihull-1746-05-02">View 218</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            2 May 1746
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="639c3710f493fd95db4b4f70">
+            <td>
+              <a class="btn  btn--small" href="/search_records/639c3710f493fd95db4b4f70/john-hanson-elizabeth-hawthorne-marriage-warwickshire-coventry-1746-07-20">View 219</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HANSON
+                <br>
+                Elizabeth HAWTHORNE
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            20 Jul 1746
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b4629865574d1458f1255">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b4629865574d1458f1255/john-lane-mary-hankins-marriage-worcestershire-berrow-1746-07-30">View 220</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John LANE
+                <br>
+                Mary HANKINS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            30 Jul 1746
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Berrow : St Faith :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685ae06f86557483f7e5fe60">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ae06f86557483f7e5fe60/frances-hanson-burial-warwickshire-studley-1746-08-31">View 221</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Frances HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            31 Aug 1746
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="64269098f493fd6e93a952e2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/64269098f493fd6e93a952e2/william-hanson-mary-millward-marriage-warwickshire-coughton-1746-12-04">View 222</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HANSON
+                <br>
+                Mary MILLWARD
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            04 Dec 1746
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coughton : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="64d9d7d7f493fd1c4c799b1d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/64d9d7d7f493fd1c4c799b1d/william-hanson-mary-millward-marriage-warwickshire-coughton-1746-12-04">View 223</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HANSON
+                <br>
+                Mary MILLWARD
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            04 Dec 1746
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coughton : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a591f86557483f7af3093">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a591f86557483f7af3093/wm-hanson-mary-millwa_-marriage-warwickshire-coughton-1746-12-04">View 224</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Wm HANSON
+                <br>
+                Mary MILLWA_
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            04 Dec 1746
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coughton : St Peter :  Other Transcript
+          </td>
+        </tr>
+        <tr id="63ac0834f493fd5fbcdb6874">
+            <td>
+              <a class="btn  btn--small" href="/search_records/63ac0834f493fd5fbcdb6874/ann-hinckmann-baptism-worcestershire-leigh-1747-01-01">View 225</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HINCKMANN
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            01 Jan 1746/47
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Leigh : St Eadburga :  Parish Register
+          </td>
+        </tr>
+        <tr id="62e941d6f493fdb78f751abe">
+            <td>
+              <a class="btn  btn--small" href="/search_records/62e941d6f493fdb78f751abe/william-eeds-shusanna-hamson-marriage-warwickshire-tanworth-in-arden-1747-02-01">View 226</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William EEDS
+                <br>
+                Shusanna HAMSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            01 Feb 1746/47
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a3af686557483f7a50949">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3af686557483f7a50949/benjiman-calloway-elizabeth-hanson-marriage-warwickshire-birmingham-1747-02-23">View 227</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Benjiman CALLOWAY
+                <br>
+                Elizabeth HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            23 Feb 1746/47
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685a3ca086557483f7a59212">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a3ca086557483f7a59212/benjiman-calloway-elizabeth-hanson-marriage-warwickshire-birmingham-1747-02-23">View 228</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Benjiman CALLOWAY
+                <br>
+                Elizabeth HANSON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            23 Feb 1746/47
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+        </tr>
+        <tr id="68faa1beb18f7c0f9b0fbc7e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68faa1beb18f7c0f9b0fbc7e/william-hanson-hannah-granger-marriage-worcestershire-halesowen-1747-02-23">View 229</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HANSON
+                <br>
+                Hannah GRANGER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            23 Feb 1746/47
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="5c498a07f493fd81a35e35b6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5c498a07f493fd81a35e35b6/mary-hanson-baptism-warwickshire-studley-1747-02-28">View 230</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Feb 1746/47
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d2340fef493fd42f5565514">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d2340fef493fd42f5565514/robert-hinson-ann-whorral-marriage-warwickshire-solihull-1747-03-02">View 231</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Robert HINSON
+                <br>
+                Ann WHORRAL
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            2 Mar 1746/7
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="65f3207cf493fdca2d649d0e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65f3207cf493fdca2d649d0e/anne-hinson-baptism-warwickshire-monks-kirby-1747-05-24">View 232</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            24 May 1747
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+        </tr>
+        <tr id="67d03c31b18f7c7b2b003766">
+            <td>
+              <a class="btn  btn--small" href="/search_records/67d03c31b18f7c7b2b003766/frances-hanson-burial-warwickshire-bedworth-1747-05-26">View 233</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Frances HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            26 May 1747
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="5d3458d1f493fdcd2c9fa990">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d3458d1f493fdcd2c9fa990/ann-hinson-baptism-warwickshire-solihull-1747-07-03">View 234</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            3 Jul 1747
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Solihull : St Alphege :  Parish Register
+          </td>
+        </tr>
+        <tr id="67d03c32b18f7c7b2b00378f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/67d03c32b18f7c7b2b00378f/sarah-hanson-burial-warwickshire-bedworth-1747-09-03">View 235</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            03 Sep 1747
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bedworth : All Saints :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="65f322e7f493fdca2d64bb7f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65f322e7f493fdca2d64bb7f/ann-hinson-burial-warwickshire-monks-kirby-1748-01-31">View 236</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HINSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            31 Jan 1747/48
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Monks Kirby : St Edith :  Parish Register
+          </td>
+        </tr>
+        <tr id="5d760508f493fde3ed5dabee">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d760508f493fde3ed5dabee/ann-hankinson-baptism-warwickshire-nuneaton-1748-02-14">View 237</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HANKINSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            14 Feb 1747/48
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Nuneaton : St Nicolas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5c498a0bf493fd81a35e3668">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5c498a0bf493fd81a35e3668/francis-hanson-baptism-warwickshire-studley-1748-03-09">View 238</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Francis HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            09 Mar 1747/48
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685addff86557483f7e5331b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685addff86557483f7e5331b/mary-harris-thomas-hanskins-marriage-warwickshire-stratford-upon-avon-1748-04-25">View 239</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HARRIS
+                <br>
+                Thomas HANSKINS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            25 Apr 1748
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Stratford-upon-Avon : Holy Trinity :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="5c03d72ef493fdac4f93b298">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5c03d72ef493fdac4f93b298/mary-hanson-burial-warwickshire-studley-1748-05-15">View 240</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HANSON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            15 May 1748
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Studley : Nativity of the Blessed Virgin Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="69853fdbb18f7c88a6bd1d8a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/69853fdbb18f7c88a6bd1d8a/william-hanson-baptism-worcestershire-halesowen-1748-09-20">View 241</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HANSON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            20 Sep 1748
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="683718a18655745105d0ebf9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/683718a18655745105d0ebf9/george-hankins-elizabeth-goodcheap-marriage-gloucestershire-tirley-1748-10-08">View 242</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George HANKINS
+                <br>
+                Elizabeth GOODCHEAP
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            08 Oct 1748
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Tirley : St Michael :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="683718aa8655745105d0eebd">
+            <td>
+              <a class="btn  btn--small" href="/search_records/683718aa8655745105d0eebd/george-hankins-eliz-goodcheep-marriage-gloucestershire-tirley-1748-10-08">View 243</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George HANKINS
+                <br>
+                Eliz: GOODCHEEP
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            08 Oct 1748
+          </td>
+          <td>
+            Gloucestershire
+          </td>
+          <td>
+            Tirley : St Michael :  Other Transcript
+          </td>
+        </tr>
+        <tr id="639c3722f493fd95db4b5207">
+            <td>
+              <a class="btn  btn--small" href="/search_records/639c3722f493fd95db4b5207/hoseph-hanson-esther-dry-marriage-warwickshire-coventry-1749-01-07">View 244</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hoseph HANSON
+                <br>
+                Esther DRY
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            07 Jan 1748/49
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Coventry : Holy Trinity :  Parish Register
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                      <br>
+                        <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed62e980b692cc035763a">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed62e980b692cc035763a/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed62e980b692cc035763a/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

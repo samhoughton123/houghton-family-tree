@@ -1,0 +1,1311 @@
+<html>
+
+<head>
+<title>Solihull Registration District</title>
+</head>
+
+<body>
+
+<header><a href="http://www.ukbmd.org.uk/">
+</a>
+<table>
+  <tr>
+
+    <td><a href="index.html">
+    </a></td>
+    <td><a href="index.html">List of Districts</a></td>
+    <td></td>
+  </tr>
+
+</table>
+<br>
+
+</header>
+<hr>
+<h2>SOLIHULL REGISTRATION DISTRICT</h2>
+
+<ul>
+  <li><i>Registration County</i> : Warwickshire (1837–1974), West Midlands (1974–77 
+  and from 2001).</li>
+
+  <li><i>Created</i> : 1.7.1837.</li>
+
+  <li><i>Abolished</i> : 1.1.1978 (renamed to become <b>
+  <a href="solihull%20south.html">Solihull South</a></b> registration district).</li>
+
+  <li><i>Re-created</i> : 1.4.2001 (from <b> <a href="solihull%20north.html">Solihull 
+  North</a></b> and <b> <a href="solihull%20south.html">Solihull South</a></b> registration 
+  districts).</li>
+
+  <li><i>Sub-districts</i> : Knowle; Solihull; Tanworth.</li>
+
+  <li><i>GRO volumes</i> : XVI (1837–51); 6d (1852–1946); 9c (1946–74); 34 (1974–77).</li>
+
+  <li><i>District number</i> : 201b (1841–46); 402 (1847–69); 395 (1870–80); 394 
+  (1881–1908); 392 (1909–46); 466 (1946–74); 073 (1974–77 &amp; from 2001).</li>
+
+</ul>
+  
+<p class="c1">Table 1A: List of Places in Solihull Registration District (1837–1974)</p>
+
+<table class="boxtable">
+  <tr>
+    <td>
+    <p class="c1">Civil Parish</p>
+
+    </td>
+    <td>
+    <p class="c1">County</p>
+
+    </td>
+    <td>
+    <p class="c1">From</p>
+
+    </td>
+    <td>
+    <p class="c1">To</p>
+
+    </td>
+    <td>
+    <p class="c1">Comments</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Baddesley Clinton</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1837</p>
+
+    </td>
+    <td>
+    <p class="c3">1932</p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (j).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Balsall</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1837</p>
+
+    </td>
+    <td>
+    <p class="c3">1932</p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (g).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Barston</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1837</p>
+
+    </td>
+    <td>
+    <p class="c3">1932</p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (g).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Bickenhill</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1912</p>
+</td>
+    <td>
+    <p class="c3">1912</p>
+</td>
+    <td>
+    <p class="c4">That part which until 1.4.1912 formed part of the parish of 
+    Yardley. See also Table 2, notes (d) and (e).</p>
+</td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Birmingham</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1912</p>
+</td>
+    <td>
+    <p class="c3">1912</p>
+</td>
+    <td>
+    <p class="c4">That part which until 1.4.1912 formed part of the parish of 
+    Yardley. See also Table 2, notes (d) and (e).</p>
+</td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Birmingham</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1931</p>
+</td>
+    <td>
+    <p class="c3">1932</p>
+</td>
+    <td>
+    <p class="c4">That part which until 1.4.1931 formed part of the parish of 
+    Solihull. See also Table 2, note (f).</p>
+</td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Bushwood</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1857</p>
+
+    </td>
+    <td>
+    <p class="c3">1932</p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, notes (a) and (j).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Elmdon</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1837</p>
+
+    </td>
+    <td>
+    <p class="c3">1932</p>
+
+    </td>
+    <td>
+    <p class="c4">Abolished 1.4.1932 and divided between the parishes of Solihull 
+    Urban and Bickenhill. See also Table 2, note (g).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Knowle</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1837</p>
+
+    </td>
+    <td>
+    <p class="c3">1932</p>
+
+    </td>
+    <td>
+    <p class="c4">Abolished 1.4.1932 and divided between the parishes of Solihull 
+    Urban, Balsall and Lapworth. See also Table 2, notes (g) and (j).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Lapworth</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1837</p>
+
+    </td>
+    <td>
+    <p class="c3">1932</p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, notes (i) and (j).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Nuthurst</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1837</p>
+
+    </td>
+    <td>
+    <p class="c3">1932</p>
+
+    </td>
+    <td>
+    <p class="c4">Abolished 1.4.1932 and divided between the parishes of Tanworth 
+    and Solihull Urban. See also Table 2, note (i).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Packwood</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1837</p>
+
+    </td>
+    <td>
+    <p class="c3">1932</p>
+
+    </td>
+    <td>
+    <p class="c4">Abolished 1.4.1932 and divided between the parishes of Solihull 
+    Urban and Lapworth. See also Table 2, note (j).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Solihull</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1837</p>
+
+    </td>
+    <td>
+    <p class="c3">1932</p>
+
+    </td>
+    <td>
+    <p class="c4">Abolished 1.4.1932 and divided between the parishes of Solihull 
+    Urban, Tanworth and Hampton in Arden. See also Table 2, notes (b), (f), (g) 
+    and (i).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Solihull Urban</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1932</p>
+
+    </td>
+    <td>
+    <p class="c3">1974</p>
+
+    </td>
+    <td>
+    <p class="c4">Created 1.4.1932 out of the parishes of Solihull, Knowle, Tanworth, 
+    Packwood, Hampton in Arden, Elmdon, Sheldon, Lapworth and Nuthurst. Abolished 
+    1.4.1974 to become the Solihull unparished area. See also Table 2, notes 
+    (h) and (k) to (q).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Tanworth</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../war.html">Warwickshire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1837</p>
+
+    </td>
+    <td>
+    <p class="c3">1932</p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, notes (c) and (i).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Yardley</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wor.html">Worcestershire</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1837</p>
+
+    </td>
+    <td>
+    <p class="c3">1912</p>
+
+    </td>
+    <td>
+    <p class="c4">Abolished 9.11.1912 and added to the parish of Birmingham. 
+    See also Table 2, notes (d) and (e).</p>
+
+    </td>
+  </tr>
+
+</table>
+<br>
+
+<p class="c1">Table 1B: List of Places in Solihull Registration District (1974–77)</p>
+
+<p class="c5">All areas in Solihull registration district became part of the county 
+of West Midlands on 1.4.1974.</p>
+
+<table class="boxtable">
+  <tr>
+    <td>
+    <p class="c1">Civil Parish<br>
+
+    (* or Unparished Area)</p>
+
+    </td>
+    <td>
+    <p class="c1">County</p>
+
+    </td>
+    <td>
+    <p class="c1">From</p>
+
+    </td>
+    <td>
+    <p class="c1">To</p>
+
+    </td>
+    <td>
+    <p class="c1">Comments</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Solihull*</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">1974</p>
+
+    </td>
+    <td>
+    <p class="c3">1977</p>
+
+    </td>
+    <td>
+    <p class="c4">Unparished area which until 1.4.1974 formed the parish  of Solihull. See also Table 2, note 
+    (r).</p>
+
+    </td>
+  </tr>
+
+</table>
+<br>
+
+<p class="c1">Table 1C: List of Places in Solihull Registration District (from 2001)</p>
+
+<p class="c5">All areas in Solihull registration district became part of the county 
+of West Midlands on 1.4.1974.</p>
+
+<table class="boxtable">
+  <tr>
+    <td>
+    <p class="c1">Civil Parish<br>
+(*or Unparished Area)</p>
+
+    </td>
+    <td>
+    <p class="c1">County</p>
+
+    </td>
+    <td>
+    <p class="c1">From</p>
+
+    </td>
+    <td>
+    <p class="c1">To</p>
+
+    </td>
+    <td>
+    <p class="c1">Comments</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Balsall </p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2001</p>
+
+    </td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (s).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Barston </p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2001</p>
+
+    </td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (s).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Berkswell </p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2001</p>
+
+    </td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (s).</p>
+
+    </td>
+  </tr>
+
+    <tr>
+    <td>
+    <p class="c2">Bickenhill </p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2001</p>
+
+    </td>
+    <td>
+    <p class="c3">2014</p>
+
+    </td>
+    <td>
+    <p class="c4">Renamed 27.11.2014 to become the parish of Bickenhill &amp; 
+    Marston Green. See also Table 2, note (s).</p>
+
+    </td>
+    </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Bickenhill &amp; Marston Green</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2014</p>
+</td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">Created 27.11.2014 by renaming the parish of Bickenhill.</p>
+</td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Castle Bromwich </p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2001</p>
+
+    </td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (s).</p>
+
+    </td>
+  </tr>
+
+    <tr>
+    <td>
+    <p class="c2">Chadwick Green</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2014</p>
+</td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">Created 1.4.2014 out of the parish of Balsall.</p>
+
+    </td>
+    </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Chelmsley Wood </p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2001</p>
+
+    </td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (s).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Cheswick Green</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2010</p>
+</td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">Created 1.1.2010 out of the parish of Hockley Heath,</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Dickens Heath</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2010</p>
+</td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">Created 1.1.2010 out of the parish of Hockley Heath,</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Fordbridge </p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2001</p>
+
+    </td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (s).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Hampton in Arden </p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2001</p>
+
+    </td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (s).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Hockley Heath </p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2001</p>
+
+    </td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (s).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Kingshurst </p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2001</p>
+
+    </td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (s).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Meriden </p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2001</p>
+
+    </td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (s).</p>
+
+    </td>
+  </tr>
+
+    <tr>
+    <td>
+    <p class="c2">Smiths Wood</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2001</p>
+
+    </td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">See Table 2, note (s).</p>
+
+    </td>
+    </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Solihull*</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2001</p>
+
+    </td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">Unparished area. See also Table 2, note (t).</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c2">Tidbury Green</p>
+
+    </td>
+    <td>
+    <p class="c2"><a href="../wmd.html">West Midlands</a></p>
+
+    </td>
+    <td>
+    <p class="c3">2010</p>
+</td>
+    <td>
+    <p class="c3"></p>
+
+    </td>
+    <td>
+    <p class="c4">Created 1.1.2010 out of the parish of Hockley Heath,</p>
+
+    </td>
+  </tr>
+
+</table>
+<br>
+
+<p class="c1">Table 2: Boundary Changes affecting Solihull Registration District</p>
+
+<table class="boxtable">
+  <tr>
+    <td>
+    <p class="c1">Date of Change</p>
+
+    </td>
+    <td>
+    <p class="c1">Note</p>
+
+    </td>
+    <td>
+    <p class="c1">Description of Change</p>
+
+    </td>
+    <td>
+    <p class="c1">Population transferred</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">27.2.1857</p>
+
+    </td>
+    <td>
+    <p class="c3">(a)</p>
+
+    </td>
+    <td><p class="c2">Gained the parish of Bushwood from <b> <a href="stratford%20on%20avon.html">Stratford-on-Avon</a></b> registration district.</p>
+</td>
+    <td>
+    <p class="c3">35 in 1861</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">25.3.1878</p>
+
+    </td>
+    <td>
+    <p class="c3">(b)</p>
+
+    </td>
+    <td><p class="c2">Gained a part of the parish of Solihull (which until 
+    25.3.1878 formed a 
+    detached part of the parish of Bickenhill) from
+    <b>
+    <a href="meriden.html">Meriden</a></b> registration district.</p>
+</td>
+    <td>
+    <p class="c3">770 in 1881</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">1.11.1895</p>
+
+    </td>
+    <td>
+    <p class="c3">(c)</p>
+
+    </td>
+    <td><p class="c2">Gained part of the parish of Tanworth (which until 30.9.1895 formed part 
+    of the parish of Wootton Wawen) from <b> <a href="stratford%20on%20avon.html">Stratford-on-Avon</a></b> registration district.</p>
+</td>
+    <td>
+    <p class="c3">105 in 1891</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="2">
+    <p class="c3">1.10.1912</p>
+
+    </td>
+    <td>
+    <p class="c3">(d)</p>
+
+    </td>
+    <td><p class="c2">Lost part of the parish of Birmingham (which until 1.4.1912 formed part 
+    of the parish of Yardley) to <b> <a href="aston.html">Aston</a></b> registration district.</p>
+</td>
+    <td>
+    <p class="c3">59087 in 1911</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">(e)</p>
+
+    </td>
+    <td><p class="c2">Lost the remaining part of the parish of Birmingham (which until 1.4.1912 formed part 
+    of the parish of Yardley) to <b> <a href="kings%20norton.html">King's Norton</a></b> 
+    registration district.</p>
+</td>
+    <td>
+    <p class="c3">78 in 1911</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="5">
+    <p class="c3">1.4.1932</p>
+
+    </td>
+    <td>
+    <p class="c3">(f)</p>
+
+    </td>
+    <td><p class="c2">Lost the part in the parish of Birmingham (which until 1.4.1931 formed part 
+    of the parish of Solihull) to <b> <a href="birmingham%20south.html">Birmingham South</a></b> 
+    registration district.</p>
+</td>
+    <td>
+    <p class="c3">322 in 1931</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">(g)</p>
+
+    </td>
+    <td><p class="c2">Lost  parts of the parishes of Elmdon and Solihull 
+    (which became parts of the parishes of Bickenhill and Hampton in Arden on 
+    1.4.1932) and the parishes of Balsall and Barston, to <b> <a href="meriden.html">Meriden</a></b> 
+    registration district.</p>
+</td>
+    <td>
+    <p class="c3">2505 in 1931</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">(h)</p>
+
+    </td>
+    <td><p class="c2">Gained parts of the parish of Solihull Urban (which until 1.4.1932 formed 
+    parts of the parishes of Hampton in Arden and Sheldon) from <b>
+    <a href="meriden.html">Meriden</a></b> registration district.</p>
+</td>
+    <td>
+    <p class="c3">242 in 1931</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">(i)</p>
+
+    </td>
+    <td><p class="c2">Lost parts of the parishes of Lapworth, Nuthurst and 
+    Solihull (which became parts of the parish of 
+    Tanworth on 1.4.1932) and the parish of Tanworth, to <b> <a href="stratford%20on%20avon.html">Stratford-on-Avon</a></b> 
+    registration district.</p>
+</td>
+    <td>
+    <p class="c3">1770 in 1931</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">(j)</p>
+
+    </td>
+    <td><p class="c2">Lost parts of the parishes of Knowle and Packwood (which 
+    became parts of the parish of Lapworth on 1.4.1932) and the parishes of Baddesley Clinton, Bushwood and Lapworth, to
+    <b>
+    <a href="warwick%20and%20leamngton.html">Warwick &amp; Leamington</a></b> registration 
+    district.</p>
+</td>
+    <td>
+    <p class="c3">1171 in 1931</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="7">
+    <p class="c3">1.4.1964</p>
+
+    </td>
+    <td>
+    <p class="c3">(k)</p>
+
+    </td>
+    <td><p class="c2">Lost part of the parish of Solihull Urban (which was added to the parish 
+    of Birmingham on 1.4.1964) to <b> <a href="birmingham.html">Birmingham</a></b> registration 
+    district.</p>
+</td>
+    <td>
+    <p class="c3">93 in 1961</p>
+</td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">(l)</p>
+
+    </td>
+    <td><p class="c2">Gained part of the parish of Solihull Urban (which until 1.4.1964 formed 
+    part of the parish of Birmingham) from <b> <a href="birmingham.html">Birmingham</a></b> 
+    registration district.</p>
+</td>
+    <td>
+    <p class="c3">437 in 1961</p>
+</td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">(m)</p>
+
+    </td>
+    <td><p class="c2">Lost part of the parish of Solihull Urban (which was added to the parish 
+    of Wythall on 1.4.1964) to <b> <a href="bromsgrove.html">Bromsgrove</a></b> registration 
+    district.</p>
+</td>
+    <td>
+    <p class="c3">718 in 1961</p>
+</td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">(n)</p>
+
+    </td>
+    <td><p class="c2">Lost parts of the parish of Solihull Urban (which became parts of the parishes 
+    of Balsall, Bickenhill and Hampton in Arden on 1.4.1964) to <b>
+    <a href="meriden.html">Meriden</a></b> registration district.</p>
+</td>
+    <td>
+    <p class="c3">103 in 1961</p>
+</td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">(o)</p>
+
+    </td>
+    <td><p class="c2">Gained parts of the parish of Solihull Urban (which until 1.4.1964 formed 
+    parts of the parishes of Balsall, Bickenhill and Hampton in Arden) from <b>
+    <a href="meriden.html">Meriden</a></b> registration district.</p>
+</td>
+    <td>
+    <p class="c3">21 in 1961</p>
+</td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">(p)</p>
+
+    </td>
+    <td><p class="c2">Lost part of the parish of Solihull Urban (which was added to the parish 
+    of Hockley Heath on 1.4.1964) to <b> <a href="stratford%20on%20avon.html">Stratford-on-Avon</a></b> registration district.</p>
+</td>
+    <td class="c3">2532 in 1961</td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">(q)</p>
+
+    </td>
+    <td><p class="c2">Lost part of the parish of Solihull Urban (which was added to the parish 
+    of Lapworth on 1.4.1964) to <b> <a href="warwick%20and%20leamngton.html">Warwick 
+    &amp; Leamington</a></b> registration district.</p>
+</td>
+    <td class="c3">329 in 1961</td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">1.1.1978 (abolished)</p>
+
+    </td>
+    <td>
+    <p class="c3">(r)</p>
+
+    </td>
+    <td><p class="c2">Lost the Solihull unparished area to <b>
+    <a href="solihull%20south.html">Solihull South</a></b> registration district.</p>
+</td>
+    <td>
+    <p class="c3">107095 in 1971</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="2">
+    <p class="c3">1.4.2001 <br>
+
+    (re-created)</p>
+
+    </td>
+    <td>
+    <p class="c3">(s)</p>
+
+    </td>
+    <td><p class="c2">Gained the parishes of Balsall, Barston, Berkswell, 
+    Bickenhill, Castle Bromwich, Chelmsley Wood, Fordbridge, Hampton in Arden, 
+    Hockley Heath, Kingshurst, Meriden and Smiths Wood, from <b> <a href="solihull%20north.html">Solihull North</a></b> registration 
+    district.</p>
+</td>
+    <td>
+    <p class="c3">n/a</p>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+    <p class="c3">(t)</p>
+
+    </td>
+    <td><p class="c2">Gained the Solihull unparished area from <b>
+    <a href="solihull%20south.html">Solihull South</a></b> registration district.</p>
+</td>
+    <td>
+    <p class="c3">n/a</p>
+
+    </td>
+  </tr>
+
+</table>
+<br>
+
+<hr>
+<p class="c3">© Copyright and Database Right 1996–2023
+</p>
+
+<p class="c5">The information on this page may not be reproduced without the consent 
+of the copyright holder.</p>
+
+<p class="c3">Hosted by <a href="http://www.ukbmd.org.uk/">UKBMD - Births, Marriages, 
+Deaths &amp; Censuses on the Internet</a></p>
+
+
+</body>
+
+</html>

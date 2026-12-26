@@ -1,0 +1,576 @@
+<html>
+<head>
+<title>FreeBMD - Search</title>
+</head>
+<body>
+<div id="non_mobile_advert"><center>
+<div class="bmd_advert" title="Advertisement that supports FreeBMD but is not connected with FreeBMD">
+<font><b>Advertisement</b></font><br>
+<div></div>
+</div>
+</center>
+</div><div id="mobile_advert"><center>
+<div class="bmd_advert" title="Advertisement that supports FreeBMD but is not connected with FreeBMD">
+<font><b>Advertisement</b></font><br>
+<div></div>
+</div>
+</center>
+</div><hr>
+<table><tr><td>
+
+
+
+<p>
+</p></td><td> </td><td>
+
+<br>
+<br>
+</td><td> </td><td>
+<table>
+<tr> <td><b><font>Key</font></b></td>
+<td> </td>
+<td><font>B</font></td>
+<td><font>M</font></td>
+<td><font>D</font></td>
+<td rowspan="3"> </td>
+<td rowspan="4" class="help">
+	An entry in <b>Bold</b> means it has been confirmed by double keying</td>
+<td rowspan="3"> </td>
+<td rowspan="4" class="help">
+	A district in <i>Italic</i> means it is suspect (click on it for  details)</td>
+<td rowspan="3"> </td>
+<td rowspan="4">
+	<table class="help">
+	<tr><td></td><td>Scan</td></tr>
+	<tr><td></td><td>Comment</td></tr>
+	<tr><td></td><td>Postem</td></tr>
+	</table>
+</td>
+<td rowspan="4">
+	<table class="help">
+	<tr><td></td><td>New entry</td></tr>
+	<tr><td></td><td>System Entry</td></tr>
+	<tr><td></td><td>System Link</td></tr>
+	</table>
+</td></tr>
+<tr><td rowspan="3" class="help"><font>
+Change of shade means entries are not contiguous</font></td>
+<td rowspan="3"></td>
+<td><font> </font></td><td><font> </font></td><td><font> </font></td></tr>
+<tr><td><font> </font></td><td><font> </font></td><td><font> </font></td></tr>
+<tr><td><font> </font></td><td><font> </font></td><td><font> </font></td></tr>
+
+</table>
+</td></tr></table><hr>
+<table><tr><td rowspan="99"><a href="/cgi/search.pl?sq=1&amp;type=Births&amp;eq=4&amp;start=1932&amp;districtid=744&amp;surname=Houghton&amp;end=1960"><b>Search for</b></a></td><td rowspan="99"> </td><td><table><tr><td><i>Type:</i></td><td> </td><td><font>Births</font></td><td> </td><td><i>Surname:</i></td><td> </td><td><font>Houghton</font></td><td> </td><td><i>Start date:</i></td><td> </td><td><font>Mar 1932</font></td></tr>
+<tr><td><i>End date:</i></td><td> </td><td><font>Dec 1960</font></td></tr>
+<tr><td><i>District:</i></td><td> </td><td colspan="9"><font>Birmingham (1932 onw)</font></td></tr>
+</table></td></tr></table><div class="grid__item desk-wide-one-quarter desk-one-quarter" id="non_lap_moblie"><div class="grid__item desk-wide-one-whole desk-one-whole" id="mh_advert"><div id="advert"></div></div><div class="grid__item desk-wide-one-whole desk-one-whole"><div id="publift_advert"><div></div></div></div></div><hr><table><tr>
+<td><p>Has our search engine found the record you are seeking?
+</p><p>Click <a href="/Certificates.html">here</a> to learn what to do now.
+</p></td><td> </td>
+<td><p>Don't understand the results? Can't find the record you are looking for?
+</p><p>Perhaps our <a href="/search-results-help.html">Results Help</a> could have the answer.
+</p></td><td> </td>
+<td><p>Do you have information about an entry other researchers might be interested in (e.g. the other spouse of a marriage)? Please consider leaving a <a href="/postems-help.html">Postem</a>.</p></td></tr><tr><td colspan="5">If FreeBMD has been of help in your search you may wish to consider making a <a href="/donations.shtml">donation</a>.</td></tr></table>
+<br><hr><p>FreeBMD hasn't yet transcribed the whole index - see <a href="http://www.freebmd.org.uk/progress.shtml">here</a> for which years have been transcribed.</p><p>Since we haven't yet transcribed the whole index we need more people to help. If you have very basic skills, a computer and half an hour a week, FreeBMD needs you! You don't have to be a  good typist - just accurate! Help us and speed up the rate at which free birth, marriage and death indexes become available.</p><p>Click <a href="/Signup.html">here</a> to learn more and volunteer.</p><p><a href="/">FreeBMD Main Page</a></p><hr><table>
+<tr>
+<td><font>© Crown copyright. Published by
+permission of the Controller of HMSO and the Office for National
+Statistics.<br>
+You must not copy on, transfer or reproduce records without the prior
+permission of ONS.<br>
+Search engine, layout and database
+Copyright © 1998-2026 Free UK Genealogy CIO, a charity registered in England and Wales, Number 1167484.
+<br>We make no warranty whatsoever as to the accuracy or completeness of the FreeBMD data. <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view">Privacy Notice</a>
+<br>Use of the FreeBMD website is conditional upon acceptance of the <a href="/terms.html">Terms and Conditions</a><br>
+<br><br><br><br><br><br><div id="overlay"></div>
+  <dialog id="myDialog">
+  <div class="donation_dialog" id="donate_cta_pops">
+    <div class="donate_cta__header__nav text--center">
+        <p id="top_banner_text">Support the work of our Free UK Genealogy volunteers</p>
+    </div>
+    <div class="grid">
+        <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole" id="thank_you">
+            <div class="" id="main_box">
+                <div class="grid__item desk-wide-three-quarters desk-three-quarters lap-one-whole palm-one-whole logo_div">
+                  </div>
+                <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole" id="text">
+                    <p id="" class="weight--semibold push--right charity_text">We're a registered charity and we need your support.</p>
+                    <p class="push--right">It's our mission to provide free access to family history <span><b>for everyone, forever.</b></span></p>
+                    <p class="push--right">Our data is free <span>‐</span> but running our databases is not. Your donations enable us to support our volunteer transcribers to produce <span>high-quality</span> transcriptions to grow your family tree.</p>
+                </div>
+            </div>
+        </div>
+           <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole push-quarter--bottom">
+            <div class="grid__item desk-wide-three-quarters desk-two-thirds lap-one-whole palm-one-whole">
+                <div class="" id="request_box">
+                   <p class="charity_text weight--semibold push-half--bottom">Help us keep your family history free.</p>
+                    <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole hard--left">
+                        <div class="grid__item desk-wide-one-half desk-one-half lap-one-half palm-one-whole hard--left palm-push-half--bottom" id="read_more_div">
+                            <a href="https://www.freeukgenealogy.org.uk/why-donate" class="text--center btn btn--small sans_pro" id="read_more">Read more</a>
+                        </div>
+                        <div class="grid__item desk-wide-one-half desk-one-half lap-one-half palm-one-whole" id="donate_div">
+                            <a href="https://donate.kindlink.com/free-uk-genealogy/5007" class="freeREG btn btn--small weight--semibold" id="donate_now_button">Donate now</a>
+                        </div>
+                    </div>
+                </div>
+           </div>
+        </div>
+        <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole text--center push-half--bottom">
+	    <a href="https://forms.gle/SggExkuKUiSvAo4e9" class="" id="remind_me">Remind me later</a>
+            </div>
+         <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole">
+	     <small class="float--left">If the links don't work, please clear your browser cookies.</small>
+            <small class="float--right push--right">Send any feedback to <span>feedback@freeukgenealogy.org.uk</span></small>
+         </div>
+    </div>
+</div>
+</dialog>
+ <br><br><br></font></td></tr></table>
+<table><tr>
+ <td><a href="http://validator.w3.org/check?uri=referer"></a></td>
+</tr></table></body><pre>
+" ;0;4;1932",
+"41;Houghton;Alma%20H;Devall;0;Birmingham;6d;654;166814968:6685",
+"40;;Iris%20J;Edge;;;;151;166814994:6391",
+"41;;Ronald;Horne;;;;653;166815027:7212",
+"40;;Victor%20W;Harding;;;;294;166815034:3733",
+" ;0;1;1933",
+"41;;Barry%20J;Jones;;;;528;167247091:1753",
+" ;0;2;1933",
+"40;;Bert%20W;Dowell;;;;337;167664940:8225",
+"41;;Geoffrey%20C;Ward;;;;252;167664958:9006",
+"40;;Shirley%20J;Morrall;;;;578;167665006:2673",
+" ;0;4;1933",
+"41;;Dennis%20T;Taylor;;;;450;168556537:0510",
+"40;;Joyce%20G;Marney;;;;309;168556555:0053",
+"41;;Maurice%20J;Chattaway;;;;548;168556563:6883",
+" ;0;1;1934",
+"40;;Charles%20J;Davies;;;;528;168996406:1892",
+"41;;Sheila%20A;Jones;;;;779;168996448:8227",
+" ;0;2;1934",
+"40;;Keith%20R;Hartle;;;;765;169421040:3803",
+" ;0;3;1934",
+"41;;Barbara;Reeves;;;;29;169872324:4539",
+"40;;Iris;Kemish;;;;7;169872344:3364",
+" ;0;4;1934",
+"41;;Joan%20K;Taylor;;;;504;170344523:7014",
+"40;;Peter%20J;Sherlock;;;;238;170344546:5803",
+" ;0;1;1935",
+"41;HOUGHTON;Brenda%20V;Darby;;;;551;170790625:0459",
+"40;;Brian%20L;Russell;;;;526;170790627:8214",
+"41;;Janet%20R;Whitehouse;;;;340;170790650:6919",
+"40;;Kathleen%20J;Kinnings;;;;797;170790661:8825",
+" ;0;2;1935",
+"41;Houghton;Maureen%20W;Jones;;;;384;171185020:0158",
+" ;0;1;1936",
+"40;HOUGHTON;Beryl%20M;Taylor;;;;399;172604145:8444",
+"41;;Jean%20M;Darby;;;;612;172604169:5134",
+"40;;Victor%20N;Wright;;;;245;172604196:2061",
+" ;0;2;1936",
+"41;;Dennis%20C;Moore;;;;639;173019202:1617",
+"40;;Jean;Shott;;;;367;173019220:6705",
+"41;;Leslie;Dowell;;;;335;173019235:9531",
+"40;;Maureen%20J;Russell;;;;571;173019242:6388",
+"41;;Rita%20G;Spencer;;;;432;173019250:1686",
+" ;0;4;1936",
+"40;;Joan%20A;Bailey;;;;527;173997936:0749",
+"41;;John%20E;Gwatkin;;;;292;173997940:8472",
+"40;;Robert%20J;Jones;;;;170;173997965:2254",
+" ;0;1;1937",
+"41;Houghton;Frederick%20J;Penney;;;;540;174452092:1929",
+"40;;Michael;Reeves;;;;453;174452114:3887",
+"41;;Patricia%20E;John;;;;839;174452123:9164",
+"40;;Sheila%20M;Darby;;;;600;174452138:6126",
+" ;0;2;1937",
+"41;;Brian%20C;Foley;;;;880;174920332:0477",
+"40;;Joan%20P;Lawless;;;;467;174920366:6832",
+"41;;June%20P;Whitehouse;;;;703;174920370:2829",
+"40;;Robert%20J;Edge;;;;202;174920386:8070",
+"41;;Thomas;Garvey;;;;173;174920397:4826",
+" ;0;3;1937",
+"40;;John%20W;Beech;;;;389;175370501:6248",
+"40;;;Brayford;;;;45;175370502:1193",
+"41;;June%20M;Spencer;;;;417;175370505:8446",
+" ;0;4;1937",
+"40;;Barbara;Taylor;;;;503;175875508:8042",
+"41;;Ernest%20J;Gwatkin;;;;262;175875525:0792",
+"40;;Jean%20E;Houghton;8;;9c;see%20S%2051;175875542:5028",
+"41;;Jeannette%20I;Gwatkin;0;;6d;263;175875546:0601",
+"40;;John%20W;Evans;;;;535;175875549:9690",
+"41;;Olive%20A;Devall;;;;672;175875564:9720",
+"40;;Robert%20E;Cooke;;;;35;175875573:2163",
+" ;0;1;1938",
+"41;;Anthony%20R;Cook;;;;582;176334735:5754",
+"40;;Frances;Russell;;;;521;176334754:1753",
+"41;;Nora%20A;Madigan;;;;867;176334791:8841",
+"40;;Thomas%20H;Jones;;;;360;176334803:9073",
+" ;0;2;1938",
+"41;;Derek%20T;Wright;;;;458;176745932:6116",
+" ;0;3;1938",
+"40;;Beryl%20J;Darby;;;;725;177241258:9173",
+"41;;John;Jones;;;;109;177241293:7645",
+"40;;Margery;Sherlock;;;;311;177241305:2322",
+"41;;Roy;Garvey;;;;237;177241320:2847",
+" ;0;4;1938",
+"40;;Hazel;Williams;;;;456;177740130:8285",
+" ;0;1;1939",
+"41;;John%20G;Houghton;11;B%27mgham;%3F;See%20S%2F51;178200416:6991",
+" ;0;2;1939",
+"40;;Brian%20A%20G;Homer;0;Birmingham;6d;259;178616642:3669",
+"41;;Frances%20C;Clarke;;;;16;178616652:3308",
+"40;;Joseph;Harris;;;;462;178616664:8419",
+"41;;Raymond%20C;Fitchmarsh;;;;764;178616684:0522",
+"40;;Ronald;Harris;;;;462;178616687:2147",
+"41;;William%20N;Cooke;;;;19;178616696:3061",
+" ;0;3;1939",
+"40;;Allan%20J;Kinnings;;;;747;179117804:1469",
+"40;;Anne%20E;Davies;;;;632;179117805:4231",
+"41;;Eric;Wall;;;;844;179117831:2276",
+"40;;Margaret%20I;Moss;;;;864;179117855:1077",
+"41;;Peter%20J;Brookes;;;;568;179117862:1422",
+"50;HOUGHTON;Robert%20R;Simpson;64;;6D;S__;179117866:5080",
+"40;Houghton;;;;;;see%20S41;179117867:2827",
+" ;0;4;1939",
+"41;;Anthony%20J;Reeves;0;;6d;26;179693331:6795",
+"40;;Robert%20R;Packer;;;;210;179693383:0326",
+"41;;Terence%20M;McKinney;;;;537;179693390:6588",
+" ;0;1;1940",
+"40;HOUGHTON;Brian%20F;Scott;;;;564;180249492:1122",
+"41;;Georgina%20R;Devall;;;;986;180249506:0172",
+"40;;Thomas%20F;John;;;;1003;180249566:8657",
+" ;0;2;1940",
+"41;Houghton;Maureen;Harris;;;;615;180845906:1760",
+"50;;Victor%20P;Wilkie;64;;;See%20M%2F64;180845935:3646",
+" ;0;3;1940",
+"41;;Tony;Wheatland;0;;;825;181370886:0745",
+"40;;Male;Goulbourne;;;;31;181370889:6090",
+" ;0;4;1940",
+"41;;Peter%20J;Holt;;;;264;181903398:1132",
+" ;0;1;1941",
+"40;;Brenda%20I;Ilsley;;;;565;182427601:2781",
+"41;;Derek%20J;Titchmarsh;;;;722;182427612:9648",
+"40;;Maureen%20M;Miller;;;;807;182427648:3620",
+" ;0;2;1941",
+"41;;Elsie%20P;Ratcliffe;;;;694;182927321:8864",
+"40;;John;Clarke;;;;202;182927332:1828",
+"41;;Shirley;Shaw;;;;343;182927364:7558",
+"40;;Sylvia%20J;Jones;;;;783;182927366:2104",
+" ;0;3;1941",
+"41;;Christine;Spencer;;;;154;183439259:7884",
+"40;;Joyce;Williams;;;;471;183439291:6973",
+"241;;Robert%20R;Simpson;;;;187;183439315:9486",
+" ;0;4;1941",
+"40;;Florence%20M;Fitter;;;;522;183908091:4253",
+"41;;Graham%20E;Wright;;;;491;183908096:3937",
+"40;;John;Garvey;;;;212;183908105:1113",
+"41;;Thelma%20M;Bailey;;;;604;183908133:3837",
+"40;;William;Harris;;;;412;183908138:6351",
+" ;0;1;1942",
+"41;;Anthony;Howell;;;;1054;184381607:1576",
+"40;;Madeline%20A;Madigan;;;;1021;184381655:3384",
+" ;0;2;1942",
+"41;;John%20H;Simpson;;;;173;184884164:9861",
+"41;;John%20N;Walker;;;;130;184884165:1485",
+"40;;Reginald;Russell;;;;419;184884184:8090",
+"41;;Ronald;;;;;;184884189:6052",
+" ;0;3;1942",
+"40;;Derek;Houghton;;;;895;185383518:7656",
+"41;;Georgina%20A;Stuart;;;;841;185383530:0515",
+"40;;Jeannette%20R;Howell;;;;614;185383542:7367",
+"51;;Muriel%20E;Wilkie;;;;676;185383567:2297",
+"51;;;;64;;;See%20D64;185383568:6905",
+"40;;Theresa%20G;Beech;0;;;430;185383583:8329",
+" ;0;4;1942",
+"41;;John%20E;Williams;;;;496;185850081:4983",
+"40;;Sandra%20M;Busby;;;;607;185850108:4668",
+" ;0;1;1943",
+"41;;Maureen%20A;Lawless;;;;512;186310816:4886",
+" ;0;2;1943",
+"40;;Rita%20I;Downes;;;;893;186763053:6447",
+" ;0;3;1943",
+"41;;Anthony%20C;Harris;;;;490;187230525:4525",
+"41;;Anthony%20R;Wright;;;;557;187230526:3955",
+"40;;Edward%20J;Davis;;;;259;187230540:1219",
+" ;0;4;1943",
+"41;;George%20K;Darby;;;;889;187671968:7733",
+"40;;Maureen;Martin;;;;907;187671997:1320",
+"41;;Sylvia%20J;Holt;;;;223;187672009:9372",
+" ;0;1;1944",
+"40;;Gillian;Preston;;;;553;188149085:0214",
+"41;;James;Beech;;;;1085;188149089:9089",
+"40;;Kenneth%20A;John;;;;699;188149106:9716",
+"41;;Sandra%20J;Brookes;;;;1111;188149133:3968",
+" ;0;2;1944",
+"40;;June%20L%20T;Fegan;;;;865;188627458:2303",
+"41;;Pamela%20J;Lawless;;;;549;188627482:1621",
+"41;;Patricia%20A;Maull;;;;1046;188627483:4279",
+"40;;Pauline%20J;Ratcliff;;;;871;188627488:8526",
+" ;0;3;1944",
+"41;;Brenda%20O;Brayford;;;;34;189115895:0335",
+"40;;Brian%20H;Turner;;;;263;189115900:1795",
+"40;;Brian%20J;Shaw;;;;160;189115901:0201",
+"41;;Christopher%20S;Houghton;;;;809;189115904:3847",
+"40;;Yvonne%20E;Tattersall;;;;548;189115956:2712",
+" ;0;4;1944",
+"41;;Bernard;Jones;;;;183;189585170:9823",
+"40;;Carole;Hewson;;;;859;189585175:1761",
+"41;;Enid%20M%20M;Devall;;;;;189585186:5827",
+"40;;Gareth%20C;Andrews;;;;546;189585188:3264",
+"41;;Gillian%20M;Cooke;;;;88;189585190:5736",
+"40;;Michael%20J;Hall;;;;676;189585222:4881",
+"41;;Royston;Goulbourn;;;;5;189585234:3790",
+" ;0;1;1945",
+"40;HOUGHTON;Ann%20C;STARK;;;;804;190053640:2444",
+"41;;John%20H%20S;DARBY;;;;735;190053668:7876",
+"40;;Mary%20R;GARVEY;;;;200;190053680:6968",
+"41;;Pamela%20M%20L;DOHERTY;;;;215;190053688:6734",
+" ;0;2;1945",
+"40;Houghton;Alan%20J;Howell;;;;766;190558153:7173",
+"41;;Eileen%20L;Houghton;;;;1092;190558178:1572",
+"40;;Michael;;;;;1009;190558209:7984",
+"41;;Peter%20J;;;;;1092;190558216:5083",
+"40;;Sheila;McKinney;;;;431;190558224:2234",
+" ;0;3;1945",
+"41;;Geoffrey%20R;Harris;;;;408;191059137:0793",
+"40;;Phyllis%20M;Holt;;;;218;191059181:2748",
+"41;;Roger%20A;Walker;;;;93;191059187:5250",
+"41;;Ronald%20T;Wright;;;;434;191059188:2805",
+"40;;Stanley%20C;Preston;;;;497;191059193:6140",
+" ;0;4;1945",
+"41;;Brian%20F;Edwards;;;;502;191579663:3769",
+"40;;Darrell%20P;Simpson;;;;121;191579667:8506",
+"41;;Robert%20S;Coleyshaw;;;;844;191579698:6824",
+" ;0;1;1946",
+"40;;Carole%20A;Williams;;;;505;192096870:4867",
+"41;;Sarah%20E;Shaw;;;;248;192096925:6014",
+"40;;Wilkie%20P;Wilkie;;;;724;192096938:0610",
+" ;0;2;1946",
+"41;;Christine;Finney;;;;94;192618837:2951",
+"40;;Geoffrey%20A;Jones;;;;672;192618852:0428",
+"41;;Irene%20R;Downes;;;;765;192618859:3723",
+"40;;Malcolm%20R;Webber;;;;830;192618879:0035",
+"41;;Susan%20A;Richards;;;;608;192618918:0337",
+"40;;Valerie%20R;Scott;;;;496;192618924:5563",
+" ;0;3;1946",
+"41;;Donald%20A;Ratcliffe;;;9c;528;193163129:8572",
+"40;;Eric%20J;Dowell;;;;816;193163135:3025",
+"41;;Henry%20J;Duggan;;;;856;193163140:4362",
+"40;;James%20C%20F;Harris;;;;563;193163145:6257",
+"41;;Jeffrey%20W%20A;Hughes;;;;650;193163152:7640",
+"40;;Leslie;Jones;;;;224;193163164:2973",
+"41;;Melvyn%20J;Ahdley;;;;448;193163170:9160",
+"40;;Sandra%20D;Smith;;;;398;193163188:7207",
+"41;;Wendy%20J;Burns;;;;491;193163196:4904",
+" ;0;4;1946",
+"40;;Brian;Littlewood;;;;87;193721866:6005",
+"41;;Judith%20J;Tattersall;;;;668;193721903:5412",
+"40;;Noreen;Williams;;;;622;193721923:9171",
+"41;;Paul%20R;Edwards;;;;897;193721929:1369",
+" ;0;1;1947",
+"40;;Allan%20R;Shaw;;;;277;194292428:8074",
+"41;;Anthony;Houghton;;;;895;194292433:8748",
+"40;;Christine%20M;Howell;;;;1079;194292446:1368",
+"41;;David%20C;Lynn;;;;722;194292448:1501",
+"40;;Derek%20A;Morton;;;;636;194292451:2431",
+"41;;Gillian%20T;Melhuish;;;;889;194292461:6247",
+" ;0;2;1947",
+"40;;Anthony%20C;Lawless;;;;701;194891206:9270",
+"41;;Barrie%20S;Wright;;;;705;194891209:9035",
+"40;;Brenda;Clarke;;;;298;194891212:8493",
+"41;;David%20G;Maidlow;;;;1133;194891227:4195",
+"40;;Sheila%20E;Stark;;;;618;194891287:1531",
+" ;0;3;1947",
+"41;;Barry%20J;Skitt;;;;434;195485806:7833",
+"40;;Barry%20S;Preston;;;;786;195485808:7038",
+"41;;David%20J;Dean;;;;630;195485822:1773",
+"40;;Eric%20P;Madigan;;;;663;195485828:3480",
+"41;;Janice%20M;Coleyshaw;;;;539;195485838:0415",
+" ;0;4;1947",
+"40;;Derek;Carter;;;;326;196059641:4213",
+"41;;June%20R;Ratcliffe;;;;691;196059671:4817",
+" ;0;1;1948",
+"40;;Eric%20A;Cooke;;;;155;196602655:3905",
+"241;;George%20A;Hasker;;;;1082;196602658:9812",
+"40;;Maureen%20J;Mitchell;;;;1065;196602681:1284",
+"41;;Patricia%20A;Kinnings;;;;523;196602685:6252",
+"40;;Stuart%20B;Webber;;;;751;196602699:7743",
+" ;0;2;1948",
+"41;;Ronald%20J;Lloyd;;;;966;197159156:6864",
+" ;0;3;1948",
+"40;;Christine%20E;King;;;;161;197683899:7560",
+"41;;Kenneth;Richards;;;;353;197683935:3837",
+"40;;Malcolm%20R;Evans;;;;962;197683939:2996",
+"41;;Michael%20J;Shelley;;;;280;197683946:6463",
+"40;;Ronald%20D;Robinson;;;;511;197683962:5763",
+"41;;Thomas%20C;John;;;;806;197683966:9539",
+" ;0;4;1948",
+"40;;Paul%20L;Sharpe;;;;780;198250907:7692",
+"41;;Peter%20R;Cook;;;;231;198250910:7190",
+"40;;Robert%20P;Whitehouse;;;;724;198250914:0847",
+"41;;Thomas%20B;Finney;;;;225;198250927:3164",
+" ;0;1;1949",
+"40;;Derek%20R;Lynn;;;;501;198757743:5718",
+"41;;Janet%20E;Mayo;;;;387;198757754:2950",
+"40;;Sarah%20J;Barnes;;;;972;198757795:6892",
+" ;0;2;1949",
+"41;;Christine%20A;Jones;;;;827;199300095:3794",
+"40;;Gillian%20M;Dean;;;;975;199300102:1923",
+"41;;Janice%20M;Shaw;;;;180;199300108:7428",
+"40;;Mary%20J;Fegan;;;;686;199300133:5426",
+"41;;Michael%20A;Dean;;;;975;199300137:8554",
+" ;0;3;1949",
+"40;;Bonita%20G;Simpson;;;;174;199827117:8209",
+"41;;Karl;Fawcus;;;;101;199827150:3099",
+"40;;Maurice%20J;Wright;;;;495;199827158:2981",
+" ;0;4;1949",
+"41;;Janet%20M;Melhuish;;;;339;200362929:8311",
+"40;;Lewis%20W%20T;Moorhouse;;;;664;200362934:0774",
+" ;0;1;1950",
+"41;;Irene%20R;Inwood;;;;172;200858775:7833",
+"40;;Joyce;Dinsdale;;;;809;200858785:3123",
+"41;;Kenneth%20F;Lloyd;;;;355;200858788:0554",
+"40;;Lynda%20H;Freeman;;;;470;200858798:3800",
+" ;0;4;1950",
+"41;;Edward%20A;McCoppin;;;;390;202402512:0120",
+"40;;Phillip%20W%20R;Williams;;;;336A;202402552:9020",
+"41;;Valerie;Hewson;;;;825;202402566:9714",
+" ;0;1;1951",
+"40;HOUGHTON;Janet%20M;HODGETTS;;;;642;202881935:2802",
+"41;;Linda%20C;WEBB;;;;926;202881946:6299",
+"41;;Linda%20E;GLASBY;;;;856;202881947:4758",
+"40;;Pamela%20M;EVANS;;;;298;202881958:1732",
+" ;0;2;1951",
+"41;;Pauline%20E;LLOYD;;;;261;203515549:2475",
+"41;;Pauline%20S;FREEMAN;;;;405;203515550:7566",
+" ;0;3;1951",
+"40;;George%20F;JOBBINS;;;;259;203967584:1004",
+"241;;Jean%20E;HOUGHTON;;;;615;203967597:2609",
+"240;;John%20G;;;;;;203967603:3842",
+"41;;Linda%20K;LYNN;;;;337;203967617:6719",
+" ;0;4;1951",
+"40;;Jennifer;HADLAND;;;;558;204479440:8142",
+"41;;Linda%20I;WILLIAMS;;;;640;204479455:1368",
+"40;;Paul%20K;MARSTON;;;;695;204479465:1948",
+" ;0;1;1952",
+"41;Houghton;Andrew%20J;Skitt;;;;205;204934356:8521",
+"40;;Gillian%20M;Hanson;;;;132;204934385:1931",
+"41;;Ronald;Houghton;;;;865;204934416:3194",
+" ;0;2;1952",
+"40;;Christopher%20J;Kendrick;;;;150;205499618:3725",
+"41;;Elaine%20V%20M;Harris;;;;316;205499630:8866",
+"40;HOUGHTON;Violet%20M;HARRIS;;;;;205499697:8291",
+" ;0;3;1952",
+"41;Houghton;Joy%20A;Webber;;;;427;205949535:5484",
+"40;;Stephen%20J;Bowen;;;;685;205949552:5681",
+"41;;Susan%20D;Brown;;;;364;205949558:1727",
+" ;0;4;1952",
+"40;HOUGHTON;Diane%20J;RICHARDS;;;;751;206445165:5483",
+"41;;Lynne%20P;KING;;;;723;206445195:0551",
+"40;;Marilyn%20C;HOUGHTON;;;;573;206445198:6827",
+"41;;Peter%20C;;;;;572;206445203:8943",
+"40;;Raymond%20G;RATCLIFFE;;;;49;206445210:9645",
+"41;;Shirley%20C;WALKER;;;;146;206445214:3593",
+" ;0;1;1953",
+"40;;Stanley%20J;COLEYSHAW;;;;693;206909152:4771",
+"41;;Susan%20J;POWELL;;;;626;206909154:1521",
+" ;0;2;1953",
+"40;;Elaine%20O;JOBBINS;;;;255;207470737:9155",
+" ;0;3;1953",
+"41;;Ann%20M;JONES;;;;138;207940226:3669",
+"41;;Anthony;BAYNHAM;;;;721;207940227:8681",
+" ;0;1;1954",
+"40;Houghton;Rhondalin%20B;Richards;;;;708;208886761:2189",
+" ;0;2;1954",
+"41;;Antonio%20M;Houghton;;;;432;209433389:1995",
+"40;;Frank;Docker;;;;174;209433411:6545",
+"41;;Rosemary%20A;Smith;;;;128;209433458:4898",
+"40;;Susan%20M;Webber;;;;420;209433464:3610",
+" ;0;3;1954",
+"41;HOUGHTON;Clive%20R;HADLAND;;;;599;209893862:7018",
+"40;;Diedrer%20A;DUGGAN;;;;425;209893868:4438",
+"41;;Joseph%20L;JENKINS;;;;515;209893884:5411",
+"40;;Nicholas;KITSON;;;;447;209893912:1547",
+"41;;Susan%20J;CLARKE;;;;93;209893931:4612",
+" ;0;4;1954",
+"40;Houghton;Barbara%20A;Webb;;;;678;210393593:7446",
+"41;;Robert%20C;Lees;;;;335;210393646:3007",
+"40;;Susan%20P;Davis;;;;72;210393656:0874",
+" ;0;1;1955",
+"41;HOUGHTON;Alan%20R;LYNN;;;;333;210839768:4281",
+"40;;Steven%20M;WRIGHT;;;;318;210839817:6973",
+" ;0;2;1955",
+"41;;Amanda%20J;SUCKLEY;;;;745;211408033:6828",
+" ;0;3;1955",
+"40;;Janice;FOSTER;;;;308;211874556:8492",
+" ;0;4;1955",
+"41;;Trevor;DAVIES;;;;571;212365018:5478",
+" ;0;1;1956",
+"40;;Catherine%20A;HUXLEY;;;;214;212820372:3444",
+"41;;Philip%20J;MARSTON;;;;677;212820423:0079",
+" ;0;2;1956",
+"40;Houghton;Jacqueline%20A;Shaw;;;;304;213400248:0289",
+"41;;Nigel%20P;Clarke;;;;83;213400271:1116",
+" ;0;3;1956",
+"40;HOUGHTON;Adrian%20R;BARKER;;;;367;213849315:4339",
+"41;;Carole%20A;RATCLIFFE;;;;48;213849321:4901",
+" ;0;4;1956",
+"40;Houghton;Carol%20L%20M;Wilton;;;;428;214349420:2594",
+"41;;Janice%20A;Fegan;;;;388;214349448:5246",
+"40;;Stephen%20P;Harris;;;;286;214349474:4966",
+" ;0;1;1957",
+"41;HOUGHTON;James%20W;BROWN;;;;376;214801610:1659",
+" ;0;2;1957",
+"40;;Gail%20E;HOWELL;;;;348;215356283:4500",
+"41;;George%20R;DINSDALE;;;;530;215356287:5589",
+" ;0;3;1957",
+"40;;Kay;FOSTER;;;;389;215801547:5265",
+"41;;Paul%20A%20M;BOOD;;;;86;215801561:7376",
+"40;;Roger%20J;WEBB;;;;37;215801571:0878",
+" ;0;4;1957",
+"41;;Lesley%20A;TOMKINS;;;;145;216309779:6496",
+"41;;Lesley%20R;JOBBINS;;;;263;216309780:4178",
+" ;0;1;1958",
+"40;;Diane;LEES;;;;387;216791132:6200",
+"41;;Judith;KITSON;;;;557;216791153:6717",
+"40;;Robert%20K;SUCKLEY;;;;473;216791179:1318",
+" ;0;2;1958",
+"41;;Alan%20J;WRIGHT;;;;282;217366456:5273",
+"40;;Carol%20A;GREGSON;;;;740;217366472:0908",
+" ;0;3;1958",
+"41;;Barbara%20L;SMITH;;;;391;217822418:6404",
+"40;;Enid%20I;PRICE;;;;193;217822432:4828",
+"41;;Nicholas%20J;DAVIS;;;;75;217822459:6627",
+"40;;Paul%20T;ROE;;;;221;217822461:7418",
+"41;;Peter%20J;DOLPHIN;;;;267;217822466:7795",
+"40;;Valerie%20A;EVANS;;;;539;217822483:5150",
+" ;0;1;1959",
+"41;;Deborah%20A%20M;BOOD;;;;419;218795387:1022",
+"40;;Paul%20J;REYNOLDS;;;;607;218795422:4618",
+" ;0;2;1959",
+"41;Houghton;Mark%20J;Harris;;;;355;219385949:3664",
+"41;;Mark%20S;Smith;;;;390;219385950:4296",
+"40;;Paul%20J;Valentine;;;;30;219385962:3031",
+"41;;Susan;Carter;;;;239;219385986:0266",
+" ;0;3;1959",
+"40;HOUGHTON;Carl%20R;HALL;;;;673;219840175:0136",
+"41;;James%20W;RICHARDS;;;;509;219840187:9040",
+"40;;Jane%20E;DAGNALL;;;;665;219840189:0877",
+" ;0;4;1959",
+"41;Houghton;Adrian%20J%20G;Bate;;;;580;220344573:6312",
+"40;;Diane;Griffiths;;;;182;220344589:0093",
+" ;0;1;1960",
+"41;HOUGHTON;Lisa%20Y;CHAPMAN;;;;192;220816162:1515",
+"40;;Rosemarie%20A;SOLEY;;;;147;220816181:2603",
+" ;0;2;1960",
+"41;;Annette%20G;BARKER;;;;449;221358297:5485",
+"40;;Linda%20A;HOWELL;;;;387;221358336:6409",
+" ;0;3;1960",
+"41;;Andrew%20N;VALENTINE;;;;44;221841855:1199",
+"40;;James%20W;HOUGHTON;;;;109;221841880:1200",
+"41;;Robert%20E;TOMKINS;;;;631;221841928:7143",
+"40;;Russell%20T;EDGINTON;;;;934;221841932:9622",
+" ;0;4;1960",
+"41;;John%20M;BROWN;;;;374;222371942:1019",
+"40;;Martin%20J%20C;COX;;;;288;222371957:3697"</pre></html>

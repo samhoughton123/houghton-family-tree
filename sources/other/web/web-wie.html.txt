@@ -1,0 +1,287 @@
+<html>
+<head><title>
+	Explore The Past Archive Catalogue
+</title></head>
+<body class="layout-with-side-nav">
+    
+    
+<span></span>
+     <header class="header">
+
+        <div class="container header__container">
+            <div class="header__row">
+
+                <div class="header__brand-container">
+                    <div class="brand">
+                        <a href="default.aspx" class="brand__link">
+                            <span class="sr-only">Homepage</span>
+                            </a>
+                    </div>
+
+                </div>
+
+
+                <div class="header__navbar-container">
+                    <nav class="navbar navbar-expand-md navbar-light container header__navbar">
+                        <div id="navbarNav" class="collapse navbar-collapse header__navbar-collapse">
+                            
+                        <ul class="navbar-nav"><li class="nav-item"><a class="top-nav-link active" href="default.aspx">Home</a></li>
+<li class="nav-item"><a class="top-nav-link" href="advanced.aspx?src=CalmView.Catalog">Search</a></li>
+<li class="nav-item"><a class="top-nav-link" href="aboutcatalogue.aspx">About the catalogue</a></li>
+<li class="nav-item"><a class="top-nav-link" href="showcase.aspx">Collections</a></li>
+<li class="nav-item nav-item--has-submenu"><div class="nav-item__submenu-container"><a class="top-nav-link" href="FAQs.aspx">Help</a></div>
+<div class="dropdown dropdown-4"><div class="dropdown-menu"><a class="nav-submenu__item-link dropdown-item" href="FAQs.aspx">FAQs</a><a class="nav-submenu__item-link dropdown-item" href="glossary.aspx">Glossary</a><a class="nav-submenu__item-link dropdown-item" href="searches.aspx">How to search</a></div>
+</div>
+</li>
+<li class="nav-item"><a class="top-nav-link" href="contact.aspx">Contact</a></li>
+</ul></div>
+
+                    </nav>
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+    </header>
+
+        <div class="main">
+            <div id="content" class="content">                
+                
+           <main class="main">
+
+        <div id="ctl00_main_banner" class="hero">
+			<div class="hero-copyright">
+				<span id="ctl00_main_heroCopyright" class="hero__copyright">© Explore The Past</span>
+			</div>
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-8 offset-md-2">
+                        <div class="hero__search">
+                            <div class="hero__search-title-container">
+                                <div class="hero__title-container">
+                                    <span id="ctl00_main_heroTitle" class="hero__title">Find a record</span>
+                                </div>
+
+                                <div class="hero__adv-link-container">
+                                    <a href="advanced.aspx?src=CalmView.Catalog" id="ctl00_main_advancedSearch">Advanced search</a>
+                                </div>
+
+                            </div>
+
+                            <div class="hero__search-form">
+                                <div class="hero__search-form-group">
+                                    <span id="ctl00_main_search_DSCoverySearch1" class="discoverysearch"><span class="SearchThrobber"></span><span id="ctl00_main_search_DSCoverySearch1_ctl00_main_search_DSCoverySearch1_ctl01"></span><span id="ctl00_main_search_DSCoverySearch1_ctl00_main_search_DSCoverySearch1_ctl02"></span></span>                                             
+                                </div>
+
+                            </div>
+
+
+                            <div class="search-cloud">
+                                <div id="ctl00_main_searchCloudItemsTitle" class="search-cloud__title">Popular searches</div>
+
+                                <div id="ctl00_main_searchCloudItems" class="search-cloud__items">
+                                <a href="#" class="badge badge-pill search-cloud__item">Wills</a><a href="#" class="badge badge-pill search-cloud__item">Worcester City</a><a href="#" class="badge badge-pill search-cloud__item">Malvern</a><a href="#" class="badge badge-pill search-cloud__item">Redditch</a><a href="#" class="badge badge-pill search-cloud__item">Evesham</a><a href="#" class="badge badge-pill search-cloud__item">Bromsgrove</a><a href="#" class="badge badge-pill search-cloud__item">Kidderminister</a><a href="#" class="badge badge-pill search-cloud__item">Hospitals</a><a href="#" class="badge badge-pill search-cloud__item">Croome</a><a href="#" class="badge badge-pill search-cloud__item">Maps</a><a href="#" class="badge badge-pill search-cloud__item">School Registers</a><a href="#" class="badge badge-pill search-cloud__item">Vernon Family</a></div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="home-welcome content-section">
+            <div class="home-welcome__inner content-section__inner">
+                <div class="home-welcome__content">
+                    <div class="home-welcome__content-left">
+                        <h1 class="home-welcome__title">Worcestershire Archive Service: Online Catalogue</h1>
+
+                        <p>This catalogue contains descriptions of many of the collections of documents and other items which we hold in the Archive section of the Worcestershire Archive and Archaeology Service.
+</p>
+<p>It is not a complete catalogue of our holdings.  We are always adding new material so please do check back regularly. 
+</p>
+<p>If you cannot find what you are looking for it may be that the catalogue is only available as a paper catalogue in our searchroom. If this is the case please come and pay us a visit or submit an online enquiry.
+</p>
+<p>Alternatively, some information may be found on the <a href="https://discovery.nationalarchives.gov.uk/"><strong>National Archive Discovery</strong></a> (formerly Access to Archives A2A) website.
+</p>
+<p>Please click on <a href="./aboutcatalogue.aspx"><strong>"About the catalogue"</strong></a> for more information on content, or the Search option to enter the catalogue. 
+</p>
+ 
+                        <a href="showcase.aspx" id="ctl00_main_browseCollectionButton" class="btn btn-primary mt-3">Browse the collection</a>
+                    </div>
+
+                    <div class="home-welcome__content-right">
+                       <div id="herocarousel" class="carousel slide">
+  <ol class="carousel-indicators"><li class="active">
+<li>
+<li>
+<li>
+<li>
+<li>
+<li>
+<li>
+</ol><div class="carousel-inner"><div class="carousel-item active"><div class="carousel-caption d-none d-sm-block">The Archives can be found at The Hive in Worcester.</div>
+</div>
+<div class="carousel-item"><div class="carousel-caption d-none d-sm-block">The Archives Explore The Past desk and services can be found on Level 2. </div>
+</div>
+<div class="carousel-item"><div class="carousel-caption d-none d-sm-block">Original historical documents are kept in secure, environmentally controlled, strongrooms.</div>
+</div>
+<div class="carousel-item"><div class="carousel-caption d-none d-sm-block">Map of Worcestershire, made by Christopher Saxton in 1577 (Ref: 705:73 BA14450/241/9)</div>
+</div>
+<div class="carousel-item"><div class="carousel-caption d-none d-sm-block">The Archives professional conservator at work.  Conservation forms an essential part of the preservation process.</div>
+</div>
+<div class="carousel-item"><div class="carousel-caption d-none d-sm-block">The Archives provides professional digitisation services.</div>
+</div>
+<div class="carousel-item"><div class="carousel-caption d-none d-sm-block">Our Outreach and Learning team draw on and make imaginative use of the collections.</div>
+</div>
+<div class="carousel-item"><div class="carousel-caption d-none d-sm-block">Professional cataloguing is required in order to make collections searchable online.</div>
+</div>
+<a class="carousel-control-prev" href="#herocarousel"><span class="carousel-control-prev-icon"></span><span class="sr-only">Previous</span></a><a class="carousel-control-next" href="#herocarousel"><span class="carousel-control-next-icon"></span><span class="sr-only">Next</span></a><div id="carouselButtons"></div>
+</div>
+</div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <section id="ctl00_main_ctl01_whatsnew" class="whats-new content-section content-section--alt">
+            <div class="whats-new__inner content-section__inner">
+                <div class="whats-new__content">
+
+                    <div class="whats-new__header">
+                        <h2 id="ctl00_main_ctl01_whatsNewTitle" class="whats-new__title">Showcase items</h2>
+
+                        <p id="ctl00_main_ctl01_whatNewSummaryText" class="whats-new__desc">A list of our latest and most exciting new items.</p>
+
+                    </div>
+
+
+                    <div id="ctl00_main_ctl01_whatsnewimages" class="whats-new__items">
+
+                        
+
+                    <div class="whats-new__item"><a href="./Record.aspx?src=Catalog&amp;id=350%2f4%2f15%2f3%2f14%2f1" class="whats-new__item-link"><div class="whats-new__img-container"></div>
+<div class="whats-new__img-title">Map of the Pirton Estates</div>
+</a></div>
+<div class="whats-new__item"><a href="./Record.aspx?src=Catalog&amp;id=4294%2f6%2f9%2f4%2f1" class="whats-new__item-link"><div class="whats-new__img-container"></div>
+<div class="whats-new__img-title">Humphry Littelton Warrant</div>
+</a></div>
+<div class="whats-new__item"><a href="./Record.aspx?src=Catalog&amp;id=57%2f3" class="whats-new__item-link"><div class="whats-new__img-container"></div>
+<div class="whats-new__img-title">A Seal attached to a Deed in the Vernon family collection.</div>
+</a></div>
+<div class="whats-new__item"><a href="./Record.aspx?src=Catalog&amp;id=17028%2f1%2f2%2f10" class="whats-new__item-link"><div class="whats-new__img-container"></div>
+<div class="whats-new__img-title">Gabriel Pippet's Nativity Scene Cartoon</div>
+</a></div>
+</div>
+
+
+                    <div class="whats-new__more">
+                        <a href="showcase.aspx" id="ctl00_main_ctl01_whatNewButton" class="btn btn-primary">Explore Showcase</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+       <section id="ctl00_main_ctl02_socialcontent" class="content-section social-content">
+            <div class="content-section__inner">
+
+                    <div class="row">
+                        <div class="col-12 col-md-4">
+                            <h2 id="ctl00_main_ctl02_socialHeader">Explore the Past: Worcestershire Archive and Archaeology Service</h2>
+
+                            <p id="ctl00_main_ctl02_socialLeadText" class="lead text-muted">Accessing the archives</p>
+
+                            <p id="ctl00_main_ctl02_socialText">A pre-visit guide to searching our collections</p>
+
+                        </div>
+
+                        <div class="col-12 col-md-8">
+                            <div id="ctl00_main_ctl02_youtube" class="video-embed">
+                                <track>
+                            </track></div>
+
+                        </div>
+
+                    </div>
+
+ 
+                    
+
+                    
+            </div>
+
+        </section>
+
+
+      
+
+    </main>
+        
+   
+
+            </div>
+    
+        </div>
+
+
+        <div class="bottom">
+             <footer class="footer">
+                <div class="container">
+
+                    <ul class="footer__links">
+                        <li><a href="sitemap.aspx" id="ctl00_siteMap">Sitemap</a></li>
+
+                        <li><a href="https://www.worcestershire.gov.uk/info/20569/how_we_use_your_information/1915/archives_and_archaeology_privacy_notice" id="ctl00_privacy">Privacy Notice</a></li>
+
+                        <li><a href="#" id="ctl00_terms"></a></li>
+
+                    </ul>
+
+                    <div class="row footer__social-links">
+                        <div id="ctl00_socialLinksDiv" class="col-12">
+                        <a href="https://www.facebook.com/WorcsAAS" class="footer__social-link"><i class="fab fa-facebook-square fa-2x"></i><span class="sr-only">facebook</span></a><a href="https://twitter.com/ExploreThePast?s=20&amp;t=8Jhz6o-EsolD10Cr-jpGKw" class="footer__social-link"><i class="fab fa-twitter-square fa-2x"></i><span class="sr-only">twitter</span></a><a href="https://www.instagram.com/explore_thepast/" class="footer__social-link"><i class="fab fa-instagram fa-2x"></i><span class="sr-only">instagram</span></a><a href="https://www.youtube.com/@Explorethepast" class="footer__social-link"><i class="fab fa-youtube fa-2x"></i><span class="sr-only">youtube</span></a></div>
+
+                    </div>
+
+                    
+                    <div class="row text-muted">
+                        <div class="col-12 col-md-6">
+                            <p id="ctl00_globalFooterText">
+	  <a href="https://www.worcestershire.gov.uk/"></a></p>
+
+                        </div>
+
+                        <div class="col-12 col-md-6 text-md-right">
+                            <p>© CalmView </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+             </footer> 
+        </div>
+                     
+     
+    </body>
+</html>

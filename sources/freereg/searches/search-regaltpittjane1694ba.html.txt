@@ -1,0 +1,704 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed60c77275c6711c6b1f4">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed60c77275c6711c6b1f4/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed60c77275c6711c6b1f4/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">First Name</dt>
+                <dd class="criteria__value">JANE</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">PITT</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">No</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1694</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1707</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">Baptism</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Counties</dt>
+                <dd class="criteria__value">Shropshire or Herefordshire or Staffordshire</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 17  Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ed60c77275c6711c6b1f4/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed60c77275c6711c6b1f4/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed60c77275c6711c6b1f4/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed60c77275c6711c6b1f4/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed60c77275c6711c6b1f4/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="685495f48655747a973ab90c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685495f48655747a973ab90c/jane-pott-baptism-staffordshire-ranton-1694-02-07">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jane POTT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            07 Feb 1693/4
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Ranton : All Saints :  Other Transcript
+          </td>
+        </tr>
+        <tr id="65c74d6ef493fd96fab5127a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65c74d6ef493fd96fab5127a/john-pot-baptism-staffordshire-bramshall-1694-02-15">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John POT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Feb 1693/94
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Bramshall : St Lawrence :  Parish Register
+          </td>
+        </tr>
+        <tr id="65c74d6ef493fd96fab5127f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65c74d6ef493fd96fab5127f/john-pott-baptism-staffordshire-bramshall-1694-02-15">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John POTT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Feb 1693/94
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Bramshall : St Lawrence :  Parish Register
+          </td>
+        </tr>
+        <tr id="647f4c82f493fdae0b1f9b54">
+            <td>
+              <a class="btn  btn--small" href="/search_records/647f4c82f493fdae0b1f9b54/john-pitt-baptism-shropshire-wistanstow-1695-05-02">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 May 1695
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Wistanstow : Holy Trinity :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="68557a708655747a9795ef1f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68557a708655747a9795ef1f/john-pott-baptism-staffordshire-uttoxeter-1696-02-22">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John POTT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Feb 1695/96
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Uttoxeter : St Mary the Virgin :  Parish Register
+          </td>
+        </tr>
+        <tr id="685446288655747a971eaa92">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685446288655747a971eaa92/john-pyott-baptism-staffordshire-leek-1696-04-07">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PYOTT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            07 Apr 1696
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Leek : St Edward the Confessor :  Other Transcript
+          </td>
+        </tr>
+        <tr id="6855935e8655747a97a11d64">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6855935e8655747a97a11d64/jane-peat-baptism-staffordshire-walsall-1696-04-16">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jane PEAT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            16 Apr 1696
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Walsall : St Matthew :  Other Transcript
+          </td>
+        </tr>
+        <tr id="6856b0b18655747a9708c589">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6856b0b18655747a9708c589/john-pitt-baptism-staffordshire-wolverhampton-1698-02-25">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 Feb 1697/98
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Wolverhampton : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="60cdde0bf493fdbfba022c51">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60cdde0bf493fdbfba022c51/john-peate-baptism-shropshire-burford-1698-10-04">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PEATE
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 Oct 1698
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Burford : St John :  Unspecified
+          </td>
+        </tr>
+        <tr id="6854c7648655747a974cd43b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6854c7648655747a974cd43b/john-pitt-baptism-staffordshire-sedgley-1700-03-09">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            09 Mar 1699/00
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Sedgley : All Saints :  Parish Register
+          </td>
+        </tr>
+        <tr id="5c94c088f493fd40fcb480e7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5c94c088f493fd40fcb480e7/john-peat-baptism-staffordshire-mucklestone-1701-12-27">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PEAT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 Dec 1701
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Mucklestone : St Mary :  Other Transcript
+          </td>
+        </tr>
+        <tr id="6806713cb18f7c142f6c4d61">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6806713cb18f7c142f6c4d61/john-pitt-baptism-staffordshire-cannock-1702-11-08">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            08 Nov 1702
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Cannock : St Luke :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="685480e88655747a9731e15a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685480e88655747a9731e15a/jane-pitt-baptism-staffordshire-pattingham-1702-11-29">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jane PITT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            29 Nov 1702
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Pattingham : St Chad :  Other Transcript
+          </td>
+        </tr>
+        <tr id="684f5f1a8655745a790bb9c5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f5f1a8655745a790bb9c5/john-piede-baptism-shropshire-burford-1705-02-18">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PIEDE
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Feb 1704/5
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Burford : St John :  Unspecified
+          </td>
+        </tr>
+        <tr id="67d5cdedb18f7c7b1dbc4e3d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/67d5cdedb18f7c7b1dbc4e3d/joanna-pit-baptism-staffordshire-cannock-1707-03-09">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joanna PIT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            09 Mar 1706/7
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Cannock : St Luke :  Bishop's Transcript
+          </td>
+        </tr>
+        <tr id="6856affd8655747a97088755">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6856affd8655747a97088755/john-pit-baptism-staffordshire-wolverhampton-1707-12-04">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PIT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 Dec 1707
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Wolverhampton : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="685594028655747a97a15ec4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685594028655747a97a15ec4/john-peat-baptism-staffordshire-walsall-1707-12-19">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PEAT
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Dec 1707
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Walsall : St Matthew :  Other Transcript
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                      <br>
+                        <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed60c77275c6711c6b1f4">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed60c77275c6711c6b1f4/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed60c77275c6711c6b1f4/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

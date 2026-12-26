@@ -1,0 +1,396 @@
+<html>
+<head>
+<title>West Midlands Births Marriages &amp; Deaths Indexes</title>
+</head>
+<body>
+<div id="maincontainer">
+	<div id="topsection">
+		<div id="mainLogoId" class="mainlogo">
+		</div>
+
+		<div id="menuandupdates">
+		<div class="menubuttons">
+			<ul id="menu">
+			<li>
+			<dl class="gallery">
+				<dt class="birthsmenu"><a href="/births.php"><b>Births</b><br>
+</a></dt>
+				<dd><a href="/birthsearch.php" title="Search Births">Search Births</a></dd>
+				<dd><a href="/bmdsearch.php" title="Advanced Search">Advanced Search</a></dd>
+				<dd><a href="/birthcov.php" title="Coverage of Births">Coverage of Births</a></dd>
+				<dd><a href="/birthinfo.php" title="Births Information">Births Information</a></dd>
+				<dd class="last"><a href="/birth_app_info.php" title="Information on Birth Certificate Applications">Birth Certificate Info</a></dd>
+			
+			</dl>
+			</li>
+
+			<li>
+			<dl class="gallery">
+				<dt class="marriagesmenu"><a href="/marriages.php"><b>Marriages</b><br>
+</a></dt>
+				<dd><a href="/marriagesearch.php" title="Search Marriages">Search Marriages</a></dd>
+				<dd><a href="/bmdsearch.php" title="Advanced Search">Advanced Search</a></dd>
+				<dd><a href="/marrcov.php" title="Coverage of Marriages">Coverage of Marriages</a></dd>
+				<dd><a href="/marriageinfo.php" title="Marriages Information">Marriages Information</a></dd>
+				<dd class="last"><a href="/marriage_app_info.php" title="Information on Marriage Certificate Applications">Marriage Certificate Info</a></dd>
+			</dl>
+			</li>
+
+			<li>
+			<dl class="gallery">
+				<dt class="deathsmenu"><a href="/deaths.php"><b>Deaths</b><br>
+</a></dt>
+				<dd><a href="/deathsearch.php" title="Search Deaths">Search Deaths</a></dd>
+				<dd><a href="/bmdsearch.php" title="Advanced Search">Advanced Search</a></dd>
+				<dd><a href="/deathcov.php" title="Coverage of Deaths">Coverage of Deaths</a></dd>
+				<dd><a href="/deathinfo.php" title="Deaths Information">Deaths Information</a></dd>
+				<dd class="last"><a href="/death_app_info.php" title="Information on Death Certificate Applications">Death Certificate Info</a></dd>
+			</dl>
+			</li>
+
+			</ul>
+		</div>
+ <div id="lastupdated">
+			<a href="/update.php">Last updated:</a> </div>
+
+		</div>
+
+		<div class="clear">
+			<hr>
+		</div>
+
+	</div>
+ <div class="bmdbody">
+<a name="top"></a>
+<div class="centered">
+<a href="/birthsearch.php"></a>
+</div>
+
+<h3>Users' Guide to the Birth Indexes</h3>
+<ol>
+<li><a href="#Q1">What areas are covered by the indexes?</a></li>
+
+<li><a href="#Q2">What information is contained in the indexes?</a></li>
+
+<li><a href="#Q3">How do I order a birth certificate?</a></li>
+
+<li><a href="#Q4">Can I see the original records?</a></li>
+
+<li><a href="#Q5">Why are the reference numbers different from the national birth indexes?</a></li>
+
+<li><a href="#Q6">Why can't I find a birth in the indexes?</a></li>
+
+<li><a href="#Q7">What if the child was adopted?</a></li>
+
+<li><a href="#Q8">What should I do if I find a mistake in the indexes?</a></li>
+
+</ol>
+<h5><a>Go Back</a></h5>
+<hr>
+<a name="Q1"></a>
+<h4>1. What areas are covered by the indexes?</h4>
+<p>
+Our aim is to eventually cover all births which took place in West Midlands between 1837 and 1950 and beyond.
+</p>
+
+<p>
+These records are now held at many separate register offices:
+</p>
+
+<p>
+The Registration Districts in West Midlands have changed considerably since 1837, and very few records are now held at the offices where they were initially registered. 
+</p>
+
+<p>
+For the purposes of registering births, West Midlands was divided into dozens of <i>Registrar's Sub-Districts</i>. A full list of the Sub-Districts included in the database so far can be found on the <a href="/birthcov.php">Coverage of the Birth Indexes</a> page, which also shows the years for which the records have been indexed, and the places included within each Sub-District.
+</p>
+
+<p>
+Because there are separate sets of records for each Sub-District, the dates covered will vary. But more information will be added to the database as soon as it becomes available, and the latest additions will be noted on the <a href="/update.php">Updates</a> page.
+</p>
+
+<h5><a href="#top">Return to top of page</a></h5>
+<hr>
+<a name="Q2"></a>
+<h4>2. What information is contained in the indexes?</h4>
+<p>
+From the indexes, you can find out:
+</p>
+
+<blockquote>(a) The <b>Name</b> of the child, as shown in the registers. If the child's parents were unmarried, and both are named on the certificate, then the child should be indexed under both surnames. Some children had not been given forenames by the time of registration, and are simply recorded as 'Male' or 'Female'. 
+</blockquote>
+<blockquote>(b) The <b>Year</b> in which the birth was registered.  Remember that the year relates to when the child was registered, and that a child born in December 1849 may not have been registered until January or February 1850, for example.
+</blockquote>
+<blockquote>(c) The <b>Sub-District</b> where the birth was registered, which should be the same as where the child was born. There is a list showing the <a href="/birthcov.php#places">places within each Sub-District</a>.
+</blockquote>
+<blockquote>(d) The <b>Register Office</b> in West Midlands which now holds the records. There have been a large number of boundary changes between districts since the start of registration in 1837, and as a result many records have been moved around. 
+</blockquote>
+<blockquote>(e) The <b>Registrar's Reference Number</b> for the birth entry, which can be used to order the birth certificate. It is important to note that this is only applicable at the register office which holds the records, and is of no use anywhere else.
+</blockquote>
+<p>
+Please bear in mind that until recently the main purpose of these indexes was to supply certified copies of entries in registers. They were therefore written to help the registrar find an entry on information supplied by the applicant for the certificate. Consequently, they do not always provide information in an ideal form for family historians.
+</p>
+
+<h5><a href="#top">Return to top of page</a></h5>
+<hr>
+<a name="Q3"></a>
+<h4>3. How do I order a birth certificate?</h4>
+<p>
+If you find an entry you are interested in, it is possible to order a birth certificate, which is a copy of the full entry from the original register. This normally contains the following information:
+</p>
+
+<ul>
+  <li>Date and place of birth</li>
+
+  <li>Forename(s) of the child</li>
+
+  <li>Sex of the child</li>
+
+  <li>Name and surname of the father</li>
+
+  <li>Name, surname and maiden name of the mother</li>
+
+  <li>Father's occupation</li>
+
+  <li>The name and address of the person registering the birth</li>
+
+  <li>Date of registration</li>
+
+</ul>
+<p>
+Applications for certified copies of the birth entries should be made to:
+</p>
+
+<table class="coverage">
+	<tr>
+		<th>Address</th><th>Payments to:</th><th>Credit Cards</th>
+	</tr>
+
+<tr>
+<td>
+Superintendent Registrar Stourbridge Branch Office,<br>
+
+Crown Lane,<br>
+
+Crown Centre,<br>
+
+Stourbridge,<br>
+
+West Midlands,<br>
+
+DY8 1YA,<br>
+
+UK 
+</td>
+<td>Superintendent Registrar</td>
+<td>No</td>
+</tr>
+
+<tr>
+<td>
+Superintendent Registrar<br>
+
+Dudley District Register Office<br>
+
+Priory Hall,<br>
+
+Priory Park,<br>
+
+Dudley,<br>
+
+West Midlands<br>
+
+DY1 4EU<br>
+
+UK 
+</td>
+<td>Superintendent Registrar</td>
+<td>No</td>
+</tr>
+
+<tr>
+<td>
+
+Superintendent Registrar<br>
+
+Sandwell Register Office<br>
+
+Highfields<br>
+
+High Street<br>
+
+West Bromwich<br>
+
+West Midlands<br>
+
+B70 8RJ<br>
+
+UK 
+</td>
+<td>Superintendent Registrar</td>
+<td>No</td>
+</tr>
+
+<tr>
+<td>
+
+Superintendent Registrar<br>
+
+The Register Office<br>
+
+Civic Centre<br>
+
+Hatherton Road<br>
+
+Walsall<br>
+
+WS1 1TN<br>
+
+UK
+</td>
+<td>Superintendent Registrar</td>
+<td>No</td>
+</tr>
+
+
+</table>
+<p>
+<b>Family historians are requested to apply for certificates by post and not call casually 
+at the Register Office</b>. Whilst staff will always try to help, they do have other statutory 
+duties to carry out every day and are often very busy with current births, deaths and marriages. 
+Postal applications are normally dealt with promptly as they are received.
+</p>
+
+<p>
+<b>An application should include:</b>
+</p>
+
+<ul>
+<li><b>the reference number supplied in the index</b> - this is most important.</li>
+
+<li>the name of the child</li>
+
+<li>the names of one or both of the parents (if known)</li>
+
+<li>the date of birth or registration (to within five years is sufficient)</li>
+
+</ul>
+<p>
+Do not forget to include all the information asked for in the application - the better the 
+information supplied, the greater the chance of being supplied with the certificates required. And a stamped addressed envelope will help get the certificate back to you more quickly. Applications sent from outside the UK should enclose two International Reply Coupons with
+their self-addressed envelope instead of stamps.
+</p>
+
+<p>
+The fee for each certificate is £12.50 and should be sent with the application.  
+<b>Do Not Send Cash</b>.
+</p>
+
+<p>
+Applicants wishing to pay by credit card should include in their applications the relevant 
+details, i.e. type of card, name of cardholder, card number and date of expiry.<br>
+
+<b>Please note that at present not all register offices can accept credit card payments</b>
+</p>
+
+<h5><a href="#top">Return to top of page</a></h5>
+<hr>
+<a name="Q4"></a>
+<h4>4. Can I see the original records?</h4>
+<p>
+No. Original records of births, marriages and deaths held at register offices in England and Wales are not open to the public, and by law information can only be released in the form of certificates issued by the registrars. 
+</p>
+
+<h5><a href="#top">Return to top of page</a></h5>
+<hr>
+<a name="Q5"></a>
+<h4>5. Why are the reference numbers different from the national birth indexes?</h4>
+<p>
+The national indexes of births in England and Wales at Myddleton Place (formerly at St. Catherine's House or Somerset House) list all children whose birth was registered in each quarter year from 1837. They show the name of the child, the mother's maiden surname (from 1912 only), the name of the registration district (as it existed when the birth was registered), and a volume and page number, which is unique to the General Register Office <i>and of no use to local registrars</i>.
+</p>
+
+<p>
+Every three months since July 1837, registrars have been required to send copies of their birth register entries to the General Register Office. For various reasons, sometimes entries were missed, or details were copied incorrectly from the register; this can usually explain differences between certificates ordered by the GRO and those obtained from local register offices. Generally speaking, registers and indexes held by the local offices are less prone to error, and should therefore be more accurate than those at the GRO.
+</p>
+
+<h5><a href="#top">Return to top of page</a></h5>
+<hr>
+<a name="Q6"></a>
+<h4>6. Why can't I find a birth in the indexes?</h4>
+<p>
+A quick glance through the indexes reveals some unusual spellings of common names, and this often explains why a birth can be hard to find. In the early days of registration, and because of the high level of illiteracy, the mother or father told the name and surname to the registrar, who would spell them as he heard them. If the parentsn could not read or write, they would not know whether the names were being spelled consistently. For example, people looking for the Muir family may not yhink to look under 'Mewr', or 'Raleigh' under 'Rolli', and a degree of lateral thinking may be required.
+</p>
+
+<p>
+To help overcome this problem the search pages have the ability to try to list names that
+sound similar but are spelled differently. Hint and tips about getting the best from the
+search of the indexes on this web site are available <a href="/hintsandtips.php">here.</a>
+</p>
+
+<p>
+As noted above, some children were still unnamed when their births were registered, and so they appear simply as 'Male' or 'Female'. Although it was possible in certain circumstances for names to be added to or altered on certificates after the initial registration, this was uncommon.
+</p>
+
+<p>
+If you are satisfied that a name does not appear in the indexes, then your ancestor may have been born outside the area. It was not unusual for mothers to give birth away from home, particularly while staying with parents or other relations. The GRO indexes may be helpful in locating where the birth took place, but please remember that a lot of records have moved around due to boundary changes between districts.
+</p>
+
+<h5><a href="#top">Return to top of page</a></h5>
+<hr>
+<a name="Q7"></a>
+<h4>7. What if the child was adopted?</h4>
+<p>
+If a child was adopted, the record of its adoption would not be held at the local Register 
+Office. Records of adoptions in England and Wales (adoptions since 1 January 1927 under the 
+Adoption Acts) are held by the Registrar General.
+</p>
+
+<p>
+A standard Adoption Certificate is a full copy of the entry in the Adopted Children Register 
+which, instead of giving particulars of parents and birth registration, gives the date of birth 
+(if known) and details of the adoption and adoptive parents.
+</p>
+
+<p>
+Applications for Adoptions Certificates should be made in writing to: Adoptions Section, Office for National Statistics, Smedley Hydro, Birkdale, Southport, PR8 2HH.
+</p>
+
+<p>
+If you know that the entry you require relates to a person who was subsequently adopted, 
+and you wish to have a copy of the original entry, please state this in your application.
+</p>
+
+<h5><a href="#top">Return to top of page</a></h5>
+<hr>
+<a name="Q8"></a>
+<h4>8. What should I do if I find a mistake in the indexes?</h4>
+<p>
+Although every effort has been made to ensure the accuracy of these indexes, it is possible that an occasional mistake or omission can occur. If you think you have found an error then please send an 
+e-mail to: <a href="https://www.ukbmd.org.uk/index.php?form_action=contact&amp;county=westmidlands">West Midlands BMD Webmaster</a>, 
+giving as many details as possible. 
+</p>
+
+<h5><a href="#top">Return to top of page</a></h5>
+<hr>
+</div>
+		<div id="footer">
+			<div class="centered">© 2026
+				<ul class="navlist">
+				<li><a href="/index.php">Home</a></li>
+
+				<li><a href="https://www.ukbmdcertificateordering.co.uk/certapp.php">Results Summary Page</a></li>
+
+				<li><a>Back</a></li>
+
+				</ul>
+				<br>
+
+				<a href="https://www.ukbmd.org.uk"></a>
+				<a href="https://www.ukgdl.org.uk"></a>
+				<a href="https://www.ukmfh.org.uk"></a>
+			</div>
+
+		</div>
+	</div>
+	</body>
+</html>

@@ -1,0 +1,297 @@
+<html><head><title>General Register Office - Online Ordering Service - Login</title>
+	</head><body>
+
+<table>
+	<tr>
+		<td colspan="3" class="bgcolor1">
+<table class="banner">
+<tr>
+	<td>
+		</td>
+	<td><h1 class="banner_title">General Register Office</h1>
+
+		Official information on births, adoptions, marriages,<br>
+civil partnerships and deaths in England and Wales
+	</td>
+</tr>
+
+<tr>
+	<td class="banner_seperator" colspan="2">
+		
+	</td>
+</tr>
+
+</table>
+
+<section id="content">
+		</section></td>
+	</tr>
+
+	<tr>
+		<td colspan="3"></td>
+	</tr>
+
+	<tr>
+		<td>
+			<table>
+
+				<tr class="bgcolor1">
+					<td></td>
+					<td>
+					<h1>Online ordering service - Register or Login</h1>
+
+					<br>
+
+					<table>
+					<tr>
+					<td class="content_box"><strong>Welcome to the General Register Office for England and Wales online ordering service.</strong></td>
+					</tr>
+
+					<tr>
+					<td class="content_box">The General Register Office holds a central copy of all birth, adoption, marriage, civil partnership and death registrations for England and Wales. This service allows you to search our historical birth and death indexes and order copies of registrations in a variety of formats including certificates, PDFs and Online View digital images via the government's own official website.</td>
+					</tr>
+
+					
+					
+						<tr>
+						<td class="content_box">Before you contact GRO for assistance, please refer to the 'How to Order' videos here:
+						<a href="https://youtu.be/z5r6vf0QbIk?feature=shared" class="link" title="General Register Office - 'How to Order' Guide for Customers">General Register Office - 'How to Order' Guide for Customers</a>
+						<a href="https://youtu.be/DVJ8IfC9eCI?feature=shared" class="link" title="Swyddfa Gofrestru Gyffredinol - Canllaw 'Sut i Archebu' ar gyfer Cwsmeriaid">Swyddfa Gofrestru Gyffredinol - Canllaw 'Sut i Archebu' ar gyfer Cwsmeriaid</a>
+						</td>
+						</tr>
+
+					
+
+					<tr>
+					<td class="content_box"><a href="https://www.gov.uk/register-offices" class="link">Local Register Offices</a> also hold records of events registered in their area. For births and deaths that were registered within the last 6 months, applications for certificates should be made to the <a href="https://www.gov.uk/register-offices" class="link">Register Office</a> in the district where the birth or death took place.</td>
+
+					</tr>
+
+
+					<tr>
+					<td class="content_box">
+					<strong>To use this service you will need:</strong>
+					<ul>
+					<li>An e-mail address</li>
+
+					<li>Full name and postal address</li>
+
+					<li>Details of the registration you are applying for - e.g. birth, adoption, marriage, civil partnership or death</li>
+					
+					<li>One of the following valid credit or debit cards if placing an order (searching our online indexes is free)
+					
+					  </li>
+					
+					</ul>
+					</td>
+					</tr>
+		
+
+					</table>
+					<br>
+
+					
+					<h2>Service Information</h2>
+
+					<p class="main_text">
+					This service requires your browser to accept cookies - please see our <a href="cookie_policy.asp" class="link">Cookie Policy</a> for more information.<br>
+
+					This service does not support the use of the browser BACK button, please only use links and button options to navigate the site.
+					</p>
+
+					
+					<table>
+								<tr> 
+									<td colspan="3" class="main_text">
+										<p> <strong>Certificate orders to support a British passport application</strong> </p>
+<p> This service is only available for standard passport applications. It cannot be used for urgent Fast Track or Online Premium applications.<br>
+<br>
+If you need a birth, marriage or death certificate to support a standard British passport application, the General Register Office (GRO) can send the certificate directly to His Majesty's Passport Office (HM Passport Office) .<br>
+<br>
+To do this, when asked for the address you want the certificate sent to, you must provide the application reference number (usually beginning PEX) followed by the full postal address exactly as provided by HM Passport Office. <br>
+<br>
+HM Passport Office will link the certificate to your passport application using the application reference number, so please ensure that this is provided accurately. It may take several days for your passport application to be updated following HM Passport Office receiving the certificate (typically within three working days of receipt).. <br>
+<br>
+For any information about your passport application, including when a certificate you have ordered has been linked to the application, please contact the Passport Adviceline on 0300 222 0000, or use the passport application tracker at: <br>
+’<a href="https://www.gov.uk/track-passport-application">Track your passport application</a>' <br>
+<br>
+<strong>Certificate orders for delivery </strong><br>
+<br>
+<strong> Please Note:</strong>  Delivery time should be added to the stated estimated despatch date to calculate when your order should reach you. <br>
+<br>
+ <strong> For further information please see our Frequently Asked Questions.</strong>      </p>
+
+									</td>
+								</tr>
+
+							
+					</table>
+					<br>
+
+						
+					<a name="LoginForm"></a>
+					<h3>Register or Login</h3>
+					
+						<table>
+						<tr> 
+						<td class="main_text">E-Mail address</td>
+						<td></td>
+						
+						<td rowspan="2" colspan="50%">
+						</td>
+						</tr>
+
+						
+						<tr> 
+						<td class="main_text">Password</td>
+						<td> 
+						</td>
+						</tr>
+
+						
+						<tr>
+						<td colspan="3" class="main_text">
+							<a href="forgotpw.asp" class="link">Forgotten your password?</a>
+							<br>
+<a href="faq.asp#UsingService" class="link" title="Need to change your details? See our Frequently Asked Questions - This will open in a new tab or window">Need to change your details?</a>
+						</td>
+						</tr>
+
+						</table>
+							
+					
+					<div class="main_text">
+					If you are using the site for the first time you will need to complete the registration process:
+					<a href="/gro/content/certificates/register.asp?UserType=Individual" class="link"><strong>Register as an Individual</strong></a>
+					<a href="/gro/content/certificates/register.asp?UserType=Organisation" class="link"><strong>Register as a representative of a Company or Organisation</strong></a>
+					
+					<strong><i>Please Note: If you registered previously but have not logged in during the past two years your account will have been removed from our system and you should register again using the links above.</i></strong>
+					</div>
+
+						
+					</td>
+					<td></td>
+				</tr>
+
+				<tr class="bgcolor1">
+					<td colspan="3"></td>
+				</tr>
+
+				
+<tr>
+	<td colspan="3"></td>
+</tr>
+
+<tr class="bgcolor1">
+	<td></td>
+	<td colspan="2">
+	<a href="/gro/content/home.asp" class="breadcrumb">Home</a><span class="breadcrumb"> &gt; </span> <a href="/gro/content/certificates/default.asp" class="breadcrumb">Online Ordering</a>
+	</td>
+</tr>
+
+
+				<tr>
+					<td colspan="3"></td>
+				</tr>
+
+
+
+
+<tr>
+
+<td colspan="3" class="footer">
+<nav>
+© 2026 Crown Copyright<br>
+
+<a href="accessibility.asp" class="footer_a">Accessibility</a> | <a href="copyright.asp" class="footer_a">Copyright</a> | <a href="terms_conditions.asp" class="footer_a">Terms and Conditions</a> | <a href="privacy_statement.asp" class="footer_a">Privacy Statement</a> | <a href="cookie_policy.asp" class="footer_a">Cookie Policy</a> | <a href="https://www.gov.uk/browse/births-deaths-marriages" class="footer_a">GOV.UK</a>
+
+<br>
+
+Site Version: V295-LHPh2-1A | Date Last Updated: 30/06/2026
+
+</nav>					
+					</td>
+				</tr>
+
+			</table>
+		</td>
+		<td>
+		
+		</td>
+		
+	 
+
+	<td>
+			<table>
+				<tr>
+					<td colspan="3" class="banner_seperator"></td>
+				</tr>
+
+				<tr>
+					<td colspan="3"> </td>	
+				</tr>
+
+
+				<tr class="bgcolor1">
+					<td></td>
+					<td class="nav">
+ 
+	
+		    <a href="https://www.gro.gov.uk/gro/content/certificates/Login.asp#LoginForm" class="nav_a" title="login">
+	
+	Register / Login</a><br>
+
+		 
+         
+	
+		<a href="/gro/content/certificates/faq.asp" class="nav_a" title="Frequently Asked Questions">Frequently Asked Questions</a><br>
+
+<a href="https://youtu.be/z5r6vf0QbIk?feature=shared" class="nav_a" title="'How to Order' Guide for Customers">'How to Order' Guide for Customers</a>
+        <a href="https://youtu.be/DVJ8IfC9eCI?feature=shared" class="nav_a" title='Dolen canllaw fideo "Sut i Archebu"'>Dolen canllaw fideo "Sut i Archebu"</a>
+		
+		 
+        <a href="/gro/content/certificates/contact_us.asp" class="nav_a" title="contact Us">Contact us</a><br>
+
+         
+	
+		<a href="https://www.gov.uk/browse/births-deaths-marriages" class="nav_a" title="">View GRO information on GOV.UK</a><br>
+
+		<a href="https://www.gov.uk/browse/births-deaths-marriages" class="nav_a" title="">Births &amp; Adoptions</a><br>
+
+		<a href="https://www.gov.uk/browse/births-deaths-marriages/marriage-divorce" class="nav_a" title="">Marriage &amp; Civil Partnership</a><br>
+
+		<a href="https://www.gov.uk/after-a-death/register-the-death" class="nav_a" title="">Death</a><br>
+
+		<a href="/gro/content/certificates/faq.asp#GROIndexReferences" class="nav_a" title="">Family History Records</a><br>
+
+<a href="/gro/content/certificates/cookie_policy.asp" class="nav_a" title="">Cookie Policy</a><br>
+
+
+		
+		<a href="https://www.gov.uk/apply-renew-passport" class="nav_a" title="">Apply online for a UK Passport</a><br>
+
+		
+	</td>
+	<td></td>
+	</tr>
+
+	<tr>
+		<td colspan="3"> </td>	
+	</tr>
+
+	<tr>
+		<td colspan="3" class="banner_seperator"></td>
+	</tr>
+
+	</table>
+</td>
+		</tr>
+
+	<tr>
+		<td colspan="3"></td>
+	</tr>
+
+</table>
+
+
+</body></html>

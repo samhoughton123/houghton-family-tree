@@ -1,0 +1,74 @@
+<html class="no-js">
+<head>
+  <title>LocationSummariesSearch Snapshot of 25/12/2026 21:34:45 - Herefordshire Council REST services</title>
+  </head>
+<body>
+
+  <div id="mask"></div>
+
+
+  <div class="mobile-menu">
+    </div>
+
+
+  <div class="main-container">
+
+    <header class="mast-head col-group">
+      <div id="js-search-control" class="col-group__unit col-group__unit--50 col-group__unit--reverse-flow">
+        
+          <label class="visually-hidden">Search for services</label>
+          
+      </div>
+
+      <div class="col-group__unit col-group__unit--50">
+        <h1 class="mast-head__title">HC REST services</h1>
+
+      </div>
+
+    </header>
+    <nav>
+      <ul id="js-breadcrumb" class="nav breadcrumb">
+        <li><a href="/opendata">OpenData</a></li>
+
+        <li><a href="/opendata/services">Services</a></li>
+
+        <li id="previous-page-container"><a id="previous-page" href="/opendata/services">Services</a></li>
+
+        <li><span id="service-url">https://restservices.herefordshire.gov.uk/archives/locations/search?keywords=&amp;county=&amp;Country=&amp;subject=&amp;Parish=Bayton&amp;from=1590&amp;to=1760&amp;resultsperpage=100&amp;offset=0&amp;sortby=&amp;sortdirection=&amp;</span></li>
+
+      </ul>
+    </nav>
+    <section>
+
+      <div class="old-skool-clear">
+        <h2 class="pull-left">Snapshot generated on <strong id="current-date">this day</strong> at <strong id="current-time">this time</strong></h2>
+ </div>
+
+      <div id="body">
+        <div id="show-json">
+          <div class="col-group">
+            <div class="col-group__unit col-group__unit--66">
+              <h3>This reports json data source</h3>
+            </div>
+
+            <div class="col-group__unit col-group__unit--33 show-json__close-btn-container">
+              </div>
+
+          </div>
+
+          </div>
+
+        <div class="old-skool-clear"><strong>Licence: </strong><span id="licence"></span></div>
+
+        <div id="content" class="table-container"></div>
+
+
+      </div>
+
+
+    </section>
+
+  </div>
+
+  </body>
+</html>

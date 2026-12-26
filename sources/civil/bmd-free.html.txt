@@ -1,0 +1,231 @@
+<html> 
+<head> 
+<title>FreeBMD Home Page</title> 
+</head>
+
+  <body>
+    
+    <div id="non_mobile_advert">
+    <table>
+      <tr>
+        <td>
+          <a href="/cgi/search.pl"></a>
+        </td>
+        <td>
+          <center>
+<div class="bmd_advert" title="Advertisement that supports FreeBMD but is not connected with FreeBMD">
+<font><b>Advertisement</b></font><br>
+
+<ins class="dcmads">
+  </ins>
+</div>
+
+</center>
+
+        </td>
+      </tr>
+
+    </table>
+    </div>
+
+    <div id="mobile_advert">
+      <center>
+<div class="bmd_advert" title="Advertisement that supports FreeBMD but is not connected with FreeBMD">
+<font><b>Advertisement</b></font><br>
+
+<ins class="dcmads">
+  </ins>
+
+</div>
+
+</center>
+
+    </div>
+
+    <hr>
+    <div class="grid">
+      <div class="grid__item desk-wide-one-half  desk-one-half  lap-one-whole palm-one-whole">
+        <p>
+          Welcome to FreeBMD.
+        </p>
+
+        <p>
+          FreeBMD is an ongoing project, the aim of which is to transcribe the Civil Registration index of births,
+          marriages and deaths for England and Wales, and to provide free Internet access to the transcribed records. It
+          is a part of the <a href="http://www.freeukgenealogy.org.uk/">Free UK Genealogy</a> family, which also
+          includes <a href="http://www.freecen.org.uk">FreeCEN</a> (Census data) and <a href="http://www.freereg.org.uk">FreeREG</a> (Parish Registers). To search the records that have so far been
+          transcribed by FreeBMD click on the <b>Search</b> button below.
+        </p>
+
+        <p>
+        The recording of births, marriages and deaths was started in 1837 and is one of the most significant resources
+        for genealogical research. The transcribing of the records is carried out by teams of dedicated volunteers and
+        contains index information for the period 1837-1999,
+        <b>BUT WE HAVE NOT YET TRANSCRIBED THE WHOLE PERIOD.</b> A breakdown by event and year can be viewed<a href="/progress.shtml"> here</a>.
+        
+        </p>
+
+        <p>
+          FreeBMD is exactly that - FREE. <b>We do not make any charge whatsoever for
+            use of the site and we <u>never</u> ask for credit card details to do a search.</b>
+          FreeBMD is a registered <a href="http://www.freeukgenealogy.org.uk/files/FreeUKGenealogyCIOConstitution.pdf">charity</a>
+          and our objective is to provide free online access to the
+          <a href="http://www.freebmd.org.uk/FAQ.html#1">GRO Index</a>.
+          However, FreeBMD costs money to run and if you would like to make a donation,
+          by PayPal or other methods, please see <a href="/donations.shtml">here</a>.
+        </p>
+
+        <p>
+          <a href="/cgi/search.pl"></a>
+          <a href="http://images.freebmd.org.uk/cgi/choose.pl"></a>
+          <a href="/iindex.shtml"></a>
+          <a href="/Signup.html"></a>
+          <a href="/vindex.shtml"></a>
+        </p>
+<p>
+          <b>
+            The FreeBMD Database was last updated on Sat 28 Nov 2026
+ and
+            currently contains 300,644,782 distinct records (410,128,463 total records).
+          </b>
+          <br>
+
+           On Thu 24 Dec 2026 FreeBMD users did 575,196 searches. <a href="/UsageInfo.html">(More information)</a>
+          <br>
+<br>
+
+        </p>
+
+        <br>
+
+        <hr>
+        <table>
+          <tr>
+            <td>
+              <font>
+                Search engine, layout and database
+Copyright © 1998-2026 Free UK Genealogy CIO, a charity registered in England and Wales, Number 1167484.
+<br>
+We make no warranty whatsoever as to the accuracy or completeness of the FreeBMD data. <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view">Privacy Notice</a>
+<br>
+Use of the FreeBMD website is conditional upon acceptance of the <a href="/terms.html">Terms and Conditions</a><br>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<div id="overlay"></div>
+
+  <dialog id="myDialog">
+  <div class="donation_dialog" id="donate_cta_pops">
+    <div class="donate_cta__header__nav text--center">
+        <p id="top_banner_text">Support the work of our Free UK Genealogy volunteers</p>
+
+    </div>
+
+    <div class="grid">
+        <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole" id="thank_you">
+            <div class="" id="main_box">
+                <div class="grid__item desk-wide-three-quarters desk-three-quarters lap-one-whole palm-one-whole logo_div">
+                  </div>
+
+                <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole" id="text">
+                    <p id="" class="weight--semibold push--right charity_text">We're a registered charity and we need your support.</p>
+
+                    <p class="push--right">It's our mission to provide free access to family history <span><b>for everyone, forever.</b></span></p>
+
+                    <p class="push--right">Our data is free <span>‐</span> but running our databases is not. Your donations enable us to support our volunteer transcribers to produce <span>high-quality</span> transcriptions to grow your family tree.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+           <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole push-quarter--bottom">
+            <div class="grid__item desk-wide-three-quarters desk-two-thirds lap-one-whole palm-one-whole">
+                <div class="" id="request_box">
+                   <p class="charity_text weight--semibold push-half--bottom">Help us keep your family history free.</p>
+
+                    <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole hard--left">
+                        <div class="grid__item desk-wide-one-half desk-one-half lap-one-half palm-one-whole hard--left palm-push-half--bottom" id="read_more_div">
+                            <a href="https://www.freeukgenealogy.org.uk/why-donate" class="text--center btn btn--small sans_pro" id="read_more">Read more</a>
+                        </div>
+
+                        <div class="grid__item desk-wide-one-half desk-one-half lap-one-half palm-one-whole" id="donate_div">
+                            <a href="https://donate.kindlink.com/free-uk-genealogy/5007" class="freeREG btn btn--small weight--semibold" id="donate_now_button">Donate now</a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+           </div>
+
+        </div>
+
+        <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole text--center push-half--bottom">
+	    <a href="https://forms.gle/SggExkuKUiSvAo4e9" class="" id="remind_me">Remind me later</a>
+            </div>
+
+         <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole">
+	     <small class="float--left">If the links don't work, please clear your browser cookies.</small>
+            <small class="float--right push--right">Send any feedback to <span>feedback@freeukgenealogy.org.uk</span></small>
+         </div>
+
+    </div>
+
+</div>
+
+</dialog>
+ <br>
+<br>
+<br>
+
+              </font>
+            </td>
+          </tr>
+
+        </table>
+      </div>
+
+      <div class="grid__item desk-wide-one-third  desk-one-third  lap-one-whole palm-one-whole float--right">
+        <table>
+          <tr class="freebmd2-promo">
+            <td>
+              <p>Introducing the new FreeBMD</p>
+
+              <p>We’re pleased to introduce the new FreeBMD: a modern website designed for today’s family historians. It
+                has new features, is more accessible, and works well on any device.</p>
+
+              <p>The original FreeBMD will remain online, but we encourage you to try the new site and see how it’s
+                evolved.</p>
+
+              <p><strong>New FreeBMD – a step into the future, with respect for the past.</strong></p>
+
+              <p><a class="freebmd2-cta" href="https://www.freebmd2.org.uk/">Visit the new FreeBMD now</a></p>
+
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <center>Advertisement</center>
+              <div id="advert_publift"></div>
+
+            </td>
+          </tr>
+
+
+        </table>
+      </div>
+
+    </div>
+
+    <br>
+
+  </body>
+
+  </html>

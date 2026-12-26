@@ -1,0 +1,1603 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed700733f5d0cb7f1fc49">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed700733f5d0cb7f1fc49/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed700733f5d0cb7f1fc49/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">HAUGHTON</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1660</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1730</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">County</dt>
+                <dd class="criteria__value">Worcestershire</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 52  Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ed700733f5d0cb7f1fc49/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed700733f5d0cb7f1fc49/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed700733f5d0cb7f1fc49/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed700733f5d0cb7f1fc49/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed700733f5d0cb7f1fc49/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="5eb9524ff493fdf35473fc08">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb9524ff493fdf35473fc08/hester-haughton-baptism-worcestershire-dudley-1665-04-05">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hester HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            5 Apr 1665
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eb95286f493fdf35473ff5d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eb95286f493fdf35473ff5d/gilbert-haughton-baptism-worcestershire-dudley-1667-05-06">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Gilbert HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            6 May 1667
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="63cc0bb2f493fd3ca94f40be">
+            <td>
+              <a class="btn  btn--small" href="/search_records/63cc0bb2f493fd3ca94f40be/edw-dudly-an-haughton-marriage-worcestershire-dudley-1672-04-14">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edw: DUDLY
+                <br>
+                An HAUGHTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            14 Apr 1672
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="64b1cdc6f493fdb0b7724e99">
+            <td>
+              <a class="btn  btn--small" href="/search_records/64b1cdc6f493fdb0b7724e99/edward-dudley-ann-haughton-marriage-worcestershire-dudley-1672-04-14">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward DUDLEY
+                <br>
+                Ann HAUGHTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            14 Apr 1672
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="6208e087f493fd57f28a4f39">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6208e087f493fd57f28a4f39/thomas-haughton-baptism-worcestershire-oldswinford-1677-08-09">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            09 Aug 1677
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="63cc0bbef493fd3ca94f4327">
+            <td>
+              <a class="btn  btn--small" href="/search_records/63cc0bbef493fd3ca94f4327/john-jenkins-hester-haughton-marriage-worcestershire-dudley-1684-05-25">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John JENKINS
+                <br>
+                Hester HAUGHTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            25 May 1684
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="64b1cdd7f493fdb0b77251fe">
+            <td>
+              <a class="btn  btn--small" href="/search_records/64b1cdd7f493fdb0b77251fe/john-jenkins-hester-haughton-marriage-worcestershire-dudley-1684-05-25">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John JENKINS
+                <br>
+                Hester HAUGHTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            25 May 1684
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="64214f62f493fd38e6850c96">
+            <td>
+              <a class="btn  btn--small" href="/search_records/64214f62f493fd38e6850c96/sarah-haughton-baptism-worcestershire-broadway-1685-09-05">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            05 Sep 1685
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Broadway : St Michael and all Angels :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b78c3865574d145a762a7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b78c3865574d145a762a7/mary-haughton-baptism-worcestershire-dudley-1689-02-11">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Feb 1688/89
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : Society of Friends Meeting (High Street) :  Other Register
+          </td>
+        </tr>
+        <tr id="5f495608f493fd66c21e38b4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f495608f493fd66c21e38b4/mary-haughton-baptism-worcestershire-oldswinford-1689-10-28">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Oct 1689
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b78c3865574d145a762cc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b78c3865574d145a762cc/elizabeth-haughton-baptism-worcestershire-dudley-1691-09-26">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Sep 1691
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : Society of Friends Meeting (High Street) :  Other Register
+          </td>
+        </tr>
+        <tr id="685b78c4865574d145a762ea">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b78c4865574d145a762ea/judith-haughton-baptism-worcestershire-dudley-1692-12-24">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Judith HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            24 Dec 1692
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : Society of Friends Meeting (High Street) :  Other Register
+          </td>
+        </tr>
+        <tr id="685b89ee865574d145b0eaf2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b89ee865574d145b0eaf2/john-haughton-burial-worcestershire-dudley-1695-02-04">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            4 Feb 1694/5
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5eff51e4f493fdba467e7082">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5eff51e4f493fdba467e7082/thomas-haughton-burial-worcestershire-dudley-1695-11-01">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            1 Nov 1695
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="600edf5df493fd7762e77caa">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600edf5df493fd7762e77caa/thomas-haughton-elizabeth-juckes-marriage-worcestershire-dudley-1695-12-24">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HAUGHTON
+                <br>
+                Elizabeth JUCKES
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            24 Dec 1695
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbaaaf6f493fd26bf2c7b43">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbaaaf6f493fd26bf2c7b43/richard-haughton-baptism-worcestershire-oldswinford-1696-08-18">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Aug 1696
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="600ee5b2f493fd7762e7b7a4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee5b2f493fd7762e7b7a4/thomas-haughton-baptism-worcestershire-dudley-1696-10-25">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 Oct 1696
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b89f3865574d145b0ecf5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b89f3865574d145b0ecf5/william-haughton-burial-worcestershire-dudley-1698-01-05">View 18</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            5 Jan 1697/8
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b7e0e865574d145aa2017">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b7e0e865574d145aa2017/mary-haughton-baptism-worcestershire-dudley-1698-01-28">View 19</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Jan 1697/98
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b7e0e865574d145aa1fb8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b7e0e865574d145aa1fb8/edward-braznell-alias-haughton-baptism-worcestershire-dudley-1698-02-06">View 20</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward BRAZNELL ALIAS HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            06 Feb 1697/98
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="600ee5a9f493fd7762e7b3d0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee5a9f493fd7762e7b3d0/joseph-haughton-baptism-worcestershire-dudley-1698-06-12">View 21</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            12 Jun 1698
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bd660865574d145cdfa87">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd660865574d145cdfa87/margaret-haughton-baptism-worcestershire-oldswinford-1700-03-09">View 22</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            09 Mar 1699/00
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685be131865574d145d0f7f8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685be131865574d145d0f7f8/anne-haughton-burial-worcestershire-oldswinford-1700-03-18">View 23</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            18 Mar 1699/00
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbaa891f493fd26bf2c6a5d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbaa891f493fd26bf2c6a5d/richard-haughton-burial-worcestershire-oldswinford-1700-04-10">View 24</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            10 Apr 1700
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbaa63bf493fd26bf2c5d1e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbaa63bf493fd26bf2c5d1e/thomas-haughton-mary-tome-marriage-worcestershire-oldswinford-1700-10-13">View 25</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HAUGHTON
+                <br>
+                Mary TOME
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            13 Oct 1700
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="600ee568f493fd7762e7a7f9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/600ee568f493fd7762e7a7f9/thomas-haughton-baptism-worcestershire-dudley-1701-12-12">View 26</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            12 Dec 1701
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbaa8caf493fd26bf2c6d59">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbaa8caf493fd26bf2c6d59/john-haughton-burial-worcestershire-oldswinford-1702-04-18">View 27</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            18 Apr 1702
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbaa8d2f493fd26bf2c6e1a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbaa8d2f493fd26bf2c6e1a/mary-haughton-burial-worcestershire-oldswinford-1702-08-26">View 28</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            26 Aug 1702
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="60382329f493fd26712621bc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60382329f493fd26712621bc/mary-haughton-burial-worcestershire-oldswinford-1711-09-22">View 29</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            22 Sep 1711
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="6038201ff493fd2671261480">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6038201ff493fd2671261480/john-whitmore-elisabeth-haughton-marriage-worcestershire-oldswinford-1712-08-02">View 30</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John WHITMORE
+                <br>
+                Elisabeth HAUGHTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            02 Aug 1712
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="60382550f493fd2671263f8a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60382550f493fd2671263f8a/isaac-haughton-baptism-worcestershire-oldswinford-1716-08-03">View 31</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Isaac HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            03 Aug 1716
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="60382577f493fd2671264728">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60382577f493fd2671264728/edward-haughton-baptism-worcestershire-oldswinford-1718-09-28">View 32</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Sep 1718
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b2d02865574d14584fb46">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b2d02865574d14584fb46/richard-haughton-margaret-smith-marriage-worcestershire-alderminster-1721-02-14">View 33</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HAUGHTON
+                <br>
+                Margaret SMITH
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            14 Feb 1720/1
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Alderminster : St Mary and Holy Cross :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="685b2d12865574d14584ffb3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b2d12865574d14584ffb3/richard-haughton-margaret-smith-marriage-worcestershire-alderminster-1721-02-14">View 34</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HAUGHTON
+                <br>
+                Margaret SMITH
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            14 Feb 1720/1
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Alderminster : St Mary and Holy Cross :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="603c8c59f493fd7edd67e9aa">
+            <td>
+              <a class="btn  btn--small" href="/search_records/603c8c59f493fd7edd67e9aa/thomas-haughton-burial-worcestershire-oldswinford-1721-03-27">View 35</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            27 Mar 1721
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bdda1865574d145d08957">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bdda1865574d145d08957/edward-haughton-burial-worcestershire-oldswinford-1722-01-17">View 36</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            17 Jan 1721/22
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bacc7865574d145bc546c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bacc7865574d145bc546c/danl-haughton-burial-worcestershire-halesowen-1722-11-08">View 37</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Danl. HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            08 Nov 1722
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685be689865574d145d1c693">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685be689865574d145d1c693/william-haughton-rebecka-wakelam-marriage-worcestershire-oldswinford-1723-01-14">View 38</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HAUGHTON
+                <br>
+                Rebecka WAKELAM
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            14 Jan 1722/23
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685baccb865574d145bc5571">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685baccb865574d145bc5571/william-haughton-burial-worcestershire-halesowen-1723-11-10">View 39</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            10 Nov 1723
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bdf0e865574d145d0b288">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bdf0e865574d145d0b288/anne-haughton-burial-worcestershire-oldswinford-1724-10-05">View 40</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            05 Oct 1724
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bae6b865574d145bcb4c7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bae6b865574d145bcb4c7/william-haughton-ann-west-marriage-worcestershire-halesowen-1724-10-11">View 41</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HAUGHTON
+                <br>
+                Ann WEST
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            11 Oct 1724
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Other Transcript
+          </td>
+        </tr>
+        <tr id="60a05d7ff493fd58a4aac4b7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60a05d7ff493fd58a4aac4b7/elizabeth-haughton-baptism-worcestershire-oldswinford-1725-05-15">View 42</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 May 1725
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bae6e865574d145bcb579">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bae6e865574d145bcb579/john-turner-mary-haughton-marriage-worcestershire-halesowen-1726-01-10">View 43</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John TURNER
+                <br>
+                Mary HAUGHTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            10 Jan 1725/6
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685bab0a865574d145bbf3fb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bab0a865574d145bbf3fb/thomas-haughton-baptism-worcestershire-halesowen-1726-07-20">View 44</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            20 Jul 1726
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685b94f2865574d145b36d39">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b94f2865574d145b36d39/joseph-purkes-mary-haughton-marriage-worcestershire-dudley-1727-02-12">View 45</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph PURKES
+                <br>
+                Mary HAUGHTON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            12 Feb 1726/27
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Dudley : St Thomas :  Parish Register
+          </td>
+        </tr>
+        <tr id="68d88a41b18f7c5634758eec">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68d88a41b18f7c5634758eec/phebe-haughton-baptism-worcestershire-halesowen-1729-01-08">View 46</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Phebe HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            08 Jan 1728/29
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="68d88a41b18f7c5634758f14">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68d88a41b18f7c5634758f14/john-haughton-baptism-worcestershire-halesowen-1729-02-02">View 47</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Feb 1728/29
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="68d88a4ab18f7c5634759125">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68d88a4ab18f7c5634759125/tho-haughton-baptism-worcestershire-halesowen-1730-02-17">View 48</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Tho. HAUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Feb 1729/30
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="68d6e11db18f7c44eca3a70b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68d6e11db18f7c44eca3a70b/tho-haughton-burial-worcestershire-halesowen-1730-02-18">View 49</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Tho. HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            18 Feb 1729/30
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="68d6e11db18f7c44eca3a70e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68d6e11db18f7c44eca3a70e/eliz-haughton-burial-worcestershire-halesowen-1730-02-20">View 50</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Eliz. HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            20 Feb 1729/30
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="68d6df37b18f7c44eca39c4f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68d6df37b18f7c44eca39c4f/thomas-haughton-hannah-sta-marriage-worcestershire-halesowen-1730-03-30">View 51</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HAUGHTON
+                <br>
+                Hannah STA*
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            30 Mar 1730
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="68d6e126b18f7c44eca3a8da">
+            <td>
+              <a class="btn  btn--small" href="/search_records/68d6e126b18f7c44eca3a8da/thomas-haughton-burial-worcestershire-halesowen-1730-12-08">View 52</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HAUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            08 Dec 1730
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Halesowen : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                      <br>
+                        <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed700733f5d0cb7f1fc49">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed700733f5d0cb7f1fc49/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed700733f5d0cb7f1fc49/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

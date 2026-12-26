@@ -1,0 +1,1162 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ee0b876e34648a1d4522e">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ee0b876e34648a1d4522e/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee0b876e34648a1d4522e/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">First Name</dt>
+                <dd class="criteria__value">RICHARD</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">HORTON</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">No</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1620</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1705</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">County</dt>
+                <dd class="criteria__value">Shropshire</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Include Family Members</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 35  Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ee0b876e34648a1d4522e/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0b876e34648a1d4522e/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0b876e34648a1d4522e/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0b876e34648a1d4522e/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee0b876e34648a1d4522e/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="6af83c04cb7787802139c984">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6af83c04cb7787802139c984/richard-harding-margery-tayler-marriage-shropshire-withington-1623-10-01">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HARDING
+                <br>
+                Margery TAYLER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            01 Oct 1623
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Withington : St John the Baptist :  Parish Register
+          </td>
+        </tr>
+        <tr id="6110d426f493fd4994f21d5f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6110d426f493fd4994f21d5f/marjerie-harding-burial-shropshire-shrewsbury-1625-08-01">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Marjerie HARDING
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            01 Aug 1625
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Shrewsbury : St Mary :  Unspecified
+          </td>
+        </tr>
+        <tr id="6110d430f493fd4994f22189">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6110d430f493fd4994f22189/richard-harding-burial-shropshire-shrewsbury-1636-05-25">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HARDING
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            25 May 1636
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Shrewsbury : St Mary :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f78228655745a7916fbc3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f78228655745a7916fbc3/-hardings-burial-shropshire-shrewsbury-1636-07-29">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                ? HARDINGS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            29 Jul 1636
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Shrewsbury : St Chad :  Unspecified
+          </td>
+        </tr>
+        <tr id="65d9eb89f493fd1ebb489af4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65d9eb89f493fd1ebb489af4/richardus-horton-burial-shropshire-pontesbury-1641-01-30">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richardus HORTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            30 Jan 1640/41
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Pontesbury : St George :  Other Register
+          </td>
+        </tr>
+        <tr id="65ddf655f493fd2cfa1c73f0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65ddf655f493fd2cfa1c73f0/richardus-horton-baptism-shropshire-pontesbury-1642-09-05">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richardus HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            05 Sep 1642
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Pontesbury : St George :  Other Register
+          </td>
+        </tr>
+        <tr id="65d9eb8ff493fd1ebb489ca6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/65d9eb8ff493fd1ebb489ca6/richard-horton-burial-shropshire-pontesbury-1643-11-07">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HORTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Nov 1643
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Pontesbury : St George :  Other Register
+          </td>
+        </tr>
+        <tr id="684f75b98655745a7915aad3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f75b98655745a7915aad3/richard-harding-richard-harding-baptism-shropshire-shrewsbury-1654-10-08">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            08 Oct 1654
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Shrewsbury : St Chad :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f68468655745a790f7b9a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f68468655745a790f7b9a/richard-harding-burial-shropshire-kinlet-1658-11-06">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HARDING
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            06 Nov 1658
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f684a8655745a790f7cf3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f684a8655745a790f7cf3/humphrey-horton-burial-shropshire-kinlet-1666-08-31">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Humphrey HORTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            31 Aug 1666
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="5e725bb3f493fd0300263ad9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e725bb3f493fd0300263ad9/richard-harding-margarett-holland-marriage-shropshire-ludlow-1667-06-27">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HARDING
+                <br>
+                Margarett HOLLAND
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            27 Jun 1667
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="684f684b8655745a790f7d4a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f684b8655745a790f7d4a/richard-horton-burial-shropshire-kinlet-1668-12-10">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HORTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            10 Dec 1668
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f72408655745a7913b7a9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f72408655745a7913b7a9/richard-harding-baptism-shropshire-neen-savage-1669-01-10">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            10 Jan 1668/9
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Neen Savage : St Mary :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f72408655745a7913b7e5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f72408655745a7913b7e5/mary-harding-baptism-shropshire-neen-savage-1669-12-05">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            5 Dec 1669
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Neen Savage : St Mary :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f72428655745a7913b8f5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f72428655745a7913b8f5/george-harding-baptism-shropshire-neen-savage-1672-11-12">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            12 Nov 1672
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Neen Savage : St Mary :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f72438655745a7913b945">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f72438655745a7913b945/richard-harding-baptism-shropshire-neen-savage-1673-08-19">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Aug 1673
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Neen Savage : St Mary :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f67a48655745a790f29e0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f67a48655745a790f29e0/richard-horton-baptism-shropshire-kinlet-1677-">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            1677
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f684d8655745a790f7e18">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f684d8655745a790f7e18/richard-horton-burial-shropshire-kinlet-1678-05-05">View 18</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HORTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            05 May 1678
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f67a28655745a790f289f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f67a28655745a790f289f/elizabeth-horton-baptism-shropshire-kinlet-1679-05-04">View 19</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 May 1679
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f72478655745a7913bb5c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f72478655745a7913bb5c/thomas-harding-baptism-shropshire-neen-savage-1679-08-07">View 20</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            7 Aug 1679
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Neen Savage : St Mary :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f728e8655745a7913de3d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f728e8655745a7913de3d/george-harding-burial-shropshire-neen-savage-1682-04-17">View 21</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George HARDING
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            17 Apr 1682
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Neen Savage : St Mary :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f67ab8655745a790f2e4f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f67ab8655745a790f2e4f/joan-horton-baptism-shropshire-kinlet-1687-08-14">View 22</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joan HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            14 Aug 1687
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f68558655745a790f8043">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f68558655745a790f8043/joan-horton-burial-shropshire-kinlet-1689-06-07">View 23</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joan HORTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Jun 1689
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f72918655745a7913df25">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f72918655745a7913df25/richard-harding-burial-shropshire-neen-savage-1690-04-20">View 24</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HARDING
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            20 Apr 1690
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Neen Savage : St Mary :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f67ae8655745a790f2fd6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f67ae8655745a790f2fd6/margaret-horton-baptism-shropshire-kinlet-1690-10-05">View 25</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            05 Oct 1690
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f64a08655745a790deea8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f64a08655745a790deea8/richard-horton-baptism-shropshire-diddlebury-1692-02-28">View 26</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Feb 1691/2
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Diddlebury : St Peter :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f5dd58655745a790b193b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f5dd58655745a790b193b/richard-harding-baptism-shropshire-bromfield-1692-10-09">View 27</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            09 Oct 1692
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Bromfield : St Mary the Virgin :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f5dd58655745a790b1952">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f5dd58655745a790b1952/richard-harding-baptism-shropshire-bromfield-1692-10-21">View 28</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Oct 1692
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Bromfield : St Mary the Virgin :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f67b08655745a790f3137">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f67b08655745a790f3137/ann-horton-baptism-shropshire-kinlet-1693-06-26">View 29</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Jun 1693
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f68588655745a790f80f2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f68588655745a790f80f2/ann-horton-burial-shropshire-kinlet-1693-11-18">View 30</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HORTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            18 Nov 1693
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f72598655745a7913c41c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f72598655745a7913c41c/richard-harding-baptism-shropshire-neen-savage-1694-03-09">View 31</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            9 Mar 1693/4
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Neen Savage : St Mary :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f67b28655745a790f323f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f67b28655745a790f323f/john-horton-baptism-shropshire-kinlet-1695-04-07">View 32</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HORTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            07 Apr 1695
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Kinlet : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="60b0ff95f493fd4000195c8b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60b0ff95f493fd4000195c8b/mary-harding-baptism-shropshire-neen-savage-1698-10-16">View 33</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            16 Oct 1698
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Neen Savage : St Mary :  Unspecified
+          </td>
+        </tr>
+        <tr id="60b0ff96f493fd4000195d1b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60b0ff96f493fd4000195d1b/francis-harding-baptism-shropshire-neen-savage-1702-07-19">View 34</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Francis HARDING
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Jul 1702
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Neen Savage : St Mary :  Unspecified
+          </td>
+        </tr>
+        <tr id="5d473a16f493fd7598e0bd6d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d473a16f493fd7598e0bd6d/richard-horton-burial-shropshire-shrewsbury-1706-03-05">View 35</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HORTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            05 Mar 1705/6
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Shrewsbury : St Chad :  Unspecified
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                      <br>
+                        <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ee0b876e34648a1d4522e">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ee0b876e34648a1d4522e/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee0b876e34648a1d4522e/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

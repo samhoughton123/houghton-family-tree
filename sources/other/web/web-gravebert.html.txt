@@ -1,0 +1,598 @@
+<html>
+    <head>
+        <title> - Bereavement Services | Birmingham City Council</title>
+
+        </head>
+    <body>
+    <div class="wrapper">
+                    <header>
+                <nav class="navbar navbar-default navbar-static-top">
+                    <div class="container">
+                        <div class="navbar-header">
+                            <a class="navbar-brand" href="https://birminghamburialrecords.co.uk"></a>
+                        </div>
+
+                        <div class="collapse navbar-collapse" id="sbNavbar">
+                            <ul class="nav navbar-nav navbar-left">
+                                <li><a href="https://birminghamburialrecords.co.uk">HOME</a></li>
+
+                                <li><a href="https://birminghamburialrecords.co.uk/search/records">SEARCH</a></li>
+
+                                <li><a href="https://birminghamburialrecords.co.uk/about">ABOUT</a></li>
+
+                                <li><a href="https://birminghamburialrecords.co.uk/cemeteries">LOCATIONS</a></li>
+
+                                <li><a href="https://birminghamburialrecords.co.uk/contact">CONTACT</a></li>
+
+                                <li class="hidden-lg">
+                                    <a href="https://birminghamburialrecords.co.uk/basket">
+                                                                                    <span class="basket-quantity">0</span>
+                                                                                <i class="glyphicon glyphicon-shopping-cart basket-icon"></i>
+                                        <span class="sr-only">Basket</span> BASKET
+                                    </a>
+                                </li>
+
+                            </ul>
+                            <ul class="nav navbar-nav navbar-right">
+                                <li class="dropdown hidden-md hidden-sm hidden-xs">
+                                    <a href="https://birminghamburialrecords.co.uk/basket" class="dropdown-toggle">
+                                                                                    <span class="basket-quantity">0</span>
+                                                                                <i class="glyphicon glyphicon-shopping-cart basket-icon"></i>
+                                        <span class="sr-only">Basket</span> BASKET <b class="caret"></b>
+                                    </a>
+                                    <ul class="dropdown-menu pull-right">
+                                        <li>
+        <div class="table-responsive">
+        <table class="table table-condensed basket-items-table">
+            <thead>
+                <tr>
+                                            <th></th>
+                                        <th>Product Details</th>
+                    <th>Price</th>
+                    <th>Qty</th>
+                </tr>
+
+            </thead>
+                            <tr>
+                    <td colspan="6" class="text-center"><em>There are current no items in your basket</em></td>
+                </tr>
+
+                        <tr>
+                <td colspan="6">
+                    <p class="pull-right">
+                        <a href="https://birminghamburialrecords.co.uk/basket" class="btn btn-primary">View basket</a>
+                    </p>
+
+                </td>
+            </tr>
+
+        </table>
+    </div>
+
+            
+    </li>
+                                    </ul>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                    </div>
+
+                </nav>
+            </header>
+                
+                                        
+            <div class="container sb-nav-margin">
+
+                
+                                    <div class="row">
+                        <div class="col-md-12">
+                                                                                </div>
+
+                    </div>
+
+                
+                
+    
+    
+        <div class="row">
+        <div class="col-md-3">
+                            <h4> </h4>
+                
+
+    <label class="control-label">First name</label>
+    <label class="control-label">Last name</label>
+    <label class="control-label">Where</label>
+    <div class="deceasedYearSearch">
+        <label class="control-label homepage-yod-label">Year of Burial/Cremation</label>
+        </div>
+
+            <div class="additionalFormElems">
+            <label class="control-label homepage-dob-label">Date of Burial/Cremation</label>
+            <div id="search-deceased-burial-date">
+                </div>
+
+
+            <label class="control-label homepage-section-label">Section</label>
+            <div>
+                </div>
+
+
+            <label class="control-label homepage-graveno-label">Grave #</label>
+            <div>
+                </div>
+
+        </div>
+
+        <div class="moreLessOptions">
+            <p class="additionalSearchOptions">
+                <a href="#" class="more">+ More options</a>
+                <a href="#" class="less">- Less options</a>
+            </p>
+
+        </div>
+
+                                        </div>
+
+        <div class="col-md-9">
+                                                                        <h1><strong>Results (29)</strong></h1>
+
+                                    
+                
+                    
+                    
+                    <table id="results" class="table table-condensed searchResultsTable">
+                    <thead>
+                        <tr>
+    <th>
+        <a href="?visibility=1&amp;a%5Bdeceased_forename%5D%5Bv%5D=Bert&amp;a%5Bdeceased_surname%5D%5Bv%5D=Houghton&amp;a%5Byear_of_burial__cremation%5D%5Bv%5D=&amp;action=search&amp;sort_order=desc&amp;sort_field=title" title="Order descending by deceased name">
+            Deceased Name
+                    </a>
+    </th>
+
+            <th class="text-center">
+            <a href="?visibility=1&amp;a%5Bdeceased_forename%5D%5Bv%5D=Bert&amp;a%5Bdeceased_surname%5D%5Bv%5D=Houghton&amp;a%5Byear_of_burial__cremation%5D%5Bv%5D=&amp;action=search&amp;sort_order=asc&amp;sort_field=_month_of_burial__cremation" title="Order ascending by month of burial">
+                Month of Burial/Cremation
+                            </a>
+        </th>
+
+        <th class="text-center">
+            <a href="?visibility=1&amp;a%5Bdeceased_forename%5D%5Bv%5D=Bert&amp;a%5Bdeceased_surname%5D%5Bv%5D=Houghton&amp;a%5Byear_of_burial__cremation%5D%5Bv%5D=&amp;action=search&amp;sort_order=asc&amp;sort_field=_year_of_burial__cremation" title="Order ascending by year of burial">
+                Year of Burial/Cremation
+                            </a>
+        </th>
+
+        <th>
+            <a href="?visibility=1&amp;a%5Bdeceased_forename%5D%5Bv%5D=Bert&amp;a%5Bdeceased_surname%5D%5Bv%5D=Houghton&amp;a%5Byear_of_burial__cremation%5D%5Bv%5D=&amp;action=search&amp;sort_order=asc&amp;sort_field=_cemeterycrematorium_name" title="Order ascending by cemetery">
+                Cemetery
+                            </a>
+        </th>
+    </tr>
+
+                    </thead>
+                    <tbody>
+                    
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1067363" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1067363" class="entity_modal">1</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1067363" class="entity_modal">1922</a>
+            </td>
+    <td>
+        <a href="/record/1067363" class="entity_modal">Lodge Hill Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1192179" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1192179" class="entity_modal">2</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1192179" class="entity_modal">1928</a>
+            </td>
+    <td>
+        <a href="/record/1192179" class="entity_modal">Witton Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1079132" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1079132" class="entity_modal">4</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1079132" class="entity_modal">1931</a>
+            </td>
+    <td>
+        <a href="/record/1079132" class="entity_modal">Lodge Hill Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1254098" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1254098" class="entity_modal">3</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1254098" class="entity_modal">1950</a>
+            </td>
+    <td>
+        <a href="/record/1254098" class="entity_modal">Witton Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1870866" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1870866" class="entity_modal">02</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1870866" class="entity_modal">1972</a>
+            </td>
+    <td>
+        <a href="/record/1870866" class="entity_modal">Handsworth Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1853882" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1853882" class="entity_modal">12</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1853882" class="entity_modal">1929</a>
+            </td>
+    <td>
+        <a href="/record/1853882" class="entity_modal">Handsworth Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1253427" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1253427" class="entity_modal">12</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1253427" class="entity_modal">1949</a>
+            </td>
+    <td>
+        <a href="/record/1253427" class="entity_modal">Witton Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/2251053" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/2251053" class="entity_modal">12</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/2251053" class="entity_modal">1946</a>
+            </td>
+    <td>
+        <a href="/record/2251053" class="entity_modal">Brandwood End Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/2432440" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/2432440" class="entity_modal">3</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/2432440" class="entity_modal">1929</a>
+            </td>
+    <td>
+        <a href="/record/2432440" class="entity_modal">Yardley Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/2320513" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/2320513" class="entity_modal">3</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/2320513" class="entity_modal">1949</a>
+            </td>
+    <td>
+        <a href="/record/2320513" class="entity_modal">Yardley Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1280370" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1280370" class="entity_modal">8</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1280370" class="entity_modal">1964</a>
+            </td>
+    <td>
+        <a href="/record/1280370" class="entity_modal">Witton Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/2312561" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/2312561" class="entity_modal">5</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/2312561" class="entity_modal">1901</a>
+            </td>
+    <td>
+        <a href="/record/2312561" class="entity_modal">Yardley Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/885112" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/885112" class="entity_modal">6</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/885112" class="entity_modal">1985</a>
+            </td>
+    <td>
+        <a href="/record/885112" class="entity_modal">Lodge Hill Crematorium</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/851827" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/851827" class="entity_modal">3</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/851827" class="entity_modal">1983</a>
+            </td>
+    <td>
+        <a href="/record/851827" class="entity_modal">Lodge Hill Crematorium</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1769805" class="entity_modal">Houghton, Albert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1769805" class="entity_modal">3</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1769805" class="entity_modal">1983</a>
+            </td>
+    <td>
+        <a href="/record/1769805" class="entity_modal">Yardley Crematorium</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1757814" class="entity_modal">Houghton, Herbert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1757814" class="entity_modal">8</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1757814" class="entity_modal">1978</a>
+            </td>
+    <td>
+        <a href="/record/1757814" class="entity_modal">Yardley Crematorium</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1201008" class="entity_modal">Houghton, Robert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1201008" class="entity_modal">2</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1201008" class="entity_modal">1931</a>
+            </td>
+    <td>
+        <a href="/record/1201008" class="entity_modal">Witton Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1639937" class="entity_modal">Houghton, Robert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1639937" class="entity_modal">2</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1639937" class="entity_modal">1916</a>
+            </td>
+    <td>
+        <a href="/record/1639937" class="entity_modal">Witton Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1602754" class="entity_modal">Houghton, Robert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1602754" class="entity_modal">1</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1602754" class="entity_modal">1908</a>
+            </td>
+    <td>
+        <a href="/record/1602754" class="entity_modal">Witton Cemetery</a>
+    </td>
+</tr>
+
+                                            
+<tr class="clickable-row entity_modal">
+    <td>
+        <a href="/record/1252141" class="entity_modal">Houghton, Robert</a>
+    </td>
+    <td class="text-center">
+                    <a href="/record/1252141" class="entity_modal">3</a>
+            </td>
+    <td class="text-center">
+                    <a href="/record/1252141" class="entity_modal">1949</a>
+            </td>
+    <td>
+        <a href="/record/1252141" class="entity_modal">Witton Cemetery</a>
+    </td>
+</tr>
+
+                    
+                    </tbody>
+                    </table>
+                                        <div class="row">
+                        <div class="col-md-3">
+                            
+                                <div class="form-group">
+                                    <label class="form-control-static">View: </label>
+                                </div>
+
+                                <div class="form-group">
+                                    </div>
+
+                            
+                        </div>
+
+                        <div class="col-md-9">
+                                <nav>
+        <ul class="pagination">                <li class=" disabled "><span class="">«</span>
+                </li>
+
+                                                                                    <li class=" active"><span class="">1</span></li>
+
+                                                                                                <li class=""><a class="" href="https://birminghamburialrecords.co.uk/search/records?visibility=1&amp;a%5Bdeceased_forename%5D%5Bv%5D=Bert&amp;a%5Bdeceased_surname%5D%5Bv%5D=Houghton&amp;a%5Byear_of_burial__cremation%5D%5Bv%5D=&amp;action=search&amp;page=2">2</a></li>
+
+                                                                                        <li class=" "><a class="" href="https://birminghamburialrecords.co.uk/search/records?visibility=1&amp;a%5Bdeceased_forename%5D%5Bv%5D=Bert&amp;a%5Bdeceased_surname%5D%5Bv%5D=Houghton&amp;a%5Byear_of_burial__cremation%5D%5Bv%5D=&amp;action=search&amp;page=2">»</a>
+                </li>
+
+                    </ul>
+    </nav>
+    
+                        </div>
+
+                    </div>
+
+                    
+                    
+                    
+                                    </div>
+
+    </div>
+
+    <div id="modal_placement"></div>
+
+
+<div id="loading_modal" class="modal">
+    <div class="vertical-alignment-helper">
+        <div class="modal-dialog modal-sm vertical-align-center">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title text-center">Loading</h4>
+                </div>
+
+                <div class="modal-body">
+                    </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+            </div>
+
+            </div>
+
+            <footer>
+            <div class="container">
+                <div class="row">
+                    <div class="footerLeft col-md-9">
+                        <p>
+                            © Bereavement Services 2026
+                            |
+                            <a href="https://birminghamburialrecords.co.uk/terms-conditions-privacy-policy">Terms &amp; Conditions and Privacy Policy</a>
+                            |
+                            <a href="https://birminghamburialrecords.co.uk/contact">Contact</a>
+                        </p>
+
+                        <p>
+                            </p>
+
+                    </div>
+
+                    <div class="bcc_logo footerRight col-md-3">
+                        <p>
+                            <a href="//www.birmingham.gov.uk/"></a>
+                        </p>
+
+                        <p class="text-center">
+                            Powered by <a href="https://pastview.com" class="no-decoration"><span class="brand-wrapper"><span class="brand-emblem brand-inverse"></span><span class="brand-pastview">Past<span class="brand-view brand-inverse">View</span></span></span></a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </footer>
+        </body>
+</html>

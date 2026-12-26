@@ -1,0 +1,715 @@
+<html>
+
+<head>
+<title>Hearth Tax</title>
+
+		</head>
+
+<body class="home wp-singular page-template page-template-template-magazine page-template-template-magazine-php page page-id-15 custom-background wp-custom-logo wp-theme-merlin wp-child-theme-merlin-child">
+
+	<div id="page" class="hfeed site">
+
+		<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+
+		<header id="masthead" class="site-header clearfix">
+
+			<div id="header-top" class="header-bar-wrap">
+
+				
+	<div id="header-bar" class="header-bar clearfix">
+		
+				
+	</div>
+
+			</div>
+
+
+			<div class="header-main clearfix">
+
+				<div id="logo" class="site-branding clearfix">
+
+					<a href="https://www.hearthtax.org.uk/" class="custom-logo-link"></a>					
+			<h1 class="site-title"><a href="https://www.hearthtax.org.uk/">Hearth Tax</a></h1>
+
+
+		                    
+			<p class="site-description">Connecting History and Tax</p>
+
+
+		
+				</div>
+<div class="header-widgets clearfix">
+
+                    <aside id="black-studio-tinymce-2" class="header-widget widget_black_studio_tinymce"><div class="textwidget"><p><a href="https://www.hrblock.com/online-tax-filing/?otppartnerid=7810&amp;campaignid="></a></p>
+
+</div>
+</aside>
+				</div>
+</div>
+<nav id="main-navigation" class="primary-navigation navigation clearfix">
+				<ul id="menu-home" class="main-navigation-menu"><li id="menu-item-78" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-15 current_page_item menu-item-78"><a href="https://www.hearthtax.org.uk/">Home</a></li>
+
+<li id="menu-item-82" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-82"><a href="https://www.hearthtax.org.uk/top-resources/">Top Resources</a></li>
+
+<li id="menu-item-83" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-83"><a href="https://www.hearthtax.org.uk/write-for-us/">Write for Us</a></li>
+
+<li id="menu-item-84" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-84"><a href="https://www.hearthtax.org.uk/history/">History</a></li>
+
+<li id="menu-item-85" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-85"><a href="https://www.hearthtax.org.uk/tax/">Tax</a></li>
+
+<li id="menu-item-86" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-86"><a href="https://www.hearthtax.org.uk/property/">Property</a></li>
+
+<li id="menu-item-95" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a href="https://www.hearthtax.org.uk/contact/">Contact</a></li>
+
+</ul>			</nav></header><div id="content" class="site-content container clearfix">
+	
+	<div id="post-slider-container" class="post-slider-container clearfix">
+	
+		<div id="post-slider-wrap" class="post-slider-wrap clearfix">
+		
+			<div id="post-slider" class="post-slider zeeflexslider">
+				
+				<ul class="zeeslides">
+
+				
+	<li id="slide-658" class="zeeslide clearfix">
+
+		<div class="slide-content clearfix">
+
+			<h2 class="entry-title"><a href="https://www.hearthtax.org.uk/5-reasons-attorneys-rely-on-professional-imaging-centers/">5 Reasons Attorneys Rely on Professional Imaging Centers</a></h2>
+
+			
+			<div class="entry-meta">
+
+			<span class="meta-date"><a href="https://www.hearthtax.org.uk/5-reasons-attorneys-rely-on-professional-imaging-centers/" title="2:41 am"><time class="entry-date published updated">April 11, 2026</time></a></span><span class="meta-author"> <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+			<div class="entry-content clearfix">
+				<p>Medical images often carry more weight than a written note in court and settlement talks. Sharp scans and reliable image reads shape how an injury […]</p>
+
+ <a href="https://www.hearthtax.org.uk/5-reasons-attorneys-rely-on-professional-imaging-centers/" class="more-link">Read More</a>				
+			<a href="https://www.hearthtax.org.uk/5-reasons-attorneys-rely-on-professional-imaging-centers/" class="more-link">Read more</a>
+
+					</div>
+</div>
+
+
+	</li>
+
+
+	<li id="slide-643" class="zeeslide clearfix">
+
+		<div class="slide-content clearfix">
+
+			<h2 class="entry-title"><a>How to Care For Your Skin Post-botox Injection Sessions</a></h2>
+
+			
+			<div class="entry-meta">
+
+			<span class="meta-date"><a title="1:36 am"><time class="entry-date published updated">June 20, 2025</time></a></span><span class="meta-author"> <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+			<div class="entry-content clearfix">
+				<p>Botox injections have become a popular choice for those looking to reduce fine lines and wrinkles. While the procedure is relatively quick and straightforward, caring […]</p>
+
+ <a class="more-link">Read More</a>				
+			<a class="more-link">Read more</a>
+
+					</div>
+</div>
+
+
+	</li>
+
+
+	<li id="slide-649" class="zeeslide clearfix">
+
+		<div class="slide-content clearfix">
+
+			<h2 class="entry-title"><a href="https://www.hearthtax.org.uk/can-early-polls-predict-election-results-find-out/">Can Early Polls Predict Election Results? Find Out</a></h2>
+
+			
+			<div class="entry-meta">
+
+			<span class="meta-date"><a href="https://www.hearthtax.org.uk/can-early-polls-predict-election-results-find-out/" title="1:57 am"><time class="entry-date published updated">June 14, 2025</time></a></span><span class="meta-author"> <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+			<div class="entry-content clearfix">
+				<p>Elections are a cornerstone of democratic societies, providing citizens with the power to shape their government. As campaigns unfold, early polls often emerge as a […]</p>
+
+ <a href="https://www.hearthtax.org.uk/can-early-polls-predict-election-results-find-out/" class="more-link">Read More</a>				
+			<a href="https://www.hearthtax.org.uk/can-early-polls-predict-election-results-find-out/" class="more-link">Read more</a>
+
+					</div>
+</div>
+
+
+	</li>
+
+
+	<li id="slide-617" class="zeeslide clearfix">
+
+		<div class="slide-content clearfix">
+
+			<h2 class="entry-title"><a href="https://www.hearthtax.org.uk/why-tungsten-rings-are-ideal-for-active-lifestyles/">Why Tungsten Rings Are Ideal for Active Lifestyles</a></h2>
+
+			
+			<div class="entry-meta">
+
+			<span class="meta-date"><a href="https://www.hearthtax.org.uk/why-tungsten-rings-are-ideal-for-active-lifestyles/" title="2:00 am"><time class="entry-date published updated">June 13, 2025</time></a></span><span class="meta-author"> <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+			<div class="entry-content clearfix">
+				<p>When it comes to wedding bands or fashion rings, the material chosen can significantly impact both daily wear and durability. Tungsten rings have surged in […]</p>
+
+ <a href="https://www.hearthtax.org.uk/why-tungsten-rings-are-ideal-for-active-lifestyles/" class="more-link">Read More</a>				
+			<a href="https://www.hearthtax.org.uk/why-tungsten-rings-are-ideal-for-active-lifestyles/" class="more-link">Read more</a>
+
+					</div>
+</div>
+
+
+	</li>
+
+
+	<li id="slide-612" class="zeeslide clearfix">
+
+		<div class="slide-content clearfix">
+
+			<h2 class="entry-title"><a href="https://www.hearthtax.org.uk/can-you-use-any-flag-for-offroading-find-out-why/">Can You Use Any Flag for Offroading? Find Out Why</a></h2>
+
+			
+			<div class="entry-meta">
+
+			<span class="meta-date"><a href="https://www.hearthtax.org.uk/can-you-use-any-flag-for-offroading-find-out-why/" title="1:28 am"><time class="entry-date published updated">June 11, 2025</time></a></span><span class="meta-author"> <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+			<div class="entry-content clearfix">
+				<p>When it comes to offroading, enthusiasts often seek ways to enhance their experience and safety. One quirky accessory that frequently comes up is the flag. […]</p>
+
+ <a href="https://www.hearthtax.org.uk/can-you-use-any-flag-for-offroading-find-out-why/" class="more-link">Read More</a>				
+			<a href="https://www.hearthtax.org.uk/can-you-use-any-flag-for-offroading-find-out-why/" class="more-link">Read more</a>
+
+					</div>
+</div>
+
+
+	</li>
+
+
+	<li id="slide-624" class="zeeslide clearfix">
+
+		<div class="slide-content clearfix">
+
+			<h2 class="entry-title"><a href="https://www.hearthtax.org.uk/how-to-reduce-commuting-stress-using-shuttle-buses/">How to Reduce Commuting Stress Using Shuttle Buses</a></h2>
+
+			
+			<div class="entry-meta">
+
+			<span class="meta-date"><a href="https://www.hearthtax.org.uk/how-to-reduce-commuting-stress-using-shuttle-buses/" title="6:18 am"><time class="entry-date published updated">June 8, 2025</time></a></span><span class="meta-author"> <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+			<div class="entry-content clearfix">
+				<p>Commuting can often feel like a grind. The daily trek from home to work—or school—can be filled with frustrations. The traffic jams, crowded public transport, […]</p>
+
+ <a href="https://www.hearthtax.org.uk/how-to-reduce-commuting-stress-using-shuttle-buses/" class="more-link">Read More</a>				
+			<a href="https://www.hearthtax.org.uk/how-to-reduce-commuting-stress-using-shuttle-buses/" class="more-link">Read more</a>
+
+					</div>
+</div>
+
+
+	</li>
+
+
+	<li id="slide-630" class="zeeslide clearfix">
+
+		<div class="slide-content clearfix">
+
+			<h2 class="entry-title"><a href="https://www.hearthtax.org.uk/how-to-prep-a-garage-floor-before-epoxy-application/">How to Prep a Garage Floor Before Epoxy Application</a></h2>
+
+			
+			<div class="entry-meta">
+
+			<span class="meta-date"><a href="https://www.hearthtax.org.uk/how-to-prep-a-garage-floor-before-epoxy-application/" title="10:56 am"><time class="entry-date published updated">June 4, 2025</time></a></span><span class="meta-author"> <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+			<div class="entry-content clearfix">
+				<p>Applying epoxy to a garage floor can be a rewarding project, transforming a dull, cracked surface into a shiny, durable finish. However, before you take […]</p>
+
+ <a href="https://www.hearthtax.org.uk/how-to-prep-a-garage-floor-before-epoxy-application/" class="more-link">Read More</a>				
+			<a href="https://www.hearthtax.org.uk/how-to-prep-a-garage-floor-before-epoxy-application/" class="more-link">Read more</a>
+
+					</div>
+</div>
+
+
+	</li>
+
+
+	<li id="slide-637" class="zeeslide clearfix">
+
+		<div class="slide-content clearfix">
+
+			<h2 class="entry-title"><a href="https://www.hearthtax.org.uk/5-long-term-benefits-of-installing-epoxy-in-your-basement/">5 Long-Term Benefits of Installing Epoxy in Your Basement</a></h2>
+
+			
+			<div class="entry-meta">
+
+			<span class="meta-date"><a href="https://www.hearthtax.org.uk/5-long-term-benefits-of-installing-epoxy-in-your-basement/" title="6:30 am"><time class="entry-date published updated">June 3, 2025</time></a></span><span class="meta-author"> <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+			<div class="entry-content clearfix">
+				<p>Installing epoxy flooring in your basement is more than just a visual upgrade — it’s a long-term investment in durability and functionality. As basements are […]</p>
+
+ <a href="https://www.hearthtax.org.uk/5-long-term-benefits-of-installing-epoxy-in-your-basement/" class="more-link">Read More</a>				
+			<a href="https://www.hearthtax.org.uk/5-long-term-benefits-of-installing-epoxy-in-your-basement/" class="more-link">Read more</a>
+
+					</div>
+</div>
+
+
+	</li>
+
+
+				</ul>
+				
+			</div>
+
+			
+			<div class="post-slider-controls"></div>
+
+			
+		</div>
+
+		
+	</div>
+
+
+		
+	<section id="primary" class="content-area">
+		<main id="main" class="site-main">
+		
+					
+		
+			<div id="magazine-homepage-widgets" class="widget-area clearfix">
+
+				<div id="merlin_category_posts_grid-2" class="widget merlin_category_posts_grid">		<div class="widget-category-posts-grid widget-category-posts clearfix">
+		
+			<div class="widget-header"><h3 class="widget-title">History</h3></div>
+			
+			<div class="widget-category-posts-content">
+			
+									<div class="category-posts-grid-row medium-post-row clearfix">
+							
+						<article id="post-67" class="medium-post clearfix post-67 post type-post status-publish format-standard has-post-thumbnail hentry category-history category-tax">
+						
+							<header class="entry-header">
+			
+								<a href="https://www.hearthtax.org.uk/communities/surrey/surreytranscript.html"></a>
+
+								<h2 class="entry-title"><a href="https://www.hearthtax.org.uk/communities/surrey/surreytranscript.html">A look at Surrey’s history and today’s tax climate</a></h2>
+							
+								<div class="entry-meta">
+									<span class="meta-date"><a href="https://www.hearthtax.org.uk/communities/surrey/surreytranscript.html" title="5:39 am"><time class="entry-date published updated">October 4, 2018</time></a></span>								</div>
+</header></article>
+		
+							
+						<article id="post-46" class="medium-post clearfix post-46 post type-post status-publish format-standard has-post-thumbnail hentry category-history">
+						
+							<header class="entry-header">
+			
+								<a href="https://www.hearthtax.org.uk/history/look-at-history-income-tax-britain"></a>
+
+								<h2 class="entry-title"><a href="https://www.hearthtax.org.uk/history/look-at-history-income-tax-britain">A look at the history of Income tax in Britain</a></h2>
+							
+								<div class="entry-meta">
+									<span class="meta-date"><a href="https://www.hearthtax.org.uk/history/look-at-history-income-tax-britain" title="4:16 am"><time class="entry-date published updated">May 16, 2018</time></a></span>								</div>
+</header></article>
+		
+								</div>
+
+							
+			</div>
+
+			
+		</div>
+
+	</div>
+<div id="merlin_category_posts_boxed-2" class="widget merlin_category_posts_boxed">		<div class="widget-category-posts-boxed widget-category-posts clearfix">
+
+			<div class="widget-header"><h3 class="widget-title">Tax</h3></div>
+			
+			<div class="widget-category-posts-content">
+			
+						
+			<div class="category-posts-boxed-horizontal clearfix">
+			
+				
+					<article id="post-67" class="large-post clearfix post-67 post type-post status-publish format-standard has-post-thumbnail hentry category-history category-tax">
+
+						<a href="https://www.hearthtax.org.uk/communities/surrey/surreytranscript.html"></a>
+						
+						<div class="post-content">
+
+							<header class="entry-header">
+			
+								<h2 class="entry-title"><a href="https://www.hearthtax.org.uk/communities/surrey/surreytranscript.html">A look at Surrey’s history and today’s tax climate</a></h2>
+							
+								<div class="entry-meta">
+									<span class="meta-date"><a href="https://www.hearthtax.org.uk/communities/surrey/surreytranscript.html" title="5:39 am"><time class="entry-date published updated">October 4, 2018</time></a></span><span class="meta-author"> <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>								</div>
+</header><div class="entry-content">
+								<p>Surrey is one of the historic counties of Britain. The most striking thing about Surrey […]</p>
+
+ <a href="https://www.hearthtax.org.uk/communities/surrey/surreytranscript.html" class="more-link">Read More</a>								
+			<a href="https://www.hearthtax.org.uk/communities/surrey/surreytranscript.html" class="more-link">Read more</a>
+
+									</div>
+</div>
+
+
+					</article>
+
+				<div class="medium-posts clearfix">
+
+				
+					<article id="post-60" class="medium-post clearfix post-60 post type-post status-publish format-standard has-post-thumbnail hentry category-tax">
+
+													<a href="https://www.hearthtax.org.uk/tax/3-reasons-why-hearth-tax-was-unpopular"></a>
+						
+						<div class="medium-post-content">
+							
+							<h2 class="entry-title"><a href="https://www.hearthtax.org.uk/tax/3-reasons-why-hearth-tax-was-unpopular">3 key reasons why the hearth tax was unpopular in Britain</a></h2>
+						
+							
+							<div class="entry-meta">
+								<span class="meta-date"><a href="https://www.hearthtax.org.uk/tax/3-reasons-why-hearth-tax-was-unpopular" title="4:35 am"><time class="entry-date published updated">August 4, 2018</time></a></span>							</div>
+</div>
+
+
+					</article>
+
+				
+					<article id="post-55" class="medium-post clearfix post-55 post type-post status-publish format-standard has-post-thumbnail hentry category-tax">
+
+													<a href="https://www.hearthtax.org.uk/tax/not-just-tax-other-sources-of-revenue"></a>
+						
+						<div class="medium-post-content">
+							
+							<h2 class="entry-title"><a href="https://www.hearthtax.org.uk/tax/not-just-tax-other-sources-of-revenue">It’s not just tax, governments have other revenue sources too!</a></h2>
+						
+							
+							<div class="entry-meta">
+								<span class="meta-date"><a href="https://www.hearthtax.org.uk/tax/not-just-tax-other-sources-of-revenue" title="4:29 am"><time class="entry-date published updated">July 2, 2018</time></a></span>							</div>
+</div>
+
+
+					</article>
+
+							
+				</div>
+</div>
+
+		
+						
+			</div>
+
+			
+		</div>
+
+	</div>
+
+			</div>
+<div class="posts_total_length">
+							<div class="widget-header"><h3 class="widget-title">Latest Posts</h3></div>
+
+                <br>
+
+                                    <article id="post-658" class="post-658 post type-post status-publish format-standard has-post-thumbnail hentry category-blog">
+                            
+                            <header class="entry-header">
+                                
+                                <h1 class="entry-title">5 Reasons Attorneys Rely on Professional Imaging Centers</h1>
+                                
+                                
+			<div class="entry-meta">
+
+			<span class="meta-date">Posted on <a href="https://www.hearthtax.org.uk/5-reasons-attorneys-rely-on-professional-imaging-centers/" title="2:41 am"><time class="entry-date published updated">April 11, 2026</time></a></span><span class="meta-author"> by <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+                            </header><div class="entry-content clearfix">
+                                <p>Medical images often carry more weight than a written note in court and settlement talks. Sharp scans and reliable image reads shape how an injury is framed, how care is […]</p>
+
+ <a href="https://www.hearthtax.org.uk/5-reasons-attorneys-rely-on-professional-imaging-centers/" class="more-link">Read More</a>                                </div>
+</article>
+                                    <article id="post-643" class="post-643 post type-post status-publish format-standard has-post-thumbnail hentry category-blog">
+                            
+                            <header class="entry-header">
+                                
+                                <h1 class="entry-title">How to Care For Your Skin Post-botox Injection Sessions</h1>
+                                
+                                
+			<div class="entry-meta">
+
+			<span class="meta-date">Posted on <a title="1:36 am"><time class="entry-date published updated">June 20, 2025</time></a></span><span class="meta-author"> by <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+                            </header><div class="entry-content clearfix">
+                                <p>Botox injections have become a popular choice for those looking to reduce fine lines and wrinkles. While the procedure is relatively quick and straightforward, caring for your skin afterward is […]</p>
+
+ <a class="more-link">Read More</a>                                </div>
+</article>
+                                    <article id="post-649" class="post-649 post type-post status-publish format-standard has-post-thumbnail hentry category-blog">
+                            
+                            <header class="entry-header">
+                                
+                                <h1 class="entry-title">Can Early Polls Predict Election Results? Find Out</h1>
+                                
+                                
+			<div class="entry-meta">
+
+			<span class="meta-date">Posted on <a href="https://www.hearthtax.org.uk/can-early-polls-predict-election-results-find-out/" title="1:57 am"><time class="entry-date published updated">June 14, 2025</time></a></span><span class="meta-author"> by <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+                            </header><div class="entry-content clearfix">
+                                <p>Elections are a cornerstone of democratic societies, providing citizens with the power to shape their government. As campaigns unfold, early polls often emerge as a barometer of public sentiment. However, […]</p>
+
+ <a href="https://www.hearthtax.org.uk/can-early-polls-predict-election-results-find-out/" class="more-link">Read More</a>                                </div>
+</article>
+                                    <article id="post-617" class="post-617 post type-post status-publish format-standard has-post-thumbnail hentry category-blog">
+                            
+                            <header class="entry-header">
+                                
+                                <h1 class="entry-title">Why Tungsten Rings Are Ideal for Active Lifestyles</h1>
+                                
+                                
+			<div class="entry-meta">
+
+			<span class="meta-date">Posted on <a href="https://www.hearthtax.org.uk/why-tungsten-rings-are-ideal-for-active-lifestyles/" title="2:00 am"><time class="entry-date published updated">June 13, 2025</time></a></span><span class="meta-author"> by <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+                            </header><div class="entry-content clearfix">
+                                <p>When it comes to wedding bands or fashion rings, the material chosen can significantly impact both daily wear and durability. Tungsten rings have surged in popularity, especially among those leading […]</p>
+
+ <a href="https://www.hearthtax.org.uk/why-tungsten-rings-are-ideal-for-active-lifestyles/" class="more-link">Read More</a>                                </div>
+</article>
+                                    <article id="post-612" class="post-612 post type-post status-publish format-standard has-post-thumbnail hentry category-blog">
+                            
+                            <header class="entry-header">
+                                
+                                <h1 class="entry-title">Can You Use Any Flag for Offroading? Find Out Why</h1>
+                                
+                                
+			<div class="entry-meta">
+
+			<span class="meta-date">Posted on <a href="https://www.hearthtax.org.uk/can-you-use-any-flag-for-offroading-find-out-why/" title="1:28 am"><time class="entry-date published updated">June 11, 2025</time></a></span><span class="meta-author"> by <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+                            </header><div class="entry-content clearfix">
+                                <p>When it comes to offroading, enthusiasts often seek ways to enhance their experience and safety. One quirky accessory that frequently comes up is the flag. But not just any flag […]</p>
+
+ <a href="https://www.hearthtax.org.uk/can-you-use-any-flag-for-offroading-find-out-why/" class="more-link">Read More</a>                                </div>
+</article>
+                                    <article id="post-624" class="post-624 post type-post status-publish format-standard has-post-thumbnail hentry category-blog">
+                            
+                            <header class="entry-header">
+                                
+                                <h1 class="entry-title">How to Reduce Commuting Stress Using Shuttle Buses</h1>
+                                
+                                
+			<div class="entry-meta">
+
+			<span class="meta-date">Posted on <a href="https://www.hearthtax.org.uk/how-to-reduce-commuting-stress-using-shuttle-buses/" title="6:18 am"><time class="entry-date published updated">June 8, 2025</time></a></span><span class="meta-author"> by <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+                            </header><div class="entry-content clearfix">
+                                <p>Commuting can often feel like a grind. The daily trek from home to work—or school—can be filled with frustrations. The traffic jams, crowded public transport, and constant delays can weigh […]</p>
+
+ <a href="https://www.hearthtax.org.uk/how-to-reduce-commuting-stress-using-shuttle-buses/" class="more-link">Read More</a>                                </div>
+</article>
+                                    <article id="post-630" class="post-630 post type-post status-publish format-standard has-post-thumbnail hentry category-blog">
+                            
+                            <header class="entry-header">
+                                
+                                <h1 class="entry-title">How to Prep a Garage Floor Before Epoxy Application</h1>
+                                
+                                
+			<div class="entry-meta">
+
+			<span class="meta-date">Posted on <a href="https://www.hearthtax.org.uk/how-to-prep-a-garage-floor-before-epoxy-application/" title="10:56 am"><time class="entry-date published updated">June 4, 2025</time></a></span><span class="meta-author"> by <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+                            </header><div class="entry-content clearfix">
+                                <p>Applying epoxy to a garage floor can be a rewarding project, transforming a dull, cracked surface into a shiny, durable finish. However, before you take the plunge, proper preparation is […]</p>
+
+ <a href="https://www.hearthtax.org.uk/how-to-prep-a-garage-floor-before-epoxy-application/" class="more-link">Read More</a>                                </div>
+</article>
+                                    <article id="post-637" class="post-637 post type-post status-publish format-standard has-post-thumbnail hentry category-blog">
+                            
+                            <header class="entry-header">
+                                
+                                <h1 class="entry-title">5 Long-Term Benefits of Installing Epoxy in Your Basement</h1>
+                                
+                                
+			<div class="entry-meta">
+
+			<span class="meta-date">Posted on <a href="https://www.hearthtax.org.uk/5-long-term-benefits-of-installing-epoxy-in-your-basement/" title="6:30 am"><time class="entry-date published updated">June 3, 2025</time></a></span><span class="meta-author"> by <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+                            </header><div class="entry-content clearfix">
+                                <p>Installing epoxy flooring in your basement is more than just a visual upgrade — it’s a long-term investment in durability and functionality. As basements are prone to moisture, wear, and […]</p>
+
+ <a href="https://www.hearthtax.org.uk/5-long-term-benefits-of-installing-epoxy-in-your-basement/" class="more-link">Read More</a>                                </div>
+</article>
+                                    <article id="post-606" class="post-606 post type-post status-publish format-standard has-post-thumbnail hentry category-blog">
+                            
+                            <header class="entry-header">
+                                
+                                <h1 class="entry-title">5 Benefits of Working With a Full-service General Contractor</h1>
+                                
+                                
+			<div class="entry-meta">
+
+			<span class="meta-date">Posted on <a href="https://www.hearthtax.org.uk/5-benefits-of-working-with-a-full-service-general-contractor/" title="5:31 am"><time class="entry-date published updated">June 2, 2025</time></a></span><span class="meta-author"> by <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+                            </header><div class="entry-content clearfix">
+                                <p>Choosing the right partner for your construction or renovation project can greatly influence the outcome. A full-service general contractor plays a pivotal role in streamlining processes and ensuring quality. Here […]</p>
+
+ <a href="https://www.hearthtax.org.uk/5-benefits-of-working-with-a-full-service-general-contractor/" class="more-link">Read More</a>                                </div>
+</article>
+                                    <article id="post-589" class="post-589 post type-post status-publish format-standard has-post-thumbnail hentry category-blog">
+                            
+                            <header class="entry-header">
+                                
+                                <h1 class="entry-title">5 Fixes for Poor Water Pressure in Your Kitchen or Bathroom</h1>
+                                
+                                
+			<div class="entry-meta">
+
+			<span class="meta-date">Posted on <a href="https://www.hearthtax.org.uk/5-fixes-for-poor-water-pressure-in-your-kitchen-or-bathroom/" title="11:58 pm"><time class="entry-date published updated">May 17, 2025</time></a></span><span class="meta-author"> by <span class="author vcard"><a class="url fn n" href="https://www.hearthtax.org.uk/author/black2/" title="View all posts by Nicholas Blackburn">Nicholas Blackburn</a></span></span>
+			</div>
+
+
+		
+                            </header><div class="entry-content clearfix">
+                                <p>Experiencing low water pressure in your kitchen or bathroom can feel like a frustrating ordeal. It’s not just a nuisance; it can disrupt your daily routines, whether you’re washing dishes […]</p>
+
+ <a href="https://www.hearthtax.org.uk/5-fixes-for-poor-water-pressure-in-your-kitchen-or-bathroom/" class="more-link">Read More</a>                                </div>
+</article>
+                            </div>
+
+		</main></section><section id="secondary" class="sidebar widget-area clearfix">
+
+		<aside id="black-studio-tinymce-3" class="widget widget_black_studio_tinymce clearfix"><div class="widget-header"><h3 class="widget-title">Advertisement</h3></div>
+<div class="textwidget"><p><a href="http://libertytax.com/"></a></p>
+
+</div>
+</aside><aside id="srpw_widget-2" class="widget widget_smart_recent_entries smart_recent_posts clearfix"><div class="widget-header"><h3 class="widget-title">Recent Posts</h3></div>
+<div class="srpw-block srpw-default-style "><ul class="srpw-ul"><li class="srpw-li srpw-clearfix"><a class="srpw-img srpw-alignleft" href="https://www.hearthtax.org.uk/5-reasons-attorneys-rely-on-professional-imaging-centers/"></a><div class="srpw-content"><a class="srpw-title" href="https://www.hearthtax.org.uk/5-reasons-attorneys-rely-on-professional-imaging-centers/">5 Reasons Attorneys Rely on Professional Imaging Centers</a><div class="srpw-meta"><time class="srpw-time published">April 11, 2026</time></div>
+</div>
+</li>
+<li class="srpw-li srpw-clearfix"><a class="srpw-img srpw-alignleft"></a><div class="srpw-content"><a class="srpw-title">How to Care For Your Skin Post-botox Injection Sessions</a><div class="srpw-meta"><time class="srpw-time published">June 20, 2025</time></div>
+</div>
+</li>
+<li class="srpw-li srpw-clearfix"><a class="srpw-img srpw-alignleft" href="https://www.hearthtax.org.uk/can-early-polls-predict-election-results-find-out/"></a><div class="srpw-content"><a class="srpw-title" href="https://www.hearthtax.org.uk/can-early-polls-predict-election-results-find-out/">Can Early Polls Predict Election Results? Find Out</a><div class="srpw-meta"><time class="srpw-time published">June 14, 2025</time></div>
+</div>
+</li>
+<li class="srpw-li srpw-clearfix"><a class="srpw-img srpw-alignleft" href="https://www.hearthtax.org.uk/why-tungsten-rings-are-ideal-for-active-lifestyles/"></a><div class="srpw-content"><a class="srpw-title" href="https://www.hearthtax.org.uk/why-tungsten-rings-are-ideal-for-active-lifestyles/">Why Tungsten Rings Are Ideal for Active Lifestyles</a><div class="srpw-meta"><time class="srpw-time published">June 13, 2025</time></div>
+</div>
+</li>
+<li class="srpw-li srpw-clearfix"><a class="srpw-img srpw-alignleft" href="https://www.hearthtax.org.uk/can-you-use-any-flag-for-offroading-find-out-why/"></a><div class="srpw-content"><a class="srpw-title" href="https://www.hearthtax.org.uk/can-you-use-any-flag-for-offroading-find-out-why/">Can You Use Any Flag for Offroading? Find Out Why</a><div class="srpw-meta"><time class="srpw-time published">June 11, 2025</time></div>
+</div>
+</li>
+<li class="srpw-li srpw-clearfix"><a class="srpw-img srpw-alignleft" href="https://www.hearthtax.org.uk/how-to-reduce-commuting-stress-using-shuttle-buses/"></a><div class="srpw-content"><a class="srpw-title" href="https://www.hearthtax.org.uk/how-to-reduce-commuting-stress-using-shuttle-buses/">How to Reduce Commuting Stress Using Shuttle Buses</a><div class="srpw-meta"><time class="srpw-time published">June 8, 2025</time></div>
+</div>
+</li>
+<li class="srpw-li srpw-clearfix"><a class="srpw-img srpw-alignleft" href="https://www.hearthtax.org.uk/how-to-prep-a-garage-floor-before-epoxy-application/"></a><div class="srpw-content"><a class="srpw-title" href="https://www.hearthtax.org.uk/how-to-prep-a-garage-floor-before-epoxy-application/">How to Prep a Garage Floor Before Epoxy Application</a><div class="srpw-meta"><time class="srpw-time published">June 4, 2025</time></div>
+</div>
+</li>
+<li class="srpw-li srpw-clearfix"><a class="srpw-img srpw-alignleft" href="https://www.hearthtax.org.uk/5-long-term-benefits-of-installing-epoxy-in-your-basement/"></a><div class="srpw-content"><a class="srpw-title" href="https://www.hearthtax.org.uk/5-long-term-benefits-of-installing-epoxy-in-your-basement/">5 Long-Term Benefits of Installing Epoxy in Your Basement</a><div class="srpw-meta"><time class="srpw-time published">June 3, 2025</time></div>
+</div>
+</li>
+<li class="srpw-li srpw-clearfix"><a class="srpw-img srpw-alignleft" href="https://www.hearthtax.org.uk/5-benefits-of-working-with-a-full-service-general-contractor/"></a><div class="srpw-content"><a class="srpw-title" href="https://www.hearthtax.org.uk/5-benefits-of-working-with-a-full-service-general-contractor/">5 Benefits of Working With a Full-service General Contractor</a><div class="srpw-meta"><time class="srpw-time published">June 2, 2025</time></div>
+</div>
+</li>
+<li class="srpw-li srpw-clearfix"><a class="srpw-img srpw-alignleft" href="https://www.hearthtax.org.uk/5-fixes-for-poor-water-pressure-in-your-kitchen-or-bathroom/"></a><div class="srpw-content"><a class="srpw-title" href="https://www.hearthtax.org.uk/5-fixes-for-poor-water-pressure-in-your-kitchen-or-bathroom/">5 Fixes for Poor Water Pressure in Your Kitchen or Bathroom</a><div class="srpw-meta"><time class="srpw-time published">May 17, 2025</time></div>
+</div>
+</li>
+<li class="srpw-li srpw-clearfix"><a class="srpw-img srpw-alignleft" href="https://www.hearthtax.org.uk/understanding-water-heater-size-what-you-need-to-know/"></a><div class="srpw-content"><a class="srpw-title" href="https://www.hearthtax.org.uk/understanding-water-heater-size-what-you-need-to-know/">Understanding Water Heater Size: What You Need to Know</a><div class="srpw-meta"><time class="srpw-time published">May 7, 2025</time></div>
+</div>
+</li>
+</ul></div>
+</aside><aside id="mks_social_widget-2" class="widget mks_social_widget clearfix"><div class="widget-header"><h3 class="widget-title">Follow Us</h3></div>
+
+		
+								<ul class="mks_social_widget_ul">
+							<li><a href="https://hearthtax.tumblr.com/" title="tumblr" class="socicon-tumblr soc_rounded"><span>tumblr</span></a></li>
+
+							<li><a href="https://ello.co/hearthtax" title="Ello" class="socicon-ello soc_rounded"><span>ello</span></a></li>
+
+							<li><a href="https://medium.com/@hearthtax" title="Medium" class="socicon-medium soc_rounded"><span>medium</span></a></li>
+
+							<li><a href="https://hearthtaxblog.wordpress.com/" title="WordPress" class="socicon-wordpress soc_rounded"><span>wordpress</span></a></li>
+
+						</ul>
+		
+
+		</aside>
+	</section></div>
+<footer id="colophon" class="site-footer clearfix">
+
+    
+        <nav id="footer-links" class="footer-navigation navigation clearfix">
+            <ul id="menu-foot" class="footer-navigation-menu"><li id="menu-item-87" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-15 current_page_item menu-item-87"><a href="https://www.hearthtax.org.uk/">Home</a></li>
+
+<li id="menu-item-93" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-93"><a href="https://www.hearthtax.org.uk/top-resources/">Top Resources</a></li>
+
+<li id="menu-item-94" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-94"><a href="https://www.hearthtax.org.uk/write-for-us/">Write for Us</a></li>
+
+<li id="menu-item-89" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-89"><a href="https://www.hearthtax.org.uk/contact/">Contact</a></li>
+
+<li id="menu-item-90" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-90"><a href="https://www.hearthtax.org.uk/disclaimer/">Disclaimer</a></li>
+
+<li id="menu-item-92" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-92"><a href="https://www.hearthtax.org.uk/privacy/">Privacy</a></li>
+
+</ul>        </nav><div id="footer-text" class="site-info">
+        <span> Copyright © 2026 - Hearth Tax</span> 
+    </div>
+</footer></div>
+</body>
+</html>

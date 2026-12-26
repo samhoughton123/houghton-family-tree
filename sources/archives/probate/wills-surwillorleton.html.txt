@@ -1,0 +1,1653 @@
+<html class="no-js">
+<head>
+  <title>Wills search - Herefordshire Council</title>
+  </head>
+<body class="[ js-modal-overlay ] c-modal-overlay">
+
+      <div class="[ js-cookies-module ] [ c-cookies-module ]">
+
+        <div class="c-cookies-module__content">
+
+          <h1 class="c-cookies-module__heading">Our use of cookies</h1>
+
+          <div class="c-cookies-module__body">
+            <p>We use necessary cookies to make our site work. We’d also like to set analytics cookies to help us understand how our site is used.</p>
+
+              <p>For more information about the cookies we use, see our <a href="https://www.herefordshire.gov.uk/site-information/privacy/cookies-used-on-this-website/">cookies</a> page.</p>
+          </div>
+
+          
+
+            <div class="c-cookies-module__buttons-wrapper">
+
+              </div>
+
+          
+
+          <hr>
+
+          <h2 class="c-cookies-module__heading">Cookie settings</h2>
+
+          <div class="c-cookies-module__body">
+           
+                <p>To change cookie settings at anytime, see our <a href="https://www.herefordshire.gov.uk/site-information/privacy/cookies-settings/?ReturnUrl=/things-to-do/herefordshire-archive-and-records-centre/wills-search/#content">cookie settings</a> page.</p>
+
+          </div>
+
+          <hr>
+
+          <h2 class="c-cookies-module__heading">Necessary cookies</h2>
+
+          <div class="c-cookies-module__body">
+
+            <p>We need to use some cookies to provide essential functionality, such as, security and accessibility. These are called necessary cookies. You can disable them by changing your browser preferences, but our site might not function correctly without them.</p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+  <a href="#content" class="[ js-skip-to-content ] [ c-skip-to-content ]">Skip to main content</a>
+
+  <header class="[ js-page-header ] [ c-page-header   ]">
+    
+  <nav class="c-page-header-links">
+    <div class="c-inner-wrapper c-content-wrapper">
+      <ul class="c-page-header-links__list">
+        <li class="c-page-header-links__list-item">
+          <a href="https://my.herefordshire.gov.uk/" class="[ c-page-header-links__list-link c-page-header-links__list-link-account ] [ b-button b-button--rita b-button--medium b-button--icon ]">
+            My Account 
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+    <div class="c-top-bar">
+      <div class="c-inner-wrapper c-content-wrapper">
+        <div class="[ o-row o-row--aic ]">
+          <div class="[ o-col o-col--2 ]">
+            <a href="https://www.herefordshire.gov.uk/" class="c-top-bar__logo">
+              <picture>
+                <source>
+                </source></picture>
+            </a>
+          </div>
+          <div class="[ o-col o-col--2 ]">
+            
+              <label class="visually-hidden">Search</label>
+              
+          </div>
+        </div>
+      </div></div><picture class="c-page-banner">
+    <source>
+    <source>
+    <source>
+    <source>
+    <source>
+    </source></source></source></source></source></picture>
+
+
+
+
+  </header><nav class="[ js-breadcrumb ] [ c-breadcrumb ]">
+
+    <div class="c-inner-wrapper c-content-wrapper">
+
+      <ol class="c-breadcrumb__list">
+
+          <li class="c-breadcrumb__item">
+            <a href="https://www.herefordshire.gov.uk/" class="c-breadcrumb__link">
+              Home
+            </a>
+          </li>
+          <li class="c-breadcrumb__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/" class="c-breadcrumb__link">
+              Things to do
+            </a>
+          </li>
+          <li class="c-breadcrumb__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/" class="c-breadcrumb__link">
+              Herefordshire Archive and Records Centre
+            </a>
+          </li>
+
+        <li class="c-breadcrumb__item">
+          <span class="c-breadcrumb__current">
+            Wills search
+          </span>
+        </li>
+
+      </ol>
+
+    </div>
+
+  </nav>
+
+
+  <main id="content" class="[ js-content ] [ c-inner-wrapper ]">
+
+    
+
+  
+  <div class="[ c-soft-content-wrapper ] [ c-site-notification-wrapper ]">
+
+      <div class="c-site-notification">
+
+        <h1 id="technical-problem-with-online-forms-0" class="c-site-notification__heading">Technical problem with online forms</h1>
+
+        <div class="c-site-notification__body">
+
+          <p>We are currently experiencing a technical problem with online forms, including My Account. The issue is being investigated, and we apologise for any inconvenience caused.</p><h2>Opening times</h2><p>View the <a href="/news/2026/december/christmas-2026-opening-times/" title="Christmas 2026 opening times">Christmas 2026 opening times</a> to find out what's open when over the festive period.</p>
+
+        </div>
+
+      </div>
+
+  </div>
+
+
+
+
+  <div class="[ js-navigation-box-placeholder ] [ c-hard-header-wrapper ]">
+
+    <h1>Wills search</h1>
+
+  </div>
+
+  
+<div class="umb-block-grid">
+    
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item">
+
+
+<div class="[ c-hard-content-wrapper ]">
+
+  
+<div class="umb-block-grid__area-container">
+
+<div class="umb-block-grid__area">
+    
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item">
+
+<div class="[ js-editor s-editor ]">
+
+  <p>The wills index comprises about 77,000 entries taken from a manual listing of probate records of the Diocese of Hereford, 1428 - 1700; the Diocese of Hereford Probate Act Books 1700-1858, and Hereford Deanery Probate Act Books 1660-1858. The early probate listing includes wills (W), letters of administration (A), inventories (I) and other associated documents. Information given includes name of testator, parish, occupation and original document reference. The Act Books contain a summary record of each grant, including: the names of the testator and executor(s), the parish they were from, the value of each estate and the date of the probate grant. In some cases, all of the original documents have been lost and the Act Book holds the only surviving record of a will.</p>
+<p>Historically, the Diocese of Hereford included most of the modern county of Herefordshire, southern Shropshire and some bordering parishes in Powys, Monmouthshire, Gloucestershire and Worcestershire. Visit the <a href="https://www.hereford.anglican.org/">Diocese of Hereford website</a> for coverage of the Diocese of Hereford and Deanery of Hereford.</p>
+<p>You can order copies of wills and letters of administrations for £12 each, or four for the price of three, from the Herefordshire Archive Service's research service. Copies will be sent via email. Alternatively, we can post paper copies for which we will charge postage. To order, complete a <a href="https://my.herefordshire.gov.uk/en/AchieveForms/?form_uri=sandbox-publish://AF-Process-575710b6-3322-4cc9-8db9-df50ad1a283d/AF-Stage-5d47673c-ca58-4d72-918c-af24f9f851cf/definition.json&amp;redirectlink=%2Fen&amp;cancelRedirectLink=%2Fen&amp;consentMessage=yes">research request form</a> - remember to include details on the testator and date of probate on the form. For further information visit the <a href="/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/research-and-copying-service/">research and copying service page</a>.</p>
+<h2>Using the wills search</h2>
+<p>If you are uncertain about a name, you can use wildcards:</p>
+<ul>
+<li>'*' will match any characters</li>
+<li>'_' will match any single character</li>
+</ul>
+<p>For example, 'J_n' would match Jon but not John, and 'J*n' would match both.</p>
+<h3>Search for a will</h3>
+
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item">
+
+
+  <p class="b-form__control">
+    <label class="b-form__label">Forename</label>
+    </p>
+  <p class="b-form__control">
+    <label class="b-form__label">Surname</label>
+    </p>
+  <p class="b-form__control">
+    <label class="b-form__label">Parish</label>
+    </p>
+  <p class="b-form__control">
+    <label class="b-form__label">Executor(s) name(s)</label>
+    </p>
+  <p class="b-form__control">
+    <label class="b-form__label">Year From</label>
+    </p>
+  <p class="b-form__control">
+    <label class="b-form__label">Year To</label>
+    </p>
+  <div class="b-form__footer">
+    </div>
+
+
+  <p>Your search for [ Parish: Orleton ] returned 153 results</p>
+  <div id="results-container">
+
+      <table class="b-table" id="results-table">
+        <thead>
+          <tr>
+            <th>Type</th>
+            <th>Date of Probate</th>
+            <th>Surname</th>
+            <th>Forename</th>
+            <th>Parish</th>
+            <th>Executor(s) Name(s)</th>
+            <th>Value</th>
+            <th>Jurisdiction</th>
+            <th>Occupation</th>
+            <th>Original Reference</th>
+          </tr>
+        </thead>
+        <tbody>
+            <tr>
+              <td>W</td>
+              <td>23/08/1710</td>
+              <td>Coates</td>
+              <td>Nathaniel</td>
+              <td>Orleton</td>
+              <td>Elizabeth Coates</td>
+              <td>19.03.00</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>04/07/1710</td>
+              <td>Mathews</td>
+              <td>Evan</td>
+              <td>Orleton</td>
+              <td>Mary Phillipps</td>
+              <td>40.18.02</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>23/01/1710</td>
+              <td>Sheward</td>
+              <td>John</td>
+              <td>Orleton</td>
+              <td>Richard Sheward</td>
+              <td>344.09.00.5</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>12/12/1709</td>
+              <td>Blount</td>
+              <td>Jane</td>
+              <td>Orleton</td>
+              <td>Ann Elliott</td>
+              <td>123.08.10</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>A</td>
+              <td>08/12/1709</td>
+              <td>Mason</td>
+              <td>Richard</td>
+              <td>Orleton</td>
+              <td>Brillane Mason</td>
+              <td>30.05.02</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>10/05/1709</td>
+              <td>Farrington</td>
+              <td>John</td>
+              <td>Orleton</td>
+              <td>Richard Farrington, William Farrington, Thomas  Farrington</td>
+              <td>11.10.03</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>A</td>
+              <td>24/01/1709</td>
+              <td>Dobbyns</td>
+              <td>Henry</td>
+              <td>Orleton</td>
+              <td>Elizabeth Dobbyns</td>
+              <td>4.03.04</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>A</td>
+              <td>14/09/1708</td>
+              <td>Coates</td>
+              <td>William</td>
+              <td>Orleton</td>
+              <td>John Coates</td>
+              <td>14.14.02</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>22/03/1708</td>
+              <td>Pitt</td>
+              <td>James</td>
+              <td>Orleton</td>
+              <td>Henry Pitt, Richard Sheward, John Yapp</td>
+              <td>8.14.06</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>15/03/1707</td>
+              <td>Phillipps</td>
+              <td>Thomas</td>
+              <td>Orleton</td>
+              <td>Ann Phillipps</td>
+              <td>90.15.10</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>26/07/1706</td>
+              <td>Nott</td>
+              <td>William</td>
+              <td>Orleton</td>
+              <td>Samuel Nott</td>
+              <td>56.02.06</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>04/06/1706</td>
+              <td>Ridgeway</td>
+              <td>Thomas</td>
+              <td>Orleton</td>
+              <td>Terence Daniell</td>
+              <td>18.16.08</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>A</td>
+              <td>01/07/1704</td>
+              <td>Wellins</td>
+              <td>Edward</td>
+              <td>Orleton</td>
+              <td>Ann Wilks</td>
+              <td>19.02.10</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>22/03/1704</td>
+              <td>Farrington</td>
+              <td>Roger</td>
+              <td>Orleton</td>
+              <td>Thomas Farrington, William Farrington</td>
+              <td>19.01.11</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>22/03/1704</td>
+              <td>Baker</td>
+              <td>Phlilip</td>
+              <td>Orleton</td>
+              <td>William Baker</td>
+              <td>35.11.08</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>06/10/1702</td>
+              <td>Mason</td>
+              <td>Edward</td>
+              <td>Orleton</td>
+              <td>Ann Mason</td>
+              <td>129.04.10</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>23/09/1702</td>
+              <td>Courtney</td>
+              <td>Ann</td>
+              <td>Orleton</td>
+              <td>Henry Courtney</td>
+              <td>3.16.08</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>A</td>
+              <td>21/04/1702</td>
+              <td>Wellings</td>
+              <td>Edward</td>
+              <td>Orleton</td>
+              <td>Margery Wellings</td>
+              <td>26.03.04</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>12/08/1701</td>
+              <td>Crump</td>
+              <td>Richard</td>
+              <td>Orleton</td>
+              <td>William Crump</td>
+              <td>110.08.04</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>A</td>
+              <td>21/01/1700</td>
+              <td>Crump</td>
+              <td>Thomas</td>
+              <td>Orleton</td>
+              <td>Mary Crump</td>
+              <td>184.05.00</td>
+              <td>Diocesan</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>11/10/1698</td>
+              <td>Baldwyn</td>
+              <td>Alice</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>128/04/05</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>11/08/1698</td>
+              <td>Paine</td>
+              <td>John</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>128/02/13</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>18/09/1697</td>
+              <td>Sheward</td>
+              <td>Richard</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>125/06/05</td>
+            </tr>
+            <tr>
+              <td>A</td>
+              <td>18/10/1696</td>
+              <td>Martin/Winter</td>
+              <td>Margaret</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Spinster</td>
+              <td>124/04/07</td>
+            </tr>
+            <tr>
+              <td>A I </td>
+              <td>24/01/1695/6</td>
+              <td>Farington</td>
+              <td>Elinor</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Spinster</td>
+              <td>x7/06/19</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>08/10/1694</td>
+              <td>Sheward</td>
+              <td>Susan</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Wife</td>
+              <td>119/04/02</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>24/04/1694</td>
+              <td>PITT</td>
+              <td>MARGARET</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>118/01/26</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>19/04/1694</td>
+              <td>Cadwalader</td>
+              <td>Edward</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>118/01/08</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>10/10/1692</td>
+              <td>Hughes</td>
+              <td>Alice</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>113/05/04</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>17/11/1691</td>
+              <td>Walker</td>
+              <td>William</td>
+              <td>Eastham, Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>111/02/23</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>05/04/1690</td>
+              <td>Barnebrook</td>
+              <td>John</td>
+              <td>Stanford on Teme; Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Husbandman</td>
+              <td>107/01/04</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>20/09/1688</td>
+              <td>Lloyd</td>
+              <td>Elizabeth</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>102/03/14</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>30/01/1687</td>
+              <td>Balldwin</td>
+              <td>Abraham</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>100/02/17</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>27/10/1686</td>
+              <td>Wood</td>
+              <td>Thomas</td>
+              <td>Eastham; Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>96/01/31</td>
+            </tr>
+            <tr>
+              <td>W I </td>
+              <td>31/08/1686</td>
+              <td>Hall </td>
+              <td>John</td>
+              <td>Orleton </td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman </td>
+              <td>95/02/10</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>14/10/1684</td>
+              <td>Hughes</td>
+              <td>John</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Cooper</td>
+              <td>87/01/25</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>07/11/1683</td>
+              <td>Sowley</td>
+              <td>John</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Gentleman</td>
+              <td>82/01/25</td>
+            </tr>
+            <tr>
+              <td>AC</td>
+              <td>19/04/1683</td>
+              <td>Hints</td>
+              <td>Alice</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>79/01/19</td>
+            </tr>
+            <tr>
+              <td>AC</td>
+              <td>21/11/1682</td>
+              <td>Price</td>
+              <td>THOMAS</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>77/02/27</td>
+            </tr>
+            <tr>
+              <td>A C</td>
+              <td>06/10/1681</td>
+              <td>Wall</td>
+              <td>Elizabeth</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>72/01/05</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>27/09/1681</td>
+              <td>Cox</td>
+              <td>Stephan</td>
+              <td>Ocleton [Orleton?]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>71/02/44</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>19/07/1681</td>
+              <td>Hints</td>
+              <td>Alice</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>70/02/20</td>
+            </tr>
+            <tr>
+              <td>WI</td>
+              <td>29/03/1681</td>
+              <td>Dyrrie/Dirry</td>
+              <td>William</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>68/02/33</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>17/01/1681</td>
+              <td>Price</td>
+              <td>THOMAS</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>73/01/14</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>07/12/1680</td>
+              <td>Moore</td>
+              <td>John</td>
+              <td>Orleton, Woodside</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>67/02/16</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>22/09/1680</td>
+              <td>Wall</td>
+              <td>Elizabeth</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Spinster</td>
+              <td>66/01/23</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>13/07/1680</td>
+              <td>Cox</td>
+              <td>Stephan</td>
+              <td>Ocleton [Orleton?]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>65/02/34</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>18/05/1680</td>
+              <td>Crumpe</td>
+              <td>Joan</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>64/04/13</td>
+            </tr>
+            <tr>
+              <td>AI</td>
+              <td>18/01/1680</td>
+              <td>Davies</td>
+              <td>Martin</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>67/03/17</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>11/11/1679</td>
+              <td>Brimell</td>
+              <td>Anna</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>63/01/14</td>
+            </tr>
+            <tr>
+              <td>W I </td>
+              <td>07/10/1679</td>
+              <td>Keysall</td>
+              <td>John</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>62/04/03</td>
+            </tr>
+            <tr>
+              <td>A with W</td>
+              <td>28/03/1679</td>
+              <td>Fletcher</td>
+              <td>William</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Clerk</td>
+              <td>24/03/30</td>
+            </tr>
+            <tr>
+              <td>AC</td>
+              <td>08/11/1678</td>
+              <td>Bird</td>
+              <td>Elizabeth</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>59/02/05</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>23/06/1677</td>
+              <td>Walker</td>
+              <td>George</td>
+              <td>Eastham, Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>54/02/35</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>08/06/1677</td>
+              <td>Hints</td>
+              <td>Francis</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>54/02/09</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>10/04/1677</td>
+              <td>Jaie</td>
+              <td>William</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>53/02/16</td>
+            </tr>
+            <tr>
+              <td>Ac/R</td>
+              <td>26/02/1677</td>
+              <td>Farrington</td>
+              <td>Richard</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>56/03/43</td>
+            </tr>
+            <tr>
+              <td>A I </td>
+              <td>01/03/1676</td>
+              <td>Farrington/Tyler</td>
+              <td>Richard</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Corvisor</td>
+              <td>53/01/05</td>
+            </tr>
+            <tr>
+              <td>I A</td>
+              <td>27/07/1675</td>
+              <td>Turford</td>
+              <td>Roger</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Weaver</td>
+              <td>45/02/27</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>20/04/1675</td>
+              <td>Brampton</td>
+              <td>Elizabeth</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Spinster</td>
+              <td>44/01/33</td>
+            </tr>
+            <tr>
+              <td>A W</td>
+              <td>14/03/1675</td>
+              <td>Hopway</td>
+              <td>Margery</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>48/01/27</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>22/07/1673</td>
+              <td>Hopway</td>
+              <td>Margery</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>37/02/40</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>20/06/1673</td>
+              <td>Sheward</td>
+              <td>Richard</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>37/01/27</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>07/06/1672</td>
+              <td>Crumpe</td>
+              <td>Thomas</td>
+              <td>Orleton, Comberton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Husbandman</td>
+              <td>33/03/18</td>
+            </tr>
+            <tr>
+              <td>AC</td>
+              <td>07/06/1672</td>
+              <td>PHILLIPS</td>
+              <td>WILLIAM</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>33/03/14</td>
+            </tr>
+            <tr>
+              <td>A W I</td>
+              <td>07/07/1671</td>
+              <td>Wall</td>
+              <td>Humphrey</td>
+              <td>Orleton, Comberton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>30/01/02</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>26/05/1671</td>
+              <td>PHILLIPS</td>
+              <td>WILLIAM</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>29/01/49</td>
+            </tr>
+            <tr>
+              <td>W I </td>
+              <td>28/03/1670</td>
+              <td>Fletcher</td>
+              <td>Susanna</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>24/03/31</td>
+            </tr>
+            <tr>
+              <td>AC</td>
+              <td>23/11/1669</td>
+              <td>Price</td>
+              <td>WILLIAM</td>
+              <td>Comberton, Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>23/02/28</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>29/06/1669</td>
+              <td>Blount</td>
+              <td>Ann</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>21/03/31</td>
+            </tr>
+            <tr>
+              <td>W I </td>
+              <td>31/05/1669</td>
+              <td>Fletcher</td>
+              <td>William</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Clerk</td>
+              <td>21/02/32</td>
+            </tr>
+            <tr>
+              <td>W I </td>
+              <td>26/02/1669/70</td>
+              <td>Hall </td>
+              <td>Edward</td>
+              <td>Orleton </td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman </td>
+              <td>24/02/19</td>
+            </tr>
+            <tr>
+              <td>W I </td>
+              <td>29/01/1669</td>
+              <td>Hall </td>
+              <td>Margaret</td>
+              <td>Orleton </td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Spinster </td>
+              <td>21/06/32</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>09/05/1668</td>
+              <td>Price</td>
+              <td>WILLIAM</td>
+              <td>Comberton, Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Craftsman</td>
+              <td>19/03/02</td>
+            </tr>
+            <tr>
+              <td>A I</td>
+              <td>01/04/1668</td>
+              <td>Smeethes</td>
+              <td>William</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>17/03/01</td>
+            </tr>
+            <tr>
+              <td>A I </td>
+              <td>25/09/1666</td>
+              <td>Nott </td>
+              <td>William</td>
+              <td>Eastham (Orleton)</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Weaver </td>
+              <td>11/04/19</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>31/08/1666</td>
+              <td>Price</td>
+              <td>RICHARD</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>11/03/09</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>01/03/1666</td>
+              <td>Yapp</td>
+              <td>John</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>13/02/01</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>27/04/1665</td>
+              <td>Crumpe</td>
+              <td>William</td>
+              <td>Orleton, Comberton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>07/02/27</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>1662</td>
+              <td>Howton</td>
+              <td>William</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>59/02/15</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>1648</td>
+              <td>Low</td>
+              <td>William</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Weaver</td>
+              <td>57/03/09</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1646</td>
+              <td>Howton</td>
+              <td>Edmund</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>57/01/07</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1644</td>
+              <td>Wall</td>
+              <td>Thomas</td>
+              <td>Camberton, Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Gentleman</td>
+              <td>56/02/08</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>1644</td>
+              <td>Brimell/Brymmell</td>
+              <td>Henry</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>56/02/79</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1642</td>
+              <td>Brimeld/Brymeld/Brymell</td>
+              <td>Simon</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>55/01/47</td>
+            </tr>
+            <tr>
+              <td>W I</td>
+              <td>1640</td>
+              <td>Coates</td>
+              <td>William</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Tailor</td>
+              <td>53/01/103</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1640</td>
+              <td>Turford</td>
+              <td>Richard</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Weaver</td>
+              <td>53/01/21</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1639</td>
+              <td>Wedgewood</td>
+              <td>Richard</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>52/03/01</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1639</td>
+              <td>PITT</td>
+              <td>ANN</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>51/03/36</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1638</td>
+              <td>Keysall</td>
+              <td>Margerie</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>50/01/38</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>12/03/1637</td>
+              <td>Chadd</td>
+              <td>Edmund</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>49/03/35</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1637</td>
+              <td>Griffiths</td>
+              <td>Elinor</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Spinster</td>
+              <td>49/02/03</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1636</td>
+              <td>Yapp</td>
+              <td>Edward</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yeoman</td>
+              <td>48/01/17</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1636</td>
+              <td>Stephens</td>
+              <td>John</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>48/03/23</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1636</td>
+              <td>Beman</td>
+              <td>Howell</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>48/03/27</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1632</td>
+              <td>Greenley</td>
+              <td>Ann</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow</td>
+              <td>41/04/43</td>
+            </tr>
+            <tr>
+              <td>W </td>
+              <td>1631/2</td>
+              <td>Haycocks </td>
+              <td>Margaret</td>
+              <td>Orleton </td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Widow </td>
+              <td>41/04/12</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>06/09/1630</td>
+              <td>Cheese</td>
+              <td>Richard</td>
+              <td>Orleton/orheton [?]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>40/01/09</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1630</td>
+              <td>Brimell</td>
+              <td>Edward</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Husbandman</td>
+              <td>39/04/26</td>
+            </tr>
+            <tr>
+              <td>W</td>
+              <td>1630</td>
+              <td>Keysall</td>
+              <td>John</td>
+              <td>Orleton</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>39/04/36</td>
+            </tr>
+        </tbody>
+      </table>
+  </div>
+  <ul class="c-pagination c-page-pagination__list c-pagination__list">
+
+          <li class="c-pagination__item">
+            <a href="/things-to-do/herefordshire-archive-and-records-centre/wills-search/?forename=&amp;surname=&amp;parish=Orleton&amp;executornames=&amp;from=1590&amp;to=1710&amp;submit=Submit&amp;resultsperpage=100&amp;offset=0#results-container" class="c-pagination__link is-active">
+              1
+            </a>
+          </li>
+          <li class="c-pagination__item">
+            <a href="/things-to-do/herefordshire-archive-and-records-centre/wills-search/?forename=&amp;surname=&amp;parish=Orleton&amp;executornames=&amp;from=1590&amp;to=1710&amp;submit=Submit&amp;resultsperpage=100&amp;offset=100#results-container" class="c-pagination__link ">
+              2
+            </a>
+          </li>
+
+        <li class="c-pagination__item">
+          <a href="/things-to-do/herefordshire-archive-and-records-centre/wills-search/?forename=&amp;surname=&amp;parish=Orleton&amp;executornames=&amp;from=1590&amp;to=1710&amp;submit=Submit&amp;resultsperpage=100&amp;offset=100#results-container" class="c-pagination__link">
+            Next
+          </a>
+        </li>
+    </ul>
+  <div id="results-per-page-container" class="results-per-page-buttons">
+    <a href="/things-to-do/herefordshire-archive-and-records-centre/wills-search/?forename=&amp;surname=&amp;parish=Orleton&amp;executornames=&amp;from=1590&amp;to=1710&amp;submit=Submit&amp;resultsperpage=25#results-container" class="b-button b-button--crimson">
+      25 Results per page
+    </a>
+    <a href="/things-to-do/herefordshire-archive-and-records-centre/wills-search/?forename=&amp;surname=&amp;parish=Orleton&amp;executornames=&amp;from=1590&amp;to=1710&amp;submit=Submit&amp;resultsperpage=50#results-container" class="b-button b-button--crimson">
+      50 Results per page
+    </a>
+    <a href="/things-to-do/herefordshire-archive-and-records-centre/wills-search/?forename=&amp;surname=&amp;parish=Orleton&amp;executornames=&amp;from=1590&amp;to=1710&amp;submit=Submit&amp;resultsperpage=100#results-container" class="b-button b-button--crimson">
+      100 Results per page
+    </a>
+  </div>
+
+
+</div>
+</div>
+
+</div>
+
+<div class="umb-block-grid__area">
+    
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item">
+
+  <nav class="[ js-navigation-box ] [ c-navigation-box ]">
+
+    <h2 id="pages-in-heading" class="c-navigation-box__heading">In this section</h2>
+
+    <ul id="navigation-box" class="[ js-navigation-box-list c-navigation-box__list ]">
+
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/" class="c-navigation-box__link">
+              About Herefordshire Archive and Records Centre
+            </a>
+          </li>
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/family-history-research/" class="c-navigation-box__link">
+              Family history research
+            </a>
+          </li>
+          <li class="c-navigation-box__item is-active">
+            <span class="c-navigation-box__link is-active">
+              <strong class="visually-hidden">You are here:</strong>
+              Wills search
+            </span>
+          </li>
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/the-rotherwas-rof-front-line-duty-project/" class="c-navigation-box__link">
+              The Rotherwas ROF Front Line Duty Project
+            </a>
+          </li>
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/herefordshire-archive-index-search/" class="c-navigation-box__link">
+              Herefordshire Archive index search
+            </a>
+          </li>
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/researching-house-history/" class="c-navigation-box__link">
+              Researching house history
+            </a>
+          </li>
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/archive-service-library-catalogue-search/" class="c-navigation-box__link">
+              Archive Service Library Catalogue Search
+            </a>
+          </li>
+          <li class="c-navigation-box__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/herefordshire-prison-register-index-1849-1915/" class="c-navigation-box__link">
+              Herefordshire prison register index, 1849 -1915
+            </a>
+          </li>
+
+    </ul>
+
+  </nav>
+        </div>
+</div>
+
+</div>
+</div>
+
+
+</div>
+        </div>
+</div>
+
+</div>
+
+
+
+  
+
+  
+  
+
+
+
+
+
+  </main>
+
+  <footer class="[ js-page-footer ] [ c-page-footer ]">
+    <div class="c-inner-wrapper c-content-wrapper c-page-footer__grid">
+      <h2 class="visually-hidden">Site information</h2>
+
+      <nav class="c-page-footer__social">
+        <ul class="c-page-footer__social-list">
+          <li class="c-page-footer__social-list-item">
+            <a class="[ c-page-footer__social-list-link c-page-footer__social-list-link--facebook ]" href="https://www.facebook.com/hfdscouncil" title="Find us on Facebook"><span class="o-icon c-icon--social c-icon--social-facebook-white-32"></span><span class="visually-hidden">Find us on Facebook - opens in a new window</span></a>
+          </li>
+          <li class="c-page-footer__social-list-item">
+            <a class="[ c-page-footer__social-list-link c-page-footer__social-list-link--x ]" href="https://x.com/HfdsCouncil" title="Follow us on X"><span class="o-icon c-icon--social c-icon--social-x-white-32"></span><span class="visually-hidden">Follow us on X - opens in a new window</span></a>
+          </li>
+          <li class="c-page-footer__social-list-item">
+            <a class="[ c-page-footer__social-list-link c-page-footer__social-list-link--instagram ]" href="https://www.instagram.com/hfdscouncil/" title="Follow us on Instagram"><span class="o-icon c-icon--social c-icon--social-instagram-white-32"></span><span class="visually-hidden">Follow us on Instagram - opens in a new window</span></a>
+          </li>
+          <li class="c-page-footer__social-list-item">
+            <a class="[ c-page-footer__social-list-link c-page-footer__social-list-link--whatsapp ]" href="https://whatsapp.com/channel/0029VbAySmX7j6g42jl2U81C" title="Join our group on WhatsApp"><span class="o-icon c-icon--social c-icon--social-whatsapp-white-32"></span><span class="visually-hidden">Join our group on WhatsApp - opens in a new window</span></a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="c-page-footer__content">
+
+        
+  <nav class="c-page-footer__links">
+
+    <h2 class="visually-hidden">Links</h2>
+
+    <ul class="c-page-footer__links-list">
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/terms/" class="c-page-footer__links-list-link">
+              Terms 
+            </a>
+          </li>
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/privacy/" class="c-page-footer__links-list-link">
+              Privacy 
+            </a>
+          </li>
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/disclaimer/" class="c-page-footer__links-list-link">
+              Disclaimer 
+            </a>
+          </li>
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/copyright/" class="c-page-footer__links-list-link">
+              Copyright 
+            </a>
+          </li>
+          <li class="c-page-footer__links-list-item">
+            <a href="https://my.herefordshire.gov.uk/en/AchieveForms/?form_uri=sandbox-publish://AF-Process-b58dc5d6-dc7c-49a3-ad39-dbb1d63fa370/AF-Stage-2e98c314-0d0b-4839-bd78-132aa061d5ae/definition.json&amp;redirectlink=%2Fen&amp;cancelRedirectLink=%2Fen&amp;consentMessage=yes" class="c-page-footer__links-list-link">
+              Feedback 
+            </a>
+          </li>
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/accessibility/" class="c-page-footer__links-list-link">
+              Accessibility 
+            </a>
+          </li>
+          <li class="c-page-footer__links-list-item">
+            <a href="/your-council/contact-us/" class="c-page-footer__links-list-link">
+              Contact us 
+            </a>
+          </li>
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-map/" class="c-page-footer__links-list-link">
+              Sitemap 
+            </a>
+          </li>
+
+    </ul>
+
+  </nav>
+
+
+        <p class="c-page-footer__content-text">All content © Herefordshire Council. All Rights Reserved.</p>
+
+      </div>
+
+      <div class="c-footer__logo">
+        <a href="https://www.herefordshire.gov.uk/" class="identity__link" title="Herefordshire Council Home Page">
+          <picture>
+            <source>
+            </source></picture>
+          <span class="visually-hidden">Herefordshire Council</span>
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+  
+  </body>
+</html>

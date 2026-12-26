@@ -1,0 +1,1338 @@
+<html>
+<head>
+<title> Warwickshire List - BMD - Index</title>
+
+</head>
+
+<body>
+<basefont>
+
+
+
+
+<h1><font>
+
+Births, Marriages, and Deaths <br>
+
+in Warwickshire.
+
+<br>
+
+<a>Click to refresh the page</a>
+<br>
+
+</font></h1>
+
+
+<font> 
+</font><center>
+This page links to listings extracted from parish records for Warwickshire. <br>
+
+<br>
+
+(additional transcriptions gratefully accepted !)
+<br>
+
+<br>
+
+<br>
+
+
+
+
+	<a href="/warwick/bmd/Barton_baptisms_1813-1853.html">Barton-on-the-Heath Baptisms 1813-1853</a><td><br>
+
+	<a href="/warwick/bmd/Bidford-on-Avon%20Baptisms%201880%20-%201812.html">Bidford-on-Avon Baptisms 1880 - 1812</a></td><td><br>
+
+	<a href="/warwick/bmd/Birdingbury%20banns%201754-1812.html">Birdingbury Banns 1754-1812</a></td><td><br>
+
+	<a href="/warwick/bmd/Bourton-on-Dunsmore%20burials_1763-1784.html">Bourton-on-Dunsmore Burials 1763-1784</a></td><td><br>
+
+	<a href="/warwick/bmd/Brinklow%20banns%201824-1840.html">Brinklow Banns 1824-1840</a></td><td> <br>
+
+	<a href="/warwick/bmd/Clifton_u_Dunsmore_baptisms_1837-1842.html">Clifton-upon-Dunsmore Baptisms 1837-1842</a><br>
+
+	<a href="/warwick/bmd/Compton_wynyates_baptisms_1683-1812.html">Compton Wynyates Baptisms 1683-1812</a><br>
+
+	<a href="/warwick/bmd/Compton_wynyates_marriages_1713-1774.html">Compton Wynyates Marriages 1713-1774</a></td><td><br>
+
+	<a href="/warwick/bmd/Compton_wynyates_marriages_1856-1893.html">Compton Wynyates Marriages 1856-1893</a></td><td><br>
+
+	<a href="/warwick/bmd/Compton_wynyates_burials_1698-1812.html">Compton Wynyates Burials 1698-1812</a></td><td> <br>
+
+	<a href="/warwick/bmd/Grandborough%20Baptisms%201682%20(from%20Burials).html">Grandborough Baptisms 1682 (found in Burial records)</a></td><td><br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1678-91.html">Grandborough burials - 1678-1691</a></td><td><br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1692-1708.html">Grandborough burials - 1692-1708</a></td><td>&gt;<br>
+	
+	<a href="/warwick/bmd/Grandborough_burials_1709-1716.html">Grandborough burials - 1709-1716</a></td><td><br>
+	
+	<a href="/warwick/bmd/Grandborough_burials_1717-1727.html">Grandborough burials - 1717-1727</a></td><td><br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1728-1733.html">Grandborough burials - 1728-1733</a></td><td><br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1734-1743.html">Grandborough burials - 1734-1743</a></td><td><br>
+	
+	<a href="/warwick/bmd/Grandborough_burials_1743-1753.html">Grandborough burials - 1743-1753</a></td><td>	<br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1754-1761.html">Grandborough burials - 1754-1761</a>	<br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1760-1769.html">Grandborough burials - 1760-1769</a>	<br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1770-1779.html">Grandborough burials - 1770-1779</a>	<br>
+	
+	<a href="/warwick/bmd/Grandborough_burials_1780-1789.html">Grandborough burials - 1780-1789</a>	<br>
+	
+	<a href="/warwick/bmd/Marton_banns1755-1810.html">Marton Banns 1755-1810</a></td><td><br>
+
+	<a href="/warwick/bmd/Marton_Marriages_1755-1812.html">Marton Marriages 1755 - 1812</a><br>
+
+	<a href="/warwick/bmd/Napton%20Marriages_1768-1812.html">Napton Marriages 1768-1812</a></td><td><br>
+
+	<a href="/warwick/bmd/Napton_burials_1813-1841.html">Napton Burials 1813-1841</a></td><td><br>
+
+	<a href="/warwick/bmd/Oxhill_marriages_1755-1812.html">Oxhill Marriages 1755 - 1812</a></td><td><br>
+
+	<a href="/warwick/bmd/Rugby%20St%20Andrews_Banns_1754-1765.html">Rugby St Andrews Banns_1754-1765</a></td><td><br>
+	
+	<a href="/warwick/bmd/Rugby%20St%20Andrews_Banns_1766-1783.html">Rugby St Andrews Banns_1766-1783</a></td><td><br>
+	
+	<a href="/warwick/bmd/Rugby%20St%20Andrews_Marriages_1754-1766.html">Rugby St Andrews Marriages_1754-1766</a></td><td><br>
+	
+	<a href="/warwick/bmd/Rugby%20St%20Andrews_Marriages_1767-1783.html">Rugby St Andrews Marriages_1767-1783</a></td><td><br>
+	
+	<a href="/warwick/bmd/Rugby%20St%20Matthews_Marriages_1868-1880.html">Rugby St Matthews Marriages_1868-1880</a></td><td><br>
+
+	<a href="/warwick/bmd/Rugby%20St%20Matthews_Marriages_1881-1884.html">Rugby St Matthews Marriages_1881-1884</a></td><td><br>
+
+	<a href="/warwick/bmd/Wappenbury%20Marriages_1754-1811.html">Wappenbury Marriages 1754 - 1811</a></td><td><br>
+
+	<a href="/warwick/bmd/Wolfhamcote%20Marriages_1621-1754.html">Wolfhamcote Marriages 1621-1754</a></td><td><br>
+
+	
+
+
+	
+<br>
+		
+<br>
+ <br>
+
+
+<a href="/warwick/bmd/Parish_Registers.html">A Review of the History of Parish Registers in UK</a>
+ 
+ <br>
+
+ 
+<br>
+
+<br>
+
+<br>
+
+
+
+
+<table>
+<tr><td>
+<font><b>Location</b></font></td><td><font><b>Births/Christenings</b> </font></td><td>
+<font><b>Banns/Marriages</b></font></td><td><font><b>Deaths/Burials</b> </font></td>
+
+</tr>
+<tr><td><b>
+
+Alcester </b>Presbytarian Old Chapel </td><td>
+	<a href="/warwick/bmd/Alcester_old_chapel_presb_baptisms%201774-1836.html">Baptisms 1774 - 1836</a></td><td>
+	  </td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+Ansley, </b> St Lawrence </td><td> 
+	<a href="/warwick/bmd/Ansley_baptisms_1780-1812.html">Baptisms 1780 - 1812</a></td><td>
+	<a href="/warwick/bmd/ansley_banns.html">Banns 1754 - 1878</a><br>
+
+	<a href="/warwick/bmd/Ansley_Marriages_1754-1822.html">Marriages 1754 - 1822</a></td><td>
+	<a href="/warwick/bmd/Ansley_burials_1698-1812.html">Burials 1694 - 1812</a><br>
+
+	<a href="/warwick/bmd/Ansley_burials_1813-1877.html">Burials 1813 - 1877</a></td>
+
+</tr>
+<tr><td><b>
+
+Anstey, </b>St James  </td><td> 
+	  </td><td>
+	<a href="/warwick/bmd/Anstey_marriages_1591-1812.html">Marriages 1591 - 1812</a></td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+Arley, </b>St Wilfred</td><td> 
+	<a href="/warwick/bmd/arley_baptisms_1813-1880.html">Baptisms 1813-1880</a></td><td>
+	<a href="/warwick/bmd/Arley_Marriages_1754-1849.html">Marriages 1754-1849</a><br>
+
+	<a href="/warwick/bmd/arley_banns.html">Banns 1813-53</a></td><td>
+	<a href="/warwick/bmd/arley_burials_1767-1891.html">Burials 1767-1891</a></td>
+
+</tr>
+<tr><td><b>
+
+Ashow, </b>Assumption of our Lady</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Ashow_burials_1733-1800.html">Burials 1733-1800</a><br>
+
+	<a href="/warwick/bmd/Ashow_burials_1813-1839.html">Burials 1813-1839</a></td>
+
+</tr>
+<tr><td><b>
+
+
+Atherstone,</b> St Mary</td><td> 
+	<a href="/warwick/bmd/atherstone_bapt_surnames.html">Baptisms 1875-1914</a></td><td>
+	<a href="/warwick/bmd/atherstone_marr_1899-1908.html">Marriages 1899-1908</a></td><td>
+	<a href="/warwick/bmd/atherstone_burials_1875-1902.html">Burials 1875-1902</a></td>
+
+</tr>
+<tr><td><b>
+
+Atherstone,</b> Other denominations </td><td> 
+	<a href="/warwick/bmd/Atherstone_ind_baptisms%201796-1837.html">Ind. Chapel Baptisms 1796-1837</a> <br>
+
+	<a href="/warwick/bmd/Atherstone_presb_baptisms%201765-1794.html">Presbyterian Baptisms 1765-1794</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+
+Atherstone-on-Stour,</b> St Mary </td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Atherstone_stour_st_mary_marriages_1611-1810.html">Marriages 1611-1810</a></td><td>
+	<a href="/warwick/bmd/Atherstone_stour_st_mary_burials_1814-1865.html">Burials 1814-1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Attleborough,</b> Holy Trinity</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Attleborough_burials_1842-1927.html">Burials 1842-1924</a></td>
+
+</tr>
+<tr><td><b>
+
+Avon Dassett,</b> St John the Baptist</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Avon_dassett_burials_1815-1865.html">Burials 1815-1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Baddesley Clinton,</b> St Michael</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Baddesley_clinton_burials_1813-1865.html">Burials 1813-1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Baddesley Ensor, </b>Independent Chapel</td><td> 
+	<a href="/warwick/bmd/Baddesley_ensor_ind_baptisms%201801-1836.html">Baptisms 1801-1836</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Barton-on-the-Heath, </b>St Lawrence</td><td> 
+	<a href="/warwick/bmd/Barton_baptisms_1813-1853.html">Baptisms 1813-1853</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Bearley,</b> St Mary the Virgin</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Bearley_burials_1813-1865.html">Burials 1813-1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Bedworth,</b> All Saints </td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Bedworth_marriage_index%201756-1812.html">Marriages 1756-1812</a> <br>
+</td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Bedworth,</b> Independent Chapel</td><td> 
+	<a href="/warwick/bmd/Bedworth_ind_bapt_1688-1836.html">Baptisms 1688-1836</a></td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Bedworth_ind_burials_1820-1837.html">Burials 1820-1837</a></td>
+
+</tr>
+<tr><td><b>
+
+Bentley,</b> St John</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Bentley_burials_1838-1865.html">Burials 1838-1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Bidford-on-Avon,</b> St Laurence</td><td> 
+	<a href="/warwick/bmd/Bidford-on-Avon%20Baptisms%201880%20-%201812.html">Baptisms 1880 - 1812</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+
+Birdingbury,</b> St Leonard</td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Birdingbury%20banns%201754-1812.html">Banns 1754-1812</a><br>
+
+	<a href="/warwick/bmd/Birdingbury_st_leonard_marriages_1755-1812.html">Marriages 1755-1812</a><br>
+
+	<a href="/warwick/bmd/Birdingbury_Marriages_1814-1836.html">Marriages 1814-1836</a></td><td>
+	<a href="/warwick/bmd/Birdingbury_burials_1813-1865.html">Burials 1813-1865</a></td>
+</tr>
+<tr><td><b>
+
+Birmingham, Hockley,</b> All Saints </td><td> 
+	<a href="/warwick/bmd/hockley_all_saints_baptisms_1830-1851.html">Baptisms 1830-1851</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Birmingham, Hockley,</b> St George </td><td> 
+	<a href="/warwick/bmd/hockley_baptisms_1823-1840.html">Baptisms 1823-1840</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Birmingham, Moor Street,</b> Unitarian Chapel</td><td> 
+	<a href="/warwick/bmd/Birmingham_moor_st_bapt_1734-53.html">Baptisms 1734-1753</a><br>
+
+	<a href="/warwick/bmd/Birmingham_moor_st_bapt_1754-1840.html">Baptisms 1754-1840</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Birmingham, Paradise St.,</b> Independent Chapel </td><td> 
+	<a href="/warwick/bmd/Birmingham_paradise_st_chapel_bapt_1789-1813.html">Baptisms 1789-1813</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Birmingham,</b> Old Meeting House</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Birmingham_old_meet_burials_1807-1858.html">Burials 1807-1858</a></td>
+
+</tr>
+<tr><td><b>
+
+Bishops Itchington,</b> St Michael</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Bishops_itchington_burials_1698-1812.html">Burials 1698-1812</a><br>
+
+	<a href="/warwick/bmd/Bishops_itchington_burials_1813-1837.html">Burials 1813-1837</a></td>
+
+</tr>
+<tr><td><b>
+
+Bishops Tachbrook,</b> St Chad</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Bishops_tachbrook_burials_1740-1812.html">Burials 1740-1812</a></td>
+
+</tr>
+<tr><td><b>
+
+Bishopton,</b> St Peter</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Bishopton_burials_1844-1865.html">Burials 1844-1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Brinklow,</b> St John the Baptist</td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Brinklow%20banns%201824-1840.html">Banns 1824-1840</a></td><td>
+	<a href="/warwick/bmd/Brinklow_burials_1813-1852.html">Burials 1813-1852</a></td>
+
+</tr>
+<tr><td><b>
+
+Brownsover,</b> St Michael</td><td> 
+	  </td><td>
+	<a href="/warwick/bmd/Brownsover_st_michael_marriages_1813-96.html">Marriages 1813-1900</a></td><td>
+	<a href="/warwick/bmd/Brownsover_st_michael_burials_1813-1916.html">Burials 1813-1916</a></td>
+
+</tr>
+<tr><td><b>
+
+Bourton-on-Dunsmore,</b> St Peter </td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Bourton_on_D_Marriages_1813-36.html">Marriages 1813-1836</a></td><td>
+	<a href="/warwick/bmd/Bourton-on-Dunsmore%20burials_1763-1784.html">Burials 1763-1784</a></td>
+
+</tr>
+<tr><td><b>
+
+Budbrooke,</b> St Michael</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Budbrooke_burials_1702-1812.html">Burials 1702-1812</a></td>
+
+</tr>
+<tr><td><b>
+
+Burmington,</b> St Nicholas &amp; St Barnabas</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Burmington_burials_1725-1812.html">Burials 1725-1812</a><br>
+
+	<a href="/warwick/bmd/Burmington_burials_1813-1865.html">Burials 1813-1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Burton Hastings,</b> St Botolph</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Burton_hastings_burials_1813-1865.html">Burials 1813-1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Charlecote,</b> St Leonard</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Charlecote_burials_1813-1865.html">Burials 1813-1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Chilvers Coton,</b> All Saints </td><td> 
+	<a href="/warwick/bmd/Chilvers_Coton_bapt_index%201878-1902.html">Baptisms 1878-1902</a></td><td>
+	<a href="/warwick/bmd/Chilvers_Coton_marriage_index%201876-84.html">Marriages 1876-1884</a> <br>
+</td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Church Lawford,</b> St Peter </td><td> 
+	<a href="/warwick/bmd/Church_Lawford_baptisms_1813-1900.html">Baptisms 1813-1900</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Claverdon,</b> St Michael and All Angels</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Claverdon_burials_1813-1865.html">Burials 1813-1865</a></td>
+
+</tr>
+<tr><td><b>
+
+
+
+Clifton-upon-Dunsmore,</b> St Mary</td><td> 
+	<a href="/warwick/bmd/Clifton_u_Dunsmore_baptisms_1837-1842.html">Baptisms 1837-1842</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+
+
+Combroke,</b> St Mary and St Margaret</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Combroke_burials_1813-1865.html">Burials 1813-1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Compton Verney,</b> Extra Parochial</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Compton_verney_burials_1852-1923.html">Burials 1852-1823</a></td>
+
+</tr>
+<tr><td><b>
+
+Compton Wynyates,</b> St Mary Magdalene </td><td> 
+	<a href="/warwick/bmd/Compton_wynyates_baptisms_1683-1812.html">Baptisms 1683-1812</a></td><td>
+	<a href="/warwick/bmd/Compton_wynyates_marriages_1713-1774.html">Marriages 1713-1774</a><br>
+
+		<a href="/warwick/bmd/Compton_wynyates_marriages_1856-1893.html">Marriages 1856-1893</a></td><td>
+	<a href="/warwick/bmd/Compton_wynyates_burials_1698-1812.html">Burials 1698-1812</a></td>
+	
+
+</tr>
+<tr><td><b>
+
+Coughton,</b> St Peter <br>
+<font>(Partial - Clark and possible relatives only)</font></td><td> 
+	<a href="/warwick/bmd/Coughton_baptisms_1737-1900.html">Baptisms 1737-1900</a></td><td>
+	<a href="/warwick/bmd/Coughton_marriages_1742-1900.html">Marriages 1742-1900</a></td><td>
+	<a href="/warwick/bmd/Coughton_burials_1741-1931.html">Burials 1741-1931</a></td>
+
+</tr>
+<tr><td><b>
+
+Coventry, </b>All Saints  </td><td>
+
+	<a href="/warwick/bmd/Coventry_All_Saints_baptisms_index%201869-1891.html">Baptisms 1869-1891</a><br>
+
+	<a href="/warwick/bmd/Coventry_All_Saints_baptisms_index%201891-1903.html">Baptisms 1891-1903</a> </td><td>
+	 </td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+Coventry, </b>St John the Baptist </td><td> 
+
+	<a href="/warwick/bmd/Coventry_St_John_baptisms_index%201865-1884.html">Baptisms 1865-1884</a> <br>
+
+	<a href="/warwick/bmd/Coventry_St_John_baptisms_index%201896-1904.html">Baptisms 1896-1904</a> <br>
+
+	<a href="/warwick/bmd/Coventry_St_John_baptisms_index%201905-1908.html">Baptisms 1905-1908</a> </td><td>
+	<a href="/warwick/bmd/Coventry_St_John_marriage_index%201877-1884.html">Marriages 1877-1884</a> <br>
+
+	<a href="/warwick/bmd/Coventry_St_John_marriage_index%201884-1887.html">Marriages 1884-1887</a> <br>
+
+	<a href="/warwick/bmd/Coventry_St_John_marriage_index%201888-1901.html">Marriages 1888-1901</a> </td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+	
+Coventry, </b>St Mark </td><td> 
+	<a href="/warwick/bmd/Coventry_St_Mark_baptisms_index%201869-80.html">Baptisms 1869-1880</a><br>
+
+	<a href="/warwick/bmd/Coventry_St_Mark_baptisms_index%201880-88.html">Baptisms 1880-1888</a><br>
+
+	<a href="/warwick/bmd/Coventry_St_Mark_baptisms_index%201888-94.html">Baptisms 1888-1894</a><br>
+
+	<a href="/warwick/bmd/Coventry_St_Mark_baptisms_index%201895-99.html">Baptisms 1895-1899</a><br>
+
+	<a href="/warwick/bmd/Coventry_St_Mark_baptisms_index%201899-1904.html">Baptisms 1899-1904</a></td><td>
+	<a href="/warwick/bmd/Coventry_St_Mark_marriages_index%201869-1899.html">Marriages 1869-1899</a><br>
+
+	<a href="/warwick/bmd/Coventry_St_Mark_marriages_index%201899-1905.html">Marriages 1899-1905</a></td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+Coventry, </b>St Michael and All Angels</td><td> 
+	<a href="/warwick/bmd/Coventry_St_Michael_baptisms_index%201880-86.html">Baptisms 1880-1886</a><br>
+
+	<a href="/warwick/bmd/Coventry_St_Michael_baptisms_index%201886-92.html">Baptisms 1886-1892</a></td><td>
+	<a href="/warwick/bmd/Coventry/st_m_coventry_marriages_index_1838-46.html">Marriages 1838-1846</a><br>
+
+	<a href="/warwick/bmd/Coventry/st_m_coventry_marriages_index_1847-56.html">Marriages 1847-1856</a><br>
+
+	Some later 'burned' records</td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+	
+Coventry,</b> <a href="/warwick/bmd/Coventry/St_peter_HT_coventry_info.html">St. Peter (click for info)</a></td><td> 
+	<a href="/warwick/bmd/Coventry_St_Peter_baptisms_index%201841-56.html">Baptisms 1841-1856</a><br>
+<br>
+
+	<a href="/warwick/bmd/Coventry_St_Peter_baptisms_index%201856-65.html">Baptisms 1856-1865</a><br>
+<br>
+
+	<a href="/warwick/bmd/Coventry_St_Peter_baptisms_index%201868-88.html">Baptisms 1868-1888</a><br>
+</td><td>
+	<a href="/warwick/bmd/Coventry/st_peter_coventry_marriages_index%201865-77.html">Marriages 1865-1877</a><br>
+
+	<a href="/warwick/bmd/Coventry/st_peter_coventry_marriages_index%201877-85.html">Marriages 1877-1885</a><br>
+
+	<a href="/warwick/bmd/Coventry/st_peter_coventry_marriages_index%201885-96.html">Marriages 1885-1896</a><br>
+
+	<a href="/warwick/bmd/Coventry/st_peter_coventry_marriages_index%201896-1903.html">Marriages 1896-1903</a></td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+Coventry, </b>St Thomas</td><td> 
+	  </td><td>
+	<a href="/warwick/bmd/Coventry/coventry_st_thomas_marriages_index%201849-1869.htm">Marriages 1849-1869</a></td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+	
+
+Coventry,</b> Holy Trinity </td><td> 
+	  </td><td>
+	<a href="/warwick/bmd/Coventry/h_trin_coventry_marriages_index%201837-42.html">Marriages 1837-1842</a><br>
+
+	<a href="/warwick/bmd/Coventry/h_trin_coventry_marriages_index%201842-47.html">Marriages 1842-1847</a><br>
+
+	<a href="/warwick/bmd/Coventry/h_trin_coventry_marriages_index%201847-52.html">Marriages 1847-1852</a><br>
+
+	<a href="/warwick/bmd/Coventry/h_trin_coventry_marriages_index%201852-58.html">Marriages 1852-1858</a><br>
+
+	<a href="/warwick/bmd/Coventry/h_trin_coventry_marriages_index%201858-65.html">Marriages 1858-1865</a><br>
+
+	<a href="/warwick/bmd/Coventry/h_trin_coventry_marriages_index%201865-72.html">Marriages 1865-1872</a><br>
+
+	<a href="/warwick/bmd/Coventry/h_trin_coventry_marriages_index%201872-77.html">Marriages 1872-1877</a><br>
+
+	<a href="/warwick/bmd/Coventry/h_trin_coventry_marriages_index%201877-84.html">Marriages 1877-1884</a><br>
+ 
+	<a href="/warwick/bmd/Coventry/h_trin_coventry_banns_index%201876-1907.html">Banns 1876-1907</a>
+	</td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+Coventry, </b>Independent Churches <br>
+ 
+<a href="/warwick/bmd/Coventry/Methodists%20in%20Coventry.html">(Chronology)</a><br>
+<br>
+
+</td><td>
+
+	<a href="/warwick/bmd/Coventry_W_Orchard_baptisms_index%201776-1837.html">W. Orchard Bapt 1776-1837</a><br>
+
+	<a href="/warwick/bmd/Coventry_Vicars-Ln_baptisms_index%201820-37.html">Vicars Lane Bapt 1820-37</a> <br>
+
+	<a href="/warwick/bmd/Coventry_Cow-Ln_Partic_baptisms%201801-30.html">Cow Lane Particular Bapt 1801-30</a><br>
+	
+	<a href="/warwick/bmd/Coventry_Gosford_st_Wesleyan_baptisms%201806-28.html">Gosford St Wesleyan Bapt 1806-28</a> <br>
+
+	<a href="/warwick/bmd/Coventry_warwick_lane_Wesleyan_baptisms%201820-37.html">Warwick Lane Wesleyan Bapt 1820-37</a> <br>
+
+	<a href="/warwick/bmd/Coventry_smithford_st_presb_bapt%201777-1836.html">Smithford St Presbyterian Bapt 1777-1836</a> 
+
+</td><td>
+	 </td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+Coventry,</b> Whitefriars Lane Baptist Chapel</td><td> 
+	<a href="/warwick/bmd/Coventry_whitefriars_la_bapt_1826-36.html">Baptisms 1826-1836</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Draycote, <br>
+Church of Christ Baptist Chapel </b> </td><td>
+	<a href="/warwick/bmd/Draycote_Ch_Christ_Chapel_baptisms%201819-1833.html">Baptisms 1819-33</a> </td><td>
+	 </td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+
+</b><br>
+ </td><td>
+	<a href="/warwick/bmd/Dunchurch_Bapt_baptisms_1844-51.html">Baptist baptisms 1844-51</a> </td><td>
+	 </td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+Edgbaston</b> St Bartholomew</td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Edgbaston_st_bartholomew_marriages_1808.html">Marriages 1808</a></td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Erdington, Aston</b> Congregational Chapel</td><td> 
+	<a href="/warwick/bmd/Erdington_cong_chapel_bapt_1820-66.html">Baptisms 1820 - 1866</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Ettington,</b> Holy Trinity </td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Ettington_Marriages_1623-1812.html">Marriages 1623-1812</a></td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+
+Exhall St Giles &amp; Wixford St Milburga</b></td><td> 
+	<a href="/warwick/bmd/Exhall_wixford_bapt_1813-76.html">Baptisms: 1813 - 1876</a></td><td>
+	<a href="/warwick/bmd/Exhall_wixford_marr_1813-36.html">Marriages: 1813 - 1836</a><br>
+
+	<a href="/warwick/bmd/Exhall_wixford_banns_1823-77.html">Banns: 1823 - 1877</a></td><td>
+	<a href="/warwick/bmd/Exhall_wixford_burials_1749-67.html">Burials 1749 - 1767</a></td>
+
+</tr>
+<tr><td><b>
+
+Fenny Compton</b> St Peter and St Clare</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Fenny_compton_st_peter_clare_burials_1657_1745.html">Burials 1657 - 1745</a><br>
+
+	<a href="/warwick/bmd/Fenny_compton_st_peter_clare_burials_1745_1812.html">Burials 1745 - 1812</a><br>
+
+	<a href="/warwick/bmd/Fenny_compton_burials_1852-82.html">Burials 1852 - 1882</a></td>
+
+</tr>
+<tr><td><b>
+
+Foleshill</b> Independent Chapel <br>
+(Dissenting Protestants)</td><td>
+	<a href="/warwick/bmd/Foleshill/Foleshill_ind_baptisms_index%201788-1823.html">Baptisms 1788-1823 </a> <br>
+
+	<a href="/warwick/bmd/Foleshill/Foleshill_ind_baptisms_index%201824-34.html">Baptisms 1824-1834 </a> <br>
+
+	<a href="/warwick/bmd/Foleshill/Foleshill_ind_baptisms_index%201834-37.html">Baptisms 1834-1837 </a></td><td>
+	  </td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+Foleshill</b> St Laurence </td><td>
+	<a href="/warwick/bmd/Foleshill/Foleshill_St_Laurence_baptisms_index%201733-53.html">Baptisms 1733-1753 </a><br>
+
+	<a href="/warwick/bmd/Foleshill/Foleshill_St_Laurence_baptisms_index%201780-1812.html">Baptisms 1780-1812 </a><br>
+
+	<a href="/warwick/bmd/Foleshill/Foleshill_St_Laurence_baptisms_index%201813-26.html">Baptisms 1813-1826 </a><br>
+
+	<a href="/warwick/bmd/Foleshill/Foleshill_St_Laurence_baptisms_index%201826-51.html">Baptisms 1826-1851 </a><br>
+
+	<a href="/warwick/bmd/Foleshill/Foleshill_St_Laurence_baptisms_index%201890-1913.html">Baptisms 1890-1913 </a></td><td>
+	<a href="/warwick/bmd/Foleshill/foleshill_marriages_g.html">Marriages 1700s-1900s</a><br>
+Listing (not all years)</td><td>
+	<a href="/warwick/bmd/Foleshill/Foleshill_St_Laurence_Burials_index%201767-99.html">Burials 1767-1799 </a><br>
+
+	<a href="/warwick/bmd/Foleshill/Foleshill_St_Laurence_Burials_index%201800-12.html">Burials 1800-1812 </a><br>
+
+	<a href="/warwick/bmd/Foleshill/Foleshill_St_Laurence_Burials_index%201813-37.html">Burials 1813-1837 </a><br>
+
+	<a href="/warwick/bmd/Foleshill/Foleshill_St_Laurence_Burials_index%201837-51.html">Burials 1837-1851 </a><br>
+
+	<a href="/warwick/bmd/Foleshill/Foleshill_St_Laurence_Burials_index%201851-60.html">Burials 1851-1860 </a><br>
+
+	<a href="/warwick/bmd/Foleshill/Foleshill_St_Laurence_Burials_index%201877-84.html">Burials 1877-1884 </a><br>
+
+	<a href="/warwick/bmd/Foleshill/Foleshill_St_Laurence_Burials_index%201884-99.html">Burials 1884-1899 </a></td>
+
+</tr>
+<tr><td><b>
+
+Foleshill</b> St Paul</td><td> 
+	<a href="/warwick/bmd/Foleshill/foleshill_st_paul_bapt.html">Baptisms 1879-1904</a> </td><td>
+	<a href="/warwick/bmd/Foleshill/foleshill_st_paul_marriages_1886-1902.html">Marriages 1886-1902</a></td><td>
+	<a href="/warwick/bmd/Foleshill/foleshill_st_paul_burial_1845-1965.html">Burials 1845 - 1965</a></td>
+
+
+</tr>
+<tr><td><b>
+
+Frankton,</b> St Nicholas</td><td>
+	<a href="/warwick/bmd/Frankton_bapt_1813-1920.html">Baptisms 1813-1920</a></td><td>
+	<a href="/warwick/bmd/Frankton_marriages_1813-1836.html">Marriages 1813-1836</a><br>
+
+	<a href="/warwick/bmd/banns_frankton.html">Banns 1824-1876</a></td><td>
+	<a href="/warwick/bmd/Frankton_burials_1813-1836.html">Burials 1813-1836</a><br>
+
+	<a href="/warwick/bmd/Frankton_burials_1837-1918.html">Burials 1837-1918</a></td>
+
+</tr>
+<tr><td><b>
+
+Grandborough,</b> St. Peter</td><td> 
+	<a href="/warwick/bmd/Grandborough%20Baptisms%201682%20(from%20Burials).html">Baptisms 1682 <br>
+ found in Burial records</a></td><td>
+	<a href="/warwick/bmd/banns_grandborough.html">Banns  1824-1894</a> </td><td>
+	<a href="/warwick/bmd/Grandborough_burials_1678-91.html">Burials - 1678-1691</a><br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1692-1708.html">Burials - 1692-1708</a><br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1709-1716.html">Burials - 1709-1716</a><br>
+	
+	<a href="/warwick/bmd/Grandborough_burials_1717-1727.html">Burials - 1717-1727</a><br>
+	
+	<a href="/warwick/bmd/Grandborough_burials_1728-1733.html">Burials - 1728-1733</a>	<br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1734-1743.html">Burials - 1734-1743</a>	<br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1743-1753.html">Burials - 1743-1753</a>	<br>
+	
+	<a href="/warwick/bmd/Grandborough_burials_1754-1761.html">Burials - 1754-1761</a>	<br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1760-1769.html">Burials - 1760-1769</a>	<br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1770-1779.html">Burials - 1770-1779</a>	<br>
+
+	<a href="/warwick/bmd/Grandborough_burials_1780-1789.html">Burials - 1780-1789</a>	<br>
+	
+	<a href="/warwick/bmd/grandborough_burials_1851-1920.html">Burials - 1851-1920</a></td>
+
+
+</tr>
+<tr><td><b>
+
+Great Packington</b> St James</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Gt_Packington_burials_1813-65.html">Burials 1813 - 1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Grendon, </b>All Saints</td><td> 
+	  </td><td>
+	  </td><td>
+	<a href="/warwick/bmd/grendon_burials_1875-1899.html">Burials 1875 - 1899</a></td>
+
+</tr>
+<tr><td><b>
+
+Halford,</b> St Mary </td><td> 
+	<a href="/warwick/bmd/Halford_st_mary_bapt_1874-1912.html">Baptisms 1874-1912</a></td><td>
+	<a href="/warwick/bmd/Halford_Marriages_1813-1835.html">Marriages 1813-1835</a></td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Hampton Lucy</b> St Peter</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Hampton_lucy_St_Peter_Burials_1770-1865.html">Burials 1770 - 1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Harborough Magna,</b> All Saints </td><td> 
+	  </td><td>
+	<a href="/warwick/bmd/banns%20Harborough_magna.html">Banns 1824-1909</a></td><td>
+      <a href="/warwick/bmd/Harborough_magna_burials_1737-99.html">Burials 1737-1799</a> <br>
+
+	<a href="/warwick/bmd/Harborough_magna_burials_1800-1812.html">Burials 1800-1812</a><br>
+
+	<a href="/warwick/bmd/Harborough_magna_burials_1813-1849.html">Burials 1813-1849</a><br>
+
+	<a href="/warwick/bmd/Harborough_magna_burials_1850-1871.html">Burials 1850-1871</a><br>
+
+	<a href="/warwick/bmd/Harborough_magna_burials_1872-1899.html">Burials 1872-1899</a><br>
+
+	<a href="/warwick/bmd/Harborough_magna_burials_1900-1911.html">Burials 1900-1911</a></td>
+
+</tr>
+<tr><td><b>
+
+Hartshill,</b> Holy Trinity</td><td> 
+	<a href="/warwick/bmd/Hartshill_baptisms_1848-1875.html">Baptisms 1848-1875</a></td><td>
+	<a href="/warwick/bmd/Hartshill_Marriages_1848-1876.html">Marriages 1848-1876</a></td><td>
+	<a href="/warwick/bmd/hartshill_burials_1848-1877.html">Burials 1848 - 1877</a></td>
+
+</tr>
+<tr><td><b>
+
+Hartshill, Chapel End Mission House </b><br>
+</td><td>
+	<a href="/warwick/bmd/Hartshill_Chapel_end_MH_baptisms%201789-1830.html">Baptisms 1789-1830</a> </td><td>
+	 </td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+Haseley</b> St Mary</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Haseley_st_mary_burials_1813-65.html">Burials 1813 - 1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Henley-in-Arden Baptist Meeting House </b><br>
+</td><td>
+	<a href="/warwick/bmd/Henley_Arden_Bapt_MH_baptisms%201791-1830.html">Baptisms 1791-1830</a> </td><td>
+	 </td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+Honington,</b> All Saints</td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Honington_Marriages_1571-1812.html">Marriages 1571-1812</a></td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Hunningham</b> St Margaret</td><td> 
+	 </td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Hunningham_st_margaret_burials_1719-1812.html">Burials 1719 - 1812</a><br>
+
+	<a href="/warwick/bmd/Hunningham_st_margaret_burials_1813-65.html">Burials 1813 - 1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Idlicote,</b> St James the Great </td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Idlicote_Marriages_1557-1812.html">Marriages 1557-1812</a></td><td>
+	<a href="/warwick/bmd/Idlicote_st_james_burials_1813-65.html">Burials 1813 - 1865</a></td>
+
+</tr>
+<tr><td><b>
+
+Leamington Hastings,</b> All Saints </td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Leamington_all_saints_marriages_1813-36.html">Marriages 1813-1836</a></td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Leamington Priors,</b> All Saints </td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Leamington_Priors_Marriages_1704-1812.html">Marriages 1704-1812</a></td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Leamington Priors,</b> Wesleyan Chapel</td><td> 
+	<a href="/warwick/bmd/Leamington_P_Wesleyan_bapt_1832-37.html">Baptisms 1832-1837</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+ Long Itchington,</b> Holy Trinity</td><td> 
+	  </td><td>
+	  </td><td>
+	<a href="/warwick/bmd/long_itchington_burials_1838-1876.html">Burials 1838 - 1876</a></td>
+
+</tr>
+<tr><td><b>
+
+Longford, </b>Salem Baptist Chapel</td><td>
+	<a href="/warwick/bmd/Coventry/Longford_Baptist_baptisms%201785-1837.html">Baptist Bapt 1785-1837</a></td><td>
+	 </td><td>
+	<a href="/warwick/bmd/Coventry/Longford_Baptist_burials%201779-1837.html">Baptist Burials 1779-1837</a></td>
+
+</tr>
+<tr><td><b>
+
+Mancetter,</b> St. Peter</td><td> 
+	  </td><td>
+	<a href="/warwick/bmd/mancetter_banns.html">Banns 1788 - 1877</a></td><td>
+	<a href="/warwick/bmd/mancetter_burials_1776-1812.html">Burials 1776 - 1812</a></td>
+
+</tr>
+<tr><td><b>
+
+Marton,</b> St. Esprit</td><td> 
+	  </td><td>
+	<a href="/warwick/bmd/Marton_banns1755-1810.html">Marton Banns 1755-1810</a><br>
+
+	<a href="/warwick/bmd/Marton_Marriages_1755-1812.html">Marriages 1755 - 1812</a><br>
+
+	<a href="/warwick/bmd/Marton_Marriages_1813-1835.html">Marriages 1813 - 1835</a></td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Monks Kirby,</b>Dissenting Baptists Chapel
+</td><td> 
+	<a href="/warwick/bmd/Monks_kirby_dissenting_baptisms_1805-1836.html">Baptisms 1805 - 1836</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+
+Monks Kirby,</b> St Edith </td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Monks_kirby_marriages_1653-1660.html">Marriages 1653-1660</a><br>
+
+	<a href="/warwick/bmd/Monks_kirby_banns_1754-1760.html">Banns 1754-1760</a></td><td>
+	<a href="/warwick/bmd/Monks_kirby_burials_1653-1660.html">Burials 1653-1660</a></td>
+
+</tr>
+<tr><td><b>
+
+Napton-on-the-Hill,</b> St Lawrence</td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Napton%20Marriages_1768-1812.html">Marriages 1768-1812</a></td><td>
+	<a href="/warwick/bmd/Napton_burials_1813-1841.html">Burials 1813-1841</a></td>
+
+</tr>
+<tr><td><b>
+
+Nether Whitacre,</b> St. Giles</td><td> 
+	<a href="/warwick/bmd/nether_whitacre_baptisms_1869-1902.html">Baptisms 1869 - 1902</a></td><td>
+	  </td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+New Bilton,</b> St. Oswald </td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/New_bilton_marriages_1868-1900.html">Marriages 1868-1900</a></td><td>
+	<a href="/warwick/bmd/New_bilton_burials_1868-1907.html">Burials 1868-1907</a></td>
+
+</tr>
+<tr><td><b>
+
+Newbold on Avon,</b> St. Botolph</td><td> 
+	<a href="/warwick/bmd/newbold_baptisms_1710-1903.html">Baptisms 1710 - 1903</a>(care 732 KB)</td><td>
+	<a href="/warwick/bmd/Newbold_marr_1754-1876.html">Marriages 1754 - 1876</a></td><td>
+	<a href="/warwick/bmd/newbold_burials_1800-1882.html">Burials 1800 - 1882</a></td>
+</tr>
+<tr><td><b>
+
+Nuneaton,</b> St Nicholas</td><td> 
+	  </td><td>
+	<a href="/warwick/bmd/nuneaton_banns.html">Banns 1813 - 1831</a></td><td>
+	  </td>
+
+</tr>
+<tr><td><b>
+
+Oxhill,</b> St Lawrence </td><td> 
+	  </td><td>
+	<a href="/warwick/bmd/Oxhill_marriages_1755-1812.html">Marriages 1755 - 1812</a></td><td>
+	  </td>
+</tr>
+<tr><td><b>
+
+Polesworth,</b> St Editha</td><td> 
+	  </td><td>
+	  </td><td>
+	<a href="/warwick/bmd/polesworth_burials_1838-51.html">Burials 1838 to 1851</a> </td>
+</tr>
+<tr><td><b>
+
+Priors Marston,</b> St Leonard</td><td> 
+	<a href="/warwick/bmd/Priors_Marston_baptisms_1891-1895.html">Baptisms 1891 to 1895</a> </td><td>
+	  </td><td>
+	<a href="/warwick/bmd/Priors_Marston_burials_1891-1898.html">Burials 1891 to 1898</a> </td>
+
+</tr>
+<tr><td><b>
+
+Rugby</b> St Andrews</td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Rugby%20St%20Andrews_Banns_1754-1765.html">Banns_1754-1765</a><br>
+
+	<a href="/warwick/bmd/Rugby%20St%20Andrews_Banns_1766-1783.html">Banns_1766-1783</a></td><td><br>
+
+	<a href="/warwick/bmd/Rugby%20St%20Andrews_Marriages_1754-1766.html">Marriages 1754-1766</a><br>
+
+	<a href="/warwick/bmd//Rugby%20St%20Andrews_Marriages_1767-1783.html">Marriages 1767-1783</a>
+	</td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Rugby</b> St Matthews</td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Rugby%20St%20Matthews_Marriages_1868-1880.html">Marriages 1868-1880</a> <br>
+
+	<a href="/warwick/bmd/Rugby%20St%20Matthews_Marriages_1881-1884.html">Marriages 1881-1884</a><br>
+
+	</td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+
+Ryton on Dunsmore,</b> St. Leonard</td><td> 
+	  </td><td>
+	  </td><td>
+	<a href="/warwick/bmd/ryton_dunsmore_burials_1718-1879.html">burials 1718 - 1879</a></td>
+
+</tr>
+<tr><td><b>
+
+Stratford-upon-Avon,</b> Holy Trinity</td><td> 
+	  </td><td>
+	<a href="/warwick/bmd/SoA_Marriages_1558-1651.html">Marriages 1558-1651</a> <br>
+
+	<a href="/warwick/bmd/SoA_Marriages_1653-1658.html">Marriages 1653-1658</a> <br>
+
+	<a href="/warwick/bmd/SoA_Marriages_1660-1702.html">Marriages 1660-1702</a> <br>
+
+	</td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Stretton on Fosse,</b> St. Peter <br>
+</td><td> 
+	---&gt;<br>
+
+	---&gt;<br>
+
+	---&gt;<br>
+
+	---&gt; <br>
+
+	<a href="/warwick/bmd/Stretton-on-Fosse_Baptisms_1734-1813.html">Baptisms 1734 - 1812</a><br>
+
+	<a href="/warwick/bmd/Stretton-on-Fosse_Baptisms_1813-1862.html">Baptisms 1813 - 1862</a><br>
+
+	<a href="/warwick/bmd/Stretton-on-Fosse_Baptisms_1863-1899.html">Baptisms 1863 - 1899</a><br>
+</td><td>
+	<a href="/warwick/bmd/Stretton-on-Fosse_PR_1538-99.html">Parish Register 1538-99 <br>
+
+	</a><a href="/warwick/bmd/Stretton-on-Fosse_PR_1600-53.html">Parish Register 1600-53 <br>
+
+	</a><a href="/warwick/bmd/Stretton-on-Fosse_PR_1654-70.html">Parish Register 1654-70 <br>
+
+	</a><a href="/warwick/bmd/Stretton-on-Fosse_PR_1671-1733.html">Parish Register 1671-1733 <br>
+
+	</a><a href="/warwick/bmd/Stretton-on-Fosse_Marriages_1734-1836.html">Marriages 1734-1836 <br>
+
+	</a><a href="/warwick/bmd/Stretton-on-Fosse_Marriages_1837-1899.html">Marriages 1837-99 <br>
+
+	<br>
+</a></td><td>
+	&lt;---<br>
+
+	&lt;---<br>
+
+	&lt;---<br>
+
+	&lt;---<br>
+
+	<a href="/warwick/bmd/Stretton-on-Fosse_Burials_1734-1812.html">Burials 1734 - 1812</a><br>
+
+	<a href="/warwick/bmd/Stretton-on-Fosse_Burials_1813-1921.html">Burials 1813 - 1921</a>
+	<br>
+<br>
+</td>
+
+</tr>
+<tr><td><b>
+
+Temple Grafton,</b> St. Andrew</td><td> 
+	  </td><td>
+	<a href="/warwick/bmd/Temple_Grafton_Marriages_1612-1812.html">Marriages 1612 - 1812</a></td><td>
+	<a href="/warwick/bmd/temple_grafton_burials_1876-1932.html">Burials 1876 - 1932</a></td>
+
+</tr>
+<tr><td><b>
+
+Walsgrave on Sowe,</b> St. Mary </td><td>
+	<a href="/warwick/bmd/Walsgrave_baptisms_1749-1799.html">Baptisms 1749-1799</a>	<br>
+
+	<a href="/warwick/bmd/Walsgrave_baptisms_1800-1837.html">Baptisms 1800-1837</a>	<br>
+
+	<a href="/warwick/bmd/Walsgrave_baptisms_1838-1876.html">Baptisms 1838-1876</a><br>
+
+	<a href="/warwick/bmd/Walsgrave_baptisms_1876-1909.html">Baptisms 1876-1909</a> </td><td>
+	<a href="/warwick/bmd/Walsgrave_Marriages_1748-1812.html">Marriages 1748-1812</a> <br>
+
+	<a href="/warwick/bmd/Walsgrave_Marriages_1813-1837.html">Marriages 1813-1837</a><br>
+
+	<a href="/warwick/bmd/Walsgrave_Marriages_1837-1876.html">Marriages 1837-1876</a><br>
+
+	<a href="/warwick/bmd/Walsgrave_Marriages_1877-1894.html">Marriages 1877-1894</a> </td><td> 
+	<a href="/warwick/bmd/Walsgrave_on_sowe_burials%201749-1797.html">Burials 1749-1797</a><br>
+
+	<a href="/warwick/bmd/Walsgrave_on_sowe_burials%201813-1876.html">Burials 1813-1876</a></td>
+
+
+</tr>
+<tr><td><b>
+
+Wappenbury</b> St John the Baptist </td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Wappenbury%20Marriages_1754-1811.html">Marriages 1754 - 1811</a></td><td>
+	 </td>
+
+
+</tr>
+<tr><td><b>
+
+Warwick</b> St Mary</td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Warwick_st_Mary_marriages_1782-4.html">Marriages 1782 - 1784</a></td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Westwood,</b> St. John the Baptist</td><td>
+	<a href="/warwick/bmd/westwood_baptisms_1845-1876.html">Baptisms 1845 - 1876</a></td><td>
+	<a href="/warwick/bmd/westwood_marr_1846-1876.html">Marriages 1848-1876</a></td><td>
+	<a href="/warwick/bmd/westwood_burials_1849-1876.html">Burials 1849 - 1876</a></td>
+
+</tr>
+<tr><td><b>
+
+Whitchurch,</b> St. Mary </td><td> 
+	 </td><td>
+	<a href="/warwick/bmd/Whitchurch_Marriages_1562-1812.html">Marriages 1562-1812</a></td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+Wolfhamcote,</b> St. Peter </td><td>
+	<a href="/warwick/bmd/Wolfhamcote_baptisms_1558-1632.html">Baptisms 1558 - 1632</a><br>
+
+	<a href="/warwick/bmd/Wolfhamcote_baptisms_1633-1658.html">Baptisms 1633 - 1658</a><br>
+
+	<a href="/warwick/bmd/Wolfhamcote_baptisms_1659-1687.html">Baptisms 1659 - 1687</a><br>
+
+	<a href="/warwick/bmd/Wolfhamcote_baptisms_1688-1768.html">Baptisms 1688 - 1768</a></td><td>
+	<a href="/warwick/bmd/Wolfhamcote_marriages_1558-1612.html">Marriages 1558-1612</a> <br>
+
+	<a href="/warwick/bmd/Wolfhamcote%20Marriages_1621-1754.html">Marriages_1621-1754</a></td><td>
+	<a href="/warwick/bmd/Wolfhamcote_burials_1558-1612.html">Burials 1558 - 1612</a><br>
+
+	<a href="/warwick/bmd/Wolfhamcote_burials_1621-1678.html">Burials 1621 - 1678</a><br>
+
+	<a href="/warwick/bmd/Wolfhamcote_burials_1679-1755.html">Burials in Wool 1679 - 1755</a><br>
+
+	<a href="/warwick/bmd/Wolfhamcote_burials_1753-1768.html">Burials 1753 - 1768</a></td>
+
+</tr>
+<tr><td><b>
+
+Wolvey,</b> St. John the Baptist </td><td> 
+	<a href="/warwick/bmd/Wolvey_st_john_bapt_1813-57.html">Baptisms 1813-1857</a></td><td>
+	 </td><td>
+	 </td>
+
+</tr>
+<tr><td><b>
+
+
+Wyken,</b> St. Mary Magdalene </td><td> 
+	<a href="/warwick/bmd/Wyken_St_Mary_Magd_baptisms_index%201896-1919.html">Baptisms 1896 - 1919</a></td><td>
+	<a href="/warwick/bmd/Wyken_marriages_1875-1938.html">Marriages 1875 - 1938</a></td><td>
+	<a href="/warwick/bmd/Wyken_burials_1869-1942.html">Burials 1869 - 1942</a></td>
+
+</tr>
+</table>
+
+<br>
+<br>
+
+
+
+<font> Some Links to other BMD Information</font>
+<br>
+
+
+<br>
+     
+
+	<font><b>Warwickshire Newspaper Extracts 1874 - 1907 for  </b></font> 
+	<a href="/warwick/bmd/births_announcements_1874-1907.html">Births</a>,  
+	<a href="/warwick/bmd/marriage_announcements_1874-1907.html">Marriages</a>, and 
+	<a href="/warwick/bmd/death_announcements_1874-1907.html">Deaths</a> (care 324 kb!)
+	<br>
+
+	                           
+	From Warwickshire newspapers in the Colindale library, kindly supplied by Chris El-Amir in Doha <br>
+
+<br>
+
+
+<br>
+     
+
+	Announcements from <font><b>Warwick &amp; Warwickshire General Advertiser</b></font>
+	<a href="/warwick/bmd/warks_gen_adv_1822-23.html"> Jan 1822 - May 1823</a>
+	<br>
+
+	                           
+	This is a listing of the BMD and other announcements kindly submitted by Allan Haywood <br>
+
+<br>
+<br>
+
+<hr>
+
+<font>ë</font><font><a href="/warwick/index.html">
+The Warwickshire 'Pink Pages'</a> <font> All sorts of data associated with the county and genealogy</font></font>
+
+
+<hr><font>
+
+<h5> 
+Business Management in Hungary   <a href="/index.html"> 
+<br>
+
+</a></h5>
+
+<h6>
+Created &amp; Maintained by <a href="/cdn-cgi/l/email-protection#6a1a0309010b180e4c495c5e51021f0403070f1244090507">
+Pickard Trepess</a> 
+   Revised: 13 October 2020
+<br>
+
+This web page © 2007-20 Hunimex Kft. 
+</h6>
+
+</font></td></center></body>
+
+</html>

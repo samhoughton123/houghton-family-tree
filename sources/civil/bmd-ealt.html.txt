@@ -1,0 +1,186 @@
+<html>
+<head>
+<title>FreeBMD - Search</title>
+</head>
+<body>
+<div id="non_mobile_advert"><center>
+<div class="bmd_advert" title="Advertisement that supports FreeBMD but is not connected with FreeBMD">
+<font><b>Advertisement</b></font><br>
+<div></div>
+</div>
+</center>
+</div><div id="mobile_advert"><center>
+<div class="bmd_advert" title="Advertisement that supports FreeBMD but is not connected with FreeBMD">
+<font><b>Advertisement</b></font><br>
+<div></div>
+</div>
+</center>
+</div><hr>
+<table><tr><td>
+
+
+
+<p>
+</p></td><td> </td><td>
+
+<br>
+<br>
+</td><td> </td><td>
+<table>
+<tr> <td><b><font>Key</font></b></td>
+<td> </td>
+<td><font>B</font></td>
+<td><font>M</font></td>
+<td><font>D</font></td>
+<td rowspan="3"> </td>
+<td rowspan="4" class="help">
+	An entry in <b>Bold</b> means it has been confirmed by double keying</td>
+<td rowspan="3"> </td>
+<td rowspan="4" class="help">
+	A district in <i>Italic</i> means it is suspect (click on it for  details)</td>
+<td rowspan="3"> </td>
+<td rowspan="4">
+	<table class="help">
+	<tr><td></td><td>Scan</td></tr>
+	<tr><td></td><td>Comment</td></tr>
+	<tr><td></td><td>Postem</td></tr>
+	</table>
+</td>
+<td rowspan="4">
+	<table class="help">
+	<tr><td></td><td>New entry</td></tr>
+	<tr><td></td><td>System Entry</td></tr>
+	<tr><td></td><td>System Link</td></tr>
+	</table>
+</td></tr>
+<tr><td rowspan="3" class="help"><font>
+Change of shade means entries are not contiguous</font></td>
+<td rowspan="3"></td>
+<td><font> </font></td><td><font> </font></td><td><font> </font></td></tr>
+<tr><td><font> </font></td><td><font> </font></td><td><font> </font></td></tr>
+<tr><td><font> </font></td><td><font> </font></td><td><font> </font></td></tr>
+
+</table>
+</td></tr></table><hr>
+<table><tr><td rowspan="99"><a href="/cgi/search.pl?end=1901&amp;surname=Houghton&amp;sq=1&amp;type=Deaths&amp;given=Elizabeth&amp;eq=4&amp;start=1898"><b>Search for</b></a></td><td rowspan="99"> </td><td><table><tr><td><i>Type:</i></td><td> </td><td><font>Deaths</font></td><td> </td><td><i>Surname:</i></td><td> </td><td><font>Houghton</font></td><td> </td><td><i>First name(s):</i></td><td> </td><td><font>Elizabeth</font></td></tr>
+<tr><td><i>Start date:</i></td><td> </td><td><font>Mar 1898</font></td><td> </td><td><i>End date:</i></td><td> </td><td><font>Dec 1901</font></td></tr>
+</table></td></tr></table><div class="grid__item desk-wide-one-quarter desk-one-quarter" id="non_lap_moblie"><div class="grid__item desk-wide-one-whole desk-one-whole" id="mh_advert"><div id="advert"></div></div><div class="grid__item desk-wide-one-whole desk-one-whole"><div id="publift_advert"><div></div></div></div></div><hr><table><tr>
+<td><p>Has our search engine found the record you are seeking?
+</p><p>Click <a href="/Certificates.html">here</a> to learn what to do now.
+</p></td><td> </td>
+<td><p>Don't understand the results? Can't find the record you are looking for?
+</p><p>Perhaps our <a href="/search-results-help.html">Results Help</a> could have the answer.
+</p></td><td> </td>
+<td><p>Do you have information about an entry other researchers might be interested in (e.g. the other spouse of a marriage)? Please consider leaving a <a href="/postems-help.html">Postem</a>.</p></td></tr><tr><td colspan="5">If FreeBMD has been of help in your search you may wish to consider making a <a href="/donations.shtml">donation</a>.</td></tr></table>
+<br><hr><p>FreeBMD hasn't yet transcribed the whole index - see <a href="http://www.freebmd.org.uk/progress.shtml">here</a> for which years have been transcribed.</p><p>Since we haven't yet transcribed the whole index we need more people to help. If you have very basic skills, a computer and half an hour a week, FreeBMD needs you! You don't have to be a  good typist - just accurate! Help us and speed up the rate at which free birth, marriage and death indexes become available.</p><p>Click <a href="/Signup.html">here</a> to learn more and volunteer.</p><p><a href="/">FreeBMD Main Page</a></p><hr><table>
+<tr>
+<td><font>© Crown copyright. Published by
+permission of the Controller of HMSO and the Office for National
+Statistics.<br>
+You must not copy on, transfer or reproduce records without the prior
+permission of ONS.<br>
+Search engine, layout and database
+Copyright © 1998-2026 Free UK Genealogy CIO, a charity registered in England and Wales, Number 1167484.
+<br>We make no warranty whatsoever as to the accuracy or completeness of the FreeBMD data. <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view">Privacy Notice</a>
+<br>Use of the FreeBMD website is conditional upon acceptance of the <a href="/terms.html">Terms and Conditions</a><br>
+<br><br><br><br><br><br><div id="overlay"></div>
+  <dialog id="myDialog">
+  <div class="donation_dialog" id="donate_cta_pops">
+    <div class="donate_cta__header__nav text--center">
+        <p id="top_banner_text">Support the work of our Free UK Genealogy volunteers</p>
+    </div>
+    <div class="grid">
+        <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole" id="thank_you">
+            <div class="" id="main_box">
+                <div class="grid__item desk-wide-three-quarters desk-three-quarters lap-one-whole palm-one-whole logo_div">
+                  </div>
+                <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole" id="text">
+                    <p id="" class="weight--semibold push--right charity_text">We're a registered charity and we need your support.</p>
+                    <p class="push--right">It's our mission to provide free access to family history <span><b>for everyone, forever.</b></span></p>
+                    <p class="push--right">Our data is free <span>‐</span> but running our databases is not. Your donations enable us to support our volunteer transcribers to produce <span>high-quality</span> transcriptions to grow your family tree.</p>
+                </div>
+            </div>
+        </div>
+           <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole push-quarter--bottom">
+            <div class="grid__item desk-wide-three-quarters desk-two-thirds lap-one-whole palm-one-whole">
+                <div class="" id="request_box">
+                   <p class="charity_text weight--semibold push-half--bottom">Help us keep your family history free.</p>
+                    <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole hard--left">
+                        <div class="grid__item desk-wide-one-half desk-one-half lap-one-half palm-one-whole hard--left palm-push-half--bottom" id="read_more_div">
+                            <a href="https://www.freeukgenealogy.org.uk/why-donate" class="text--center btn btn--small sans_pro" id="read_more">Read more</a>
+                        </div>
+                        <div class="grid__item desk-wide-one-half desk-one-half lap-one-half palm-one-whole" id="donate_div">
+                            <a href="https://donate.kindlink.com/free-uk-genealogy/5007" class="freeREG btn btn--small weight--semibold" id="donate_now_button">Donate now</a>
+                        </div>
+                    </div>
+                </div>
+           </div>
+        </div>
+        <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole text--center push-half--bottom">
+	    <a href="https://forms.gle/SggExkuKUiSvAo4e9" class="" id="remind_me">Remind me later</a>
+            </div>
+         <div class="grid__item desk-wide-one-whole desk-one-whole lap-one-whole palm-one-whole">
+	     <small class="float--left">If the links don't work, please clear your browser cookies.</small>
+            <small class="float--right push--right">Send any feedback to <span>feedback@freeukgenealogy.org.uk</span></small>
+         </div>
+    </div>
+</div>
+</dialog>
+ <br><br><br></font></td></tr></table>
+<table><tr>
+ <td><a href="http://validator.w3.org/check?uri=referer"></a></td>
+</tr></table></body><pre>
+" ;1;1;1898",
+"41;Houghton;Elizabeth;72;0;Basford;7b;88;99397890:7126",
+"41;;;59;;Wigan;8c;56;99397891:3171",
+" ;1;2;1898",
+"40;;;0;;Prescot;8b;491;99870992:7009",
+" ;1;3;1898",
+"41;;;75;;Durham;10a;233;100392123:1944",
+"41;;;39;;Morpeth;10b;278;100392124:1440",
+"41;;;41;;Bedford;3b;213;100392125:3502",
+"41;;Elizabeth%20Ann;38;1;Liverpool;8b;16;100392126:9676",
+" ;1;4;1898",
+"40;;Elizabeth;58;0;Blackburn;8e;289;100898065:4351",
+" ;1;1;1899",
+"41;;;63;;Macclesfield;8a;95;101423110:7450",
+"41;;;0;;Prescot;8b;563;101423111:0287",
+"41;;;64;;Coventry;6d;325;101423112:3679",
+"41;;Elizabeth%20Jane;28;;Bury;8c;387;101423113:7799",
+" ;1;2;1899",
+"40;;Elizabeth;71;1;Kendal;10b;456;101895027:4421",
+"40;;;85;0;Pershore;6c;198;101895028:1249",
+" ;1;3;1899",
+"41;;;0;1;W.%20Derby;8b;392;102416563:2159",
+"41;;;;;;;552;102416564:5061",
+"41;;Elizabeth%20Alice;;0;Warrington;8c;176;102416565:4169",
+"41;;Elizabeth%20May;;1;Ashton;8d;452;102416566:6689",
+" ;1;4;1899",
+"40;;Elizabeth;77;0;Preston;8e;438;102944321:9914",
+"40;;;74;;Cardiff;11a;249;102944322:6188",
+"40;;Elizabeth%20Ann;21;;Chorlton;8c;607;102944323:5604",
+" ;1;1;1900",
+"41;;Elizabeth;0;;Preston;8e;576;103505753:8523",
+" ;1;2;1900",
+"40;;;74;;Warrington;8c;124;103998689:1755",
+" ;1;3;1900",
+"41;;;62;;Lancaster;8e;502;104522204:7642",
+"41;;;1;;Prescot;8b;480;104522205:2192",
+"41;;;0;;Wigan;8c;39;104522206:5535",
+" ;1;4;1900",
+"40;;;67;;Blackburn;8e;223;105023747:3750",
+"40;;Elizabeth%20Ellen;64;;Prescot;8b;452;105023748:5136",
+" ;1;1;1901",
+"41;;Elizabeth;45;;;;473;105546785:4658",
+" ;1;2;1901",
+"40;;;74;1;S.%20Stoneham;2c;47;106016357:7078",
+"40;;;67;0;Bury;8c;325;106016358:6622",
+"40;;;77;;Macclesfield;8a;87;106016359:8753",
+"40;;Elizabeth%20Ellen;14;;Ormskirk;8b;501;106016360:3118",
+" ;1;3;1901",
+"41;;Elizabeth;26;;Sculcoates;9d;177;106541665:9986",
+"41;;;66;;Chelmsford;4a;389;106541666:3668",
+" ;1;4;1901",
+"40;;;52;;Alcester;6d;433;107065537:7535",
+"40;;;0;;Stockport;8a;28;107065538:9891",
+"40;;Elizabeth%20Alice;;;Fylde;8e;496;107065539:2979"</pre></html>

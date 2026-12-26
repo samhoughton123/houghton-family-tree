@@ -1,0 +1,36 @@
+# FreeREG • Last Name HO* Exact Match? Yes Start Year 1550 End Year 1810 Record Type All County Warwickshire Place Salford Priors Include Family Members Yes
+
+`search-regnewho-15501810bdi` · [Local file](search-regnewho-15501810bdi.html.txt) · [Repeat search](https://www.freereg.org.uk/search_queries/new)
+
+Inert HTML capture. Script, form and session data removed. Markdown is an extraction, not a new source.
+
+Search snapshot. The local name records the original query label. Results may include unrelated households.
+
+| Details | Person or persons | Record type | Event date | County | Place : Church : Register type |
+| --- | --- | --- | --- | --- | --- |
+| https://www.freereg.org.uk/search_records/685ac30786557483f7d97187/robarte-horne-elizabeth-fisher-marriage-warwickshire-salford-priors-1568-07-04 | Robarte HORNE Elizabeth FISHER | Marriage | 04 Jul 1568 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac35586557483f7d9e663/anthonye-hodges-baptism-warwickshire-salford-priors-1568-09-28 | Anthonye HODGES | Baptism | 28 Sep 1568 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac30786557483f7d9718d/rychard-hobson-annie-harrys-marriage-warwickshire-salford-priors-1569-05-04 | Rychard HOBSON Annie HARRYS | Marriage | 04 May 1569 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac30886557483f7d971b8/richard-pratt-alice-holbone-marriage-warwickshire-salford-priors-1574-11-14 | Richard PRATT Alice HOLBONE | Marriage | 14 Nov 1574 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac35686557483f7d9e6e9/elizabeth-hopton-baptism-warwickshire-salford-priors-1577-03-20 | Elizabeth HOPTON | Baptism | 20 Mar 1576/77 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac30886557483f7d971d9/edward-compton-christian-holbone-marriage-warwickshire-salford-priors-1577-06-21 | Edward COMPTON Christian HOLBONE | Marriage | 21 Jun 1577 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac35786557483f7d9e71f/john-hougynes-baptism-warwickshire-salford-priors-1578-12-19 | John HOUGYNES | Baptism | 19 Dec 1578 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac35886557483f7d9e75d/william-hobbins-baptism-warwickshire-salford-priors-1581-10-08 | William HOBBINS | Baptism | 08 Oct 1581 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac30a86557483f7d97238/wylliam-hobbins-elizabeth-byshall-marriage-warwickshire-salford-priors-1594-04-02 | Wylliam HOBBINS Elizabeth BYSHALL | Marriage | 02 Apr 1594 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac30a86557483f7d97277/oswalde-hollins-elinore-millarde-marriage-warwickshire-salford-priors-1603-06-27 | Oswalde HOLLINS Elinore MILLARDE | Marriage | 27 Jun 1603 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac30c86557483f7d972cc/isaac-snel-elizabeth-honiborn-marriage-warwickshire-salford-priors-1608-07-17 | Isaac SNEL Elizabeth HONIBORN | Marriage | 17 Jul 1608 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac2f486557483f7d95ae1/lot-horton-burial-warwickshire-salford-priors-1619-01-17 | Lot HORTON | Burial | 17 Jan 1618/19 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac2f786557483f7d95b41/william-hoctham-burial-warwickshire-salford-priors-1631-02-21 | William HOCTHAM | Burial | 21 Feb 1630/31 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac30e86557483f7d97374/john-maser-mary-hopkins-marriage-warwickshire-salford-priors-1663-03-03 | John MASER Mary HOPKINS | Marriage | 03 Mar 1662/63 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac30f86557483f7d973a1/richard-hopkins-margaret-yates-marriage-warwickshire-salford-priors-1667-03-30 | Richard HOPKINS Margaret YATES | Marriage | 30 Mar 1667 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac30f86557483f7d973b9/john-houston-jane-edkins-marriage-warwickshire-salford-priors-1668-11-17 | John HOUSTON Jane EDKINS | Marriage | 17 Nov 1668 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac37486557483f7d9f2fd/john-crips-elizb-horton-marriage-warwickshire-salford-priors-1687-07-24 | John CRIPS Elizb HORTON | Marriage | 24 Jul 1687 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac36486557483f7d9ec76/wm-holmes-baptism-warwickshire-salford-priors-1692-11-12 | Wm HOLMES | Baptism | 12 Nov 1692 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac36e86557483f7d9f075/john-howard-burial-warwickshire-salford-priors-1711-04-02 | John HOWARD | Burial | 02 Apr 1711 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac37786557483f7d9f3a0/thos-holyoak-margt-jakeman-marriage-warwickshire-salford-priors-1724-10-29 | Thos HOLYOAK Margt JAKEMAN | Marriage | 29 Oct 1724 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac37886557483f7d9f3fe/thos-angel-hannah-houghton-marriage-warwickshire-salford-priors-1736-09-23 | Thos ANGEL Hannah HOUGHTON | Marriage | 23 Sep 1736 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac36886557483f7d9ee40/mary-holbeck-baptism-warwickshire-salford-priors-1747-02-25 | Mary HOLBECK | Baptism | 25 Feb 1746/47 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac37986557483f7d9f426/richd-cottrel-elizb-hommine-marriage-warwickshire-salford-priors-1747-10-26 | Richd COTTREL Elizb HOMMINE | Marriage | 26 Oct 1747 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac37b86557483f7d9f4ba/joseph-alleret-mary-holbud-marriage-warwickshire-salford-priors-1769-06-20 | Joseph ALLERET Mary HOLBUD | Marriage | 20 Jun 1769 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac37b86557483f7d9f4f7/thos-morgan-mary-hopkins-marriage-warwickshire-salford-priors-1776-06-22 | Thos MORGAN Mary HOPKINS | Marriage | 22 Jun 1776 | Warwickshire | Salford Priors : St Matthew : Other Transcript |
+| https://www.freereg.org.uk/search_records/685ac35d86557483f7d9e905/-baptism-warwickshire-salford-priors-1611-03-23 | ? ? | Baptism | 23 Mar 1610/11 | Warwickshire | Salford Priors : St Matthew : Other Transcript |

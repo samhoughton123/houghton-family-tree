@@ -1,0 +1,431 @@
+<html>
+<head>
+<title>West Midlands Births Marriages &amp; Deaths Indexes</title>
+</head>
+<body>
+<div id="maincontainer">
+	<div id="topsection">
+		<div id="mainLogoId" class="mainlogo">
+		</div>
+
+		<div id="menuandupdates">
+		<div class="menubuttons">
+			<ul id="menu">
+			<li>
+			<dl class="gallery">
+				<dt class="birthsmenu"><a href="/births.php"><b>Births</b><br>
+</a></dt>
+				<dd><a href="/birthsearch.php" title="Search Births">Search Births</a></dd>
+				<dd><a href="/bmdsearch.php" title="Advanced Search">Advanced Search</a></dd>
+				<dd><a href="/birthcov.php" title="Coverage of Births">Coverage of Births</a></dd>
+				<dd><a href="/birthinfo.php" title="Births Information">Births Information</a></dd>
+				<dd class="last"><a href="/birth_app_info.php" title="Information on Birth Certificate Applications">Birth Certificate Info</a></dd>
+			
+			</dl>
+			</li>
+
+			<li>
+			<dl class="gallery">
+				<dt class="marriagesmenu"><a href="/marriages.php"><b>Marriages</b><br>
+</a></dt>
+				<dd><a href="/marriagesearch.php" title="Search Marriages">Search Marriages</a></dd>
+				<dd><a href="/bmdsearch.php" title="Advanced Search">Advanced Search</a></dd>
+				<dd><a href="/marrcov.php" title="Coverage of Marriages">Coverage of Marriages</a></dd>
+				<dd><a href="/marriageinfo.php" title="Marriages Information">Marriages Information</a></dd>
+				<dd class="last"><a href="/marriage_app_info.php" title="Information on Marriage Certificate Applications">Marriage Certificate Info</a></dd>
+			</dl>
+			</li>
+
+			<li>
+			<dl class="gallery">
+				<dt class="deathsmenu"><a href="/deaths.php"><b>Deaths</b><br>
+</a></dt>
+				<dd><a href="/deathsearch.php" title="Search Deaths">Search Deaths</a></dd>
+				<dd><a href="/bmdsearch.php" title="Advanced Search">Advanced Search</a></dd>
+				<dd><a href="/deathcov.php" title="Coverage of Deaths">Coverage of Deaths</a></dd>
+				<dd><a href="/deathinfo.php" title="Deaths Information">Deaths Information</a></dd>
+				<dd class="last"><a href="/death_app_info.php" title="Information on Death Certificate Applications">Death Certificate Info</a></dd>
+			</dl>
+			</li>
+
+			</ul>
+		</div>
+ <div id="lastupdated">
+			<a href="/update.php">Last updated:</a> </div>
+
+		</div>
+
+		<div class="clear">
+			<hr>
+		</div>
+
+	</div>
+ <div class="bmdbody">
+<a name="top"></a>
+<div class="centered">
+<a href="/birthsearch.php"></a>
+</div>
+
+<p>For the purposes of registering Births and Deaths, West Midlands was divided into a number of <b>Registrars' Sub-Districts</b>, which could cover anything from part of a large town, up to a group of several dozen rural parishes. The boundaries of these areas have changed frequently over the years since 1837, and as a result many birth and death records have been transferred between different register offices. 
+</p>
+
+<p>
+This page will be updated each time new records are added to the database, and recent additions will also be indicated on the <b><a href="/update.php">Updates</a></b> page.   
+</p>
+
+<p>
+<a>Go back</a>
+</p>
+
+<div class="centered">
+<i>Birth Coverage Last updated 3 June 2016</i>
+
+<table class="coverage">
+<tr>
+	<th>Sub-District</th> <th>Years Operative</th> <th>Registers at</th> <th>Code</th> <th>Years indexed</th>
+</tr>
+
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/reg/sts.htm#wals">Bloxwich</a></td>
+      <td> 
+        1837-1935
+      </td>
+      <td>Walsall</td>
+      <td>BLX</td>
+      <td> 
+        1837-1935
+      </td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#stou">Brierley Hill </a></td>
+      <td> 1964 -</td>
+      <td><div>Dudley</div>
+</td>
+      <td>BRI</td>
+      <td> 
+        1964-1973</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#dudl">Dudley</a></td>
+      <td>1837 -</td>
+      <td>Dudley</td>
+      <td>DUD</td>
+      <td>        
+        1837-1985</td>
+    </tr>
+
+    <tr> 
+      <td><a href="http://www.ukbmd.org.uk/genuki/reg/sts.htm#king">Harborne</a></td>
+      <td> 
+        
+          1837-
+        
+      </td>
+      <td>Sandwell</td>
+      <td>HAR</td>
+      <td>
+        
+          1837-1900
+        
+      </td>
+    </tr>
+
+    <tr>
+      <td> <a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#stou">Halesowen</a> </td>
+      <td> 1837-1974</td>
+      <td>Dudley</td>
+      <td>HAL</td>
+      <td>1837-1974</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#stou">Kingswinford</a></td>
+      <td>1837 -</td>
+      <td>Dudley</td>
+      <td>KIN</td>
+      <td>1837-1958</td>
+    </tr>
+
+    <tr> 
+      <td><a href="http://www.ukbmd.org.uk/genuki/reg/sts.htm#wbro">Oldbury</a></td>
+      <td>1837-</td>
+      <td>Sandwell</td>
+      <td>OLD</td>
+      <td>1837-1900, 1959-1966</td>
+    </tr>
+
+    <tr> 
+      <td><a href="http://www.ukbmd.org.uk/genuki/reg/sts.htm#dudl">Rowley Regis</a></td>
+      <td> 
+        
+          1837-
+        
+      </td>
+      <td>Sandwell</td>
+      <td>RR</td>
+      <td>
+        
+          1837-1900
+        
+      </td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#dudl">Rowley Regis </a></td>
+      <td>1958 -</td>
+      <td>Dudley</td>
+      <td>ROA</td>
+      <td>1986-2000 </td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#dudl">Rowley Regis</a> </td>
+      <td>1958-</td>
+      <td>Dudley</td>
+      <td>ROB</td>
+      <td>1986-2000</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#dudl">Rowley Regis </a></td>
+      <td>1958 -</td>
+      <td>Dudley</td>
+      <td>ROW</td>
+      <td>1958-1965</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#dudl">Sedgley</a></td>
+      <td>1837-</td>
+      <td>Dudley</td>
+      <td>SEG</td>
+      <td>1837-1978</td>
+    </tr>
+
+	<tr>
+	<td>
+	<a href="http://www.ukbmd.org.uk/genuki/reg/districts/smethwick.html">Smethwick</a></td>
+	<td> </td><td>Sandwell</td><td>SMKB</td><td>1959-1966</td>
+	</tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#stou">Stourbridge</a></td>
+      <td> 1837 -</td>
+      <td>Dudley</td>
+      <td>STO</td>
+      <td>1837-1974</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#stou">Stourbridge</a></td>
+      <td>1837 -</td>
+      <td>Dudley</td>
+      <td>STB</td>
+      <td>1986-1991</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#stou">Stourbridge</a></td>
+      <td>1837 -</td>
+      <td>Dudley</td>
+      <td>BSA</td>
+      <td>1979-2000</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#stou">Stourbridge</a></td>
+      <td>1837 -</td>
+      <td>Dudley</td>
+      <td>BSC</td>
+      <td>1977-1999</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#stou">Stourbridge</a></td>
+      <td>1837 -</td>
+      <td>Dudley</td>
+      <td>SBB</td>
+      <td>1966-1986</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#stou">Stourbridge</a></td>
+      <td>1837 -</td>
+      <td>Dudley</td>
+      <td>SAB</td>
+      <td>1974-1986</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#stou">Stourbridge</a></td>
+      <td>1837 -</td>
+      <td>Dudley</td>
+      <td>BSB</td>
+      <td>1991-2000</td>
+    </tr>
+
+    <tr> 
+      <td><a href="http://www.ukbmd.org.uk/genuki/reg/sts.htm#dudl">Tipton</a></td>
+      <td>1837-</td>
+      <td>Sandwell</td>
+      <td>TIP</td>
+      <td>1837-1900</td>
+    </tr>
+
+	<tr>
+    <td><a href="http://www.ukbmd.org.uk/genuki/reg/sts.htm#dudl">Tipton and Darlaston</a></td>
+	<td> </td><td>Sandwell</td><td>T&amp;D</td><td>1959-1966</td>
+	</tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/districts/walsall.html">Walsall</a></td>
+      <td>1837 -</td>
+      <td>Walsall</td>
+      <td>WAL</td>
+      <td>1875-1889, 1913-1915</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/districts/walsall.html">Walsall First</a></td>
+      <td>1960-1966</td>
+      <td>Walsall</td>
+      <td>WFT</td>
+      <td> 1960-1966</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/districts/walsall.html">Walsall Second</a></td>
+      <td>1960 -</td>
+      <td>Walsall</td>
+      <td>WSD</td>
+      <td>1960-1961</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/districts/walsall.html">Walsall South</a></td>
+      <td>1935 -</td>
+      <td>Walsall</td>
+      <td>WSH</td>
+      <td>1935-1947</td>
+    </tr>
+
+	<tr>
+	<td><a href="http://www.ukbmd.org.uk/genuki/reg/districts/warley%20east.html">Warley East</a></td>
+	<td> </td><td>Sandwell</td><td>WARE</td><td>1964-1966</td>
+	</tr>
+
+	<tr>
+	<td><a href="http://www.ukbmd.org.uk/genuki/reg/districts/warley%20west.html">Warley West</a></td>
+	<td> </td><td>Sandwell</td><td>WARW</td><td>1966-1966</td>i
+	</tr>
+
+
+	<tr><td><a href="http://www.ukbmd.org.uk/genuki/reg/districts/west%20bromwich.html">West Bromwich 1st</a></td>
+	<td> </td><td>Sandwell</td><td>WB1</td><td>1959-1966</td></tr>
+
+
+	<tr><td><a href="http://www.ukbmd.org.uk/genuki/reg/districts/west%20bromwich.html">West Bromwich 2nd</a></td>
+	<td> </td><td>Sandwell</td><td>WB2</td><td>1959-1966</td></tr>
+
+
+	<tr><td><a href="http://www.ukbmd.org.uk/genuki/reg/districts/west%20bromwich.html">West Bromwich 3rd</a></td>	  <td> </td><td>Sandwell</td><td>WB3</td><td>1961-1966</td></tr>
+
+
+	<tr><td><a href="http://www.ukbmd.org.uk/genuki/reg/sts.htm#wbro">Wednesbury A</a></td><td> </td><td>Sandwell</td><td>WEDA</td><td>1959-1966</td></tr>
+
+
+    <tr> 
+      <td><a href="http://www.ukbmd.org.uk/genuki/reg/sts.htm#wbro">Wednesbury</a></td>
+      <td>1837-</td>
+      <td>Sandwell</td>
+      <td>WED</td>
+      <td>
+        
+          1837-1900
+        
+      </td>
+    </tr>
+
+    <tr> 
+      <td><a href="http://www.ukbmd.org.uk/genuki/reg/sts.htm#wbro">West Bromwich North East</a></td>
+      <td> 
+        
+          1837-
+        
+      </td>
+      <td>Sandwell</td>
+      <td>WBNE</td>
+      <td>
+        
+          1837-1900
+        
+      </td>
+    </tr>
+
+    <tr> 
+      <td><a href="http://www.ukbmd.org.uk/genuki/reg/sts.htm#wbro">West Bromwich South West</a></td>
+      <td> 
+        
+          1837-
+        
+      </td>
+      <td>Sandwell</td>
+      <td>WBSW</td>
+      <td>
+        
+          1837-1900
+        
+      </td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#stou">Wordsley</a></td>
+      <td>1958 -</td>
+      <td>Dudley</td>
+      <td>WAB</td>
+      <td>1986-1991</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#stou">Wordsley</a></td>
+      <td>1958 -</td>
+      <td>Dudley</td>
+      <td>WBB</td>
+      <td>1958-1990</td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.ukbmd.org.uk/genuki/REG/sts.htm#stou">Wordsley</a></td>
+      <td>1958 -</td>
+      <td>Dudley</td>
+      <td>WOB</td>
+      <td>1986-1991</td>
+    </tr>
+
+</table></div>
+
+		<div id="footer">
+			<div class="centered">© 2026
+				<ul class="navlist">
+				<li><a href="/index.php">Home</a></li>
+
+				<li><a href="https://www.ukbmdcertificateordering.co.uk/certapp.php">Results Summary Page</a></li>
+
+				<li><a>Back</a></li>
+
+				</ul>
+				<br>
+
+				<a href="https://www.ukbmd.org.uk"></a>
+				<a href="https://www.ukgdl.org.uk"></a>
+				<a href="https://www.ukmfh.org.uk"></a>
+			</div>
+
+		</div>
+	</div>
+	</div>
+</body>
+</html>

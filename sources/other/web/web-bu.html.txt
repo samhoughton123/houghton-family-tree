@@ -1,0 +1,200 @@
+<html>
+    <head>
+        <title>Bereavement Services | Birmingham City Council</title>
+
+        </head>
+    <body>
+    <div class="wrapper">
+                    <header>
+                <nav class="navbar navbar-default navbar-static-top">
+                    <div class="container">
+                        <div class="navbar-header">
+                            <a class="navbar-brand" href="https://birminghamburialrecords.co.uk"></a>
+                        </div>
+
+                        <div class="collapse navbar-collapse" id="sbNavbar">
+                            <ul class="nav navbar-nav navbar-left">
+                                <li><a href="https://birminghamburialrecords.co.uk" class="active_page">HOME</a></li>
+
+                                <li><a href="https://birminghamburialrecords.co.uk/search/records">SEARCH</a></li>
+
+                                <li><a href="https://birminghamburialrecords.co.uk/about">ABOUT</a></li>
+
+                                <li><a href="https://birminghamburialrecords.co.uk/cemeteries">LOCATIONS</a></li>
+
+                                <li><a href="https://birminghamburialrecords.co.uk/contact">CONTACT</a></li>
+
+                                <li class="hidden-lg">
+                                    <a href="https://birminghamburialrecords.co.uk/basket">
+                                                                                    <span class="basket-quantity">0</span>
+                                                                                <i class="glyphicon glyphicon-shopping-cart basket-icon"></i>
+                                        <span class="sr-only">Basket</span> BASKET
+                                    </a>
+                                </li>
+
+                            </ul>
+                            <ul class="nav navbar-nav navbar-right">
+                                <li class="dropdown hidden-md hidden-sm hidden-xs">
+                                    <a href="https://birminghamburialrecords.co.uk/basket" class="dropdown-toggle">
+                                                                                    <span class="basket-quantity">0</span>
+                                                                                <i class="glyphicon glyphicon-shopping-cart basket-icon"></i>
+                                        <span class="sr-only">Basket</span> BASKET <b class="caret"></b>
+                                    </a>
+                                    <ul class="dropdown-menu pull-right">
+                                        <li>
+        <div class="table-responsive">
+        <table class="table table-condensed basket-items-table">
+            <thead>
+                <tr>
+                                            <th></th>
+                                        <th>Product Details</th>
+                    <th>Price</th>
+                    <th>Qty</th>
+                </tr>
+
+            </thead>
+                            <tr>
+                    <td colspan="6" class="text-center"><em>There are current no items in your basket</em></td>
+                </tr>
+
+                        <tr>
+                <td colspan="6">
+                    <p class="pull-right">
+                        <a href="https://birminghamburialrecords.co.uk/basket" class="btn btn-primary">View basket</a>
+                    </p>
+
+                </td>
+            </tr>
+
+        </table>
+    </div>
+
+            
+    </li>
+                                    </ul>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                    </div>
+
+                </nav>
+            </header>
+                
+                                        
+            <div class="container sb-nav-margin">
+
+                
+                                    <div class="row">
+                        <div class="col-md-12">
+                                                                                </div>
+
+                    </div>
+
+                
+                    <div class="row">
+        <div class="col-md-3">
+            <h4 class="searchStart">Start your search today</h4>
+            
+
+    <label class="control-label">First name</label>
+    <label class="control-label">Last name</label>
+    <label class="control-label">Where</label>
+    <div class="deceasedYearSearch">
+        <label class="control-label homepage-yod-label">Year of Burial/Cremation</label>
+        </div>
+
+            <div class="additionalFormElems">
+            <label class="control-label homepage-dob-label">Date of Burial/Cremation</label>
+            <div id="search-deceased-burial-date">
+                </div>
+
+
+            <label class="control-label homepage-section-label">Section</label>
+            <div>
+                </div>
+
+
+            <label class="control-label homepage-graveno-label">Grave #</label>
+            <div>
+                </div>
+
+        </div>
+
+        <div class="moreLessOptions">
+            <p class="additionalSearchOptions">
+                <a href="#" class="more">+ More options</a>
+                <a href="#" class="less">- Less options</a>
+            </p>
+
+        </div>
+
+                                </div>
+
+        <div class="col-md-9">
+            <div class="container-fluid content">
+                <div class="row">
+                    <div class="col-md-12 homepageBanner">
+                        <h1>Start your search today</h1>
+
+                        <h2>Over 1.5 million Birmingham City Council burial and cremation records</h2>
+
+                        <span class="snippet snippet-text-html" id="snippet-homepage-banner"><p></p>
+</span>
+                    </div>
+
+                </div>
+
+                <span class="snippet snippet-text-html" id="snippet-homepage-center"><div class="homepage-snip-container"><div class="row"><div class="col-md-12 homepage-snip"><p><em>"From Key Hill to Kings Norton and from Witton to Warstone Lane,</em></p>
+<p><em>researching your Birmingham roots has never been easier"</em></p>
+<p>Get started today with Birmingham Burial Records.</p>
+</div>
+</div>
+</div>
+</span>
+            </div>
+
+        </div>
+
+    </div>
+
+            </div>
+
+            </div>
+
+            <footer>
+            <div class="container">
+                <div class="row">
+                    <div class="footerLeft col-md-9">
+                        <p>
+                            © Bereavement Services 2026
+                            |
+                            <a href="https://birminghamburialrecords.co.uk/terms-conditions-privacy-policy">Terms &amp; Conditions and Privacy Policy</a>
+                            |
+                            <a href="https://birminghamburialrecords.co.uk/contact">Contact</a>
+                        </p>
+
+                        <p>
+                            </p>
+
+                    </div>
+
+                    <div class="bcc_logo footerRight col-md-3">
+                        <p>
+                            <a href="//www.birmingham.gov.uk/"></a>
+                        </p>
+
+                        <p class="text-center">
+                            Powered by <a href="https://pastview.com" class="no-decoration"><span class="brand-wrapper"><span class="brand-emblem brand-inverse"></span><span class="brand-pastview">Past<span class="brand-view brand-inverse">View</span></span></span></a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </footer>
+            </body>
+</html>

@@ -1,0 +1,1211 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed611dada60cdc2f8c595">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed611dada60cdc2f8c595/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed611dada60cdc2f8c595/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">HOUGHTON</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">No</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1750</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1813</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">County</dt>
+                <dd class="criteria__value">Warwickshire</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Place</dt>
+                <dd class="criteria__value">Bidford on Avon</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 23  Exact Results and <br>
+            13  Uncertain Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ed611dada60cdc2f8c595/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed611dada60cdc2f8c595/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed611dada60cdc2f8c595/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed611dada60cdc2f8c595/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ed611dada60cdc2f8c595/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="685a33ba86557483f7a26e4a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a33ba86557483f7a26e4a/william-houghton-william-houghton-baptism-warwickshire-bidford-on-avon-1776-02-13">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            13 Feb 1776
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a33ba86557483f7a26e8d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a33ba86557483f7a26e8d/ann-houghton-ann-houghton-baptism-warwickshire-bidford-on-avon-1776-06-07">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            7 Jun 1776
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a33bd86557483f7a26fc5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a33bd86557483f7a26fc5/john-houghton-john-houghton-baptism-warwickshire-bidford-on-avon-1778-08-09">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            9 Aug 1778
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="6002d2d8f493fd6b7a7b6242">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6002d2d8f493fd6b7a7b6242/john-lonnen-hannah-hought_n-marriage-warwickshire-bidford-on-avon-1788-11-07">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John LONNEN ?
+                <br>
+                Hannah HOUGHT_N
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            07 Nov 1788
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="60585a2af493fd3b402c6906">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60585a2af493fd3b402c6906/thomas-houghton-baptism-warwickshire-bidford-on-avon-1789-10-25">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 Oct 1789
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="60585a2bf493fd3b402c695b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60585a2bf493fd3b402c695b/edward-houghton-baptism-warwickshire-bidford-on-avon-1790-03-21">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Mar 1790
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="60585a2ff493fd3b402c6a39">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60585a2ff493fd3b402c6a39/sarah-houghton-baptism-warwickshire-bidford-on-avon-1791-10-09">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            09 Oct 1791
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="60585a30f493fd3b402c6a85">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60585a30f493fd3b402c6a85/job-houghton-baptism-warwickshire-bidford-on-avon-1792-02-28">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Job HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Feb 1792
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="60585a33f493fd3b402c6b57">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60585a33f493fd3b402c6b57/robert-houghton-baptism-warwickshire-bidford-on-avon-1793-06-09">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Robert HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            09 Jun 1793
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="60585a33f493fd3b402c6b7f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60585a33f493fd3b402c6b7f/william-houghton-baptism-warwickshire-bidford-on-avon-1793-10-10">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            10 Oct 1793
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="60585a45f493fd3b402c6e03">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60585a45f493fd3b402c6e03/robert-houghton-baptism-warwickshire-bidford-on-avon-1797-10-29">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Robert HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            29 Oct 1797
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="60585a49f493fd3b402c6f2c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60585a49f493fd3b402c6f2c/charles-houghton-baptism-warwickshire-bidford-on-avon-1799-08-11">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Charles HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Aug 1799
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a333386557483f7a213a5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a333386557483f7a213a5/joseph-houghton-joseph-houghton-baptism-warwickshire-bidford-on-avon-1801-10-18">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Oct 1801
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="60070bd8f493fd5e971f1456">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60070bd8f493fd5e971f1456/james-houghton-ann-wolaton-marriage-warwickshire-bidford-on-avon-1802-11-13">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                James HOUGHTON
+                <br>
+                Ann WOLATON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            13 Nov 1802
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a333486557483f7a2149c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a333486557483f7a2149c/hannah-houghton-hannah-houghton-baptism-warwickshire-bidford-on-avon-1803-05-29">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            29 May 1803
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a333586557483f7a214f9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a333586557483f7a214f9/richard-houghton-richard-houghton-baptism-warwickshire-bidford-on-avon-1803-10-09">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            9 Oct 1803
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a333886557483f7a21762">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a333886557483f7a21762/mary-houghton-mary-houghton-baptism-warwickshire-bidford-on-avon-1806-01-19">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Jan 1806
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a334086557483f7a21abd">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a334086557483f7a21abd/nanny-houghton-nanny-houghton-baptism-warwickshire-bidford-on-avon-1809-04-23">View 18</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Nanny HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            23 Apr 1809
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fb4ffaaf493fd0d9199def1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fb4ffaaf493fd0d9199def1/sarah-houghton-burial-warwickshire-bidford-on-avon-1810-05-10">View 19</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah HOUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            10 May 1810
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a334686557483f7a21e39">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a334686557483f7a21e39/louisa-houghton-louisa-houghton-baptism-warwickshire-bidford-on-avon-1812-03-08">View 20</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Louisa HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            8 Mar 1812
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="60070bf5f493fd5e971f163b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60070bf5f493fd5e971f163b/john-houghton-esther-marshall-marriage-warwickshire-bidford-on-avon-1812-10-19">View 21</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOUGHTON
+                <br>
+                Esther MARSHALL
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            19 Oct 1812
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="685a334986557483f7a21ff0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685a334986557483f7a21ff0/job-houghton-job-houghton-baptism-warwickshire-bidford-on-avon-1813-08-22">View 22</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Job HOUGHTON
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            22 Aug 1813
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fea6d6ff493fd3ce52b7403">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fea6d6ff493fd3ce52b7403/elizabeth-houghton-burial-warwickshire-bidford-on-avon-1813-12-20">View 23</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HOUGHTON
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            20 Dec 1813
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr>
+          <td colspan="6"> Additional possible matches with records containing Uncertain Character Formatting </td>
+        </tr>
+        <tr id="5fea33fbf493fd3ce52a5f7c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fea33fbf493fd3ce52a5f7c/john-leaton-elizabeth-low-marriage-warwickshire-bidford-on-avon-1759-09-25">View 24</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John LEATON ?
+                <br>
+                Elizabeth LOW
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            25 Sep 1759
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fea3405f493fd3ce52a6010">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fea3405f493fd3ce52a6010/thomas-elton-ann-connored-marriage-warwickshire-bidford-on-avon-1762-04-13">View 25</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas ELTON
+                <br>
+                Ann CONNORED ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            13 Apr 1762
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fea3415f493fd3ce52a6116">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fea3415f493fd3ce52a6116/george-biddle-mary-leech-marriage-warwickshire-bidford-on-avon-1768-06">View 26</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George BIDDLE
+                <br>
+                Mary LEECH ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            06 * 1768
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fea3420f493fd3ce52a628e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fea3420f493fd3ce52a628e/john-shurdy-elizabeth-mosely-marriage-warwickshire-bidford-on-avon-1776-12-17">View 27</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John SHURDY ?
+                <br>
+                Elizabeth MOSELY
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            17 Dec 1776
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fea3422f493fd3ce52a62d2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fea3422f493fd3ce52a62d2/justice-bosward-frances-heaton-marriage-warwickshire-bidford-on-avon-1778-01-23">View 28</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Justice BOSWARD ?
+                <br>
+                Frances HEATON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            23 Jan 1778
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fea3425f493fd3ce52a6351">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fea3425f493fd3ce52a6351/james-brown-mary-brown-marriage-warwickshire-bidford-on-avon-1781-02-23">View 29</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                James BROWN
+                <br>
+                Mary BROWN ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            23 Feb 1781
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fea3427f493fd3ce52a6395">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fea3427f493fd3ce52a6395/william-woollaston-mary-ther____ish-marriage-warwickshire-bidford-on-avon-1780-12-10">View 30</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William WOOLLASTON ?
+                <br>
+                Mary THER____ISH
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            10 Dec 1780
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="6002d2e1f493fd6b7a7b62ee">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6002d2e1f493fd6b7a7b62ee/william-pool-hannah-horn-marriage-warwickshire-bidford-on-avon-1792-11-22">View 31</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William POOL
+                <br>
+                Hannah HORN ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            22 Nov 1792
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="6002d2e6f493fd6b7a7b6374">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6002d2e6f493fd6b7a7b6374/thomas-kyte-esther-justerville-marriage-warwickshire-bidford-on-avon-1796-12-20">View 32</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas KYTE
+                <br>
+                Esther JUSTERVILLE ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            20 Dec 1796
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="6002d2eaf493fd6b7a7b63ed">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6002d2eaf493fd6b7a7b63ed/william-russel-elizabeth-gould-marriage-warwickshire-bidford-on-avon-1800-08-03">View 33</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William RUSSEL ?
+                <br>
+                Elizabeth GOULD
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            03 Aug 1800
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="60070bd9f493fd5e971f1472">
+            <td>
+              <a class="btn  btn--small" href="/search_records/60070bd9f493fd5e971f1472/john-russell-ann-dossin-marriage-warwickshire-bidford-on-avon-1803-10-17">View 34</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John RUSSELL
+                <br>
+                Ann DOSSIN ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            17 Oct 1803
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="606a0021f493fd748473414e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/606a0021f493fd748473414e/-burial-warwickshire-bidford-on-avon-1784-09-12">View 35</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                * *
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            12 Sep 1784
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+        <tr id="608ac0eef493fdb6da7f9ca5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/608ac0eef493fdb6da7f9ca5/elizabeth-baptism-warwickshire-bidford-on-avon-1758-09-10">View 36</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth *
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            10 Sep 1758
+          </td>
+          <td>
+            Warwickshire
+          </td>
+          <td>
+            Bidford on Avon : St Laurence :  Parish Register
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                      <br>
+                        <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ed611dada60cdc2f8c595">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ed611dada60cdc2f8c595/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ed611dada60cdc2f8c595/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

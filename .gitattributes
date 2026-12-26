@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.pdf binary
+*.jpg binary
+*.png binary
+sources/**/*.json -text
+sources/**/*.txt -text
+reports/**/*.txt -text

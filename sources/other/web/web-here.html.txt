@@ -1,0 +1,609 @@
+<html class="no-js">
+<head>
+  <title>Herefordshire Archive and Records Centre - Herefordshire Council</title>
+  </head>
+<body class="[ js-modal-overlay ] c-modal-overlay">
+
+      <div class="[ js-cookies-module ] [ c-cookies-module ]">
+
+        <div class="c-cookies-module__content">
+
+          <h1 class="c-cookies-module__heading">Our use of cookies</h1>
+
+
+          <div class="c-cookies-module__body">
+            <p>We use necessary cookies to make our site work. We’d also like to set analytics cookies to help us understand how our site is used.</p>
+
+
+              <p>For more information about the cookies we use, see our <a href="https://www.herefordshire.gov.uk/site-information/privacy/cookies-used-on-this-website/">cookies</a> page.</p>
+
+          </div>
+
+
+          
+
+            <div class="c-cookies-module__buttons-wrapper">
+
+              </div>
+
+
+          
+
+          <hr>
+
+          <h2 class="c-cookies-module__heading">Cookie settings</h2>
+
+
+          <div class="c-cookies-module__body">
+           
+                <p>To change cookie settings at anytime, see our <a href="https://www.herefordshire.gov.uk/site-information/privacy/cookies-settings/?ReturnUrl=/things-to-do/herefordshire-archive-and-records-centre/#content">cookie settings</a> page.</p>
+
+
+          </div>
+
+
+          <hr>
+
+          <h2 class="c-cookies-module__heading">Necessary cookies</h2>
+
+
+          <div class="c-cookies-module__body">
+
+            <p>We need to use some cookies to provide essential functionality, such as, security and accessibility. These are called necessary cookies. You can disable them by changing your browser preferences, but our site might not function correctly without them.</p>
+
+
+          </div>
+
+
+        </div>
+
+
+      </div>
+
+
+
+  <a href="#content" class="[ js-skip-to-content ] [ c-skip-to-content ]">Skip to main content</a>
+
+  <header class="[ js-page-header ] [ c-page-header   ]">
+    
+  <nav class="c-page-header-links">
+    <div class="c-inner-wrapper c-content-wrapper">
+      <ul class="c-page-header-links__list">
+        <li class="c-page-header-links__list-item">
+          <a href="https://my.herefordshire.gov.uk/" class="[ c-page-header-links__list-link c-page-header-links__list-link-account ] [ b-button b-button--rita b-button--medium b-button--icon ]">
+            My Account 
+          </a>
+        </li>
+
+      </ul>
+    </div>
+
+  </nav>
+
+    <div class="c-top-bar">
+      <div class="c-inner-wrapper c-content-wrapper">
+        <div class="[ o-row o-row--aic ]">
+          <div class="[ o-col o-col--2 ]">
+            <a href="https://www.herefordshire.gov.uk/" class="c-top-bar__logo">
+              <picture>
+                <source>
+                </source></picture>
+            </a>
+          </div>
+
+          <div class="[ o-col o-col--2 ]">
+            
+              <label class="visually-hidden">Search</label>
+              
+          </div>
+
+        </div>
+
+      </div>
+</div>
+<picture class="c-page-banner">
+    <source>
+    <source>
+    <source>
+    <source>
+    <source>
+    </source></source></source></source></source></picture>
+
+
+
+
+  </header><nav class="[ js-breadcrumb ] [ c-breadcrumb ]">
+
+    <div class="c-inner-wrapper c-content-wrapper">
+
+      <ol class="c-breadcrumb__list">
+
+          <li class="c-breadcrumb__item">
+            <a href="https://www.herefordshire.gov.uk/" class="c-breadcrumb__link">
+              Home
+            </a>
+          </li>
+
+          <li class="c-breadcrumb__item">
+            <a href="https://www.herefordshire.gov.uk/things-to-do/" class="c-breadcrumb__link">
+              Things to do
+            </a>
+          </li>
+
+
+        <li class="c-breadcrumb__item">
+          <span class="c-breadcrumb__current">
+            Herefordshire Archive and Records Centre
+          </span>
+        </li>
+
+
+      </ol>
+
+    </div>
+
+
+  </nav>
+
+
+  <main id="content" class="[ js-content ] [ c-inner-wrapper ]">
+
+    
+
+  
+  <div class="[ c-soft-content-wrapper ] [ c-site-notification-wrapper ]">
+
+      <div class="c-site-notification">
+
+        <h1 id="technical-problem-with-online-forms-0" class="c-site-notification__heading">Technical problem with online forms</h1>
+
+
+        <div class="c-site-notification__body">
+
+          <p>We are currently experiencing a technical problem with online forms, including My Account. The issue is being investigated, and we apologise for any inconvenience caused.</p>
+<h2>Opening times</h2>
+<p>View the <a href="/news/2026/december/christmas-2026-opening-times/" title="Christmas 2026 opening times">Christmas 2026 opening times</a> to find out what's open when over the festive period.</p>
+
+
+        </div>
+
+
+      </div>
+
+
+  </div>
+
+
+
+
+  <div class="c-hard-header-wrapper">
+
+    <h1>Herefordshire Archive and Records Centre</h1>
+
+
+  </div>
+
+
+  
+<div class="umb-block-grid">
+    
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item">
+
+  <div class="[ c-hard-content-wrapper ] [ sp-p2b ]">
+
+    <ul class="o-row">
+
+          <li class="o-col o-col--4">
+            <a href="/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/visiting-herefordshire-archive-and-records-centre/" class="[ b-button b-button--crimson b-button--big b-button--icon-next-white ] [ w-100 ] [ h-100 ]">
+              Visiting Herefordshire Archive and Records Centre 
+            </a>
+          </li>
+
+          <li class="o-col o-col--4">
+            <a href="/things-to-do/herefordshire-archive-and-records-centre/the-rotherwas-rof-front-line-duty-project/" class="[ b-button b-button--crimson b-button--big b-button--icon-next-white ] [ w-100 ] [ h-100 ]">
+              The Rotherwas ROF Front Line Duty Project 
+            </a>
+          </li>
+
+          <li class="o-col o-col--4">
+            <a href="/planning-and-building-control/conservation/help-record-herefordshires-wildlife/" class="[ b-button b-button--crimson b-button--big b-button--icon-next-white ] [ w-100 ] [ h-100 ]">
+              Help record Herefordshire's wildlife 
+            </a>
+          </li>
+
+          <li class="o-col o-col--4">
+            <a href="/events/" class="[ b-button b-button--crimson b-button--big b-button--icon-next-white ] [ w-100 ] [ h-100 ]">
+              What's on 
+            </a>
+          </li>
+
+
+    </ul>
+
+  </div>
+
+        </div>
+
+        <div class="umb-block-grid__layout-item">
+
+
+<div class="[ c-hard-content-wrapper ]">
+
+  
+<div class="umb-block-grid__area-container">
+
+<div class="umb-block-grid__area">
+    
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item">
+
+
+<div class="[ js-task ][ c-task ]">
+
+      <a class="c-task__overview c-task__overview--has-link" href="/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/">
+        <h2 class="c-task__heading"><span>Archive services and collections</span></h2>
+
+      </a>
+    <ul class="c-task__list">
+    <li class="c-task__item">
+      <a class="c-task__link" href="/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/">
+        Online catalogue and indexes
+        
+      </a>
+    </li>
+
+    <li class="c-task__item">
+      <a class="c-task__link" href="/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/the-archives-we-hold/">
+        The archives we hold
+        
+      </a>
+    </li>
+
+    <li class="c-task__item">
+      <a class="c-task__link" href="/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/research-and-copying-service/">
+        Research and copying service
+        
+      </a>
+    </li>
+
+    <li class="c-task__item">
+      <a class="c-task__link" href="/things-to-do/herefordshire-archive-and-records-centre/family-history-research/">
+        Family history research
+        
+      </a>
+    </li>
+
+    </ul>
+</div>
+
+        </div>
+
+        <div class="umb-block-grid__layout-item">
+
+
+<div class="[ js-task ][ c-task ]">
+
+      <a class="c-task__overview c-task__overview--has-link" href="/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/about-the-building/">
+        <h2 class="c-task__heading"><span>About the building</span></h2>
+
+      </a>
+    <ul class="c-task__list">
+    <li class="c-task__item">
+      <a class="c-task__link" href="/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/visiting-herefordshire-archive-and-records-centre/">
+        Visiting Herefordshire Archive and Records Centre
+        
+      </a>
+    </li>
+
+    <li class="c-task__item">
+      <a class="c-task__link" href="/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/facilities-at-herefordshire-archive-and-records-centre/">
+        Facilities at Herefordshire Archive and Records Centre
+        
+      </a>
+    </li>
+
+    <li class="c-task__item">
+      <a class="c-task__link" href="/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/volunteering-at-herefordshire-archive-and-records-centre/">
+        Volunteering at Herefordshire Archive and Records Centre
+        
+      </a>
+    </li>
+
+    <li class="c-task__item">
+      <a class="c-task__link" href="/things-to-do/herefordshire-archive-and-records-centre/about-herefordshire-archive-and-records-centre/the-friends-of-herefordshire-archive/">
+        The Friends of Herefordshire Archive
+        
+      </a>
+    </li>
+
+    </ul>
+</div>
+
+        </div>
+
+</div>
+
+
+</div>
+
+
+<div class="umb-block-grid__area">
+    
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item">
+
+
+<div class="[ js-task ][ c-task ]">
+
+      <a class="c-task__overview c-task__overview--has-link" href="/planning-and-building-control/conservation/ecology/">
+        <h2 class="c-task__heading"><span>Ecology</span></h2>
+
+      </a>
+    <ul class="c-task__list">
+    <li class="c-task__item">
+      <a class="c-task__link" href="/planning-and-building-control/conservation/ecology/herefordshire-biological-records-centre/">
+        Herefordshire Biological Records Centre
+        
+      </a>
+    </li>
+
+    <li class="c-task__item">
+      <a class="c-task__link" href="/planning-and-building-control/conservation/ecology/geological-and-wildlife-sites-in-herefordshire/">
+        Geological and wildlife sites in Herefordshire
+        
+      </a>
+    </li>
+
+    <li class="c-task__item">
+      <a class="c-task__link" href="/planning-and-building-control/conservation/ecology/check-ecological-designations/">
+        Check ecological designations
+        
+      </a>
+    </li>
+
+    <li class="c-task__item">
+      <a class="c-task__link" href="/planning-and-building-control/conservation/help-record-herefordshires-wildlife/">
+        Help record Herefordshire's wildlife
+        
+      </a>
+    </li>
+
+    </ul>
+</div>
+
+        </div>
+
+        <div class="umb-block-grid__layout-item">
+
+
+<div class="[ js-task ][ c-task ]">
+
+      <a class="c-task__overview c-task__overview--has-link" href="/planning-and-building-control/conservation/archaeology-and-the-historic-environment/">
+        <h2 class="c-task__heading"><span>Archaeological services</span></h2>
+
+      </a>
+    <ul class="c-task__list">
+    <li class="c-task__item">
+      <a class="c-task__link" href="/planning-and-building-control/conservation/archaeology-and-the-historic-environment/search-the-herefordshire-historic-environment-record-her-database/">
+        Search the Herefordshire Historic Environment Record (HER) database
+        
+      </a>
+    </li>
+
+    <li class="c-task__item">
+      <a class="c-task__link" href="/planning-and-building-control/conservation/archaeology-and-the-historic-environment/hereford-area-of-archaeological-importance-aai/">
+        Hereford Area of Archaeological Importance (AAI)
+        
+      </a>
+    </li>
+
+    <li class="c-task__item">
+      <a class="c-task__link" href="/planning-and-building-control/conservation/archaeology-and-the-historic-environment/archaeology-projects/">
+        Archaeology projects
+        
+      </a>
+    </li>
+
+    <li class="c-task__item">
+      <a class="c-task__link" href="/planning-and-building-control/conservation/archaeology-and-the-historic-environment/archaeology-advice-for-developers/">
+        Archaeology advice for developers
+        
+      </a>
+    </li>
+
+    </ul>
+</div>
+
+        </div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+</div>
+
+        </div>
+
+        <div class="umb-block-grid__layout-item">
+
+  <div class="[ c-hard-content-wrapper ] [ sp-p2b ]">
+
+    <ul class="[ o-row ][ c-lower-task ]">
+
+          <li class="o-col o-col--6">
+            <a href="https://www.facebook.com/herefordshirearchives/" class="[ c-lower-task__link ] [ w-100 ]">
+              Follow HARC on Facebook 
+            </a>
+          </li>
+
+          <li class="o-col o-col--6">
+            <a href="/things-to-do/herefordshire-archive-and-records-centre/researching-house-history/" class="[ c-lower-task__link ] [ w-100 ]">
+              Researching house history 
+            </a>
+          </li>
+
+          <li class="o-col o-col--6">
+            <a href="/things-to-do/herefordshire-archive-and-records-centre/wills-search/" class="[ c-lower-task__link ] [ w-100 ]">
+              Wills search 
+            </a>
+          </li>
+
+          <li class="o-col o-col--6">
+            <a href="/things-to-do/libraries/" class="[ c-lower-task__link ] [ w-100 ]">
+              Libraries 
+            </a>
+          </li>
+
+          <li class="o-col o-col--6">
+            <a href="/things-to-do/history-lives-here/hereford-museum-and-art-gallery/" class="[ c-lower-task__link ] [ w-100 ]">
+              Hereford Museum and Art Gallery 
+            </a>
+          </li>
+
+          <li class="o-col o-col--6">
+            <a href="/things-to-do/herefordshire-archive-and-records-centre/the-rotherwas-rof-front-line-duty-project/" class="[ c-lower-task__link ] [ w-100 ]">
+              The Rotherwas ROF Front Line Duty Project 
+            </a>
+          </li>
+
+
+    </ul>
+
+  </div>
+
+        </div>
+
+</div>
+
+
+</div>
+
+
+  
+  
+
+
+
+
+
+  </main>
+
+  <footer class="[ js-page-footer ] [ c-page-footer ]">
+    <div class="c-inner-wrapper c-content-wrapper c-page-footer__grid">
+      <h2 class="visually-hidden">Site information</h2>
+
+
+      <nav class="c-page-footer__social">
+        <ul class="c-page-footer__social-list">
+          <li class="c-page-footer__social-list-item">
+            <a class="[ c-page-footer__social-list-link c-page-footer__social-list-link--facebook ]" href="https://www.facebook.com/hfdscouncil" title="Find us on Facebook"><span class="o-icon c-icon--social c-icon--social-facebook-white-32"></span><span class="visually-hidden">Find us on Facebook - opens in a new window</span></a>
+          </li>
+
+          <li class="c-page-footer__social-list-item">
+            <a class="[ c-page-footer__social-list-link c-page-footer__social-list-link--x ]" href="https://x.com/HfdsCouncil" title="Follow us on X"><span class="o-icon c-icon--social c-icon--social-x-white-32"></span><span class="visually-hidden">Follow us on X - opens in a new window</span></a>
+          </li>
+
+          <li class="c-page-footer__social-list-item">
+            <a class="[ c-page-footer__social-list-link c-page-footer__social-list-link--instagram ]" href="https://www.instagram.com/hfdscouncil/" title="Follow us on Instagram"><span class="o-icon c-icon--social c-icon--social-instagram-white-32"></span><span class="visually-hidden">Follow us on Instagram - opens in a new window</span></a>
+          </li>
+
+          <li class="c-page-footer__social-list-item">
+            <a class="[ c-page-footer__social-list-link c-page-footer__social-list-link--whatsapp ]" href="https://whatsapp.com/channel/0029VbAySmX7j6g42jl2U81C" title="Join our group on WhatsApp"><span class="o-icon c-icon--social c-icon--social-whatsapp-white-32"></span><span class="visually-hidden">Join our group on WhatsApp - opens in a new window</span></a>
+          </li>
+
+        </ul>
+      </nav>
+
+      <div class="c-page-footer__content">
+
+        
+  <nav class="c-page-footer__links">
+
+    <h2 class="visually-hidden">Links</h2>
+
+
+    <ul class="c-page-footer__links-list">
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/terms/" class="c-page-footer__links-list-link">
+              Terms 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/privacy/" class="c-page-footer__links-list-link">
+              Privacy 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/disclaimer/" class="c-page-footer__links-list-link">
+              Disclaimer 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/copyright/" class="c-page-footer__links-list-link">
+              Copyright 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="https://my.herefordshire.gov.uk/en/AchieveForms/?form_uri=sandbox-publish://AF-Process-b58dc5d6-dc7c-49a3-ad39-dbb1d63fa370/AF-Stage-2e98c314-0d0b-4839-bd78-132aa061d5ae/definition.json&amp;redirectlink=%2Fen&amp;cancelRedirectLink=%2Fen&amp;consentMessage=yes" class="c-page-footer__links-list-link">
+              Feedback 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-information/accessibility/" class="c-page-footer__links-list-link">
+              Accessibility 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/your-council/contact-us/" class="c-page-footer__links-list-link">
+              Contact us 
+            </a>
+          </li>
+
+          <li class="c-page-footer__links-list-item">
+            <a href="/site-map/" class="c-page-footer__links-list-link">
+              Sitemap 
+            </a>
+          </li>
+
+
+    </ul>
+
+  </nav>
+
+
+        <p class="c-page-footer__content-text">All content © Herefordshire Council. All Rights Reserved.</p>
+
+
+      </div>
+
+
+      <div class="c-footer__logo">
+        <a href="https://www.herefordshire.gov.uk/" class="identity__link" title="Herefordshire Council Home Page">
+          <picture>
+            <source>
+            </source></picture>
+          <span class="visually-hidden">Herefordshire Council</span>
+        </a>
+      </div>
+
+
+    </div>
+
+  </footer>
+
+  
+  </body>
+</html>

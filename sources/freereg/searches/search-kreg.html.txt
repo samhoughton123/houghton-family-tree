@@ -1,0 +1,496 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Unspecified St John the Baptist Kinlet Shropshire information | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/search_queries/new">Search</a></li>
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <div class="container">
+  <section class="island ">
+    <div class="text--center">
+      <a class="btn   btn--small">Back to Search Record</a>
+      <a class="btn   btn--small" href="/freereg_contents/54082e83eca9eb0248e53c5c/unique_register_names">Names</a>
+    </div>
+    <br>
+    <h3 class=" text--center">Information about the Unspecified from St John the Baptist of Kinlet in Shropshire </h3>
+    <div class="grid">
+      <div class="grid__item desk-one-half lap-one-half palm-one-whole">
+        <div class="grid__item one-whole">
+          <table class="table--bordered table--data table--striped">
+  <caption class="gamma text--center"><b> Details about the register</b> <br>
+  </caption>
+  <thead>
+    <tr>
+      <th class="caps t20">Field</th>
+      <th class="caps t15">Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Register Type :</td>
+      <td class="weight--semibold">Unspecified</td>
+    </tr>
+    <tr>
+      <td>Quality :</td>
+      <td class="weight--semibold"> </td>
+    </tr>
+    <tr>
+      <td>Source :</td>
+      <td class="weight--semibold">  </td>
+    </tr>
+    <tr>
+      <td>Copyright :</td>
+      <td class="weight--semibold">   </td>
+    </tr>
+    <tr>
+      <td>Special acknowledgement to :</td>
+      <td class="weight--semibold">   </td>
+    </tr>
+    <tr>
+      <td>Status of the transcriptions :</td>
+      <td class="weight--semibold"> </td>
+    </tr>
+    <tr>
+      <td>Latest date a transcription changed:</td>
+      <td class="weight--semibold"> 30 May 2008</td>
+    </tr>
+    <tr>
+      <td>Number of entries</td>
+      <td class="weight--semibold">5871</td>
+    </tr>
+    <tr>
+      <td>First actual year of entries</td>
+      <td class="weight--semibold">1563</td>
+    </tr>
+    <tr>
+      <td>Last actual year of entries</td>
+      <td class="weight--semibold">1884</td>
+    </tr>
+    <tr>
+      <td>First year in register :</td>
+      <td class="weight--semibold"> </td>
+    </tr>
+    <tr>
+      <td>Last year in register:</td>
+      <td class="weight--semibold"> </td>
+    </tr>
+    <tr>
+      <td>Register notes :</td>
+      <td class="weight--semibold">   </td>
+    </tr>
+  </tbody>
+</table>
+        </div>
+          <div class="grid__item one-whole">
+            <div class="adsense_box push--ends">
+              <span>Advertisement</span>
+                              <ins class="dcmads">
+                </ins>
+
+            </div>
+          </div>
+      </div>
+      <div class="grid__item desk-one-half lap-one-half palm-one-whole">
+        <table class="table--bordered table--striped table--data">
+  <caption class="gamma text--center"><b> Number of records by decade </b> </caption>
+  <thead>
+    <tr>
+      <th class="caps t12">Period <a href="#" class="left_tooltip"><span><small>Those periods with zero data may span several decades. The first may include pre 1530 records.</small></span></a></th>
+        <th class="caps t12">Baptisms</th>
+        <th class="caps t12">Marriages</th>
+        <th class="caps t12">Burials</th>
+        <th class="caps t12">Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Transcribed by</td>
+          <td>Beverly Nicholls</td>
+          <td>Beverly Nicholls</td>
+          <td>Beverly Nicholls</td>
+          <td>Beverly Nicholls</td>
+      </tr>
+                <tr>
+                  <td>1530–1559</td>
+                  <td> </td>
+                  <td> </td>
+                  <td> </td>
+                  <td> </td>
+                </tr>
+            <tr>
+              <td>1560–1569</td>
+              <td> </td>
+              <td>1</td>
+              <td> </td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>1570–1579</td>
+              <td> </td>
+              <td>1</td>
+              <td> </td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>1580–1589</td>
+              <td> </td>
+              <td>1</td>
+              <td> </td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>1590–1599</td>
+              <td> </td>
+              <td> </td>
+              <td>1</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>1600–1609</td>
+              <td> </td>
+              <td> </td>
+              <td>2</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>1610–1619</td>
+              <td> </td>
+              <td>1</td>
+              <td> </td>
+              <td>1</td>
+            </tr>
+                <tr>
+                  <td>1620–1629</td>
+                  <td> </td>
+                  <td> </td>
+                  <td> </td>
+                  <td> </td>
+                </tr>
+            <tr>
+              <td>1630–1639</td>
+              <td> </td>
+              <td>1</td>
+              <td> </td>
+              <td>1</td>
+            </tr>
+                <tr>
+                  <td>1640–1649</td>
+                  <td> </td>
+                  <td> </td>
+                  <td> </td>
+                  <td> </td>
+                </tr>
+            <tr>
+              <td>1650–1659</td>
+              <td>56</td>
+              <td>3</td>
+              <td>45</td>
+              <td>104</td>
+            </tr>
+            <tr>
+              <td>1660–1669</td>
+              <td>186</td>
+              <td>17</td>
+              <td>125</td>
+              <td>328</td>
+            </tr>
+            <tr>
+              <td>1670–1679</td>
+              <td>182</td>
+              <td>22</td>
+              <td>91</td>
+              <td>295</td>
+            </tr>
+            <tr>
+              <td>1680–1689</td>
+              <td>179</td>
+              <td>15</td>
+              <td>161</td>
+              <td>355</td>
+            </tr>
+            <tr>
+              <td>1690–1699</td>
+              <td>169</td>
+              <td>35</td>
+              <td>164</td>
+              <td>368</td>
+            </tr>
+            <tr>
+              <td>1700–1709</td>
+              <td>187</td>
+              <td>27</td>
+              <td>133</td>
+              <td>347</td>
+            </tr>
+            <tr>
+              <td>1710–1719</td>
+              <td>148</td>
+              <td>43</td>
+              <td>144</td>
+              <td>335</td>
+            </tr>
+            <tr>
+              <td>1720–1729</td>
+              <td>151</td>
+              <td>60</td>
+              <td>160</td>
+              <td>371</td>
+            </tr>
+            <tr>
+              <td>1730–1739</td>
+              <td>138</td>
+              <td>19</td>
+              <td>125</td>
+              <td>282</td>
+            </tr>
+            <tr>
+              <td>1740–1749</td>
+              <td>142</td>
+              <td>19</td>
+              <td>106</td>
+              <td>267</td>
+            </tr>
+            <tr>
+              <td>1750–1759</td>
+              <td>163</td>
+              <td>38</td>
+              <td>82</td>
+              <td>283</td>
+            </tr>
+            <tr>
+              <td>1760–1769</td>
+              <td>156</td>
+              <td>33</td>
+              <td>107</td>
+              <td>296</td>
+            </tr>
+            <tr>
+              <td>1770–1779</td>
+              <td>189</td>
+              <td>50</td>
+              <td>109</td>
+              <td>348</td>
+            </tr>
+            <tr>
+              <td>1780–1789</td>
+              <td>187</td>
+              <td>30</td>
+              <td>95</td>
+              <td>312</td>
+            </tr>
+            <tr>
+              <td>1790–1799</td>
+              <td>202</td>
+              <td>38</td>
+              <td>94</td>
+              <td>334</td>
+            </tr>
+            <tr>
+              <td>1800–1809</td>
+              <td>192</td>
+              <td>25</td>
+              <td>132</td>
+              <td>349</td>
+            </tr>
+            <tr>
+              <td>1810–1819</td>
+              <td>135</td>
+              <td>8</td>
+              <td>117</td>
+              <td>260</td>
+            </tr>
+            <tr>
+              <td>1820–1829</td>
+              <td>153</td>
+              <td> </td>
+              <td>119</td>
+              <td>272</td>
+            </tr>
+            <tr>
+              <td>1830–1839</td>
+              <td>172</td>
+              <td> </td>
+              <td>148</td>
+              <td>320</td>
+            </tr>
+            <tr>
+              <td>1840–1849</td>
+              <td>13</td>
+              <td> </td>
+              <td>13</td>
+              <td>26</td>
+            </tr>
+                <tr>
+                  <td>1850–1879</td>
+                  <td> </td>
+                  <td> </td>
+                  <td> </td>
+                  <td> </td>
+                </tr>
+            <tr>
+              <td>1880–1889</td>
+              <td> </td>
+              <td>2</td>
+              <td>1</td>
+              <td>3</td>
+            </tr>
+              <tr>
+                <td>1890–2029</td>
+                <td> </td>
+                <td> </td>
+                <td> </td>
+                <td> </td>
+              </tr>
+    </tbody>
+  </table>
+  <p class="text--center">Please note: due to different methods of record counting there may be discrepancies in the record totals on this page</p>
+
+      </div>
+    </div>
+  </section>
+</div>
+            </div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

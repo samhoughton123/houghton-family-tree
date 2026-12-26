@@ -1,0 +1,2415 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ee3279b71eef5a1e79dec">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ee3279b71eef5a1e79dec/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee3279b71eef5a1e79dec/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">SPRAG</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1650</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1810</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">County</dt>
+                <dd class="criteria__value">Worcestershire</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Place</dt>
+                <dd class="criteria__value">Bayton</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Include Family Members</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 7  Exact Results and <br>
+            76  Uncertain Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ee3279b71eef5a1e79dec/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee3279b71eef5a1e79dec/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee3279b71eef5a1e79dec/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee3279b71eef5a1e79dec/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee3279b71eef5a1e79dec/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="685b398a865574d1458a12b0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b398a865574d1458a12b0/j-sprag-j-sprag-baptism-worcestershire-bayton-1774-03-18">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                J* ? SPRAG
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Mar 1774
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b398c865574d1458a1319">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b398c865574d1458a1319/james-sprag-james-sprag-baptism-worcestershire-bayton-1775-06-18">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                James SPRAG
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Jun 1775
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec883f493fd5933eba948">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec883f493fd5933eba948/ann-sprag-burial-worcestershire-bayton-1775-07-07">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Ann SPRAG
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Jul 1775
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b398f865574d1458a1422">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b398f865574d1458a1422/samuel-sprag-samuel-sprag-baptism-worcestershire-bayton-1779-04-11">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Samuel SPRAG
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Apr 1779
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b3990865574d1458a14bb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3990865574d1458a14bb/sarah-sprag-sarah-sprag-baptism-worcestershire-bayton-1781-02-04">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah SPRAG
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 Feb 1781
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b3991865574d1458a1571">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3991865574d1458a1571/henry-sprag-henry-sprag-baptism-worcestershire-bayton-1783-07-06">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Henry SPRAG
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            06 Jul 1783
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b3993865574d1458a1633">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3993865574d1458a1633/lettitia-sprag-lettitia-sprag-baptism-worcestershire-bayton-1785-12-21">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Lettitia SPRAG
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Dec 1785
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr>
+          <td colspan="6"> Additional possible matches with records containing Uncertain Character Formatting </td>
+        </tr>
+        <tr id="5deec571f493fd5933eb991f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec571f493fd5933eb991f/thomas-baptism-worcestershire-bayton-1769-08-20">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas *
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            20 Aug 1769
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec599f493fd5933eb9cd9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec599f493fd5933eb9cd9/elizabeth-edwards-baptism-worcestershire-bayton-1787-01-27">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth EDWARDS ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 Jan 1787
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec851f493fd5933eba417">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec851f493fd5933eba417/john-dunne-burial-worcestershire-bayton-1721-06-30">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John DUNNE ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            30 Jun 1721
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec859f493fd5933eba4a5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec859f493fd5933eba4a5/elizabeth-boasse-burial-worcestershire-bayton-1727-02-18">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth BOASSE ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            18 Feb 1726/27
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec85ff493fd5933eba527">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec85ff493fd5933eba527/anne-greyn-burial-worcestershire-bayton-1730-01-29">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne GREYN ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            29 Jan 1729/30
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec864f493fd5933eba5c7">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec864f493fd5933eba5c7/william-clinton-burial-worcestershire-bayton-1737-11-12">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William CLINTON ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            12 Nov 1737
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec864f493fd5933eba5ec">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec864f493fd5933eba5ec/sarah-ollarton-burial-worcestershire-bayton-1738-03-14">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah OLLARTON ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            14 Mar 1737/38
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec87df493fd5933eba862">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec87df493fd5933eba862/sarah-tolly-burial-worcestershire-bayton-1763-10-13">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah TOLLY ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            13 Oct 1763
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec880f493fd5933eba8c8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec880f493fd5933eba8c8/thomas-harris-burial-worcestershire-bayton-1769-03-29">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas HARRIS ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            29 Mar 1769
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec881f493fd5933eba8d1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec881f493fd5933eba8d1/-burial-worcestershire-bayton-1769-09-07">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                * *
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Sep 1769
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec889f493fd5933ebaa2e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec889f493fd5933ebaa2e/william-broth-burial-worcestershire-bayton-1787-01-02">View 18</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William BROTH ??
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            02 Jan 1787
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec88af493fd5933ebaa48">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec88af493fd5933ebaa48/job-burial-worcestershire-bayton-1788-02-03">View 19</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Job *
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            03 Feb 1788
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9d8f493fd5933ebacf8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9d8f493fd5933ebacf8/-ps-bird-elizabeth-shillone-marriage-worcestershire-bayton-1721-05-">View 20</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                *ps BIRD
+                <br>
+                Elizabeth SHILLONE ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            May 1721
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9ddf493fd5933ebad7d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9ddf493fd5933ebad7d/john-hooper-susanna-juder-marriage-worcestershire-bayton-1754-06-24">View 21</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HOOPER
+                <br>
+                Susanna JUDER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            24 Jun 1754
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9e2f493fd5933ebadae">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9e2f493fd5933ebadae/john-bowen-mary-davis-marriage-worcestershire-bayton-1757-12-27">View 22</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John BOWEN
+                <br>
+                Mary DAVIS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            27 Dec 1757
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9e3f493fd5933ebadc8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9e3f493fd5933ebadc8/george-crow-joan-wall-marriage-worcestershire-bayton-1758-03-28">View 23</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George CROW
+                <br>
+                Joan WALL
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            28 Mar 1758
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9e4f493fd5933ebaded">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9e4f493fd5933ebaded/john-boraston-catherine-akeham-marriage-worcestershire-bayton-1759-07-05">View 24</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John BORASTON
+                <br>
+                Catherine *AKEHAM ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            05 Jul 1759
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9eaf493fd5933ebaebb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9eaf493fd5933ebaebb/john-harvat-ann-careless-marriage-worcestershire-bayton-1771-08-13">View 25</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John HARVAT ?
+                <br>
+                Ann CARELESS ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            13 Aug 1771
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9ebf493fd5933ebaeee">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9ebf493fd5933ebaeee/john-mould-sarah-ble-marriage-worcestershire-bayton-1773-01-05">View 26</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John MOULD
+                <br>
+                Sarah *BLE ??
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            05 Jan 1773
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9ebf493fd5933ebaefe">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9ebf493fd5933ebaefe/samuel-postance-sarah-brasier-marriage-worcestershire-bayton-1775-12-18">View 27</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Samuel POSTANCE
+                <br>
+                Sarah BRASIER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            18 Dec 1775
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9fbf493fd5933ebb04e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9fbf493fd5933ebb04e/samuel-tolley-mary-harper-marriage-worcestershire-bayton-1795-09-28">View 28</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Samuel TOLLEY
+                <br>
+                Mary HARPER
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            28 Sep 1795
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9fcf493fd5933ebb05e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9fcf493fd5933ebb05e/thomas-edwards-elizabeth-moul-marriage-worcestershire-bayton-1796-06-30">View 29</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas EDWARDS
+                <br>
+                Elizabeth MOUL
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            30 Jun 1796
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9fcf493fd5933ebb070">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9fcf493fd5933ebb070/richard-turner-susannah-blayney-marriage-worcestershire-bayton-1798-05-03">View 30</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard TURNER
+                <br>
+                Susannah BLAYNEY
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            03 May 1798
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deec9fff493fd5933ebb0d3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deec9fff493fd5933ebb0d3/john-edwards-ann-newall-marriage-worcestershire-bayton-1805-05-13">View 31</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John EDWARDS
+                <br>
+                Ann NEWALL
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            13 May 1805
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deeca00f493fd5933ebb0e6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deeca00f493fd5933ebb0e6/thomas-williams-mary-tee-marriage-worcestershire-bayton-1805-12-07">View 32</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas WILLIAMS
+                <br>
+                Mary TEE
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            07 Dec 1805
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5deeca01f493fd5933ebb10a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5deeca01f493fd5933ebb10a/william-wall-elizabeth-edwards-marriage-worcestershire-bayton-1808-05-25">View 33</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William WALL
+                <br>
+                Elizabeth EDWARDS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            25 May 1808
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5df4428df493fde5157947da">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5df4428df493fde5157947da/mary-nurit-burial-worcestershire-bayton-1685-05-26">View 34</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary NURIT ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            26 May 1685
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5df44297f493fde51579491a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5df44297f493fde51579491a/john-chowall-burial-worcestershire-bayton-1698-10-27">View 35</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John CHOWALL ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            27 Oct 1698
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5df442a3f493fde5157949f4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5df442a3f493fde5157949f4/joyce-burial-worcestershire-bayton-1707-09-15">View 36</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joyce *
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            15 Sep 1707
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5df443ddf493fde515794a8c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5df443ddf493fde515794a8c/richard-barker-mary-viraris-marriage-worcestershire-bayton-1703-11-11">View 37</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard BARKER
+                <br>
+                Mary VIRARIS ??
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            11 Nov 1703
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043aa0f493fd1c5fef5279">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043aa0f493fd1c5fef5279/mathias-baptism-worcestershire-bayton-1679-">View 38</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mathias *
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            1679
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043aa1f493fd1c5fef52a0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043aa1f493fd1c5fef52a0/hannah-baptism-worcestershire-bayton-1680-07-11">View 39</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah *
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Jul 1680
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043aa8f493fd1c5fef533e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043aa8f493fd1c5fef533e/isabell-jurdly-baptism-worcestershire-bayton-1684-12-07">View 40</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Isabell JURDLY ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            07 Dec 1684
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043d2bf493fd1c5fef569a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043d2bf493fd1c5fef569a/anne-paite-burial-worcestershire-bayton-1650-05-03">View 41</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne ? PAITE ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            03 May 1650
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043d2ef493fd1c5fef56f1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043d2ef493fd1c5fef56f1/annes-harte-burial-worcestershire-bayton-1660-05-29">View 42</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Annes HARTE ??
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            29 May 1660
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043d3bf493fd1c5fef5727">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043d3bf493fd1c5fef5727/anne-searse-burial-worcestershire-bayton-1663-09-05">View 43</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne SEARSE ??
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            05 Sep 1663
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043d3cf493fd1c5fef5741">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043d3cf493fd1c5fef5741/elizabeth-burial-worcestershire-bayton-1665-09-15">View 44</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth *
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            15 Sep 1665
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043d3ef493fd1c5fef577b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043d3ef493fd1c5fef577b/edward-seidale-burial-worcestershire-bayton-1668-12-02">View 45</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward SEIDALE ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            02 Dec 1668
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043d3ff493fd1c5fef57d5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043d3ff493fd1c5fef57d5/susannah-jordan-burial-worcestershire-bayton-1674-01-19">View 46</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Susannah JORDAN ??
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            19 Jan 1673/74
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043d43f493fd1c5fef5825">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043d43f493fd1c5fef5825/hugh-burial-worcestershire-bayton-1680-09-04">View 47</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hugh *
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            04 Sep 1680
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043d43f493fd1c5fef583a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043d43f493fd1c5fef583a/anne-burial-worcestershire-bayton-1681-06-27">View 48</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne *
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            27 Jun 1681
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043d50f493fd1c5fef598c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043d50f493fd1c5fef598c/jo-turner-burial-worcestershire-bayton-1681-02-16">View 49</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Jo* TURNER ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            16 Feb 1680/81
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043d52f493fd1c5fef59b6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043d52f493fd1c5fef59b6/martyn-piper-burial-worcestershire-bayton-1684-08-04">View 50</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Martyn ? PIPER ?
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            04 Aug 1684
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043d53f493fd1c5fef59c4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043d53f493fd1c5fef59c4/margarett-chidderka-burial-worcestershire-bayton-1685-03-19">View 51</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margarett CHIDDERKA ??
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            19 Mar 1684/85
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043e9bf493fd1c5fef5b9a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043e9bf493fd1c5fef5b9a/francis-doyricke-joyce-myer-marriage-worcestershire-bayton-1667-08-22">View 52</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Francis DOYRICKE ?
+                <br>
+                Joyce MYER ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            22 Aug 1667
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043e9cf493fd1c5fef5ba0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043e9cf493fd1c5fef5ba0/edward-inereley-mary-hardon-marriage-worcestershire-bayton-1670-01-29">View 53</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward INERELEY ?
+                <br>
+                Mary HARDON
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            29 Jan 1669/70
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043e9df493fd1c5fef5bb2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043e9df493fd1c5fef5bb2/richard-hussman-jane-davys-marriage-worcestershire-bayton-1671-02-19">View 54</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard HUSSMAN ?
+                <br>
+                Jane DAVYS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            19 Feb 1670/71
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043e9ef493fd1c5fef5bd1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043e9ef493fd1c5fef5bd1/william-hall-elizabeth-keadwell-marriage-worcestershire-bayton-1675-11-25">View 55</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William HALL
+                <br>
+                Elizabeth KEADWELL ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            25 Nov 1675
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043e9ff493fd1c5fef5bdb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043e9ff493fd1c5fef5bdb/william-ea-dorothy-iles-marriage-worcestershire-bayton-1676-04-13">View 56</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William *EA
+                <br>
+                Dorothy ILES ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            13 Apr 1676
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043e9ff493fd1c5fef5be3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043e9ff493fd1c5fef5be3/john-e-ure-marriage-worcestershire-bayton-1680-06-09">View 57</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John *
+                <br>
+                E* *URE
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            09 Jun 1680
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043ea0f493fd1c5fef5bed">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043ea0f493fd1c5fef5bed/humphrey-sutton-margery-festrooke-marriage-worcestershire-bayton-1681-12-08">View 58</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Humphrey SUTTON
+                <br>
+                Margery FESTROOKE ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            08 Dec 1681
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043ea7f493fd1c5fef5c9a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043ea7f493fd1c5fef5c9a/william-mills-anne-marriage-worcestershire-bayton-1680-09-29">View 59</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William MILLS
+                <br>
+                Anne *
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            29 Sep 1680
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e043ea8f493fd1c5fef5cb3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e043ea8f493fd1c5fef5cb3/richard-smith-mary-hider-marriage-worcestershire-bayton-1687-01-17">View 60</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard SMITH
+                <br>
+                Mary HIDER ?
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            17 Jan 1686/87
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b3986865574d1458a1161">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3986865574d1458a1161/william-eglestree-william-eglestree-baptism-worcestershire-bayton-1768-11-20">View 61</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William EGLESTREE ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            20 Nov 1768
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b398f865574d1458a143e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b398f865574d1458a143e/thomas-cron-thomas-cron-baptism-worcestershire-bayton-1779-06-13">View 62</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas CRON ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            13 Jun 1779
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b3995865574d1458a16fd">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3995865574d1458a16fd/catharine-hartar-catharine-hartar-baptism-worcestershire-bayton-1787-12-04">View 63</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Catharine HARTAR
+                <br>
+                Catharine HARTAR ?
+
+              <span class="tooltip-icon" title="Two surnames are shown because both the mother's and father's surnames were recorded in the original register.">
+                ⓘ
+              </span>
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            04 Dec 1787
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b3996865574d1458a1766">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3996865574d1458a1766/james-hill-james-hill-baptism-worcestershire-bayton-1789-03-08">View 64</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                James HILL ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            08 Mar 1789
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b3996865574d1458a179e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3996865574d1458a179e/william-oliver-william-oliver-baptism-worcestershire-bayton-1789-06-26">View 65</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William OLIVER ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Jun 1789
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b399e865574d1458a1bef">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b399e865574d1458a1bef/elizabeth-horband-elizabeth-horband-baptism-worcestershire-bayton-1802-11-07">View 66</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth HORBAND ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            07 Nov 1802
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39cf865574d1458a4956">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39cf865574d1458a4956/elizabeth-ashcroft-elizabeth-ashcroft-baptism-worcestershire-bayton-1684-12-08">View 67</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth ASHCROFT ?
+                <br>
+                Elizabeth ASHCROFT
+
+              <span class="tooltip-icon" title="Two surnames are shown because both the mother's and father's surnames were recorded in the original register.">
+                ⓘ
+              </span>
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            08 Dec 1684
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39d5865574d1458a4c38">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39d5865574d1458a4c38/edward-chowill-edward-chowill-baptism-worcestershire-bayton-1699-02-26">View 68</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward CHOWILL ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Feb 1698/99
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39d5865574d1458a4c4b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39d5865574d1458a4c4b/thomas-teyn-thomas-teyn-baptism-worcestershire-bayton-1699-05-11">View 69</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas TEYN* ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 May 1699
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39e8865574d1458a560a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39e8865574d1458a560a/edward-ordins-edward-ordins-baptism-worcestershire-bayton-1653-05-03">View 70</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward ORDINS ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            03 May 1653
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39e8865574d1458a5623">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39e8865574d1458a5623/elizabeth-adcocket-elizabeth-adcocket-baptism-worcestershire-bayton-1653-">View 71</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth ADCOCKET ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            1653
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39e9865574d1458a567f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39e9865574d1458a567f/richard-ciler-richard-ciler-baptism-worcestershire-bayton-1662-05-12">View 72</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Richard CILER ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            12 May 1662
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39eb865574d1458a5716">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39eb865574d1458a5716/elizabeth-elizabeth-baptism-worcestershire-bayton-1665-">View 73</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth *
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            1665
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39f1865574d1458a5929">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39f1865574d1458a5929/anne-carter-anne-carter-baptism-worcestershire-bayton-1678-11-11">View 74</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anne CARTER ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Nov 1678
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39f1865574d1458a598e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39f1865574d1458a598e/mary-jelliit-mary-jellit-baptism-worcestershire-bayton-1680-12-28">View 75</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary JELLIIT ?
+                <br>
+                Mary JELLIT ?
+
+              <span class="tooltip-icon" title="Two surnames are shown because both the mother's and father's surnames were recorded in the original register.">
+                ⓘ
+              </span>
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Dec 1680
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39f2865574d1458a59ee">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39f2865574d1458a59ee/elizabeth-john-elizabeth-john-baptism-worcestershire-bayton-1681-09-18">View 76</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth JOHN ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Sep 1681
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39f6865574d1458a5bb2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39f6865574d1458a5bb2/thomas-barke-thomas-barke-baptism-worcestershire-bayton-1679-11-11">View 77</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas BARKE ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Nov 1679
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39f6865574d1458a5bde">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39f6865574d1458a5bde/benjamin-barnes-benjamin-barnes-baptism-worcestershire-bayton-1681-02-28">View 78</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Benjamin BARNES ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Feb 1680/81
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39f7865574d1458a5bf0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39f7865574d1458a5bf0/john-piper-john-piper-baptism-worcestershire-bayton-1681-04-">View 79</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John PIPER ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            Apr 1681
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39f7865574d1458a5bf8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39f7865574d1458a5bf8/margaret-margaret-baptism-worcestershire-bayton-1681-04-24">View 80</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret *
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            24 Apr 1681
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39f7865574d1458a5c2e">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39f7865574d1458a5c2e/joyce-barby-joyce-barby-baptism-worcestershire-bayton-1682-08-09">View 81</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joyce BARBY ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            09 Aug 1682
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39f7865574d1458a5c46">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39f7865574d1458a5c46/john-younge-john-younge-baptism-worcestershire-bayton-1683-02-24">View 82</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John YOUNGE ?
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            24 Feb 1682/83
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b39f8865574d1458a5ca8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b39f8865574d1458a5ca8/edward-edward-baptism-worcestershire-bayton-1686-05-12">View 83</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward *
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            12 May 1686
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

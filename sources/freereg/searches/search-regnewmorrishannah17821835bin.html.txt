@@ -1,0 +1,2261 @@
+<html>
+  <head>
+    </head><body><div class="reg_adsense reg_unit reg_page_level_ads">
+        </div>
+
+    <title>Search Results | FreeREG</title>
+      
+      <div class="site__header__nav  offcanvas__secondary">
+  <div class="site__header__nav__inner">
+    <nav class="main-nav">
+      <ul class="nav">
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div class="offcanvas__primary">
+      <header class="site__header">
+  <div class="container">
+        <div class="bnner-horz reg_adsense reg_unit reg_header">
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins class="dcmads">
+                </ins>
+
+          </fieldset>
+        </div>
+  <a class="site__header__logo  icon__freereg" href="/">
+    <h1 class="accessibility">FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main class="site__content  icon__honeycomb--top-right" id="bmd_site_content">
+        <div class="container" id="top">
+            <div class="push--top">
+              <h1 class="accessibility">Search results</h1>
+
+    <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ee357ebbe428cb22595b5">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ee357ebbe428cb22595b5/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee357ebbe428cb22595b5/narrow?search_id=6b2ee357ebbe428cb22595b5">Narrow Search</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee357ebbe428cb22595b5/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+    <div class="grid">
+    <div class="grid__item  two-thirds  lap-two-thirds  palm-one-whole push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+        <h2 class="gamma flush--bottom"><em>When you searched for:</em></h2>
+          <div class="criteria-group">
+              <dl class="criteria">
+                <dt class="criteria__name">First Name</dt>
+                <dd class="criteria__value">HANNAH</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Last Name</dt>
+                <dd class="criteria__value">MORRIS</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Exact Match?</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Start Year</dt>
+                <dd class="criteria__value">1782</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">End Year</dt>
+                <dd class="criteria__value">1835</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Record Type</dt>
+                <dd class="criteria__value">All</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">County</dt>
+                <dd class="criteria__value">Worcestershire</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Place</dt>
+                <dd class="criteria__value">Bayton (including 100 additional places within
+            17.6
+            miles )</dd>
+              </dl>
+              <dl class="criteria">
+                <dt class="criteria__name">Include Family Members</dt>
+                <dd class="criteria__value">Yes</dd>
+              </dl>
+          </div>
+      </section>
+    </div>
+    <div class="grid__item  one-third lap-one-third  palm-one-whole  push-half--top">
+      <section class="islet islet--light soft--left hard--bottom">
+          <h2 class="gamma flush--bottom"> We found 78  Results</h2>
+          <small class="additional zeta">Listed by date. Select a heading to sort by that column; select again to reverse the order.
+            See individual details by selecting the View button.</small>
+      </section>
+    </div>
+  </div>
+
+  <section>
+          <div class="container">
+            <div class="grid">
+              <div class="" id="results_table">
+                <div class="grid__item one-whole">
+                  <table class="table--bordered table--striped table--data ">
+  <thead>
+    <tr>
+        <th>Details</th>
+      <th>
+        <a href="/search_queries/6b2ee357ebbe428cb22595b5/reorder?order_field=transcript_names">Person or persons</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee357ebbe428cb22595b5/reorder?order_field=record_type">Record type</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee357ebbe428cb22595b5/reorder?order_field=search_date">Event date</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee357ebbe428cb22595b5/reorder?order_field=chapman_code">County</a>
+        
+      </th>
+      <th>
+        <a href="/search_queries/6b2ee357ebbe428cb22595b5/reorder?order_field=location">Place : Church : Register type</a>
+        
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr id="685b3991865574d1458a1543">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b3991865574d1458a1543/samuel-morris-samuel-morris-baptism-worcestershire-bayton-1782-12-27">View 1</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Samuel MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 Dec 1782
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bayton : St Bartholomew :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fdfb6a9f493fd7fda45bef1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fdfb6a9f493fd7fda45bef1/sarah-morris-baptism-worcestershire-oldswinford-1788-02-10">View 2</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            10 Feb 1788
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff4fbb1f493fda0cd7c655c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff4fbb1f493fda0cd7c655c/thomas-drapier-hannah-morris-marriage-staffordshire-kingswinford-1789-08-24">View 3</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas DRAPIER
+                <br>
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            24 Aug 1789
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="621bb28ff493fd455c62458f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/621bb28ff493fd455c62458f/charles-noakes-hannah-morris-marriage-shropshire-ludlow-1795-12-28">View 4</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Charles NOAKES
+                <br>
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            28 Dec 1795
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Ludlow : St Laurence :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="684f65148655745a790e3374">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f65148655745a790e3374/joseph-morris-baptism-shropshire-diddlebury-1806-05-11">View 5</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Joseph MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 May 1806
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Diddlebury : St Peter :  Unspecified
+          </td>
+        </tr>
+        <tr id="685b64d6865574d1459e31d2">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b64d6865574d1459e31d2/margaret-morris-margaret-morris-baptism-worcestershire-chaddesley-corbett-1808-08-26">View 6</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Margaret MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Aug 1808
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Chaddesley Corbett : St Cassian :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b59ff865574d14598b7b5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b59ff865574d14598b7b5/hannah-morris-baptism-worcestershire-bromsgrove-1809-12-29">View 7</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            29 Dec 1809
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bromsgrove : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="684f65198655745a790e35d9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/684f65198655745a790e35d9/mary-morris-baptism-shropshire-diddlebury-1810-11-18">View 8</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Nov 1810
+          </td>
+          <td>
+            Shropshire
+          </td>
+          <td>
+            Diddlebury : St Peter :  Unspecified
+          </td>
+        </tr>
+        <tr id="5d8df007f493fdfeca17e149">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5d8df007f493fdfeca17e149/thomas-morris-baptism-staffordshire-brierley-hill-1811-07-07">View 9</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            07 Jul 1811
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Other Transcript
+          </td>
+        </tr>
+        <tr id="685b64dc865574d1459e342d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b64dc865574d1459e342d/william-morris-william-morris-baptism-worcestershire-chaddesley-corbett-1811-07-14">View 10</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            14 Jul 1811
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Chaddesley Corbett : St Cassian :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b2a49865574d145841e0a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b2a49865574d145841e0a/hannah-morris-baptism-worcestershire-abberley-1812-04-18">View 11</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            18 Apr 1812
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685ba470865574d145b940c3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ba470865574d145b940c3/thomas-nash-hannah-morris-marriage-worcestershire-eastham-1812-05-12">View 12</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas NASH
+                <br>
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            12 May 1812
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Eastham : St Peter and St Paul :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="685ba830865574d145bab6c1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ba830865574d145bab6c1/hannah-morris-baptism-worcestershire-hallow-1812-05-24">View 13</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            24 May 1812
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Hallow : St Philip and St James :  Unknown
+          </td>
+        </tr>
+        <tr id="685ba4b5865574d145b9516b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685ba4b5865574d145b9516b/thomas-nash-hannah-morris-marriage-worcestershire-eastham-1813-05-12">View 14</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas NASH
+                <br>
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            12 May 1813
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Eastham : St Peter and St Paul :  Phillimore's Transcript
+          </td>
+        </tr>
+        <tr id="685b5a21865574d14598ccfc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b5a21865574d14598ccfc/hannah-morris-baptism-worcestershire-bromsgrove-1813-05-25">View 15</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 May 1813
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bromsgrove : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="685b5493865574d1459648f5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b5493865574d1459648f5/hannah-morris-baptism-worcestershire-bromsgrove-1813-06-25">View 16</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 Jun 1813
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bromsgrove : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="5c353a16f493fdddfe05f9e6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5c353a16f493fdddfe05f9e6/hannah-morris-baptism-worcestershire-cradley-1813-08-08">View 17</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            08 Aug 1813
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Cradley : Park Lane Chapel :  Other Register
+          </td>
+        </tr>
+        <tr id="6343fe7bf493fd365aa7716b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6343fe7bf493fd365aa7716b/james-morris-baptism-worcestershire-leigh-1813-09-05">View 18</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                James MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            05 Sep 1813
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Leigh : St Eadburga :  Parish Register
+          </td>
+        </tr>
+        <tr id="685362368655747a97bedf9c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685362368655747a97bedf9c/sarah-morris-baptism-staffordshire-brierley-hill-1813-12-25">View 19</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sarah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 Dec 1813
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="685362198655747a97bed3b0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685362198655747a97bed3b0/anna-maria-morris-baptism-staffordshire-brierley-hill-1816-06-30">View 20</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Anna Maria MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            30 Jun 1816
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b29a0865574d14583edc5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b29a0865574d14583edc5/thomas-morris-baptism-worcestershire-abberley-1816-12-20">View 21</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            20 Dec 1816
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b2a45865574d145841cad">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b2a45865574d145841cad/thomas-morris-baptism-worcestershire-abberley-1816-12-20">View 22</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            20 Dec 1816
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5f789b73f493fd930f6558cc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f789b73f493fd930f6558cc/charles-frederick-morris-baptism-worcestershire-oldswinford-1817-12-26">View 23</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Charles Frederick MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Dec 1817
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5f789b72f493fd930f6558c5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f789b72f493fd930f6558c5/edward-morris-baptism-worcestershire-oldswinford-1817-12-26">View 24</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Dec 1817
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="602557f8f493fdd7a6bc53dc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/602557f8f493fdd7a6bc53dc/hannah-morris-baptism-worcestershire-stourbridge-1818-04-26">View 25</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            26 Apr 1818
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Stourbridge : Wesleyan Chapel :  Other Register
+          </td>
+        </tr>
+        <tr id="685b29a2865574d14583ee2a">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b29a2865574d14583ee2a/william-morris-baptism-worcestershire-abberley-1818-05-02">View 26</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 May 1818
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b2a44865574d145841c4c">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b2a44865574d145841c4c/william-morris-baptism-worcestershire-abberley-1818-05-02">View 27</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 May 1818
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685362028655747a97bec825">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685362028655747a97bec825/phoebe-morris-baptism-staffordshire-brierley-hill-1819-03-28">View 28</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Phoebe MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 Mar 1819
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b2a43865574d145841bd6">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b2a43865574d145841bd6/eliza-morris-baptism-worcestershire-abberley-1819-09-">View 29</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Eliza MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            Sep 1819
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b29a5865574d14583eea1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b29a5865574d14583eea1/eliza-morris-baptism-worcestershire-abberley-1819-09-14">View 30</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Eliza MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            14 Sep 1819
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="69c3b8bdb18f7c1de71974f0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/69c3b8bdb18f7c1de71974f0/hannah-morris-baptism-staffordshire-wombourne-1820-10-15">View 31</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            15 Oct 1820
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Wombourne : St Benedict Biscop :  Parish Register
+          </td>
+        </tr>
+        <tr id="5f258998f493fd40e9eb5eb5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5f258998f493fd40e9eb5eb5/edward-scarlett-morris-baptism-worcestershire-oldswinford-1820-10-27">View 32</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Edward Scarlett MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            27 Oct 1820
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b5a82865574d14598e712">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b5a82865574d14598e712/hannah-morris-burial-worcestershire-bromsgrove-1821-04-09">View 33</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            9 Apr 1821
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bromsgrove : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="685b2a41865574d145841b25">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b2a41865574d145841b25/lydia-morris-baptism-worcestershire-abberley-1821-07-02">View 34</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Lydia MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Jul 1821
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b29a7865574d14583ef48">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b29a7865574d14583ef48/lydia-morris-baptism-worcestershire-abberley-1821-07-02">View 35</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Lydia MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Jul 1821
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685361e78655747a97bebb02">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685361e78655747a97bebb02/william-morris-baptism-staffordshire-brierley-hill-1821-12-02">View 36</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            02 Dec 1821
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bd017865574d145cbdb81">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd017865574d145cbdb81/charles-turner-morris-charles-turner-morris-baptism-worcestershire-oldswinford-1822-12-13">View 37</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Charles Turner MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            13 Dec 1822
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b2a3f865574d145841a81">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b2a3f865574d145841a81/mary-morris-baptism-worcestershire-abberley-1823-05-28">View 38</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 May 1823
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b29aa865574d14583eff4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b29aa865574d14583eff4/mary-morris-baptism-worcestershire-abberley-1823-05-28">View 39</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            28 May 1823
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b2b3d865574d145846edb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b2b3d865574d145846edb/hannah-morris-burial-worcestershire-abberley-1823-06-05">View 40</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            05 Jun 1823
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ebbc04ff493fd0b02a5397d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ebbc04ff493fd0b02a5397d/hannah-morris-burial-worcestershire-abberley-1823-06-05">View 41</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            05 Jun 1823
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5c95cbcaf493fda6d436999b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5c95cbcaf493fda6d436999b/hannah-morris-baptism-worcestershire-cradley-1824-03-14">View 42</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            14 Mar 1824
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Cradley : Park Lane Chapel :  Other Register
+          </td>
+        </tr>
+        <tr id="685361ab8655747a97bea196">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685361ab8655747a97bea196/david-morris-baptism-staffordshire-brierley-hill-1825-07-17">View 43</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                David MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 Jul 1825
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bd31e865574d145cce9e3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd31e865574d145cce9e3/elizabeth-anne-morris-elizabeth-anne-morris-baptism-worcestershire-oldswinford-1826-02-01">View 44</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Elizabeth Anne MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            01 Feb 1826
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff5df9cf493fd7fc7accf20">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff5df9cf493fd7fc7accf20/mary-ann-morris-baptism-staffordshire-kingswinford-1826-08-20">View 45</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Mary Ann MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            20 Aug 1826
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685bd337865574d145ccf23f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685bd337865574d145ccf23f/henry-williams-morris-henry-williams-morris-baptism-worcestershire-oldswinford-1826-09-01">View 46</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Henry Williams MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            01 Sep 1826
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff504a0f493fda0cd7cda73">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff504a0f493fda0cd7cda73/thomas-challender-hannah-morris-marriage-staffordshire-kingswinford-1826-10-22">View 47</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas CHALLENDER
+                <br>
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            22 Oct 1826
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbd2bdef493fdaf8cfc5ac0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbd2bdef493fdaf8cfc5ac0/john-morris-baptism-worcestershire-oldswinford-1827-05-21">View 48</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 May 1827
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff5dfaff493fd7fc7acd31b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff5dfaff493fd7fc7acd31b/john-morris-baptism-staffordshire-kingswinford-1827-10-21">View 49</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Oct 1827
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685365818655747a97c06bc9">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685365818655747a97c06bc9/john-morris-burial-staffordshire-brierley-hill-1828-02-17">View 50</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John MORRIS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            17 Feb 1828
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="618d3182f493fd6475394558">
+            <td>
+              <a class="btn  btn--small" href="/search_records/618d3182f493fd6475394558/john-cund-hannah-morris-marriage-worcestershire-shrawley-1828-04-15">View 51</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John CUND
+                <br>
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            15 Apr 1828
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Shrawley : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbd2cb6f493fdaf8cfc6687">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbd2cb6f493fdaf8cfc6687/frederic-south-morris-baptism-worcestershire-oldswinford-1828-07-24">View 52</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Frederic South MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            24 Jul 1828
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="6853617c8655747a97be8c13">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6853617c8655747a97be8c13/john-morris-baptism-staffordshire-brierley-hill-1828-09-21">View 53</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Sep 1828
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbd2cdff493fdaf8cfc6932">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbd2cdff493fdaf8cfc6932/hannah-morris-baptism-worcestershire-oldswinford-1828-10-19">View 54</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Oct 1828
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff6f36df493fd60d8500519">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff6f36df493fd60d8500519/susanna-morris-baptism-staffordshire-kingswinford-1829-03-31">View 55</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Susanna MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            31 Mar 1829
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="5fbd2d4ef493fdaf8cfc6ffb">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5fbd2d4ef493fdaf8cfc6ffb/maria-morris-baptism-worcestershire-oldswinford-1829-05-17">View 56</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Maria MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            17 May 1829
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="616af817f493fdf3775f1fdd">
+            <td>
+              <a class="btn  btn--small" href="/search_records/616af817f493fdf3775f1fdd/philip-samuel-morris-baptism-worcestershire-oldswinford-1830-07-16">View 57</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Philip Samuel MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            16 Jul 1830
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b2a37865574d145841830">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b2a37865574d145841830/hannah-morris-baptism-worcestershire-abberley-1830-10-11">View 58</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Oct 1830
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b29b6865574d14583f2d4">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b29b6865574d14583f2d4/hannah-morris-baptism-worcestershire-abberley-1830-10-21">View 59</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            21 Oct 1830
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Abberley : St Michael and St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685361448655747a97be711d">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685361448655747a97be711d/salley-morris-baptism-staffordshire-brierley-hill-1831-06-19">View 60</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Salley MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            19 Jun 1831
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="5ff6f3e8f493fd60d85012d0">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5ff6f3e8f493fd60d85012d0/phoebe-elizabeth-morris-baptism-staffordshire-kingswinford-1831-12-25">View 61</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Phoebe Elizabeth MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            25 Dec 1831
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685365aa8655747a97c078b5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685365aa8655747a97c078b5/sally-morris-burial-staffordshire-brierley-hill-1832-04-29">View 62</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Sally MORRIS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            29 Apr 1832
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="685365ae8655747a97c07a21">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685365ae8655747a97c07a21/phoebe-morris-burial-staffordshire-brierley-hill-1832-08-31">View 63</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Phoebe MORRIS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            31 Aug 1832
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="685365ae8655747a97c07a39">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685365ae8655747a97c07a39/david-morris-burial-staffordshire-brierley-hill-1832-09-03">View 64</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                David MORRIS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            03 Sep 1832
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="685365ae8655747a97c07a54">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685365ae8655747a97c07a54/john-morris-burial-staffordshire-brierley-hill-1832-09-07">View 65</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John MORRIS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            07 Sep 1832
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b5d96865574d14599e1ad">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b5d96865574d14599e1ad/john-bishop-hannah-morris-marriage-worcestershire-bromsgrove-1833-01-07">View 66</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John BISHOP
+                <br>
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            7 Jan 1833
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bromsgrove : St John the Baptist : Unspecified
+          </td>
+        </tr>
+        <tr id="685b5d96865574d14599e1b1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b5d96865574d14599e1b1/john-bishop-hannah-morris-marriage-worcestershire-bromsgrove-1833-01-07">View 67</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                John BISHOP
+                <br>
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            7 Jan 1833
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bromsgrove : St John the Baptist : Unspecified
+          </td>
+        </tr>
+        <tr id="685b5b60865574d145991faa">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b5b60865574d145991faa/hannah-morris-burial-worcestershire-bromsgrove-1833-02-07">View 68</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            7 Feb 1833
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bromsgrove : St John the Baptist :  Unspecified
+          </td>
+        </tr>
+        <tr id="685361218655747a97be667b">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685361218655747a97be667b/hannah-morris-baptism-staffordshire-brierley-hill-1833-04-14">View 69</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            14 Apr 1833
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="61782d20f493fdafe3161867">
+            <td>
+              <a class="btn  btn--small" href="/search_records/61782d20f493fdafe3161867/george-morris-baptism-staffordshire-kingswinford-1834-01-01">View 70</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                George MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            01 Jan 1834
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="616ff940f493fd6bc3545c3f">
+            <td>
+              <a class="btn  btn--small" href="/search_records/616ff940f493fd6bc3545c3f/david-morris-baptism-worcestershire-oldswinford-1834-05-11">View 71</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                David MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 May 1834
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685365c18655747a97c07fd3">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685365c18655747a97c07fd3/hannah-morris-burial-staffordshire-brierley-hill-1835-04-24">View 72</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            24 Apr 1835
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="66707b85b18f7c3e1b90f6b1">
+            <td>
+              <a class="btn  btn--small" href="/search_records/66707b85b18f7c3e1b90f6b1/hannah-morris-burial-worcestershire-astley-1835-04-26">View 73</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Burial
+          </td>
+          <td>
+            26 Apr 1835
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Astley : St Peter :  Parish Register
+          </td>
+        </tr>
+        <tr id="5e6f4b99f493fd0f78a490b8">
+            <td>
+              <a class="btn  btn--small" href="/search_records/5e6f4b99f493fd0f78a490b8/william-morris-baptism-staffordshire-brierley-hill-1835-09-20">View 74</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            20 Sep 1835
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : Round Oak Primitive Methodist :  Parish Register
+          </td>
+        </tr>
+        <tr id="685360f98655747a97be56dc">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685360f98655747a97be56dc/eli-morris-baptism-staffordshire-brierley-hill-1835-10-11">View 75</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Eli MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            11 Oct 1835
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Brierley Hill : St Michael :  Parish Register
+          </td>
+        </tr>
+        <tr id="6181c650f493fde1d62398a5">
+            <td>
+              <a class="btn  btn--small" href="/search_records/6181c650f493fde1d62398a5/thomas-davis-hannah-morris-marriage-worcestershire-oldswinford-1835-10-25">View 76</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas DAVIS
+                <br>
+                Hannah MORRIS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            25 Oct 1835
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Oldswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+        <tr id="685b5da1865574d14599e560">
+            <td>
+              <a class="btn  btn--small" href="/search_records/685b5da1865574d14599e560/thomas-bagnall-hannah-amelia-morris-marriage-worcestershire-bromsgrove-1835-12-26">View 77</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                Thomas BAGNALL
+                <br>
+                Hannah Amelia MORRIS
+
+          </td>
+          <td>
+            Marriage
+          </td>
+          <td>
+            26 Dec 1835
+          </td>
+          <td>
+            Worcestershire
+          </td>
+          <td>
+            Bromsgrove : St John the Baptist : Unspecified
+          </td>
+        </tr>
+        <tr id="617ad994f493fd38d5da0a57">
+            <td>
+              <a class="btn  btn--small" href="/search_records/617ad994f493fd38d5da0a57/william-morris-baptism-staffordshire-kingswinford-1837-09-10">View 78</a>
+              <i><br>
+                </i>
+            </td>
+          <td>
+
+                
+                William MORRIS
+
+          </td>
+          <td>
+            Baptism
+          </td>
+          <td>
+            10 Sep 1837
+          </td>
+          <td>
+            Staffordshire
+          </td>
+          <td>
+            Kingswinford : St Mary :  Parish Register
+          </td>
+        </tr>
+  </tbody>
+</table>
+
+                </div>
+                <div class="grid__item one-whole">
+                    <div class="read-length push--bottom">
+  <br>
+    <p class="push-half--bottom">While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/" class="freeREG" id="donate"><span class="btn-donate" id="donateOverlay"></span>
+            <span class="btn-donate" id="donateCoin"></span>
+            <span class="btn-donate" id="donateBox"></span>
+            <span class="btn-donate" id="donateBtn"></span></a></center>
+</div>
+                    <div></div>
+                      <br>
+                        <nav class="text--center push--bottom">
+    <ul class="nav">
+      <li><a class="btn  btn--small" href="/search_queries/new?search_id=6b2ee357ebbe428cb22595b5">Revise Search</a></li>
+      <li><a class="btn  btn--small " href="/search_queries/new">New Search</a></li>
+      <li><a class="btn  btn--small" href="/search_queries/6b2ee357ebbe428cb22595b5/about">About This Query</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee357ebbe428cb22595b5/narrow?search_id=6b2ee357ebbe428cb22595b5">Narrow Search</a></li>
+        <li><a class="btn  btn--small" href="/search_queries/6b2ee357ebbe428cb22595b5/show_print_version">Printable Format</a> </li>
+    </ul>
+  </nav>
+
+                </div>
+              </div>
+                <div id="results_table_ad" class="float--right text--center push--bottom">
+                  <span class="">Advertisement</span><br>
+                  <div class="grid__item one-whole">
+                                    <ins class="dcmads">
+                </ins>
+
+                  </div>
+                  <div class="grid__item one-whole push--top">
+                    <div></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+  </section>
+</div>
+          <div>
+            <a href="#top">Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer class="site__footer">
+  <div class="c-subfooter-3 island  island--teal  flush--bottom">
+    <div class="container  text--center">
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div class="c-subfooter-2 icon__honeycomb--bottom-left  island  flush--bottom">
+    <aside class="container  text--center">
+      <h2 class="c-subfooter-2__heading epsilon epsilon text--navy">Other Free UK Genealogy Projects</h2>
+<ul class="c-subfooter-2__nav icon-list">
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freecen" href="https://www.freecen.org.uk/"><span class="accessibility">FreeCEN</span></a>
+  </li>
+  <li class="c-subfooter-2__nav-item">
+    <a class="icon__freebmd" href="https://www.freebmd.org.uk/"><span class="accessibility">FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div class="c-subfooter-1 island--dark">
+  <div class="c-subfooter-1__wrap">
+    <div class="c-subfooter-1__nav">
+      <h2 class="c-subfooter-1__nav-heading gamma">Useful Links</h2>
+      <ul class="c-subfooter-1__nav-list">
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://drive.google.com/file/d/10r_c-5d9DDces-OUX7D4UJJKGNIhu8sV/view?usp=sharing">Privacy Notice (pdf)</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="/help/frequently-asked-questions-researchers?">FAQ &amp; Contact Us</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li class="c-subfooter-1__nav-item">
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside class="c-subfooter-1__fug">
+      <h2 class="c-subfooter-1__fug-heading epsilon">A project by</h2>
+      <a class="c-subfooter-1__fug-nav icon__freeukgen__project--light" href="http://www.freeukgenealogy.org.uk/"><span class="accessibility">FreeUKGenealogy</span></a>
+    </aside>
+    <aside class="c-subfooter-1__social-nav">
+      <h2 class="c-subfooter-1__social-nav-heading epsilon">Follow us:</h2>
+      <ul class="c-subfooter-1__social-nav-list nav">
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.facebook.com/freeukgen"><i class="fab fa-facebook-square fa-3x"></i> <span class="accessibility">facebook</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.instagram.com/freeukgenealogy/"><i class="fab fa-instagram fa-3x"></i> <span class="accessibility">instagram</span></a>
+        </li>
+        <li class="c-subfooter-1__social-nav-item">
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i class="fab fa-pinterest-square fa-3x"></i> <span class="accessibility">pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div class="c-subfooter-1__stats">
+  <h2 class="c-subfooter-1__stats-heading gamma">Statistics</h2>
+    <dl class="c-subfooter-1__stats-list">
+      <dt class="c-subfooter-1__stats-term">Yesterday</dt>
+      <dd class="c-subfooter-1__stats-value">
+        242,815  searches were performed</dd>
+        <dd class="c-subfooter-1__stats-value">Volunteers uploaded 
+          1,883  records</dd>
+      <dt class="c-subfooter-1__stats-term">Record Count</dt>
+      <dd class="c-subfooter-1__stats-value">
+        66,407,750  Records</dd>
+      <dd class="c-subfooter-1__stats-value">
+        32,496,970  Baptisms</dd>
+      <dd class="c-subfooter-1__stats-value">
+        9,863,245  Marriages</dd>
+      <dd class="c-subfooter-1__stats-value">
+        24,047,535  Burials</dd>
+    </dl>
+</div>
+
+    <div class="c-subfooter-1__copyright">
+  <p class="c-subfooter-1__copyright-text">
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div class="c-subfooter-1__ads-space">
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

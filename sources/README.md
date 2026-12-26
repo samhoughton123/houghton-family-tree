@@ -1,0 +1,23 @@
+# Source catalogue
+
+[Start here](../README.md) · [All source metadata](../data/sources.json) · [Acquisition notes](../research/provenance.md)
+
+Each group has an index of Markdown, preserved files and claim/event IDs. A search return can contain unrelated people. Unlinked items are retained for context or future review.
+
+- [reports/current](../reports/current/README.md) · 2 sources
+- [reports/earlier](../reports/earlier/README.md) · 21 sources
+- [sources/archives/herefordshire](archives/herefordshire/README.md) · 35 sources
+- [sources/archives/probate](archives/probate/README.md) · 53 sources
+- [sources/civil](civil/README.md) · 78 sources
+- [sources/family](family/README.md) · 4 sources
+- [sources/freereg/entries](freereg/entries/README.md) · 139 sources
+- [sources/freereg/searches](freereg/searches/README.md) · 154 sources
+- [sources/guides](guides/README.md) · 5 sources
+- [sources/kinlet](kinlet/README.md) · 1 source
+- [sources/other/catalogues](other/catalogues/README.md) · 2 sources
+- [sources/other/web](other/web/README.md) · 52 sources
+- [sources/printed](printed/README.md) · 2 sources
+- [sources/printed/catalogues](printed/catalogues/README.md) · 6 sources
+- [sources/printed/parishes](printed/parishes/README.md) · 14 sources
+- [sources/probate/calendars](probate/calendars/README.md) · 23 sources
+- [sources/probate/searches](probate/searches/README.md) · 11 sources

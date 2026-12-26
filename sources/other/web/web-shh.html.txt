@@ -1,0 +1,861 @@
+<html>
+<head>
+  <title>Shropshire Family History Society | Home</title>
+  </head>
+<body class="responsive">
+
+
+
+
+<div id="SITE_CONTAINER"><div id="main_MF" class="main_MF"><div id="SCROLL_TO_TOP" class="qe3oTb ignore-focus SCROLL_TO_TOP"><span class="TvbeET">top of page</span></div>
+<div id="site-root" class="site-root"><div id="masterPage" class="masterPage css-editing-scope"><div id="SITE_PAGES" class="Y3K28_ SITE_PAGES"><div id="c1dmp" class="ETqrjz theme-vars c1dmp"><div class="g0IvTF wixui-page"></div>
+<div><div class="c1dmp-overflow-wrapper ku1hVK"><div class="c1dmp-container"><header id="comp-kbgakxea" class="comp-kbgakxea S829f_ comp-kbgakxea-container"><section id="comp-kbgakxea_r_comp-kbgajy18" class="ke5pl1 comp-kbgakxea_r_comp-kbgajy18-container comp-kbgakxea_r_comp-kbgajy18 ke5pl1 wixui-header undefined fwXYgt"><div id="bgLayers_comp-kbgakxea_r_comp-kbgajy18" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-kbgakxea_r_comp-kbgajy18" class="ROWgFb"></div>
+</div>
+<div id="comp-kbgakxea_r_CONTROLLER_COMP_CUSTOM_ID"></div>
+<div id="comp-kbgakxea_r_comp-lraj2280" class="comp-kbgakxea_r_comp-lraj2280"></div>
+<div id="comp-kbgakxea_r_comp-lsix7k5w" class="HFEOE3 NaeT1r comp-kbgakxea_r_comp-lsix7k5w-container comp-kbgakxea_r_comp-lsix7k5w wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxea_r_comp-liu7a4zw" class="comp-kbgakxea_r_comp-liu7a4zw wixui-vector-image"><a href="https://www.sfhs.org.uk" class="IT88M3"><div class="iL7Pq5">
+</div>
+</a></div>
+<div id="comp-kbgakxea_r_comp-lj2tel67" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-kbgakxea_r_comp-lj2tel67 wixui-rich-text"><h3 class="font_3 wixui-rich-text__text"><a href="https://www.sfhs.org.uk" class="wixui-rich-text__text">Shropshire Family<br class="wixui-rich-text__text">
+
+History Society</a></h3></div>
+</div>
+<div id="comp-kbgakxea_r_comp-lxipkn5s" class="comp-kbgakxea_r_comp-lxipkn5s I9v6Rw wZrAIE"><nav class="StylableHorizontalMenu3372578893__root StylableHorizontalMenu3372578893---menuMode-4-wrap comp-kbgakxea_r_comp-lxipkn5s-styleId__root comp-kbgakxea_r_comp-lxipkn5s-container wixui-horizontal-menu"><ul class="StylableHorizontalMenu3372578893__menu"><li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk" class="itemDepth02233374943__root itemDepth02233374943--isCurrentPage StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Home</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/about" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">About Us</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/join" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Join Us</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/group/shropshire-family-history-society-forum/discussion" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Forum</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/events" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Events</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/news" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">News</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/membersarea" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Members Only</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/resources" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Resources</span></div>
+</a></div>
+</li>
+<li class="itemDepth02233374943__itemWrapper wixui-horizontal-menu__item"><div class="itemShared2352141355__rootContainer"><a href="https://www.sfhs.org.uk/shop" class="itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem"><div class="itemDepth02233374943__container"><span class="itemDepth02233374943__label wixui-horizontal-menu__item-label">Shop</span></div>
+</a></div>
+</li>
+</ul></nav></div>
+<div id="comp-kbgakxea_r_comp-lufi0atl" class="HFEOE3 NaeT1r comp-kbgakxea_r_comp-lufi0atl-container comp-kbgakxea_r_comp-lufi0atl wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxea_r_comp-lufi0atn2" class="HFEOE3 NaeT1r comp-kbgakxea_r_comp-lufi0atn2 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-kbgakxea_r_comp-lufi0atn2-container"><div id="comp-kbgakxea_r_comp-ltr5q5z3" class="comp-kbgakxea_r_comp-ltr5q5z3-container comp-kbgakxea_r_comp-ltr5q5z3"><div id="comp-kbgakxea_r_comp-ltr5q5za" class="wixui-login-social-bar login-social-bar RCu3LN comp-kbgakxea_r_comp-ltr5q5za"></div>
+</div>
+</div>
+</div>
+<div id="comp-kbgakxea_r_comp-lufi0ato4" class="HFEOE3 NaeT1r comp-kbgakxea_r_comp-lufi0ato4-container comp-kbgakxea_r_comp-lufi0ato4 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-kbgakxea_r_comp-lufhx9sz lIkFMb" id="comp-kbgakxea_r_comp-lufhx9sz"><a class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Register for Forum</span></a></div>
+<div id="comp-kbgakxea_r_comp-mb58mpne" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-kbgakxea_r_comp-mb58mpne wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text">MemText</span></p>
+</div>
+</div>
+</div>
+<div id="comp-kbgakxea_r_comp-memqdzqr" class="HFEOE3 NaeT1r comp-kbgakxea_r_comp-memqdzqr-container comp-kbgakxea_r_comp-memqdzqr wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxea_r_comp-memvab7d" class="HFEOE3 NaeT1r comp-kbgakxea_r_comp-memvab7d-container comp-kbgakxea_r_comp-memvab7d wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxea_r_comp-memvab7i" class="HFEOE3 NaeT1r comp-kbgakxea_r_comp-memvab7i-container comp-kbgakxea_r_comp-memvab7i wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxea_r_comp-memu4iua" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-kbgakxea_r_comp-memu4iua wixui-rich-text"><h6 class="font_6 wixui-rich-text__text"><span class="color_11 wixui-rich-text__text"><span class="wixui-rich-text__text">Are you a paying member, here for the first time?</span><br class="wixui-rich-text__text">
+
+Learn how to set up a password.</span></h6></div>
+</div>
+<div id="comp-kbgakxea_r_comp-memvab7j" class="HFEOE3 NaeT1r comp-kbgakxea_r_comp-memvab7j-container comp-kbgakxea_r_comp-memvab7j wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxea_r_comp-memx5ff7" class="HFEOE3 NaeT1r comp-kbgakxea_r_comp-memx5ff7-container comp-kbgakxea_r_comp-memx5ff7 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxea_r_comp-memx5ffb2" class="HFEOE3 NaeT1r comp-kbgakxea_r_comp-memx5ffb2-container comp-kbgakxea_r_comp-memx5ffb2 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-kbgakxea_r_comp-memuc7ef lIkFMb" id="comp-kbgakxea_r_comp-memuc7ef"><a href="https://www.sfhs.org.uk/legacystartpage" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Set Up Site Password</span></a></div>
+</div>
+<div id="comp-kbgakxea_r_comp-memx5ffc4" class="HFEOE3 NaeT1r comp-kbgakxea_r_comp-memx5ffc4-container comp-kbgakxea_r_comp-memx5ffc4 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-kbgakxea_r_comp-memulnks lIkFMb" id="comp-kbgakxea_r_comp-memulnks"><a href="https://www.sfhs.org.uk/legacystartpage" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Don't Show Again</span></a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section></header><main id="PAGE_SECTIONSc1dmp" class="PAGE_SECTIONSc1dmp ooGRUo"><section id="comp-kbgaghri" class="ke5pl1 comp-kbgaghri wixui-section fwXYgt"><div id="bgLayers_comp-kbgaghri" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-kbgaghri" class="ROWgFb"></div>
+</div>
+<div class="comp-kbgaghri-overflow-wrapper ku1hVK"><div class="comp-kbgaghri-container"><div id="comp-lsj08kky" class="  comp-lsj08kky"><div class="comp-lsj08kky"><div><div id="gallery-wrapper-comp-lsj08kky"><div id="pro-gallery-comp-lsj08kky" class="pro-gallery"><div class="pro-gallery-prerender"><div class="pgscl-0 pgscl_lsj08kky_0-40960 pgscl_lsj08kky_0-20480 pgscl_lsj08kky_0-10240 pgscl_lsj08kky_0-5120 pgscl_lsj08kky_0-2560 pgscl_lsj08kky_0-1280 pgscl_lsj08kky_0-640 pgscl_lsj08kky_0-320 pgscl_lsj08kky_0-160 pgscl_lsj08kky_0-80 pgscl_lsj08kky_0-40 pgscl_lsj08kky_0-20 pgscl_lsj08kky_0-10"></div>
+<div class="pro-gallery-parent-container"><div id="pro-gallery-container-comp-lsj08kky" class="pro-gallery inline-styles one-row hide-scrollbars  slider  ltr "><div id="gallery-horizontal-scroll-comp-lsj08kky" class="gallery-horizontal-scroll gallery-column hide-scrollbars  ltr   scroll-snap  "><div class="gallery-horizontal-scroll-inner"><div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgid2867ec18a4f48a1a6297bff21d61813_0"><div id="item-action-d2867ec1-8a4f-48a1-a629-7bff21d61813" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-d2867ec1-8a4f-48a1-a629-7bff21d61813"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgica983c88f5e54686893e9d2487278f3a_1"><div id="item-action-ca983c88-f5e5-4686-893e-9d2487278f3a" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-ca983c88-f5e5-4686-893e-9d2487278f3a"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi470c0d8c6ee6427bb69c7635bca86186_2"><div id="item-action-470c0d8c-6ee6-427b-b69c-7635bca86186" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-470c0d8c-6ee6-427b-b69c-7635bca86186"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi9bf52940d6c543579138c49f6aa109a0_3"><div id="item-action-9bf52940-d6c5-4357-9138-c49f6aa109a0" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-9bf52940-d6c5-4357-9138-c49f6aa109a0"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgia5d723d6430b46c6834fa7370f805226_4"><div id="item-action-a5d723d6-430b-46c6-834f-a7370f805226" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-a5d723d6-430b-46c6-834f-a7370f805226"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgia338f6c9ef6d4db1b0c239d6b58e40ba_5"><div id="item-action-a338f6c9-ef6d-4db1-b0c2-39d6b58e40ba" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-a338f6c9-ef6d-4db1-b0c2-39d6b58e40ba"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi56273603e9d443d58a3d8878605e7453_6"><div id="item-action-56273603-e9d4-43d5-8a3d-8878605e7453" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-56273603-e9d4-43d5-8a3d-8878605e7453"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi596efc746098483aa6c6d2d410c699af_7"><div id="item-action-596efc74-6098-483a-a6c6-d2d410c699af" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-596efc74-6098-483a-a6c6-d2d410c699af"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgid2867ec18a4f48a1a6297bff21d61813_8"><div id="item-action-d2867ec1-8a4f-48a1-a629-7bff21d61813" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-d2867ec1-8a4f-48a1-a629-7bff21d61813"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgica983c88f5e54686893e9d2487278f3a_9"><div id="item-action-ca983c88-f5e5-4686-893e-9d2487278f3a" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-ca983c88-f5e5-4686-893e-9d2487278f3a"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi470c0d8c6ee6427bb69c7635bca86186_10"><div id="item-action-470c0d8c-6ee6-427b-b69c-7635bca86186" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-470c0d8c-6ee6-427b-b69c-7635bca86186"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi9bf52940d6c543579138c49f6aa109a0_11"><div id="item-action-9bf52940-d6c5-4357-9138-c49f6aa109a0" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-9bf52940-d6c5-4357-9138-c49f6aa109a0"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgia5d723d6430b46c6834fa7370f805226_12"><div id="item-action-a5d723d6-430b-46c6-834f-a7370f805226" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-a5d723d6-430b-46c6-834f-a7370f805226"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgia338f6c9ef6d4db1b0c239d6b58e40ba_13"><div id="item-action-a338f6c9-ef6d-4db1-b0c2-39d6b58e40ba" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-a338f6c9-ef6d-4db1-b0c2-39d6b58e40ba"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi56273603e9d443d58a3d8878605e7453_14"><div id="item-action-56273603-e9d4-43d5-8a3d-8878605e7453" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-56273603-e9d4-43d5-8a3d-8878605e7453"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi596efc746098483aa6c6d2d410c699af_15"><div id="item-action-596efc74-6098-483a-a6c6-d2d410c699af" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-596efc74-6098-483a-a6c6-d2d410c699af"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgid2867ec18a4f48a1a6297bff21d61813_16"><div id="item-action-d2867ec1-8a4f-48a1-a629-7bff21d61813" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-d2867ec1-8a4f-48a1-a629-7bff21d61813"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgica983c88f5e54686893e9d2487278f3a_17"><div id="item-action-ca983c88-f5e5-4686-893e-9d2487278f3a" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-ca983c88-f5e5-4686-893e-9d2487278f3a"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi470c0d8c6ee6427bb69c7635bca86186_18"><div id="item-action-470c0d8c-6ee6-427b-b69c-7635bca86186" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-470c0d8c-6ee6-427b-b69c-7635bca86186"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi9bf52940d6c543579138c49f6aa109a0_19"><div id="item-action-9bf52940-d6c5-4357-9138-c49f6aa109a0" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-9bf52940-d6c5-4357-9138-c49f6aa109a0"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgia5d723d6430b46c6834fa7370f805226_20"><div id="item-action-a5d723d6-430b-46c6-834f-a7370f805226" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-a5d723d6-430b-46c6-834f-a7370f805226"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgia338f6c9ef6d4db1b0c239d6b58e40ba_21"><div id="item-action-a338f6c9-ef6d-4db1-b0c2-39d6b58e40ba" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-a338f6c9-ef6d-4db1-b0c2-39d6b58e40ba"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi56273603e9d443d58a3d8878605e7453_22"><div id="item-action-56273603-e9d4-43d5-8a3d-8878605e7453" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-56273603-e9d4-43d5-8a3d-8878605e7453"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi596efc746098483aa6c6d2d410c699af_23"><div id="item-action-596efc74-6098-483a-a6c6-d2d410c699af" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-596efc74-6098-483a-a6c6-d2d410c699af"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgid2867ec18a4f48a1a6297bff21d61813_24"><div id="item-action-d2867ec1-8a4f-48a1-a629-7bff21d61813" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-d2867ec1-8a4f-48a1-a629-7bff21d61813"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgica983c88f5e54686893e9d2487278f3a_25"><div id="item-action-ca983c88-f5e5-4686-893e-9d2487278f3a" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-ca983c88-f5e5-4686-893e-9d2487278f3a"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi470c0d8c6ee6427bb69c7635bca86186_26"><div id="item-action-470c0d8c-6ee6-427b-b69c-7635bca86186" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-470c0d8c-6ee6-427b-b69c-7635bca86186"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi9bf52940d6c543579138c49f6aa109a0_27"><div id="item-action-9bf52940-d6c5-4357-9138-c49f6aa109a0" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-9bf52940-d6c5-4357-9138-c49f6aa109a0"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgia5d723d6430b46c6834fa7370f805226_28"><div id="item-action-a5d723d6-430b-46c6-834f-a7370f805226" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-a5d723d6-430b-46c6-834f-a7370f805226"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgia338f6c9ef6d4db1b0c239d6b58e40ba_29"><div id="item-action-a338f6c9-ef6d-4db1-b0c2-39d6b58e40ba" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-a338f6c9-ef6d-4db1-b0c2-39d6b58e40ba"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi56273603e9d443d58a3d8878605e7453_30"><div id="item-action-56273603-e9d4-43d5-8a3d-8878605e7453" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-56273603-e9d4-43d5-8a3d-8878605e7453"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="item-link-wrapper"><div class="gallery-item-container item-container-regular has-custom-focus visible" id="pgi596efc746098483aa6c6d2d410c699af_31"><div id="item-action-596efc74-6098-483a-a6c6-d2d410c699af" class="item-action"></div>
+<div><div class="gallery-item-wrapper visible cube-type-fill [object Object]" id="item-wrapper-596efc74-6098-483a-a6c6-d2d410c699af"><div class="gallery-item-content item-content-regular image-item gallery-item-visible gallery-item gallery-item-preloaded  load-with-color  "><picture><source></source></picture></div>
+</div>
+</div>
+<div class="gallery-item-common-info-outer [object Object]"><div class="gallery-item-common-info gallery-item-bottom-info"><div><div class="gallery-slideshow-info"><div class="slideshow-info-element-inner"><div class="info-element-social info-align-left text-external-item info-element-social-absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div></div>
+</div>
+</div>
+<div id="layout-fixer-comp-lsj08kkytrue"></div>
+</div>
+</div>
+</div>
+</div>
+<div id="comp-lsn206jy" class="HFEOE3 NaeT1r comp-lsn206jy-container comp-lsn206jy wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-lsn215w3" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-lsn215w3 wixui-rich-text"><h2 class="font_2 wixui-rich-text__text"><span class="wixui-rich-text__text">Welcome to Shropshire<br class="wixui-rich-text__text">
+
+Family History Society</span></h2>
+</div>
+<div id="comp-mampavwj" class="HFEOE3 NaeT1r comp-mampavwj-container comp-mampavwj wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-mamp8qf8" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-mamp8qf8 wixui-rich-text"><h1 class="font_0 wixui-rich-text__text"><span class="wixui-rich-text__text">Follow Us</span></h1>
+</div>
+<div id="comp-mamo2x2l" class="HFEOE3 NaeT1r comp-mamo2x2l-container comp-mamo2x2l wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-mamo2x33" class="HFEOE3 NaeT1r comp-mamo2x33-container comp-mamo2x33 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-mamo2x344" class="comp-mamo2x344 wixui-vector-image"><a href="https://x.com/shropshirefhs" class="IT88M3"><div class="iL7Pq5 gx51wo">
+</div>
+</a></div>
+</div>
+<div id="comp-mamo2x378" class="HFEOE3 NaeT1r comp-mamo2x378-container comp-mamo2x378 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-mamo2x386" class="comp-mamo2x386 wixui-vector-image"><a href="https://www.facebook.com/ShropshireFHS" class="IT88M3"><div class="iL7Pq5 gx51wo">
+</div>
+</a></div>
+</div>
+<div id="comp-mamosyxu" class="HFEOE3 NaeT1r comp-mamosyxu-container comp-mamosyxu wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-mamosyxy" class="comp-mamosyxy wixui-vector-image"><a href="https://bsky.app/profile/shropshireFHS.bsky.social" class="IT88M3"><div class="iL7Pq5 gx51wo">
+</div>
+</a></div>
+</div>
+</div>
+<div id="comp-mampb1u2" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-mampb1u2 wixui-rich-text"><h1 class="font_0 wixui-rich-text__text"><span class="wixui-rich-text__text">Icon</span></h1>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section><section id="comp-luyc61p3" class="ke5pl1 comp-luyc61p3 wixui-section fwXYgt"><div id="bgLayers_comp-luyc61p3" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-luyc61p3" class="ROWgFb"></div>
+</div>
+<div class="comp-luyc61p3-container max-width-container"><div id="comp-m9mwug0u" class="HFEOE3 NaeT1r comp-m9mwug0u-container comp-m9mwug0u wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-m9mx27iu" class="HFEOE3 NaeT1r comp-m9mx27iu-container comp-m9mx27iu wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luyc87m2" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luyc87m2 wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text">Do you have ancestors from Shropshire?</span></p>
+</div>
+<div id="comp-m9mx1u2q" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m9mx1u2q wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text">Or do you live in Shropshire with an interest in family history/genealogy?</span></p>
+</div>
+<div id="comp-m9mx2qvi" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m9mx2qvi wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text">If so we can help, offer support and have resources available to help you in your research.</span></p>
+</div>
+<div id="comp-m9mx349g" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m9mx349g wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text">Find out more <span class="wixui-rich-text__text"><a href="https://www.sfhs.org.uk/about" class="wixui-rich-text__text">about us</a></span> and become a <span class="wixui-rich-text__text"><a href="https://www.sfhs.org.uk/join" class="wixui-rich-text__text">member.</a></span></span></p>
+</div>
+</div>
+</div>
+</div>
+</section><section id="comp-luycf1p5" class="ke5pl1 comp-luycf1p5 wixui-section fwXYgt"><div id="bgLayers_comp-luycf1p5" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-luycf1p5" class="ROWgFb"></div>
+</div>
+<div class="comp-luycf1p5-container max-width-container"><div id="comp-luycp84x" class="HFEOE3 NaeT1r comp-luycp84x-container comp-luycp84x wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luycp84z1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luycp84z1 wixui-rich-text"><h4 class="font_4 wixui-rich-text__text">News and Upcoming Events</h4></div>
+<div id="comp-luycp8584" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luycp8584 wixui-rich-text"><p class="font_7 wixui-rich-text__text"><a href="https://www.sfhs.org.uk/events" class="wixui-rich-text__text">We hold a range of events and meetings for our members. For full details check out the News and Events pages, but here are a few upcoming and recent examples:</a></p>
+</div>
+<div id="comp-lv0t6pr5" class="HFEOE3 NaeT1r comp-lv0t6pr5-container comp-lv0t6pr5 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-lv0t6pr71" class="HFEOE3 NaeT1r comp-lv0t6pr71-container comp-lv0t6pr71 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-lv0t9iao" class="HFEOE3 NaeT1r comp-lv0t9iao wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-lv0t9iao-container"><div id="comp-luycp8526" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luycp8526 wixui-rich-text"><h2 class="font_2 wixui-rich-text__text"><span class="wixui-rich-text__text">Next Members Meeting</span></h2>
+</div>
+</div>
+</div>
+<div id="comp-lv0tcb5u" class="HFEOE3 NaeT1r comp-lv0tcb5u wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-lv0tcb5u-container"><div id="comp-luycp85312" class="HFEOE3 NaeT1r comp-luycp85312-container comp-luycp85312 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luycp8544" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luycp8544 wixui-rich-text"><h6 class="font_6 wixui-rich-text__text"><span class="wixGuard">​</span></h6></div>
+<div id="comp-luyd1o1l" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luyd1o1l wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text"><span class="wixGuard">​</span></span></p>
+</div>
+<div id="comp-luycp8558" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luycp8558 wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text"><span class="wixGuard">​</span></span></p>
+</div>
+<div id="comp-luycp856" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luycp856 wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text"><span class="wixGuard">​</span></span></p>
+</div>
+</div>
+</div>
+</div>
+<div class="comp-m69gn1g0 lIkFMb" id="comp-m69gn1g0"><a href="https://www.sfhs.org.uk/events" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Learn More</span></a></div>
+</div>
+<div id="comp-m5l062y2" class="HFEOE3 NaeT1r comp-m5l062y2-container comp-m5l062y2 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-m5l062y9" class="HFEOE3 NaeT1r comp-m5l062y9 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m5l062y9-container"><div id="comp-m5l062ya" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m5l062ya wixui-rich-text"><h2 class="font_2 wixui-rich-text__text"><span class="wixui-rich-text__text">Latest Newsletter</span></h2>
+</div>
+</div>
+</div>
+<div id="comp-m5l062yb1" class="HFEOE3 NaeT1r comp-m5l062yb1 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m5l062yb1-container"><div id="comp-m5l062yc" class="HFEOE3 NaeT1r comp-m5l062yc wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m5l062yc-container"><div id="comp-m5l062yd4" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m5l062yd4 wixui-rich-text"><h6 class="font_6 wixui-rich-text__text">Newsletter Details Loading</h6></div>
+<div id="comp-m5l062ye" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m5l062ye wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text">Loading</span></p>
+</div>
+<div id="comp-m5l062ye12" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m5l062ye12 wixui-rich-text"><p class="font_8 wixui-rich-text__text">Click to read the latest email newsletter. Members are able to access our archive of newsletters <span class="wixui-rich-text__text"><a href="https://www.sfhs.org.uk/membersarea" class="wixui-rich-text__text">here.</a></span></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="comp-m5l062yf5 lIkFMb" id="comp-m5l062yf5"><a href="https://www.sfhs.org.uk/post/shropshire-family-history-hub-learn-more" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Open Newsletter</span></a></div>
+</div>
+<div id="comp-lv0tqd20" class="HFEOE3 NaeT1r comp-lv0tqd20-container comp-lv0tqd20 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-lv0tqd28" class="HFEOE3 NaeT1r comp-lv0tqd28 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-lv0tqd28-container"><div id="comp-lv0tqd288" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-lv0tqd288 wixui-rich-text"><h2 class="font_2 wixui-rich-text__text"><span class="wixui-rich-text__text">Latest News Post</span></h2>
+</div>
+</div>
+</div>
+<div id="comp-lv0tqd2a" class="HFEOE3 NaeT1r comp-lv0tqd2a wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-lv0tqd2a-container"><div id="comp-lv0tqd2c4" class="HFEOE3 NaeT1r comp-lv0tqd2c4-container comp-lv0tqd2c4 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-lv0tqd2e1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-lv0tqd2e1 wixui-rich-text"><h6 class="font_6 wixui-rich-text__text">Shropshire Family History Hub - learn more!</h6></div>
+<div id="comp-lv0tqd2g12" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-lv0tqd2g12 wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text">30 October 2026</span></p>
+</div>
+<div id="comp-lv0tqd2g" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-lv0tqd2g wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text">For All About That Place 2026 put on by the Society of Genealogists, Karen Hunter (Chair) and Simon Davies (Trustee) of our Society introduced the Shropshire Family History Hub via a short video presentation. If you are interested in taking a look, here is the link: <a>https://www.youtube.com/watch?v=nXkmtBtrplA</a>  You can find the Hub via this link: <a href="https://www.sfhs.org.uk/hub-public">https://www.sfhs.org.uk/hub-public</a> along with details for how to set up your Hub account if you are a Society Member, or how to get public access to...</span></p>
+</div>
+</div>
+</div>
+</div>
+<div class="comp-m2t6gi1c lIkFMb" id="comp-m2t6gi1c"><a href="https://www.sfhs.org.uk/post/shropshire-family-history-hub-learn-more" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Read More</span></a></div>
+</div>
+</div>
+</div>
+</div>
+</section><section id="comp-mou98y7u" class="ke5pl1 comp-mou98y7u wixui-section fwXYgt"><div id="bgLayers_comp-mou98y7u" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-mou98y7u" class="ROWgFb"></div>
+</div>
+<div class="comp-mou98y7u-container max-width-container"><div id="comp-mou991ol" class="i4P7Vt comp-mou991ol ZYZJBv wixui-image"><div class="YX2qkL"><div><wow-image id="img-comp-mou991ol" class="qR3Oj6"><picture></picture></wow-image></div>
+</div>
+</div>
+<div class="comp-mou9bw0b lIkFMb" id="comp-mou9bw0b"><a href="http://www.sfhs.org.uk/hub-public" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Start Now</span></a></div>
+</div>
+</section><section id="comp-luyc28qh" class="ke5pl1 comp-luyc28qh wixui-section fwXYgt"><div id="bgLayers_comp-luyc28qh" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-luyc28qh" class="ROWgFb"></div>
+</div>
+<div class="comp-luyc28qh-container max-width-container"><div id="comp-luyc378s" class="HFEOE3 NaeT1r comp-luyc378s wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-luyc378s-container"><div id="comp-luyc378x" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luyc378x wixui-rich-text"><h4 class="font_4 wixui-rich-text__text">6 Reasons to Subscribe</h4></div>
+<div id="comp-luyc37903" class="HFEOE3 NaeT1r comp-luyc37903-container comp-luyc37903 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-luyc37914" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luyc37914 wixui-rich-text"><p class="font_7 wixui-rich-text__text wixui-rich-text__text">Anyone can access this site to review much of the content. If you're really interested in researching your roots in Shropshire, we recommend becoming a member - for an annual fee of just £10.</p>
+</div>
+<div id="comp-m7apnphc" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m7apnphc wixui-rich-text"><p class="font_7 wixui-rich-text__text">The Forum is free to access and use without needing a full paid subscription. An ideal place to post questions or get help with your research, all we require is a valid email address to register you for free access.</p>
+</div>
+<div id="comp-lwme6brw" class="HFEOE3 NaeT1r comp-lwme6brw wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-lwme6brw-container"><div id="comp-lwme6brz3" class="HFEOE3 NaeT1r comp-lwme6brz3-container comp-lwme6brz3 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-lwme8svk" class="HFEOE3 NaeT1r comp-lwme8svk-container comp-lwme8svk wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-lwme8svm2" class="i4P7Vt comp-lwme8svm2 ZYZJBv wixui-image"><div class="YX2qkL"><div><wow-image id="img-comp-lwme8svm2" class="qR3Oj6"><picture></picture></wow-image></div>
+</div>
+</div>
+<div id="comp-lwme8svn" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-lwme8svn wixui-rich-text"><p class="font_7 wixui-rich-text__text"><span class="wixui-rich-text__text"><span class="wixui-rich-text__text"><span class="wixui-rich-text__text"><span class="wixui-rich-text__text"><span class="wixui-rich-text__text">We meet at least 10 times a year</span></span></span></span></span></p>
+</div>
+<div id="comp-lwme8svn13" class="HFEOE3 NaeT1r comp-lwme8svn13 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-lwme8svn13-container"><div id="comp-lwme8svo4" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-lwme8svo4 wixui-rich-text"><h4 class="font_4 wixui-rich-text__text"><span class="wixui-rich-text__text">Monthly Meetings</span></h4></div>
+</div>
+</div>
+</div>
+</div>
+<div id="comp-lwme6bry4" class="HFEOE3 NaeT1r comp-lwme6bry4-container comp-lwme6bry4 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-lwme8jtd" class="HFEOE3 NaeT1r comp-lwme8jtd-container comp-lwme8jtd wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-lwme8jtg1" class="i4P7Vt comp-lwme8jtg1 ZYZJBv wixui-image"><div class="YX2qkL"><div><wow-image id="img-comp-lwme8jtg1" class="qR3Oj6"><picture></picture></wow-image></div>
+</div>
+</div>
+<div id="comp-lwme8jtj1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-lwme8jtj1 wixui-rich-text"><p class="font_7 wixui-rich-text__text"><span class="wixui-rich-text__text"><span class="wixui-rich-text__text"><span class="wixui-rich-text__text"><span class="wixui-rich-text__text"><span class="wixui-rich-text__text">Four Journals per year and<br class="wixui-rich-text__text">
+
+access to back copies </span></span></span></span></span></p>
+</div>
+<div id="comp-lwme8jtk7" class="HFEOE3 NaeT1r comp-lwme8jtk7 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-lwme8jtk7-container"><div id="comp-lwme8jtl4" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-lwme8jtl4 wixui-rich-text"><h4 class="font_4 wixui-rich-text__text"><span class="wixui-rich-text__text">Quarterly<br class="wixui-rich-text__text">
+
+Journals</span></h4></div>
+</div>
+</div>
+</div>
+</div>
+<div id="comp-lwme6brz8" class="HFEOE3 NaeT1r comp-lwme6brz8-container comp-lwme6brz8 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-lwme936e" class="HFEOE3 NaeT1r comp-lwme936e-container comp-lwme936e wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-lwme936g7" class="i4P7Vt comp-lwme936g7 ZYZJBv wixui-image"><div class="YX2qkL"><div><wow-image id="img-comp-lwme936g7" class="qR3Oj6"><picture></picture></wow-image></div>
+</div>
+</div>
+<div id="comp-lwme936h7" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-lwme936h7 wixui-rich-text"><p class="font_7 wixui-rich-text__text"><span class="wixui-rich-text__text">Parish and Marriage records from as far back as the 1500s and more</span></p>
+</div>
+<div id="comp-lwme936j" class="HFEOE3 NaeT1r comp-lwme936j wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-lwme936j-container"><div id="comp-lwme936j5" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-lwme936j5 wixui-rich-text"><h4 class="font_4 wixui-rich-text__text">Unique Records</h4></div>
+</div>
+</div>
+</div>
+</div>
+<div id="comp-lwmecvm7" class="HFEOE3 NaeT1r comp-lwmecvm7-container comp-lwmecvm7 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-lwmecvmd" class="HFEOE3 NaeT1r comp-lwmecvmd-container comp-lwmecvmd wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-lwmecvmd9" class="i4P7Vt comp-lwmecvmd9 ZYZJBv wixui-image"><div class="YX2qkL"><div><wow-image id="img-comp-lwmecvmd9" class="qR3Oj6"><picture></picture></wow-image></div>
+</div>
+</div>
+<div id="comp-lwmecvme7" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-lwmecvme7 wixui-rich-text"><p class="font_7 wixui-rich-text__text"><span class="wixui-rich-text__text">Open to all members - meet online at 7:30pm on first Thursday of the month</span></p>
+</div>
+<div id="comp-lwmecvmf8" class="HFEOE3 NaeT1r comp-lwmecvmf8 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-lwmecvmf8-container"><div id="comp-lwmecvmg" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-lwmecvmg wixui-rich-text"><h4 class="font_4 wixui-rich-text__text"><span class="wixui-rich-text__text">Talking Family History</span></h4></div>
+</div>
+</div>
+</div>
+</div>
+<div id="comp-m5ky7i4f" class="HFEOE3 NaeT1r comp-m5ky7i4f-container comp-m5ky7i4f wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-m5ky7i4n" class="HFEOE3 NaeT1r comp-m5ky7i4n-container comp-m5ky7i4n wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-m5ky7i4o" class="i4P7Vt comp-m5ky7i4o ZYZJBv wixui-image"><div class="YX2qkL"><div><wow-image id="img-comp-m5ky7i4o" class="qR3Oj6"><picture></picture></wow-image></div>
+</div>
+</div>
+<div id="comp-m5ky7i4q7" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m5ky7i4q7 wixui-rich-text"><p class="font_7 wixui-rich-text__text"><span class="wixui-rich-text__text">All experience levels welcome - meet online at 7:30pm on second Monday of the month</span></p>
+</div>
+<div id="comp-m5ky7i4s" class="HFEOE3 NaeT1r comp-m5ky7i4s wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m5ky7i4s-container"><div id="comp-m5ky7i4s5" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m5ky7i4s5 wixui-rich-text"><h4 class="font_4 wixui-rich-text__text"><span class="wixui-rich-text__text">Talking DNA</span></h4></div>
+</div>
+</div>
+</div>
+</div>
+<div id="comp-m5ky7iuo" class="HFEOE3 NaeT1r comp-m5ky7iuo-container comp-m5ky7iuo wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-m5ky7ius6" class="HFEOE3 NaeT1r comp-m5ky7ius6 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-m5ky7ius6-container"><div class="comp-m5kzj0d3 lIkFMb" id="comp-m5kzj0d3"><a href="https://www.sfhs.org.uk/join" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Join Shropshire Family History Society Now</span></a></div>
+</div>
+</div>
+</div>
+<div id="comp-mp6nvxz7" class="HFEOE3 NaeT1r comp-mp6nvxz7-container comp-mp6nvxz7 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-mp6nvy1v" class="HFEOE3 NaeT1r comp-mp6nvy1v-container comp-mp6nvy1v wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-mp6nvy21" class="i4P7Vt comp-mp6nvy21 ZYZJBv wixui-image"><div class="YX2qkL"><div><wow-image id="img-comp-mp6nvy21" class="qR3Oj6"><picture></picture></wow-image></div>
+</div>
+</div>
+<div id="comp-mp6nvy2a" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-mp6nvy2a wixui-rich-text"><p class="font_7 wixui-rich-text__text"><span class="wixui-rich-text__text">An historical and nostalgic guide to Shropshire villages and towns</span></p>
+</div>
+<div id="comp-mp6nvy2n1" class="HFEOE3 NaeT1r comp-mp6nvy2n1 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-mp6nvy2n1-container"><div id="comp-mp6nvy2q" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-mp6nvy2q wixui-rich-text"><h4 class="font_4 wixui-rich-text__text">The Hub</h4></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="comp-luyc379m12" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-luyc379m12 wixui-rich-text"><p class="font_8 wixui-rich-text__text">Plus member only access to a range of resources including back copies of our Society Journal; Exchange Journals; recordings of on-line talks; Members Interests' database; library resources; support and advice on FH research and Shropshire specific queries.</p>
+</div>
+<div id="comp-m5ky7iuu5" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-m5ky7iuu5 wixui-rich-text"><p class="font_7 wixui-rich-text__text wixui-rich-text__text">A full subscription to our Society costs only £10 per year</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section><section id="comp-mp6tkqus" class="ke5pl1 comp-mp6tkqus wixui-section fwXYgt"><div id="bgLayers_comp-mp6tkqus" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-mp6tkqus" class="ROWgFb"></div>
+</div>
+<div class="comp-mp6tkqus-container max-width-container"></div>
+</section><section id="comp-mp6rskfu" class="ke5pl1 comp-mp6rskfu wixui-section fwXYgt"><div id="bgLayers_comp-mp6rskfu" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-mp6rskfu" class="ROWgFb"></div>
+</div>
+<div class="comp-mp6rskfu-container max-width-container"></div>
+</section><section id="comp-mp6rso0y" class="ke5pl1 comp-mp6rso0y wixui-section fwXYgt"><div id="bgLayers_comp-mp6rso0y" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-mp6rso0y" class="ROWgFb"></div>
+</div>
+<div class="comp-mp6rso0y-container max-width-container"></div>
+</section></main><footer id="comp-kbgakxmn" class="comp-kbgakxmn S829f_ comp-kbgakxmn-container"><section id="comp-kbgakxmn_r_comp-kbgakgyt" class="ke5pl1 comp-kbgakxmn_r_comp-kbgakgyt-container comp-kbgakxmn_r_comp-kbgakgyt wixui-footer undefined fwXYgt"><div id="bgLayers_comp-kbgakxmn_r_comp-kbgakgyt" class="QG9w8P"><div class="LNYVZi ayCf9D"></div>
+<div id="bgMedia_comp-kbgakxmn_r_comp-kbgakgyt" class="ROWgFb"></div>
+</div>
+<div id="comp-kbgakxmn_r_comp-kd5pdf7t" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-kbgakxmn_r_comp-kd5pdf7t wixui-rich-text"><p class="font_9 wixui-rich-text__text"><span class="wixui-rich-text__text"><a href="http://www.designbysimon.co.uk" class="wixui-rich-text__text">Site architected &amp; designed by DesignbySimon</a></span></p>
+</div>
+<div id="comp-kbgakxmn_r_comp-m6uw9qxr" class="HFEOE3 NaeT1r comp-kbgakxmn_r_comp-m6uw9qxr-container comp-kbgakxmn_r_comp-m6uw9qxr wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxmn_r_comp-m6uw9qxt" class="HFEOE3 NaeT1r comp-kbgakxmn_r_comp-m6uw9qxt-container comp-kbgakxmn_r_comp-m6uw9qxt wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxmn_r_comp-m69iypha" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-kbgakxmn_r_comp-m69iypha wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text">Shropshire Family History Society</span><br class="wixui-rich-text__text">
+
+c/o 48 Oakley Street</p>
+
+
+<p class="font_8 wixui-rich-text__text">SHREWSBURY</p>
+
+
+<p class="font_8 wixui-rich-text__text">SY3 7JY</p>
+
+
+<p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text"><a href="mailto:secretary@sfhs.org.uk" class="wixui-rich-text__text">secretary@sfhs.org.uk</a></span></p>
+</div>
+</div>
+<div id="comp-kbgakxmn_r_comp-mb85cpsr" class="HFEOE3 NaeT1r comp-kbgakxmn_r_comp-mb85cpsr-container comp-kbgakxmn_r_comp-mb85cpsr wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxmn_r_comp-mb85bi8o" class="HFEOE3 NaeT1r comp-kbgakxmn_r_comp-mb85bi8o-container comp-kbgakxmn_r_comp-mb85bi8o wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxmn_r_comp-mb85bi9l1" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-kbgakxmn_r_comp-mb85bi9l1 wixui-rich-text"><p class="font_7 wixui-rich-text__text"><span class="wixui-rich-text__text">Follow Us</span></p>
+</div>
+<div id="comp-kbgakxmn_r_comp-mb85bi9q" class="HFEOE3 NaeT1r comp-kbgakxmn_r_comp-mb85bi9q-container comp-kbgakxmn_r_comp-mb85bi9q wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxmn_r_comp-mb85bi9r9" class="HFEOE3 NaeT1r comp-kbgakxmn_r_comp-mb85bi9r9-container comp-kbgakxmn_r_comp-mb85bi9r9 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxmn_r_comp-mb85bi9v4" class="comp-kbgakxmn_r_comp-mb85bi9v4 wixui-vector-image"><a href="https://x.com/shropshirefhs" class="IT88M3"><div class="iL7Pq5 gx51wo">
+</div>
+</a></div>
+</div>
+<div id="comp-kbgakxmn_r_comp-mb85bia3" class="HFEOE3 NaeT1r comp-kbgakxmn_r_comp-mb85bia3-container comp-kbgakxmn_r_comp-mb85bia3 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxmn_r_comp-mb85bia4" class="comp-kbgakxmn_r_comp-mb85bia4 wixui-vector-image"><a href="https://www.facebook.com/ShropshireFHS" class="IT88M3"><div class="iL7Pq5 gx51wo">
+</div>
+</a></div>
+</div>
+<div id="comp-kbgakxmn_r_comp-mb85bia523" class="HFEOE3 NaeT1r comp-kbgakxmn_r_comp-mb85bia523-container comp-kbgakxmn_r_comp-mb85bia523 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxmn_r_comp-mb85bia67" class="comp-kbgakxmn_r_comp-mb85bia67 wixui-vector-image"><a href="https://bsky.app/profile/shropshireFHS.bsky.social" class="IT88M3"><div class="iL7Pq5 gx51wo">
+</div>
+</a></div>
+</div>
+</div>
+<div id="comp-kbgakxmn_r_comp-mb85bia817" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-kbgakxmn_r_comp-mb85bia817 wixui-rich-text"><p class="font_7 wixui-rich-text__text"><span class="wixui-rich-text__text">Icon</span></p>
+</div>
+</div>
+</div>
+<div id="comp-kbgakxmn_r_comp-m6uw9qxt5" class="HFEOE3 NaeT1r comp-kbgakxmn_r_comp-m6uw9qxt5-container comp-kbgakxmn_r_comp-m6uw9qxt5 wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div id="comp-kbgakxmn_r_comp-m6uvr3an" class="HFEOE3 NaeT1r comp-kbgakxmn_r_comp-m6uvr3an-container comp-kbgakxmn_r_comp-m6uvr3an wixui-box"><div class="jdJeEr NYfD3h inner-box wixui-box"></div>
+<div class="comp-kbgakxmn_r_comp-lugrkts0 lIkFMb" id="comp-kbgakxmn_r_comp-lugrkts0"><a href="https://www.sfhs.org.uk/privacy" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Privacy Policy</span></a></div>
+<div class="comp-kbgakxmn_r_comp-m6uvff41 lIkFMb" id="comp-kbgakxmn_r_comp-m6uvff41"><a href="https://www.sfhs.org.uk/constitution" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">SFHS Constitution</span></a></div>
+<div class="comp-kbgakxmn_r_comp-miytnz6p lIkFMb" id="comp-kbgakxmn_r_comp-miytnz6p"><a href="https://www.sfhs.org.uk/privacy-1" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Safeguarding Policy</span></a></div>
+<div class="comp-kbgakxmn_r_comp-m6uvqkk5 lIkFMb" id="comp-kbgakxmn_r_comp-m6uvqkk5"><a href="https://www.sfhs.org.uk/annualreport" class="PoVCDy wixui-button ZhVEJq"><span class="Gf1CuA wixui-button__label">Annual Report &amp; Accounts</span></a></div>
+<div id="comp-kbgakxmn_r_comp-ma9x8iwk" class="N8MGzv _v6ohL AWXfZq PO9MfV comp-kbgakxmn_r_comp-ma9x8iwk wixui-rich-text"><p class="font_8 wixui-rich-text__text"><span class="wixui-rich-text__text">© Shropshire Family History Society 2025</span></p>
+</div>
+</div>
+</div>
+</div>
+</section></footer><div id="comp-kd5px9q0-pinned-layer" class="comp-kd5px9q0-pinned-layer QED8q1"><div id="comp-kd5px9q0" class="comp-kd5px9q0 S829f_ comp-kd5px9q0-container"><div id="comp-kd5px9q0_r_comp-kd5px9hr" class="vO4l6e comp-kd5px9q0_r_comp-kd5px9hr"><div id="overlay-comp-kd5px9q0_r_comp-kd5px9hr" class="KyTZlx"></div>
+<div id="container-comp-kd5px9q0_r_comp-kd5px9hr" class="V1WvhC"><div class="qINwWP"></div>
+<div id="inlineContentParent-comp-kd5px9q0_r_comp-kd5px9hr" class="dz6k8U"><div class="comp-kd5px9q0_r_comp-kd5px9hr-overflow-wrapper dz6k8U wixui-mobile-menu ku1hVK"><div class="comp-kd5px9q0_r_comp-kd5px9hr-container"><nav id="comp-kd5px9q0_r_comp-kd5px9kk" class="d2V6sy comp-kd5px9q0_r_comp-kd5px9kk wixui-vertical-menu"><ul class="OXEw4D"><li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item jqR3kU"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk" class="G7GdaI wixui-vertical-menu__item-label">Home</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/about" class="G7GdaI wixui-vertical-menu__item-label">About Us</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/join" class="G7GdaI wixui-vertical-menu__item-label">Join Us</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/group/shropshire-family-history-society-forum/discussion" class="G7GdaI wixui-vertical-menu__item-label">Forum</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/events" class="G7GdaI wixui-vertical-menu__item-label">Events</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/news" class="G7GdaI wixui-vertical-menu__item-label">News</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/membersarea" class="G7GdaI wixui-vertical-menu__item-label">Members Only</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/resources" class="G7GdaI wixui-vertical-menu__item-label">Resources</a></span></div>
+</li>
+<li class="Onlmt7 GrMktH WIf5uD wixui-vertical-menu__item"><div class="keDKhi"><span class="j945c8"><a href="https://www.sfhs.org.uk/shop" class="G7GdaI wixui-vertical-menu__item-label">Shop</a></span></div>
+</li>
+</ul></nav></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="comp-luyd2q6c-pinned-layer" class="comp-luyd2q6c-pinned-layer QED8q1"><div id="comp-luyd2q6c"></div>
+</div>
+<div id="comp-m2t6d25v-pinned-layer" class="comp-m2t6d25v-pinned-layer QED8q1"><div id="comp-m2t6d25v"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="SCROLL_TO_BOTTOM" class="qe3oTb ignore-focus SCROLL_TO_BOTTOM"><span class="TvbeET">bottom of page</span></div>
+</div>
+</div>
+
+
+</body>
+</html>

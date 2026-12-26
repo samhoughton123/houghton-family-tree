@@ -1,0 +1,59 @@
+# - Bereavement Services \| Birmingham City Council
+
+`web-gravegeorge1903` · [Local file](web-gravegeorge1903.html.txt)
+
+Inert HTML capture. Script, form and session data removed. Markdown is an extraction, not a new source.
+
+
+|  | Product Details | Price | Qty |
+| --- | --- | --- | --- |
+
+
+| Deceased Name | Month of Burial/Cremation | Year of Burial/Cremation | Cemetery |
+| --- | --- | --- | --- |
+| Houghton, George | 7 | 1903 | Witton Cemetery |
+
+
+
+~~~~text
+HOME
+SEARCH
+ABOUT
+LOCATIONS
+CONTACT
+0
+Basket BASKET
+0
+Basket BASKET
+Product Details
+Price
+Qty
+There are current no items in your basket
+View basket
+First name
+Last name
+Where
+Year of Burial/Cremation
+Date of Burial/Cremation
+Section
+Grave #
++ More options
+- Less options
+Results (1)
+Deceased Name
+Month of Burial/Cremation
+Year of Burial/Cremation
+Cemetery
+Houghton, George
+7
+1903
+Witton Cemetery
+View:
+Loading
+© Bereavement Services 2026
+|
+Terms & Conditions and Privacy Policy
+|
+Contact
+Powered by PastView
+~~~~

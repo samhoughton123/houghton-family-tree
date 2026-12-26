@@ -1,0 +1,715 @@
+<html>
+<head>
+<title>Local BMD Links UKBMD - Births, Marriages, Deaths Indexes &amp; Census Transcriptions Online for UK Family History and Genealogy</title>
+</head>
+<body>
+<a name="top"></a>
+
+<header class="header">
+<div class="topsection">
+<div class="topleftimg">
+<a href="/index.php"></a>
+</div>
+
+<div class="mainbanner">
+<ins class="adsbygoogle banner_responsive_1"></ins>
+</div>
+
+</div>
+
+</header>
+<div class="head_bars">
+<hr class="hrp">
+<hr class="hrg">
+<hr class="hrb">
+</div>
+
+
+<div class="row">
+<section class="col-2 col-m-3">
+<nav>
+<div class="divc">
+Menu
+</div>
+
+<ul class="menu">
+<a href="/index.php" title="Home"><li>Home</li>
+</a>
+<a href="/local_bmd" title="Links to Local BMD sites"><li>Local BMD</li>
+</a>
+<a href="/gro_bmd" title="Links to Secondary GRO BMD sites"><li>GRO BMD</li>
+</a>
+</ul>
+
+<div class="boxed">
+
+
+</div>
+ <ul class="menu">
+<a href="/census" title="Census sites"><li>Census</li>
+</a>
+<a href="/parish" title="Parish Registers and Bishops' Transcripts sites"><li>Parish Register</li>
+</a>
+<a href="/one_name_study" title="One Name Studies links"><li>ONS</li>
+</a>
+<a href="/online_parish_clerk" title="Online Parish Clerks links"><li>OPC</li>
+</a>
+<a href="/one_place_study" title="One Place Study links"><li>OPS</li>
+</a>
+<a href="/dna_research" title="DNA Research links"><li>DNA Research</li>
+</a>
+<a href="/british_abroad" title="British Abroard links"><li>British Abroad</li>
+</a>
+<a href="/national" title="National sites"><li>National</li>
+</a>
+<a href="/copy_certificates" title="Copy Certificates Online Ordering"><li>Certificates</li>
+</a>
+<a href="/tutorials" title="Tutorials"><li>Tutorials</li>
+</a>
+<a href="/faq" title="Frequently Asked Questions"><li>FAQ</li>
+</a>
+<a href="/showstats" title="Local BMD site statistics"><li>Statistics</li>
+</a>
+<a href="/contact" title="Contact Us"><li>Contact Us</li>
+</a>
+<a href="/about" title="About Us"><li>About Us</li>
+</a>
+<a href="/register" title="Register for the mailing list"><li>Register</li>
+</a>
+<a href="/showsitemap" title="Site Map - full site contents links"><li>Site Map</li>
+</a>
+</ul>
+</nav>
+<div class="divc">
+<div class="automargins">
+	<div id="fb-root"></div>
+
+	Follow UKBMD on <a href="https://www.facebook.com/UKBMD">facebook</a>
+	<br>
+
+	<div class="fb-like">
+	</div>
+
+	<br>
+
+</div>
+
+</div>
+
+	<div class="divadvcontainer">
+	<div class="divc">
+	<br>
+
+<ins class="adsbygoogle"></ins>
+<br>
+
+	</div>
+ <div class="divadv5 divcfullleft">
+<a href="https://findmypast.sjv.io/c/124526/1814437/20225" id="1814437"></a><br>
+
+	<br>
+
+</div>
+	</div>
+ <br>
+</section>
+<section class="col-7 col-m-9 ">
+<ins class="adsbygoogle"></ins>
+<div class="divl">
+<fieldset>
+<legend><b>Disclosure</b></legend>
+These pages may contain affiliate links, meaning that when you click the links and make a purchase 
+it can result in this site earning a commission.
+</fieldset>
+</div>
+
+<div class="divc">
+<h1>Local BMD - Websites with indexes based on original Register Office Records.</h1>
+
+<div class="bboxsize">
+<div class="divc">
+<p>
+On this page you will find links to all the county websites that offer
+online transcribed indexes to the original records held by the local register
+offices. Searching these records should be your first choice. If the county
+that you are interested in does not have their local BMD records on-line yet
+or the data has not been transcribed yet, then try entering your names of
+interest in the search box at the bottom of this page.
+</p>
+
+<p>
+For more information about the Local BMD websites visit the <a href="/localbmdproject">Local BMD Project</a> page.
+</p>
+
+<p>
+Several of these websites offer online ordering of copy certificates and will steer you
+through to the online ordering process after you complete your searches.
+For other areas, you might find that the local register office has its own
+online ordering system, separate to these search websites. These can be found
+listed on the <a href="/copy_certificates">Certificates</a> page.
+</p>
+
+<p>
+The first set of link are to the websites that are part of the <a href="/localbmdproject">Local BMD Project</a> ,
+followed by the others, which offer a similar search of their register office BMD data, but use different software to achieve this.
+</p>
+
+<p>
+A discussion on Early Civil Registration can be found on the 
+<a href="https://media.nationalarchives.gov.uk/index.php/early-civil-registration/">National Archives</a> website.
+</p>
+
+</div>
+
+
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Local BMD Project's Multi-Region Search </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><div id="BMDLogoId_470" class="bmdlogo">
+</div>
+
+</td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Search all of the regions that use the <a href="/localbmdproject">Local BMD Project</a> software in one go.</td></tr>
+
+<tr><td class="bar">Extra Info:</td><td class="clear_max_width"><b>Please Note:</b> You are recommended to use the individual County sites below if you know which region you are searching in.</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Bath BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><div id="BMDLogoId_252" class="bmdlogo">
+</div>
+
+</td></tr>
+
+<tr><td class="bar">Last Updated:</td><td class="clear_max_width">20 December 2024</td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration Indexes. Complete for Years 1837 to 2007</td></tr>
+
+</table>
+</div>
+
+<div>
+<a name="A"></a>
+<a name="B"></a>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Berkshire BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><div id="BMDLogoId_1488" class="bmdlogo">
+</div>
+
+</td></tr>
+
+<tr><td class="bar">Last Updated:</td><td class="clear_max_width">15 March 2017</td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration indexes from 1837 through to the present day.</td></tr>
+
+</table>
+</div>
+
+<div>
+<a name="C"></a>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Cheshire BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><div id="BMDLogoId_2" class="bmdlogo">
+</div>
+
+</td></tr>
+
+<tr><td class="bar">Last Updated:</td><td class="clear_max_width">15 June 2023</td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration indexes from 1837 through to the present day.</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Cumbria BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><div id="BMDLogoId_3413" class="bmdlogo">
+</div>
+
+</td></tr>
+
+<tr><td class="bar">Last Updated:</td><td class="clear_max_width">15 March 2017</td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration indexes from 1837 through to the present day.</td></tr>
+
+<tr><td class="bar">Extra Info:</td><td class="clear_max_width">Includes the Pre-1974 areas of Lancashire which are now in Cumbria, e.g. Barrow-in-Furness</td></tr>
+
+</table>
+</div>
+
+<div>
+<a name="D"></a>
+<a name="E"></a>
+<a name="F"></a>
+<a name="G"></a>
+<a name="H"></a>
+<a name="I"></a>
+<a name="J"></a>
+<a name="K"></a>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Kingston upon Thames BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><div id="BMDLogoId_5596" class="bmdlogo">
+</div>
+
+</td></tr>
+
+<tr><td class="bar">Last Updated:</td><td class="clear_max_width">29 February 2024</td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration indexes from 1837 through to the present day.</td></tr>
+
+</table>
+</div>
+
+<div>
+<a name="L"></a>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Lancashire BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><div id="BMDLogoId_3" class="bmdlogo">
+</div>
+
+</td></tr>
+
+<tr><td class="bar">Last Updated:</td><td class="clear_max_width">21 Oct 2026</td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration indexes from 1837 through to the present day.</td></tr>
+
+</table>
+</div>
+
+<div>
+<a name="M"></a>
+<a name="N"></a>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">North Wales BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><div id="BMDLogoId_5" class="bmdlogo">
+</div>
+
+</td></tr>
+
+<tr><td class="bar">Last Updated:</td><td class="clear_max_width">16 March 2017</td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration indexes from 1837 to 1950 and Beyond</td></tr>
+
+<tr><td class="bar">Extra Info:</td><td class="clear_max_width">(See also the Wrexham Marriages Indexes site.)</td></tr>
+
+</table>
+</div>
+
+<div>
+<a name="O"></a>
+<a name="P"></a>
+<a name="Q"></a>
+<a name="R"></a>
+<a name="S"></a>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Shropshire BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><div id="BMDLogoId_3930" class="bmdlogo">
+</div>
+
+</td></tr>
+
+<tr><td class="bar">Last Updated:</td><td class="clear_max_width">18 December 2025</td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration indexes from 1837 through to the present day.</td></tr>
+
+</table>
+</div>
+
+<div>
+<div class="divc"><a href="#top">Back to top.</a></div>
+
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Staffordshire BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><div id="BMDLogoId_4" class="bmdlogo">
+</div>
+
+</td></tr>
+
+<tr><td class="bar">Last Updated:</td><td class="clear_max_width">10 December 2026</td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration indexes from 1837 through to the present day.</td></tr>
+
+<tr><td class="bar">Extra Info:</td><td class="clear_max_width">(See also the West Midlands BMD site.)</td></tr>
+
+</table>
+</div>
+
+<div>
+<a name="T"></a>
+<a name="U"></a>
+<a name="V"></a>
+<a name="W"></a>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">West Midlands BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><div id="BMDLogoId_211" class="bmdlogo">
+</div>
+
+</td></tr>
+
+<tr><td class="bar">Last Updated:</td><td class="clear_max_width">3 June 2025</td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration indexes from 1837 through to the present day.</td></tr>
+
+<tr><td class="bar">Extra Info:</td><td class="clear_max_width">(See also the Staffordshire BMD site)</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Wiltshire BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><div id="BMDLogoId_282" class="bmdlogo">
+</div>
+
+</td></tr>
+
+<tr><td class="bar">Last Updated:</td><td class="clear_max_width">20 April 2018</td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration indexes from 1837 through to the present day.</td></tr>
+
+</table>
+</div>
+
+<div>
+<a name="X"></a>
+<a name="Y"></a>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Yorkshire BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><div id="BMDLogoId_3655" class="bmdlogo">
+</div>
+
+</td></tr>
+
+<tr><td class="bar">Last Updated:</td><td class="clear_max_width">12 January 2023</td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration indexes from 1837 through to the present day.</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Caerphilly Historical Register Search </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=4830&amp;url=https%3A%2F%2Fapps.caerphilly.gov.uk%2FRegisterIndexSearch%2F"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Caerphilly Civil Registration Indexes</td></tr>
+
+<tr><td class="bar">Extra Info:</td><td class="clear_max_width">May be slow to load.</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Cambridgeshire County Council BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=13&amp;url=https%3A%2F%2Fwww.camdex.org.uk%2Fsearch.cfm"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration Indexes</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Darlington Borough Council BMDs </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=280&amp;url=https%3A%2F%2Fwww.darlington.gov.uk%2Fbirths-deaths-and-marriages%2Fregistrar-search%2F"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Darlington Borough Council BMDs</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Durham County Council BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=12&amp;url=https%3A%2F%2Fgro.durham.gov.uk%2F"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration Indexes</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Gateshead BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=552&amp;url=https%3A%2F%2Fonline.gateshead.gov.uk%2Fbmd%2F"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration Indexes</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Gloucestershire BMD Indexes </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=3213&amp;url=https%3A%2F%2Fww3.gloucestershire.gov.uk%2Fbmd%2F">https://ww3.gloucestershire.gov.uk/bmd/</a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Gloucestershire BMD Indexes from 1837 to present day</td></tr>
+
+<tr><td class="bar">Extra Info:</td><td class="clear_max_width">May not function fully in all browsers. Assumes JavaScript is enabled.</td></tr>
+
+</table>
+</div>
+
+<div>
+<div class="divc"><a href="#top">Back to top.</a></div>
+
+<div class="divc">
+<ins class="adsbygoogle"></ins>
+</div>
+
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Census, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Isle of Wight BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=14&amp;url=https%3A%2F%2Fwww.isle-of-wight-fhs.co.uk%2Fdatabases%2Fbmd"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration Indexes</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Leicestershire County Council BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=4836&amp;url=https%3A%2F%2Fwww.leicestershire.gov.uk%2Fregistrars%2Fcopy-certificates%2Frequest-a-copy-certificate"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Leicestershire County Council Registrar's Search Form</td></tr>
+
+<tr><td class="bar">Extra Info:</td><td class="clear_max_width">Click on the "search our indexes" link.</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">ManxBMD - Birth, Marriage and Death Indexes for the Isle of Man </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=3153&amp;url=https%3A%2F%2Fwww.manxbmd.com%2F">https://www.manxbmd.com/</a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">ManxBMD - Birth, Marriage and Death Indexes for the Isle of Man</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Newcastle Register Offices BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=10&amp;url=https%3A%2F%2Fregistrarscertificates.newcastle.gov.uk%2FProcess%2FCertificate%2Fdefaultprocess.aspx"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration Indexes</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">North Lincolnshire BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=944&amp;url=https%3A%2F%2Fwww.northlincs.gov.uk%2Fcommunity-advice-and-support%2Fapply-and-search-for-copy-certificates%2F"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration Indexes</td></tr>
+
+<tr><td class="bar">Extra Info:</td><td class="clear_max_width">May take a few moments to load. </td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Rhondda Cynon Taf Family history certificates and research </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=5129&amp;url=https%3A%2F%2Fwww.rctcbc.gov.uk%2FEN%2FResident%2FBirthsMarriagesandDeaths%2FFamilyhistorycertificatesandresearch%2FBirthmarriageordeathcertificatesearchesandcopies.aspx">https://www.rctcbc.gov.uk/EN/Resident/BirthsMarria...</a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Rhondda Cynon Taf County Borough Council's Birth, Marriage and Death Indexes</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">South Tyneside Register Office Indexes </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=608&amp;url=https%3A%2F%2Fwww.southtyneside.gov.uk%2Farticle%2F3044%2FSearch-historical-births-deaths-and-marriages-records"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">South Tyneside Register Office Indexes</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Burials / Cremations, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Stockton-on-Tees BMD and Burials </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=1254&amp;url=https%3A%2F%2Fwww.stockton.gov.uk%2Fbirth-death-marriage-certificates"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Stockton-on-Tees BMD and Burials</td></tr>
+
+<tr><td class="bar">Extra Info:</td><td class="clear_max_width">The BMD information can also be found under Tees Valley, but this site includes burials.</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Sunderland City Council BMDs </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=393&amp;url=https%3A%2F%2Fwww.sunderland.gov.uk%2Fcopy-certificates"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration Indexes</td></tr>
+
+<tr><td class="bar">Extra Info:</td><td class="clear_max_width">Online searching and ordering</td></tr>
+
+</table>
+</div>
+
+<div>
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Tees Valley Register Office's BMD </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=11&amp;url=https%3A%2F%2Fwww.teesvalley-indexes.co.uk%2F"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Civil Registration Indexes</td></tr>
+
+</table>
+</div>
+
+<div>
+<div class="divc"><a href="#top">Back to top.</a></div>
+
+<table class="bbox">
+<tr><td class="bar"></td><td class="clear_max_width">Local BMD, Births, Deaths, Marriages</td></tr>
+
+<tr><td class="bar">Title:</td><td class="clearbold">Warwickshire County BMDs </td></tr>
+
+<tr><td class="bar">Link:</td><td class="clear_max_width"><a href="/redirect.php?id=283&amp;url=https%3A%2F%2Fwww.warwickshire.gov.uk%2Fcopycertificates"></a></td></tr>
+
+<tr><td class="bar">Description:</td><td class="clear_max_width">Warwickshire County Civil Registration Indexes</td></tr>
+
+</table>
+</div>
+
+</div>
+
+<div class="divc">
+<div class="divclearauto">
+
+</div>
+
+</div>
+
+<hr>
+<div class="divc">
+Didn't find what you wanted on this site ? Try searching the rest of the web:<br>
+
+
+
+<a href="https://www.google.com/">
+</a>
+
+</div>
+
+
+</section>
+<section class="col-3 col-m-12">
+<div class="aside">
+<ins class="adsbygoogle"></ins>
+</div>
+
+</section>
+</div>
+ <footer class="footer">
+UKBMD is part of the <a href="https://www.BritishGenealogy.net/">British Genealogy Network</a>
+Copyright and Database right © 2026 <a href="http://www.WestonTechnologies.co.uk/">I. &amp; S. Hartas</a> | 
+<a href="TermsAndConditions">Terms &amp; Conditions.</a> |
+<a href="AcceptableUsePolicy">Acceptable Use Policy.</a> |
+<a href="PrivacyPolicy">Privacy Policy.</a>
+
+</footer>
+</body>
+</html>

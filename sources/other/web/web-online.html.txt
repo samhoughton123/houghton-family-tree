@@ -1,0 +1,284 @@
+<html class="no-js wide wow-animation smoothscroll scrollTo desktop landscape rd-navbar-static-linked">
+  <head>
+    <title>Online Services - Worcestershire Archive &amp; Archaeology Service</title>
+
+		</head>
+
+
+    <body class="web-page page-online-services">
+	<a href="#maincontent" class="skip-to-content">Skip to main content</a>
+
+	<div class="rd-navbar-wrap rd-navbar--absolute">
+  <nav id="main-nav" class="rd-navbar rd-navbar-top-panel rd-navbar-default rd-navbar-white rd-navbar-static-fullwidth-transparent">
+    <div class="rd-navbar-inner">
+      <div class="rd-navbar-panel">
+        <div class="rd-navbar-brand"><a href="/"></a></div>
+
+      </div>
+
+      <div class="rd-navbar-menu-wrap">
+        <div class="rd-navbar-nav-wrap">
+          <div class="rd-navbar-mobile-scroll">
+            <ul id="menu-main-menu-draft-2026-09" class="rd-navbar-nav"><li id="menu-item-15647" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-15647"><a href="https://www.explorethepast.co.uk/">Home</a></li>
+
+<li id="menu-item-15646" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children rd-navbar--has-dropdown rd-navbar-submenu menu-item-15646"><a href="https://www.explorethepast.co.uk/about-us/" class="dropdown-toggle">About us</a>
+<ul class="rd-navbar-dropdown">
+	<li id="menu-item-15648" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15648"><a href="https://www.explorethepast.co.uk/about-us/">About us</a></li>
+
+	<li id="menu-item-15649" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15649"><a href="https://www.explorethepast.co.uk/about-us/meet-the-team/">Meet the team</a></li>
+
+	<li id="menu-item-15651" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15651"><a href="https://www.explorethepast.co.uk/about-us/jobs-and-volunteering/">Jobs and volunteering</a></li>
+
+</ul>
+</li>
+
+<li id="menu-item-15653" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor menu-item-has-children rd-navbar--has-dropdown rd-navbar-submenu menu-item-15653"><a href="https://www.explorethepast.co.uk/services/archive-advice-information/" class="dropdown-toggle">Archives</a>
+<ul class="rd-navbar-dropdown">
+	<li id="menu-item-17274" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-17274"><a href="https://e-services.worcestershire.gov.uk/CalmView/">Search Our Online Catalogue</a></li>
+
+	<li id="menu-item-15679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15679"><a href="https://www.explorethepast.co.uk/services/archive-advice-information/our-collections/">Explore Our Collections</a></li>
+
+	<li id="menu-item-15731" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor menu-item-15731"><a href="https://www.explorethepast.co.uk/services/archive-advice-information/">Using the Archives</a></li>
+
+	<li id="menu-item-15655" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15655"><a href="https://www.explorethepast.co.uk/services/collections/">Archive Collections Services</a></li>
+
+	<li id="menu-item-15650" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15650"><a href="https://www.explorethepast.co.uk/about-us/support-us/">Support us</a></li>
+
+	<li id="menu-item-15657" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15657"><a href="https://www.explorethepast.co.uk/shop-your-past/">Shop your past</a></li>
+
+	<li id="menu-item-15664" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15664"><a href="https://www.explorethepast.co.uk/archive-service-policies-and-plans/">Archive Service Policies and Plans</a></li>
+
+</ul>
+</li>
+
+<li id="menu-item-15673" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children rd-navbar--has-dropdown rd-navbar-submenu menu-item-15673"><a href="https://www.explorethepast.co.uk/services/advisory-and-planning/" class="dropdown-toggle">HER &amp; Advice</a>
+<ul class="rd-navbar-dropdown">
+	<li id="menu-item-15674" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15674"><a href="https://www.explorethepast.co.uk/services/advisory-and-planning/resources/">HER &amp; Resources</a></li>
+
+	<li id="menu-item-15680" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15680"><a href="https://www.explorethepast.co.uk/services/advisory-and-planning/planning-advice/">Planning &amp; Advice</a></li>
+
+	<li id="menu-item-15675" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15675"><a href="https://www.explorethepast.co.uk/services/advisory-and-planning/research/">Historic Environment Research</a></li>
+
+</ul>
+</li>
+
+<li id="menu-item-15678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15678"><a href="https://www.explorethepast.co.uk/services/worcestershire-archaeology/">Worcestershire Archaeology</a></li>
+
+<li id="menu-item-15683" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children rd-navbar--has-dropdown rd-navbar-submenu menu-item-15683"><a href="https://www.explorethepast.co.uk/services/learning-and-outreach/" class="dropdown-toggle">Community and News</a>
+<ul class="rd-navbar-dropdown">
+	<li id="menu-item-15659" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15659"><a href="https://www.explorethepast.co.uk/services/learning-and-outreach/">Community Engagement</a></li>
+
+	<li id="menu-item-15684" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15684"><a href="https://www.explorethepast.co.uk/services/learning-and-outreach/schools/">Schools</a></li>
+
+	<li id="menu-item-15662" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15662"><a href="https://www.explorethepast.co.uk/events/">Events</a></li>
+
+	<li id="menu-item-15660" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15660"><a href="https://www.explorethepast.co.uk/projects/">Projects</a></li>
+
+	<li id="menu-item-15661" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15661"><a href="https://www.explorethepast.co.uk/blog/">Blog</a></li>
+
+</ul>
+</li>
+
+<li id="menu-item-15645" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15645"><a href="https://www.explorethepast.co.uk/contact-us/">Contact us</a></li>
+
+</ul>          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </nav>
+</div>
+
+		<div id="maincontent"></div>
+
+<div class="page">
+  <header class="page-head slider-menu-position">
+    <section class="context-dark text-lg-left">
+      <div class="page-banner short bg-overlay bg-overlay--page bg-overlay--black-04">
+        <div class="reveal-md-block page-banner__content">
+        </div>
+
+      </div>
+
+          <div class="container">
+            <div class="row">
+              <div class="col-xs-12">
+                <h1 class="text-bold page-title">Online Services</h1>
+
+              </div>
+
+            </div>
+
+          </div>
+
+    </section>
+  </header>
+  <main class="page-content">
+		<section class="section-50 section-md-111">
+      <div class="shell shell--plain-content">
+        <div class="range">
+          <div class="cell-sm-12 cell-md-8">
+            <h2>Get access to our archive collections, wherever you are</h2>
+
+<p>Whilst we’re always happy to welcome customers to The Hive, we appreciate that the research community is worldwide and not everyone can travel to Worcestershire. If you’re unable to visit us, we offer several services to bring our archival resources to you.</p>
+
+<p>We’re happy to advise on our holdings and services free of charge. In addition, we can provide copies of commonly used resources such as wills, parish registers, electoral registers, and newspapers.  For more information, please <a href="https://capublic.worcestershire.gov.uk/WAASPublic/EnquiryForm.aspx?ServiceCode=ARCHENQ&amp;_ga=1.83636191.898153893.1481986369">get in touch directly</a> or consult our <a href="https://www.explorethepast.co.uk/contact-us/services-and-charges/">list services, fees and charges</a>.</p>
+
+<p> </p>
+
+<p><a class="cta" href="https://capublic.worcestershire.gov.uk/WAASPublic/EnquiryForm.aspx?ServiceCode=ARCHENQ&amp;_ga=1.83636191.898153893.1481986369">Get in touch</a></p>
+
+<h2></h2>
+
+<h2>Transcription and translation services</h2>
+
+<p>Our historical archives span a wide period of time and cover many handwriting styles, some of which can be very difficult to decipher. We’re skilled at accurately transcribing historical documents and setting the record into its historical context. We can also transcribe documents from Latin to English. For a quote for potential work, please <a href="https://www.explorethepast.co.uk/contact-us/services-and-charges/">list services, fees and charges</a> and <a href="https://capublic.worcestershire.gov.uk/WAASPublic/EnquiryForm.aspx?ServiceCode=ARCHENQ&amp;_ga=1.83636191.898153893.1481986369">contact us</a>.</p>
+
+<p><a class="cta" href="https://capublic.worcestershire.gov.uk/WAASPublic/EnquiryForm.aspx?ServiceCode=ARCHENQ&amp;_ga=1.83636191.898153893.1481986369">Make a transcription enquiry</a></p>
+
+<h2>Services for the media and use of collections</h2>
+
+<h3>Research</h3>
+<p>We welcome enquiries from the media on the use of our collections and are happy to advise on possible archive sources for potential stories. Radio/TV journalists – along with any other media researches – are welcome to <a href="http://www.thehiveworcester.org/">visit us at The Hive</a> to undertake more detailed research, or we can be commissioned to carry our research on your behalf.</p>
+
+<h3>Use of resources</h3>
+<p>We’re always pleased to see items from our collections used in publications and by the media. In common with other archives, libraries and museums, Worcestershire Archive and Archaeology Service has the right to authorise the reproduction of prints, drawings, documents, maps, manuscripts, and paintings in our care, and can grant permission to reproduce these items in exchange for a charge.</p>
+
+<p>Where we do not hold the copyright, permission for reproduction must be obtained from the copyright holder before the material is used.</p>
+
+<h3>Filming</h3>
+<p>If you would like to film at The Hive or an external location, we’d be happy to help. Filming will be supervised by staff and <a href="https://www.explorethepast.co.uk/contact-us/services-and-charges/">a fee will be charged</a> for their time.</p>
+
+<p><a class="cta" href="https://www.explorethepast.co.uk/charges-2023_24-v1-1/">Get in touch</a></p>
+
+          </div>
+
+          <div class="cell-sm-12 cell-md-4">
+            <aside class="sidebar-wrap">
+      <div id="primary-sidebar" class="primary-sidebar widget-area">
+      <div id="subpages-widget-4" class="plain-sidebar"><div><h5 class="text-bold">Using the Archives</h5><div class="offset-top-6"><div class="text-subline"></div>
+</div>
+<ul><li class="menu-item-2254 first-menu-item"><a href="https://www.explorethepast.co.uk/services/archive-advice-information/our-collections/">Our Collections</a></li>
+<li class="menu-item-2261"><a href="https://www.explorethepast.co.uk/services/archive-advice-information/on-site-services/">On-site Services</a></li>
+<li class="menu-item-2262 widget_subpages_current_page"><a href="https://www.explorethepast.co.uk/services/archive-advice-information/online-services/">Online Services</a></li>
+</ul></div>
+</div>
+    </div>
+<div class="discover-past">
+          <h5>Discover your family with our research guide</h5>
+          <a class="button primary yellow" href="/discover-your-past/">Download For Free</a>
+      </div>
+
+            <div class="sidebar-logos">
+    <div>
+      <h5 class="text-bold text-left">Our accreditations</h5>
+    </div>
+
+    <div class="offset-top-6">
+      <div class="text-subline"></div>
+
+    </div>
+
+    <div class="sidebar-logos__holder text-center">
+              <a href="http://www.archaeologists.net/regulation/organisations">
+          </a>
+              <a href="http://www.nationalarchives.gov.uk/archives-sector/archive-service-accreditation/what-is-archive-service-accreditation/">
+          </a>
+              <a href="http://www.archives.org.uk/">
+          </a>
+          </div>
+
+  </div>
+
+           <div class="sidebar-social-feed text-center offset-md-top-40">
+		<div class="social-icon-container">
+              <i class="fa fa-instagram"></i>
+        </div>
+
+        <a class="instagram-timeline" href="https://www.instagram.com/explorethepast?igsh=MWIyOTZxbnR5NnJ4Nw%3D%3D">Posts by ExploreThePast</a> 
+	</div>
+
+    </aside>
+
+</div>
+
+        </div>
+
+      </div>
+
+    </section>
+        </main>
+    <footer class="section-60 page-footer bg-primary">
+    <div class="shell">
+      <div class="range range-xs-center range-sm-middle range-md-justify">
+        <div class="cell-sm-10 cell-md-4 text-sm-left">
+          <div class="footer-brand"><a href="/"></a></div>
+
+        </div>
+
+        <div class="cell-sm-10 cell-md-4 text-center offset-top-20">
+          <div class="footer-acc-logo-container">
+                          <a class="link-wrap" href="http://www.archaeologists.net/regulation/organisations">
+                									</a>
+                          <a class="link-wrap" href="http://www.nationalarchives.gov.uk/archives-sector/archive-service-accreditation/what-is-archive-service-accreditation/">
+                									</a>
+                          <a class="link-wrap" href="http://www.archives.org.uk/">
+                									</a>
+                      </div>
+
+        </div>
+
+        <div class="cell-sm-10 cell-md-4 text-sm-center text-md-right offset-top-30 offset-top-20">
+			<p>
+				<a href="https://www.worcestershire.gov.uk/">
+				</a>
+			</p>
+
+          <p>
+            <span class="small text-white">©</span>
+            <span>2026 Worcestershire Archive &amp; Archaeology Service</span>
+          </p>
+
+          <ul id="menu-footer-menu" class="list-unstyled"><li id="menu-item-112" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-112"><a href="https://www.explorethepast.co.uk/privacy-policy/">Privacy Policy</a></li>
+
+<li id="menu-item-14953" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14953"><a href="https://www.explorethepast.co.uk/accessibility/">Accessibility</a></li>
+
+</ul>        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+  <div class="footer-bottom-bar text-center">
+    <div class="footer-social-logo-container">
+              <a class="footer-social-link" href="https://www.facebook.com/ExploreThePast/?locale=en_GB">
+          <i class="fa fa-facebook footer-icon"></i>
+        </a>
+              <a class="footer-social-link" href="https://www.instagram.com/explorethepast?igsh=MWIyOTZxbnR5NnJ4Nw%3D%3D">
+          <i class="fa fa-instagram footer-icon"></i>
+        </a>
+              <a class="footer-social-link" href="https://www.youtube.com/channel/UCzP1OnHquo3wsNOVqqt8yXQ">
+          <i class="fa fa-youtube footer-icon"></i>
+        </a>
+              <a class="footer-social-link" href="https://mailchi.mp/9d3cbdd85152/lkk10kewj1">
+          <i class="fa fa-envelope footer-icon"></i>
+        </a>
+          </div>
+
+  </div>
+
+
+  <aside id="loader" class="custom-loader">
+  <div class="loader__content text-center">
+    <div class="loader">Loading...</div>
+
+  </div>
+
+</aside>
+  </div>
+</body>
+</html>
