@@ -2,6 +2,8 @@
 
 ## First ten minutes
 
+Read [the latest handover](sessions/2026-12-26.md), [the current state](CURRENT_STATE.md), [next steps](NEXT_STEPS.md) and [the archive audit](research/document-audit.md). Check [negative results](research/negative-results/README.md) before repeating searches. The [case files](research/investigations/README.md) link straight to the disputed claims. Update case summaries, decisions and the handover using [the template](sessions/TEMPLATE.md) after a change. The single source manifest is `data/sources.json`. Page-level derivative hashes are in `data/page-views.json` and are checked independently. Use `python3 tools/research.py images` to refresh the latter only after reviewing intended image changes.
+
 1. Read [current conclusions](README.md), [the last investigation](research/log.md), [source limits](research/provenance.md) and [Q1–Q7](research/questions.md). Start at Q1 unless the task identifies another branch.
 2. Open [the 1759 child](people/thomas-1759.md) to see how competing parents are recorded. Check [C021](research/claims.md#c021) and [C023](research/claims.md#c023) against the cited pages. Keep the child, Bidford father, Arrow groom and Bayton baptism separate.
 3. Run the following commands from the checkout with Python 3.10 or newer. They need no packages or network access.

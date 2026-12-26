@@ -8,7 +8,7 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 ## Cover
 
-[PDF page 1](family-history.pdf#page=1)
+[PDF page 1](family-history.pdf#page=1) · [View page image and text](pages/cover.md)
 
 
 ~~~~text
@@ -31,7 +31,7 @@ Houghton
 
 ## Printed page 1
 
-[PDF page 2](family-history.pdf#page=2)
+[PDF page 2](family-history.pdf#page=2) · [View page image and text](pages/printed-01.md)
 
 
 ~~~~text
@@ -80,7 +80,7 @@ These children and their families will be found on the following pages.
 
 ## Printed page 2
 
-[PDF page 3](family-history.pdf#page=3)
+[PDF page 3](family-history.pdf#page=3) · [View page image and text](pages/printed-02.md)
 
 
 ~~~~text
@@ -124,7 +124,7 @@ The children of John and Esther can be found on the following pages.
 
 ## Printed page 3
 
-[PDF page 4](family-history.pdf#page=4)
+[PDF page 4](family-history.pdf#page=4) · [View page image and text](pages/printed-03.md)
 
 
 ~~~~text
@@ -188,7 +188,7 @@ was not of long duration as Charles died in 1869 aged 24 years, he is buried at 
 
 ## Printed page 4
 
-[PDF page 5](family-history.pdf#page=5)
+[PDF page 5](family-history.pdf#page=5) · [View page image and text](pages/printed-04.md)
 
 
 ~~~~text
@@ -257,7 +257,7 @@ Florence Salisbury     Grand daur          1                               Bidfo
 
 ## Printed page 5
 
-[PDF page 6](family-history.pdf#page=6)
+[PDF page 6](family-history.pdf#page=6) · [View page image and text](pages/printed-05.md)
 
 
 ~~~~text
@@ -325,7 +325,7 @@ Harriett Langston      Daur               8                               Bidfor
 
 ## Printed page 6
 
-[PDF page 7](family-history.pdf#page=7)
+[PDF page 7](family-history.pdf#page=7) · [View page image and text](pages/printed-06.md)
 
 
 ~~~~text
@@ -392,7 +392,7 @@ sending their children to school as reported by the Alcester Chronicle in 1882.
 
 ## Printed page 7
 
-[PDF page 8](family-history.pdf#page=8)
+[PDF page 8](family-history.pdf#page=8) · [View page image and text](pages/printed-07.md)
 
 
 ~~~~text
@@ -460,7 +460,7 @@ From 1911 no further information is known of the couple. Information on their ch
 
 ## Printed page 8
 
-[PDF page 9](family-history.pdf#page=9)
+[PDF page 9](family-history.pdf#page=9) · [View page image and text](pages/printed-08.md)
 
 
 ~~~~text
@@ -530,7 +530,7 @@ killed in action in June 1917. He is buried at Chester Farm Cemetery in Belgium.
 
 ## Printed page 9
 
-[PDF page 10](family-history.pdf#page=10)
+[PDF page 10](family-history.pdf#page=10) · [View page image and text](pages/printed-09.md)
 
 
 ~~~~text
@@ -599,7 +599,7 @@ died in 1919. Information for the children of George and Eliza follows.
 
 ## Printed page 10
 
-[PDF page 11](family-history.pdf#page=11)
+[PDF page 11](family-history.pdf#page=11) · [View page image and text](pages/printed-10.md)
 
 
 ~~~~text
@@ -667,7 +667,7 @@ information on their children follows.
 
 ## Printed page 11
 
-[PDF page 12](family-history.pdf#page=12)
+[PDF page 12](family-history.pdf#page=12) · [View page image and text](pages/printed-11.md)
 
 
 ~~~~text
@@ -736,7 +736,7 @@ died in 1927 or 1928.
 
 ## Printed page 12
 
-[PDF page 13](family-history.pdf#page=13)
+[PDF page 13](family-history.pdf#page=13) · [View page image and text](pages/printed-12.md)
 
 
 ~~~~text
@@ -807,7 +807,7 @@ The Alcester Chronicle reported on an accident in March 1889.
 
 ## Printed page 13
 
-[PDF page 14](family-history.pdf#page=14)
+[PDF page 14](family-history.pdf#page=14) · [View page image and text](pages/printed-13.md)
 
 
 ~~~~text
@@ -875,7 +875,7 @@ in 1922 and Job in 1929. Information for their children follows.
 
 ## Printed page 14
 
-[PDF page 15](family-history.pdf#page=15)
+[PDF page 15](family-history.pdf#page=15) · [View page image and text](pages/printed-14.md)
 
 
 ~~~~text
@@ -937,7 +937,7 @@ months, she died in Long Marston and was buried there in July 1819.
 
 ## Printed page 15
 
-[PDF page 16](family-history.pdf#page=16)
+[PDF page 16](family-history.pdf#page=16) · [View page image and text](pages/printed-15.md)
 
 
 ~~~~text
@@ -1002,7 +1002,7 @@ domestic gardener, a job that he was to do for almost the rest of his life. They
 
 ## Printed page 16
 
-[PDF page 17](family-history.pdf#page=17)
+[PDF page 17](family-history.pdf#page=17) · [View page image and text](pages/printed-16.md)
 
 
 ~~~~text
@@ -1068,7 +1068,7 @@ Albert Houghton      Son                1                          London
 
 ## Printed page 17
 
-[PDF page 18](family-history.pdf#page=18)
+[PDF page 18](family-history.pdf#page=18) · [View page image and text](pages/printed-17.md)
 
 
 ~~~~text
@@ -1138,7 +1138,7 @@ in 1930. Information on the children of Thomas and Ellen follows.
 
 ## Printed page 18
 
-[PDF page 19](family-history.pdf#page=19)
+[PDF page 19](family-history.pdf#page=19) · [View page image and text](pages/printed-18.md)
 
 
 ~~~~text
@@ -1207,7 +1207,7 @@ stone masonry business and by 1939 he is working as a monumental mason. He marri
 
 ## Printed page 19
 
-[PDF page 20](family-history.pdf#page=20)
+[PDF page 20](family-history.pdf#page=20) · [View page image and text](pages/printed-19.md)
 
 
 ~~~~text
@@ -1276,7 +1276,7 @@ promoted to Inspector and moved to Aston.
 
 ## Printed page 20
 
-[PDF page 21](family-history.pdf#page=21)
+[PDF page 21](family-history.pdf#page=21) · [View page image and text](pages/printed-20.md)
 
 
 ~~~~text
@@ -1340,7 +1340,7 @@ Weleford Smith and the pair set up home together in Bidford. By 1871 they have m
 
 ## Printed page 21
 
-[PDF page 22](family-history.pdf#page=22)
+[PDF page 22](family-history.pdf#page=22) · [View page image and text](pages/printed-21.md)
 
 
 ~~~~text
@@ -1408,7 +1408,7 @@ The same paper reported on the inquest on the 22nd July 1871.
 
 ## Printed page 22
 
-[PDF page 23](family-history.pdf#page=23)
+[PDF page 23](family-history.pdf#page=23) · [View page image and text](pages/printed-22.md)
 
 
 ~~~~text
@@ -1474,7 +1474,7 @@ and the Evesham Standard reported on the cause.
 
 ## Printed page 23
 
-[PDF page 24](family-history.pdf#page=24)
+[PDF page 24](family-history.pdf#page=24) · [View page image and text](pages/printed-23.md)
 
 
 ~~~~text
@@ -1541,7 +1541,7 @@ Mary Ann Poole       Daughter   Unm   17      Pupil teacher            Bidford
 
 ## Printed page 24
 
-[PDF page 25](family-history.pdf#page=25)
+[PDF page 25](family-history.pdf#page=25) · [View page image and text](pages/printed-24.md)
 
 
 ~~~~text
@@ -1610,7 +1610,7 @@ Information on the children of James and Elizabeth :-
 
 ## Printed page 25
 
-[PDF page 26](family-history.pdf#page=26)
+[PDF page 26](family-history.pdf#page=26) · [View page image and text](pages/printed-25.md)
 
 
 ~~~~text
@@ -1675,7 +1675,7 @@ Information on the children of Edward and Julia Houghton is found on the followi
 
 ## Printed page 26
 
-[PDF page 27](family-history.pdf#page=27)
+[PDF page 27](family-history.pdf#page=27) · [View page image and text](pages/printed-26.md)
 
 
 ~~~~text
@@ -1738,7 +1738,7 @@ Edinburgh in 1891. In 1921 he is working as a chauffeur for Dudley Road Hospital
 
 ## Printed page 27
 
-[PDF page 28](family-history.pdf#page=28)
+[PDF page 28](family-history.pdf#page=28) · [View page image and text](pages/printed-27.md)
 
 
 ~~~~text
@@ -1804,7 +1804,7 @@ August 1976; Henry died just a few months later in November of the same year.
 
 ## Printed page 28
 
-[PDF page 29](family-history.pdf#page=29)
+[PDF page 29](family-history.pdf#page=29) · [View page image and text](pages/printed-28.md)
 
 
 ~~~~text
@@ -1870,7 +1870,7 @@ which could have made that long life a lot shorter.
 
 ## Printed page 29
 
-[PDF page 30](family-history.pdf#page=30)
+[PDF page 30](family-history.pdf#page=30) · [View page image and text](pages/printed-29.md)
 
 
 ~~~~text
@@ -1926,7 +1926,7 @@ Information on the children of Job and Mary is given on the following pages.
 
 ## Printed page 30
 
-[PDF page 31](family-history.pdf#page=31)
+[PDF page 31](family-history.pdf#page=31) · [View page image and text](pages/printed-30.md)
 
 
 ~~~~text
@@ -1981,7 +1981,7 @@ In 1888 William died and Sarah is seen in 1891 as a widow living on her own. She
 
 ## Printed page 31
 
-[PDF page 32](family-history.pdf#page=32)
+[PDF page 32](family-history.pdf#page=32) · [View page image and text](pages/printed-31.md)
 
 
 ~~~~text
@@ -2038,7 +2038,7 @@ and George but there is no other information at present.
 
 ## Printed page 32
 
-[PDF page 33](family-history.pdf#page=33)
+[PDF page 33](family-history.pdf#page=33) · [View page image and text](pages/printed-32.md)
 
 
 ~~~~text
@@ -2108,7 +2108,7 @@ children of Frederick and Margaret.
 
 ## Printed page 33
 
-[PDF page 34](family-history.pdf#page=34)
+[PDF page 34](family-history.pdf#page=34) · [View page image and text](pages/printed-33.md)
 
 
 ~~~~text
@@ -2173,7 +2173,7 @@ number of people about the same age with the same name, more research is needed 
 
 ## Printed page 34
 
-[PDF page 35](family-history.pdf#page=35)
+[PDF page 35](family-history.pdf#page=35) · [View page image and text](pages/printed-34.md)
 
 
 ~~~~text
@@ -2233,7 +2233,7 @@ Information on the surviving children of Elizabeth and John :-
 
 ## Printed page 35
 
-[PDF page 36](family-history.pdf#page=36)
+[PDF page 36](family-history.pdf#page=36) · [View page image and text](pages/printed-35.md)
 
 
 ~~~~text
@@ -2303,7 +2303,7 @@ her daughter Doris is her assistant.
 
 ## Printed page 36
 
-[PDF page 37](family-history.pdf#page=37)
+[PDF page 37](family-history.pdf#page=37) · [View page image and text](pages/printed-36.md)
 
 
 ~~~~text
@@ -2356,7 +2356,7 @@ Information on their children is found on the following pages.
 
 ## Printed page 37
 
-[PDF page 38](family-history.pdf#page=38)
+[PDF page 38](family-history.pdf#page=38) · [View page image and text](pages/printed-37.md)
 
 
 ~~~~text
@@ -2421,7 +2421,7 @@ Emma snr died in 1910.
 
 ## Printed page 38
 
-[PDF page 39](family-history.pdf#page=39)
+[PDF page 39](family-history.pdf#page=39) · [View page image and text](pages/printed-38.md)
 
 
 ~~~~text
@@ -2489,7 +2489,7 @@ Information on William and Emma’s children follows.
 
 ## Printed page 39
 
-[PDF page 40](family-history.pdf#page=40)
+[PDF page 40](family-history.pdf#page=40) · [View page image and text](pages/printed-39.md)
 
 
 ~~~~text
@@ -2559,7 +2559,7 @@ single. At this time he is working for Hodgkinson’s builders as a labourer. Ja
 
 ## Printed page 40
 
-[PDF page 41](family-history.pdf#page=41)
+[PDF page 41](family-history.pdf#page=41) · [View page image and text](pages/printed-40.md)
 
 
 ~~~~text
@@ -2627,7 +2627,7 @@ various occasions. Emma died in 1958 and Harry in 1963. Brief details of the chi
 
 ## Printed page 41
 
-[PDF page 42](family-history.pdf#page=42)
+[PDF page 42](family-history.pdf#page=42) · [View page image and text](pages/printed-41.md)
 
 
 ~~~~text
@@ -2695,7 +2695,7 @@ Caroline died in 1884. William is seen in 1891 lodging at John McParland’s, a 
 
 ## Printed page 42
 
-[PDF page 43](family-history.pdf#page=43)
+[PDF page 43](family-history.pdf#page=43) · [View page image and text](pages/printed-42.md)
 
 
 ~~~~text
@@ -2766,7 +2766,7 @@ were auctioned after his death. Information on the children of Thomas and Ellen 
 
 ## Printed page 43
 
-[PDF page 44](family-history.pdf#page=44)
+[PDF page 44](family-history.pdf#page=44) · [View page image and text](pages/printed-43.md)
 
 
 ~~~~text
@@ -2836,7 +2836,7 @@ maybe not skilled enough for cutting. Sarah died in Warwick in 1934. No further 
 
 ## Printed page 44
 
-[PDF page 45](family-history.pdf#page=45)
+[PDF page 45](family-history.pdf#page=45) · [View page image and text](pages/printed-44.md)
 
 
 ~~~~text
@@ -2904,7 +2904,7 @@ sizeable family with five or the eight children they had.
 
 ## Printed page 45
 
-[PDF page 46](family-history.pdf#page=46)
+[PDF page 46](family-history.pdf#page=46) · [View page image and text](pages/printed-45.md)
 
 
 ~~~~text
@@ -2972,7 +2972,7 @@ in washing and has her daughters helping her. Thomas died in 1910 and Eliza in 1
 
 ## Printed page 46
 
-[PDF page 47](family-history.pdf#page=47)
+[PDF page 47](family-history.pdf#page=47) · [View page image and text](pages/printed-46.md)
 
 
 ~~~~text
@@ -3040,7 +3040,7 @@ three children follows.
 
 ## Printed page 47
 
-[PDF page 48](family-history.pdf#page=48)
+[PDF page 48](family-history.pdf#page=48) · [View page image and text](pages/printed-47.md)
 
 
 ~~~~text
@@ -3110,7 +3110,7 @@ follows.
 
 ## Printed page 48
 
-[PDF page 49](family-history.pdf#page=49)
+[PDF page 49](family-history.pdf#page=49) · [View page image and text](pages/printed-48.md)
 
 
 ~~~~text
@@ -3180,7 +3180,7 @@ information.
 
 ## Printed page 49
 
-[PDF page 50](family-history.pdf#page=50)
+[PDF page 50](family-history.pdf#page=50) · [View page image and text](pages/printed-49.md)
 
 
 ~~~~text
@@ -3236,7 +3236,7 @@ time to do it.
 
 ## Printed page 50
 
-[PDF page 51](family-history.pdf#page=51)
+[PDF page 51](family-history.pdf#page=51) · [View page image and text](pages/printed-50.md)
 
 
 ~~~~text
@@ -3293,7 +3293,7 @@ charitable institution formerly the workhouse. Hannah died in 1912.
 
 ## Printed page 51
 
-[PDF page 52](family-history.pdf#page=52)
+[PDF page 52](family-history.pdf#page=52) · [View page image and text](pages/printed-51.md)
 
 
 ~~~~text
@@ -3354,7 +3354,7 @@ china dealer. More research is needed here.
 
 ## Printed page 52
 
-[PDF page 53](family-history.pdf#page=53)
+[PDF page 53](family-history.pdf#page=53) · [View page image and text](pages/printed-52.md)
 
 
 ~~~~text
@@ -3417,7 +3417,7 @@ John Houghton          Son             11     Plough boy             Edgbaston
 
 ## Printed page 53
 
-[PDF page 54](family-history.pdf#page=54)
+[PDF page 54](family-history.pdf#page=54) · [View page image and text](pages/printed-53.md)
 
 
 ~~~~text
@@ -3485,7 +3485,7 @@ in 1912.
 
 ## Printed page 54
 
-[PDF page 55](family-history.pdf#page=55)
+[PDF page 55](family-history.pdf#page=55) · [View page image and text](pages/printed-54.md)
 
 
 ~~~~text
@@ -3553,7 +3553,7 @@ James Frederick       Son                7                                 St He
 
 ## Printed page 55
 
-[PDF page 56](family-history.pdf#page=56)
+[PDF page 56](family-history.pdf#page=56) · [View page image and text](pages/printed-55.md)
 
 
 ~~~~text
@@ -3621,7 +3621,7 @@ Elizabeth Houghton    Daur               5                           Birmingham
 
 ## Printed page 56
 
-[PDF page 57](family-history.pdf#page=57)
+[PDF page 57](family-history.pdf#page=57) · [View page image and text](pages/printed-56.md)
 
 
 ~~~~text
@@ -3688,7 +3688,7 @@ Information on the children of Charles and Elizabeth follows :-
 
 ## Printed page 57
 
-[PDF page 58](family-history.pdf#page=58)
+[PDF page 58](family-history.pdf#page=58) · [View page image and text](pages/printed-57.md)
 
 
 ~~~~text
@@ -3755,7 +3755,7 @@ Elizabeth F Fern       Daur               11                            Manchest
 
 ## Printed page 58
 
-[PDF page 59](family-history.pdf#page=59)
+[PDF page 59](family-history.pdf#page=59) · [View page image and text](pages/printed-58.md)
 
 
 ~~~~text
@@ -3824,7 +3824,7 @@ Houghton, information can be found on separate pages.
 
 ## Printed page 59
 
-[PDF page 60](family-history.pdf#page=60)
+[PDF page 60](family-history.pdf#page=60) · [View page image and text](pages/printed-59.md)
 
 
 ~~~~text
@@ -3886,7 +3886,7 @@ Charles Houghton, the eldest child of Edward and Elizabeth, was born and baptise
 
 ## Printed page 60
 
-[PDF page 61](family-history.pdf#page=61)
+[PDF page 61](family-history.pdf#page=61) · [View page image and text](pages/printed-60.md)
 
 
 ~~~~text
@@ -3954,7 +3954,7 @@ Information is given for the children of James and Emily;
 
 ## Printed page 61
 
-[PDF page 62](family-history.pdf#page=62)
+[PDF page 62](family-history.pdf#page=62) · [View page image and text](pages/printed-61.md)
 
 
 ~~~~text
@@ -4024,7 +4024,7 @@ Victor. Gladys died in 1989.
 
 ## Printed page 62
 
-[PDF page 63](family-history.pdf#page=63)
+[PDF page 63](family-history.pdf#page=63) · [View page image and text](pages/printed-62.md)
 
 
 ~~~~text
@@ -4091,7 +4091,7 @@ Maria Beard            Lodger    Wid    56     Charwoman           Birmingham
 
 ## Printed page 63
 
-[PDF page 64](family-history.pdf#page=64)
+[PDF page 64](family-history.pdf#page=64) · [View page image and text](pages/printed-63.md)
 
 
 ~~~~text
@@ -4160,7 +4160,7 @@ Information on the children of Robert and Florence:-
 
 ## Printed page 64
 
-[PDF page 65](family-history.pdf#page=65)
+[PDF page 65](family-history.pdf#page=65) · [View page image and text](pages/printed-64.md)
 
 
 ~~~~text
@@ -4227,7 +4227,7 @@ that prisoner would be released immediately.
 
 ## Printed page 65
 
-[PDF page 66](family-history.pdf#page=66)
+[PDF page 66](family-history.pdf#page=66) · [View page image and text](pages/printed-65.md)
 
 
 ~~~~text
@@ -4297,7 +4297,7 @@ died in 1932.
 
 ## Printed page 66
 
-[PDF page 67](family-history.pdf#page=67)
+[PDF page 67](family-history.pdf#page=67) · [View page image and text](pages/printed-66.md)
 
 
 ~~~~text
@@ -4362,7 +4362,7 @@ William joined her. They had three children and details follow :-
 
 ## Printed page 67
 
-[PDF page 68](family-history.pdf#page=68)
+[PDF page 68](family-history.pdf#page=68) · [View page image and text](pages/printed-67.md)
 
 
 ~~~~text
@@ -4431,7 +4431,7 @@ Ada Robbins          Daur               4                               Exhall
 
 ## Printed page 68
 
-[PDF page 69](family-history.pdf#page=69)
+[PDF page 69](family-history.pdf#page=69) · [View page image and text](pages/printed-68.md)
 
 
 ~~~~text
@@ -4493,7 +4493,7 @@ Sarah Ann died in 1905 and Joshua in 1908, they are both buried at Bidford.
 
 ## Printed page 69
 
-[PDF page 70](family-history.pdf#page=70)
+[PDF page 70](family-history.pdf#page=70) · [View page image and text](pages/printed-69.md)
 
 
 ~~~~text
@@ -4559,7 +4559,7 @@ sadness was to follow when Charlotte died in 1873 and then in 1888 John died.
 
 ## Printed page 70
 
-[PDF page 71](family-history.pdf#page=71)
+[PDF page 71](family-history.pdf#page=71) · [View page image and text](pages/printed-70.md)
 
 
 ~~~~text
@@ -4628,7 +4628,7 @@ but was acquitted. In 1868 he was again in trouble with the law as he was accuse
 
 ## Printed page 71
 
-[PDF page 72](family-history.pdf#page=72)
+[PDF page 72](family-history.pdf#page=72) · [View page image and text](pages/printed-71.md)
 
 
 ~~~~text
@@ -4696,7 +4696,7 @@ Walter Roberts        Son                4                                 Worce
 
 ## Printed page 72
 
-[PDF page 73](family-history.pdf#page=73)
+[PDF page 73](family-history.pdf#page=73) · [View page image and text](pages/printed-72.md)
 
 
 ~~~~text
@@ -4764,7 +4764,7 @@ Mary Victoria Collett   Servant             13      General servant          Bid
 
 ## Printed page 73
 
-[PDF page 74](family-history.pdf#page=74)
+[PDF page 74](family-history.pdf#page=74) · [View page image and text](pages/printed-73.md)
 
 
 ~~~~text
@@ -4833,7 +4833,7 @@ A verdict of “death by misadventure” was returned on the inquest on Frank Co
 
 ## Printed page 74
 
-[PDF page 75](family-history.pdf#page=75)
+[PDF page 75](family-history.pdf#page=75) · [View page image and text](pages/printed-74.md)
 
 
 ~~~~text
@@ -4903,7 +4903,7 @@ demise was reported in the Evesham Standard.
 
 ## Printed page 75
 
-[PDF page 76](family-history.pdf#page=76)
+[PDF page 76](family-history.pdf#page=76) · [View page image and text](pages/printed-75.md)
 
 
 ~~~~text
@@ -4970,7 +4970,7 @@ right arm was affected. In 1891 the family have moved back to Salford Priors, Th
 
 ## Printed page 76
 
-[PDF page 77](family-history.pdf#page=77)
+[PDF page 77](family-history.pdf#page=77) · [View page image and text](pages/printed-76.md)
 
 
 ~~~~text
@@ -5030,7 +5030,7 @@ Bidford parish church on St. George’s Day (23rd April) 1809. Parents are confi
 
 ## Printed page 77
 
-[PDF page 78](family-history.pdf#page=78)
+[PDF page 78](family-history.pdf#page=78) · [View page image and text](pages/printed-77.md)
 
 
 ~~~~text

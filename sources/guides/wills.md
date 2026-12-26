@@ -1,6 +1,6 @@
 # Worcestershire • wills on microfilm
 
-`wills` · [Local file](wills.pdf)
+`wills` · [Local file](wills.pdf) · [Online source](https://www.explorethepast.co.uk/wp-content/uploads/2023/09/Wills.pdf)
 
 Worcestershire archive finding aid. Availability is not proof of kinship.
 

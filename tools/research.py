@@ -63,6 +63,8 @@ def render():
             lines.append('## Events')
             for e in items:
                 lines.append(f"**{e['when']} · {e['where']}**  {e['description']}  \n{citations(e['sources'],'people')}")
+        if pid=='edward':
+            lines+=['## Probate search','[1914 calendar inspection and excluded matches](../research/negative-results/README.md)']
         yield 'people/'+pid+'.md','\n\n'.join(lines)
     yield 'people/README.md','\n\n'.join(idx+['\n'.join(listing)])
     review=['# Relationship claims','','[People](../people/README.md) · [Open questions](questions.md) · [Evidence grades](provenance.md)']
@@ -97,7 +99,36 @@ def render():
         hub.append(f"- [{folder}]({rel('sources',folder)}/README.md) · {len(keys)} source{'s' if len(keys)!=1 else ''}")
     yield 'sources/README.md','\n'.join(hub)
 
+def image_manifest():
+    # JPEGs are page previews. Covers count as PDF page one.
+    views={}
+    for img in sorted((ROOT/'sources').rglob('*.jpg')):
+        path=img.relative_to(ROOT).as_posix()
+        stem=img.stem
+        if stem.startswith('leaf-'):
+            parent,page='kinlet-register',int(stem.split('-')[-1])
+        elif stem=='cover' or stem.startswith('printed-'):
+            parent='family-history'
+            page=1 if stem=='cover' else 1+int(stem.split('-')[-1])
+        elif '-profile-' in stem:
+            parent,number=stem.rsplit('-',1)
+            page=int(number)
+        elif stem.startswith('probate-'):
+            parent,page=stem,1
+        else:
+            raise ValueError(f'Add a source mapping for {img}')
+        assert catalog[parent]['file'].endswith('.pdf')
+        views[path]=dict(source=parent,pdf_page=page,sha256=hashlib.sha256(img.read_bytes()).hexdigest())
+    return views
+
 def validate():
+    images=load('page-views')
+    assert images==image_manifest(), 'Review changed or missing page images'
+    for key,n in [('family-history',78),('edward-profile',3),('thomas-profile',3),('kinlet-register',296)]:
+        assert sorted(v['pdf_page'] for v in images.values() if v['source']==key)==list(range(1,n+1)),key
+    for folder in ['sources','reports']:
+        files={p.relative_to(ROOT).as_posix() for p in (ROOT/folder).rglob('*') if p.is_file() and p.suffix not in {'.md','.jpg'}}
+        assert files<={d['file'] for d in catalog.values()},'Uncatalogued files in '+folder
     assert len(people)==len(graph['people']) and graph['root'] in people
     ids=set()
     for row in claims+events:
@@ -136,11 +167,13 @@ def validate():
             assert target.exists() and target.resolve().is_relative_to(ROOT),(path,link)
             if '#' in link and target.suffix=='.md':
                 assert link.split('#',1)[1] in anchors(target),(path,link)
-    print(f"OK: {len(people)} people, {len(claims)} claims, {len(events)} events, {len(catalog)} sources. Generated pages, paths and source hashes verified.")
+    print(f"OK: {len(people)} people, {len(claims)} claims, {len(events)} events, {len(catalog)} sources, {len(images)} page images. Generated pages, paths and source hashes verified.")
 if __name__=='__main__':
     if not __debug__:sys.exit('Run without -O for integrity checks')
     arg=sys.argv[1:]
-    if arg==['build']:
+    if arg==['images']:
+        (ROOT/'data/page-views.json').write_text(json.dumps(image_manifest(),indent=2)+'\n',encoding='utf-8')
+    elif arg==['build']:
         for dest,s in render():
             (ROOT/dest).parent.mkdir(exist_ok=True,parents=True)
             (ROOT/dest).write_text(s.strip()+'\n',encoding='utf-8')
@@ -151,4 +184,4 @@ if __name__=='__main__':
     elif len(arg)==2 and arg[0]=='find':
         for k,p in people.items():
             if arg[1].lower() in str(p).lower():print(k,p['name'],p['note'])
-    else:sys.exit('Use build, check, person ID, source ID, or find TEXT')
+    else:sys.exit('Use build, images, check, person ID, source ID, or find TEXT')

@@ -1223,7 +1223,71 @@
     "markdown": "sources/guides/bt.md",
     "sha256": "74e4cc76c1de41b864c07057c7ac6bb559cdc9ece53d36c51e0391a0e94ea6da",
     "status": "Worcestershire archive finding aid. Availability is not proof of kinship.",
-    "import_name": "bt.pdf"
+    "import_name": "bt.pdf",
+    "url": "https://www.explorethepast.co.uk/wp-content/uploads/2024/04/BishopsTranscripts.pdf"
+  },
+  "draft-base-report": {
+    "id": "draft-base-report",
+    "title": "Core report before appending source pages",
+    "file": "reports/drafts/draft-base-report.pdf",
+    "markdown": "reports/drafts/draft-base-report.md",
+    "sha256": "4c683d4bca75f638f883185867f5d1fbd0eaf5873334daacf301f2a54121aa89",
+    "status": "Intermediate working file retained for comparison. Test labels and superseded statements may appear. Do not use as independent evidence.",
+    "import_name": "base.pdf"
+  },
+  "draft-diagram-bonds": {
+    "id": "draft-diagram-bonds",
+    "title": "Diagram with bond references",
+    "file": "reports/drafts/draft-diagram-bonds.pdf",
+    "markdown": "reports/drafts/draft-diagram-bonds.md",
+    "sha256": "e7d1c5a1ed6b82b709fc1997bd734e884572618a5f7c666deb4c4ae104d42616",
+    "status": "Intermediate working file retained for comparison. Test labels and superseded statements may appear. Do not use as independent evidence.",
+    "import_name": "figure-bonds.pdf"
+  },
+  "draft-diagram-harbourne": {
+    "id": "draft-diagram-harbourne",
+    "title": "Earlier stand-alone diagram",
+    "file": "reports/drafts/draft-diagram-harbourne.pdf",
+    "markdown": "reports/drafts/draft-diagram-harbourne.md",
+    "sha256": "caa391b7c68d506cd62e361001e97855e2f7d00a798d0944ed24630c3bbf893e",
+    "status": "Intermediate working file retained for comparison. Test labels and superseded statements may appear. Do not use as independent evidence.",
+    "import_name": "figure.pdf"
+  },
+  "draft-evidence-harbourne": {
+    "id": "draft-evidence-harbourne",
+    "title": "Evidence pages before combination with diagram",
+    "file": "reports/drafts/draft-evidence-harbourne.pdf",
+    "markdown": "reports/drafts/draft-evidence-harbourne.md",
+    "sha256": "e6d8547ed5fe25d92c83d1fe46cd480cdef432ae1be5d28a7dc61088b775424f",
+    "status": "Intermediate working file retained for comparison. Test labels and superseded statements may appear. Do not use as independent evidence.",
+    "import_name": "Harbourne-evidence.pdf"
+  },
+  "draft-test-diagram": {
+    "id": "draft-test-diagram",
+    "title": "Tree layout test",
+    "file": "reports/drafts/draft-test-diagram.pdf",
+    "markdown": "reports/drafts/draft-test-diagram.md",
+    "sha256": "62360ccc6520998b214e828073560be9d42f68eac8c0f2a4d81e0db504f2410c",
+    "status": "Intermediate working file retained for comparison. Test labels and superseded statements may appear. Do not use as independent evidence.",
+    "import_name": "test-tree.pdf"
+  },
+  "draft-test-person": {
+    "id": "draft-test-person",
+    "title": "Person layout test",
+    "file": "reports/drafts/draft-test-person.pdf",
+    "markdown": "reports/drafts/draft-test-person.md",
+    "sha256": "3721882b53f74a3bcb6d2ccd35e6872516ad0a19e2ee397fef2ce4295f32445c",
+    "status": "Intermediate working file retained for comparison. Test labels and superseded statements may appear. Do not use as independent evidence.",
+    "import_name": "form-test.pdf"
+  },
+  "draft-test-relationships": {
+    "id": "draft-test-relationships",
+    "title": "Relationship layout test",
+    "file": "reports/drafts/draft-test-relationships.pdf",
+    "markdown": "reports/drafts/draft-test-relationships.md",
+    "sha256": "b3c49cc9e557644b37c8695292e0ac97004e7278d49cf39e9b73f0adb359e276",
+    "status": "Intermediate working file retained for comparison. Test labels and superseded statements may appear. Do not use as independent evidence.",
+    "import_name": "TestR.pdf"
   },
   "edward-profile": {
     "id": "edward-profile",
@@ -1706,6 +1770,17 @@
     "before_cleaning_sha256": "b6708eaca0de2bc5f8b52f4fba53ec3cd4a101b648ff6b5defd43418db378ab3",
     "url": "https://www.freereg.org.uk/search_records/685bc093865574d145c52666/thomas-tl-oug-n-thomas-tl-oug-in-baptism-worcestershire-mamble-1696-05-30"
   },
+  "fr-063": {
+    "id": "fr-063",
+    "title": "FreeREG • Thomas Tayler, Bayton, 20 May 1706",
+    "file": "sources/freereg/entries/fr-063.html.txt",
+    "markdown": "sources/freereg/entries/fr-063.md",
+    "sha256": "ea0ce48873a4f398826575a467d81a0ddd068a9c054bcabc3e77eaf449b67f29",
+    "status": "FreeREG transcription retrieved 26 December 2026. Inert HTML retained with scripts and session data removed.",
+    "url": "https://www.freereg.org.uk/search_records/685b39d7865574d1458a4d95/thomas-tayler-thomas-tayler-baptism-worcestershire-bayton-1706-05-20",
+    "accessed": "2026-12-26",
+    "before_cleaning_sha256": "816bd655e6fe5e84bfb6a7eb8c47fe00fd67c13a69b19c927e593daac7940446"
+  },
   "fr-065": {
     "id": "fr-065",
     "title": "FreeREG • john howton john howton baptism worcestershire bayton 1709 09 14",
@@ -1859,6 +1934,17 @@
     "import_name": "entkinlet-1691-03",
     "before_cleaning_sha256": "979de290f7370c215272beb226f8517a8516c029eb9e5ffb6d4571999f819c48",
     "url": "https://www.freereg.org.uk/search_records/684f67ae8655745a790f3010/william-horton-baptism-shropshire-kinlet-1691-03-15"
+  },
+  "fr-103": {
+    "id": "fr-103",
+    "title": "FreeREG • John Horton, Kinlet, 6 May 1694",
+    "file": "sources/freereg/entries/fr-103.html.txt",
+    "markdown": "sources/freereg/entries/fr-103.md",
+    "sha256": "4179da0f872cb6e36efca6060b5c97fc63a2f2a4eed87311cce4e11e419c09ea",
+    "status": "FreeREG transcription retrieved 26 December 2026. Inert HTML retained with scripts and session data removed.",
+    "url": "https://www.freereg.org.uk/search_records/684f67b18655745a790f31cd/john-horton-baptism-shropshire-kinlet-1694-05-06",
+    "accessed": "2026-12-26",
+    "before_cleaning_sha256": "f6b638d6cdf31238d775108be7366f0e77aa4f9c7f59d5e09fffad6d9d65a517"
   },
   "fr-104": {
     "id": "fr-104",
@@ -3207,6 +3293,16 @@
     "import_name": "p1913-2.pdf",
     "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/01d7b68c-eb82-49f2-9f6a-99281cedde6a/file:content/001027_houghton_1913.pdf"
   },
+  "probate-1914-2": {
+    "id": "probate-1914-2",
+    "title": "Probate calendar • 1914, sheet 1022, Houghton to Houldsworth",
+    "file": "sources/probate/calendars/probate-1914-2.pdf",
+    "markdown": "sources/probate/calendars/probate-1914-2.md",
+    "sha256": "2e622f21ef22c66af430943ff3b6d4e5fa2f50d150ec9992071ea17e388003ba",
+    "status": "Calendar page retrieved 26 December 2026. A surname search result cannot identify an estate on its own.",
+    "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/d0c16365-aa51-4876-a081-81350da751e6/file:content/001022_houghton_1914.pdf",
+    "accessed": "2026-12-26"
+  },
   "probate-1915-1": {
     "id": "probate-1915-1",
     "title": "Probate calendar • 1915-1",
@@ -3409,12 +3505,14 @@
   },
   "probate-additional-sheet": {
     "id": "probate-additional-sheet",
-    "title": "Probate calendar • additional-sheet",
+    "title": "Probate calendar • 1914, sheet 1021, Houblon to Houghton",
     "file": "sources/probate/calendars/probate-additional-sheet.pdf",
     "markdown": "sources/probate/calendars/probate-additional-sheet.md",
     "sha256": "af4ec946aa0e0a0aff12724b4c3e8679eee02088b41a89d0d71fa4bc09db909f",
     "status": "Scanned calendar sheet. Machine OCR for search only. A page returned for a surname range does not establish a match.",
-    "import_name": "pro.pdf"
+    "import_name": "pro.pdf",
+    "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/33c9be2d-e7f2-4240-b011-568223e4aeac/file:content/001021_houblon_1914.pdf",
+    "verified": "2026-12-26"
   },
   "probate-search-cal1913": {
     "id": "probate-search-cal1913",
@@ -5424,6 +5522,17 @@
     "import_name": "1.pdf",
     "url": "https://www.ancestry.co.uk/family-tree/person/tree/200054563/person/352663182296/facts"
   },
+  "waas-home": {
+    "id": "waas-home",
+    "title": "Worcestershire Archive and Archaeology Service",
+    "file": "sources/other/web/waas-home.html.txt",
+    "markdown": "sources/other/web/waas-home.md",
+    "sha256": "178ae1d3210aee30a5b20d2e0f3adbd94cd37ee75a9708beb3fd7fd3b31effe4",
+    "status": "Service homepage captured 26 December 2026. Navigation aid. Scripts, forms and session fields removed.",
+    "url": "https://www.explorethepast.co.uk/",
+    "accessed": "2026-12-26",
+    "before_cleaning_sha256": "e9d16fb52a1728de4582e02f74863846a1fe530ccb0b3fd22f8324dba1f590e9"
+  },
   "web-bid": {
     "id": "web-bid",
     "title": "Bidford-on-Avon Baptisms 1800 - 1812",
@@ -5616,7 +5725,8 @@
     "sha256": "42993ab4590e386e542b0753a74766f35b862fa9edd15d12fcca90881303c083",
     "status": "Inert HTML capture. Script, form and session data removed. Markdown is an extraction, not a new source.",
     "import_name": "gro1",
-    "before_cleaning_sha256": "27c7125a383e65646c8bedc0de21172365f5ccd8c114af168bd5b617057219af"
+    "before_cleaning_sha256": "27c7125a383e65646c8bedc0de21172365f5ccd8c114af168bd5b617057219af",
+    "url": "https://www.gro.gov.uk/gro/content/certificates/"
   },
   "web-grofaq": {
     "id": "web-grofaq",
@@ -5978,7 +6088,8 @@
     "markdown": "sources/guides/wills.md",
     "sha256": "c51032e784db8d5d609c458157aed24a00f92b854a618e8b920471c975241965",
     "status": "Worcestershire archive finding aid. Availability is not proof of kinship.",
-    "import_name": "Wills.pdf"
+    "import_name": "Wills.pdf",
+    "url": "https://www.explorethepast.co.uk/wp-content/uploads/2023/09/Wills.pdf"
   },
   "wills-earlyhwhaughton": {
     "id": "wills-earlyhwhaughton",
@@ -6517,7 +6628,7 @@
     "status": "Inert HTML capture. Script, form and session data removed. Markdown is an extraction, not a new source.",
     "import_name": "surwillAshford+Carbonell",
     "before_cleaning_sha256": "6a8d4806d43c6b530828f8802b371d87461591ade6f4f99c04c07ee29235bb74",
-    "url": "https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/wills-search/"
+    "url": "https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/wills-search/?forename=&surname=&parish=Ashford%20Carbonell&executornames=&from=1590&to=1710&submit=Submit&resultsperpage=100#results-container"
   },
   "wills-surwillbircher": {
     "id": "wills-surwillbircher",
@@ -6539,7 +6650,7 @@
     "status": "Inert HTML capture. Script, form and session data removed. Markdown is an extraction, not a new source.",
     "import_name": "surwillLittle+Hereford",
     "before_cleaning_sha256": "88d44d1e11a9f82c2fc41f0212d3f9653b045f7860ad5f6fc9b9d25c78162a63",
-    "url": "https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/wills-search/"
+    "url": "https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/wills-search/?forename=&surname=&parish=Little%20Hereford&executornames=&from=1590&to=1710&submit=Submit&resultsperpage=100#results-container"
   },
   "wills-surwillorleton": {
     "id": "wills-surwillorleton",
@@ -6570,7 +6681,8 @@
     "markdown": "sources/guides/willscollectedbygreenbank.md",
     "sha256": "7b66d7edb22677de3e9edf817d71ff8c9dd11507f632a07d33ddcc03886886d5",
     "status": "Worcestershire archive finding aid. Availability is not proof of kinship.",
-    "import_name": "WillsCollectedbyGreenbank.pdf"
+    "import_name": "WillsCollectedbyGreenbank.pdf",
+    "url": "https://www.explorethepast.co.uk/wp-content/uploads/2019/03/WillsCollectedbyGreenbank.pdf"
   },
   "willsfrompeculiarparishes": {
     "id": "willsfrompeculiarparishes",
@@ -6579,6 +6691,7 @@
     "markdown": "sources/guides/willsfrompeculiarparishes.md",
     "sha256": "03ac272bc42044ca35a7714aff773b935431e73078b58e98f08dc9365d87bd5b",
     "status": "Worcestershire archive finding aid. Availability is not proof of kinship.",
-    "import_name": "WillsfromPeculiarParishes.pdf"
+    "import_name": "WillsfromPeculiarParishes.pdf",
+    "url": "https://www.explorethepast.co.uk/wp-content/uploads/2019/03/WillsfromPeculiarParishes.pdf"
   }
 }

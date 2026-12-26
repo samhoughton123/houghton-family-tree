@@ -4,6 +4,7 @@
 
 | Text | Preserved file | Cited by |
 |---|---|---|
+| [Worcestershire Archive and Archaeology Service](waas-home.md) | [`waas-home`](waas-home.html.txt) | Context |
 | [Bidford-on-Avon Baptisms 1800 - 1812](web-bid.md) | [`web-bid`](web-bid.html.txt) | Context |
 | [Bereavement Services \/ Birmingham City Council](web-bu.md) | [`web-bu`](web-bu.html.txt) | Context |
 | [Herefordshire Archive index search - Herefordshire Council](web-cathere.md) | [`web-cathere`](web-cathere.html.txt) | Context |

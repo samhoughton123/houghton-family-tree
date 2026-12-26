@@ -19,13 +19,13 @@ Years start in January. Quarters are registrations. Where a row says reported, c
 | 1688 | Bircher | <a id="e011"></a>**E011 · bond** · K15/6332. Deed of purchase and bond to Richard Steward. | [arc-k15-6330](../sources/archives/herefordshire/arc-k15-6330.md) |
 | 1688 | Yarpole | <a id="e012"></a>**E012 · deeds** · Other Margaret Howton records mention Wind, Cooke and Gold. Compare the parties. | [arc-k15-6310](../sources/archives/herefordshire/arc-k15-6310.md) · [arc-k15-6270](../sources/archives/herefordshire/arc-k15-6270.md) · [arc-n77-2250](../sources/archives/herefordshire/arc-n77-2250.md) |
 | 1691-03-15 | Kinlet | <a id="e013"></a>**E013 · baptism** · William, son of William and Margaret Horton. | [fr-102](../sources/freereg/entries/fr-102.md) |
-| 1694-05-06 | Kinlet | <a id="e014"></a>**E014 · baptism** · John, son of William and Margaret Horton. Different proposed family from Mamble. | [kinlet-register · 71](../sources/kinlet/leaves/leaf-071.md) |
+| 1694-05-06 | Kinlet | <a id="e014"></a>**E014 · baptism** · John, son of William and Margaret Horton. Different proposed family from Mamble. | [kinlet-register · 71](../sources/kinlet/leaves/leaf-071.md) · [fr-103](../sources/freereg/entries/fr-103.md) |
 | 1694-10-14 | Mamble | <a id="e015"></a>**E015 · baptism** · Two Williams in this entry, father and child. | [fr-061](../sources/freereg/entries/fr-061.md) |
 | 1694-12-03 | Kinlet | <a id="e016"></a>**E016 · burial** · William Horton. Age unknown. | [fr-105](../sources/freereg/entries/fr-105.md) |
 | 1696-05-30 | Mamble | <a id="e017"></a>**E017 · baptism** · Unclear surname, parental first names William and Elizabeth. | [fr-062](../sources/freereg/entries/fr-062.md) |
 | 1703-10-30 | Bayton | <a id="e018"></a>**E018 · burial** · William Howton, the elder. | [fr-033](../sources/freereg/entries/fr-033.md) |
 | 1703-11-09 | Bayton | <a id="e019"></a>**E019 · probate** · William Houghton estate, Margaret executor, £36 12s 6d. Likely match to burial. | [wills-hwbayton · 1703](../sources/archives/probate/wills-hwbayton.md) |
-| 1706-05-03 | Bayton | <a id="e020"></a>**E020 · baptism** · John, son of William and Elizabeth Howton. | [fr-111](../sources/freereg/entries/fr-111.md) |
+| 1706-05-03 | Bayton | <a id="e020"></a>**E020 · baptism** · John, son of William and Elizabeth Howton. An earlier link mistakenly opened the Tayler baptism of 20 May. See fr-111 for John. | [fr-111](../sources/freereg/entries/fr-111.md) |
 | 1723-04-04 | Mamble | <a id="e021"></a>**E021 · marriage** · Groom of Bayton. Verify surname. | [fr-006](../sources/freereg/entries/fr-006.md) |
 | 1724-07-04 | Bayton | <a id="e022"></a>**E022 · burial** · William Houghton. Possible match to 1725 estate. | [fr-032](../sources/freereg/entries/fr-032.md) |
 | 1725-05-11 | Bayton | <a id="e023"></a>**E023 · probate** · Elizabeth Howton executor. | [wills-hwbayton · 1725](../sources/archives/probate/wills-hwbayton.md) |

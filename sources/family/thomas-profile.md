@@ -8,7 +8,7 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 ## Page 1
 
-[PDF page 1](thomas-profile.pdf#page=1)
+[PDF page 1](thomas-profile.pdf#page=1) · [View page image](pages/thomas-profile-1.jpg)
 
 Thomas Houghton                                                                                                    19/05/2026, 14:32
 
@@ -67,7 +67,7 @@ https://www.ancestry.co.uk/family-tree/person/tree/200054563/person/352663182296
 
 ## Page 2
 
-[PDF page 2](thomas-profile.pdf#page=2)
+[PDF page 2](thomas-profile.pdf#page=2) · [View page image](pages/thomas-profile-2.jpg)
 
 Thomas Houghton                                                                                                    19/05/2026, 14:32
 
@@ -132,7 +132,7 @@ https://www.ancestry.co.uk/family-tree/person/tree/200054563/person/352663182296
 
 ## Page 3
 
-[PDF page 3](thomas-profile.pdf#page=3)
+[PDF page 3](thomas-profile.pdf#page=3) · [View page image](pages/thomas-profile-3.jpg)
 
 Thomas Houghton                                                                                                    19/05/2026, 14:32
 

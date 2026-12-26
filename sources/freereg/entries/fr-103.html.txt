@@ -1,0 +1,242 @@
+<html>
+  <head>
+    </head><body><div>
+        </div>
+
+    <title>Record Details 546394afe9379010fc6902cb | FreeREG</title>
+      
+      <div>
+  <div>
+    <nav>
+      <ul>
+          <li><a href="/freereg_contents/new">Records</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/opportunities_to_volunteer_with_freereg">Volunteer</a></li>
+            <li><a href="/users/sign_in">Member</a></li>
+          <li><a href="/help">Help</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+    <div>
+      <header>
+  <div>
+        <div>
+          <fieldset>
+            <legend>Advertisement</legend>
+                              <ins>
+                </ins>
+
+          </fieldset>
+        </div>
+  <a href="/">
+    <h1>FreeREG | Free Parish Register Records</h1>
+</a></div>
+</header>
+  <main>
+        <div>
+            <div>
+              <h1>Record details</h1>
+<section>
+  
+</section>
+<section>
+    <div>
+  <section>
+    <div>
+      <table>
+        <caption>Baptism entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a href="/contacts/684f67b18655745a790f31cd/report_error">Report an Error in this Data</a></span>
+      </caption>
+      <thead>
+        <tr>
+            <th>Field <br>
+              (only fields with a value are shown)</th>
+          <th>Value </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>County</td>
+          <td>Shropshire</td>
+        </tr>
+        <tr>
+          <td>Place</td>
+            <td><a href="/freereg_contents/53cd497deca9ebee4f008852/place">Kinlet</a></td>
+        </tr>
+          <tr>
+            <td>Church name
+              <small> (Links to more information)</small></td>
+              <td><a href="/freereg_contents/54082e83eca9eb0248e53c5a/church">St John the Baptist</a></td>
+          </tr>
+          <tr>
+            <td>Register type
+              <small> (Links to more information)</small></td>
+              <td><a href="/freereg_contents/54082e83eca9eb0248e53c5c/register">Unspecified</a></td>
+          </tr>
+              <tr>
+                <td>Baptism date</td>
+                <td>06 May 1694</td>
+              </tr>
+              <tr>
+                <td>Person forename</td>
+                <td>John</td>
+              </tr>
+              <tr>
+                <td>Person sex</td>
+                <td>M</td>
+              </tr>
+              <tr>
+                <td>Father forename</td>
+                <td>William</td>
+              </tr>
+              <tr>
+                <td>Mother forename</td>
+                <td>Margaret</td>
+              </tr>
+              <tr>
+                <td>Father surname</td>
+                <td>HORTON</td>
+              </tr>
+            <tr>
+              <td>Transcribed by</td>
+              <td>Beverly Nicholls</td>
+            </tr>
+            <tr>
+              <td>Credit</td>
+              <td>Bungarella</td>
+            </tr>
+              <tr>
+                <td>File line number</td>
+                <td>165</td>
+              </tr>
+          <td colspan="2"><a href="/contacts/684f67b18655745a790f31cd/report_error">Report an Error in this Data</a></td>
+      </tbody>
+    </table>
+  </div>
+</section>
+</div>
+<div>
+  <br>
+    <p>While most other genealogy sites charge you to find and read records, <b>FreeREG</b> is dedicated to keeping our searches free. A small donation towards our costs would really help us keep it that way. </p>
+      <center><a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free/"><span></span>
+            <span></span>
+            <span></span>
+            <span></span></a></center>
+</div>
+  <div><fieldset><legend>Advertisement</legend><div></div></fieldset></div>
+</section>
+</div>
+          <div>
+            <a>Top of page</a>
+          </div>
+        </div>
+      </main>
+      <footer>
+  <div>
+    <div>
+      <p>
+  The FreeREG database is just a finding tool. Whilst we make every effort to ensure accurate transcription, errors exist in both the original register and the transcription. Please verify any result with a copy of the register at your local library, County Record Office, Family History Society or similar resource.
+</p>
+    </div>
+  </div>
+  <div>
+    <aside>
+      <h2>Other Free UK Genealogy Projects</h2>
+<ul>
+  <li>
+    <a href="https://www.freecen.org.uk/"><span>FreeCEN</span></a>
+  </li>
+  <li>
+    <a href="https://www.freebmd.org.uk/"><span>FreeBMD</span></a>
+</li>
+</ul>
+
+    </aside>
+  </div>
+    <div>
+  <div>
+    <div>
+      <h2>Useful Links</h2>
+      <ul>
+        <li>
+          <a href="/about/cookie-policy">Cookie Policy</a>
+        </li>
+        <li>
+          <a>Privacy Notice (pdf)</a>
+        </li>
+        <li>
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+        </li>
+        <li>
+          <a href="/about/accessibility-statement">Accessibility</a>
+        </li>
+        <li>
+          <a>FAQ &amp; Contact Us</a>
+        </li>
+        <li>
+          <a href="https://www.freeukgenealogy.org.uk/help-us-keep-history-free">Make a donation to cover our operating costs</a>
+        </li>
+        <li>
+          <a href="https://www.freeukgenealogy.org.uk/news/">News about Free UK Genealogy</a>
+        </li>
+      </ul>
+    </div>
+    <aside>
+      <h2>A project by</h2>
+      <a><span>FreeUKGenealogy</span></a>
+    </aside>
+    <aside>
+      <h2>Follow us:</h2>
+      <ul>
+        <li>
+          <a href="https://www.facebook.com/freeukgen"><i></i> <span>facebook</span></a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/freeukgenealogy/"><i></i> <span>instagram</span></a>
+        </li>
+        <li>
+          <a href="https://www.pinterest.co.uk/FreeUKGenealogy/"><i></i> <span>pinterest</span></a>
+        </li>
+      </ul>
+    </aside>
+    <div>
+  <h2>Statistics</h2>
+    <dl>
+      <dt>Yesterday</dt>
+      <dd>
+        195,806  searches were performed</dd>
+        <dd>Volunteers uploaded 
+          394  records</dd>
+      <dt>Record Count</dt>
+      <dd>
+        66,408,144  Records</dd>
+      <dd>
+        32,497,021  Baptisms</dd>
+      <dd>
+        9,863,461  Marriages</dd>
+      <dd>
+        24,047,662  Burials</dd>
+    </dl>
+</div>
+
+    <div>
+  <p>
+    Search engine, layout, and database <b>Copyright © 1998-2026 by Free UK Genealogy CIO</b>, a charity registered in England and Wales, Number 1167484.<br>
+    We make no warranty whatsoever as to the
+ accuracy or completeness 
+    of the data.
+  </p>
+  <div>
+  </div>
+</div>
+
+  </div>
+</div>
+
+</footer>
+
+
+    </div>
+    </body></html>

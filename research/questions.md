@@ -6,6 +6,8 @@ Start with Q1 and Q2 to test the line back from Bidford. Q3 can be investigated 
 
 ## Q1
 
+[Case file and related claims](investigations/q1.md)
+
 **Who were the parents in the Salford Priors baptism?** C021–C026 · [Thomas, 1759](../people/thomas-1759.md)
 
 Compare [the family book](../sources/family/pages/printed-01.md), [Thomas’s profile](../sources/family/thomas-profile.md#page-1) and [Sam’s account of his grandfather’s recollection](../sources/family/testimony.md#ann-harbourne). On 27 June 1756 [Thomas married Ann Harbone at Arrow](../sources/freereg/entries/fr-001.md). That is a separate event. The [available coverage](../sources/freereg/searches/search-salfreg.md) is too limited to settle the 1759 entry by absence. The [1700–1810 Houghton search](../sources/freereg/searches/search-reg53cbf616eca9eb03a600a364houghton1700.md) produced one exact match, Hannah’s marriage, and four uncertain matches.
@@ -16,6 +18,8 @@ Compare [the family book](../sources/family/pages/printed-01.md), [Thomas’s pr
 
 ## Q2
 
+[Case file and related claims](investigations/q2.md)
+
 **Was the Salford child the father of Charles at Bidford?** C017–C020, C055 · [Thomas at Bidford](../people/thomas-bidford.md) · [Mary Spragg](../people/mary-spragg.md)
 
 [Charles’s baptism](../sources/freereg/entries/fr-000.md) gives Thomas and Mary. Seek the reported 1787 marriage under Houghton, Houton, Howton, Spragg and Sprage in Bidford and adjoining parishes. Record parishes, status, witnesses, marks and banns. [George Houton’s marriage](../sources/freereg/entries/fr-056.md) is a different couple. Trace the parents of [Nancey in 1786](../sources/freereg/entries/fr-051.md) before assigning her to a later marriage.
@@ -23,6 +27,8 @@ Compare [the family book](../sources/family/pages/printed-01.md), [Thomas’s pr
 [Mary at Maxstoke in 1771](../sources/freereg/entries/fr-058.md) would have been about 14 or 15 at Nancey’s baptism. Test her against local burials and marriages and the [possible parents’ marriage](../sources/freereg/entries/fr-057.md). For Thomas, seek an age at death, settlement examination, removal order, apprenticeship or will identifying his home parish or relatives. A competing burial of the Salford child would break the proposed identification.
 
 ## Q3
+
+[Case file and related claims](investigations/q3.md)
 
 **Which civil entries belong to Sam’s family?** C002–C009 · [Sidney](../people/sidney.md) · [Bert](../people/bert.md)
 
@@ -34,6 +40,8 @@ Use family-held documents first, then the [GRO](https://www.gro.gov.uk/gro/conte
 
 ## Q4
 
+[Case file and related claims](investigations/q4.md)
+
 **Did the Bayton child become the Arrow groom?** C027–C032 · [Bayton child](../people/thomas-1730.md) · [Jane Pitt](../people/jane-pitt.md)
 
 The [23 February 1729/30 baptism](../sources/freereg/entries/fr-002.md) gives Thomas and Jane. Inspect the [Arrow marriage](../sources/freereg/entries/fr-001.md) and banns for parish, witnesses and signatures. Search Bayton for a burial, marriage or apprenticeship accounting for that child elsewhere. A settlement or bequest naming both places would be particularly useful.
@@ -41,6 +49,8 @@ The [23 February 1729/30 baptism](../sources/freereg/entries/fr-002.md) gives Th
 Independently check the [Mamble marriage of 4 April 1723](../sources/freereg/entries/fr-006.md). The transcription reads Henginton. Compare the writer’s H, g and t in adjacent entries. Look for Jane or a married daughter in [Thomas Pitt’s 1730 and William Pitt’s 1715 estates](../sources/archives/probate/wills-hwmamble.md). Verify the proposed 1785 Woodchester burial from the [profile](../sources/family/thomas-profile.md) against local namesakes.
 
 ## Q5
+
+[Case file and related claims](investigations/q5.md)
 
 **Who belonged to each Bayton household?** C033–C041 · [Thomas of Bayton](../people/thomas-bayton.md) · [William the elder](../people/william-elder.md)
 
@@ -56,14 +66,18 @@ The [parish guide](../sources/guides/parishlists.md) points to Mamble entries wi
 
 ## Q6
 
+[Case file and related claims](investigations/q6.md)
+
 **Are either of the Howtons in the bonds related?** C042, C046–C048 · [Two catalogue references and copy requests](bonds.md)
 
 Obtain both documents with endorsements. Extract residences, occupations, kinship terms, land and other parties. Follow the related deeds. Compare the findings with the Q5 estates and Q7 households. A surname or village alone cannot identify either person.
 
 ## Q7
 
+[Case file and related claims](investigations/q7.md)
+
 **Who was William’s mother at Kinlet, and where did he go?** C043–C045 · [William](../people/william-1660.md) · [Richard](../people/richard-kinlet.md)
 
 Compare [printed page 8](../sources/kinlet/leaves/leaf-036.md) with [FreeREG](../sources/freereg/entries/fr-075.md). Both describe 16 January 1659/60. The print has “Eliz.” and FreeREG has “Elianor”. The nearby Ballard entry names Eleanor. A line slip is possible. Seek the original register image and any surviving bishop’s transcript through Shropshire Archives. Compare abbreviations across the page.
 
-Account for [William buried in 1681](../sources/freereg/entries/fr-104.md) and [William buried in 1694](../sources/freereg/entries/fr-105.md) before proposing a move to Bayton. Neither entry supplies an age. Follow the Kinlet William and Margaret household through [Sarah](../sources/freereg/entries/fr-101.md), [William](../sources/freereg/entries/fr-102.md) and [John](../sources/kinlet/leaves/leaf-071.md). A William baptised in 1660 would be roughly 34 at the proposed grandson’s baptism in 1694. This compressed chronology weighs against C043. Resolving the mother’s name alone would leave the move and descent unproven.
+Account for [William buried in 1681](../sources/freereg/entries/fr-104.md) and [William buried in 1694](../sources/freereg/entries/fr-105.md) before proposing a move to Bayton. Neither entry supplies an age. Follow the Kinlet William and Margaret household through [Sarah](../sources/freereg/entries/fr-101.md), [William](../sources/freereg/entries/fr-102.md) and [John](../sources/kinlet/leaves/leaf-071.md). The [FreeREG entry for John](../sources/freereg/entries/fr-103.md) agrees with printed page 43. A William baptised in 1660 would be roughly 34 at the proposed grandson’s baptism in 1694. This compressed chronology weighs against C043. Resolving the mother’s name alone would leave the move and descent unproven.

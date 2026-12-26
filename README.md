@@ -1,5 +1,7 @@
 # The Houghton family research archive
 
+[Current state](CURRENT_STATE.md) · [Next steps](NEXT_STEPS.md) · [Document audit](research/document-audit.md) · [Case files](research/investigations/README.md) · [Last session](sessions/2026-12-26.md)
+
 Follow Sam Houghton’s paternal line from Birmingham back to Bidford-on-Avon. The most important open question is **who the parents of Thomas Houghton were at Salford Priors in 1759**. A marriage at Arrow, a baptism at Bayton and a seventeenth-century bond each document a different event. Connecting the people in those records is the work still to do.
 
 [Start with Sam](people/sam.md) · [Browse 97 people](people/README.md) · [Review 149 claims](research/claims.md) · [Open questions](research/questions.md) · [Both bonds](research/bonds.md) · [Source catalogue](sources/README.md) · [Agent handover](AGENTS.md)

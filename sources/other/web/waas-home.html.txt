@@ -1,0 +1,428 @@
+<html>
+  <head>
+    <title>Home - Worcestershire Archive &amp; Archaeology Service</title>
+
+		</head>
+
+
+    <body>
+	<a>Skip to main content</a>
+
+	<div>
+  <nav>
+    <div>
+      <div>
+        <div><a href="/"></a></div>
+      </div>
+      <div>
+        <div>
+          <div>
+            <ul><li><a href="https://www.explorethepast.co.uk/">Home</a></li>
+<li><a href="https://www.explorethepast.co.uk/about-us/">About us</a>
+<ul>
+	<li><a href="https://www.explorethepast.co.uk/about-us/">About us</a></li>
+	<li><a href="https://www.explorethepast.co.uk/about-us/meet-the-team/">Meet the team</a></li>
+	<li><a href="https://www.explorethepast.co.uk/about-us/jobs-and-volunteering/">Jobs and volunteering</a></li>
+</ul>
+</li>
+<li><a href="https://www.explorethepast.co.uk/services/archive-advice-information/">Archives</a>
+<ul>
+	<li><a href="https://e-services.worcestershire.gov.uk/CalmView/">Search Our Online Catalogue</a></li>
+	<li><a href="https://www.explorethepast.co.uk/services/archive-advice-information/our-collections/">Explore Our Collections</a></li>
+	<li><a href="https://www.explorethepast.co.uk/services/archive-advice-information/">Using the Archives</a></li>
+	<li><a href="https://www.explorethepast.co.uk/services/collections/">Archive Collections Services</a></li>
+	<li><a href="https://www.explorethepast.co.uk/about-us/support-us/">Support us</a></li>
+	<li><a href="https://www.explorethepast.co.uk/shop-your-past/">Shop your past</a></li>
+	<li><a href="https://www.explorethepast.co.uk/archive-service-policies-and-plans/">Archive Service Policies and Plans</a></li>
+</ul>
+</li>
+<li><a href="https://www.explorethepast.co.uk/services/advisory-and-planning/">HER &amp; Advice</a>
+<ul>
+	<li><a href="https://www.explorethepast.co.uk/services/advisory-and-planning/resources/">HER &amp; Resources</a></li>
+	<li><a href="https://www.explorethepast.co.uk/services/advisory-and-planning/planning-advice/">Planning &amp; Advice</a></li>
+	<li><a href="https://www.explorethepast.co.uk/services/advisory-and-planning/research/">Historic Environment Research</a></li>
+</ul>
+</li>
+<li><a href="https://www.explorethepast.co.uk/services/worcestershire-archaeology/">Worcestershire Archaeology</a></li>
+<li><a href="https://www.explorethepast.co.uk/services/learning-and-outreach/">Community and News</a>
+<ul>
+	<li><a href="https://www.explorethepast.co.uk/services/learning-and-outreach/">Community Engagement</a></li>
+	<li><a href="https://www.explorethepast.co.uk/services/learning-and-outreach/schools/">Schools</a></li>
+	<li><a href="https://www.explorethepast.co.uk/events/">Events</a></li>
+	<li><a href="https://www.explorethepast.co.uk/projects/">Projects</a></li>
+	<li><a href="https://www.explorethepast.co.uk/blog/">Blog</a></li>
+</ul>
+</li>
+<li><a href="https://www.explorethepast.co.uk/contact-us/">Contact us</a></li>
+</ul>          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+		<div></div>
+<div>
+  <header>
+    <div>
+        <div>
+          <div>
+                                          <div>
+                  <div>
+                    <div>
+                      <div>
+                        <div>
+                          <div>
+                            <h1> Worcestershire Archive and Archaeology Service </h1>
+                            <div>
+                              <p> Exploring Worcestershire's past </p>
+                            </div>
+                            <div><a href="https://www.explorethepast.co.uk/contact-us/"> Get in touch </a></div>
+                            </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                                          <div>
+                  <div>
+                    <div>
+                      <div>
+                        <div>
+                          <div>
+                            <h1> Worcestershire Archive and Archaeology Service </h1>
+                            <div>
+                              <p> Exploring Worcestershire's past </p>
+                            </div>
+                            <div><a href="https://www.explorethepast.co.uk/contact-us/"> Get in touch </a></div>
+                            </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                                          <div>
+                  <div>
+                    <div>
+                      <div>
+                        <div>
+                          <div>
+                            <h1> Worcestershire Archive and Archaeology Service </h1>
+                            <div>
+                              <p> Exploring Worcestershire's past </p>
+                            </div>
+                            <div><a href="https://www.explorethepast.co.uk/contact-us/"> Get in touch </a></div>
+                            </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                                          <div>
+                  <div>
+                    <div>
+                      <div>
+                        <div>
+                          <div>
+                            <h1> Worcestershire Archive and Archaeology Service </h1>
+                            <div>
+                              <p> Exploring Worcestershire's past </p>
+                            </div>
+                            <div><a href="https://www.explorethepast.co.uk/contact-us/"> Get in touch </a></div>
+                            </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                                          <div>
+                  <div>
+                    <div>
+                      <div>
+                        <div>
+                          <div>
+                            <h1> Worcestershire Archive and Archaeology Service </h1>
+                            <div>
+                              <p> Exploring Worcestershire's past </p>
+                            </div>
+                            <div><a href="https://www.explorethepast.co.uk/contact-us/"> Get in touch </a></div>
+                            </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                                          <div>
+                  <div>
+                    <div>
+                      <div>
+                        <div>
+                          <div>
+                            <h1> Worcestershire Archive and Archaeology Service </h1>
+                            <div>
+                              <p> Worcestershire Shakespeare documents UNESCO registered </p>
+                            </div>
+                            <div><a href="https://www.explorethepast.co.uk/unesco/"> Find out more </a></div>
+                            </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                      </div>
+          <div></div>
+          <div></div>
+        </div>
+      </div>
+    </header>
+
+  <main>
+    <section>
+      <div>
+        <h2>We are here to help</h2>
+        <hr>
+        <div>
+                      <div>
+              <div><span>group</span>
+                <div>
+                  <h5>Community projects</h5>
+                </div>
+                <div>
+                  <hr>
+                </div>
+                <div>
+                  <p>Let our experts guide and support you through funding applications to enable your community to discover its people, history and landscapes.</p>
+                </div>
+              </div>
+            </div>
+                      <div>
+              <div><span>search</span>
+                <div>
+                  <h5>Personal and professional research</h5>
+                </div>
+                <div>
+                  <hr>
+                </div>
+                <div>
+                  <p>Use our in-house and remote resources and specialist advice to support your research project or uncover your Worcestershire family stories.</p>
+                </div>
+              </div>
+            </div>
+                      <div>
+              <div><span>computer</span>
+                <div>
+                  <h5>Professional services</h5>
+                </div>
+                <div>
+                  <hr>
+                </div>
+                <div>
+                  <p>We provide specialist archaeological services for developers as well as conservation and digitisation services for your archive collections.</p>
+                </div>
+              </div>
+            </div>
+                  </div>
+      </div>
+    </section>
+    <section>
+      <div>
+        <div>
+          <div>
+            <div>
+              <h2>Our accreditations</h2>
+              <hr>
+            </div>
+          </div>
+          <div>
+                          <a>
+                </a>
+                          <a>
+                </a>
+                          <a>
+                </a>
+                      </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      </section>
+        <section>
+      <div>
+        <div>
+          <h2> Latest news </h2>
+          <hr>
+          <div>
+                                                    <div>
+                <article>
+                  <header>
+                                    </header>
+                  <section>
+                    <ul>
+                      <li>
+                        <span>
+                        </span>
+                        <span>21st December 2026</span>
+                      </li>
+                    </ul>
+                    <div>
+                      <h6><a href="https://www.explorethepast.co.uk/2026/12/discovering-christmas-in-the-archives/">Discovering Christmas in the Archives </a></h6>
+                    </div>
+                    <div>
+                      <p>Why not take a rest from all the Christmas parties, Christmas card sending and Christmas present buying, while we take a look back at all these Christmas activities from days gone by. Christmas Cards Here in the archives we have examples of Christmas cards from 1860s up to the 1990s. You can search for their...</p>
+                      <div>
+                        <div><a href="https://www.explorethepast.co.uk/2026/12/discovering-christmas-in-the-archives/">Read more</a>
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+                </article>
+              </div>
+                                        <div>
+                <article>
+                  <header>
+                                    </header>
+                  <section>
+                    <ul>
+                      <li>
+                        <span>
+                        </span>
+                        <span>11th December 2026</span>
+                      </li>
+                    </ul>
+                    <div>
+                      <h6><a href="https://www.explorethepast.co.uk/2026/12/beneath-the-surface-of-powick-old-bridge/">Beneath the Surface of Powick Old Bridge </a></h6>
+                    </div>
+                    <div>
+                      <p>As restoration work continues at Powick Old Bridge, our archaeologists have been carrying out a series of investigations to help uncover more about the structure and its history. From trial excavations and evaluation trenches to monitoring groundworks, we take a look behind the scenes at the archaeological work taking place as part of this important...</p>
+                      <div>
+                        <div><a href="https://www.explorethepast.co.uk/2026/12/beneath-the-surface-of-powick-old-bridge/">Read more</a>
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+                </article>
+              </div>
+                                        <div>
+                <article>
+                  <header>
+                                    </header>
+                  <section>
+                    <ul>
+                      <li>
+                        <span>
+                        </span>
+                        <span>26th November 2026</span>
+                      </li>
+                    </ul>
+                    <div>
+                      <h6><a href="https://www.explorethepast.co.uk/2026/11/maria-buckle-nee-martin/">Maria Buckle née Martin – Art and Observation in the 19th century </a></h6>
+                    </div>
+                    <div>
+                      <p>Worcestershire Archive and Archaeology Service (WAAS) is currently engaged with a retroconversion project to convert paper catalogues into digital copies. WAAS has been cataloguing its collections since it came into being in 1947. Initially, we catalogued on paper, but now we use a digital cataloguing database called Axiell™ CALM. Currently around 49% our collections are...</p>
+                      <div>
+                        <div><a href="https://www.explorethepast.co.uk/2026/11/maria-buckle-nee-martin/">Read more</a>
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+                </article>
+              </div>
+                      </div>
+          <div><a href="/blog">Read our blog</a></div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div>
+        <div>
+          <div>
+            <h2>Follow Us on Social Media and Sign Up to our Newsletter</h2>
+            <hr>
+          </div>
+          <div>
+            <div>
+              <i></i>
+            </div>
+            <a>Follow ExploreThePast on Facebook
+			  </a>
+          </div>
+          <div>
+            <div>
+              <i></i>
+            </div>
+			    <a>Follow ExploreThePast on Instagram
+			  </a> 
+			    </div>
+          <div>
+            <div>
+              <i></i>
+            </div>
+			    <a href="https://www.youtube.com/@explorethepast">Follow ExploreThePast on Youtube
+			  </a> 
+			   </div>
+          <div>
+            <div>
+              <i></i>
+            </div>
+			    <a href="https://mailchi.mp/9d3cbdd85152/lkk10kewj1">Sign Up to our ExploreThePast Newsletter on Mailchimp
+			  </a>  
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+  <footer>
+    <div>
+      <div>
+        <div>
+          <div><a href="/"></a></div>
+        </div>
+        <div>
+          <div>
+                          <a>
+                									</a>
+                          <a>
+                									</a>
+                          <a>
+                									</a>
+                      </div>
+        </div>
+        <div>
+			<p>
+				<a href="https://www.worcestershire.gov.uk/">
+				</a>
+			</p>
+          <p>
+            <span>©</span>
+            <span>2026 Worcestershire Archive &amp; Archaeology Service</span>
+          </p>
+          <ul><li><a href="https://www.explorethepast.co.uk/privacy-policy/">Privacy Policy</a></li>
+<li><a href="https://www.explorethepast.co.uk/accessibility/">Accessibility</a></li>
+</ul>        </div>
+      </div>
+    </div>
+  </footer>
+  <div>
+    <div>
+              <a>
+          <i></i>
+        </a>
+              <a>
+          <i></i>
+        </a>
+              <a href="https://www.youtube.com/channel/UCzP1OnHquo3wsNOVqqt8yXQ">
+          <i></i>
+        </a>
+              <a href="https://mailchi.mp/9d3cbdd85152/lkk10kewj1">
+          <i></i>
+        </a>
+          </div>
+  </div>
+
+  <aside>
+  <div>
+    <div>Loading...</div>
+  </div>
+</aside>
+  </body>
+</html>

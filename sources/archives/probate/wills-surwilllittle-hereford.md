@@ -1,6 +1,6 @@
 # Hereford probate index • surwillLittle+Hereford
 
-`wills-surwilllittle-hereford` · [Local file](wills-surwilllittle-hereford.html.txt) · [Online source](https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/wills-search/)
+`wills-surwilllittle-hereford` · [Local file](wills-surwilllittle-hereford.html.txt) · [Online source](https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/wills-search/?forename=&surname=&parish=Little%20Hereford&executornames=&from=1590&to=1710&submit=Submit&resultsperpage=100#results-container)
 
 Inert HTML capture. Script, form and session data removed. Markdown is an extraction, not a new source.
 

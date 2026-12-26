@@ -1,6 +1,6 @@
 # Greenbank wills guide
 
-`willscollectedbygreenbank` · [Local file](willscollectedbygreenbank.pdf)
+`willscollectedbygreenbank` · [Local file](willscollectedbygreenbank.pdf) · [Online source](https://www.explorethepast.co.uk/wp-content/uploads/2019/03/WillsCollectedbyGreenbank.pdf)
 
 Worcestershire archive finding aid. Availability is not proof of kinship.
 

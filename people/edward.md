@@ -138,3 +138,7 @@ No claim entered in this graph.
 
 **1914 Q2 · Birmingham**  Edward, aged 75, 6d, 171.  
 [bmd-deathedward1914](../sources/civil/bmd-deathedward1914.md)
+
+## Probate search
+
+[1914 calendar inspection and excluded matches](../research/negative-results/README.md)

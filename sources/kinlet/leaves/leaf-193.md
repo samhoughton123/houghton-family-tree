@@ -2,6 +2,8 @@
 
 [Volume index](../kinlet-register.md) · [PDF](../kinlet-register.pdf#page=193) · [Digitised page](https://archive.org/details/shropshireparish172shro/page/n192/mode/1up)
 
+![Printed volume, PDF leaf 193](leaf-193.jpg)
+
 ## Uncorrected text layer
 
 

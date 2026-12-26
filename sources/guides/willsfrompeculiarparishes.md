@@ -1,6 +1,6 @@
 # Wills from peculiar parishes
 
-`willsfrompeculiarparishes` · [Local file](willsfrompeculiarparishes.pdf)
+`willsfrompeculiarparishes` · [Local file](willsfrompeculiarparishes.pdf) · [Online source](https://www.explorethepast.co.uk/wp-content/uploads/2019/03/WillsfromPeculiarParishes.pdf)
 
 Worcestershire archive finding aid. Availability is not proof of kinship.
 

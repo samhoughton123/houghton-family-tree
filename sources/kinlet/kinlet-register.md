@@ -2,7 +2,7 @@
 
 `kinlet-register` · [Local file](kinlet-register.pdf) · [Online source](https://archive.org/details/shropshireparish172shro)
 
-Digitised printed edition. Page numbers below count PDF leaves from 1. OCR can misread names, dates, and ditto marks.
+Digitised printed edition. Each leaf has a page image and text. Page numbers below count PDF leaves from 1. OCR can misread names, dates, and ditto marks.
 
 Text extraction in page order. Compare the PDF for columns, diagrams and handwriting.
 
@@ -56,9 +56,9 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 - [PDF leaf 25](leaves/leaf-025.md)
 
-- [PDF leaf 26](leaves/leaf-026.md) · **image included**
+- [PDF leaf 26](leaves/leaf-026.md)
 
-- [PDF leaf 27](leaves/leaf-027.md) · **image included**
+- [PDF leaf 27](leaves/leaf-027.md)
 
 - [PDF leaf 28](leaves/leaf-028.md)
 
@@ -76,7 +76,7 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 - [PDF leaf 35](leaves/leaf-035.md)
 
-- [PDF leaf 36](leaves/leaf-036.md) · **image included**
+- [PDF leaf 36](leaves/leaf-036.md)
 
 - [PDF leaf 37](leaves/leaf-037.md)
 
@@ -90,13 +90,13 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 - [PDF leaf 42](leaves/leaf-042.md)
 
-- [PDF leaf 43](leaves/leaf-043.md) · **image included**
+- [PDF leaf 43](leaves/leaf-043.md)
 
 - [PDF leaf 44](leaves/leaf-044.md)
 
-- [PDF leaf 45](leaves/leaf-045.md) · **image included**
+- [PDF leaf 45](leaves/leaf-045.md)
 
-- [PDF leaf 46](leaves/leaf-046.md) · **image included**
+- [PDF leaf 46](leaves/leaf-046.md)
 
 - [PDF leaf 47](leaves/leaf-047.md)
 
@@ -112,15 +112,15 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 - [PDF leaf 53](leaves/leaf-053.md)
 
-- [PDF leaf 54](leaves/leaf-054.md) · **image included**
+- [PDF leaf 54](leaves/leaf-054.md)
 
-- [PDF leaf 55](leaves/leaf-055.md) · **image included**
+- [PDF leaf 55](leaves/leaf-055.md)
 
 - [PDF leaf 56](leaves/leaf-056.md)
 
 - [PDF leaf 57](leaves/leaf-057.md)
 
-- [PDF leaf 58](leaves/leaf-058.md) · **image included**
+- [PDF leaf 58](leaves/leaf-058.md)
 
 - [PDF leaf 59](leaves/leaf-059.md)
 
@@ -128,7 +128,7 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 - [PDF leaf 61](leaves/leaf-061.md)
 
-- [PDF leaf 62](leaves/leaf-062.md) · **image included**
+- [PDF leaf 62](leaves/leaf-062.md)
 
 - [PDF leaf 63](leaves/leaf-063.md)
 
@@ -138,15 +138,15 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 - [PDF leaf 66](leaves/leaf-066.md)
 
-- [PDF leaf 67](leaves/leaf-067.md) · **image included**
+- [PDF leaf 67](leaves/leaf-067.md)
 
-- [PDF leaf 68](leaves/leaf-068.md) · **image included**
+- [PDF leaf 68](leaves/leaf-068.md)
 
 - [PDF leaf 69](leaves/leaf-069.md)
 
 - [PDF leaf 70](leaves/leaf-070.md)
 
-- [PDF leaf 71](leaves/leaf-071.md) · **image included**
+- [PDF leaf 71](leaves/leaf-071.md)
 
 - [PDF leaf 72](leaves/leaf-072.md)
 
@@ -168,7 +168,7 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 - [PDF leaf 81](leaves/leaf-081.md)
 
-- [PDF leaf 82](leaves/leaf-082.md) · **image included**
+- [PDF leaf 82](leaves/leaf-082.md)
 
 - [PDF leaf 83](leaves/leaf-083.md)
 
@@ -180,7 +180,7 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 - [PDF leaf 87](leaves/leaf-087.md)
 
-- [PDF leaf 88](leaves/leaf-088.md) · **image included**
+- [PDF leaf 88](leaves/leaf-088.md)
 
 - [PDF leaf 89](leaves/leaf-089.md)
 
@@ -194,9 +194,9 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 - [PDF leaf 94](leaves/leaf-094.md)
 
-- [PDF leaf 95](leaves/leaf-095.md) · **image included**
+- [PDF leaf 95](leaves/leaf-095.md)
 
-- [PDF leaf 96](leaves/leaf-096.md) · **image included**
+- [PDF leaf 96](leaves/leaf-096.md)
 
 - [PDF leaf 97](leaves/leaf-097.md)
 
@@ -212,7 +212,7 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 - [PDF leaf 103](leaves/leaf-103.md)
 
-- [PDF leaf 104](leaves/leaf-104.md) · **image included**
+- [PDF leaf 104](leaves/leaf-104.md)
 
 - [PDF leaf 105](leaves/leaf-105.md)
 
@@ -552,7 +552,7 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 - [PDF leaf 273](leaves/leaf-273.md)
 
-- [PDF leaf 274](leaves/leaf-274.md) · **image included**
+- [PDF leaf 274](leaves/leaf-274.md)
 
 - [PDF leaf 275](leaves/leaf-275.md)
 

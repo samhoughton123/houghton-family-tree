@@ -8,7 +8,7 @@ Text extraction in page order. Compare the PDF for columns, diagrams and handwri
 
 ## Page 1
 
-[PDF page 1](edward-profile.pdf#page=1)
+[PDF page 1](edward-profile.pdf#page=1) · [View page image](pages/edward-profile-1.jpg)
 
 Edward Houghton                                                                                                    19/05/2026, 19:00
 
@@ -63,7 +63,7 @@ https://www.ancestry.co.uk/family-tree/person/tree/84291046/person/242304259540/
 
 ## Page 2
 
-[PDF page 2](edward-profile.pdf#page=2)
+[PDF page 2](edward-profile.pdf#page=2) · [View page image](pages/edward-profile-2.jpg)
 
 Edward Houghton                                                                                                    19/05/2026, 19:00
 
@@ -128,7 +128,7 @@ https://www.ancestry.co.uk/family-tree/person/tree/84291046/person/242304259540/
 
 ## Page 3
 
-[PDF page 3](edward-profile.pdf#page=3)
+[PDF page 3](edward-profile.pdf#page=3) · [View page image](pages/edward-profile-3.jpg)
 
 Edward Houghton                                                                                                    19/05/2026, 19:00
 

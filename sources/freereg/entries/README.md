@@ -46,6 +46,7 @@
 | [FreeREG • elizabeth spragg baptism warwickshire maxstoke 1776 08 18](fr-060.md) | [`fr-060`](fr-060.html.txt) | [C057](../../../research/claims.md#c057), [C058](../../../research/claims.md#c058) |
 | [FreeREG • william houghton william houghton baptism worcestershire mamble 1694 10 14](fr-061.md) | [`fr-061`](fr-061.html.txt) | [C035](../../../research/claims.md#c035), [C036](../../../research/claims.md#c036), [C037](../../../research/claims.md#c037), [C038](../../../research/claims.md#c038), [C039](../../../research/claims.md#c039), [C040](../../../research/claims.md#c040), [C043](../../../research/claims.md#c043), [E015](../../../research/events.md#e015) |
 | [FreeREG • thomas tl oug n thomas tl oug in baptism worcestershire mamble 1696 05 30](fr-062.md) | [`fr-062`](fr-062.html.txt) | [C034](../../../research/claims.md#c034), [C036](../../../research/claims.md#c036), [C038](../../../research/claims.md#c038), [E017](../../../research/events.md#e017) |
+| [FreeREG • Thomas Tayler, Bayton, 20 May 1706](fr-063.md) | [`fr-063`](fr-063.html.txt) | Context |
 | [FreeREG • john howton john howton baptism worcestershire bayton 1709 09 14](fr-065.md) | [`fr-065`](fr-065.html.txt) | Context |
 | [FreeREG • mary houghton mary houghton baptism worcestershire bayton 1717 04 22](fr-066.md) | [`fr-066`](fr-066.html.txt) | Context |
 | [FreeREG • edward houghton edward houghton baptism warwickshire bidford on avon 1839 05 19](fr-071.md) | [`fr-071`](fr-071.html.txt) | [C014](../../../research/claims.md#c014), [C015](../../../research/claims.md#c015), [E046](../../../research/events.md#e046) |
@@ -60,6 +61,7 @@
 | [FreeREG • elizabeth horton baptism shropshire kinlet 1679 05 04](fr-100.md) | [`fr-100`](fr-100.html.txt) | Context |
 | [FreeREG • sarah horton baptism shropshire kinlet 1685 05 25](fr-101.md) | [`fr-101`](fr-101.html.txt) | [E010](../../../research/events.md#e010) |
 | [FreeREG • william horton baptism shropshire kinlet 1691 03 15](fr-102.md) | [`fr-102`](fr-102.html.txt) | [E013](../../../research/events.md#e013) |
+| [FreeREG • John Horton, Kinlet, 6 May 1694](fr-103.md) | [`fr-103`](fr-103.html.txt) | [E014](../../../research/events.md#e014) |
 | [FreeREG • william horton burial shropshire kinlet 1681 10 03](fr-104.md) | [`fr-104`](fr-104.html.txt) | [C043](../../../research/claims.md#c043), [E009](../../../research/events.md#e009) |
 | [FreeREG • william horton burial shropshire kinlet 1694 12 03](fr-105.md) | [`fr-105`](fr-105.html.txt) | [C043](../../../research/claims.md#c043), [E016](../../../research/events.md#e016) |
 | [FreeREG • john howton john howton baptism worcestershire bayton 1706 05 03](fr-111.md) | [`fr-111`](fr-111.html.txt) | [C039](../../../research/claims.md#c039), [E020](../../../research/events.md#e020) |

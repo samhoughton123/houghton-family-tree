@@ -1,6 +1,6 @@
 # Worcestershire • bishops’ transcripts on microfilm
 
-`bt` · [Local file](bt.pdf)
+`bt` · [Local file](bt.pdf) · [Online source](https://www.explorethepast.co.uk/wp-content/uploads/2024/04/BishopsTranscripts.pdf)
 
 Worcestershire archive finding aid. Availability is not proof of kinship.
 

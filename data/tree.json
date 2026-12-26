@@ -3952,6 +3952,10 @@
         {
           "source": "kinlet-register",
           "locator": "71"
+        },
+        {
+          "source": "fr-103",
+          "locator": ""
         }
       ]
     },
@@ -4041,7 +4045,7 @@
       "kind": "baptism",
       "where": "Bayton",
       "participants": [],
-      "description": "John, son of William and Elizabeth Howton.",
+      "description": "John, son of William and Elizabeth Howton. An earlier link mistakenly opened the Tayler baptism of 20 May. See fr-111 for John.",
       "sources": [
         {
           "source": "fr-111",

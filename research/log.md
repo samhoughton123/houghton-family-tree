@@ -16,6 +16,12 @@ This is a reconstruction of the order of work from the retained conversation and
 | 8 · Family correction | Sam relayed his grandfather’s identification of Ann Harbourne. Compared it with the Arrow transcription Harbone. Kept Mary as the competing mother and restored the bonds to the illustrated account. | [Harbourne revision](../reports/earlier/houghton-tree-harbourne.md) · [Illustrated report](../reports/current/houghton-tree-and-bonds.md) |
 | 9 · Repository consolidation | Separated record identities, claims and events. Paired retained sources with Markdown, checked the Kinlet 16 January printed line and indexed the searches. | [Graph](../data/tree.json) · [Capture notes](provenance.md) · [Editing guide](../AGENTS.md) |
 
+## 26 December 2026 · Document audit
+
+[Session record](../sessions/2026-12-26.md) · [Full audit](document-audit.md) · [Decisions](decisions/README.md)
+
+Matched the supplied originals, recovered two FreeREG pages, corrected the Tayler link, identified the two 1914 probate pages and reviewed them visually. Added searchable working PDFs, a Worcestershire archive capture and full page previews. Two National Archives guides refused access. No change to parentage. Continue with [Q1](investigations/q1.md).
+
 ## Search limits
 
 [FreeREG search returns](../sources/freereg/searches/README.md) include spelling variants, partial ranges, coverage pages and unrelated records. [Other web captures](../sources/other/web/README.md) include burial, tax, catalogue and civil lookup attempts. [Excluded returns](../data/unavailable.json) include search-engine pages and access errors. A blocked page or a blank search supplies no evidence of absence.

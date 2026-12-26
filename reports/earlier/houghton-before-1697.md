@@ -52,6 +52,8 @@ Underlined text opens the parish transcriptions, archive catalogue or copying se
 
 - [14 October 1694 / William Houghton, Mamble](https://www.freereg.org.uk/search_records/685bc092865574d145c525c7/william-houghton-william-houghton-baptism-worcestershire-mamble-1694-10-14)
 - [30 May 1696 / Thomas, Mamble](https://www.freereg.org.uk/search_records/685bc093865574d145c52666/thomas-tl-oug-n-thomas-tl-oug-in-baptism-worcestershire-mamble-1696-05-30)
+> **Correction added 26 December 2026.** The original link immediately below opens [Thomas Tayler’s record](../../sources/freereg/entries/fr-063.md). For John use [3 May 1706, John Howton](../../sources/freereg/entries/fr-111.md). The original citation is retained for audit.
+
 - [3 May 1706 / John Howton, Bayton](https://www.freereg.org.uk/search_records/685b39d7865574d1458a4d95/thomas-tayler-thomas-tayler-baptism-worcestershire-bayton-1706-05-20)
 - [23 February 1729/30 / Thomas Houghton, Bayton](https://www.freereg.org.uk/search_records/685b3975865574d1458a0960/thomas-houghton-thomas-houghton-baptism-worcestershire-bayton-1730-02-23)
 - [Where to compare the original entries](https://www.explorethepast.co.uk/wp-content/uploads/2024/07/Parish-Registers.pdf#page=58)
