@@ -8,7 +8,7 @@ Child baptised at Kinlet in 1660.
 
 ## Parents
 
-### [Richard Haughton](richard-kinlet.md) · recorded · C044
+### [Richard Haughton](richard-kinlet.md) · recorded · [C044](../research/investigations/claims/C044.md)
 
 Both readings give Richard.
 
@@ -16,7 +16,7 @@ Both readings give Richard.
 
 **Open point**  One baptism, two readings.
 
-### [Eliz. or Elianor](kinlet-mother.md) · disputed · C045
+### [Eliz. or Elianor](kinlet-mother.md) · disputed · [C045](../research/investigations/claims/C045.md)
 
 Printed abbreviation Eliz. differs from Elianor.
 
@@ -38,7 +38,7 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-### [William Howton](william-elder.md) · very-weak · C043
+### [William Howton](william-elder.md) · very-weak · [C043](../research/investigations/claims/C043.md)
 
 The dates allow survival to 1703.
 

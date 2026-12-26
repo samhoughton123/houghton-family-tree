@@ -47,3 +47,13 @@ Status applies to one assertion. A recorded father in Kinlet can still have a ve
 ## Integrity checks
 
 The offline checker verifies source hashes, references, supported relation types and statuses, unique claim and event IDs, local links, generated pages and Markdown anchors. It cannot establish historical truth, test remote access, read handwriting or verify whether an archive has surviving records. Capture timestamps and old URL parameters should be checked before attempting an exact repeat.
+
+## Acquisition and original documents
+
+The generated [source manifest](../sources/manifest.json) joins the catalogue to claim and event IDs, [targeted originals](../data/originals.json) and capture quality. Its `sources` object uses source IDs. The `original_requests` list identifies the underlying records to seek, including separate requests for each will and bond. Check [the readable list](../sources/originals.md) before repeating an order.
+
+Edit [data/sources.json](../data/sources.json). Supply `acquired` or `accessed` in YYYY-MM-DD form when known. A later `verified` date is distinct from acquisition. A null date records an unknown date. Never infer it from the event, Git commit, file timestamp or profile printing date. The original import left most dates unknown.
+
+Use `original_url` for a known source address and `lookup_url` for a catalogue, search form or replay aid. Existing `url` values are retained in the catalogue. The manifest separates likely source links from general lookup aids. A null address can indicate an offline source. Supply `transcription_quality` and `original_status` for specific checks. Otherwise the manifest uses conservative descriptions of the collection and format. A local file digest verifies preservation of bytes, not the reading or the pedigree.
+
+See [assessment rules](grading.md) for the full grade vocabulary, including rejected identifications. A source-quality description never determines a relationship’s grade automatically.

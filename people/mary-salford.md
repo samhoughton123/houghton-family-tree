@@ -16,7 +16,7 @@ No claim entered in this graph.
 
 ## Children
 
-### [Thomas Houghton](thomas-1759.md) · disputed · C021
+### [Thomas Houghton](thomas-1759.md) · disputed · [C021](../research/investigations/claims/C021.md)
 
 Reported by the family history for St Matthew’s on 19 November 1759.
 

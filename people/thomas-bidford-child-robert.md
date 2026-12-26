@@ -6,7 +6,7 @@ Collateral branch of Thomas Houghton (thomas-bidford).
 
 ## Parents
 
-### [Thomas Houghton](thomas-bidford.md) · reported · C128
+### [Thomas Houghton](thomas-bidford.md) · reported · [C128](../research/investigations/claims/C128.md)
 
 Child named in the family compilation.
 
@@ -14,7 +14,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Mary Spragg](mary-spragg.md) · reported · C129
+### [Mary Spragg](mary-spragg.md) · reported · [C129](../research/investigations/claims/C129.md)
 
 Child named in the family compilation.
 

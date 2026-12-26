@@ -12,7 +12,7 @@ No claim entered in this graph.
 
 ## Marriage
 
-### [William Howton](william-elder.md) · unproven · C041
+### [William Howton](william-elder.md) · unproven · [C041](../research/investigations/claims/C041.md)
 
 Margaret is executor of the estate matching the burial.
 
@@ -28,7 +28,7 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-### [Margaret Howton](margaret-bond.md) · unproven · C042
+### [Margaret Howton](margaret-bond.md) · unproven · [C042](../research/investigations/claims/C042.md)
 
 Similar name across the Bircher and Bayton records.
 

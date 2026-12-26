@@ -6,7 +6,7 @@ Husband of Eliza Edkins, born circa 1826.
 
 ## Parents
 
-### [John Houghton](thomas-bidford-child-john.md) · reported · C146
+### [John Houghton](thomas-bidford-child-john.md) · reported · [C146](../research/investigations/claims/C146.md)
 
 Family history traces William to John and Esther.
 
@@ -18,7 +18,7 @@ No claim entered in this graph.
 
 ## Children
 
-### [Jesse Houghton](jesse.md) · reported · C147
+### [Jesse Houghton](jesse.md) · reported · [C147](../research/investigations/claims/C147.md)
 
 The book calls Jesse the second son of William and Eliza.
 

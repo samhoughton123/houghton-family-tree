@@ -1,6 +1,6 @@
 # The Houghton family research archive
 
-[Current state](CURRENT_STATE.md) · [Next steps](NEXT_STEPS.md) · [Document audit](research/document-audit.md) · [Case files](research/investigations/README.md) · [Last session](sessions/2026-12-26.md)
+[Current state](CURRENT_STATE.md) · [Next steps](NEXT_STEPS.md) · [Document audit](research/document-audit.md) · [Case files](research/investigations/README.md) · [Last session](sessions/README.md)
 
 Follow Sam Houghton’s paternal line from Birmingham back to Bidford-on-Avon. The most important open question is **who the parents of Thomas Houghton were at Salford Priors in 1759**. A marriage at Arrow, a baptism at Bayton and a seventeenth-century bond each document a different event. Connecting the people in those records is the work still to do.
 
@@ -9,6 +9,8 @@ Follow Sam Houghton’s paternal line from Birmingham back to Bidford-on-Avon. T
 [![Illustrated family tree with uncertain branches](reports/current/houghton-tree-and-bonds-image.png)](reports/current/houghton-tree-and-bonds.pdf)
 
 [Open the illustrated report](reports/current/houghton-tree-and-bonds.pdf) · [Read the text](reports/current/houghton-tree-and-bonds.md) · [Enlarge the diagram](reports/current/houghton-tree-and-bonds-image.png)
+
+[Research workflow](AGENTS.md) · [Evidence grades](research/grading.md) · [Source manifest](sources/manifest.json) · [Outstanding originals](sources/originals.md) · [Decision history](research/decisions/history.md)
 
 ## Trace the line one relationship at a time
 
@@ -35,6 +37,6 @@ Each name opens a page with separate evidence for **parents**, **marriage**, **c
 1. Read the [investigation log](research/log.md) for what was tried and the [event timeline](research/events.md) for what happened to the families.
 2. Start with [Q1](research/questions.md#q1). Record the full entry and its neighbours before changing the graph.
 3. Consult the [family papers](sources/family/README.md), [earlier reports](reports/earlier/README.md) and [capture notes](research/provenance.md). Reports are interpretations of the underlying sources.
-4. For software or bulk review, open the [relationship graph](data/tree.json), [source manifest](data/sources.json) and [editing guide](AGENTS.md). Run `python3 tools/research.py check` offline.
+4. For software or bulk review, open the [relationship graph](data/tree.json), [source manifest](sources/manifest.json) and [editing guide](AGENTS.md). Run `python3 tools/research.py check` offline.
 
 This collection contains personal information about living relatives. Handle it with care. Original records, website content and family papers retain their respective rights. Public access does not grant a blanket licence to republish them.

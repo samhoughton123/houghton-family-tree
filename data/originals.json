@@ -1,0 +1,254 @@
+[
+  {
+    "id": "SP1759",
+    "question": "Q1",
+    "record": "St Matthew, Salford Priors baptism around 19 November 1759, whole opening",
+    "available_in": [
+      "family-history",
+      "thomas-profile",
+      "search-salfreg",
+      "search-regnewthomas17551764bdbai"
+    ],
+    "claims": [
+      "C021",
+      "C022",
+      "C023",
+      "C024",
+      "C026"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "SP1759-BT",
+    "question": "Q1",
+    "record": "Salford Priors bishop’s transcript for 1759, survival unknown",
+    "available_in": [
+      "family-history",
+      "search-salfreg"
+    ],
+    "claims": [
+      "C021",
+      "C022",
+      "C023",
+      "C024"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "AR1756",
+    "question": "Q1",
+    "record": "Arrow marriage entry and banns, 27 June 1756",
+    "available_in": [
+      "fr-001",
+      "thomas-profile"
+    ],
+    "claims": [
+      "C025",
+      "C026",
+      "C027"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "BI1787",
+    "question": "Q2",
+    "record": "Reported Thomas Houghton and Mary Spragg or Sprage marriage around 1787",
+    "available_in": [
+      "family-history",
+      "fr-000",
+      "fr-051"
+    ],
+    "claims": [
+      "C019",
+      "C020",
+      "C055"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "DE1943",
+    "question": "Q3",
+    "record": "Derby birth, Sidney M, Q4 1943, 7b 915",
+    "available_in": [
+      "bmd-dow",
+      "family-history"
+    ],
+    "claims": [
+      "C005",
+      "C006"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "BS1930",
+    "question": "Q3",
+    "record": "Birmingham South marriage, Bert and Ethel, Q4 1930, 6d 35",
+    "available_in": [
+      "bmd-mp"
+    ],
+    "claims": [
+      "C007",
+      "C008"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "SO1906",
+    "question": "Q3",
+    "record": "Solihull birth, Bert, Q2 1906, 6d 625",
+    "available_in": [
+      "bmd-ber",
+      "family-history"
+    ],
+    "claims": [
+      "C008",
+      "C009"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "MA1723",
+    "question": "Q4",
+    "record": "Mamble marriage, 4 April 1723, groom transcribed Henginton",
+    "available_in": [
+      "fr-006"
+    ],
+    "claims": [
+      "C030",
+      "C031",
+      "C032"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "BA1730",
+    "question": "Q4",
+    "record": "Bayton baptism of Thomas, 23 February 1729/30",
+    "available_in": [
+      "fr-002"
+    ],
+    "claims": [
+      "C027",
+      "C028",
+      "C029"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "BA1732",
+    "question": "Q5",
+    "record": "Bayton will of Thomas Houghton, probate 11 July 1732, Jane executor",
+    "available_in": [
+      "wills-hwbayton",
+      "fr-007",
+      "fr-005"
+    ],
+    "claims": [
+      "C033",
+      "C034"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "BA1725",
+    "question": "Q5",
+    "record": "Bayton will of William Howton, probate 11 May 1725, Elizabeth executor",
+    "available_in": [
+      "wills-hwbayton",
+      "fr-032"
+    ],
+    "claims": [
+      "C036",
+      "C038",
+      "C039",
+      "C040"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "BA1703",
+    "question": "Q5",
+    "record": "Bayton will of William Houghton, probate 9 November 1703, Margaret executor",
+    "available_in": [
+      "wills-hwbayton",
+      "fr-033"
+    ],
+    "claims": [
+      "C040",
+      "C041",
+      "C042"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "MA1696",
+    "question": "Q5",
+    "record": "Mamble baptism in Bayton register, 30 May 1696, unclear surname",
+    "available_in": [
+      "fr-062",
+      "parishlists"
+    ],
+    "claims": [
+      "C034",
+      "C036",
+      "C038"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "KI1660",
+    "question": "Q7",
+    "record": "Kinlet manuscript baptism of William, 16 January 1659/60",
+    "available_in": [
+      "fr-075",
+      "kinlet-register"
+    ],
+    "claims": [
+      "C043",
+      "C044",
+      "C045"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "K15/5939",
+    "question": "Q6",
+    "record": "1634 covenant bond to Richard Howton, all sides",
+    "available_in": [
+      "arc-k15-5930",
+      "arc-ashfordcarbonell0"
+    ],
+    "claims": [
+      "C046"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "K15/6332",
+    "question": "Q6",
+    "record": "1688 Bircher deed and bond by Margaret Howton and others",
+    "available_in": [
+      "arc-k15-6330"
+    ],
+    "claims": [
+      "C042"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  }
+]

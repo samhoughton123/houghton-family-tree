@@ -29,3 +29,9 @@ Matched the supplied originals, recovered two FreeREG pages, corrected the Tayle
 ## Next log entry
 
 Append the actual search date, researcher, question and claim IDs, repository or archive, exact query and range, collection coverage, result including negative searches, saved source IDs, interpretation, change to confidence and next action. Record a request as sent only when it has actually been sent.
+
+## 26 December 2026 · Workflow and Salford Priors review
+
+[Session handover](../sessions/2026-12-26-02.md) · [Relationship files](investigations/claims/README.md) · [Missing originals](../sources/originals.md)
+
+Checked the saved 1755–1764 given-name search and the incomplete 1786 marriage. Added context to E034. No grade changed. The active queue starts at Q1. The 149 initial grades now have a fixed baseline and future changes require reasons and citations.

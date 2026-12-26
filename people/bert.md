@@ -8,7 +8,7 @@ Great-grandfather. Assembler. Reported born 1906.
 
 ## Parents
 
-### [Robert Monk Houghton](robert.md) · likely · C008
+### [Robert Monk Houghton](robert.md) · likely · [C008](../research/investigations/claims/C008.md)
 
 Bert appears in the list of their children. The 1914 Booden index entry is for younger brother Thomas.
 
@@ -20,7 +20,7 @@ Bert appears in the list of their children. The 1914 Booden index entry is for y
 
 [Investigation Q3](../research/questions.md#q3)
 
-### [Florence Anna Maria Booden](florence.md) · likely · C009
+### [Florence Anna Maria Booden](florence.md) · likely · [C009](../research/investigations/claims/C009.md)
 
 Bert appears in the list of their children. The 1914 Booden index entry is for younger brother Thomas.
 
@@ -34,7 +34,7 @@ Bert appears in the list of their children. The 1914 Booden index entry is for y
 
 ## Marriage
 
-### [Ethel Dowell](ethel.md) · strong · C007
+### [Ethel Dowell](ethel.md) · strong · [C007](../research/investigations/claims/C007.md)
 
 Matched spouse surnames and family book.
 
@@ -46,7 +46,7 @@ Matched spouse surnames and family book.
 
 ## Children
 
-### [Sidney Houghton](sidney.md) · strong · C005
+### [Sidney Houghton](sidney.md) · strong · [C005](../research/investigations/claims/C005.md)
 
 Book identifies the family. Five Dowell birth entries match the children, including brother Bert W.
 
@@ -56,7 +56,7 @@ Book identifies the family. Five Dowell birth entries match the children, includ
 
 [Investigation Q3](../research/questions.md#q3)
 
-### [Margaret Houghton](bert-child-margaret.md) · reported · C064
+### [Margaret Houghton](bert-child-margaret.md) · reported · [C064](../research/investigations/claims/C064.md)
 
 Child named in the family compilation.
 
@@ -64,7 +64,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Bert W Houghton](bert-child-bert-w.md) · reported · C066
+### [Bert W Houghton](bert-child-bert-w.md) · reported · [C066](../research/investigations/claims/C066.md)
 
 Child named in the family compilation.
 
@@ -72,7 +72,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Leslie Houghton](bert-child-leslie.md) · reported · C068
+### [Leslie Houghton](bert-child-leslie.md) · reported · [C068](../research/investigations/claims/C068.md)
 
 Child named in the family compilation.
 
@@ -80,7 +80,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Eric Houghton](bert-child-eric.md) · reported · C070
+### [Eric Houghton](bert-child-eric.md) · reported · [C070](../research/investigations/claims/C070.md)
 
 Child named in the family compilation.
 

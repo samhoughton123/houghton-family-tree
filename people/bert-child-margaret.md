@@ -6,7 +6,7 @@ Collateral branch of Bert Houghton (bert).
 
 ## Parents
 
-### [Bert Houghton](bert.md) · reported · C064
+### [Bert Houghton](bert.md) · reported · [C064](../research/investigations/claims/C064.md)
 
 Child named in the family compilation.
 
@@ -14,7 +14,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Ethel Dowell](ethel.md) · reported · C065
+### [Ethel Dowell](ethel.md) · reported · [C065](../research/investigations/claims/C065.md)
 
 Child named in the family compilation.
 

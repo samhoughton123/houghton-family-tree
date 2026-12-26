@@ -12,7 +12,7 @@ No claim entered in this graph.
 
 ## Marriage
 
-### [Ann Harbourne](ann.md) · strong · C025
+### [Ann Harbourne](ann.md) · strong · [C025](../research/investigations/claims/C025.md)
 
 Transcript gives Ann Harbone. Sam reports his grandfather named Ann Harbourne as Thomas’s wife.
 
@@ -24,7 +24,7 @@ Transcript gives Ann Harbone. Sam reports his grandfather named Ann Harbourne as
 
 ## Children
 
-### [Thomas Houghton](thomas-1759.md) · disputed · C024
+### [Thomas Houghton](thomas-1759.md) · disputed · [C024](../research/investigations/claims/C024.md)
 
 Thomas profile assigns a son born about 1759 to this couple.
 
@@ -38,7 +38,7 @@ Thomas profile assigns a son born about 1759 to this couple.
 
 ## Possible identity matches
 
-### [Thomas Houghton](thomas-salford.md) · unproven · C026
+### [Thomas Houghton](thomas-salford.md) · unproven · [C026](../research/investigations/claims/C026.md)
 
 Same first name and approximate period.
 
@@ -50,7 +50,7 @@ Same first name and approximate period.
 
 [Investigation Q1](../research/questions.md#q1)
 
-### [Thomas Houghton](thomas-1730.md) · unproven · C027
+### [Thomas Houghton](thomas-1730.md) · unproven · [C027](../research/investigations/claims/C027.md)
 
 Age fits the 1756 wedding.
 

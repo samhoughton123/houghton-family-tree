@@ -14,7 +14,7 @@ No claim entered in this graph.
 
 ## Children
 
-### [Elizabeth Monk](elizabeth-monk.md) · strong · C049
+### [Elizabeth Monk](elizabeth-monk.md) · strong · [C049](../research/investigations/claims/C049.md)
 
 Father named in the marriage transcript and household.
 

@@ -16,13 +16,13 @@ No claim entered in this graph.
 
 ## Children
 
-### [William Houghton](william-1694.md) · recorded · C037
+### [William Houghton](william-1694.md) · recorded · [C037](../research/investigations/claims/C037.md)
 
 Named at the Mamble baptism.
 
 [fr-061](../sources/freereg/entries/fr-061.md)
 
-### [Thomas [TL]OUG*N](thomas-1696.md) · weak · C038
+### [Thomas [TL]OUG*N](thomas-1696.md) · weak · [C038](../research/investigations/claims/C038.md)
 
 Same parental first names at Mamble two years apart.
 

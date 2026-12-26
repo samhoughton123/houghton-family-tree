@@ -12,7 +12,7 @@ No claim entered in this graph.
 
 ## Marriage
 
-### [Margaret Houghton](margaret-bayton.md) · unproven · C041
+### [Margaret Houghton](margaret-bayton.md) · unproven · [C041](../research/investigations/claims/C041.md)
 
 Margaret is executor of the estate matching the burial.
 
@@ -24,7 +24,7 @@ Margaret is executor of the estate matching the burial.
 
 ## Children
 
-### [William Houghton](william-mamble.md) · weak · C040
+### [William Houghton](william-mamble.md) · weak · [C040](../research/investigations/claims/C040.md)
 
 The elder distinguishes a namesake.
 
@@ -38,7 +38,7 @@ The elder distinguishes a namesake.
 
 ## Possible identity matches
 
-### [William Haughton](william-1660.md) · very-weak · C043
+### [William Haughton](william-1660.md) · very-weak · [C043](../research/investigations/claims/C043.md)
 
 The dates allow survival to 1703.
 

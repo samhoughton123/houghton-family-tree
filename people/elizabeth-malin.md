@@ -14,7 +14,7 @@ No claim entered in this graph.
 
 ## Marriage
 
-### [Charles Houghton](charles.md) · reported · C016
+### [Charles Houghton](charles.md) · reported · [C016](../research/investigations/claims/C016.md)
 
 The book places the wedding at Stratford in October 1825, with Robert as witness.
 
@@ -24,7 +24,7 @@ The book places the wedding at Stratford in October 1825, with Robert as witness
 
 ## Children
 
-### [Edward Houghton](edward.md) · strong · C015
+### [Edward Houghton](edward.md) · strong · [C015](../research/investigations/claims/C015.md)
 
 Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade.
 
@@ -32,7 +32,7 @@ Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his 
 
 **Open point**  Elizabeth’s maiden name comes from the family history.
 
-### [Mary Ann Houghton](charles-child-mary-ann.md) · reported · C109
+### [Mary Ann Houghton](charles-child-mary-ann.md) · reported · [C109](../research/investigations/claims/C109.md)
 
 Child named in the family compilation.
 
@@ -40,7 +40,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Emma Houghton](charles-child-emma.md) · reported · C111
+### [Emma Houghton](charles-child-emma.md) · reported · [C111](../research/investigations/claims/C111.md)
 
 Child named in the family compilation.
 
@@ -48,7 +48,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Martha Houghton](charles-child-martha.md) · reported · C113
+### [Martha Houghton](charles-child-martha.md) · reported · [C113](../research/investigations/claims/C113.md)
 
 Child named in the family compilation.
 
@@ -56,7 +56,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Robert Malin Houghton](charles-child-robert-malin.md) · reported · C115
+### [Robert Malin Houghton](charles-child-robert-malin.md) · reported · [C115](../research/investigations/claims/C115.md)
 
 Child named in the family compilation.
 
@@ -64,7 +64,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Elizabeth Houghton](charles-child-elizabeth.md) · reported · C117
+### [Elizabeth Houghton](charles-child-elizabeth.md) · reported · [C117](../research/investigations/claims/C117.md)
 
 Child named in the family compilation.
 
@@ -72,7 +72,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Charles Houghton](charles-child-charles.md) · reported · C119
+### [Charles Houghton](charles-child-charles.md) · reported · [C119](../research/investigations/claims/C119.md)
 
 Child named in the family compilation.
 

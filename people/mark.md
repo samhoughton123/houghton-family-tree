@@ -8,7 +8,7 @@ Father. Reported twin.
 
 ## Parents
 
-### [Sidney Houghton](sidney.md) · strong · C002
+### [Sidney Houghton](sidney.md) · strong · [C002](../research/investigations/claims/C002.md)
 
 The book names the three sons. Mark A and Michael J share the Birmingham index page and maternal surname Wilmoth.
 
@@ -18,7 +18,7 @@ The book names the three sons. Mark A and Michael J share the Birmingham index p
 
 [Investigation Q3](../research/questions.md#q3)
 
-### [Diane Willmoth](diane.md) · strong · C003
+### [Diane Willmoth](diane.md) · strong · [C003](../research/investigations/claims/C003.md)
 
 The book names the three sons. Mark A and Michael J share the Birmingham index page and maternal surname Wilmoth.
 
@@ -34,7 +34,7 @@ No claim entered in this graph.
 
 ## Children
 
-### [Sam Houghton](sam.md) · first-hand · C001
+### [Sam Houghton](sam.md) · first-hand · [C001](../research/investigations/claims/C001.md)
 
 Sam identifies Mark as his dad.
 

@@ -14,7 +14,7 @@ No claim entered in this graph.
 
 ## Children
 
-### [Elizabeth Monk](elizabeth-monk.md) · reported · C050
+### [Elizabeth Monk](elizabeth-monk.md) · reported · [C050](../research/investigations/claims/C050.md)
 
 Family history names this parent.
 

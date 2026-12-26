@@ -10,7 +10,7 @@ Other readings or spellings include Michael Sydney Houghton, Sidney M Houghton.
 
 ## Parents
 
-### [Bert Houghton](bert.md) · strong · C005
+### [Bert Houghton](bert.md) · strong · [C005](../research/investigations/claims/C005.md)
 
 Book identifies the family. Five Dowell birth entries match the children, including brother Bert W.
 
@@ -20,7 +20,7 @@ Book identifies the family. Five Dowell birth entries match the children, includ
 
 [Investigation Q3](../research/questions.md#q3)
 
-### [Ethel Dowell](ethel.md) · strong · C006
+### [Ethel Dowell](ethel.md) · strong · [C006](../research/investigations/claims/C006.md)
 
 Book identifies the family. Five Dowell birth entries match the children, including brother Bert W.
 
@@ -32,7 +32,7 @@ Book identifies the family. Five Dowell birth entries match the children, includ
 
 ## Marriage
 
-### [Diane Willmoth](diane.md) · strong · C004
+### [Diane Willmoth](diane.md) · strong · [C004](../research/investigations/claims/C004.md)
 
 Both entries match the couple in the book.
 
@@ -44,7 +44,7 @@ Both entries match the couple in the book.
 
 ## Children
 
-### [Mark Houghton](mark.md) · strong · C002
+### [Mark Houghton](mark.md) · strong · [C002](../research/investigations/claims/C002.md)
 
 The book names the three sons. Mark A and Michael J share the Birmingham index page and maternal surname Wilmoth.
 
@@ -54,7 +54,7 @@ The book names the three sons. Mark A and Michael J share the Birmingham index p
 
 [Investigation Q3](../research/questions.md#q3)
 
-### [Michael Houghton](sidney-child-michael.md) · reported · C060
+### [Michael Houghton](sidney-child-michael.md) · reported · [C060](../research/investigations/claims/C060.md)
 
 Child named in the family compilation.
 
@@ -62,7 +62,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Lee Houghton](sidney-child-lee.md) · reported · C062
+### [Lee Houghton](sidney-child-lee.md) · reported · [C062](../research/investigations/claims/C062.md)
 
 Child named in the family compilation.
 

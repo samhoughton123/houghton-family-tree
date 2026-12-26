@@ -12,3 +12,7 @@
 | Leave the pedigree unchanged after the document audit. | [The newly preserved baptism](../../sources/freereg/entries/fr-103.md) duplicates an event already recorded in the printed volume. [The calendar](../negative-results/README.md) yields no estate match. | New evidence connects the households or identifies the estate. |
 
 Only decisions from this audit carry precise dates. Append future entries with date, former assessment, new assessment, claim and source IDs and the reason.
+
+## Formal grade changes
+
+See the [replayable history](history.md) and [rules for a change](../grading.md). Initial assessments are preserved in [the baseline](baseline.json). Add new decisions to [the change list](changes.json). The handwritten explanations above preserve earlier reasoning where exact dates were unavailable.

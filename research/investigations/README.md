@@ -1,13 +1,11 @@
 # Investigation files
 
-[Priorities](../../NEXT_STEPS.md) · [Alternatives](../hypotheses/README.md) · [Search log](../log.md)
+[Queue](../../NEXT_STEPS.md) · [All relationships](claims/README.md) · [Alternatives](../hypotheses/README.md) · [Previous searches](../negative-results/README.md)
 
-Each case gathers the affected claims, people and initial evidence. The detailed search instructions remain in the central question list.
-
-- [Q1 · Salford Priors maternity](q1.md) · 6 claims
-- [Q2 · Bidford family identity](q2.md) · 5 claims
-- [Q3 · Civil registrations](q3.md) · 8 claims
-- [Q4 · Bayton to Arrow](q4.md) · 5 claims
-- [Q5 · Three Bayton estates](q5.md) · 7 claims
-- [Q6 · Richard and Margaret in the bonds](q6.md) · 4 claims
-- [Q7 · Kinlet baptism and namesakes](q7.md) · 2 claims
+- [Q1 · Salford Priors maternity](q1.md) · open · 6 claims
+- [Q2 · Bidford family identity](q2.md) · open · 5 claims
+- [Q5 · Three Bayton estates](q5.md) · open · 7 claims
+- [Q3 · Civil registrations](q3.md) · open · 8 claims
+- [Q4 · Bayton to Arrow](q4.md) · open · 5 claims
+- [Q7 · Kinlet baptism and namesakes](q7.md) · open · 2 claims
+- [Q6 · Richard and Margaret in the bonds](q6.md) · open · 4 claims

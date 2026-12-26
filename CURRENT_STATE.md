@@ -2,6 +2,8 @@
 
 **26 December 2026** · [Family line](README.md) · [Next steps](NEXT_STEPS.md) · [Document audit](research/document-audit.md)
 
+**First priority** · [Q1, the 1759 Salford Priors baptism](research/investigations/q1.md). [The Bayton wills](research/investigations/q5.md) of 1732, 1725 and 1703 are the strongest targets for the earlier generations. [Richard’s proposed connection](research/investigations/claims/C046.md) remains speculative.
+
 There are two separate questions about Thomas. **Who was baptised at Salford Priors in 1759?** And **did that child become the father of Charles at Bidford?** Solving either one still leaves the other to test.
 
 | Segment | Current reading | Limiting evidence |
@@ -13,4 +15,4 @@ There are two separate questions about Thomas. **Who was baptised at Salford Pri
 | Bayton and Mamble | [The 1729/30 child](people/thomas-1730.md) has recorded parents Thomas and Jane. | The move to Arrow, Jane’s maiden name and the 1697 birth remain open. [Three will entries](sources/archives/probate/wills-hwbayton.md) are promising. |
 | Kinlet and Herefordshire | Richard is named in [William’s 1659/60 baptism](sources/kinlet/leaves/leaf-036.md). The 1694 [John Horton entry](sources/freereg/entries/fr-103.md) also names a William. | No proof joins those Williams or establishes descent from [either bond party](research/bonds.md). Keep Richard outside the established pedigree. |
 
-The latest audit changed the documentation and corrected a citation. No parentage or confidence grade changed. [Compare hypotheses](research/hypotheses/README.md) or [review the last session](sessions/2026-12-26.md).
+The audit corrected a citation. Rechecking the [saved Thomas search](sources/freereg/searches/search-regnewthomas17551764bdbai.md) found only Thos Dikes in 1757. Register coverage remains incomplete. No parentage or confidence grade changed. [Compare hypotheses](research/hypotheses/README.md) or [review the last session](sessions/README.md).

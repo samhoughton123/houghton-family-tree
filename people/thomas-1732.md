@@ -20,7 +20,7 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-### [Thomas Houghton](thomas-bayton.md) · unproven · C033
+### [Thomas Houghton](thomas-bayton.md) · unproven · [C033](../research/investigations/claims/C033.md)
 
 Burial in 1731 and probate with executor Jane in 1732 are plausible.
 

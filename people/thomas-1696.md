@@ -8,7 +8,7 @@ Uncertain surname at Mamble, 1696.
 
 ## Parents
 
-### [William Houghton](william-mamble.md) · weak · C036
+### [William Houghton](william-mamble.md) · weak · [C036](../research/investigations/claims/C036.md)
 
 Same parental first names at Mamble two years apart.
 
@@ -20,7 +20,7 @@ Same parental first names at Mamble two years apart.
 
 [Investigation Q5](../research/questions.md#q5)
 
-### [Elizabeth](elizabeth-mamble.md) · weak · C038
+### [Elizabeth](elizabeth-mamble.md) · weak · [C038](../research/investigations/claims/C038.md)
 
 Same parental first names at Mamble two years apart.
 
@@ -42,7 +42,7 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-### [Thomas Houghton](thomas-bayton.md) · weak · C034
+### [Thomas Houghton](thomas-bayton.md) · weak · [C034](../research/investigations/claims/C034.md)
 
 Nearby place and approximate age only.
 

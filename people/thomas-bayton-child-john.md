@@ -6,13 +6,13 @@ Collateral branch of Thomas Houghton (thomas-bayton).
 
 ## Parents
 
-### [Thomas Houghton](thomas-bayton.md) · recorded · C142
+### [Thomas Houghton](thomas-bayton.md) · recorded · [C142](../research/investigations/claims/C142.md)
 
 Bayton baptism names the parents.
 
 [fr-004](../sources/freereg/entries/fr-004.md)
 
-### [Jane Houghton](jane-bayton.md) · recorded · C143
+### [Jane Houghton](jane-bayton.md) · recorded · [C143](../research/investigations/claims/C143.md)
 
 Bayton baptism names the parents.
 

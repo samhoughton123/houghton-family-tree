@@ -1,4 +1,4 @@
-name: Check evidence links
+name: Check evidence and decision history
 on: [push, pull_request]
 permissions:
   contents: read
@@ -8,5 +8,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: false
       - run: python3 tools/research.py check
+        env:
+          RESEARCH_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+      - run: python3 -m unittest discover -s tools -p 'test_*.py'

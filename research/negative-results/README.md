@@ -24,3 +24,9 @@ On 26 December 2026 the two [calendar results for the Houghton surname range](..
 ## Access failures
 
 Both National Archives research guides at [bookmark numbers 114 and 115](../links.md) returned HTTP 403 on 26 December 2026. Retain the links for another attempt. The response describes access, never the existence or absence of an estate.
+
+## Salford Priors given-name check · 26 December 2026
+
+Rechecked the [saved 1755–1764 search](../../sources/freereg/searches/search-regnewthomas17551764bdbai.md) for THOMAS, baptisms at Salford Priors, with family members included. The single row is Thos Dikes, 12 March 1757. There is no matching Thomas Houghton in that result. The [coverage table](../../sources/freereg/searches/search-salfreg.md) calls the source “Other Transcript” and gives only 17 baptisms in 1750–59. Repeating that query is low priority until coverage changes. Seek the 1759 register opening and any bishop’s transcript.
+
+The [18 September 1786 marriage](../../sources/freereg/entries/fr-685ac37d86557483f7d9f54f.md) gives Thos, a bride’s abode of Broadway and a note that the image cuts off the entry. Neither surname is legible in the transcription. Do not identify this couple with Thomas and Mary. Revisit only with a fuller image or an independent copy.

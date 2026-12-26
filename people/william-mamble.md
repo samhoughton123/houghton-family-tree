@@ -8,7 +8,7 @@ Father in Mamble, 1694.
 
 ## Parents
 
-### [William Howton](william-elder.md) · weak · C040
+### [William Howton](william-elder.md) · weak · [C040](../research/investigations/claims/C040.md)
 
 The elder distinguishes a namesake.
 
@@ -26,13 +26,13 @@ No claim entered in this graph.
 
 ## Children
 
-### [William Houghton](william-1694.md) · recorded · C035
+### [William Houghton](william-1694.md) · recorded · [C035](../research/investigations/claims/C035.md)
 
 Named at the Mamble baptism.
 
 [fr-061](../sources/freereg/entries/fr-061.md)
 
-### [Thomas [TL]OUG*N](thomas-1696.md) · weak · C036
+### [Thomas [TL]OUG*N](thomas-1696.md) · weak · [C036](../research/investigations/claims/C036.md)
 
 Same parental first names at Mamble two years apart.
 
@@ -46,7 +46,7 @@ Same parental first names at Mamble two years apart.
 
 ## Possible identity matches
 
-### [William Howton](william-1725.md) · unproven · C039
+### [William Howton](william-1725.md) · unproven · [C039](../research/investigations/claims/C039.md)
 
 William and Elizabeth recur.
 

@@ -1,12 +1,13 @@
-# Research session · YYYY-MM-DD
+# YYYY-MM-DD · Investigation title
 
-- Researcher and question IDs
-- Before the search, including affected claim IDs and confidence
-- Exact repository, call number, URL, query, date range and coverage
-- Result, including spelling variants, near matches and gaps
-- Saved source IDs, images, page numbers, transcription status and access terms
-- Interpretation, contradictory evidence and changes to confidence
-- Checks run and work still pending
-- Single best next action and fallback
+## Scope and starting grades
 
-Link the completed session from [the investigation log](../research/log.md).
+## Searches, coverage and saved sources
+
+## Findings, alternatives and limitations
+
+## Decision and affected claims
+
+## Verification and outstanding requests
+
+## Next action and fallback

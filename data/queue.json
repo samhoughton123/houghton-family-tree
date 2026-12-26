@@ -1,0 +1,65 @@
+[
+  {
+    "id": "Q1",
+    "title": "Salford Priors maternity",
+    "impact": "Critical",
+    "status": "open",
+    "action": "Find St Matthew’s Salford Priors baptism register and any bishop’s transcript covering 19 November 1759. Record call numbers, coverage, parent names, page and adjacent entries.",
+    "why": "This is the first disputed parentage in the line back from Bidford.",
+    "blocker": ""
+  },
+  {
+    "id": "Q2",
+    "title": "Bidford family identity",
+    "impact": "Critical",
+    "status": "open",
+    "action": "Locate the reported Spragg or Sprage marriage around 1787 and trace the Bidford father back through settlement records.",
+    "why": "Even a clear 1759 baptism cannot by itself identify the adult.",
+    "blocker": ""
+  },
+  {
+    "id": "Q5",
+    "title": "Three Bayton estates",
+    "impact": "High",
+    "status": "open",
+    "action": "Obtain the three Bayton wills in order of probate year 1732, 1725, 1703. Transcribe named relatives, land, dates and witnesses.",
+    "why": "One will could connect several generations or rule out an entire household.",
+    "blocker": ""
+  },
+  {
+    "id": "Q3",
+    "title": "Civil registrations",
+    "impact": "High",
+    "status": "open",
+    "action": "Look first for family-held copies of the Derby birth, Birmingham South marriage and Solihull birth.",
+    "why": "A wrong household here would disconnect the recent family from the working line.",
+    "blocker": ""
+  },
+  {
+    "id": "Q4",
+    "title": "Bayton to Arrow",
+    "impact": "High",
+    "status": "open",
+    "action": "Inspect Mamble handwriting and search for a record naming both Bayton and Arrow.",
+    "why": "The 1729/30 child and 1756 groom remain separate identities.",
+    "blocker": ""
+  },
+  {
+    "id": "Q7",
+    "title": "Kinlet baptism and namesakes",
+    "impact": "Exploratory",
+    "status": "open",
+    "action": "Compare the Kinlet manuscript with the printed and indexed readings. Account for both William burials.",
+    "why": "Resolving the mother alone leaves the proposed move unproved.",
+    "blocker": ""
+  },
+  {
+    "id": "Q6",
+    "title": "Richard and Margaret in the bonds",
+    "impact": "Exploratory",
+    "status": "open",
+    "action": "Obtain all sides of K15/5939 and K15/6332. Compare residences and property with the estates.",
+    "why": "Richard is speculative. A bond and a shared surname cannot establish descent.",
+    "blocker": ""
+  }
+]

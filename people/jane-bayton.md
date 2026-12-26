@@ -16,7 +16,7 @@ No claim entered in this graph.
 
 ## Children
 
-### [Thomas Houghton](thomas-1730.md) · recorded · C029
+### [Thomas Houghton](thomas-1730.md) · recorded · [C029](../research/investigations/claims/C029.md)
 
 Both names appear at the 1729/30 baptism.
 
@@ -26,19 +26,19 @@ Both names appear at the 1729/30 baptism.
 
 [Investigation Q4](../research/questions.md#q4)
 
-### [William Houghton](thomas-bayton-child-william.md) · recorded · C141
+### [William Houghton](thomas-bayton-child-william.md) · recorded · [C141](../research/investigations/claims/C141.md)
 
 Bayton baptism names the parents.
 
 [fr-003](../sources/freereg/entries/fr-003.md)
 
-### [John Houghton](thomas-bayton-child-john.md) · recorded · C143
+### [John Houghton](thomas-bayton-child-john.md) · recorded · [C143](../research/investigations/claims/C143.md)
 
 Bayton baptism names the parents.
 
 [fr-004](../sources/freereg/entries/fr-004.md)
 
-### [Elizabeth Houghton](thomas-bayton-child-elizabeth.md) · recorded · C145
+### [Elizabeth Houghton](thomas-bayton-child-elizabeth.md) · recorded · [C145](../research/investigations/claims/C145.md)
 
 Bayton baptism names the parents.
 
@@ -46,7 +46,7 @@ Bayton baptism names the parents.
 
 ## Possible identity matches
 
-### [Jane Pitt](jane-pitt.md) · weak · C032
+### [Jane Pitt](jane-pitt.md) · weak · [C032](../research/investigations/claims/C032.md)
 
 The first name and locality fit.
 

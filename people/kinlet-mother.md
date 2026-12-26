@@ -16,7 +16,7 @@ No claim entered in this graph.
 
 ## Children
 
-### [William Haughton](william-1660.md) · disputed · C045
+### [William Haughton](william-1660.md) · disputed · [C045](../research/investigations/claims/C045.md)
 
 Printed abbreviation Eliz. differs from Elianor.
 

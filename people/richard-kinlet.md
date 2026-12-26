@@ -18,7 +18,7 @@ No claim entered in this graph.
 
 ## Children
 
-### [William Haughton](william-1660.md) · recorded · C044
+### [William Haughton](william-1660.md) · recorded · [C044](../research/investigations/claims/C044.md)
 
 Both readings give Richard.
 
@@ -28,7 +28,7 @@ Both readings give Richard.
 
 ## Possible identity matches
 
-### [Richard Howton](richard-bond.md) · very-weak · C046
+### [Richard Howton](richard-bond.md) · very-weak · [C046](../research/investigations/claims/C046.md)
 
 Separate Richard, kept for comparison. A 1634 legal transaction more likely concerns an adult than an infant.
 
@@ -38,7 +38,7 @@ Separate Richard, kept for comparison. A 1634 legal transaction more likely conc
 
 [Investigation Q6](../research/questions.md#q6)
 
-### [Richard Haughton](richard-1634.md) · very-weak · C047
+### [Richard Haughton](richard-1634.md) · very-weak · [C047](../research/investigations/claims/C047.md)
 
 Separate Richard, kept for comparison. Age fits but no move has been established.
 
@@ -48,7 +48,7 @@ Separate Richard, kept for comparison. Age fits but no move has been established
 
 [Investigation Q6](../research/questions.md#q6)
 
-### [Richard Howton](richard-1635.md) · very-weak · C048
+### [Richard Howton](richard-1635.md) · very-weak · [C048](../research/investigations/claims/C048.md)
 
 Separate Richard, kept for comparison. Age fits but no move has been established.
 

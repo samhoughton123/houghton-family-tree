@@ -6,7 +6,7 @@ Collateral branch of Charles Houghton (charles).
 
 ## Parents
 
-### [Charles Houghton](charles.md) · reported · C116
+### [Charles Houghton](charles.md) · reported · [C116](../research/investigations/claims/C116.md)
 
 Child named in the family compilation.
 
@@ -14,7 +14,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Elizabeth Maling](elizabeth-malin.md) · reported · C117
+### [Elizabeth Maling](elizabeth-malin.md) · reported · [C117](../research/investigations/claims/C117.md)
 
 Child named in the family compilation.
 

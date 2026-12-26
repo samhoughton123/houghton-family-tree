@@ -6,7 +6,7 @@ Collateral branch of Sidney Houghton (sidney).
 
 ## Parents
 
-### [Sidney Houghton](sidney.md) · reported · C062
+### [Sidney Houghton](sidney.md) · reported · [C062](../research/investigations/claims/C062.md)
 
 Child named in the family compilation.
 
@@ -14,7 +14,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Diane Willmoth](diane.md) · reported · C063
+### [Diane Willmoth](diane.md) · reported · [C063](../research/investigations/claims/C063.md)
 
 Child named in the family compilation.
 

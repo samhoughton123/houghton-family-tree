@@ -20,7 +20,7 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-### [William Houghton](william-mamble.md) · unproven · C039
+### [William Houghton](william-mamble.md) · unproven · [C039](../research/investigations/claims/C039.md)
 
 William and Elizabeth recur.
 

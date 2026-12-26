@@ -6,7 +6,7 @@ Groom at the Bell Inn in the book.
 
 ## Parents
 
-### [Richard Houghton](thomas-bidford-child-richard.md) · reported · C149
+### [Richard Houghton](thomas-bidford-child-richard.md) · reported · [C149](../research/investigations/claims/C149.md)
 
 The book places Stephen in Richard’s family.
 

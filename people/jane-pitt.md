@@ -12,7 +12,7 @@ No claim entered in this graph.
 
 ## Marriage
 
-### [Thos. Henginton](henginton.md) · recorded · C030
+### [Thos. Henginton](henginton.md) · recorded · [C030](../research/investigations/claims/C030.md)
 
 Groom transcribed as Henginton of Bayton.
 
@@ -24,7 +24,7 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-### [Jane Houghton](jane-bayton.md) · weak · C032
+### [Jane Houghton](jane-bayton.md) · weak · [C032](../research/investigations/claims/C032.md)
 
 The first name and locality fit.
 

@@ -6,7 +6,7 @@ Collateral branch of Edward Houghton (edward).
 
 ## Parents
 
-### [Edward Houghton](edward.md) · reported · C092
+### [Edward Houghton](edward.md) · reported · [C092](../research/investigations/claims/C092.md)
 
 Child named in the family compilation.
 
@@ -14,7 +14,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Elizabeth Monk](elizabeth-monk.md) · reported · C093
+### [Elizabeth Monk](elizabeth-monk.md) · reported · [C093](../research/investigations/claims/C093.md)
 
 Child named in the family compilation.
 

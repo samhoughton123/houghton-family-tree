@@ -1,0 +1,896 @@
+{
+  "C001": {
+    "subject": "mark",
+    "relation": "parent_of",
+    "object": "sam",
+    "status": "first-hand"
+  },
+  "C002": {
+    "subject": "sidney",
+    "relation": "parent_of",
+    "object": "mark",
+    "status": "strong"
+  },
+  "C003": {
+    "subject": "diane",
+    "relation": "parent_of",
+    "object": "mark",
+    "status": "strong"
+  },
+  "C004": {
+    "subject": "sidney",
+    "relation": "married_to",
+    "object": "diane",
+    "status": "strong"
+  },
+  "C005": {
+    "subject": "bert",
+    "relation": "parent_of",
+    "object": "sidney",
+    "status": "strong"
+  },
+  "C006": {
+    "subject": "ethel",
+    "relation": "parent_of",
+    "object": "sidney",
+    "status": "strong"
+  },
+  "C007": {
+    "subject": "bert",
+    "relation": "married_to",
+    "object": "ethel",
+    "status": "strong"
+  },
+  "C008": {
+    "subject": "robert",
+    "relation": "parent_of",
+    "object": "bert",
+    "status": "likely"
+  },
+  "C009": {
+    "subject": "florence",
+    "relation": "parent_of",
+    "object": "bert",
+    "status": "likely"
+  },
+  "C010": {
+    "subject": "robert",
+    "relation": "married_to",
+    "object": "florence",
+    "status": "likely"
+  },
+  "C011": {
+    "subject": "edward",
+    "relation": "parent_of",
+    "object": "robert",
+    "status": "strong"
+  },
+  "C012": {
+    "subject": "elizabeth-monk",
+    "relation": "parent_of",
+    "object": "robert",
+    "status": "strong"
+  },
+  "C013": {
+    "subject": "edward",
+    "relation": "married_to",
+    "object": "elizabeth-monk",
+    "status": "strong"
+  },
+  "C014": {
+    "subject": "charles",
+    "relation": "parent_of",
+    "object": "edward",
+    "status": "strong"
+  },
+  "C015": {
+    "subject": "elizabeth-malin",
+    "relation": "parent_of",
+    "object": "edward",
+    "status": "strong"
+  },
+  "C016": {
+    "subject": "charles",
+    "relation": "married_to",
+    "object": "elizabeth-malin",
+    "status": "reported"
+  },
+  "C017": {
+    "subject": "thomas-bidford",
+    "relation": "parent_of",
+    "object": "charles",
+    "status": "strong"
+  },
+  "C018": {
+    "subject": "mary-spragg",
+    "relation": "parent_of",
+    "object": "charles",
+    "status": "strong"
+  },
+  "C019": {
+    "subject": "thomas-bidford",
+    "relation": "married_to",
+    "object": "mary-spragg",
+    "status": "reported"
+  },
+  "C020": {
+    "subject": "thomas-1759",
+    "relation": "possibly_same_as",
+    "object": "thomas-bidford",
+    "status": "likely"
+  },
+  "C021": {
+    "subject": "mary-salford",
+    "relation": "parent_of",
+    "object": "thomas-1759",
+    "status": "disputed"
+  },
+  "C022": {
+    "subject": "thomas-salford",
+    "relation": "parent_of",
+    "object": "thomas-1759",
+    "status": "disputed"
+  },
+  "C023": {
+    "subject": "ann",
+    "relation": "parent_of",
+    "object": "thomas-1759",
+    "status": "disputed"
+  },
+  "C024": {
+    "subject": "thomas-arrow",
+    "relation": "parent_of",
+    "object": "thomas-1759",
+    "status": "disputed"
+  },
+  "C025": {
+    "subject": "thomas-arrow",
+    "relation": "married_to",
+    "object": "ann",
+    "status": "strong"
+  },
+  "C026": {
+    "subject": "thomas-arrow",
+    "relation": "possibly_same_as",
+    "object": "thomas-salford",
+    "status": "unproven"
+  },
+  "C027": {
+    "subject": "thomas-1730",
+    "relation": "possibly_same_as",
+    "object": "thomas-arrow",
+    "status": "unproven"
+  },
+  "C028": {
+    "subject": "thomas-bayton",
+    "relation": "parent_of",
+    "object": "thomas-1730",
+    "status": "recorded"
+  },
+  "C029": {
+    "subject": "jane-bayton",
+    "relation": "parent_of",
+    "object": "thomas-1730",
+    "status": "recorded"
+  },
+  "C030": {
+    "subject": "henginton",
+    "relation": "married_to",
+    "object": "jane-pitt",
+    "status": "recorded"
+  },
+  "C031": {
+    "subject": "henginton",
+    "relation": "possibly_same_as",
+    "object": "thomas-bayton",
+    "status": "weak"
+  },
+  "C032": {
+    "subject": "jane-pitt",
+    "relation": "possibly_same_as",
+    "object": "jane-bayton",
+    "status": "weak"
+  },
+  "C033": {
+    "subject": "thomas-1732",
+    "relation": "possibly_same_as",
+    "object": "thomas-bayton",
+    "status": "unproven"
+  },
+  "C034": {
+    "subject": "thomas-1696",
+    "relation": "possibly_same_as",
+    "object": "thomas-bayton",
+    "status": "weak"
+  },
+  "C035": {
+    "subject": "william-mamble",
+    "relation": "parent_of",
+    "object": "william-1694",
+    "status": "recorded"
+  },
+  "C036": {
+    "subject": "william-mamble",
+    "relation": "parent_of",
+    "object": "thomas-1696",
+    "status": "weak"
+  },
+  "C037": {
+    "subject": "elizabeth-mamble",
+    "relation": "parent_of",
+    "object": "william-1694",
+    "status": "recorded"
+  },
+  "C038": {
+    "subject": "elizabeth-mamble",
+    "relation": "parent_of",
+    "object": "thomas-1696",
+    "status": "weak"
+  },
+  "C039": {
+    "subject": "william-mamble",
+    "relation": "possibly_same_as",
+    "object": "william-1725",
+    "status": "unproven"
+  },
+  "C040": {
+    "subject": "william-elder",
+    "relation": "parent_of",
+    "object": "william-mamble",
+    "status": "weak"
+  },
+  "C041": {
+    "subject": "william-elder",
+    "relation": "married_to",
+    "object": "margaret-bayton",
+    "status": "unproven"
+  },
+  "C042": {
+    "subject": "margaret-bond",
+    "relation": "possibly_same_as",
+    "object": "margaret-bayton",
+    "status": "unproven"
+  },
+  "C043": {
+    "subject": "william-1660",
+    "relation": "possibly_same_as",
+    "object": "william-elder",
+    "status": "very-weak"
+  },
+  "C044": {
+    "subject": "richard-kinlet",
+    "relation": "parent_of",
+    "object": "william-1660",
+    "status": "recorded"
+  },
+  "C045": {
+    "subject": "kinlet-mother",
+    "relation": "parent_of",
+    "object": "william-1660",
+    "status": "disputed"
+  },
+  "C046": {
+    "subject": "richard-bond",
+    "relation": "possibly_same_as",
+    "object": "richard-kinlet",
+    "status": "very-weak"
+  },
+  "C047": {
+    "subject": "richard-1634",
+    "relation": "possibly_same_as",
+    "object": "richard-kinlet",
+    "status": "very-weak"
+  },
+  "C048": {
+    "subject": "richard-1635",
+    "relation": "possibly_same_as",
+    "object": "richard-kinlet",
+    "status": "very-weak"
+  },
+  "C049": {
+    "subject": "james",
+    "relation": "parent_of",
+    "object": "elizabeth-monk",
+    "status": "strong"
+  },
+  "C050": {
+    "subject": "mrs-monk",
+    "relation": "parent_of",
+    "object": "elizabeth-monk",
+    "status": "reported"
+  },
+  "C051": {
+    "subject": "anna",
+    "relation": "parent_of",
+    "object": "florence",
+    "status": "reported"
+  },
+  "C052": {
+    "subject": "richard-booden",
+    "relation": "parent_of",
+    "object": "florence",
+    "status": "reported"
+  },
+  "C053": {
+    "subject": "dowell",
+    "relation": "parent_of",
+    "object": "ethel",
+    "status": "reported"
+  },
+  "C054": {
+    "subject": "ellen",
+    "relation": "parent_of",
+    "object": "ethel",
+    "status": "reported"
+  },
+  "C055": {
+    "subject": "mary-1771",
+    "relation": "possibly_same_as",
+    "object": "mary-spragg",
+    "status": "weak"
+  },
+  "C056": {
+    "subject": "isaac",
+    "relation": "married_to",
+    "object": "ann-docker",
+    "status": "recorded"
+  },
+  "C057": {
+    "subject": "isaac",
+    "relation": "parent_of",
+    "object": "mary-1771",
+    "status": "likely"
+  },
+  "C058": {
+    "subject": "ann-docker",
+    "relation": "parent_of",
+    "object": "mary-1771",
+    "status": "likely"
+  },
+  "C059": {
+    "subject": "hannah-1736",
+    "relation": "married_to",
+    "object": "angel",
+    "status": "recorded"
+  },
+  "C060": {
+    "subject": "sidney",
+    "relation": "parent_of",
+    "object": "sidney-child-michael",
+    "status": "reported"
+  },
+  "C061": {
+    "subject": "diane",
+    "relation": "parent_of",
+    "object": "sidney-child-michael",
+    "status": "reported"
+  },
+  "C062": {
+    "subject": "sidney",
+    "relation": "parent_of",
+    "object": "sidney-child-lee",
+    "status": "reported"
+  },
+  "C063": {
+    "subject": "diane",
+    "relation": "parent_of",
+    "object": "sidney-child-lee",
+    "status": "reported"
+  },
+  "C064": {
+    "subject": "bert",
+    "relation": "parent_of",
+    "object": "bert-child-margaret",
+    "status": "reported"
+  },
+  "C065": {
+    "subject": "ethel",
+    "relation": "parent_of",
+    "object": "bert-child-margaret",
+    "status": "reported"
+  },
+  "C066": {
+    "subject": "bert",
+    "relation": "parent_of",
+    "object": "bert-child-bert-w",
+    "status": "reported"
+  },
+  "C067": {
+    "subject": "ethel",
+    "relation": "parent_of",
+    "object": "bert-child-bert-w",
+    "status": "reported"
+  },
+  "C068": {
+    "subject": "bert",
+    "relation": "parent_of",
+    "object": "bert-child-leslie",
+    "status": "reported"
+  },
+  "C069": {
+    "subject": "ethel",
+    "relation": "parent_of",
+    "object": "bert-child-leslie",
+    "status": "reported"
+  },
+  "C070": {
+    "subject": "bert",
+    "relation": "parent_of",
+    "object": "bert-child-eric",
+    "status": "reported"
+  },
+  "C071": {
+    "subject": "ethel",
+    "relation": "parent_of",
+    "object": "bert-child-eric",
+    "status": "reported"
+  },
+  "C072": {
+    "subject": "robert",
+    "relation": "parent_of",
+    "object": "robert-child-elsie-maud",
+    "status": "reported"
+  },
+  "C073": {
+    "subject": "florence",
+    "relation": "parent_of",
+    "object": "robert-child-elsie-maud",
+    "status": "reported"
+  },
+  "C074": {
+    "subject": "robert",
+    "relation": "parent_of",
+    "object": "robert-child-florence-elizabeth",
+    "status": "reported"
+  },
+  "C075": {
+    "subject": "florence",
+    "relation": "parent_of",
+    "object": "robert-child-florence-elizabeth",
+    "status": "reported"
+  },
+  "C076": {
+    "subject": "robert",
+    "relation": "parent_of",
+    "object": "robert-child-amy-victoria",
+    "status": "reported"
+  },
+  "C077": {
+    "subject": "florence",
+    "relation": "parent_of",
+    "object": "robert-child-amy-victoria",
+    "status": "reported"
+  },
+  "C078": {
+    "subject": "robert",
+    "relation": "parent_of",
+    "object": "robert-child-william-edward",
+    "status": "reported"
+  },
+  "C079": {
+    "subject": "florence",
+    "relation": "parent_of",
+    "object": "robert-child-william-edward",
+    "status": "reported"
+  },
+  "C080": {
+    "subject": "robert",
+    "relation": "parent_of",
+    "object": "robert-child-minnie",
+    "status": "reported"
+  },
+  "C081": {
+    "subject": "florence",
+    "relation": "parent_of",
+    "object": "robert-child-minnie",
+    "status": "reported"
+  },
+  "C082": {
+    "subject": "robert",
+    "relation": "parent_of",
+    "object": "robert-child-harry",
+    "status": "reported"
+  },
+  "C083": {
+    "subject": "florence",
+    "relation": "parent_of",
+    "object": "robert-child-harry",
+    "status": "reported"
+  },
+  "C084": {
+    "subject": "robert",
+    "relation": "parent_of",
+    "object": "robert-child-george",
+    "status": "reported"
+  },
+  "C085": {
+    "subject": "florence",
+    "relation": "parent_of",
+    "object": "robert-child-george",
+    "status": "reported"
+  },
+  "C086": {
+    "subject": "robert",
+    "relation": "parent_of",
+    "object": "robert-child-robert-james",
+    "status": "reported"
+  },
+  "C087": {
+    "subject": "florence",
+    "relation": "parent_of",
+    "object": "robert-child-robert-james",
+    "status": "reported"
+  },
+  "C088": {
+    "subject": "robert",
+    "relation": "parent_of",
+    "object": "robert-child-thomas",
+    "status": "reported"
+  },
+  "C089": {
+    "subject": "florence",
+    "relation": "parent_of",
+    "object": "robert-child-thomas",
+    "status": "reported"
+  },
+  "C090": {
+    "subject": "edward",
+    "relation": "parent_of",
+    "object": "edward-child-charles",
+    "status": "reported"
+  },
+  "C091": {
+    "subject": "elizabeth-monk",
+    "relation": "parent_of",
+    "object": "edward-child-charles",
+    "status": "reported"
+  },
+  "C092": {
+    "subject": "edward",
+    "relation": "parent_of",
+    "object": "edward-child-james",
+    "status": "reported"
+  },
+  "C093": {
+    "subject": "elizabeth-monk",
+    "relation": "parent_of",
+    "object": "edward-child-james",
+    "status": "reported"
+  },
+  "C094": {
+    "subject": "edward",
+    "relation": "parent_of",
+    "object": "edward-child-edward-francis",
+    "status": "reported"
+  },
+  "C095": {
+    "subject": "elizabeth-monk",
+    "relation": "parent_of",
+    "object": "edward-child-edward-francis",
+    "status": "reported"
+  },
+  "C096": {
+    "subject": "edward",
+    "relation": "parent_of",
+    "object": "edward-child-mary-elizabeth",
+    "status": "reported"
+  },
+  "C097": {
+    "subject": "elizabeth-monk",
+    "relation": "parent_of",
+    "object": "edward-child-mary-elizabeth",
+    "status": "reported"
+  },
+  "C098": {
+    "subject": "edward",
+    "relation": "parent_of",
+    "object": "edward-child-florence",
+    "status": "reported"
+  },
+  "C099": {
+    "subject": "elizabeth-monk",
+    "relation": "parent_of",
+    "object": "edward-child-florence",
+    "status": "reported"
+  },
+  "C100": {
+    "subject": "edward",
+    "relation": "parent_of",
+    "object": "edward-child-lizzie-jane",
+    "status": "reported"
+  },
+  "C101": {
+    "subject": "elizabeth-monk",
+    "relation": "parent_of",
+    "object": "edward-child-lizzie-jane",
+    "status": "reported"
+  },
+  "C102": {
+    "subject": "edward",
+    "relation": "parent_of",
+    "object": "edward-child-fred",
+    "status": "reported"
+  },
+  "C103": {
+    "subject": "elizabeth-monk",
+    "relation": "parent_of",
+    "object": "edward-child-fred",
+    "status": "reported"
+  },
+  "C104": {
+    "subject": "edward",
+    "relation": "parent_of",
+    "object": "edward-child-harry",
+    "status": "reported"
+  },
+  "C105": {
+    "subject": "elizabeth-monk",
+    "relation": "parent_of",
+    "object": "edward-child-harry",
+    "status": "reported"
+  },
+  "C106": {
+    "subject": "edward",
+    "relation": "parent_of",
+    "object": "edward-child-george-edward",
+    "status": "reported"
+  },
+  "C107": {
+    "subject": "elizabeth-monk",
+    "relation": "parent_of",
+    "object": "edward-child-george-edward",
+    "status": "reported"
+  },
+  "C108": {
+    "subject": "charles",
+    "relation": "parent_of",
+    "object": "charles-child-mary-ann",
+    "status": "reported"
+  },
+  "C109": {
+    "subject": "elizabeth-malin",
+    "relation": "parent_of",
+    "object": "charles-child-mary-ann",
+    "status": "reported"
+  },
+  "C110": {
+    "subject": "charles",
+    "relation": "parent_of",
+    "object": "charles-child-emma",
+    "status": "reported"
+  },
+  "C111": {
+    "subject": "elizabeth-malin",
+    "relation": "parent_of",
+    "object": "charles-child-emma",
+    "status": "reported"
+  },
+  "C112": {
+    "subject": "charles",
+    "relation": "parent_of",
+    "object": "charles-child-martha",
+    "status": "reported"
+  },
+  "C113": {
+    "subject": "elizabeth-malin",
+    "relation": "parent_of",
+    "object": "charles-child-martha",
+    "status": "reported"
+  },
+  "C114": {
+    "subject": "charles",
+    "relation": "parent_of",
+    "object": "charles-child-robert-malin",
+    "status": "reported"
+  },
+  "C115": {
+    "subject": "elizabeth-malin",
+    "relation": "parent_of",
+    "object": "charles-child-robert-malin",
+    "status": "reported"
+  },
+  "C116": {
+    "subject": "charles",
+    "relation": "parent_of",
+    "object": "charles-child-elizabeth",
+    "status": "reported"
+  },
+  "C117": {
+    "subject": "elizabeth-malin",
+    "relation": "parent_of",
+    "object": "charles-child-elizabeth",
+    "status": "reported"
+  },
+  "C118": {
+    "subject": "charles",
+    "relation": "parent_of",
+    "object": "charles-child-charles",
+    "status": "reported"
+  },
+  "C119": {
+    "subject": "elizabeth-malin",
+    "relation": "parent_of",
+    "object": "charles-child-charles",
+    "status": "reported"
+  },
+  "C120": {
+    "subject": "thomas-bidford",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-john",
+    "status": "reported"
+  },
+  "C121": {
+    "subject": "mary-spragg",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-john",
+    "status": "reported"
+  },
+  "C122": {
+    "subject": "thomas-bidford",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-edward",
+    "status": "reported"
+  },
+  "C123": {
+    "subject": "mary-spragg",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-edward",
+    "status": "reported"
+  },
+  "C124": {
+    "subject": "thomas-bidford",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-job",
+    "status": "reported"
+  },
+  "C125": {
+    "subject": "mary-spragg",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-job",
+    "status": "reported"
+  },
+  "C126": {
+    "subject": "thomas-bidford",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-william",
+    "status": "reported"
+  },
+  "C127": {
+    "subject": "mary-spragg",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-william",
+    "status": "reported"
+  },
+  "C128": {
+    "subject": "thomas-bidford",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-robert",
+    "status": "reported"
+  },
+  "C129": {
+    "subject": "mary-spragg",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-robert",
+    "status": "reported"
+  },
+  "C130": {
+    "subject": "thomas-bidford",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-joseph",
+    "status": "reported"
+  },
+  "C131": {
+    "subject": "mary-spragg",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-joseph",
+    "status": "reported"
+  },
+  "C132": {
+    "subject": "thomas-bidford",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-richard",
+    "status": "reported"
+  },
+  "C133": {
+    "subject": "mary-spragg",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-richard",
+    "status": "reported"
+  },
+  "C134": {
+    "subject": "thomas-bidford",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-mary",
+    "status": "reported"
+  },
+  "C135": {
+    "subject": "mary-spragg",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-mary",
+    "status": "reported"
+  },
+  "C136": {
+    "subject": "thomas-bidford",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-nanny",
+    "status": "reported"
+  },
+  "C137": {
+    "subject": "mary-spragg",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-nanny",
+    "status": "reported"
+  },
+  "C138": {
+    "subject": "thomas-bidford",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-thomas",
+    "status": "reported"
+  },
+  "C139": {
+    "subject": "mary-spragg",
+    "relation": "parent_of",
+    "object": "thomas-bidford-child-thomas",
+    "status": "reported"
+  },
+  "C140": {
+    "subject": "thomas-bayton",
+    "relation": "parent_of",
+    "object": "thomas-bayton-child-william",
+    "status": "recorded"
+  },
+  "C141": {
+    "subject": "jane-bayton",
+    "relation": "parent_of",
+    "object": "thomas-bayton-child-william",
+    "status": "recorded"
+  },
+  "C142": {
+    "subject": "thomas-bayton",
+    "relation": "parent_of",
+    "object": "thomas-bayton-child-john",
+    "status": "recorded"
+  },
+  "C143": {
+    "subject": "jane-bayton",
+    "relation": "parent_of",
+    "object": "thomas-bayton-child-john",
+    "status": "recorded"
+  },
+  "C144": {
+    "subject": "thomas-bayton",
+    "relation": "parent_of",
+    "object": "thomas-bayton-child-elizabeth",
+    "status": "recorded"
+  },
+  "C145": {
+    "subject": "jane-bayton",
+    "relation": "parent_of",
+    "object": "thomas-bayton-child-elizabeth",
+    "status": "recorded"
+  },
+  "C146": {
+    "subject": "thomas-bidford-child-john",
+    "relation": "parent_of",
+    "object": "jesse-father",
+    "status": "reported"
+  },
+  "C147": {
+    "subject": "jesse-father",
+    "relation": "parent_of",
+    "object": "jesse",
+    "status": "reported"
+  },
+  "C148": {
+    "subject": "jesse",
+    "relation": "married_to",
+    "object": "emily",
+    "status": "reported"
+  },
+  "C149": {
+    "subject": "thomas-bidford-child-richard",
+    "relation": "parent_of",
+    "object": "stephen",
+    "status": "reported"
+  }
+}

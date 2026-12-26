@@ -10,7 +10,7 @@ No claim entered in this graph.
 
 ## Marriage
 
-### [Jesse Houghton](jesse.md) · reported · C148
+### [Jesse Houghton](jesse.md) · reported · [C148](../research/investigations/claims/C148.md)
 
 Reported 1886 marriage.
 

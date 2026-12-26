@@ -20,7 +20,7 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-### [Richard Haughton](richard-kinlet.md) · very-weak · C046
+### [Richard Haughton](richard-kinlet.md) · very-weak · [C046](../research/investigations/claims/C046.md)
 
 Separate Richard, kept for comparison. A 1634 legal transaction more likely concerns an adult than an infant.
 

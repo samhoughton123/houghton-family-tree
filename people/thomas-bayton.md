@@ -16,7 +16,7 @@ No claim entered in this graph.
 
 ## Children
 
-### [Thomas Houghton](thomas-1730.md) · recorded · C028
+### [Thomas Houghton](thomas-1730.md) · recorded · [C028](../research/investigations/claims/C028.md)
 
 Both names appear at the 1729/30 baptism.
 
@@ -26,19 +26,19 @@ Both names appear at the 1729/30 baptism.
 
 [Investigation Q4](../research/questions.md#q4)
 
-### [William Houghton](thomas-bayton-child-william.md) · recorded · C140
+### [William Houghton](thomas-bayton-child-william.md) · recorded · [C140](../research/investigations/claims/C140.md)
 
 Bayton baptism names the parents.
 
 [fr-003](../sources/freereg/entries/fr-003.md)
 
-### [John Houghton](thomas-bayton-child-john.md) · recorded · C142
+### [John Houghton](thomas-bayton-child-john.md) · recorded · [C142](../research/investigations/claims/C142.md)
 
 Bayton baptism names the parents.
 
 [fr-004](../sources/freereg/entries/fr-004.md)
 
-### [Elizabeth Houghton](thomas-bayton-child-elizabeth.md) · recorded · C144
+### [Elizabeth Houghton](thomas-bayton-child-elizabeth.md) · recorded · [C144](../research/investigations/claims/C144.md)
 
 Bayton baptism names the parents.
 
@@ -46,7 +46,7 @@ Bayton baptism names the parents.
 
 ## Possible identity matches
 
-### [Thos. Henginton](henginton.md) · weak · C031
+### [Thos. Henginton](henginton.md) · weak · [C031](../research/investigations/claims/C031.md)
 
 Parish and forenames fit the Bayton parents.
 
@@ -58,7 +58,7 @@ Parish and forenames fit the Bayton parents.
 
 [Investigation Q4](../research/questions.md#q4)
 
-### [Thomas Houghton](thomas-1732.md) · unproven · C033
+### [Thomas Houghton](thomas-1732.md) · unproven · [C033](../research/investigations/claims/C033.md)
 
 Burial in 1731 and probate with executor Jane in 1732 are plausible.
 
@@ -70,7 +70,7 @@ Burial in 1731 and probate with executor Jane in 1732 are plausible.
 
 [Investigation Q5](../research/questions.md#q5)
 
-### [Thomas [TL]OUG*N](thomas-1696.md) · weak · C034
+### [Thomas [TL]OUG*N](thomas-1696.md) · weak · [C034](../research/investigations/claims/C034.md)
 
 Nearby place and approximate age only.
 

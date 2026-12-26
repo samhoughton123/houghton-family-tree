@@ -14,7 +14,7 @@ No claim entered in this graph.
 
 ## Marriage
 
-### [Thomas Houghton](thomas-arrow.md) · strong · C025
+### [Thomas Houghton](thomas-arrow.md) · strong · [C025](../research/investigations/claims/C025.md)
 
 Transcript gives Ann Harbone. Sam reports his grandfather named Ann Harbourne as Thomas’s wife.
 
@@ -26,7 +26,7 @@ Transcript gives Ann Harbone. Sam reports his grandfather named Ann Harbourne as
 
 ## Children
 
-### [Thomas Houghton](thomas-1759.md) · disputed · C023
+### [Thomas Houghton](thomas-1759.md) · disputed · [C023](../research/investigations/claims/C023.md)
 
 Thomas profile assigns a son born about 1759 to this couple.
 

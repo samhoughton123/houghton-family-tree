@@ -8,7 +8,7 @@ Reported baptism at Salford Priors, 19 November 1759. Separate from the adult un
 
 ## Parents
 
-### [Mary Houghton](mary-salford.md) · disputed · C021
+### [Mary Houghton](mary-salford.md) · disputed · [C021](../research/investigations/claims/C021.md)
 
 Reported by the family history for St Matthew’s on 19 November 1759.
 
@@ -20,7 +20,7 @@ Reported by the family history for St Matthew’s on 19 November 1759.
 
 [Investigation Q1](../research/questions.md#q1)
 
-### [Thomas Houghton](thomas-salford.md) · disputed · C022
+### [Thomas Houghton](thomas-salford.md) · disputed · [C022](../research/investigations/claims/C022.md)
 
 Reported by the family history for St Matthew’s on 19 November 1759.
 
@@ -32,7 +32,7 @@ Reported by the family history for St Matthew’s on 19 November 1759.
 
 [Investigation Q1](../research/questions.md#q1)
 
-### [Ann Harbourne](ann.md) · disputed · C023
+### [Ann Harbourne](ann.md) · disputed · [C023](../research/investigations/claims/C023.md)
 
 Thomas profile assigns a son born about 1759 to this couple.
 
@@ -44,7 +44,7 @@ Thomas profile assigns a son born about 1759 to this couple.
 
 [Investigation Q1](../research/questions.md#q1)
 
-### [Thomas Houghton](thomas-arrow.md) · disputed · C024
+### [Thomas Houghton](thomas-arrow.md) · disputed · [C024](../research/investigations/claims/C024.md)
 
 Thomas profile assigns a son born about 1759 to this couple.
 
@@ -66,7 +66,7 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-### [Thomas Houghton](thomas-bidford.md) · likely · C020
+### [Thomas Houghton](thomas-bidford.md) · likely · [C020](../research/investigations/claims/C020.md)
 
 The family history makes this identification.
 
@@ -79,4 +79,4 @@ The family history makes this identification.
 ## Events
 
 **1759-11-19 · Salford Priors**  Book names Thomas and Mary. Profile instead assigns Ann and an approximate year.  
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) · [search-salfreg](../sources/freereg/searches/search-salfreg.md) · [search-reg53cbf616eca9eb03a600a364houghton1700 · 1700–1810](../sources/freereg/searches/search-reg53cbf616eca9eb03a600a364houghton1700.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) · [search-salfreg](../sources/freereg/searches/search-salfreg.md) · [search-reg53cbf616eca9eb03a600a364houghton1700 · 1700–1810](../sources/freereg/searches/search-reg53cbf616eca9eb03a600a364houghton1700.md) · [search-regnewthomas17551764bdbai · 1755–1764, limited coverage](../sources/freereg/searches/search-regnewthomas17551764bdbai.md)

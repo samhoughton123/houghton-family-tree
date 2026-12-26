@@ -8,7 +8,7 @@ Iron moulder, 1872-1936.
 
 ## Parents
 
-### [Edward Houghton](edward.md) · strong · C011
+### [Edward Houghton](edward.md) · strong · [C011](../research/investigations/claims/C011.md)
 
 Robert is a son in the 1881 household. His name and James Monk’s presence fit.
 
@@ -16,7 +16,7 @@ Robert is a son in the 1881 household. His name and James Monk’s presence fit.
 
 **Open point**  Verify with full birth entry or baptism.
 
-### [Elizabeth Monk](elizabeth-monk.md) · strong · C012
+### [Elizabeth Monk](elizabeth-monk.md) · strong · [C012](../research/investigations/claims/C012.md)
 
 Robert is a son in the 1881 household. His name and James Monk’s presence fit.
 
@@ -26,7 +26,7 @@ Robert is a son in the 1881 household. His name and James Monk’s presence fit.
 
 ## Marriage
 
-### [Florence Anna Maria Booden](florence.md) · likely · C010
+### [Florence Anna Maria Booden](florence.md) · likely · [C010](../research/investigations/claims/C010.md)
 
 The book pairs the couple who share an 1892 marriage index page.
 
@@ -36,7 +36,7 @@ The book pairs the couple who share an 1892 marriage index page.
 
 ## Children
 
-### [Bert Houghton](bert.md) · likely · C008
+### [Bert Houghton](bert.md) · likely · [C008](../research/investigations/claims/C008.md)
 
 Bert appears in the list of their children. The 1914 Booden index entry is for younger brother Thomas.
 
@@ -48,7 +48,7 @@ Bert appears in the list of their children. The 1914 Booden index entry is for y
 
 [Investigation Q3](../research/questions.md#q3)
 
-### [Elsie Maud Houghton](robert-child-elsie-maud.md) · reported · C072
+### [Elsie Maud Houghton](robert-child-elsie-maud.md) · reported · [C072](../research/investigations/claims/C072.md)
 
 Child named in the family compilation.
 
@@ -56,7 +56,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Florence Elizabeth Houghton](robert-child-florence-elizabeth.md) · reported · C074
+### [Florence Elizabeth Houghton](robert-child-florence-elizabeth.md) · reported · [C074](../research/investigations/claims/C074.md)
 
 Child named in the family compilation.
 
@@ -64,7 +64,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Amy Victoria Houghton](robert-child-amy-victoria.md) · reported · C076
+### [Amy Victoria Houghton](robert-child-amy-victoria.md) · reported · [C076](../research/investigations/claims/C076.md)
 
 Child named in the family compilation.
 
@@ -72,7 +72,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [William Edward Houghton](robert-child-william-edward.md) · reported · C078
+### [William Edward Houghton](robert-child-william-edward.md) · reported · [C078](../research/investigations/claims/C078.md)
 
 Child named in the family compilation.
 
@@ -80,7 +80,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Minnie Houghton](robert-child-minnie.md) · reported · C080
+### [Minnie Houghton](robert-child-minnie.md) · reported · [C080](../research/investigations/claims/C080.md)
 
 Child named in the family compilation.
 
@@ -88,7 +88,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Harry Houghton](robert-child-harry.md) · reported · C082
+### [Harry Houghton](robert-child-harry.md) · reported · [C082](../research/investigations/claims/C082.md)
 
 Child named in the family compilation.
 
@@ -96,7 +96,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [George Houghton](robert-child-george.md) · reported · C084
+### [George Houghton](robert-child-george.md) · reported · [C084](../research/investigations/claims/C084.md)
 
 Child named in the family compilation.
 
@@ -104,7 +104,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Robert James Houghton](robert-child-robert-james.md) · reported · C086
+### [Robert James Houghton](robert-child-robert-james.md) · reported · [C086](../research/investigations/claims/C086.md)
 
 Child named in the family compilation.
 
@@ -112,7 +112,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Thomas Houghton](robert-child-thomas.md) · reported · C088
+### [Thomas Houghton](robert-child-thomas.md) · reported · [C088](../research/investigations/claims/C088.md)
 
 Child named in the family compilation.
 

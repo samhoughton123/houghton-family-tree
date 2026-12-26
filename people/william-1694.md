@@ -8,13 +8,13 @@ Son baptised in Mamble, 1694.
 
 ## Parents
 
-### [William Houghton](william-mamble.md) · recorded · C035
+### [William Houghton](william-mamble.md) · recorded · [C035](../research/investigations/claims/C035.md)
 
 Named at the Mamble baptism.
 
 [fr-061](../sources/freereg/entries/fr-061.md)
 
-### [Elizabeth](elizabeth-mamble.md) · recorded · C037
+### [Elizabeth](elizabeth-mamble.md) · recorded · [C037](../research/investigations/claims/C037.md)
 
 Named at the Mamble baptism.
 

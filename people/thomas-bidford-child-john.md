@@ -6,7 +6,7 @@ Collateral branch of Thomas Houghton (thomas-bidford).
 
 ## Parents
 
-### [Thomas Houghton](thomas-bidford.md) · reported · C120
+### [Thomas Houghton](thomas-bidford.md) · reported · [C120](../research/investigations/claims/C120.md)
 
 Child named in the family compilation.
 
@@ -14,7 +14,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Mary Spragg](mary-spragg.md) · reported · C121
+### [Mary Spragg](mary-spragg.md) · reported · [C121](../research/investigations/claims/C121.md)
 
 Child named in the family compilation.
 
@@ -28,7 +28,7 @@ No claim entered in this graph.
 
 ## Children
 
-### [William Houghton](jesse-father.md) · reported · C146
+### [William Houghton](jesse-father.md) · reported · [C146](../research/investigations/claims/C146.md)
 
 Family history traces William to John and Esther.
 

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Offline research index. Python 3.10+, no network or nonstandard libraries."""
 from pathlib import Path
+import workflow
 import sys, json, hashlib, re, os
 from collections import defaultdict,Counter
 from urllib.parse import unquote
@@ -36,6 +37,7 @@ def citations(rows,folder):
     return ' · '.join(result)
 
 def render():
+    yield from workflow.emit({c['id']:c for c in claims}, people, catalog, refs, citations)
     order=list(people)
     idx=['# People','[Overview](../README.md) · [Questions](../research/questions.md) · [Timeline](../research/events.md)',
          'Repeated names have separate pages. Select a name to see the evidence for each relationship. The printed report combines some identities that are separate hypotheses here.']
@@ -53,7 +55,7 @@ def render():
                 a,b=c['subject'],c['object']
                 if pid not in [a,b] or (reverse is True and pid!=b) or (reverse is False and pid!=a):continue
                 empty=False;other=b if a==pid else a
-                lines.extend([f"### {person(other)} · {c['status']} · {c['id']}",c['reason'],citations(c['evidence'],'people')])
+                lines.extend([f"### {person(other)} · {c['status']} · [{c['id']}](../research/investigations/claims/{c['id']}.md)",c['reason'],citations(c['evidence'],'people')])
                 if c['counterevidence']:lines.append('**Compare** '+citations(c['counterevidence'],'people'))
                 if c['gap']:lines.append('**Open point**  '+c['gap'])
                 if c['question']:lines.append(f"[Investigation {c['question']}](../research/questions.md#{c['question'].lower()})")
@@ -67,12 +69,12 @@ def render():
             lines+=['## Probate search','[1914 calendar inspection and excluded matches](../research/negative-results/README.md)']
         yield 'people/'+pid+'.md','\n\n'.join(lines)
     yield 'people/README.md','\n\n'.join(idx+['\n'.join(listing)])
-    review=['# Relationship claims','','[People](../people/README.md) · [Open questions](questions.md) · [Evidence grades](provenance.md)']
+    review=['# Relationship claims','','[People](../people/README.md) · [Open questions](questions.md) · [Evidence grades](grading.md) · [Case files](investigations/claims/README.md)']
     for c in claims:
         def name(k):
             return f"[{people[k]['name']}](../people/{k}.md) (`{k}`)"
         action={'parent_of':'is a parent of','married_to':'married','possibly_same_as':'may be the same person as'}[c['relation']]
-        review+=['','## '+c['id'],'',f"{name(c['subject'])} {action} {name(c['object'])} · **{c['status']}**",'',c['reason'],'',citations(c['evidence'],'research')]
+        review+=['','## '+c['id'],'',f"[Relationship file](investigations/claims/{c['id']}.md)",'',f"{name(c['subject'])} {action} {name(c['object'])} · **{c['status']}**",'',c['reason'],'',citations(c['evidence'],'research')]
         if c['counterevidence']:review+=['','**Compare** '+citations(c['counterevidence'],'research')]
         if c['gap']:review+=['',c['gap']]
         if c['question']:review+=['',f"[Investigation {c['question']}](questions.md#{c['question'].lower()})"]
@@ -83,7 +85,7 @@ def render():
     yield 'research/events.md','\n'.join(lines)
     groups=defaultdict(list)
     for sid,s in sorted(catalog.items()):groups[str(Path(s['markdown']).parent)].append(sid)
-    hub=['# Source catalogue','','[Start here](../README.md) · [All source metadata](../data/sources.json) · [Acquisition notes](../research/provenance.md)','','Each group has an index of Markdown, preserved files and claim/event IDs. A search return can contain unrelated people. Unlinked items are retained for context or future review.','']
+    hub=['# Source catalogue','','[Start here](../README.md) · [Source manifest](manifest.json) · [Outstanding originals](originals.md) · [Catalogue data](../data/sources.json) · [Acquisition notes](../research/provenance.md)','','Each group has an index of Markdown, preserved files and claim/event IDs. A search return can contain unrelated people. Unlinked items are retained for context or future review.','']
     for folder,keys in sorted(groups.items()):
         lines=['# '+folder.replace('/',' / '),'',f"[Catalogue]({rel(folder,'sources/README.md')}) · [Claim and event IDs]({rel(folder,'data/tree.json')})",'','| Text | Preserved file | Cited by |','|---|---|---|']
         for k in keys:
@@ -122,12 +124,13 @@ def image_manifest():
     return views
 
 def validate():
+    workflow.verify({c['id']:c for c in claims}, catalog)
     images=load('page-views')
     assert images==image_manifest(), 'Review changed or missing page images'
     for key,n in [('family-history',78),('edward-profile',3),('thomas-profile',3),('kinlet-register',296)]:
         assert sorted(v['pdf_page'] for v in images.values() if v['source']==key)==list(range(1,n+1)),key
     for folder in ['sources','reports']:
-        files={p.relative_to(ROOT).as_posix() for p in (ROOT/folder).rglob('*') if p.is_file() and p.suffix not in {'.md','.jpg'}}
+        files={p.relative_to(ROOT).as_posix() for p in (ROOT/folder).rglob('*') if p.is_file() and p!=ROOT/'sources/manifest.json' and p.suffix not in {'.md','.jpg'}}
         assert files<={d['file'] for d in catalog.values()},'Uncatalogued files in '+folder
     assert len(people)==len(graph['people']) and graph['root'] in people
     ids=set()
@@ -140,7 +143,7 @@ def validate():
         a,b=c['subject'],c['object']
         assert a in people and b in people and a!=b and c['evidence'],c
         assert c['relation'] in ['parent_of','married_to','possibly_same_as']
-        assert c['status'] in {'first-hand','recorded','strong','reported','likely','disputed','unproven','weak','very-weak'}
+        assert c['status'] in workflow.GRADES and c['reason'].strip(),c
         if c['relation']!='parent_of':a,b=sorted((a,b))
         triple=(a,c['relation'],b)
         assert triple not in seen,triple
@@ -171,7 +174,8 @@ def validate():
 if __name__=='__main__':
     if not __debug__:sys.exit('Run without -O for integrity checks')
     arg=sys.argv[1:]
-    if arg==['images']:
+    if arg==['next']:workflow.brief()
+    elif arg==['images']:
         (ROOT/'data/page-views.json').write_text(json.dumps(image_manifest(),indent=2)+'\n',encoding='utf-8')
     elif arg==['build']:
         for dest,s in render():
@@ -184,4 +188,4 @@ if __name__=='__main__':
     elif len(arg)==2 and arg[0]=='find':
         for k,p in people.items():
             if arg[1].lower() in str(p).lower():print(k,p['name'],p['note'])
-    else:sys.exit('Use build, images, check, person ID, source ID, or find TEXT')
+    else:sys.exit('Use next, build, images, check, person ID, source ID, or find TEXT')

@@ -8,7 +8,7 @@ Bidford stonemason, 1839-1914.
 
 ## Parents
 
-### [Charles Houghton](charles.md) · strong · C014
+### [Charles Houghton](charles.md) · strong · [C014](../research/investigations/claims/C014.md)
 
 Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade.
 
@@ -16,7 +16,7 @@ Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his 
 
 **Open point**  Elizabeth’s maiden name comes from the family history.
 
-### [Elizabeth Maling](elizabeth-malin.md) · strong · C015
+### [Elizabeth Maling](elizabeth-malin.md) · strong · [C015](../research/investigations/claims/C015.md)
 
 Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade.
 
@@ -26,7 +26,7 @@ Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his 
 
 ## Marriage
 
-### [Elizabeth Monk](elizabeth-monk.md) · strong · C013
+### [Elizabeth Monk](elizabeth-monk.md) · strong · [C013](../research/investigations/claims/C013.md)
 
 Entry 257 calls Edward a bachelor. The Preston page in 1853 lacks Elizabeth Monk.
 
@@ -38,7 +38,7 @@ Entry 257 calls Edward a bachelor. The Preston page in 1853 lacks Elizabeth Monk
 
 ## Children
 
-### [Robert Monk Houghton](robert.md) · strong · C011
+### [Robert Monk Houghton](robert.md) · strong · [C011](../research/investigations/claims/C011.md)
 
 Robert is a son in the 1881 household. His name and James Monk’s presence fit.
 
@@ -46,7 +46,7 @@ Robert is a son in the 1881 household. His name and James Monk’s presence fit.
 
 **Open point**  Verify with full birth entry or baptism.
 
-### [Charles Houghton](edward-child-charles.md) · reported · C090
+### [Charles Houghton](edward-child-charles.md) · reported · [C090](../research/investigations/claims/C090.md)
 
 Child named in the family compilation.
 
@@ -54,7 +54,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [James Houghton](edward-child-james.md) · reported · C092
+### [James Houghton](edward-child-james.md) · reported · [C092](../research/investigations/claims/C092.md)
 
 Child named in the family compilation.
 
@@ -62,7 +62,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Edward Francis Houghton](edward-child-edward-francis.md) · reported · C094
+### [Edward Francis Houghton](edward-child-edward-francis.md) · reported · [C094](../research/investigations/claims/C094.md)
 
 Child named in the family compilation.
 
@@ -70,7 +70,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Mary Elizabeth Houghton](edward-child-mary-elizabeth.md) · reported · C096
+### [Mary Elizabeth Houghton](edward-child-mary-elizabeth.md) · reported · [C096](../research/investigations/claims/C096.md)
 
 Child named in the family compilation.
 
@@ -78,7 +78,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Florence Houghton](edward-child-florence.md) · reported · C098
+### [Florence Houghton](edward-child-florence.md) · reported · [C098](../research/investigations/claims/C098.md)
 
 Child named in the family compilation.
 
@@ -86,7 +86,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Lizzie Jane Houghton](edward-child-lizzie-jane.md) · reported · C100
+### [Lizzie Jane Houghton](edward-child-lizzie-jane.md) · reported · [C100](../research/investigations/claims/C100.md)
 
 Child named in the family compilation.
 
@@ -94,7 +94,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Fred Houghton](edward-child-fred.md) · reported · C102
+### [Fred Houghton](edward-child-fred.md) · reported · [C102](../research/investigations/claims/C102.md)
 
 Child named in the family compilation.
 
@@ -102,7 +102,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Harry Houghton](edward-child-harry.md) · reported · C104
+### [Harry Houghton](edward-child-harry.md) · reported · [C104](../research/investigations/claims/C104.md)
 
 Child named in the family compilation.
 
@@ -110,7 +110,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [George Edward Houghton](edward-child-george-edward.md) · reported · C106
+### [George Edward Houghton](edward-child-george-edward.md) · reported · [C106](../research/investigations/claims/C106.md)
 
 Child named in the family compilation.
 

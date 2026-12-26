@@ -14,7 +14,7 @@ No claim entered in this graph.
 
 ## Marriage
 
-### [Sidney Houghton](sidney.md) · strong · C004
+### [Sidney Houghton](sidney.md) · strong · [C004](../research/investigations/claims/C004.md)
 
 Both entries match the couple in the book.
 
@@ -26,7 +26,7 @@ Both entries match the couple in the book.
 
 ## Children
 
-### [Mark Houghton](mark.md) · strong · C003
+### [Mark Houghton](mark.md) · strong · [C003](../research/investigations/claims/C003.md)
 
 The book names the three sons. Mark A and Michael J share the Birmingham index page and maternal surname Wilmoth.
 
@@ -36,7 +36,7 @@ The book names the three sons. Mark A and Michael J share the Birmingham index p
 
 [Investigation Q3](../research/questions.md#q3)
 
-### [Michael Houghton](sidney-child-michael.md) · reported · C061
+### [Michael Houghton](sidney-child-michael.md) · reported · [C061](../research/investigations/claims/C061.md)
 
 Child named in the family compilation.
 
@@ -44,7 +44,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Lee Houghton](sidney-child-lee.md) · reported · C063
+### [Lee Houghton](sidney-child-lee.md) · reported · [C063](../research/investigations/claims/C063.md)
 
 Child named in the family compilation.
 

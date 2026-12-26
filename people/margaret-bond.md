@@ -20,7 +20,7 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-### [Margaret Houghton](margaret-bayton.md) · unproven · C042
+### [Margaret Houghton](margaret-bayton.md) · unproven · [C042](../research/investigations/claims/C042.md)
 
 Similar name across the Bircher and Bayton records.
 

@@ -6,7 +6,7 @@ Collateral branch of Robert Monk Houghton (robert).
 
 ## Parents
 
-### [Robert Monk Houghton](robert.md) · reported · C078
+### [Robert Monk Houghton](robert.md) · reported · [C078](../research/investigations/claims/C078.md)
 
 Child named in the family compilation.
 
@@ -14,7 +14,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Florence Anna Maria Booden](florence.md) · reported · C079
+### [Florence Anna Maria Booden](florence.md) · reported · [C079](../research/investigations/claims/C079.md)
 
 Child named in the family compilation.
 

@@ -8,7 +8,7 @@ Starting point
 
 ## Parents
 
-### [Mark Houghton](mark.md) · first-hand · C001
+### [Mark Houghton](mark.md) · first-hand · [C001](../research/investigations/claims/C001.md)
 
 Sam identifies Mark as his dad.
 

@@ -14,7 +14,7 @@ No claim entered in this graph.
 
 ## Children
 
-### [Florence Anna Maria Booden](florence.md) · reported · C052
+### [Florence Anna Maria Booden](florence.md) · reported · [C052](../research/investigations/claims/C052.md)
 
 Family history names this parent.
 

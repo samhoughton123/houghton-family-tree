@@ -8,7 +8,7 @@ Son baptised 23 February 1729/30 at Bayton.
 
 ## Parents
 
-### [Thomas Houghton](thomas-bayton.md) · recorded · C028
+### [Thomas Houghton](thomas-bayton.md) · recorded · [C028](../research/investigations/claims/C028.md)
 
 Both names appear at the 1729/30 baptism.
 
@@ -18,7 +18,7 @@ Both names appear at the 1729/30 baptism.
 
 [Investigation Q4](../research/questions.md#q4)
 
-### [Jane Houghton](jane-bayton.md) · recorded · C029
+### [Jane Houghton](jane-bayton.md) · recorded · [C029](../research/investigations/claims/C029.md)
 
 Both names appear at the 1729/30 baptism.
 
@@ -38,7 +38,7 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-### [Thomas Houghton](thomas-arrow.md) · unproven · C027
+### [Thomas Houghton](thomas-arrow.md) · unproven · [C027](../research/investigations/claims/C027.md)
 
 Age fits the 1756 wedding.
 

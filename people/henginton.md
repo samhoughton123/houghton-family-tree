@@ -10,7 +10,7 @@ No claim entered in this graph.
 
 ## Marriage
 
-### [Jane Pitt](jane-pitt.md) · recorded · C030
+### [Jane Pitt](jane-pitt.md) · recorded · [C030](../research/investigations/claims/C030.md)
 
 Groom transcribed as Henginton of Bayton.
 
@@ -22,7 +22,7 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-### [Thomas Houghton](thomas-bayton.md) · weak · C031
+### [Thomas Houghton](thomas-bayton.md) · weak · [C031](../research/investigations/claims/C031.md)
 
 Parish and forenames fit the Bayton parents.
 

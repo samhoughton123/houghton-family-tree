@@ -6,7 +6,7 @@ Collateral branch of Thomas Houghton (thomas-bidford).
 
 ## Parents
 
-### [Thomas Houghton](thomas-bidford.md) · reported · C132
+### [Thomas Houghton](thomas-bidford.md) · reported · [C132](../research/investigations/claims/C132.md)
 
 Child named in the family compilation.
 
@@ -14,7 +14,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Mary Spragg](mary-spragg.md) · reported · C133
+### [Mary Spragg](mary-spragg.md) · reported · [C133](../research/investigations/claims/C133.md)
 
 Child named in the family compilation.
 
@@ -28,7 +28,7 @@ No claim entered in this graph.
 
 ## Children
 
-### [Stephen Houghton](stephen.md) · reported · C149
+### [Stephen Houghton](stephen.md) · reported · [C149](../research/investigations/claims/C149.md)
 
 The book places Stephen in Richard’s family.
 

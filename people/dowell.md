@@ -14,7 +14,7 @@ No claim entered in this graph.
 
 ## Children
 
-### [Ethel Dowell](ethel.md) · reported · C053
+### [Ethel Dowell](ethel.md) · reported · [C053](../research/investigations/claims/C053.md)
 
 Family history names this parent.
 

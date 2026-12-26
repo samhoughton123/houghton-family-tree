@@ -14,7 +14,7 @@ No claim entered in this graph.
 
 ## Marriage
 
-### [Thomas Houghton](thomas-bidford.md) · reported · C019
+### [Thomas Houghton](thomas-bidford.md) · reported · [C019](../research/investigations/claims/C019.md)
 
 Book reports 1787. The 1787 Bidford wedding located was George’s.
 
@@ -28,7 +28,7 @@ Book reports 1787. The 1787 Bidford wedding located was George’s.
 
 ## Children
 
-### [Charles Houghton](charles.md) · strong · C018
+### [Charles Houghton](charles.md) · strong · [C018](../research/investigations/claims/C018.md)
 
 The baptism names Thomas and Mary. The 1851 age and birthplace fit Charles.
 
@@ -38,7 +38,7 @@ The baptism names Thomas and Mary. The 1851 age and birthplace fit Charles.
 
 [Investigation Q2](../research/questions.md#q2)
 
-### [John Houghton](thomas-bidford-child-john.md) · reported · C121
+### [John Houghton](thomas-bidford-child-john.md) · reported · [C121](../research/investigations/claims/C121.md)
 
 Child named in the family compilation.
 
@@ -46,7 +46,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Edward Houghton](thomas-bidford-child-edward.md) · reported · C123
+### [Edward Houghton](thomas-bidford-child-edward.md) · reported · [C123](../research/investigations/claims/C123.md)
 
 Child named in the family compilation.
 
@@ -54,7 +54,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Job Houghton](thomas-bidford-child-job.md) · reported · C125
+### [Job Houghton](thomas-bidford-child-job.md) · reported · [C125](../research/investigations/claims/C125.md)
 
 Child named in the family compilation.
 
@@ -62,7 +62,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [William Houghton](thomas-bidford-child-william.md) · reported · C127
+### [William Houghton](thomas-bidford-child-william.md) · reported · [C127](../research/investigations/claims/C127.md)
 
 Child named in the family compilation.
 
@@ -70,7 +70,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Robert Houghton](thomas-bidford-child-robert.md) · reported · C129
+### [Robert Houghton](thomas-bidford-child-robert.md) · reported · [C129](../research/investigations/claims/C129.md)
 
 Child named in the family compilation.
 
@@ -78,7 +78,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Joseph Houghton](thomas-bidford-child-joseph.md) · reported · C131
+### [Joseph Houghton](thomas-bidford-child-joseph.md) · reported · [C131](../research/investigations/claims/C131.md)
 
 Child named in the family compilation.
 
@@ -86,7 +86,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Richard Houghton](thomas-bidford-child-richard.md) · reported · C133
+### [Richard Houghton](thomas-bidford-child-richard.md) · reported · [C133](../research/investigations/claims/C133.md)
 
 Child named in the family compilation.
 
@@ -94,7 +94,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Mary Houghton](thomas-bidford-child-mary.md) · reported · C135
+### [Mary Houghton](thomas-bidford-child-mary.md) · reported · [C135](../research/investigations/claims/C135.md)
 
 Child named in the family compilation.
 
@@ -102,7 +102,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Nanny Houghton](thomas-bidford-child-nanny.md) · reported · C137
+### [Nanny Houghton](thomas-bidford-child-nanny.md) · reported · [C137](../research/investigations/claims/C137.md)
 
 Child named in the family compilation.
 
@@ -110,7 +110,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Thomas Houghton](thomas-bidford-child-thomas.md) · reported · C139
+### [Thomas Houghton](thomas-bidford-child-thomas.md) · reported · [C139](../research/investigations/claims/C139.md)
 
 Child named in the family compilation.
 
@@ -120,7 +120,7 @@ Child named in the family compilation.
 
 ## Possible identity matches
 
-### [Mary Sprag](mary-1771.md) · weak · C055
+### [Mary Sprag](mary-1771.md) · weak · [C055](../research/investigations/claims/C055.md)
 
 Birth date is plausible for the reported wedding.
 

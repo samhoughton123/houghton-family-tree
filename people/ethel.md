@@ -8,13 +8,13 @@ French polisher.
 
 ## Parents
 
-### [Charles William Dowell](dowell.md) · reported · C053
+### [Charles William Dowell](dowell.md) · reported · [C053](../research/investigations/claims/C053.md)
 
 Family history names this parent.
 
 [family-history · 65](../sources/family/family-history.md#printed-page-65)
 
-### [Ellen](ellen.md) · reported · C054
+### [Ellen](ellen.md) · reported · [C054](../research/investigations/claims/C054.md)
 
 Family history names this parent.
 
@@ -22,7 +22,7 @@ Family history names this parent.
 
 ## Marriage
 
-### [Bert Houghton](bert.md) · strong · C007
+### [Bert Houghton](bert.md) · strong · [C007](../research/investigations/claims/C007.md)
 
 Matched spouse surnames and family book.
 
@@ -34,7 +34,7 @@ Matched spouse surnames and family book.
 
 ## Children
 
-### [Sidney Houghton](sidney.md) · strong · C006
+### [Sidney Houghton](sidney.md) · strong · [C006](../research/investigations/claims/C006.md)
 
 Book identifies the family. Five Dowell birth entries match the children, including brother Bert W.
 
@@ -44,7 +44,7 @@ Book identifies the family. Five Dowell birth entries match the children, includ
 
 [Investigation Q3](../research/questions.md#q3)
 
-### [Margaret Houghton](bert-child-margaret.md) · reported · C065
+### [Margaret Houghton](bert-child-margaret.md) · reported · [C065](../research/investigations/claims/C065.md)
 
 Child named in the family compilation.
 
@@ -52,7 +52,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Bert W Houghton](bert-child-bert-w.md) · reported · C067
+### [Bert W Houghton](bert-child-bert-w.md) · reported · [C067](../research/investigations/claims/C067.md)
 
 Child named in the family compilation.
 
@@ -60,7 +60,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Leslie Houghton](bert-child-leslie.md) · reported · C069
+### [Leslie Houghton](bert-child-leslie.md) · reported · [C069](../research/investigations/claims/C069.md)
 
 Child named in the family compilation.
 
@@ -68,7 +68,7 @@ Child named in the family compilation.
 
 **Open point**  Reported grouping only. Check the individual entry.
 
-### [Eric Houghton](bert-child-eric.md) · reported · C071
+### [Eric Houghton](bert-child-eric.md) · reported · [C071](../research/investigations/claims/C071.md)
 
 Child named in the family compilation.
 

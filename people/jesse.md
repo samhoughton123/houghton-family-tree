@@ -6,7 +6,7 @@ Bell Inn, born about 1851. Distinct from the later Jesse.
 
 ## Parents
 
-### [William Houghton](jesse-father.md) · reported · C147
+### [William Houghton](jesse-father.md) · reported · [C147](../research/investigations/claims/C147.md)
 
 The book calls Jesse the second son of William and Eliza.
 
@@ -14,7 +14,7 @@ The book calls Jesse the second son of William and Eliza.
 
 ## Marriage
 
-### [Emily Hendly](emily.md) · reported · C148
+### [Emily Hendly](emily.md) · reported · [C148](../research/investigations/claims/C148.md)
 
 Reported 1886 marriage.
 

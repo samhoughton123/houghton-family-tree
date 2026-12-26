@@ -10,7 +10,7 @@ No claim entered in this graph.
 
 ## Marriage
 
-### [Ann Docker](ann-docker.md) · recorded · C056
+### [Ann Docker](ann-docker.md) · recorded · [C056](../research/investigations/claims/C056.md)
 
 Isaac of Maxstoke at Berkswell.
 
@@ -18,7 +18,7 @@ Isaac of Maxstoke at Berkswell.
 
 ## Children
 
-### [Mary Sprag](mary-1771.md) · likely · C057
+### [Mary Sprag](mary-1771.md) · likely · [C057](../research/investigations/claims/C057.md)
 
 First names fit the parents at Maxstoke.
 

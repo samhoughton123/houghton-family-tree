@@ -1,6 +1,6 @@
 # Source catalogue
 
-[Start here](../README.md) · [All source metadata](../data/sources.json) · [Acquisition notes](../research/provenance.md)
+[Start here](../README.md) · [Source manifest](manifest.json) · [Outstanding originals](originals.md) · [Catalogue data](../data/sources.json) · [Acquisition notes](../research/provenance.md)
 
 Each group has an index of Markdown, preserved files and claim/event IDs. A search return can contain unrelated people. Unlinked items are retained for context or future review.
 

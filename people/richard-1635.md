@@ -20,7 +20,7 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-### [Richard Haughton](richard-kinlet.md) · very-weak · C048
+### [Richard Haughton](richard-kinlet.md) · very-weak · [C048](../research/investigations/claims/C048.md)
 
 Separate Richard, kept for comparison. Age fits but no move has been established.
 

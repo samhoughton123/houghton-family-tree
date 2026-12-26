@@ -10,7 +10,7 @@ No claim entered in this graph.
 
 ## Marriage
 
-### [Hannah Houghton](hannah-1736.md) · recorded · C059
+### [Hannah Houghton](hannah-1736.md) · recorded · [C059](../research/investigations/claims/C059.md)
 
 Local surname presence only.
 
