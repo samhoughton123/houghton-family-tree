@@ -4,14 +4,19 @@
 
 | Text | Preserved file | Cited by |
 |---|---|---|
+| [B409D · Selected locations on both sides of the county boundary](b409d-exhall.md) | [`b409d-exhall`](b409d-exhall.txt) | Context |
 | [Badsey with Aldington • Absolam and Mary Houghton](badsey-absolam-1753.md) | [`badsey-absolam-1753`](badsey-absolam-1753.txt) | Context |
 | [Badsey with Aldington • Absolam Houghton burial](badsey-absolam-burial.md) | [`badsey-absolam-burial`](badsey-absolam-burial.txt) | Context |
+| [Badsey Society · five further surname searches](badsey-alternative-spellings.md) | [`badsey-alternative-spellings`](badsey-alternative-spellings.txt) | Context |
 | [Badsey with Aldington • Sarah Darling and John Houghton marriages](badsey-darling-clark.md) | [`badsey-darling-clark`](badsey-darling-clark.txt) | Context |
 | [Badsey with Aldington • Edward Derling and the year change](badsey-derling-1750.md) | [`badsey-derling-1750`](badsey-derling-1750.txt) | Context |
+| [Aldington · Edward Darrill probate entry](badsey-edward-darrill.md) | [`badsey-edward-darrill`](badsey-edward-darrill.txt) | Context |
 | [Badsey with Aldington • Burial descriptions for Richard and Ann’s children](badsey-george-burial.md) | [`badsey-george-burial`](badsey-george-burial.txt) | Context |
 | [Badsey with Aldington • William Howton and Ann Bennett](badsey-howton-bennett.md) | [`badsey-howton-bennett`](badsey-howton-bennett.txt) | Context |
 | [Badsey with Aldington • Burials of John and Richard Houghton](badsey-john-richard.md) | [`badsey-john-richard`](badsey-john-richard.txt) | Context |
 | [Badsey with Aldington • Marriage sequence either side of 1749](badsey-marriage-gap.md) | [`badsey-marriage-gap`](badsey-marriage-gap.txt) | Context |
+| [Badsey · Edward and Martha Darrill memorial](badsey-monument-y8.md) | [`badsey-monument-y8`](badsey-monument-y8.txt) | Context |
+| [Badsey Society · pre-1858 probate list search](badsey-probate-derling.md) | [`badsey-probate-derling`](badsey-probate-derling.txt) | Context |
 | [Badsey with Aldington • Children of Richard and Ann and John and Ann](badsey-two-ann-households.md) | [`badsey-two-ann-households`](badsey-two-ann-households.txt) | Context |
 | [Wickhamford • John Hulborne of Bidford and Anne Stephens](badsey-wickhamford-1720.md) | [`badsey-wickhamford-1720`](badsey-wickhamford-1720.txt) | Context |
 | [Bayton • the petition against Daniell Roberts](bayton-petition-1666.md) | [`bayton-petition-1666`](bayton-petition-1666.txt) | Context |
@@ -19,12 +24,14 @@
 | [Hinton on the Green • one possible Hinton in 1760](bmsgh-hinton-green.md) | [`bmsgh-hinton-green`](bmsgh-hinton-green.txt) | Context |
 | [Ecton, 1723 · Warwick deanery and Worcester archdeaconry](ecton-1723-warwick.md) | [`ecton-1723-warwick`](ecton-1723-warwick.pdf) | Context |
 | [Donington or Priors Salford in the Worcester probate calendar](fry-donington.md) | [`fry-donington`](fry-donington.pdf) | Context |
+| [Mary Haughton · Halesowen marriage, 1769](halesowen-mary-1769.md) | [`halesowen-mary-1769`](halesowen-mary-1769.txt) | Context |
 | [Lloyd, 1788 · a common patron at Salford and Bidford](lloyd-1788-warwick.md) | [`lloyd-1788-warwick`](lloyd-1788-warwick.pdf) | Context |
 | [St Andrew’s, Cleeve Prior • monumental inscriptions I336D](midland-cleeve-i336d.md) | [`midland-cleeve-i336d`](midland-cleeve-i336d.txt) | Context |
 | [Bradley · William Abell and Mary Houghton in print](phillimore-bradley-1767.md) | [`phillimore-bradley-1767`](phillimore-bradley-1767.pdf) | Context |
 | [North and Middle Littleton and Cleeve Prior · Harborne marriages in print](phillimore-harborn.md) | [`phillimore-harborn`](phillimore-harborn.pdf) | Context |
 | [North Piddle · Houghton, Huband and Harburne](phillimore-north-piddle.md) | [`phillimore-north-piddle`](phillimore-north-piddle.pdf) | Context |
 | [Rushock settlement examination • James Dolphin](rushock-dolphin-1803.md) | [`rushock-dolphin-1803`](rushock-dolphin-1803.txt) | Context |
+| [1749 Jas Darling · checking a second marriage index](v990d-jas-darling.md) | [`v990d-jas-darling`](v990d-jas-darling.txt) | Context |
 | [Cleeve Prior • the parish books and Marlcliff](vch-cleeve.md) | [`vch-cleeve`](vch-cleeve.txt) | Context |
 | [Worcestershire Archives • photograph of the Bayton petition](waas-1666-image.md) | [`waas-1666-image`](waas-1666-image.txt) | Context |
 | [Worcestershire Apprentices index · Salford and Bidford checks](waas-apprentices-salford.md) | [`waas-apprentices-salford`](waas-apprentices-salford.txt) | Context |
@@ -45,6 +52,7 @@
 | [WAAS · Worcester Consistory Court · Original probate records by year](waas-consistory-packets.md) | [`waas-consistory-packets`](waas-consistory-packets.txt) | Context |
 | [Worcester · Coughton in a 1701 church court entry](waas-coughton-1701.md) | [`waas-coughton-1701`](waas-coughton-1701.txt) | Context |
 | [Worcestershire · licence and court search results](waas-coughton-search.md) | [`waas-coughton-search`](waas-coughton-search.txt) | Context |
+| [Worcester probate groups · Great Alne, Alcester and Exhall search years](waas-derling-packets.md) | [`waas-derling-packets`](waas-derling-packets.txt) | Context |
 | [Worcestershire · Derling catalogue search audit](waas-derling-search.md) | [`waas-derling-search`](waas-derling-search.txt) | Context |
 | [Worcestershire archive enquiry · request a holding check](waas-enquiry-form.md) | [`waas-enquiry-form`](waas-enquiry-form.txt) | Context |
 | [Fladbury manor court books](waas-fladbury-court.md) | [`waas-fladbury-court`](waas-fladbury-court.txt) | Context |
@@ -74,7 +82,9 @@
 | [Worcestershire • a different reading for the Wickhamford groom?](worbmb-huborne-1720.md) | [`worbmb-huborne-1720`](worbmb-huborne-1720.txt) | Context |
 | [Worcestershire BMB index · Jas Darling, 1749](worbmb-jas-darling.md) | [`worbmb-jas-darling`](worbmb-jas-darling.txt) | Context |
 | [Phillips · Joseph and Jos in the 1750s and 1760s](worbmb-jos-phillips.md) | [`worbmb-jos-phillips`](worbmb-jos-phillips.txt) | Context |
+| [Mary Houghton, Howton and Haughton · alternative marriage leads](worbmb-mary-marriages.md) | [`worbmb-mary-marriages`](worbmb-mary-marriages.txt) | Context |
 | [Worcestershire Marriage Index · Elizabeth Melen and Charles alternatives · 1825–31](worbmb-melen-1825.md) | [`worbmb-melen-1825`](worbmb-melen-1825.txt) | Context |
+| [Worcestershire marriage index · Thos Houghton and Horton comparisons](worbmb-thos-1815.md) | [`worbmb-thos-1815`](worbmb-thos-1815.txt) | Context |
 | [1899 register survey · Alcester deanery](worcester-digest-alcester.md) | [`worcester-digest-alcester`](worcester-digest-alcester.pdf) | Context |
 | [Littleton parish registers · Worcester diocesan survey](worcester-digest-littleton.md) | [`worcester-digest-littleton`](worcester-digest-littleton.pdf) | Context |
 | [E. A. Fry · Worcester wills and administrations, 1601–1652 · selected entries](worcester-early-harborne.md) | [`worcester-early-harborne`](worcester-early-harborne.txt) | Context |

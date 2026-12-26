@@ -79,3 +79,7 @@ Test [Anne Harburn of Bidford](../investigations/arrow-witnesses.md) against thr
 [Thomas at 45](../investigations/tomms-town.md) may have been born about 1795 in a gap between baptisms. The [1869 candidate](../investigations/claims/C209.md) instead implies 1791–92. A third possibility is that he belonged to another family. Test the older man’s death informant, both 1851 households and the 1869 address. [George’s wedding](../investigations/george-hemming.md) tests one father, leaving the grandfather unresolved.
 
 [Mary and Ann](../investigations/mary-or-ann.md) both fit the timeline. Even the father’s forename is unknown if only the 1759 index is used. The [banns comparison](../investigations/arrow-salford.md) limits what can be inferred from missing names.
+
+## Two possible children of the younger Thomas
+
+[George](../investigations/studley-census.md) may be the Studley boy and groom even if the Bidford baptism and Alcester death both describe a different man. A single age error could also explain all four entries. Compare birthplace, informant and wife. [Jane and James](../investigations/jane-summers.md) are a likely pair. A father John, needlemaker, would favour the Ipsley household over Thomas, labourer. A different spouse would overturn the pairing. [The other William marriage in 1702](../investigations/mamble-william.md) offers a separate test of whether two earlier couples shared the same names.

@@ -1,0 +1,16 @@
+PDF leaf	Name	Year field	Place
+1487	Elizabeth Slatter	1864	Salford Priors, St Matthew
+1489	John Slatter	1803	Salford Priors, St Matthew
+1489	John Slatter	1851	Salford Priors, St Matthew
+1490	John Slatter	1852	Salford Priors, St Matthew
+1490	John Slatter	1854	Salford Priors, St Matthew
+1490	John Slatter	1867	Salford Priors, St Matthew
+1490	John Slatter	1867	Salford Priors, St Matthew
+1490	Jonathan Slatter	Blank	Salford Priors, St Matthew
+1490	Jonathan Slatter	1895	Salford Priors, St Matthew
+1490	Lucy Slatter	1852	Salford Priors, St Matthew
+1491	Mary Slatter	1869	Salford Priors, St Matthew
+1492	Sarah Slatter	Blank	Salford Priors, St Matthew
+1492	Sarah Slatter	1815	Salford Priors, St Matthew
+1492	Sarah Slatter	1822	Salford Priors, St Matthew
+1492	Sarah Slatter	1886	Salford Priors, St Matthew

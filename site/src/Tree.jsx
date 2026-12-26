@@ -362,8 +362,8 @@ export default function Tree(props) {
     const area = bounds(group.positions)
     const fit = Math.min((w - 60) / area.w, (h - 178) / area.h, 1.1)
     const important = group.positions[focusRef.current] || group.positions[subject]
-    const compareBrides = mode === 'family' && subject === 'anne-harburn-1734' && w >= 900
-    const full = mode === 'tree' || center || (!all && !compareBrides && (area.w > 1500 || w < 720))
+    const compareFamily = mode === 'family' && ['anne-harburn-1734', 'thomas-bidford-child-thomas'].includes(subject) && w >= 900
+    const full = mode === 'tree' || center || (!all && !compareFamily && (area.w > 1500 || w < 720))
     let scale = all ? fit : full ? Math.min(w / (w < 620 ? 410 : 910), h / 590, 1) : Math.max(fit, 0.5)
     if (mode === 'tree' && !all && !center && w > 720) scale = Math.min(scale, 0.72)
     scale = Math.max(0.055, scale)

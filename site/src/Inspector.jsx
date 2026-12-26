@@ -118,10 +118,13 @@ function PersonSummary({ p, open, showEdge }) {
       <h3>Overview</h3>
       <p>{p.note || 'Known from the relationships below. Further biographical details are still needed.'}</p>
       {!!p.aliases.length && <p className="note">Also recorded as {p.aliases.join(' · ')}</p>}
-      {['thomas-bidford-child-thomas', 'george-1841', 'george-studley-1850', 'george-bidford-1827', 'ann-hemming-1850', 'thomas-studley-1869'].includes(p.id) && (
+      {['thomas-bidford-child-thomas', 'george-1841', 'george-studley-1850', 'george-bidford-1827', 'ann-hemming-1850', 'thomas-studley-1869', 'jane-bidford-1830', 'jane-salford-1853', 'james-summers-1853'].includes(p.id) && (
         <>
           <h3>Tomms Town, Studley</h3>
           <Out className="text-link" href={readable('research/investigations/tomms-town.md')}>Two Thomases, the baptism gap and the deaths</Out>
+          <Out className="text-link" href={readable('research/investigations/studley-census.md')}>George’s age, trade and other candidates</Out>
+          <Out className="text-link" href={readable('research/investigations/jane-summers.md')}>Jane’s likely marriage and the search for her father</Out>
+          <Out className="text-link" href={readable('research/investigations/studley-marriage.md')}>Who married Thomas?</Out>
           <Out className="text-link" href={readable('research/investigations/george-hemming.md')}>George, Ann Hemming and the 1866 death</Out>
         </>
       )}

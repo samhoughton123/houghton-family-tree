@@ -1,0 +1,4 @@
+PDF leaves	Landowner as indexed	Occupier	Parish	Reference
+1375, 2534, 3687	Ann Slatter	Blank	Salford Priors	CR0569/199
+1375, 2534, 3687	John (Junior) Slatter	Blank	Salford Priors	CR0569/199
+1375, 2534, 3687	John (Senior) Slatter	Blank	Salford Priors	CR0569/199

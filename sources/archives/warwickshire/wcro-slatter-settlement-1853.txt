@@ -1,0 +1,2 @@
+Result	Reference	Date	Catalogue title as displayed	Direct record URL
+28	CR3451/9/9/23a-c	1 Jun 1853	Marriage settlement for Jonathan Slatter of Littleton, Worcs & Sarah Slatter of Salford Priors	https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=00328%2FD7%2F25%2F9%2F23

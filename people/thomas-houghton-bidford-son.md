@@ -44,7 +44,19 @@ George’s marriage names his father as Thomas Houghton, labourer. In 1841 a you
 
 [fr-616a911cf493fd642f90ec23 · 28 January 1850, file line 122](../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md) · [wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md)
 
-**Open point**  The older Thomas was 80 and had no occupation listed. The register gives no age for the father and the census gives no relationships. Find the 1851 households and compare the 1869 death informant.
+**Open point**  The older Thomas was 80 and had no occupation listed. The register gives no age for the father and the census gives no relationships. Find the 1851 households and compare the 1869 death informant. Inspect the family and house marks after Thomas, 45, and William, 2, across pages 2–3.
+
+[Investigation Q2](../research/questions.md#q2)
+
+### [Jane Houghton](jane-houghton-bidford-1830.md) · weak · [C212](../research/investigations/claims/C212.md)
+
+The 1830 baptism names Thomas, labourer, and Mary. The 1841 Studley group has matching names and trade. The baptism falls between those of George in Bidford and Helen in Studley.
+
+[fr-685a336e86557483f7a23326 · Entry 690, 3 January 1830](../sources/freereg/entries/fr-685a336e86557483f7a23326.md) · [wap-1124 · Book 10, pp. 2–3](../sources/census/wap-1124.md) · [fr-685a336686557483f7a22f10 · 1827, entry 550](../sources/freereg/entries/fr-685a336686557483f7a22f10.md) · [fr-685adf9b86557483f7e5bd1d · 1832, entry 71](../sources/freereg/entries/fr-685adf9b86557483f7e5bd1d.md)
+
+**Compare** [wap-1124-summers · Book 10, folio 41, p. 2](../sources/census/wap-1124-summers.md)
+
+**Open point**  Other couples could share the names. No move has been demonstrated. The servant Jane in 1841 is at least a year too young. Find the 1853 bride’s father and the couple’s 1851 household.
 
 [Investigation Q2](../research/questions.md#q2)
 

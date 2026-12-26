@@ -20,3 +20,13 @@
 4. Test the [1759 child against the adult](adult-thomas.md) independently before using either branch to extend the pedigree.
 
 No original 1759 entry or surviving 1748 licence allegation or bond has been read. The marriage transcription confirms use of a licence. It does not establish that the papers survive.
+
+## Could the same Thomas have married twice?
+
+Read [Arrow DR0009/4](../../sources/archives/warwickshire/wcro-dr0009-4.md) for the 1756 groom’s marital status. **Bachelor** would weigh heavily against him having married Mary in 1748. **Widower** would leave the first wife’s name open. The [transcript](../../sources/freereg/entries/fr-001.md) reports a mark. Compare only the groom’s own hand on a surviving 1748 allegation, keeping any surety or clerk separate.
+
+Read the [two John entries in 1756 and the John baptism and Ann burial of 1757](../../sources/archives/warwickshire/wcro-salford-1748-72.md) in sequence in [DR0399/2](../../sources/archives/warwickshire/wcro-dr0399-2.md). A named wife Mary still living with the same Thomas after 27 June 1756 would challenge a simple remarriage. A baptism after that date could reflect a much earlier birth. A 1757 burial of the same Ann as wife would exclude her as mother of a child **born** in 1759. A baptism year alone cannot do that. Compare [all three Mary burials](mary-burials.md).
+
+## An alternative family for the later children
+
+The [Wootton Wawen list](../../sources/archives/warwickshire/wcro-wootton-1768-wedding.md) includes a Thomas Houghton marriage in 1768 followed by John in 1769, Sarah in 1771, an unnamed or unread child and Wm in 1773, and Thos in 1775. The 1765 John marriage and 1767 Mary baptism also show earlier activity in that parish. Compare [DR0195/06 marriages and DR0195/04 baptisms](../../sources/guides/midland-warp1230d.md) with Joseph in 1768 and Robert in 1770 at Salford. Do not assign the children by surname or assume the two 1773 lines are separate births.

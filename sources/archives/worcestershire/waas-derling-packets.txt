@@ -1,0 +1,14 @@
+Year	Series and group	WAAS catalogue
+1732	008.7 BA3585/471	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F471
+1732	008.7 BA3585/472	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F472
+1732	008.7 BA3585/473	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F473
+1733	008.7 BA3585/474	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F474
+1733	008.7 BA3585/475	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F475
+1747	008.7 BA3585/502	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F502
+1747	008.7 BA3585/503	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F503
+1748	008.7 BA3585/504	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F504
+1748	008.7 BA3585/505	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F505
+1786	008.7 BA3585/579	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F579
+1786	008.7 BA3585/580	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F580
+1787	008.7 BA3585/581	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F581
+1787	008.7 BA3585/582	https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=3585%2F1%2F2%2F1%2F582

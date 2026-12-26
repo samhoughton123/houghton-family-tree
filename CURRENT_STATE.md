@@ -1,5 +1,9 @@
 # Where the Houghton research stands
 
+**George and Jane** · [George’s trade and age](research/investigations/studley-census.md) favour the Studley groom. His 1841 age conflicts with both the baptism and the possible death. [Jane likely married James Summers](research/investigations/jane-summers.md) in 1853. Her identity as the Bidford child and her link to Thomas, 45, are weak. [A marriage in 1815](research/investigations/studley-marriage.md) needs a bride and parish.
+
+[Mary’s three possible burials](research/investigations/mary-burials.md) leave the 1759 question open. [A 1702 William marriage](research/investigations/mamble-william.md) could separate the early Mamble and Bayton households.
+
 **Tomms Town** · [Thomas, 45](research/investigations/tomms-town.md) was probably [George’s father](research/investigations/claims/C205.md). His own father remains unverified. The 1869 death at 77 would put his birth before the gap between William and Robert. [George, 39, in 1866](research/investigations/george-hemming.md) is a lead. [A second Thomas lived in Bidford](research/investigations/wilkes-hill.md).
 
 **Independent evidence for 1759** · [Neither parent is named in the index](research/investigations/mary-or-ann.md). The 1748 groom’s abode makes Mary Derling worth checking first. [James Cope of Salford](research/investigations/arrow-salford.md) weakens an objection to Ann. [The wedding witnesses](research/investigations/round-stephens.md) may have married in 1760. The proposed [sons](research/investigations/fladbury-ipsley.md) and [burial dates](research/investigations/woodchester.md) of the Arrow groom remain open. [Mary Munk](research/investigations/monk-jennings.md) could help test the Jennings connection.

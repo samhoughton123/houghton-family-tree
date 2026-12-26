@@ -1,0 +1,7 @@
+PDF leaf	Location	Period	Number listed
+4	Aston Cantlow	1826 – 1829	8
+16	Cleeve Prior	1662 – 1837	596
+24	Exhall and Wixford	1759 – 1812	16
+25	Feckenham	1660 – 1837	3796
+32	Inkberrow	1662 – 1837	2360
+41	Morton Bagot	1771 – 1834	14

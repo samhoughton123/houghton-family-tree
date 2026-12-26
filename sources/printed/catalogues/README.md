@@ -12,4 +12,6 @@
 | [Internet Archive metadata • shropshireparish174shro](ia-im174.md) | [`ia-im174`](ia-im174.json) | Context |
 | [Peck’s Circular · Birmingham ironfoundry on Lower Fazeley Street, 1896–97](peck-grice-1896.md) | [`peck-grice-1896`](peck-grice-1896.pdf) | Context |
 | [Robson’s Birmingham and Sheffield directory · the Navigation Inn in 1839](robson-navigation-1839.md) | [`robson-navigation-1839`](robson-navigation-1839.pdf) | Context |
+| [William West · Arrow Mills in 1830](sisam-arrow-1830.md) | [`sisam-arrow-1830`](sisam-arrow-1830.pdf) | Context |
+| [Francis White and Co. · Arrow’s corn miller in 1850](sisam-arrow-1850.md) | [`sisam-arrow-1850`](sisam-arrow-1850.pdf) | Context |
 | [White’s Staffordshire directory · Weston-on-Trent in 1834](white-weston-1834.md) | [`white-weston-1834`](white-weston-1834.pdf) | Context |

@@ -1,0 +1,4 @@
+Book, folio and page | Name | Recorded age | Trade | County flag
+Book 3 Folio 9 Page 12 | George Haughton | 15 | Male Servant | WAR
+Book 10 Folio 5 Page 3 | George Haughton | 13 | Needle Maker | WAR
+Book 22 Folio 17 Page 2 | George Houghton | 25 | Farmer | WAR

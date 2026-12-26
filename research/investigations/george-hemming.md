@@ -1,5 +1,9 @@
 # George Houghton, Ann Hemming and the younger Thomas at Studley
 
+[The 1842 Welford groom and the bachelor of 1850](welford-george.md)
+
+[Compare George’s ages and trade](studley-census.md) · [Jane and James Summers](jane-summers.md) · [Esther and William](esther-houghton.md) · [Thomas and Mary’s wedding](studley-marriage.md) · [Job and Henry](job-houghton.md)
+
 [Did George’s father live in Tomms Town?](tomms-town.md) · [Father assessment](claims/C205.md) · [Census to marriage](claims/C207.md) · [Baptism to census](claims/C208.md)
 
 [Younger Thomas and Mary](studley-younger.md) · [Tomms Town in 1841](../../sources/census/cen-1841-studley.md) · [Studley index comparisons](../../sources/archives/warwickshire/wcro-bmb-george-studley.md)

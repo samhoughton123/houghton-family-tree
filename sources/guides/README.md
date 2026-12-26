@@ -10,6 +10,8 @@
 | [Genea-Musings · release notice for Ancestry collection 63053](ancestry-63053-locator.md) | [`ancestry-63053-locator`](ancestry-63053-locator.txt) | Context |
 | [Warwickshire • Ancestry collection numbers](ancestry-warwick-collections.md) | [`ancestry-warwick-collections`](ancestry-warwick-collections.txt) | Context |
 | [Worcestershire • collection numbers and titles](ancestry-worcester-collections.md) | [`ancestry-worcester-collections`](ancestry-worcester-collections.txt) | Context |
+| [B409D · places relevant to the 1749 Jas Darling search](b409d-badsey-bidford.md) | [`b409d-badsey-bidford`](b409d-badsey-bidford.txt) | Context |
+| [County Asylums · Barnsley Hall Hospital in Bromsgrove](barnsley-opening.md) | [`barnsley-opening`](barnsley-opening.txt) | Context |
 | [Worcester BMSGH · Alderminster, St Mary and Holy Cross](bmsgh-alderminster.md) | [`bmsgh-alderminster`](bmsgh-alderminster.txt) | Context |
 | [Worcester BMSGH • Bayton transcript films](bmsgh-bayton-bt.md) | [`bmsgh-bayton-bt`](bmsgh-bayton-bt.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
 | [Worcester BMSGH · Church Lench, All Saints](bmsgh-church-lench.md) | [`bmsgh-church-lench`](bmsgh-church-lench.txt) | Context |
@@ -28,11 +30,16 @@
 | [Worcester BMSGH • Hartlebury St James register copies](hartlebury-register-guide.md) | [`hartlebury-register-guide`](hartlebury-register-guide.txt) | Context |
 | [Hearth Tax Digital • outstanding county returns](hearth-tax-digital-plans.md) | [`hearth-tax-digital-plans`](hearth-tax-digital-plans.txt) | Context |
 | [Warwickshire • published return and card index](hearth-warwick-1670.md) | [`hearth-warwick-1670`](hearth-warwick-1670.txt) | Context |
+| [1841 • enumerators on families, houses and ages](hunimex-1841-instructions.md) | [`hunimex-1841-instructions`](hunimex-1841-instructions.txt) | [C208](../../research/claims.md#c208) |
+| [1851 • what the household schedule asks](hunimex-1851-form.md) | [`hunimex-1851-form`](hunimex-1851-form.txt) | Context |
+| [Warwickshire • alternative census index](hunimex-1851-war.md) | [`hunimex-1851-war`](hunimex-1851-war.txt) | Context |
 | [Lambeth Palace Library · Marriage Records](lpl-marriage-guide.md) | [`lpl-marriage-guide`](lpl-marriage-guide.txt) | Context |
 | [Midland Ancestors · B408D · Worcestershire Marriage Licences](ma-b408d.md) | [`ma-b408d`](ma-b408d.txt) | Context |
 | [Midland Ancestors · Coughton parish images · WARP1125D](ma-coughton-warp1125d.md) | [`ma-coughton-warp1125d`](ma-coughton-warp1125d.txt) | Context |
 | [Midland Ancestors · WARP606D · Great Alne image set](ma-great-alne-606.md) | [`ma-great-alne-606`](ma-great-alne-606.txt) | Context |
 | [Midland Ancestors · WARP666D · Kinwarton image set](ma-kinwarton-666.md) | [`ma-kinwarton-666`](ma-kinwarton-666.txt) | Context |
+| [Mary at Salford Priors · V987D monumental inscriptions check](mary-salford-v987d.md) | [`mary-salford-v987d`](mary-salford-v987d.txt) | Context |
+| [Mary at Salford Priors · V991D burials check](mary-salford-v991d.md) | [`mary-salford-v991d`](mary-salford-v991d.txt) | Context |
 | [Midland Ancestors · Coventry apprentice index dates](midland-ancestors-apprentices.md) | [`midland-ancestors-apprentices`](midland-ancestors-apprentices.txt) | Context |
 | [Midland Ancestors · Worcestershire wills index dates](midland-ancestors-wills-dates.md) | [`midland-ancestors-wills-dates`](midland-ancestors-wills-dates.txt) | Context |
 | [Midland Ancestors • B409D location list](midland-b409d-coverage.md) | [`midland-b409d-coverage`](midland-b409d-coverage.txt) | [C031](../../research/claims.md#c031), [C032](../../research/claims.md#c032) |
@@ -57,11 +64,14 @@
 | [Morton Bagot register guide](midland-warp1157d.md) | [`midland-warp1157d`](midland-warp1157d.txt) | Context |
 | [Spernall register volumes](midland-warp1187d.md) | [`midland-warp1187d`](midland-warp1187d.txt) | Context |
 | [Studley register volumes](midland-warp1189d.md) | [`midland-warp1189d`](midland-warp1189d.txt) | Context |
+| [Welford • 1842 marriage and related parish volumes](midland-warp1227d.md) | [`midland-warp1227d`](midland-warp1227d.txt) | Context |
 | [Wootton Wawen register volumes](midland-warp1230d.md) | [`midland-warp1230d`](midland-warp1230d.txt) | Context |
+| [Midland Ancestors · other William and John marriage candidates](midland-william-1702.md) | [`midland-william-1702`](midland-william-1702.txt) | Context |
 | [Midland Ancestors · Witton register locators](midland-witton-monks.md) | [`midland-witton-monks`](midland-witton-monks.txt) | [E121](../../research/events.md#e121), [E122](../../research/events.md#e122), [E123](../../research/events.md#e123) |
 | [Midland Ancestors • Worcestershire marriage names in 1723](midland-worbmb-1723.md) | [`midland-worbmb-1723`](midland-worbmb-1723.txt) | [C031](../../research/claims.md#c031), [C032](../../research/claims.md#c032), [E021](../../research/events.md#e021) |
 | [Worcestershire • parish register guide](parishlists.md) | [`parishlists`](parishlists.pdf) | Context |
 | [Salford and Coughton • catalogue checks](salford-archive-checks.md) | [`salford-archive-checks`](salford-archive-checks.txt) | Context |
+| [Alcester registration district • what is included?](ukbmd-alcester-district.md) | [`ukbmd-alcester-district`](ukbmd-alcester-district.txt) | [C211](../../research/claims.md#c211) |
 | [Alcester Baptist membership outside town](vch-alcester-baptists.md) | [`vch-alcester-baptists`](vch-alcester-baptists.txt) | Context |
 | [Victoria County History • Bayton and the 1669 union](vch-bayton-registers.md) | [`vch-bayton-registers`](vch-bayton-registers.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
 | [Victoria County History · the 1683 inscription at Bayton](vch-bayton-tayler-bell.md) | [`vch-bayton-tayler-bell`](vch-bayton-tayler-bell.txt) | Context |

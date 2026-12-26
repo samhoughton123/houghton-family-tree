@@ -1206,6 +1206,34 @@
       "note": "Studley burial indexed in 1869. Age 77 comes from a separate district death index. Match the dates and address.",
       "aliases": [],
       "report_page": null
+    },
+    {
+      "id": "jane-bidford-1830",
+      "name": "Jane Houghton",
+      "profile": "jane-houghton-bidford-1830.md",
+      "note": "Baptised at Bidford to Thomas, labourer, and Mary. No certain identification with the Studley servant or the Salford bride.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "jane-salford-1853",
+      "name": "Jane Houghton",
+      "profile": "jane-houghton-salford-1853.md",
+      "note": "Salford Priors marriage index, 1853. Likely wife of James Summers. Her age and father remain unknown.",
+      "aliases": [
+        "Jane Summers"
+      ],
+      "report_page": null
+    },
+    {
+      "id": "james-summers-1853",
+      "name": "James Summers",
+      "profile": "james-summers-1853.md",
+      "note": "In both the 1853 banns and marriages at Salford Priors. Check whether the groom was a widower before linking to the 1850 Studley marriage.",
+      "aliases": [
+        "James Somers"
+      ],
+      "report_page": null
     }
   ],
   "claims": [
@@ -6493,7 +6521,7 @@
       "object": "george-studley-1850",
       "status": "likely",
       "reason": "George’s marriage names his father as Thomas Houghton, labourer. In 1841 a young needle maker named George lived with Thomas Haughton, 45, agricultural labourer, in Studley. The name, job and locality support this father.",
-      "gap": "The older Thomas was 80 and had no occupation listed. The register gives no age for the father and the census gives no relationships. Find the 1851 households and compare the 1869 death informant.",
+      "gap": "The older Thomas was 80 and had no occupation listed. The register gives no age for the father and the census gives no relationships. Find the 1851 households and compare the 1869 death informant. Inspect the family and house marks after Thomas, 45, and William, 2, across pages 2–3.",
       "evidence": [
         {
           "source": "fr-616a911cf493fd642f90ec23",
@@ -6530,8 +6558,8 @@
       "relation": "possibly_same_as",
       "object": "george-studley-1850",
       "status": "likely",
-      "reason": "Same name allowing the Haughton spelling, same trade and same village. A boy of 13 in 1841 could be of full age in January 1850.",
-      "gap": "Check the couple’s ages, occupations and addresses in 1851. No original census image or precise age from the marriage.",
+      "reason": "Same name allowing the Haughton spelling, same trade and same village. A boy of 13 in 1841 could be of full age in January 1850. He was the only George among 27 recorded needle workers aged 10–14 in Studley.",
+      "gap": "Check the couple’s ages, occupations and addresses in 1851. No original census image or precise age from the marriage. The 15-year-old Great Alne servant could have changed occupations.",
       "evidence": [
         {
           "source": "wap-1124",
@@ -6540,9 +6568,22 @@
         {
           "source": "fr-616a911cf493fd642f90ec23",
           "locator": "28 January 1850, file line 122"
+        },
+        {
+          "source": "wap-1124-trades",
+          "locator": "Book 10, districts 5–8"
+        },
+        {
+          "source": "wap-1124-needle-names",
+          "locator": "George Haughton, district 5"
         }
       ],
-      "counterevidence": [],
+      "counterevidence": [
+        {
+          "source": "wap-1124-great-alne-george",
+          "locator": "Book 3, folios 8–9"
+        }
+      ],
       "question": "Q2"
     },
     {
@@ -6567,6 +6608,10 @@
         {
           "source": "wap-1124",
           "locator": "Book 10, folio 5, pp. 2–3"
+        },
+        {
+          "source": "hunimex-1841-instructions",
+          "locator": "Age and Sex, under 15"
         }
       ],
       "question": "Q2"
@@ -6601,6 +6646,111 @@
         {
           "source": "wap-1126-comparison",
           "locator": "Thomas with Elizabeth at Bidford"
+        }
+      ],
+      "question": "Q2"
+    },
+    {
+      "id": "C210",
+      "subject": "jane-salford-1853",
+      "relation": "married_to",
+      "object": "james-summers-1853",
+      "status": "likely",
+      "reason": "Jane and James share a registration page and both appear in banns and marriages at Salford Priors. A separate marriage settlement pairs the other known man on the page, Jonathan Slatter, with Sarah Slatter.",
+      "gap": "The indexes list names individually. Read the pair in DR0399/11 and DR0399/16. The settlement date is not the date of Jane’s wedding.",
+      "evidence": [
+        {
+          "source": "bmd-jane-alcester-1853",
+          "locator": "Q2 6d/653"
+        },
+        {
+          "source": "bmd-summers-alcester-1853",
+          "locator": "Q2 6d/653"
+        },
+        {
+          "source": "wcro-salford-1853",
+          "locator": "Marriage and banns, H 12177 and S 11499"
+        },
+        {
+          "source": "bmd-slatter-alcester-1853",
+          "locator": "Jonathan, Q2 6d/653"
+        },
+        {
+          "source": "wcro-slatter-settlement-1853",
+          "locator": "CR3451/9/9/23a-c, 1 June 1853"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q2"
+    },
+    {
+      "id": "C211",
+      "subject": "jane-bidford-1830",
+      "relation": "possibly_same_as",
+      "object": "jane-salford-1853",
+      "status": "weak",
+      "reason": "The Bidford child would be at least 23 by the wedding and both places were in the Alcester registration district.",
+      "gap": "No age, father or witnesses in the index. Check the bride’s father and a later birthplace. Another Jane aged five at Ipsley could have been a young bride.",
+      "evidence": [
+        {
+          "source": "fr-685a336e86557483f7a23326",
+          "locator": "Entry 690, 3 January 1830"
+        },
+        {
+          "source": "wcro-salford-1853",
+          "locator": "Marriage and banns, H 12177 and S 11499"
+        },
+        {
+          "source": "bmd-jane-alcester-1853",
+          "locator": "Q2 6d/653"
+        },
+        {
+          "source": "ukbmd-alcester-district",
+          "locator": "Bidford and Salford Priors"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "wap-1124-summers",
+          "locator": "Book 6, p. 21 and book 10, p. 2"
+        },
+        {
+          "source": "wcro-jane-studley",
+          "locator": "1847 and 1851 baptisms"
+        }
+      ],
+      "question": "Q2"
+    },
+    {
+      "id": "C212",
+      "subject": "thomas-bidford-child-thomas",
+      "relation": "parent_of",
+      "object": "jane-bidford-1830",
+      "status": "weak",
+      "reason": "The 1830 baptism names Thomas, labourer, and Mary. The 1841 Studley group has matching names and trade. The baptism falls between those of George in Bidford and Helen in Studley.",
+      "gap": "Other couples could share the names. No move has been demonstrated. The servant Jane in 1841 is at least a year too young. Find the 1853 bride’s father and the couple’s 1851 household.",
+      "evidence": [
+        {
+          "source": "fr-685a336e86557483f7a23326",
+          "locator": "Entry 690, 3 January 1830"
+        },
+        {
+          "source": "wap-1124",
+          "locator": "Book 10, pp. 2–3"
+        },
+        {
+          "source": "fr-685a336686557483f7a22f10",
+          "locator": "1827, entry 550"
+        },
+        {
+          "source": "fr-685adf9b86557483f7e5bd1d",
+          "locator": "1832, entry 71"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "wap-1124-summers",
+          "locator": "Book 10, folio 41, p. 2"
         }
       ],
       "question": "Q2"
@@ -9001,11 +9151,15 @@
       "participants": [
         "george-studley-1850"
       ],
-      "description": "George Houghton, 39, 6d/435. A possible death for the groom. The index has no wife, trade or address.",
+      "description": "George Houghton, 39, 6d/435. A possible death for the groom. The index has no wife, trade or address. A boy aged 13 on 6 June 1841 could be at most 38 by March 1866.",
       "sources": [
         {
           "source": "bmd-alcester-george-1865-66",
           "locator": "1866 Q1"
+        },
+        {
+          "source": "wap-1124",
+          "locator": "George, age 13, book 10, p. 3"
         }
       ]
     },
@@ -9026,6 +9180,55 @@
         {
           "source": "bmd-thomas-alcester-1869-70",
           "locator": "Alcester, 1869 Q3, 6d/340, age 77"
+        }
+      ]
+    },
+    {
+      "id": "E130",
+      "when": "1830-01-03",
+      "kind": "baptism",
+      "where": "St Laurence, Bidford",
+      "participants": [
+        "jane-bidford-1830"
+      ],
+      "description": "Jane, daughter of Thomas, labourer, and Mary of Bidford. Which Thomas is unresolved.",
+      "sources": [
+        {
+          "source": "fr-685a336e86557483f7a23326",
+          "locator": "Entry 690, 3 January 1830"
+        }
+      ]
+    },
+    {
+      "id": "E131",
+      "when": "1853 Q2",
+      "kind": "marriage index",
+      "where": "Salford Priors and Alcester district",
+      "participants": [
+        "jane-salford-1853",
+        "james-summers-1853"
+      ],
+      "description": "Probable pairing from separate banns, parish and civil index names. Exact marriage date unknown.",
+      "sources": [
+        {
+          "source": "bmd-jane-alcester-1853",
+          "locator": "Q2 6d/653"
+        },
+        {
+          "source": "bmd-summers-alcester-1853",
+          "locator": "Q2 6d/653"
+        },
+        {
+          "source": "wcro-salford-1853",
+          "locator": "Marriage and banns, H 12177 and S 11499"
+        },
+        {
+          "source": "bmd-slatter-alcester-1853",
+          "locator": "Jonathan, Q2 6d/653"
+        },
+        {
+          "source": "wcro-slatter-settlement-1853",
+          "locator": "CR3451/9/9/23a-c, 1 June 1853"
         }
       ]
     }

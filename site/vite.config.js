@@ -42,7 +42,8 @@ add('research/questions.md')
 add('reports/salford/parents-1759.pdf')
 add('reports/salford/st-matthew-visit.pdf')
 add('reports/salford/st-matthew-visit.md')
-for (const name of ['tomms-town', 'mary-or-ann', 'arrow-salford', 'round-stephens', 'wilkes-hill', 'george-hemming',
+for (const name of ['welford-george', 'studley-census', 'jane-summers', 'slatter-settlement', 'job-houghton', 'studley-marriage',
+  'esther-houghton', 'mary-burials', 'derling-probate', 'mamble-william', 'tomms-town', 'mary-or-ann', 'arrow-salford', 'round-stephens', 'wilkes-hill', 'george-hemming',
   'monk-jennings', 'woodchester', 'fladbury-ipsley', 'three-anns', 'cleeve-daniels', 'ann-phillips', 'edkins', 'rachel-dofin', 'monk-evidence',
   'salford-names', 'diocesan-returns', 'tibbs-family', 'coughton-followup', 'pitt-family',
   'salford-neighbours', 'lench-salford', 'mamble-1696', 'weethley', 'nancey',
@@ -62,7 +63,8 @@ for (const key of ['cleeve-prior-marriages', 'peck-grice-1896', 'worcester-dioce
   add(catalog[key].markdown)
 }
 // Keep the primary Studley and Arrow comparisons available without a connection.
-for (const name of ['tomms-town', 'george-hemming', 'wilkes-hill', 'mary-or-ann', 'arrow-salford',
+for (const name of ['welford-george', 'studley-census', 'jane-summers', 'slatter-settlement', 'job-houghton', 'studley-marriage',
+  'esther-houghton', 'mary-burials', 'derling-probate', 'mamble-william', 'tomms-town', 'george-hemming', 'wilkes-hill', 'mary-or-ann', 'arrow-salford',
   'round-stephens', 'studley-younger', 'woodchester', 'fladbury-ipsley', 'monk-jennings']) {
   const article = readFileSync(resolve(root, 'research/investigations/' + name + '.md'), 'utf8')
   for (const match of article.matchAll(/\]\(\.\.\/\.\.\/(sources\/[^)#]+\.md)(?:#[^)]*)?\)/g)) {

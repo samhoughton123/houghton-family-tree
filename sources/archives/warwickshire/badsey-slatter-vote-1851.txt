@@ -1,0 +1,2 @@
+Voter	Address	Parliamentary voter	Qualification
+John Slatter	Salford Priors	Yes	Leasehold land - Joseph Jones

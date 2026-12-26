@@ -1,5 +1,7 @@
 # Which Thomas and Mary lived at Studley?
 
+[Compare George’s ages and trade](studley-census.md) · [Jane and James Summers](jane-summers.md) · [Esther and William](esther-houghton.md) · [Thomas and Mary’s wedding](studley-marriage.md) · [Job and Henry](job-houghton.md)
+
 [Test the age gap and two deaths](tomms-town.md) · [George’s possible death in 1866](george-hemming.md) · [The two Elizabeth marriages](wilkes-hill.md)
 
 26 December 2026 · [The older couple](bidford-studley.md) · [C020](claims/C020.md) · [C157](claims/C157.md) · [C158](claims/C158.md)

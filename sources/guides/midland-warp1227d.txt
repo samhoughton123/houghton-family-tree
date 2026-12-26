@@ -1,0 +1,5 @@
+Reference | Register | Listed range
+DR0892/07 | Marriages | 1813–1844
+DR0892/09 | Banns | 1824–1865
+DR0892/04 | Baptisms | 1813–1855
+DR0892/08 | Burials | 1813–1881

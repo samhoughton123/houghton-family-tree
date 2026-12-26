@@ -1,0 +1,11 @@
+Place | Year | Type | Name | PDF leaf
+Welford | 1846 | Baptism | John HOUGHTON | H 12180
+Bidford-on-Avon | 1847 | Baptism | John HOUGHTON | H 12180
+Salford Priors | 1847 | Baptism | George HOUGHTON | H 12172
+Salford Priors | 1847 | Baptism | John HOUGHTON | H 12180
+Salford Priors | 1848 | Baptism | Charles HOUGHTON | H 12163
+Welford | 1848 | Baptism | Charles HOUGHTON | H 12163
+Salford Priors | 1848 | Burial | Caleb John HOUGHTON | H 12162
+Salford Priors | 1848 | Burial | Charles HOUGHTON | H 12163
+Welford | 1848 | Burial | Charles HOUGHTON | H 12163
+Bidford-on-Avon | 1849 | Burial | George HOUGHTON | H 12172

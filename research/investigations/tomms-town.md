@@ -1,5 +1,7 @@
 # Was the younger Thomas in Tomms Town a son of the older Thomas?
 
+[Compare George’s ages and trade](studley-census.md) · [Jane and James Summers](jane-summers.md) · [Esther and William](esther-houghton.md) · [Thomas and Mary’s wedding](studley-marriage.md) · [Job and Henry](job-houghton.md)
+
 [George’s possible 1866 death](george-hemming.md) · [The other Thomas at Bidford](wilkes-hill.md) · [The proposed father of George](claims/C205.md) · [1869 burial identity](claims/C209.md)
 
 26 December 2026 · [The seven possible children](studley-younger.md) · [The older man](adult-thomas.md) · [Father](claims/C138.md) · [Mother](claims/C139.md)

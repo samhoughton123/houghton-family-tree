@@ -1532,5 +1532,60 @@
     "subject": "thomas-bidford-child-thomas",
     "relation": "possibly_same_as",
     "object": "thomas-studley-1869"
+  },
+  {
+    "claim": "C210",
+    "date": "2026-12-26",
+    "session": "2026-12-26-19.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "bmd-jane-alcester-1853",
+      "bmd-summers-alcester-1853",
+      "wcro-salford-1853",
+      "bmd-slatter-alcester-1853",
+      "wcro-slatter-settlement-1853"
+    ],
+    "reason": "Jane and James share a registration page and both appear in banns and marriages at Salford Priors. A separate marriage settlement pairs the other known man on the page, Jonathan Slatter, with Sarah Slatter. The indexes list names individually. Read the pair in DR0399/11 and DR0399/16. The settlement date is not the date of Jane’s wedding.",
+    "subject": "jane-salford-1853",
+    "relation": "married_to",
+    "object": "james-summers-1853"
+  },
+  {
+    "claim": "C211",
+    "date": "2026-12-26",
+    "session": "2026-12-26-19.md",
+    "from": null,
+    "to": "weak",
+    "sources": [
+      "fr-685a336e86557483f7a23326",
+      "wcro-salford-1853",
+      "bmd-jane-alcester-1853",
+      "ukbmd-alcester-district",
+      "wap-1124-summers",
+      "wcro-jane-studley"
+    ],
+    "reason": "The Bidford child would be at least 23 by the wedding and both places were in the Alcester registration district. No age, father or witnesses in the index. Check the bride’s father and a later birthplace. Another Jane aged five at Ipsley could have been a young bride.",
+    "subject": "jane-bidford-1830",
+    "relation": "possibly_same_as",
+    "object": "jane-salford-1853"
+  },
+  {
+    "claim": "C212",
+    "date": "2026-12-26",
+    "session": "2026-12-26-19.md",
+    "from": null,
+    "to": "weak",
+    "sources": [
+      "fr-685a336e86557483f7a23326",
+      "wap-1124",
+      "fr-685a336686557483f7a22f10",
+      "fr-685adf9b86557483f7e5bd1d",
+      "wap-1124-summers"
+    ],
+    "reason": "The 1830 baptism names Thomas, labourer, and Mary. The 1841 Studley group has matching names and trade. The baptism falls between those of George in Bidford and Helen in Studley. Other couples could share the names. No move has been demonstrated. The servant Jane in 1841 is at least a year too young. Find the 1853 bride’s father and the couple’s 1851 household.",
+    "subject": "thomas-bidford-child-thomas",
+    "relation": "parent_of",
+    "object": "jane-bidford-1830"
   }
 ]

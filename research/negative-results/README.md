@@ -120,3 +120,11 @@ The [Coughton checks](../investigations/coughton-licence-1748.md) exclude a trav
 - [Studley](../investigations/george-hemming.md). No secure later household for the needlemaker in the saved returns. A George death aged one cannot be the adult. Two Williams complicate the 1864 marriage.
 - [Arrow and Salford](../investigations/arrow-salford.md). No second index appearance for James Cope in 1761 outside Arrow. The lack of a Salford entry for the 1756 couple is inconclusive. No original showing the 1759 parents recovered.
 - [Woodchester](../investigations/woodchester.md). The alleged 1785 death and 1772 burial remain unverified. [Badsey](../investigations/fladbury-ipsley.md) lacks marriage entries in the relevant interval in the online sequence.
+
+## 26 December 2026 · Studley and Salford
+
+- [Inexact 1851 searches](../investigations/studley-census.md) in Warwickshire and Worcestershire for Thomas Houghton born 1785–1800 and George Houghton born 1822–33 returned no entries in the saved responses. Check coverage before rerunning. Use Haughton, Howton and a household search for Ann in an independent census collection.
+- [1852–54 banns and 1850–52 births](../investigations/jane-summers.md). Neither Slatter was found in the Salford banns under that name. No Jane Houghton birth appeared in the Alcester result. These gaps do not establish a marriage licence or adult baptism. Check the registers and surname variants.
+- [Bitterley comparison](../investigations/mamble-william.md) yielded a correction to Margaret’s wedding year and no matching Thomas. No parentage inferred from a similar surname.
+
+The [1842 Welford comparison](../investigations/welford-george.md) leaves two possible pairings. The shared forename George prevents a match by given name. Check both weddings in DR0892/07.

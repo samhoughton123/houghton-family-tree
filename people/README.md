@@ -150,3 +150,6 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Ann Hemming](ann-hemming-1850.md) | `ann-hemming-1850` | Studley needlemaker. Her father was Thomas Hemming, also a needlemaker. |
 | [George Houghton](george-bidford-1827.md) | `george-bidford-1827` | Baptised at Bidford to Thomas and Mary, 4 February 1827. A boy already baptised then would have been at least 14 in June 1841. |
 | [Thomas Houghton](thomas-studley-1869.md) | `thomas-studley-1869` | Studley burial indexed in 1869. Age 77 comes from a separate district death index. Match the dates and address. |
+| [Jane Houghton](jane-houghton-bidford-1830.md) | `jane-bidford-1830` | Baptised at Bidford to Thomas, labourer, and Mary. No certain identification with the Studley servant or the Salford bride. |
+| [Jane Houghton](jane-houghton-salford-1853.md) | `jane-salford-1853` | Salford Priors marriage index, 1853. Likely wife of James Summers. Her age and father remain unknown. |
+| [James Summers](james-summers-1853.md) | `james-summers-1853` | In both the 1853 banns and marriages at Salford Priors. Check whether the groom was a widower before linking to the 1850 Studley marriage. |

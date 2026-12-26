@@ -1,0 +1,2 @@
+Quarter | Surname | Given | Age | District | Volume | Page
+1853 Q1 | BRADSHAW | George |  | Alcester | 6d | 575

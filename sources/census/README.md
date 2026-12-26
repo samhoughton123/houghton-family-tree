@@ -29,6 +29,10 @@
 | [FreeCEN · 1841 · Wootton Wawen · Wootton Hall](cen-1841-wootton-hall.md) | [`cen-1841-wootton-hall`](cen-1841-wootton-hall.txt) | Context |
 | [FreeCEN · 1841 · Wootton Wawen · Wootton Howton](cen-1841-wootton-howton.md) | [`cen-1841-wootton-howton`](cen-1841-wootton-howton.txt) | Context |
 | [FreeCEN · 1841 · Wootton Wawen · Wootton Joseph](cen-1841-wootton-joseph.md) | [`cen-1841-wootton-joseph`](cen-1841-wootton-joseph.txt) | Context |
+| [1851 • George Houghton • Warwickshire](cen-1851-search-war-george.md) | [`cen-1851-search-war-george`](cen-1851-search-war-george.txt) | Context |
+| [1851 • Thomas Houghton • Warwickshire](cen-1851-search-war-thomas.md) | [`cen-1851-search-war-thomas`](cen-1851-search-war-thomas.txt) | Context |
+| [1851 • George Houghton • Worcestershire](cen-1851-search-wor-george.md) | [`cen-1851-search-wor-george`](cen-1851-search-wor-george.txt) | Context |
+| [1851 • Thomas Houghton • Worcestershire](cen-1851-search-wor-thomas.md) | [`cen-1851-search-wor-thomas`](cen-1851-search-wor-thomas.txt) | Context |
 | [FreeCEN · 1861 · Aston · Deritend William](cen-1861-deritend-william.md) | [`cen-1861-deritend-william`](cen-1861-deritend-william.txt) | Context |
 | [FreeCEN · 1861 · Eckington Thomas](cen-1861-eckington-thomas.md) | [`cen-1861-eckington-thomas`](cen-1861-eckington-thomas.txt) | Context |
 | [FreeCEN • Warwickshire 1861 • George Houghton variants](cen-1861-george-war-search.md) | [`cen-1861-george-war-search`](cen-1861-george-war-search.txt) | Context |
@@ -44,16 +48,28 @@
 | [FreeCEN · 1891 · Aston · Turner Street](cen-1891-turner-street.md) | [`cen-1891-turner-street`](cen-1891-turner-street.txt) | [C010](../../research/claims.md#c010), [C011](../../research/claims.md#c011), [C012](../../research/claims.md#c012), [C098](../../research/claims.md#c098), [C099](../../research/claims.md#c099), [C102](../../research/claims.md#c102), [C103](../../research/claims.md#c103), [C104](../../research/claims.md#c104), [C105](../../research/claims.md#c105), [C106](../../research/claims.md#c106), [C107](../../research/claims.md#c107), [E090](../../research/events.md#e090), [E125](../../research/events.md#e125) |
 | [GENUKI · England and Wales census dates · 1841](genuki-census-1841-date.md) | [`genuki-census-1841-date`](genuki-census-1841-date.txt) | [C157](../../research/claims.md#c157) |
 | [GENUKI · census dates in the Monk comparison](genuki-monk-dates.md) | [`genuki-monk-dates`](genuki-monk-dates.txt) | Context |
-| [Warwickshire Ancestors Project · HO107/1124 · 1841](wap-1124.md) | [`wap-1124`](wap-1124.txt) | [C020](../../research/claims.md#c020), [C138](../../research/claims.md#c138), [C139](../../research/claims.md#c139), [C157](../../research/claims.md#c157), [C158](../../research/claims.md#c158), [C205](../../research/claims.md#c205), [C207](../../research/claims.md#c207), [C208](../../research/claims.md#c208), [C209](../../research/claims.md#c209), [E083](../../research/events.md#e083) |
+| [Warwickshire Ancestors Project · HO107/1124 · 1841](wap-1124.md) | [`wap-1124`](wap-1124.txt) | [C020](../../research/claims.md#c020), [C138](../../research/claims.md#c138), [C139](../../research/claims.md#c139), [C157](../../research/claims.md#c157), [C158](../../research/claims.md#c158), [C205](../../research/claims.md#c205), [C207](../../research/claims.md#c207), [C208](../../research/claims.md#c208), [C209](../../research/claims.md#c209), [C212](../../research/claims.md#c212), [E083](../../research/events.md#e083), [E128](../../research/events.md#e128) |
 | [Warwickshire Ancestors Project · 1841 · Studley district 5 · ages 65 and above](wap-1124-ages.md) | [`wap-1124-ages`](wap-1124-ages.txt) | [C020](../../research/claims.md#c020), [C157](../../research/claims.md#c157) |
 | [Warwickshire Ancestors Project · HO107/1124 · 1841 · Studley servants](wap-1124-comparison.md) | [`wap-1124-comparison`](wap-1124-comparison.txt) | [C157](../../research/claims.md#c157) |
+| [George candidates • HO107/1124 in 1841](wap-1124-georges.md) | [`wap-1124-georges`](wap-1124-georges.txt) | Context |
 | [1841 • Esther Houghton in the Gibbs household](wap-1124-gibbs.md) | [`wap-1124-gibbs`](wap-1124-gibbs.txt) | Context |
-| [Warwickshire Ancestors Project · 1841 · Great Alne · George Haughton](wap-1124-great-alne-george.md) | [`wap-1124-great-alne-george`](wap-1124-great-alne-george.txt) | Context |
+| [Warwickshire Ancestors Project · 1841 · Great Alne · George Haughton](wap-1124-great-alne-george.md) | [`wap-1124-great-alne-george`](wap-1124-great-alne-george.txt) | [C207](../../research/claims.md#c207) |
 | [Studley • servants, the Craner household and the Hemming alternatives](wap-1124-hemming.md) | [`wap-1124-hemming`](wap-1124-hemming.txt) | Context |
+| [Studley • the households between Jane and Henry](wap-1124-jane-henry.md) | [`wap-1124-jane-henry`](wap-1124-jane-henry.txt) | Context |
+| [Studley • George and other young needle workers](wap-1124-needle-names.md) | [`wap-1124-needle-names`](wap-1124-needle-names.txt) | [C207](../../research/claims.md#c207) |
 | [Warwickshire Ancestors Project · 1841 · Eliza Such and the Studley Haughtons](wap-1124-such.md) | [`wap-1124-such`](wap-1124-such.txt) | Context |
+| [1841 • Jane, James and the other needle makers](wap-1124-summers.md) | [`wap-1124-summers`](wap-1124-summers.txt) | [C211](../../research/claims.md#c211), [C212](../../research/claims.md#c212) |
+| [Studley • children aged ten to fourteen by occupation in 1841](wap-1124-trades.md) | [`wap-1124-trades`](wap-1124-trades.txt) | [C207](../../research/claims.md#c207) |
 | [Warwickshire Ancestors Project · HO107/1126 · 1841](wap-1126.md) | [`wap-1126`](wap-1126.txt) | [C014](../../research/claims.md#c014), [C015](../../research/claims.md#c015), [C016](../../research/claims.md#c016), [C112](../../research/claims.md#c112), [C113](../../research/claims.md#c113), [C116](../../research/claims.md#c116), [C117](../../research/claims.md#c117), [C118](../../research/claims.md#c118), [C119](../../research/claims.md#c119), [E084](../../research/events.md#e084) |
 | [Warwickshire Ancestors Project · 1841 · Arrow and Old Stratford · Cooper, Trowton and Houghton](wap-1126-arrow-waterside.md) | [`wap-1126-arrow-waterside`](wap-1126-arrow-waterside.txt) | Context |
 | [Warwickshire Ancestors Project · HO107/1126 · 1841 · Bidford namesakes](wap-1126-comparison.md) | [`wap-1126-comparison`](wap-1126-comparison.txt) | [C209](../../research/claims.md#c209) |
 | [Warwickshire Ancestors Project · HO107/1126 · Tower Hill, Salford and Dunnington · 1841](wap-1126-dunnington.md) | [`wap-1126-dunnington`](wap-1126-dunnington.txt) | Context |
+| [George candidates • HO107/1126 in 1841](wap-1126-georges.md) | [`wap-1126-georges`](wap-1126-georges.txt) | Context |
+| [Warwickshire Ancestors Project · HO107/1126 · 1841 · Aston and Exhall](wap-1126-horton.md) | [`wap-1126-horton`](wap-1126-horton.txt) | Context |
+| [Warwickshire Ancestors Project · two miller households in 1841](wap-1126-millers.md) | [`wap-1126-millers`](wap-1126-millers.txt) | Context |
 | [Warwickshire Ancestors Project · 1841 · Aston Cantlow and Arrow comparisons](wap-1126-nancey.md) | [`wap-1126-nancey`](wap-1126-nancey.txt) | Context |
+| [1841 • two farmers named John Slatter](wap-1126-slatters.md) | [`wap-1126-slatters`](wap-1126-slatters.txt) | Context |
 | [Warwickshire Ancestors Project · Bidford and Exhall, 1841](wap-1126-wilkes.md) | [`wap-1126-wilkes`](wap-1126-wilkes.txt) | Context |
+| [1841 • Hockly and Lady Lane, Tanworth](wap-1134-hockly.md) | [`wap-1134-hockly`](wap-1134-hockly.txt) | Context |
+| [1861 • the Alcester pieces](wap-1861-alcester-pieces.md) | [`wap-1861-alcester-pieces`](wap-1861-alcester-pieces.txt) | Context |
+| [Warwickshire • 1861 index status](wap-1861-check.md) | [`wap-1861-check`](wap-1861-check.txt) | Context |

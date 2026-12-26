@@ -1,0 +1,16 @@
+Place | Year | Type | Name | PDF leaf
+Welford | 1823 | Baptism | Harriet TREADGOLD | T 4840
+Welford | 1842 | Banns | Hannah BENNETT | B 5862
+Welford | 1842 | Banns | Richard BOYCE | B 10792
+Welford | 1842 | Banns | Ann FLETCHER | F 2940
+Welford | 1842 | Banns | George HOUGHTON | H 12172
+Welford | 1842 | Banns | George MARSHALL | M 2122
+Welford | 1842 | Banns | Richard PLUMB | P 5293
+Welford | 1842 | Banns | Amelia SANFORD | S 928
+Welford | 1842 | Banns | Mary Ann SMITH | S 7124
+Welford | 1842 | Banns | Joseph STANLEY | S 9618
+Welford | 1842 | Banns | Harriett TREDGOLD | T 4917
+Welford | 1842 | Marriage | George HOUGHTON | H 12172
+Welford | 1842 | Marriage | George MARSHALL | M 2122
+Welford | 1842 | Marriage | Amelia SANDFORD | S 848
+Welford | 1842 | Marriage | Harriet TREADGOLD | T 4840

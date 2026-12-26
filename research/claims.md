@@ -2720,7 +2720,7 @@ George’s marriage names his father as Thomas Houghton, labourer. In 1841 a you
 
 [fr-616a911cf493fd642f90ec23 · 28 January 1850, file line 122](../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md) · [wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md)
 
-The older Thomas was 80 and had no occupation listed. The register gives no age for the father and the census gives no relationships. Find the 1851 households and compare the 1869 death informant.
+The older Thomas was 80 and had no occupation listed. The register gives no age for the father and the census gives no relationships. Find the 1851 households and compare the 1869 death informant. Inspect the family and house marks after Thomas, 45, and William, 2, across pages 2–3.
 
 [Investigation Q2](questions.md#q2)
 
@@ -2744,11 +2744,13 @@ Both were of full age. The entry gives neither exact age nor birthplace.
 
 [George Haughton](../people/george-1841.md) (`george-1841`) may be the same person as [George Houghton](../people/george-studley-1850.md) (`george-studley-1850`) · **likely**
 
-Same name allowing the Haughton spelling, same trade and same village. A boy of 13 in 1841 could be of full age in January 1850.
+Same name allowing the Haughton spelling, same trade and same village. A boy of 13 in 1841 could be of full age in January 1850. He was the only George among 27 recorded needle workers aged 10–14 in Studley.
 
-[wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md) · [fr-616a911cf493fd642f90ec23 · 28 January 1850, file line 122](../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md)
+[wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md) · [fr-616a911cf493fd642f90ec23 · 28 January 1850, file line 122](../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md) · [wap-1124-trades · Book 10, districts 5–8](../sources/census/wap-1124-trades.md) · [wap-1124-needle-names · George Haughton, district 5](../sources/census/wap-1124-needle-names.md)
 
-Check the couple’s ages, occupations and addresses in 1851. No original census image or precise age from the marriage.
+**Compare** [wap-1124-great-alne-george · Book 3, folios 8–9](../sources/census/wap-1124-great-alne-george.md)
+
+Check the couple’s ages, occupations and addresses in 1851. No original census image or precise age from the marriage. The 15-year-old Great Alne servant could have changed occupations.
 
 [Investigation Q2](questions.md#q2)
 
@@ -2762,7 +2764,7 @@ The Bidford baptism names Thomas, labourer, and Mary. These names occur in the S
 
 [fr-685a336686557483f7a22f10 · Entry 550](../sources/freereg/entries/fr-685a336686557483f7a22f10.md) · [cen-1841-studley · Household names and occupations](../sources/census/cen-1841-studley.md)
 
-**Compare** [wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md)
+**Compare** [wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md) · [hunimex-1841-instructions · Age and Sex, under 15](../sources/guides/hunimex-1841-instructions.md)
 
 The baptised boy would be at least 14 by 6 June 1841. Adult rounding does not explain an age of 13. Find a later birthplace before joining the records.
 
@@ -2781,5 +2783,51 @@ The Studley burial is local. A separate Alcester registration at 77 could fit a 
 **Compare** [fr-60c77486f493fd4a80b2c53f · Another Thomas, Bidford, 1870](../sources/freereg/entries/fr-60c77486f493fd4a80b2c53f.md) · [wap-1126-comparison · Thomas with Elizabeth at Bidford](../sources/census/wap-1126-comparison.md)
 
 The burial index has no age. Compare abode, age, job and informant with 6d/340. The separate 1870 death and Bidford family require their own checks.
+
+[Investigation Q2](questions.md#q2)
+
+## C210
+
+[Relationship file](investigations/claims/C210.md)
+
+[Jane Houghton](../people/jane-houghton-salford-1853.md) (`jane-salford-1853`) married [James Summers](../people/james-summers-1853.md) (`james-summers-1853`) · **likely**
+
+Jane and James share a registration page and both appear in banns and marriages at Salford Priors. A separate marriage settlement pairs the other known man on the page, Jonathan Slatter, with Sarah Slatter.
+
+[bmd-jane-alcester-1853 · Q2 6d/653](../sources/civil/bmd-jane-alcester-1853.md) · [bmd-summers-alcester-1853 · Q2 6d/653](../sources/civil/bmd-summers-alcester-1853.md) · [wcro-salford-1853 · Marriage and banns, H 12177 and S 11499](../sources/archives/warwickshire/wcro-salford-1853.md) · [bmd-slatter-alcester-1853 · Jonathan, Q2 6d/653](../sources/civil/bmd-slatter-alcester-1853.md) · [wcro-slatter-settlement-1853 · CR3451/9/9/23a-c, 1 June 1853](../sources/archives/warwickshire/wcro-slatter-settlement-1853.md)
+
+The indexes list names individually. Read the pair in DR0399/11 and DR0399/16. The settlement date is not the date of Jane’s wedding.
+
+[Investigation Q2](questions.md#q2)
+
+## C211
+
+[Relationship file](investigations/claims/C211.md)
+
+[Jane Houghton](../people/jane-houghton-bidford-1830.md) (`jane-bidford-1830`) may be the same person as [Jane Houghton](../people/jane-houghton-salford-1853.md) (`jane-salford-1853`) · **weak**
+
+The Bidford child would be at least 23 by the wedding and both places were in the Alcester registration district.
+
+[fr-685a336e86557483f7a23326 · Entry 690, 3 January 1830](../sources/freereg/entries/fr-685a336e86557483f7a23326.md) · [wcro-salford-1853 · Marriage and banns, H 12177 and S 11499](../sources/archives/warwickshire/wcro-salford-1853.md) · [bmd-jane-alcester-1853 · Q2 6d/653](../sources/civil/bmd-jane-alcester-1853.md) · [ukbmd-alcester-district · Bidford and Salford Priors](../sources/guides/ukbmd-alcester-district.md)
+
+**Compare** [wap-1124-summers · Book 6, p. 21 and book 10, p. 2](../sources/census/wap-1124-summers.md) · [wcro-jane-studley · 1847 and 1851 baptisms](../sources/archives/warwickshire/wcro-jane-studley.md)
+
+No age, father or witnesses in the index. Check the bride’s father and a later birthplace. Another Jane aged five at Ipsley could have been a young bride.
+
+[Investigation Q2](questions.md#q2)
+
+## C212
+
+[Relationship file](investigations/claims/C212.md)
+
+[Thomas Houghton](../people/thomas-houghton-bidford-son.md) (`thomas-bidford-child-thomas`) is a parent of [Jane Houghton](../people/jane-houghton-bidford-1830.md) (`jane-bidford-1830`) · **weak**
+
+The 1830 baptism names Thomas, labourer, and Mary. The 1841 Studley group has matching names and trade. The baptism falls between those of George in Bidford and Helen in Studley.
+
+[fr-685a336e86557483f7a23326 · Entry 690, 3 January 1830](../sources/freereg/entries/fr-685a336e86557483f7a23326.md) · [wap-1124 · Book 10, pp. 2–3](../sources/census/wap-1124.md) · [fr-685a336686557483f7a22f10 · 1827, entry 550](../sources/freereg/entries/fr-685a336686557483f7a22f10.md) · [fr-685adf9b86557483f7e5bd1d · 1832, entry 71](../sources/freereg/entries/fr-685adf9b86557483f7e5bd1d.md)
+
+**Compare** [wap-1124-summers · Book 10, folio 41, p. 2](../sources/census/wap-1124-summers.md)
+
+Other couples could share the names. No move has been demonstrated. The servant Jane in 1841 is at least a year too young. Find the 1853 bride’s father and the couple’s 1851 household.
 
 [Investigation Q2](questions.md#q2)

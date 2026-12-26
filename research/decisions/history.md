@@ -4,6 +4,30 @@
 
 The baseline records the assessments in revision c7c570d. The original tree and investigation log preserve the context for judgments that predate this ledger.
 
+## 2026-12-26 · [C212](../investigations/claims/C212.md)
+
+**new → weak** · [Handover](../../sessions/2026-12-26-19.md)
+
+The 1830 baptism names Thomas, labourer, and Mary. The 1841 Studley group has matching names and trade. The baptism falls between those of George in Bidford and Helen in Studley. Other couples could share the names. No move has been demonstrated. The servant Jane in 1841 is at least a year too young. Find the 1853 bride’s father and the couple’s 1851 household.
+
+[fr-685a336e86557483f7a23326](../../sources/freereg/entries/fr-685a336e86557483f7a23326.md) · [wap-1124](../../sources/census/wap-1124.md) · [fr-685a336686557483f7a22f10](../../sources/freereg/entries/fr-685a336686557483f7a22f10.md) · [fr-685adf9b86557483f7e5bd1d](../../sources/freereg/entries/fr-685adf9b86557483f7e5bd1d.md) · [wap-1124-summers](../../sources/census/wap-1124-summers.md)
+
+## 2026-12-26 · [C211](../investigations/claims/C211.md)
+
+**new → weak** · [Handover](../../sessions/2026-12-26-19.md)
+
+The Bidford child would be at least 23 by the wedding and both places were in the Alcester registration district. No age, father or witnesses in the index. Check the bride’s father and a later birthplace. Another Jane aged five at Ipsley could have been a young bride.
+
+[fr-685a336e86557483f7a23326](../../sources/freereg/entries/fr-685a336e86557483f7a23326.md) · [wcro-salford-1853](../../sources/archives/warwickshire/wcro-salford-1853.md) · [bmd-jane-alcester-1853](../../sources/civil/bmd-jane-alcester-1853.md) · [ukbmd-alcester-district](../../sources/guides/ukbmd-alcester-district.md) · [wap-1124-summers](../../sources/census/wap-1124-summers.md) · [wcro-jane-studley](../../sources/archives/warwickshire/wcro-jane-studley.md)
+
+## 2026-12-26 · [C210](../investigations/claims/C210.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-19.md)
+
+Jane and James share a registration page and both appear in banns and marriages at Salford Priors. A separate marriage settlement pairs the other known man on the page, Jonathan Slatter, with Sarah Slatter. The indexes list names individually. Read the pair in DR0399/11 and DR0399/16. The settlement date is not the date of Jane’s wedding.
+
+[bmd-jane-alcester-1853](../../sources/civil/bmd-jane-alcester-1853.md) · [bmd-summers-alcester-1853](../../sources/civil/bmd-summers-alcester-1853.md) · [wcro-salford-1853](../../sources/archives/warwickshire/wcro-salford-1853.md) · [bmd-slatter-alcester-1853](../../sources/civil/bmd-slatter-alcester-1853.md) · [wcro-slatter-settlement-1853](../../sources/archives/warwickshire/wcro-slatter-settlement-1853.md)
+
 ## 2026-12-26 · [C209](../investigations/claims/C209.md)
 
 **new → unproven** · [Handover](../../sessions/2026-12-26-18.md)

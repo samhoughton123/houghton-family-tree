@@ -84,9 +84,11 @@ function wholeTree() {
   place('elizabeth-jennings', 12.26, 9)
   row(10, 6.36, 'george-1841', 'george-studley-1850', 'ann-hemming-1850')
   place('george-bidford-1827', 6.36, 11)
-  row(10, 9.9, 'richard-booden', 'anna')
-  place('robert-monk', 12.26, 10)
-  row(11, 9.9, 'dowell', 'ellen')
+  place('jane-bidford-1830', 9.9, 10)
+  row(11, 8.72, 'james-summers-1853', 'jane-salford-1853')
+  row(10, 11.08, 'richard-booden', 'anna')
+  place('robert-monk', 13.44, 10)
+  row(11, 11.08, 'dowell', 'ellen')
   place('sam', -0.6, 15)
   row(10, -8.85, 'jesse-father', 'eliza-edkins')
   row(11, -8.05, 'jesse', 'emily')
@@ -156,7 +158,8 @@ function family(focus) {
   if (focus === 'thomas-bidford-child-thomas') {
     row(['thomas-bidford', 'mary-spragg'], 0, -1, 350)
     row([focus, 'thomas-studley-1869'], 175, 0, 350)
-    row(['george-bidford-1827', 'george-1841', 'george-studley-1850', 'ann-hemming-1850'], -175, 1, 350)
+    row(['george-bidford-1827', 'george-1841', 'george-studley-1850', 'ann-hemming-1850', 'jane-bidford-1830'], -80, 1, 320)
+    row(['james-summers-1853', 'jane-salford-1853'], 400, 2, 320)
   } else if (focus === 'anne-harburn-1734') {
     // One baptism, three identity tests. Each proposed bride remains next to
     // the spouse actually named in that marriage entry.

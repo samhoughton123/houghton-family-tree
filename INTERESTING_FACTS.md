@@ -197,6 +197,26 @@ At their wedding on 28 January 1850, [George Houghton](people/george-studley-185
 
 **Read the evidence** · [The two census pages](sources/census/wap-1124.md) · [Wedding](sources/freereg/entries/fr-616a911cf493fd642f90ec23.md) · [George and Ann](research/investigations/george-hemming.md)
 
+## The children making needles
+
+**1841 · Studley · Census transcription · F018**
+
+[George Haughton](people/george-1841.md) was one of 27 children aged ten to fourteen recorded in Studley’s needle trades. One child drilled needles and another pointed them. Of the 219 children in that age range, six were called George. Only this George worked in a recorded needle trade.
+
+**Worth checking.** Jobs may be missing. A blank occupation says little about how a child spent the day.
+
+**Read the evidence** · [Names](sources/census/wap-1124-needle-names.md) · [District counts](sources/census/wap-1124-trades.md) · [Age and marriage comparison](research/investigations/studley-census.md)
+
+## Who carved the memorials
+
+**Nineteenth century and undated · Bidford and Salford Priors · Census and inscription index · F019**
+
+Houghton appears in the St Matthew’s inscription list twice over, among the surnames and under masons. In 1841 Henry Houghton, 20, was recorded as a mason’s apprentice at Bidford.
+
+**Worth checking.** The surname alone cannot identify the carver. Look for a signed memorial on fiche I211 and compare dates with Henry’s working life.
+
+**Read the evidence** · [Masons at St Matthew’s](sources/archives/warwickshire/hunimex-houghton-masons.md) · [Henry in 1841](sources/census/wap-1126-wilkes.md) · [Henry and Job](research/investigations/job-houghton.md)
+
 ## Add a story
 
 Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
@@ -204,7 +224,7 @@ Give each new story the next unused F-number and a short heading. Insert it abov
 ~~~~text
 ## A short title
 
-**Year or period · Place · Source type · F018**
+**Year or period · Place · Source type · F020**
 
 Tell the story in a few sentences. Link each person to their profile if one exists.
 

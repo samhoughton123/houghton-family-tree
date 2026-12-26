@@ -1,0 +1,4 @@
+Book, folio and page | Name | Recorded age | Trade | County flag
+Book 4 Folio 14 Page 21 | George Houghton | 9 | — | WAR
+Book 4 Folio 25 Page 4 | George Houton | 82 | Ag Lab | WAR
+Book 7 Folio 5 Page 9 | George Horting | 20 | Male Servant | Not in county

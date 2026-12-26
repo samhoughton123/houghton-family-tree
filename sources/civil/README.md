@@ -86,8 +86,10 @@
 | [FreeBMD • sq=1 · start=1883 · end=1950 · type=Deaths · given=George E · eq=4 · surname=Houghton](bmd-geord.md) | [`bmd-geord`](bmd-geord.html.txt) | Context |
 | [FreeBMD • start=1932 · type=Births · sq=1 · eq=4 · end=1965 · given=Michael · districtid=744 · surname=Houghton](bmd-get.md) | [`bmd-get`](bmd-get.html.txt) | Context |
 | [FreeBMD • start=1880 · given=Harry · eq=4 · surname=Houghton · end=1881 · type=Births · sq=1](bmd-ha.md) | [`bmd-ha`](bmd-ha.html.txt) | Context |
-| [FreeBMD · Marriage index · Jane Alcester 1853](bmd-jane-alcester-1853.md) | [`bmd-jane-alcester-1853`](bmd-jane-alcester-1853.txt) | Context |
+| [FreeBMD · Marriage index · Jane Alcester 1853](bmd-jane-alcester-1853.md) | [`bmd-jane-alcester-1853`](bmd-jane-alcester-1853.txt) | [C210](../../research/claims.md#c210), [C211](../../research/claims.md#c211), [E131](../../research/events.md#e131) |
+| [Jane Houghton • Alcester birth search 1850–52](bmd-jane-birth-search.md) | [`bmd-jane-birth-search`](bmd-jane-birth-search.txt) | Context |
 | [FreeBMD • type=Marriages · surname=Houghton · given=Jesse · start=1885 · end=1887 · sq=1 · eq=4](bmd-jesse-marriage.md) | [`bmd-jesse-marriage`](bmd-jesse-marriage.txt) | Context |
+| [FreeBMD · Job, Charlotte and Mary Houghton death candidates](bmd-job-alcester.md) | [`bmd-job-alcester`](bmd-job-alcester.txt) | Context |
 | [FreeBMD • end=1884 · start=1862 · districtid=428 · districtid=743 · districtid=872 · eq=4 · sq=1 · type=Births · surname=Houghton](bmd-kids.md) | [`bmd-kids`](bmd-kids.html.txt) | [E125](../../research/events.md#e125) |
 | [FreeBMD · Birmingham · L\*s\*mor\* births · 1861–65](bmd-lismore-births-birmingham.md) | [`bmd-lismore-births-birmingham`](bmd-lismore-births-birmingham.txt) | Context |
 | [FreeBMD · Birmingham · L\*s\*m\*r\* deaths · 1837–1890](bmd-lissemore-birmingham.md) | [`bmd-lissemore-birmingham`](bmd-lissemore-birmingham.txt) | Context |
@@ -119,12 +121,17 @@
 | [FreeBMD • type=Births · sq=1 · given=Robert · surname=Houghton · end=1872 · start=1872 · eq=4](bmd-rb.md) | [`bmd-rb`](bmd-rb.html.txt) | [C011](../../research/claims.md#c011), [C012](../../research/claims.md#c012), [E049](../../research/events.md#e049) |
 | [FreeBMD • end=1936 · eq=4 · start=1912 · given=Robert · sq=1 · surname=Houghton · type=Marriages](bmd-rma.md) | [`bmd-rma`](bmd-rma.html.txt) | Context |
 | [FreeBMD • eq=4 · sq=1 · given=Robert · type=Marriages · surname=Houghton · start=1890 · end=1911](bmd-rmidx.md) | [`bmd-rmidx`](bmd-rmidx.html.txt) | Context |
+| [Alcester district • Charles Beman • 1853 marriage index](bmd-salford-beman-1853.md) | [`bmd-salford-beman-1853`](bmd-salford-beman-1853.txt) | Context |
+| [Alcester district • George Bradshaw • 1853 marriage index](bmd-salford-bradshaw-1853.md) | [`bmd-salford-bradshaw-1853`](bmd-salford-bradshaw-1853.txt) | Context |
+| [Alcester district • Ann Burrows • 1853 marriage index](bmd-salford-burrows-1853.md) | [`bmd-salford-burrows-1853`](bmd-salford-burrows-1853.txt) | Context |
+| [Alcester district • Joseph Perkins • 1853 marriage index](bmd-salford-perkins-1853.md) | [`bmd-salford-perkins-1853`](bmd-salford-perkins-1853.txt) | Context |
+| [Alcester district • Susan Stanley • 1853 marriage index](bmd-salford-stanley-1853.md) | [`bmd-salford-stanley-1853`](bmd-salford-stanley-1853.txt) | Context |
 | [FreeBMD • type=Deaths · start=1969 · end=1999 · given=Sidney · surname=Houghton · eq=4 · sq=1](bmd-sdm.md) | [`bmd-sdm`](bmd-sdm.html.txt) | Context |
 | [FreeBMD • eq=4 · surname=Houghton · sq=1 · end=1960 · given=Sidney · type=Births · start=1915](bmd-si.md) | [`bmd-si`](bmd-si.html.txt) | Context |
-| [FreeBMD · Marriage index · Slatter Alcester 1853](bmd-slatter-alcester-1853.md) | [`bmd-slatter-alcester-1853`](bmd-slatter-alcester-1853.txt) | Context |
+| [FreeBMD · Marriage index · Slatter Alcester 1853](bmd-slatter-alcester-1853.md) | [`bmd-slatter-alcester-1853`](bmd-slatter-alcester-1853.txt) | [C210](../../research/claims.md#c210), [E131](../../research/events.md#e131) |
 | [FreeBMD • surname=Houghton · start=1950 · given=Sidney M · end=1999 · eq=4 · sq=1 · type=Marriages](bmd-sm.md) | [`bmd-sm`](bmd-sm.html.txt) | [C004](../../research/claims.md#c004), [E060](../../research/events.md#e060) |
 | [FreeBMD • eq=4 · type=Births · sq=1 · surname=Houghton · start=1895 · districtid=241 · end=1920](bmd-sol.md) | [`bmd-sol`](bmd-sol.html.txt) | Context |
-| [FreeBMD · Marriage index · Summers Alcester 1853](bmd-summers-alcester-1853.md) | [`bmd-summers-alcester-1853`](bmd-summers-alcester-1853.txt) | Context |
+| [FreeBMD · Marriage index · Summers Alcester 1853](bmd-summers-alcester-1853.md) | [`bmd-summers-alcester-1853`](bmd-summers-alcester-1853.txt) | [C210](../../research/claims.md#c210), [E131](../../research/events.md#e131) |
 | [FreeBMD • start=1915 · sq=1 · surname=Houghton · type=Births · given=Sydney · eq=4 · end=1960](bmd-syd.md) | [`bmd-syd`](bmd-syd.html.txt) | Context |
 | [FreeBMD • type=Deaths · surname=Houghton · given=Thomas · start=1841 · end=1843 · sq=1 · eq=4 · districtid=396](bmd-thomas-alcester.md) | [`bmd-thomas-alcester`](bmd-thomas-alcester.txt) | [C157](../../research/claims.md#c157), [E075](../../research/events.md#e075) |
 | [FreeBMD · Death index · Thomas Alcester 1869 70](bmd-thomas-alcester-1869-70.md) | [`bmd-thomas-alcester-1869-70`](bmd-thomas-alcester-1869-70.txt) | [C138](../../research/claims.md#c138), [C139](../../research/claims.md#c139), [C157](../../research/claims.md#c157), [C209](../../research/claims.md#c209), [E129](../../research/events.md#e129) |

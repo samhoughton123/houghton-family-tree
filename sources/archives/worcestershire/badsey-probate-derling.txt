@@ -1,0 +1,5 @@
+List	Rows	Source
+Badsey and Aldington 1	100	https://www.badseysociety.uk/wills/probate-records-pre-1858/badsey-and-aldington
+Badsey and Aldington 2	100	https://www.badseysociety.uk/wills/probate-records-pre-1858/badsey-and-aldington?page=1
+Badsey and Aldington 3	74	https://www.badseysociety.uk/wills/probate-records-pre-1858/badsey-and-aldington?page=2
+Wickhamford	89	https://www.badseysociety.uk/wills/probate-records-pre-1858/wickhamford

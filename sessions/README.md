@@ -2,7 +2,8 @@
 
 [Next steps](../NEXT_STEPS.md) · [Template](TEMPLATE.md) · [Log](../research/log.md)
 
-- **Latest** · [26 December 2026 · Tomms Town, the two Georges and the Arrow banns](2026-12-26-18.md)
+- **Latest** · [26 December 2026 · George, Jane and the other possible children](2026-12-26-19.md)
+- [26 December 2026 · Tomms Town, the two Georges and the Arrow banns](2026-12-26-18.md)
 - [26 December 2026 · Anne Harburn, the competing brides and surviving households](2026-12-26-17.md)
 - [26 December 2026 · Two Charles households and the proposed parents of John](2026-12-26-16.md)
 - [26 December 2026 · The Angel court record, Ann and the two parish books](2026-12-26-15.md)

@@ -133,3 +133,9 @@ Mapped the Bidford baptisms and three possible adult identities. Checked 16 wedd
 [Handover](../sessions/2026-12-26-18.md) · [Thomas, 45](investigations/tomms-town.md) · [George and Ann](investigations/george-hemming.md) · [Mary or Ann](investigations/mary-or-ann.md) · [James Cope](investigations/arrow-salford.md)
 
 Compared 91 baptism rows in the three intervening years and identified two separate death leads for the Studley men. Added five relationship tests and the two William households. Checked missing parish fields at 29 Arrow weddings, compared the Stephens family and tested the Elizabeth, Jennings, Ipsley, Fladbury and Woodchester claims.
+
+## 26 December 2026 · The Studley children and Jane’s marriage
+
+[Handover](../sessions/2026-12-26-19.md) · [George](investigations/studley-census.md) · [Jane](investigations/jane-summers.md) · [Mary](investigations/mary-burials.md) · [William](investigations/mamble-william.md)
+
+Compared the ages and work of 219 children with two census pieces and tested a possible father against a wedding. Compared 24 Salford index entries with a Slatter settlement. Added three claims without merging either Jane. Reviewed the competing Esther, Job and Derling families and corrected a Bitterley date against the printed page.

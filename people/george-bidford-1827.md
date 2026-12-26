@@ -24,7 +24,7 @@ The Bidford baptism names Thomas, labourer, and Mary. These names occur in the S
 
 [fr-685a336686557483f7a22f10 · Entry 550](../sources/freereg/entries/fr-685a336686557483f7a22f10.md) · [cen-1841-studley · Household names and occupations](../sources/census/cen-1841-studley.md)
 
-**Compare** [wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md)
+**Compare** [wap-1124 · Book 10, folio 5, pp. 2–3](../sources/census/wap-1124.md) · [hunimex-1841-instructions · Age and Sex, under 15](../sources/guides/hunimex-1841-instructions.md)
 
 **Open point**  The baptised boy would be at least 14 by 6 June 1841. Adult rounding does not explain an age of 13. Find a later birthplace before joining the records.
 

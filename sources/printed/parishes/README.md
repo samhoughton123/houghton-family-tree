@@ -5,6 +5,8 @@
 | Text | Preserved file | Cited by |
 |---|---|---|
 | [Sodington and Coughton · the Blount and Throckmorton licence reference](baronetage-blount-throckmorton.md) | [`baronetage-blount-throckmorton`](baronetage-blount-throckmorton.pdf) | Context |
+| [Bitterley · Margaret Houghton and William Corbet](bitterley-corbet.md) | [`bitterley-corbet`](bitterley-corbet.pdf) | Context |
+| [Bitterley · Richard and Elizabeth Loughton](bitterley-loughton.md) | [`bitterley-loughton`](bitterley-loughton.pdf) | Context |
 | [Chelmarsh · the Walls of Sutton and Margaret Horton](chelmarsh-wall-horton.md) | [`chelmarsh-wall-horton`](chelmarsh-wall-horton.pdf) | Context |
 | [Cleeve Prior • marriages on both sides of the county line](cleeve-prior-marriages.md) | [`cleeve-prior-marriages`](cleeve-prior-marriages.pdf) | Context |
 | [George Houghton of Eatington and George Hawton at Alderminster](george-eatington-alderminster.md) | [`george-eatington-alderminster`](george-eatington-alderminster.pdf) | Context |
@@ -20,6 +22,8 @@
 | [Neen Sollars · Howton households and churchwardens](neen-howton-1733-1760.md) | [`neen-howton-1733-1760`](neen-howton-1733-1760.pdf) | Context |
 | [Neen Savage · Monk families and a check for James](neen-monks.md) | [`neen-monks`](neen-monks.pdf) | Context |
 | [Neen Savage · Haughton and Horton households and an account book described in 1915](neen-savage-haughtons.md) | [`neen-savage-haughtons`](neen-savage-haughtons.pdf) | Context |
+| [Neen Savage · Loughton as a local spelling](neen-savage-loughton.md) | [`neen-savage-loughton`](neen-savage-loughton.pdf) | Context |
+| [Neen Sollars · two Susannas and an Ann](neen-stary-kite.md) | [`neen-stary-kite`](neen-stary-kite.pdf) | Context |
 | [Kinlet](parish-kin.md) | [`parish-kin`](parish-kin.html.txt) | Context |
 | [LudlowPart1](parish-lud.md) | [`parish-lud`](parish-lud.html.txt) | Context |
 | [Bitterley](parish-mrbitterley.md) | [`parish-mrbitterley`](parish-mrbitterley.html.txt) | Context |
