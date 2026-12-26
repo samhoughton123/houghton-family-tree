@@ -7,14 +7,16 @@
       "name": "Sam Houghton",
       "note": "Starting point",
       "report_page": 2,
-      "aliases": []
+      "aliases": [],
+      "profile": "sam-houghton.md"
     },
     {
       "id": "mark",
       "name": "Mark Houghton",
       "note": "Father. Reported twin.",
       "report_page": 3,
-      "aliases": []
+      "aliases": [],
+      "profile": "mark-houghton.md"
     },
     {
       "id": "sidney",
@@ -24,77 +26,88 @@
       "aliases": [
         "Michael Sydney Houghton",
         "Sidney M Houghton"
-      ]
+      ],
+      "profile": "sidney-houghton.md"
     },
     {
       "id": "bert",
       "name": "Bert Houghton",
       "note": "Great-grandfather. Assembler. Reported born 1906.",
       "report_page": 5,
-      "aliases": []
+      "aliases": [],
+      "profile": "bert-houghton.md"
     },
     {
       "id": "robert",
       "name": "Robert Monk Houghton",
       "note": "Iron moulder, 1872-1936.",
       "report_page": 6,
-      "aliases": []
+      "aliases": [],
+      "profile": "robert-monk-houghton.md"
     },
     {
       "id": "edward",
       "name": "Edward Houghton",
       "note": "Bidford stonemason, 1839-1914.",
       "report_page": 7,
-      "aliases": []
+      "aliases": [],
+      "profile": "edward-houghton-1839.md"
     },
     {
       "id": "charles",
       "name": "Charles Houghton",
       "note": "Bidford labourer, 1799-1872.",
       "report_page": 8,
-      "aliases": []
+      "aliases": [],
+      "profile": "charles-houghton-1799.md"
     },
     {
       "id": "thomas-bidford",
       "name": "Thomas Houghton",
       "note": "Father of Charles at Bidford in 1799. The family book places his death tentatively in 1842.",
       "report_page": 9,
-      "aliases": []
+      "aliases": [],
+      "profile": "thomas-houghton-bidford-father-1799.md"
     },
     {
       "id": "thomas-1759",
       "name": "Thomas Houghton",
       "note": "Reported baptism at Salford Priors, 19 November 1759. Separate from the adult until traced forward.",
       "report_page": 9,
-      "aliases": []
+      "aliases": [],
+      "profile": "thomas-houghton-salford-priors-child-1759.md"
     },
     {
       "id": "thomas-arrow",
       "name": "Thomas Houghton",
       "note": "Groom at Arrow in 1756. Possible father of the 1759 child.",
       "report_page": 10,
-      "aliases": []
+      "aliases": [],
+      "profile": "thomas-houghton-arrow-groom-1756.md"
     },
     {
       "id": "thomas-bayton",
       "name": "Thomas Houghton",
       "note": "Father in Bayton baptisms, 1726-32. Profile dates 1697-1760 unverified.",
       "report_page": 11,
-      "aliases": []
+      "aliases": [],
+      "profile": "thomas-houghton-bayton-father-1726-1732.md"
     },
     {
       "id": "william-mamble",
       "name": "William Houghton",
       "note": "Father in Mamble, 1694.",
       "report_page": 12,
-      "aliases": []
+      "aliases": [],
+      "profile": "william-houghton-mamble-father-1694.md"
     },
     {
       "id": "william-elder",
       "name": "William Howton",
       "note": "Bayton burial of William the elder, 1703.",
       "report_page": 13,
-      "aliases": []
+      "aliases": [],
+      "profile": "william-howton-bayton-elder-1703.md"
     },
     {
       "id": "richard-kinlet",
@@ -104,7 +117,8 @@
       "aliases": [
         "Rich. Haughton",
         "Richard Houghton"
-      ]
+      ],
+      "profile": "richard-haughton-kinlet-1660.md"
     },
     {
       "id": "diane",
@@ -113,28 +127,32 @@
       "report_page": 15,
       "aliases": [
         "Wilmoth"
-      ]
+      ],
+      "profile": "diane-willmoth.md"
     },
     {
       "id": "ethel",
       "name": "Ethel Dowell",
       "note": "French polisher.",
       "report_page": 16,
-      "aliases": []
+      "aliases": [],
+      "profile": "ethel-dowell.md"
     },
     {
       "id": "florence",
       "name": "Florence Anna Maria Booden",
       "note": "Wife of Robert in the family history.",
       "report_page": 17,
-      "aliases": []
+      "aliases": [],
+      "profile": "florence-anna-maria-booden.md"
     },
     {
       "id": "elizabeth-monk",
       "name": "Elizabeth Monk",
       "note": "Aged 20 at marriage, 1861.",
       "report_page": 18,
-      "aliases": []
+      "aliases": [],
+      "profile": "elizabeth-monk.md"
     },
     {
       "id": "elizabeth-malin",
@@ -143,7 +161,8 @@
       "report_page": 19,
       "aliases": [
         "Elizabeth Malin"
-      ]
+      ],
+      "profile": "elizabeth-maling.md"
     },
     {
       "id": "mary-spragg",
@@ -152,14 +171,16 @@
       "report_page": 20,
       "aliases": [
         "Mary Sprage"
-      ]
+      ],
+      "profile": "mary-spragg.md"
     },
     {
       "id": "mary-salford",
       "name": "Mary Houghton",
       "note": "Mother named by the book for 1759. Maiden name unknown.",
       "report_page": 21,
-      "aliases": []
+      "aliases": [],
+      "profile": "mary-houghton-salford-priors-1759.md"
     },
     {
       "id": "ann",
@@ -168,532 +189,608 @@
       "report_page": 22,
       "aliases": [
         "Ann Harbone"
-      ]
+      ],
+      "profile": "ann-harbourne.md"
     },
     {
       "id": "jane-pitt",
       "name": "Jane Pitt",
       "note": "Bride at Mamble, 1723.",
       "report_page": 23,
-      "aliases": []
+      "aliases": [],
+      "profile": "jane-pitt.md"
     },
     {
       "id": "margaret-bayton",
       "name": "Margaret Houghton",
       "note": "Executor at Bayton, 1703.",
       "report_page": 24,
-      "aliases": []
+      "aliases": [],
+      "profile": "margaret-houghton-bayton-1703.md"
     },
     {
       "id": "thomas-salford",
       "name": "Thomas Houghton",
       "note": "Father in the family book’s report of the 1759 baptism.",
       "report_page": 9,
-      "aliases": []
+      "aliases": [],
+      "profile": "thomas-houghton-salford-priors-father-1759.md"
     },
     {
       "id": "thomas-1730",
       "name": "Thomas Houghton",
       "note": "Son baptised 23 February 1729/30 at Bayton.",
       "report_page": 11,
-      "aliases": []
+      "aliases": [],
+      "profile": "thomas-houghton-bayton-child-1730.md"
     },
     {
       "id": "jane-bayton",
       "name": "Jane Houghton",
       "note": "Mother in Bayton baptisms. Maiden name unknown.",
       "report_page": 23,
-      "aliases": []
+      "aliases": [],
+      "profile": "jane-houghton.md"
     },
     {
       "id": "thomas-1696",
       "name": "Thomas [TL]OUG*N",
       "note": "Uncertain surname at Mamble, 1696.",
       "report_page": 11,
-      "aliases": []
+      "aliases": [],
+      "profile": "thomas-uncertain-surname-mamble-1696.md"
     },
     {
       "id": "elizabeth-mamble",
       "name": "Elizabeth",
       "note": "Mother in Mamble 1694 baptism.",
       "report_page": 12,
-      "aliases": []
+      "aliases": [],
+      "profile": "elizabeth-mamble-1694.md"
     },
     {
       "id": "william-1694",
       "name": "William Houghton",
       "note": "Son baptised in Mamble, 1694.",
       "report_page": 12,
-      "aliases": []
+      "aliases": [],
+      "profile": "william-houghton-mamble-child-1694.md"
     },
     {
       "id": "william-1660",
       "name": "William Haughton",
       "note": "Child baptised at Kinlet in 1660.",
       "report_page": 13,
-      "aliases": []
+      "aliases": [],
+      "profile": "william-haughton.md"
     },
     {
       "id": "kinlet-mother",
       "name": "Eliz. or Elianor",
       "note": "Conflicting transcriptions of one baptism.",
       "report_page": 14,
-      "aliases": []
+      "aliases": [],
+      "profile": "eliz-or-elianor-kinlet-1660.md"
     },
     {
       "id": "richard-bond",
       "name": "Richard Howton",
       "note": "Party named in bond K15/5939, 1634.",
       "report_page": 30,
-      "aliases": []
+      "aliases": [],
+      "profile": "richard-howton-bond-1634.md"
     },
     {
       "id": "margaret-bond",
       "name": "Margaret Howton",
       "note": "Named in K15/6332, Bircher, 1688.",
       "report_page": 30,
-      "aliases": []
+      "aliases": [],
+      "profile": "margaret-howton.md"
     },
     {
       "id": "william-1725",
       "name": "William Howton",
       "note": "Estate proved in 1725. Executor Elizabeth.",
       "report_page": 29,
-      "aliases": []
+      "aliases": [],
+      "profile": "william-howton-bayton-estate-1725.md"
     },
     {
       "id": "thomas-1732",
       "name": "Thomas Houghton",
       "note": "Estate proved in 1732. Executor Jane.",
       "report_page": 29,
-      "aliases": []
+      "aliases": [],
+      "profile": "thomas-houghton-bayton-estate-1732.md"
     },
     {
       "id": "richard-1634",
       "name": "Richard Haughton",
       "note": "Ludlow child of Richard and Elizabeth.",
       "report_page": 14,
-      "aliases": []
+      "aliases": [],
+      "profile": "richard-haughton-ludlow-1634.md"
     },
     {
       "id": "richard-1635",
       "name": "Richard Howton",
       "note": "Ludlow child of Richard and Anne.",
       "report_page": 14,
-      "aliases": []
+      "aliases": [],
+      "profile": "richard-howton-ludlow-1635.md"
     },
     {
       "id": "mary-1771",
       "name": "Mary Sprag",
       "note": "Maxstoke baptism.",
       "report_page": 20,
-      "aliases": []
+      "aliases": [],
+      "profile": "mary-sprag.md"
     },
     {
       "id": "isaac",
       "name": "Isaac Sprag",
       "note": "",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "isaac-sprag.md"
     },
     {
       "id": "ann-docker",
       "name": "Ann Docker",
       "note": "",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "ann-docker.md"
     },
     {
       "id": "james",
       "name": "James Monk",
       "note": "Coachman.",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "james-monk.md"
     },
     {
       "id": "mrs-monk",
       "name": "Elizabeth",
       "note": "Wife of James in the book.",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "elizabeth-wife-of-james-monk.md"
     },
     {
       "id": "richard-booden",
       "name": "Richard Booden",
       "note": "",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "richard-booden.md"
     },
     {
       "id": "anna",
       "name": "Anna",
       "note": "Mother of Florence in the book.",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "anna-mother-of-florence-booden.md"
     },
     {
       "id": "dowell",
       "name": "Charles William Dowell",
       "note": "",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "charles-william-dowell.md"
     },
     {
       "id": "ellen",
       "name": "Ellen",
       "note": "Mother of Ethel in the book.",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "ellen-mother-of-ethel-dowell.md"
     },
     {
       "id": "henginton",
       "name": "Thos. Henginton",
       "note": "Groom as transcribed in 1723.",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "thos-henginton.md"
     },
     {
       "id": "hannah-1736",
       "name": "Hannah Houghton",
       "note": "No established connection to the 1759 family.",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "hannah-houghton.md"
     },
     {
       "id": "angel",
       "name": "Thos Angel",
       "note": "",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "thos-angel.md"
     },
     {
       "id": "sidney-child-michael",
       "name": "Michael Houghton",
       "note": "Collateral branch of Sidney Houghton (sidney).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "michael-houghton.md"
     },
     {
       "id": "sidney-child-lee",
       "name": "Lee Houghton",
       "note": "Collateral branch of Sidney Houghton (sidney).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "lee-houghton.md"
     },
     {
       "id": "bert-child-margaret",
       "name": "Margaret Houghton",
       "note": "Collateral branch of Bert Houghton (bert).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "margaret-houghton-daughter-of-bert.md"
     },
     {
       "id": "bert-child-bert-w",
       "name": "Bert W Houghton",
       "note": "Collateral branch of Bert Houghton (bert).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "bert-w-houghton.md"
     },
     {
       "id": "bert-child-leslie",
       "name": "Leslie Houghton",
       "note": "Collateral branch of Bert Houghton (bert).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "leslie-houghton.md"
     },
     {
       "id": "bert-child-eric",
       "name": "Eric Houghton",
       "note": "Collateral branch of Bert Houghton (bert).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "eric-houghton.md"
     },
     {
       "id": "robert-child-elsie-maud",
       "name": "Elsie Maud Houghton",
       "note": "Collateral branch of Robert Monk Houghton (robert).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "elsie-maud-houghton.md"
     },
     {
       "id": "robert-child-florence-elizabeth",
       "name": "Florence Elizabeth Houghton",
       "note": "Collateral branch of Robert Monk Houghton (robert).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "florence-elizabeth-houghton.md"
     },
     {
       "id": "robert-child-amy-victoria",
       "name": "Amy Victoria Houghton",
       "note": "Collateral branch of Robert Monk Houghton (robert).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "amy-victoria-houghton.md"
     },
     {
       "id": "robert-child-william-edward",
       "name": "William Edward Houghton",
       "note": "Collateral branch of Robert Monk Houghton (robert).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "william-edward-houghton.md"
     },
     {
       "id": "robert-child-minnie",
       "name": "Minnie Houghton",
       "note": "Collateral branch of Robert Monk Houghton (robert).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "minnie-houghton.md"
     },
     {
       "id": "robert-child-harry",
       "name": "Harry Houghton",
       "note": "Collateral branch of Robert Monk Houghton (robert).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "harry-houghton-son-of-robert-monk.md"
     },
     {
       "id": "robert-child-george",
       "name": "George Houghton",
       "note": "Collateral branch of Robert Monk Houghton (robert).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "george-houghton.md"
     },
     {
       "id": "robert-child-robert-james",
       "name": "Robert James Houghton",
       "note": "Collateral branch of Robert Monk Houghton (robert).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "robert-james-houghton.md"
     },
     {
       "id": "robert-child-thomas",
       "name": "Thomas Houghton",
       "note": "Collateral branch of Robert Monk Houghton (robert).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "thomas-houghton-aston-1914.md"
     },
     {
       "id": "edward-child-charles",
       "name": "Charles Houghton",
       "note": "Collateral branch of Edward Houghton (edward).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "charles-houghton-son-of-edward.md"
     },
     {
       "id": "edward-child-james",
       "name": "James Houghton",
       "note": "Collateral branch of Edward Houghton (edward).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "james-houghton.md"
     },
     {
       "id": "edward-child-edward-francis",
       "name": "Edward Francis Houghton",
       "note": "Collateral branch of Edward Houghton (edward).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "edward-francis-houghton.md"
     },
     {
       "id": "edward-child-mary-elizabeth",
       "name": "Mary Elizabeth Houghton",
       "note": "Collateral branch of Edward Houghton (edward).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "mary-elizabeth-houghton.md"
     },
     {
       "id": "edward-child-florence",
       "name": "Florence Houghton",
       "note": "Collateral branch of Edward Houghton (edward).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "florence-houghton.md"
     },
     {
       "id": "edward-child-lizzie-jane",
       "name": "Lizzie Jane Houghton",
       "note": "Collateral branch of Edward Houghton (edward).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "lizzie-jane-houghton.md"
     },
     {
       "id": "edward-child-fred",
       "name": "Fred Houghton",
       "note": "Collateral branch of Edward Houghton (edward).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "fred-houghton.md"
     },
     {
       "id": "edward-child-harry",
       "name": "Harry Houghton",
       "note": "Collateral branch of Edward Houghton (edward).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "harry-houghton-son-of-edward.md"
     },
     {
       "id": "edward-child-george-edward",
       "name": "George Edward Houghton",
       "note": "Collateral branch of Edward Houghton (edward).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "george-edward-houghton.md"
     },
     {
       "id": "charles-child-mary-ann",
       "name": "Mary Ann Houghton",
       "note": "Collateral branch of Charles Houghton (charles).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "mary-ann-houghton.md"
     },
     {
       "id": "charles-child-emma",
       "name": "Emma Houghton",
       "note": "Collateral branch of Charles Houghton (charles).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "emma-houghton.md"
     },
     {
       "id": "charles-child-martha",
       "name": "Martha Houghton",
       "note": "Collateral branch of Charles Houghton (charles).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "martha-houghton.md"
     },
     {
       "id": "charles-child-robert-malin",
       "name": "Robert Malin Houghton",
       "note": "Collateral branch of Charles Houghton (charles).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "robert-malin-houghton.md"
     },
     {
       "id": "charles-child-elizabeth",
       "name": "Elizabeth Houghton",
       "note": "Collateral branch of Charles Houghton (charles).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "elizabeth-houghton-daughter-of-charles.md"
     },
     {
       "id": "charles-child-charles",
       "name": "Charles Houghton",
       "note": "Collateral branch of Charles Houghton (charles).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "charles-houghton-son-of-charles.md"
     },
     {
       "id": "thomas-bidford-child-john",
       "name": "John Houghton",
       "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "john-houghton-bidford-1788.md"
     },
     {
       "id": "thomas-bidford-child-edward",
       "name": "Edward Houghton",
       "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "edward-houghton-bidford-family.md"
     },
     {
       "id": "thomas-bidford-child-job",
       "name": "Job Houghton",
       "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "job-houghton.md"
     },
     {
       "id": "thomas-bidford-child-william",
       "name": "William Houghton",
       "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "william-houghton-bidford-family.md"
     },
     {
       "id": "thomas-bidford-child-robert",
       "name": "Robert Houghton",
       "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "robert-houghton.md"
     },
     {
       "id": "thomas-bidford-child-joseph",
       "name": "Joseph Houghton",
       "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "joseph-houghton.md"
     },
     {
       "id": "thomas-bidford-child-richard",
       "name": "Richard Houghton",
       "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "richard-houghton.md"
     },
     {
       "id": "thomas-bidford-child-mary",
       "name": "Mary Houghton",
       "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "mary-houghton-bidford-family.md"
     },
     {
       "id": "thomas-bidford-child-nanny",
       "name": "Nanny Houghton",
       "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "nanny-houghton.md"
     },
     {
       "id": "thomas-bidford-child-thomas",
       "name": "Thomas Houghton",
       "note": "Collateral branch of Thomas Houghton (thomas-bidford).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "thomas-houghton-bidford-son.md"
     },
     {
       "id": "thomas-bayton-child-william",
       "name": "William Houghton",
       "note": "Collateral branch of Thomas Houghton (thomas-bayton).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "william-houghton-bayton-1726.md"
     },
     {
       "id": "thomas-bayton-child-john",
       "name": "John Houghton",
       "note": "Collateral branch of Thomas Houghton (thomas-bayton).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "john-houghton-bayton-1727.md"
     },
     {
       "id": "thomas-bayton-child-elizabeth",
       "name": "Elizabeth Houghton",
       "note": "Collateral branch of Thomas Houghton (thomas-bayton).",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "elizabeth-houghton-bayton-1732.md"
     },
     {
       "id": "jesse",
       "name": "Jesse Houghton",
       "note": "Bell Inn, born about 1851. Distinct from the later Jesse.",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "jesse-houghton.md"
     },
     {
       "id": "stephen",
       "name": "Stephen Houghton",
       "note": "Groom at the Bell Inn in the book.",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "stephen-houghton.md"
     },
     {
       "id": "emily",
       "name": "Emily Hendly",
       "note": "Innkeeper.",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "emily-hendly.md"
     },
     {
       "id": "jesse-father",
       "name": "William Houghton",
       "note": "Husband of Eliza Edkins, born circa 1826.",
       "report_page": null,
-      "aliases": []
+      "aliases": [],
+      "profile": "william-houghton-husband-of-eliza-edkins.md"
     }
   ],
   "claims": [

@@ -10,7 +10,7 @@ On 26 December 2026 the two [calendar results for the Houghton surname range](..
 - [Printed page 173, index sheet 1022](../../sources/probate/calendars/probate-1914-2.md) starts with George Houghton and continues through William Stanley Houghton before the surname changes. Neither sheet has an Edward Houghton heading.
 - The [1915 sheet](../../sources/probate/calendars/probate-1915-2.md) has an Edward Houghton of Garstang, Lancashire, whose indexed death was 14 February 1915. That conflicts with the [Birmingham death registration in Q2 1914](../../sources/civil/bmd-deathedward1914.md).
 
-**Scope.** This leaves [Edward’s](../../people/edward.md) estate unidentified. A grant could have been made later, indexed differently or never issued. No conclusion about his parents or death date follows from the missing match. Continue with later grant years and an independently verified last address.
+**Scope.** This leaves [Edward’s](../../people/edward-houghton-1839.md) estate unidentified. A grant could have been made later, indexed differently or never issued. No conclusion about his parents or death date follows from the missing match. Continue with later grant years and an independently verified last address.
 
 ## Searches with limited coverage
 

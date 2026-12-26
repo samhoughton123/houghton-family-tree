@@ -8,7 +8,7 @@ Start with Q1 and Q2 to test the line back from Bidford. Q3 can be investigated 
 
 [Case file and related claims](investigations/q1.md)
 
-**Who were the parents in the Salford Priors baptism?** C021–C026 · [Thomas, 1759](../people/thomas-1759.md)
+**Who were the parents in the Salford Priors baptism?** C021–C026 · [Thomas, 1759](../people/thomas-houghton-salford-priors-child-1759.md)
 
 Compare [the family book](../sources/family/pages/printed-01.md), [Thomas’s profile](../sources/family/thomas-profile.md#page-1) and [Sam’s account of his grandfather’s recollection](../sources/family/testimony.md#ann-harbourne). On 27 June 1756 [Thomas married Ann Harbone at Arrow](../sources/freereg/entries/fr-001.md). That is a separate event. The [available coverage](../sources/freereg/searches/search-salfreg.md) is too limited to settle the 1759 entry by absence. The [1700–1810 Houghton search](../sources/freereg/searches/search-reg53cbf616eca9eb03a600a364houghton1700.md) produced one exact match, Hannah’s marriage, and four uncertain matches.
 
@@ -20,7 +20,7 @@ Compare [the family book](../sources/family/pages/printed-01.md), [Thomas’s pr
 
 [Case file and related claims](investigations/q2.md)
 
-**Was the Salford child the father of Charles at Bidford?** C017–C020, C055 · [Thomas at Bidford](../people/thomas-bidford.md) · [Mary Spragg](../people/mary-spragg.md)
+**Was the Salford child the father of Charles at Bidford?** C017–C020, C055 · [Thomas at Bidford](../people/thomas-houghton-bidford-father-1799.md) · [Mary Spragg](../people/mary-spragg.md)
 
 [Charles’s baptism](../sources/freereg/entries/fr-000.md) gives Thomas and Mary. Seek the reported 1787 marriage under Houghton, Houton, Howton, Spragg and Sprage in Bidford and adjoining parishes. Record parishes, status, witnesses, marks and banns. [George Houton’s marriage](../sources/freereg/entries/fr-056.md) is a different couple. Trace the parents of [Nancey in 1786](../sources/freereg/entries/fr-051.md) before assigning her to a later marriage.
 
@@ -30,7 +30,7 @@ Compare [the family book](../sources/family/pages/printed-01.md), [Thomas’s pr
 
 [Case file and related claims](investigations/q3.md)
 
-**Which civil entries belong to Sam’s family?** C002–C009 · [Sidney](../people/sidney.md) · [Bert](../people/bert.md)
+**Which civil entries belong to Sam’s family?** C002–C009 · [Sidney](../people/sidney-houghton.md) · [Bert](../people/bert-houghton.md)
 
 - Check [Sidney M, Derby 1943, 7b 915](../sources/civil/bmd-dow.md) for full names and parents. Preserve Michael Sydney as remembered. The [twin evidence](../sources/civil/bmd-wil.md) helps identify Mark’s household.
 - Check [Bert and Ethel’s Birmingham South marriage, Q4 1930, 6d 35](../sources/civil/bmd-mp.md) for Bert’s father, trade, age and address.
@@ -42,7 +42,7 @@ Use family-held documents first, then the [GRO](https://www.gro.gov.uk/gro/conte
 
 [Case file and related claims](investigations/q4.md)
 
-**Did the Bayton child become the Arrow groom?** C027–C032 · [Bayton child](../people/thomas-1730.md) · [Jane Pitt](../people/jane-pitt.md)
+**Did the Bayton child become the Arrow groom?** C027–C032 · [Bayton child](../people/thomas-houghton-bayton-child-1730.md) · [Jane Pitt](../people/jane-pitt.md)
 
 The [23 February 1729/30 baptism](../sources/freereg/entries/fr-002.md) gives Thomas and Jane. Inspect the [Arrow marriage](../sources/freereg/entries/fr-001.md) and banns for parish, witnesses and signatures. Search Bayton for a burial, marriage or apprenticeship accounting for that child elsewhere. A settlement or bequest naming both places would be particularly useful.
 
@@ -52,7 +52,7 @@ Independently check the [Mamble marriage of 4 April 1723](../sources/freereg/ent
 
 [Case file and related claims](investigations/q5.md)
 
-**Who belonged to each Bayton household?** C033–C041 · [Thomas of Bayton](../people/thomas-bayton.md) · [William the elder](../people/william-elder.md)
+**Who belonged to each Bayton household?** C033–C041 · [Thomas of Bayton](../people/thomas-houghton-bayton-father-1726-1732.md) · [William the elder](../people/william-howton-bayton-elder-1703.md)
 
 Ask Herefordshire Archive and Records Centre for the full [indexed wills](../sources/archives/probate/wills-hwbayton.md), inventories, endorsements and any probate acts. The index supplies executors. It leaves their relationships open.
 
@@ -76,7 +76,7 @@ Obtain both documents with endorsements. Extract residences, occupations, kinshi
 
 [Case file and related claims](investigations/q7.md)
 
-**Who was William’s mother at Kinlet, and where did he go?** C043–C045 · [William](../people/william-1660.md) · [Richard](../people/richard-kinlet.md)
+**Who was William’s mother at Kinlet, and where did he go?** C043–C045 · [William](../people/william-haughton.md) · [Richard](../people/richard-haughton-kinlet-1660.md)
 
 Compare [printed page 8](../sources/kinlet/leaves/leaf-036.md) with [FreeREG](../sources/freereg/entries/fr-075.md). Both describe 16 January 1659/60. The print has “Eliz.” and FreeREG has “Elianor”. The nearby Ballard entry names Eleanor. A line slip is possible. Seek the original register image and any surviving bishop’s transcript through Shropshire Archives. Compare abbreviations across the page.
 

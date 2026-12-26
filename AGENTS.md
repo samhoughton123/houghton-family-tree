@@ -26,9 +26,13 @@ python3 tools/research.py next
 - Update [data/originals.json](data/originals.json) when an original arrives. Set its status to `obtained` and list the new source IDs in `obtained_as`. Record any restrictions. Exclude authentication, private correspondence and sensitive details of living people from new public material. Obtain the owner’s approval before sending enquiries or ordering copies.
 - Record failed queries, date ranges, variants, access limits and when to retry in [negative results](research/negative-results/README.md). If blocked, give the reason in [data/queue.json](data/queue.json), set that row to `blocked` and move to the next open case. Mark resolved work `closed` and explain why in the log.
 
+## Name person files
+
+Keep the graph ID stable. Store a unique lowercase filename in each person’s `profile` field, including the extension. Use their full supported name, for example [Ann Harbourne](people/ann-harbourne.md). Add a distinguishing place, role or year for namesakes. Use the record context for unknown surnames and never infer a maiden name. Update hand-written links and move the old file before rebuilding. The checker rejects stale profiles and duplicate filenames. Both `python3 tools/research.py person ann` and `python3 tools/research.py person ann-harbourne` open the same profile.
+
 ## Collect family stories
 
-Check [interesting facts](INTERESTING_FACTS.md) for duplicates. Add memorable details about everyday life, work, places or family traditions using the template at the end. Keep the F-number unique, link relevant people with the form `[Jesse Houghton](people/jesse.md)`, and cite a local source under **Read the evidence**. Use a heading of ordinary words so the generated profile links work. Attribute oral accounts and distinguish inference from a direct record. Check the original before turning an anecdote into a relationship claim. The build links the story back from each named profile.
+Check [interesting facts](INTERESTING_FACTS.md) for duplicates. Add memorable details about everyday life, work, places or family traditions using the template at the end. Keep the F-number unique, link relevant people with the form `[Jesse Houghton](people/jesse-houghton.md)`, and cite a local source under **Read the evidence**. Use a heading of ordinary words so the generated profile links work. Attribute oral accounts and distinguish inference from a direct record. Check the original before turning an anecdote into a relationship claim. The build links the story back from each named profile.
 
 ## Decide and hand over
 

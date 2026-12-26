@@ -12,6 +12,7 @@ def load(name):
 graph=load('tree')
 catalog=load('sources')
 people={p['id']:p for p in graph['people']}
+profiles=workflow.profile_index(people)
 claims=graph['claims']
 events=graph['events']
 refs=defaultdict(set)
@@ -23,7 +24,7 @@ for record in claims+events:
 def rel(folder,target):
     return os.path.relpath(target,folder).replace(os.sep,'/')
 def person(pid):
-    return f"[{people[pid]['name']}]({pid}.md)"
+    return f"[{people[pid]['name']}]({people[pid]['profile']})"
 def citations(rows,folder):
     result=[]
     for row in rows:
@@ -48,12 +49,14 @@ def render():
         seen_stories.add(code[0])
         assert '**Read the evidence**' in body and '](sources/' in body, title
         anchor = re.sub(r'[^\w -]', '', title.lower()).replace(' ', '-')
-        for key in set(re.findall(r'\]\(people/([\w-]+)\.md\)', body)):
-            assert key in people, key
+        for filename in set(re.findall(r'\]\(people/([\w-]+\.md)\)', body)):
+            if filename == 'README.md':
+                continue
+            key = profiles[filename]
             stories[key].append(f"- [{title}](../INTERESTING_FACTS.md#{anchor}) · {code[0]}")
     order=list(people)
     idx=['# People','[Overview](../README.md) · [Questions](../research/questions.md) · [Timeline](../research/events.md)',
-         'Repeated names have separate pages. Select a name to see the evidence for each relationship. The printed report combines some identities that are separate hypotheses here.']
+         'Filenames use the person’s known name, plus context for namesakes or missing surnames. Short IDs remain stable when filenames change. Select a name to see the evidence for each relationship. The printed report combines some identities that are separate hypotheses here.']
     listing=['| Person | ID | Context |','|---|---|---|']
     for pid in order:
         p=people[pid]
@@ -82,12 +85,12 @@ def render():
             lines += ['## Family stories', '\n'.join(stories[pid])]
         if pid=='edward':
             lines+=['## Probate search','[1914 calendar inspection and excluded matches](../research/negative-results/README.md)']
-        yield 'people/'+pid+'.md','\n\n'.join(lines)
+        yield 'people/'+p['profile'],'\n\n'.join(lines)
     yield 'people/README.md','\n\n'.join(idx+['\n'.join(listing)])
     review=['# Relationship claims','','[People](../people/README.md) · [Open questions](questions.md) · [Evidence grades](grading.md) · [Case files](investigations/claims/README.md)']
     for c in claims:
         def name(k):
-            return f"[{people[k]['name']}](../people/{k}.md) (`{k}`)"
+            return f"[{people[k]['name']}](../people/{people[k]['profile']}) (`{k}`)"
         action={'parent_of':'is a parent of','married_to':'married','possibly_same_as':'may be the same person as'}[c['relation']]
         review+=['','## '+c['id'],'',f"[Relationship file](investigations/claims/{c['id']}.md)",'',f"{name(c['subject'])} {action} {name(c['object'])} · **{c['status']}**",'',c['reason'],'',citations(c['evidence'],'research')]
         if c['counterevidence']:review+=['','**Compare** '+citations(c['counterevidence'],'research')]
@@ -140,6 +143,8 @@ def image_manifest():
 
 def validate():
     workflow.verify({c['id']:c for c in claims}, catalog)
+    actual = {p.name for p in (ROOT/'people').glob('*.md')} - {'README.md'}
+    assert actual == set(profiles), ('Missing or stale profile files', actual ^ set(profiles))
     images=load('page-views')
     assert images==image_manifest(), 'Review changed or missing page images'
     for key,n in [('family-history',78),('edward-profile',3),('thomas-profile',3),('kinlet-register',296)]:
@@ -197,10 +202,14 @@ if __name__=='__main__':
             (ROOT/dest).parent.mkdir(exist_ok=True,parents=True)
             (ROOT/dest).write_text(s.strip()+'\n',encoding='utf-8')
     elif arg==['check']:validate()
-    elif len(arg)==2 and arg[0]=='person' and arg[1] in people:print((ROOT/'people'/(arg[1]+'.md')).read_text())
+    elif len(arg)==2 and arg[0]=='person':
+        pid = profiles.get(arg[1], profiles.get(arg[1]+'.md', arg[1]))
+        if pid not in people:
+            sys.exit('Unknown person. Try find TEXT.')
+        print((ROOT/'people'/people[pid]['profile']).read_text(encoding='utf-8'))
     elif len(arg)==2 and arg[0]=='source' and arg[1] in catalog:
         k=arg[1];print(json.dumps(catalog[k],indent=2,ensure_ascii=False));print('Claims / events:',*sorted(refs[k]))
     elif len(arg)==2 and arg[0]=='find':
         for k,p in people.items():
-            if arg[1].lower() in str(p).lower():print(k,p['name'],p['note'])
+            if arg[1].lower() in str(p).lower():print(k,p['name'],p['note'],'people/'+p['profile'])
     else:sys.exit('Use next, build, images, check, person ID, source ID, or find TEXT')

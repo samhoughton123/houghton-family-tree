@@ -10,7 +10,7 @@ No claim entered in this graph.
 
 ## Marriage
 
-### [Isaac Sprag](isaac.md) · recorded · [C056](../research/investigations/claims/C056.md)
+### [Isaac Sprag](isaac-sprag.md) · recorded · [C056](../research/investigations/claims/C056.md)
 
 Isaac of Maxstoke at Berkswell.
 
@@ -18,7 +18,7 @@ Isaac of Maxstoke at Berkswell.
 
 ## Children
 
-### [Mary Sprag](mary-1771.md) · likely · [C058](../research/investigations/claims/C058.md)
+### [Mary Sprag](mary-sprag.md) · likely · [C058](../research/investigations/claims/C058.md)
 
 First names fit the parents at Maxstoke.
 

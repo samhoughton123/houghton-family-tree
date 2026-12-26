@@ -8,7 +8,7 @@ What did the Houghtons do for a living? Where did they meet? Which stories did t
 
 **1871–1911 · Family history · F001**
 
-The Bell was already part of [Emily Hendly’s](people/emily.md) family before [Jesse Houghton](people/jesse.md) came along. The family book names Emily’s mother, Betsy Hendly, as landlady in 1871 and Emily’s widowed sister Harriet as publican in 1881. It says Emily was keeping the inn when she married Jesse, a stonemason, in 1886.
+The Bell was already part of [Emily Hendly’s](people/emily-hendly.md) family before [Jesse Houghton](people/jesse-houghton.md) came along. The family book names Emily’s mother, Betsy Hendly, as landlady in 1871 and Emily’s widowed sister Harriet as publican in 1881. It says Emily was keeping the inn when she married Jesse, a stonemason, in 1886.
 
 The book’s account of the **1891 census** puts four people under the same roof. All four gave Bidford as their birthplace.
 
@@ -17,11 +17,11 @@ The book’s account of the **1891 census** puts four people under the same roof
 | Jesse Houghton | 39 | Licensed victualler, the person licensed to sell drink |
 | Emily Houghton | 37 | Jesse’s wife, described in the book as the earlier innkeeper |
 | Mary Ann Gardiner | 27 | Barmaid |
-| [Stephen Houghton](people/stephen.md) | 50 | Groom, looking after horses |
+| [Stephen Houghton](people/stephen-houghton.md) | 50 | Groom, looking after horses |
 
 By 1911, the book says, Jesse and Emily were back in Bidford and Jesse was working as a market gardener.
 
-**How might Jesse and Stephen have been related?** The book lists [John](people/thomas-bidford-child-john.md) and [Richard](people/thomas-bidford-child-richard.md) as brothers. It traces Jesse through John’s son [William](people/jesse-father.md) and places Stephen among Richard’s children. If those identifications hold, Jesse and Stephen were **first cousins once removed**.
+**How might Jesse and Stephen have been related?** The book lists [John](people/john-houghton-bidford-1788.md) and [Richard](people/richard-houghton.md) as brothers. It traces Jesse through John’s son [William](people/william-houghton-husband-of-eliza-edkins.md) and places Stephen among Richard’s children. If those identifications hold, Jesse and Stephen were **first cousins once removed**.
 
 **Worth checking.** The book lists Stephen as 14 in 1851 and 50 in 1891, a difference of only 36 years across four decades. Compare the original census entries before relying on that identification. The 1891 household also leaves the separate question of Thomas’s parents in 1759 open.
 
@@ -63,7 +63,7 @@ Matthew Houghton appears as a police sergeant in the book’s 1901 household tab
 
 **Before July 1861 · Bidford to Birmingham · Family tradition and marriage transcription · F005**
 
-The story passed down in the family is that [Edward Houghton](people/edward.md) walked from Bidford to Birmingham. The book says he lodged with the Monk family, married their daughter [Elizabeth](people/elizabeth-monk.md) and moved into the house next door to her parents.
+The story passed down in the family is that [Edward Houghton](people/edward-houghton-1839.md) walked from Bidford to Birmingham. The book says he lodged with the Monk family, married their daughter [Elizabeth](people/elizabeth-monk.md) and moved into the house next door to her parents.
 
 One part has independent support. A transcription of the register at St Mary’s, Handsworth, records their wedding on **8 July 1861**. Edward was 22 and worked as a stone cutter. Elizabeth was 20. Both gave Handsworth as their abode.
 
@@ -75,9 +75,9 @@ One part has independent support. A transcription of the register at St Mary’s
 
 **Birmingham · Family history · F006**
 
-[Florence Houghton](people/edward-child-florence.md), born in 1870, worked as a carriage lamp japanner. The family book explains that japanning meant coating metal goods in a thick, glossy black finish, rather like enamel paint.
+[Florence Houghton](people/florence-houghton.md), born in 1870, worked as a carriage lamp japanner. The family book explains that japanning meant coating metal goods in a thick, glossy black finish, rather like enamel paint.
 
-Her brother [Robert Monk Houghton](people/robert.md) worked as an iron moulder. The next generation had its own skilled trades. When Robert’s son [Bert](people/bert.md) married [Ethel Dowell](people/ethel.md), the book describes Bert as an assembler and Ethel as a French polisher.
+Her brother [Robert Monk Houghton](people/robert-monk-houghton.md) worked as an iron moulder. The next generation had its own skilled trades. When Robert’s son [Bert](people/bert-houghton.md) married [Ethel Dowell](people/ethel-dowell.md), the book describes Bert as an assembler and Ethel as a French polisher.
 
 **Worth checking.** The civil index places Bert and Ethel’s marriage in Birmingham South in the final quarter of 1930. The occupations come from the family book. Check them against the marriage certificate and look for Florence in the original census returns.
 

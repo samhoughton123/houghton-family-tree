@@ -26,6 +26,17 @@ ACTIONS = {'parent_of': 'parent of', 'married_to': 'married to',
            'possibly_same_as': 'possibly the same person as'}
 
 
+def profile_index(people):
+    """Validate profile paths before writing files, and map filenames to stable IDs."""
+    index = {}
+    for pid, person in people.items():
+        filename = person['profile']
+        assert re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)+[.]md', filename), filename
+        assert filename not in index, f'Duplicate profile filename: {filename}'
+        index[filename] = pid
+    return index
+
+
 def read(path):
     return (ROOT / path).read_text(encoding='utf-8')
 
@@ -273,7 +284,7 @@ def emit(claims, people, catalog, refs, cite):
         lines += ['','## Affected relationships','','| Claim | People | Assessment |','|---|---|---|']
         for c in group:
             k, a, b = c['id'], c['subject'], c['object']
-            lines.append(f"| [{k}](claims/{k}.md) | [{people[a]['name']}](../../people/{a}.md) (`{a}`) {ACTIONS[c['relation']]} [{people[b]['name']}](../../people/{b}.md) (`{b}`) | {c['status']} |")
+            lines.append(f"| [{k}](claims/{k}.md) | [{people[a]['name']}](../../people/{people[a]['profile']}) (`{a}`) {ACTIONS[c['relation']]} [{people[b]['name']}](../../people/{people[b]['profile']}) (`{b}`) | {c['status']} |")
         yield path, '\n'.join(lines)
     yield root+'/README.md', '\n'.join(index)
 
@@ -285,7 +296,7 @@ def emit(claims, people, catalog, refs, cite):
         a, b, q = c['subject'], c['object'], c['question']
         action = ACTIONS[c['relation']]
         def person(pid):
-            return f"[{people[pid]['name']}](../../../people/{pid}.md) (`{pid}`)"
+            return f"[{people[pid]['name']}](../../../people/{people[pid]['profile']}) (`{pid}`)"
         pair = f'{person(a)} · {action} · {person(b)}'
         case = f'[{q}](../{q.lower()}.md)' if q else '—'
         index.append(f"| [{k}]({k}.md) | {pair} | {c['status']} | {case} |")

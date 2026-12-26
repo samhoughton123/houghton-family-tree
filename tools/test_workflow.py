@@ -77,3 +77,19 @@ class Workflow(unittest.TestCase):
         self.assertEqual(outstanding(), ['a'])
         item['status'] = 'obtained'
         self.assertEqual(outstanding(), [])
+
+
+class ProfilePaths(unittest.TestCase):
+    def test_filename_keeps_stable_id(self):
+        people = {'ann': {'profile': 'ann-harbourne.md'}}
+        self.assertEqual(w.profile_index(people), {'ann-harbourne.md': 'ann'})
+
+    def test_reject_first_name_alone_or_unsafe_path(self):
+        for filename in ('ann.md', '../ann-harbourne.md', 'Ann Harbourne.md'):
+            with self.subTest(filename=filename), self.assertRaises(AssertionError):
+                w.profile_index({'ann': {'profile': filename}})
+
+    def test_reject_duplicate_paths(self):
+        people = {k: {'profile': 'thomas-houghton.md'} for k in ('father', 'child')}
+        with self.assertRaisesRegex(AssertionError, 'Duplicate profile'):
+            w.profile_index(people)

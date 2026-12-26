@@ -21,7 +21,7 @@ The archive gathers the available research files and family statements. It has n
 
 | List | Meaning |
 |---|---|
-| people | Stable ID, displayed name, aliases, contextual note and optional printed page in the illustrated report. |
+| people | Stable ID, displayed name, profile filename relative to the people directory, aliases, contextual note and optional printed page in the illustrated report. |
 | claims | C-number, subject, relation, object, status, reasoning, evidence, counterevidence, gap and question ID. `parent_of` runs from parent to child. `married_to` and `possibly_same_as` are symmetric. |
 | events | E-number, date or period, place, event type, participants, description and sources. A candidate can be included while identity is unresolved. |
 | citations | Each points to a source ID and locator. A locator can be a printed page, PDF leaf, testimony heading, date, quarter or reference. An empty locator cites the item as a whole. |

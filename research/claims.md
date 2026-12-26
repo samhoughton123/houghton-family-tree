@@ -6,7 +6,7 @@
 
 [Relationship file](investigations/claims/C001.md)
 
-[Mark Houghton](../people/mark.md) (`mark`) is a parent of [Sam Houghton](../people/sam.md) (`sam`) · **first-hand**
+[Mark Houghton](../people/mark-houghton.md) (`mark`) is a parent of [Sam Houghton](../people/sam-houghton.md) (`sam`) · **first-hand**
 
 Sam identifies Mark as his dad.
 
@@ -18,7 +18,7 @@ Full birth record not examined.
 
 [Relationship file](investigations/claims/C002.md)
 
-[Sidney Houghton](../people/sidney.md) (`sidney`) is a parent of [Mark Houghton](../people/mark.md) (`mark`) · **strong**
+[Sidney Houghton](../people/sidney-houghton.md) (`sidney`) is a parent of [Mark Houghton](../people/mark-houghton.md) (`mark`) · **strong**
 
 The book names the three sons. Mark A and Michael J share the Birmingham index page and maternal surname Wilmoth.
 
@@ -32,7 +32,7 @@ A shared index page cannot supply the father or independently establish twins.
 
 [Relationship file](investigations/claims/C003.md)
 
-[Diane Willmoth](../people/diane.md) (`diane`) is a parent of [Mark Houghton](../people/mark.md) (`mark`) · **strong**
+[Diane Willmoth](../people/diane-willmoth.md) (`diane`) is a parent of [Mark Houghton](../people/mark-houghton.md) (`mark`) · **strong**
 
 The book names the three sons. Mark A and Michael J share the Birmingham index page and maternal surname Wilmoth.
 
@@ -46,7 +46,7 @@ A shared index page cannot supply the father or independently establish twins.
 
 [Relationship file](investigations/claims/C004.md)
 
-[Sidney Houghton](../people/sidney.md) (`sidney`) married [Diane Willmoth](../people/diane.md) (`diane`) · **strong**
+[Sidney Houghton](../people/sidney-houghton.md) (`sidney`) married [Diane Willmoth](../people/diane-willmoth.md) (`diane`) · **strong**
 
 Both entries match the couple in the book.
 
@@ -60,7 +60,7 @@ Check the original spellings and full forenames.
 
 [Relationship file](investigations/claims/C005.md)
 
-[Bert Houghton](../people/bert.md) (`bert`) is a parent of [Sidney Houghton](../people/sidney.md) (`sidney`) · **strong**
+[Bert Houghton](../people/bert-houghton.md) (`bert`) is a parent of [Sidney Houghton](../people/sidney-houghton.md) (`sidney`) · **strong**
 
 Book identifies the family. Five Dowell birth entries match the children, including brother Bert W.
 
@@ -74,7 +74,7 @@ Sidney M does not expand the second forename.
 
 [Relationship file](investigations/claims/C006.md)
 
-[Ethel Dowell](../people/ethel.md) (`ethel`) is a parent of [Sidney Houghton](../people/sidney.md) (`sidney`) · **strong**
+[Ethel Dowell](../people/ethel-dowell.md) (`ethel`) is a parent of [Sidney Houghton](../people/sidney-houghton.md) (`sidney`) · **strong**
 
 Book identifies the family. Five Dowell birth entries match the children, including brother Bert W.
 
@@ -88,7 +88,7 @@ Sidney M does not expand the second forename.
 
 [Relationship file](investigations/claims/C007.md)
 
-[Bert Houghton](../people/bert.md) (`bert`) married [Ethel Dowell](../people/ethel.md) (`ethel`) · **strong**
+[Bert Houghton](../people/bert-houghton.md) (`bert`) married [Ethel Dowell](../people/ethel-dowell.md) (`ethel`) · **strong**
 
 Matched spouse surnames and family book.
 
@@ -102,7 +102,7 @@ Full marriage entry needed for fathers.
 
 [Relationship file](investigations/claims/C008.md)
 
-[Robert Monk Houghton](../people/robert.md) (`robert`) is a parent of [Bert Houghton](../people/bert.md) (`bert`) · **likely**
+[Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) is a parent of [Bert Houghton](../people/bert-houghton.md) (`bert`) · **likely**
 
 Bert appears in the list of their children. The 1914 Booden index entry is for younger brother Thomas.
 
@@ -118,7 +118,7 @@ Confirm Bert’s parents from his birth and father from the 1930 marriage.
 
 [Relationship file](investigations/claims/C009.md)
 
-[Florence Anna Maria Booden](../people/florence.md) (`florence`) is a parent of [Bert Houghton](../people/bert.md) (`bert`) · **likely**
+[Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) is a parent of [Bert Houghton](../people/bert-houghton.md) (`bert`) · **likely**
 
 Bert appears in the list of their children. The 1914 Booden index entry is for younger brother Thomas.
 
@@ -134,7 +134,7 @@ Confirm Bert’s parents from his birth and father from the 1930 marriage.
 
 [Relationship file](investigations/claims/C010.md)
 
-[Robert Monk Houghton](../people/robert.md) (`robert`) married [Florence Anna Maria Booden](../people/florence.md) (`florence`) · **likely**
+[Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) married [Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) · **likely**
 
 The book pairs the couple who share an 1892 marriage index page.
 
@@ -146,7 +146,7 @@ There are two couples on the index page.
 
 [Relationship file](investigations/claims/C011.md)
 
-[Edward Houghton](../people/edward.md) (`edward`) is a parent of [Robert Monk Houghton](../people/robert.md) (`robert`) · **strong**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) · **strong**
 
 Robert is a son in the 1881 household. His name and James Monk’s presence fit.
 
@@ -158,7 +158,7 @@ Verify with full birth entry or baptism.
 
 [Relationship file](investigations/claims/C012.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Robert Monk Houghton](../people/robert.md) (`robert`) · **strong**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) · **strong**
 
 Robert is a son in the 1881 household. His name and James Monk’s presence fit.
 
@@ -170,7 +170,7 @@ Verify with full birth entry or baptism.
 
 [Relationship file](investigations/claims/C013.md)
 
-[Edward Houghton](../people/edward.md) (`edward`) married [Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) · **strong**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) married [Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) · **strong**
 
 Entry 257 calls Edward a bachelor. The Preston page in 1853 lacks Elizabeth Monk.
 
@@ -184,7 +184,7 @@ Exclude the earlier wedding unless new evidence overturns this.
 
 [Relationship file](investigations/claims/C014.md)
 
-[Charles Houghton](../people/charles.md) (`charles`) is a parent of [Edward Houghton](../people/edward.md) (`edward`) · **strong**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Edward Houghton](../people/edward-houghton-1839.md) (`edward`) · **strong**
 
 Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade.
 
@@ -196,7 +196,7 @@ Elizabeth’s maiden name comes from the family history.
 
 [Relationship file](investigations/claims/C015.md)
 
-[Elizabeth Maling](../people/elizabeth-malin.md) (`elizabeth-malin`) is a parent of [Edward Houghton](../people/edward.md) (`edward`) · **strong**
+[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Edward Houghton](../people/edward-houghton-1839.md) (`edward`) · **strong**
 
 Baptism 1120 names Charles and Elizabeth. The marriage confirms Charles and his trade.
 
@@ -208,7 +208,7 @@ Elizabeth’s maiden name comes from the family history.
 
 [Relationship file](investigations/claims/C016.md)
 
-[Charles Houghton](../people/charles.md) (`charles`) married [Elizabeth Maling](../people/elizabeth-malin.md) (`elizabeth-malin`) · **reported**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) married [Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) · **reported**
 
 The book places the wedding at Stratford in October 1825, with Robert as witness.
 
@@ -220,7 +220,7 @@ Check Malin versus Maling. Mary Ann’s reported birth precedes this wedding.
 
 [Relationship file](investigations/claims/C017.md)
 
-[Thomas Houghton](../people/thomas-bidford.md) (`thomas-bidford`) is a parent of [Charles Houghton](../people/charles.md) (`charles`) · **strong**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Charles Houghton](../people/charles-houghton-1799.md) (`charles`) · **strong**
 
 The baptism names Thomas and Mary. The 1851 age and birthplace fit Charles.
 
@@ -234,7 +234,7 @@ Mary’s maiden name and Thomas’s birthplace are separate claims.
 
 [Relationship file](investigations/claims/C018.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Charles Houghton](../people/charles.md) (`charles`) · **strong**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Charles Houghton](../people/charles-houghton-1799.md) (`charles`) · **strong**
 
 The baptism names Thomas and Mary. The 1851 age and birthplace fit Charles.
 
@@ -248,7 +248,7 @@ Mary’s maiden name and Thomas’s birthplace are separate claims.
 
 [Relationship file](investigations/claims/C019.md)
 
-[Thomas Houghton](../people/thomas-bidford.md) (`thomas-bidford`) married [Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) married [Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) · **reported**
 
 Book reports 1787. The 1787 Bidford wedding located was George’s.
 
@@ -264,7 +264,7 @@ Find a wedding that identifies this bride. Nancey may be from another household.
 
 [Relationship file](investigations/claims/C020.md)
 
-[Thomas Houghton](../people/thomas-1759.md) (`thomas-1759`) may be the same person as [Thomas Houghton](../people/thomas-bidford.md) (`thomas-bidford`) · **likely**
+[Thomas Houghton](../people/thomas-houghton-salford-priors-child-1759.md) (`thomas-1759`) may be the same person as [Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) · **likely**
 
 The family history makes this identification.
 
@@ -278,7 +278,7 @@ No independently checked document traces the child to the Bidford family.
 
 [Relationship file](investigations/claims/C021.md)
 
-[Mary Houghton](../people/mary-salford.md) (`mary-salford`) is a parent of [Thomas Houghton](../people/thomas-1759.md) (`thomas-1759`) · **disputed**
+[Mary Houghton](../people/mary-houghton-salford-priors-1759.md) (`mary-salford`) is a parent of [Thomas Houghton](../people/thomas-houghton-salford-priors-child-1759.md) (`thomas-1759`) · **disputed**
 
 Reported by the family history for St Matthew’s on 19 November 1759.
 
@@ -294,7 +294,7 @@ Original entry unseen.
 
 [Relationship file](investigations/claims/C022.md)
 
-[Thomas Houghton](../people/thomas-salford.md) (`thomas-salford`) is a parent of [Thomas Houghton](../people/thomas-1759.md) (`thomas-1759`) · **disputed**
+[Thomas Houghton](../people/thomas-houghton-salford-priors-father-1759.md) (`thomas-salford`) is a parent of [Thomas Houghton](../people/thomas-houghton-salford-priors-child-1759.md) (`thomas-1759`) · **disputed**
 
 Reported by the family history for St Matthew’s on 19 November 1759.
 
@@ -310,7 +310,7 @@ Original entry unseen.
 
 [Relationship file](investigations/claims/C023.md)
 
-[Ann Harbourne](../people/ann.md) (`ann`) is a parent of [Thomas Houghton](../people/thomas-1759.md) (`thomas-1759`) · **disputed**
+[Ann Harbourne](../people/ann-harbourne.md) (`ann`) is a parent of [Thomas Houghton](../people/thomas-houghton-salford-priors-child-1759.md) (`thomas-1759`) · **disputed**
 
 Thomas profile assigns a son born about 1759 to this couple.
 
@@ -326,7 +326,7 @@ Arrow establishes a wedding only.
 
 [Relationship file](investigations/claims/C024.md)
 
-[Thomas Houghton](../people/thomas-arrow.md) (`thomas-arrow`) is a parent of [Thomas Houghton](../people/thomas-1759.md) (`thomas-1759`) · **disputed**
+[Thomas Houghton](../people/thomas-houghton-arrow-groom-1756.md) (`thomas-arrow`) is a parent of [Thomas Houghton](../people/thomas-houghton-salford-priors-child-1759.md) (`thomas-1759`) · **disputed**
 
 Thomas profile assigns a son born about 1759 to this couple.
 
@@ -342,7 +342,7 @@ Arrow establishes a wedding only.
 
 [Relationship file](investigations/claims/C025.md)
 
-[Thomas Houghton](../people/thomas-arrow.md) (`thomas-arrow`) married [Ann Harbourne](../people/ann.md) (`ann`) · **strong**
+[Thomas Houghton](../people/thomas-houghton-arrow-groom-1756.md) (`thomas-arrow`) married [Ann Harbourne](../people/ann-harbourne.md) (`ann`) · **strong**
 
 Transcript gives Ann Harbone. Sam reports his grandfather named Ann Harbourne as Thomas’s wife.
 
@@ -356,7 +356,7 @@ Neither source establishes the mother at Salford Priors.
 
 [Relationship file](investigations/claims/C026.md)
 
-[Thomas Houghton](../people/thomas-arrow.md) (`thomas-arrow`) may be the same person as [Thomas Houghton](../people/thomas-salford.md) (`thomas-salford`) · **unproven**
+[Thomas Houghton](../people/thomas-houghton-arrow-groom-1756.md) (`thomas-arrow`) may be the same person as [Thomas Houghton](../people/thomas-houghton-salford-priors-father-1759.md) (`thomas-salford`) · **unproven**
 
 Same first name and approximate period.
 
@@ -372,7 +372,7 @@ Do not collapse the two fathers without resolving the two accounts.
 
 [Relationship file](investigations/claims/C027.md)
 
-[Thomas Houghton](../people/thomas-1730.md) (`thomas-1730`) may be the same person as [Thomas Houghton](../people/thomas-arrow.md) (`thomas-arrow`) · **unproven**
+[Thomas Houghton](../people/thomas-houghton-bayton-child-1730.md) (`thomas-1730`) may be the same person as [Thomas Houghton](../people/thomas-houghton-arrow-groom-1756.md) (`thomas-arrow`) · **unproven**
 
 Age fits the 1756 wedding.
 
@@ -388,7 +388,7 @@ No move from Bayton established. Profile mixes burials in 1772 and 1785.
 
 [Relationship file](investigations/claims/C028.md)
 
-[Thomas Houghton](../people/thomas-bayton.md) (`thomas-bayton`) is a parent of [Thomas Houghton](../people/thomas-1730.md) (`thomas-1730`) · **recorded**
+[Thomas Houghton](../people/thomas-houghton-bayton-father-1726-1732.md) (`thomas-bayton`) is a parent of [Thomas Houghton](../people/thomas-houghton-bayton-child-1730.md) (`thomas-1730`) · **recorded**
 
 Both names appear at the 1729/30 baptism.
 
@@ -402,7 +402,7 @@ The child’s adult identity remains open.
 
 [Relationship file](investigations/claims/C029.md)
 
-[Jane Houghton](../people/jane-bayton.md) (`jane-bayton`) is a parent of [Thomas Houghton](../people/thomas-1730.md) (`thomas-1730`) · **recorded**
+[Jane Houghton](../people/jane-houghton.md) (`jane-bayton`) is a parent of [Thomas Houghton](../people/thomas-houghton-bayton-child-1730.md) (`thomas-1730`) · **recorded**
 
 Both names appear at the 1729/30 baptism.
 
@@ -416,7 +416,7 @@ The child’s adult identity remains open.
 
 [Relationship file](investigations/claims/C030.md)
 
-[Thos. Henginton](../people/henginton.md) (`henginton`) married [Jane Pitt](../people/jane-pitt.md) (`jane-pitt`) · **recorded**
+[Thos. Henginton](../people/thos-henginton.md) (`henginton`) married [Jane Pitt](../people/jane-pitt.md) (`jane-pitt`) · **recorded**
 
 Groom transcribed as Henginton of Bayton.
 
@@ -426,7 +426,7 @@ Groom transcribed as Henginton of Bayton.
 
 [Relationship file](investigations/claims/C031.md)
 
-[Thos. Henginton](../people/henginton.md) (`henginton`) may be the same person as [Thomas Houghton](../people/thomas-bayton.md) (`thomas-bayton`) · **weak**
+[Thos. Henginton](../people/thos-henginton.md) (`henginton`) may be the same person as [Thomas Houghton](../people/thomas-houghton-bayton-father-1726-1732.md) (`thomas-bayton`) · **weak**
 
 Parish and forenames fit the Bayton parents.
 
@@ -442,7 +442,7 @@ Surname conflicts. Read the original.
 
 [Relationship file](investigations/claims/C032.md)
 
-[Jane Pitt](../people/jane-pitt.md) (`jane-pitt`) may be the same person as [Jane Houghton](../people/jane-bayton.md) (`jane-bayton`) · **weak**
+[Jane Pitt](../people/jane-pitt.md) (`jane-pitt`) may be the same person as [Jane Houghton](../people/jane-houghton.md) (`jane-bayton`) · **weak**
 
 The first name and locality fit.
 
@@ -458,7 +458,7 @@ Baptisms give no maiden name. The 1723 groom is indexed as Henginton.
 
 [Relationship file](investigations/claims/C033.md)
 
-[Thomas Houghton](../people/thomas-1732.md) (`thomas-1732`) may be the same person as [Thomas Houghton](../people/thomas-bayton.md) (`thomas-bayton`) · **unproven**
+[Thomas Houghton](../people/thomas-houghton-bayton-estate-1732.md) (`thomas-1732`) may be the same person as [Thomas Houghton](../people/thomas-houghton-bayton-father-1726-1732.md) (`thomas-bayton`) · **unproven**
 
 Burial in 1731 and probate with executor Jane in 1732 are plausible.
 
@@ -474,7 +474,7 @@ The index gives no executor kinship. Compare the 1760 profile burial.
 
 [Relationship file](investigations/claims/C034.md)
 
-[Thomas [TL]OUG*N](../people/thomas-1696.md) (`thomas-1696`) may be the same person as [Thomas Houghton](../people/thomas-bayton.md) (`thomas-bayton`) · **weak**
+[Thomas [TL]OUG*N](../people/thomas-uncertain-surname-mamble-1696.md) (`thomas-1696`) may be the same person as [Thomas Houghton](../people/thomas-houghton-bayton-father-1726-1732.md) (`thomas-bayton`) · **weak**
 
 Nearby place and approximate age only.
 
@@ -488,7 +488,7 @@ Check the uncertain surname and reconcile 1696 against 1697.
 
 [Relationship file](investigations/claims/C035.md)
 
-[William Houghton](../people/william-mamble.md) (`william-mamble`) is a parent of [William Houghton](../people/william-1694.md) (`william-1694`) · **recorded**
+[William Houghton](../people/william-houghton-mamble-father-1694.md) (`william-mamble`) is a parent of [William Houghton](../people/william-houghton-mamble-child-1694.md) (`william-1694`) · **recorded**
 
 Named at the Mamble baptism.
 
@@ -498,7 +498,7 @@ Named at the Mamble baptism.
 
 [Relationship file](investigations/claims/C036.md)
 
-[William Houghton](../people/william-mamble.md) (`william-mamble`) is a parent of [Thomas [TL]OUG*N](../people/thomas-1696.md) (`thomas-1696`) · **weak**
+[William Houghton](../people/william-houghton-mamble-father-1694.md) (`william-mamble`) is a parent of [Thomas [TL]OUG*N](../people/thomas-uncertain-surname-mamble-1696.md) (`thomas-1696`) · **weak**
 
 Same parental first names at Mamble two years apart.
 
@@ -514,7 +514,7 @@ Same parental first names at Mamble two years apart.
 
 [Relationship file](investigations/claims/C037.md)
 
-[Elizabeth](../people/elizabeth-mamble.md) (`elizabeth-mamble`) is a parent of [William Houghton](../people/william-1694.md) (`william-1694`) · **recorded**
+[Elizabeth](../people/elizabeth-mamble-1694.md) (`elizabeth-mamble`) is a parent of [William Houghton](../people/william-houghton-mamble-child-1694.md) (`william-1694`) · **recorded**
 
 Named at the Mamble baptism.
 
@@ -524,7 +524,7 @@ Named at the Mamble baptism.
 
 [Relationship file](investigations/claims/C038.md)
 
-[Elizabeth](../people/elizabeth-mamble.md) (`elizabeth-mamble`) is a parent of [Thomas [TL]OUG*N](../people/thomas-1696.md) (`thomas-1696`) · **weak**
+[Elizabeth](../people/elizabeth-mamble-1694.md) (`elizabeth-mamble`) is a parent of [Thomas [TL]OUG*N](../people/thomas-uncertain-surname-mamble-1696.md) (`thomas-1696`) · **weak**
 
 Same parental first names at Mamble two years apart.
 
@@ -540,7 +540,7 @@ Same parental first names at Mamble two years apart.
 
 [Relationship file](investigations/claims/C039.md)
 
-[William Houghton](../people/william-mamble.md) (`william-mamble`) may be the same person as [William Howton](../people/william-1725.md) (`william-1725`) · **unproven**
+[William Houghton](../people/william-houghton-mamble-father-1694.md) (`william-mamble`) may be the same person as [William Howton](../people/william-howton-bayton-estate-1725.md) (`william-1725`) · **unproven**
 
 William and Elizabeth recur.
 
@@ -554,7 +554,7 @@ Elizabeth is named as executor only.
 
 [Relationship file](investigations/claims/C040.md)
 
-[William Howton](../people/william-elder.md) (`william-elder`) is a parent of [William Houghton](../people/william-mamble.md) (`william-mamble`) · **weak**
+[William Howton](../people/william-howton-bayton-elder-1703.md) (`william-elder`) is a parent of [William Houghton](../people/william-houghton-mamble-father-1694.md) (`william-mamble`) · **weak**
 
 The elder distinguishes a namesake.
 
@@ -570,7 +570,7 @@ The 1694 father and son could already explain both Williams.
 
 [Relationship file](investigations/claims/C041.md)
 
-[William Howton](../people/william-elder.md) (`william-elder`) married [Margaret Houghton](../people/margaret-bayton.md) (`margaret-bayton`) · **unproven**
+[William Howton](../people/william-howton-bayton-elder-1703.md) (`william-elder`) married [Margaret Houghton](../people/margaret-houghton-bayton-1703.md) (`margaret-bayton`) · **unproven**
 
 Margaret is executor of the estate matching the burial.
 
@@ -584,7 +584,7 @@ Executorship does not prove marriage.
 
 [Relationship file](investigations/claims/C042.md)
 
-[Margaret Howton](../people/margaret-bond.md) (`margaret-bond`) may be the same person as [Margaret Houghton](../people/margaret-bayton.md) (`margaret-bayton`) · **unproven**
+[Margaret Howton](../people/margaret-howton.md) (`margaret-bond`) may be the same person as [Margaret Houghton](../people/margaret-houghton-bayton-1703.md) (`margaret-bayton`) · **unproven**
 
 Similar name across the Bircher and Bayton records.
 
@@ -598,7 +598,7 @@ No common relative or property established.
 
 [Relationship file](investigations/claims/C043.md)
 
-[William Haughton](../people/william-1660.md) (`william-1660`) may be the same person as [William Howton](../people/william-elder.md) (`william-elder`) · **very-weak**
+[William Haughton](../people/william-haughton.md) (`william-1660`) may be the same person as [William Howton](../people/william-howton-bayton-elder-1703.md) (`william-elder`) · **very-weak**
 
 The dates allow survival to 1703.
 
@@ -614,7 +614,7 @@ No move to Bayton. Two local namesake burials and a compressed chronology weaken
 
 [Relationship file](investigations/claims/C044.md)
 
-[Richard Haughton](../people/richard-kinlet.md) (`richard-kinlet`) is a parent of [William Haughton](../people/william-1660.md) (`william-1660`) · **recorded**
+[Richard Haughton](../people/richard-haughton-kinlet-1660.md) (`richard-kinlet`) is a parent of [William Haughton](../people/william-haughton.md) (`william-1660`) · **recorded**
 
 Both readings give Richard.
 
@@ -626,7 +626,7 @@ One baptism, two readings.
 
 [Relationship file](investigations/claims/C045.md)
 
-[Eliz. or Elianor](../people/kinlet-mother.md) (`kinlet-mother`) is a parent of [William Haughton](../people/william-1660.md) (`william-1660`) · **disputed**
+[Eliz. or Elianor](../people/eliz-or-elianor-kinlet-1660.md) (`kinlet-mother`) is a parent of [William Haughton](../people/william-haughton.md) (`william-1660`) · **disputed**
 
 Printed abbreviation Eliz. differs from Elianor.
 
@@ -642,7 +642,7 @@ Inspect the surviving register and contemporary copy.
 
 [Relationship file](investigations/claims/C046.md)
 
-[Richard Howton](../people/richard-bond.md) (`richard-bond`) may be the same person as [Richard Haughton](../people/richard-kinlet.md) (`richard-kinlet`) · **very-weak**
+[Richard Howton](../people/richard-howton-bond-1634.md) (`richard-bond`) may be the same person as [Richard Haughton](../people/richard-haughton-kinlet-1660.md) (`richard-kinlet`) · **very-weak**
 
 Separate Richard, kept for comparison. A 1634 legal transaction more likely concerns an adult than an infant.
 
@@ -656,7 +656,7 @@ No shared residence or direct family evidence.
 
 [Relationship file](investigations/claims/C047.md)
 
-[Richard Haughton](../people/richard-1634.md) (`richard-1634`) may be the same person as [Richard Haughton](../people/richard-kinlet.md) (`richard-kinlet`) · **very-weak**
+[Richard Haughton](../people/richard-haughton-ludlow-1634.md) (`richard-1634`) may be the same person as [Richard Haughton](../people/richard-haughton-kinlet-1660.md) (`richard-kinlet`) · **very-weak**
 
 Separate Richard, kept for comparison. Age fits but no move has been established.
 
@@ -670,7 +670,7 @@ No shared residence or direct family evidence.
 
 [Relationship file](investigations/claims/C048.md)
 
-[Richard Howton](../people/richard-1635.md) (`richard-1635`) may be the same person as [Richard Haughton](../people/richard-kinlet.md) (`richard-kinlet`) · **very-weak**
+[Richard Howton](../people/richard-howton-ludlow-1635.md) (`richard-1635`) may be the same person as [Richard Haughton](../people/richard-haughton-kinlet-1660.md) (`richard-kinlet`) · **very-weak**
 
 Separate Richard, kept for comparison. Age fits but no move has been established.
 
@@ -684,7 +684,7 @@ No shared residence or direct family evidence.
 
 [Relationship file](investigations/claims/C049.md)
 
-[James Monk](../people/james.md) (`james`) is a parent of [Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) · **strong**
+[James Monk](../people/james-monk.md) (`james`) is a parent of [Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) · **strong**
 
 Father named in the marriage transcript and household.
 
@@ -694,7 +694,7 @@ Father named in the marriage transcript and household.
 
 [Relationship file](investigations/claims/C050.md)
 
-[Elizabeth](../people/mrs-monk.md) (`mrs-monk`) is a parent of [Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) · **reported**
+[Elizabeth](../people/elizabeth-wife-of-james-monk.md) (`mrs-monk`) is a parent of [Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) · **reported**
 
 Family history names this parent.
 
@@ -704,7 +704,7 @@ Family history names this parent.
 
 [Relationship file](investigations/claims/C051.md)
 
-[Anna](../people/anna.md) (`anna`) is a parent of [Florence Anna Maria Booden](../people/florence.md) (`florence`) · **reported**
+[Anna](../people/anna-mother-of-florence-booden.md) (`anna`) is a parent of [Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) · **reported**
 
 Family history names this parent.
 
@@ -714,7 +714,7 @@ Family history names this parent.
 
 [Relationship file](investigations/claims/C052.md)
 
-[Richard Booden](../people/richard-booden.md) (`richard-booden`) is a parent of [Florence Anna Maria Booden](../people/florence.md) (`florence`) · **reported**
+[Richard Booden](../people/richard-booden.md) (`richard-booden`) is a parent of [Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) · **reported**
 
 Family history names this parent.
 
@@ -724,7 +724,7 @@ Family history names this parent.
 
 [Relationship file](investigations/claims/C053.md)
 
-[Charles William Dowell](../people/dowell.md) (`dowell`) is a parent of [Ethel Dowell](../people/ethel.md) (`ethel`) · **reported**
+[Charles William Dowell](../people/charles-william-dowell.md) (`dowell`) is a parent of [Ethel Dowell](../people/ethel-dowell.md) (`ethel`) · **reported**
 
 Family history names this parent.
 
@@ -734,7 +734,7 @@ Family history names this parent.
 
 [Relationship file](investigations/claims/C054.md)
 
-[Ellen](../people/ellen.md) (`ellen`) is a parent of [Ethel Dowell](../people/ethel.md) (`ethel`) · **reported**
+[Ellen](../people/ellen-mother-of-ethel-dowell.md) (`ellen`) is a parent of [Ethel Dowell](../people/ethel-dowell.md) (`ethel`) · **reported**
 
 Family history names this parent.
 
@@ -744,7 +744,7 @@ Family history names this parent.
 
 [Relationship file](investigations/claims/C055.md)
 
-[Mary Sprag](../people/mary-1771.md) (`mary-1771`) may be the same person as [Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) · **weak**
+[Mary Sprag](../people/mary-sprag.md) (`mary-1771`) may be the same person as [Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) · **weak**
 
 Birth date is plausible for the reported wedding.
 
@@ -760,7 +760,7 @@ If baptised as a baby she would have been 14 in April 1786.
 
 [Relationship file](investigations/claims/C056.md)
 
-[Isaac Sprag](../people/isaac.md) (`isaac`) married [Ann Docker](../people/ann-docker.md) (`ann-docker`) · **recorded**
+[Isaac Sprag](../people/isaac-sprag.md) (`isaac`) married [Ann Docker](../people/ann-docker.md) (`ann-docker`) · **recorded**
 
 Isaac of Maxstoke at Berkswell.
 
@@ -770,7 +770,7 @@ Isaac of Maxstoke at Berkswell.
 
 [Relationship file](investigations/claims/C057.md)
 
-[Isaac Sprag](../people/isaac.md) (`isaac`) is a parent of [Mary Sprag](../people/mary-1771.md) (`mary-1771`) · **likely**
+[Isaac Sprag](../people/isaac-sprag.md) (`isaac`) is a parent of [Mary Sprag](../people/mary-sprag.md) (`mary-1771`) · **likely**
 
 First names fit the parents at Maxstoke.
 
@@ -782,7 +782,7 @@ The baptism cannot confirm the mother’s maiden name.
 
 [Relationship file](investigations/claims/C058.md)
 
-[Ann Docker](../people/ann-docker.md) (`ann-docker`) is a parent of [Mary Sprag](../people/mary-1771.md) (`mary-1771`) · **likely**
+[Ann Docker](../people/ann-docker.md) (`ann-docker`) is a parent of [Mary Sprag](../people/mary-sprag.md) (`mary-1771`) · **likely**
 
 First names fit the parents at Maxstoke.
 
@@ -794,7 +794,7 @@ The baptism cannot confirm the mother’s maiden name.
 
 [Relationship file](investigations/claims/C059.md)
 
-[Hannah Houghton](../people/hannah-1736.md) (`hannah-1736`) married [Thos Angel](../people/angel.md) (`angel`) · **recorded**
+[Hannah Houghton](../people/hannah-houghton.md) (`hannah-1736`) married [Thos Angel](../people/thos-angel.md) (`angel`) · **recorded**
 
 Local surname presence only.
 
@@ -804,7 +804,7 @@ Local surname presence only.
 
 [Relationship file](investigations/claims/C060.md)
 
-[Sidney Houghton](../people/sidney.md) (`sidney`) is a parent of [Michael Houghton](../people/sidney-child-michael.md) (`sidney-child-michael`) · **reported**
+[Sidney Houghton](../people/sidney-houghton.md) (`sidney`) is a parent of [Michael Houghton](../people/michael-houghton.md) (`sidney-child-michael`) · **reported**
 
 Child named in the family compilation.
 
@@ -816,7 +816,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C061.md)
 
-[Diane Willmoth](../people/diane.md) (`diane`) is a parent of [Michael Houghton](../people/sidney-child-michael.md) (`sidney-child-michael`) · **reported**
+[Diane Willmoth](../people/diane-willmoth.md) (`diane`) is a parent of [Michael Houghton](../people/michael-houghton.md) (`sidney-child-michael`) · **reported**
 
 Child named in the family compilation.
 
@@ -828,7 +828,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C062.md)
 
-[Sidney Houghton](../people/sidney.md) (`sidney`) is a parent of [Lee Houghton](../people/sidney-child-lee.md) (`sidney-child-lee`) · **reported**
+[Sidney Houghton](../people/sidney-houghton.md) (`sidney`) is a parent of [Lee Houghton](../people/lee-houghton.md) (`sidney-child-lee`) · **reported**
 
 Child named in the family compilation.
 
@@ -840,7 +840,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C063.md)
 
-[Diane Willmoth](../people/diane.md) (`diane`) is a parent of [Lee Houghton](../people/sidney-child-lee.md) (`sidney-child-lee`) · **reported**
+[Diane Willmoth](../people/diane-willmoth.md) (`diane`) is a parent of [Lee Houghton](../people/lee-houghton.md) (`sidney-child-lee`) · **reported**
 
 Child named in the family compilation.
 
@@ -852,7 +852,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C064.md)
 
-[Bert Houghton](../people/bert.md) (`bert`) is a parent of [Margaret Houghton](../people/bert-child-margaret.md) (`bert-child-margaret`) · **reported**
+[Bert Houghton](../people/bert-houghton.md) (`bert`) is a parent of [Margaret Houghton](../people/margaret-houghton-daughter-of-bert.md) (`bert-child-margaret`) · **reported**
 
 Child named in the family compilation.
 
@@ -864,7 +864,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C065.md)
 
-[Ethel Dowell](../people/ethel.md) (`ethel`) is a parent of [Margaret Houghton](../people/bert-child-margaret.md) (`bert-child-margaret`) · **reported**
+[Ethel Dowell](../people/ethel-dowell.md) (`ethel`) is a parent of [Margaret Houghton](../people/margaret-houghton-daughter-of-bert.md) (`bert-child-margaret`) · **reported**
 
 Child named in the family compilation.
 
@@ -876,7 +876,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C066.md)
 
-[Bert Houghton](../people/bert.md) (`bert`) is a parent of [Bert W Houghton](../people/bert-child-bert-w.md) (`bert-child-bert-w`) · **reported**
+[Bert Houghton](../people/bert-houghton.md) (`bert`) is a parent of [Bert W Houghton](../people/bert-w-houghton.md) (`bert-child-bert-w`) · **reported**
 
 Child named in the family compilation.
 
@@ -888,7 +888,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C067.md)
 
-[Ethel Dowell](../people/ethel.md) (`ethel`) is a parent of [Bert W Houghton](../people/bert-child-bert-w.md) (`bert-child-bert-w`) · **reported**
+[Ethel Dowell](../people/ethel-dowell.md) (`ethel`) is a parent of [Bert W Houghton](../people/bert-w-houghton.md) (`bert-child-bert-w`) · **reported**
 
 Child named in the family compilation.
 
@@ -900,7 +900,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C068.md)
 
-[Bert Houghton](../people/bert.md) (`bert`) is a parent of [Leslie Houghton](../people/bert-child-leslie.md) (`bert-child-leslie`) · **reported**
+[Bert Houghton](../people/bert-houghton.md) (`bert`) is a parent of [Leslie Houghton](../people/leslie-houghton.md) (`bert-child-leslie`) · **reported**
 
 Child named in the family compilation.
 
@@ -912,7 +912,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C069.md)
 
-[Ethel Dowell](../people/ethel.md) (`ethel`) is a parent of [Leslie Houghton](../people/bert-child-leslie.md) (`bert-child-leslie`) · **reported**
+[Ethel Dowell](../people/ethel-dowell.md) (`ethel`) is a parent of [Leslie Houghton](../people/leslie-houghton.md) (`bert-child-leslie`) · **reported**
 
 Child named in the family compilation.
 
@@ -924,7 +924,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C070.md)
 
-[Bert Houghton](../people/bert.md) (`bert`) is a parent of [Eric Houghton](../people/bert-child-eric.md) (`bert-child-eric`) · **reported**
+[Bert Houghton](../people/bert-houghton.md) (`bert`) is a parent of [Eric Houghton](../people/eric-houghton.md) (`bert-child-eric`) · **reported**
 
 Child named in the family compilation.
 
@@ -936,7 +936,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C071.md)
 
-[Ethel Dowell](../people/ethel.md) (`ethel`) is a parent of [Eric Houghton](../people/bert-child-eric.md) (`bert-child-eric`) · **reported**
+[Ethel Dowell](../people/ethel-dowell.md) (`ethel`) is a parent of [Eric Houghton](../people/eric-houghton.md) (`bert-child-eric`) · **reported**
 
 Child named in the family compilation.
 
@@ -948,7 +948,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C072.md)
 
-[Robert Monk Houghton](../people/robert.md) (`robert`) is a parent of [Elsie Maud Houghton](../people/robert-child-elsie-maud.md) (`robert-child-elsie-maud`) · **reported**
+[Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) is a parent of [Elsie Maud Houghton](../people/elsie-maud-houghton.md) (`robert-child-elsie-maud`) · **reported**
 
 Child named in the family compilation.
 
@@ -960,7 +960,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C073.md)
 
-[Florence Anna Maria Booden](../people/florence.md) (`florence`) is a parent of [Elsie Maud Houghton](../people/robert-child-elsie-maud.md) (`robert-child-elsie-maud`) · **reported**
+[Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) is a parent of [Elsie Maud Houghton](../people/elsie-maud-houghton.md) (`robert-child-elsie-maud`) · **reported**
 
 Child named in the family compilation.
 
@@ -972,7 +972,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C074.md)
 
-[Robert Monk Houghton](../people/robert.md) (`robert`) is a parent of [Florence Elizabeth Houghton](../people/robert-child-florence-elizabeth.md) (`robert-child-florence-elizabeth`) · **reported**
+[Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) is a parent of [Florence Elizabeth Houghton](../people/florence-elizabeth-houghton.md) (`robert-child-florence-elizabeth`) · **reported**
 
 Child named in the family compilation.
 
@@ -984,7 +984,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C075.md)
 
-[Florence Anna Maria Booden](../people/florence.md) (`florence`) is a parent of [Florence Elizabeth Houghton](../people/robert-child-florence-elizabeth.md) (`robert-child-florence-elizabeth`) · **reported**
+[Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) is a parent of [Florence Elizabeth Houghton](../people/florence-elizabeth-houghton.md) (`robert-child-florence-elizabeth`) · **reported**
 
 Child named in the family compilation.
 
@@ -996,7 +996,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C076.md)
 
-[Robert Monk Houghton](../people/robert.md) (`robert`) is a parent of [Amy Victoria Houghton](../people/robert-child-amy-victoria.md) (`robert-child-amy-victoria`) · **reported**
+[Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) is a parent of [Amy Victoria Houghton](../people/amy-victoria-houghton.md) (`robert-child-amy-victoria`) · **reported**
 
 Child named in the family compilation.
 
@@ -1008,7 +1008,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C077.md)
 
-[Florence Anna Maria Booden](../people/florence.md) (`florence`) is a parent of [Amy Victoria Houghton](../people/robert-child-amy-victoria.md) (`robert-child-amy-victoria`) · **reported**
+[Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) is a parent of [Amy Victoria Houghton](../people/amy-victoria-houghton.md) (`robert-child-amy-victoria`) · **reported**
 
 Child named in the family compilation.
 
@@ -1020,7 +1020,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C078.md)
 
-[Robert Monk Houghton](../people/robert.md) (`robert`) is a parent of [William Edward Houghton](../people/robert-child-william-edward.md) (`robert-child-william-edward`) · **reported**
+[Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) is a parent of [William Edward Houghton](../people/william-edward-houghton.md) (`robert-child-william-edward`) · **reported**
 
 Child named in the family compilation.
 
@@ -1032,7 +1032,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C079.md)
 
-[Florence Anna Maria Booden](../people/florence.md) (`florence`) is a parent of [William Edward Houghton](../people/robert-child-william-edward.md) (`robert-child-william-edward`) · **reported**
+[Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) is a parent of [William Edward Houghton](../people/william-edward-houghton.md) (`robert-child-william-edward`) · **reported**
 
 Child named in the family compilation.
 
@@ -1044,7 +1044,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C080.md)
 
-[Robert Monk Houghton](../people/robert.md) (`robert`) is a parent of [Minnie Houghton](../people/robert-child-minnie.md) (`robert-child-minnie`) · **reported**
+[Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) is a parent of [Minnie Houghton](../people/minnie-houghton.md) (`robert-child-minnie`) · **reported**
 
 Child named in the family compilation.
 
@@ -1056,7 +1056,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C081.md)
 
-[Florence Anna Maria Booden](../people/florence.md) (`florence`) is a parent of [Minnie Houghton](../people/robert-child-minnie.md) (`robert-child-minnie`) · **reported**
+[Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) is a parent of [Minnie Houghton](../people/minnie-houghton.md) (`robert-child-minnie`) · **reported**
 
 Child named in the family compilation.
 
@@ -1068,7 +1068,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C082.md)
 
-[Robert Monk Houghton](../people/robert.md) (`robert`) is a parent of [Harry Houghton](../people/robert-child-harry.md) (`robert-child-harry`) · **reported**
+[Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) is a parent of [Harry Houghton](../people/harry-houghton-son-of-robert-monk.md) (`robert-child-harry`) · **reported**
 
 Child named in the family compilation.
 
@@ -1080,7 +1080,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C083.md)
 
-[Florence Anna Maria Booden](../people/florence.md) (`florence`) is a parent of [Harry Houghton](../people/robert-child-harry.md) (`robert-child-harry`) · **reported**
+[Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) is a parent of [Harry Houghton](../people/harry-houghton-son-of-robert-monk.md) (`robert-child-harry`) · **reported**
 
 Child named in the family compilation.
 
@@ -1092,7 +1092,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C084.md)
 
-[Robert Monk Houghton](../people/robert.md) (`robert`) is a parent of [George Houghton](../people/robert-child-george.md) (`robert-child-george`) · **reported**
+[Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) is a parent of [George Houghton](../people/george-houghton.md) (`robert-child-george`) · **reported**
 
 Child named in the family compilation.
 
@@ -1104,7 +1104,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C085.md)
 
-[Florence Anna Maria Booden](../people/florence.md) (`florence`) is a parent of [George Houghton](../people/robert-child-george.md) (`robert-child-george`) · **reported**
+[Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) is a parent of [George Houghton](../people/george-houghton.md) (`robert-child-george`) · **reported**
 
 Child named in the family compilation.
 
@@ -1116,7 +1116,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C086.md)
 
-[Robert Monk Houghton](../people/robert.md) (`robert`) is a parent of [Robert James Houghton](../people/robert-child-robert-james.md) (`robert-child-robert-james`) · **reported**
+[Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) is a parent of [Robert James Houghton](../people/robert-james-houghton.md) (`robert-child-robert-james`) · **reported**
 
 Child named in the family compilation.
 
@@ -1128,7 +1128,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C087.md)
 
-[Florence Anna Maria Booden](../people/florence.md) (`florence`) is a parent of [Robert James Houghton](../people/robert-child-robert-james.md) (`robert-child-robert-james`) · **reported**
+[Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) is a parent of [Robert James Houghton](../people/robert-james-houghton.md) (`robert-child-robert-james`) · **reported**
 
 Child named in the family compilation.
 
@@ -1140,7 +1140,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C088.md)
 
-[Robert Monk Houghton](../people/robert.md) (`robert`) is a parent of [Thomas Houghton](../people/robert-child-thomas.md) (`robert-child-thomas`) · **reported**
+[Robert Monk Houghton](../people/robert-monk-houghton.md) (`robert`) is a parent of [Thomas Houghton](../people/thomas-houghton-aston-1914.md) (`robert-child-thomas`) · **reported**
 
 Child named in the family compilation.
 
@@ -1152,7 +1152,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C089.md)
 
-[Florence Anna Maria Booden](../people/florence.md) (`florence`) is a parent of [Thomas Houghton](../people/robert-child-thomas.md) (`robert-child-thomas`) · **reported**
+[Florence Anna Maria Booden](../people/florence-anna-maria-booden.md) (`florence`) is a parent of [Thomas Houghton](../people/thomas-houghton-aston-1914.md) (`robert-child-thomas`) · **reported**
 
 Child named in the family compilation.
 
@@ -1164,7 +1164,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C090.md)
 
-[Edward Houghton](../people/edward.md) (`edward`) is a parent of [Charles Houghton](../people/edward-child-charles.md) (`edward-child-charles`) · **reported**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Charles Houghton](../people/charles-houghton-son-of-edward.md) (`edward-child-charles`) · **reported**
 
 Child named in the family compilation.
 
@@ -1176,7 +1176,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C091.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Charles Houghton](../people/edward-child-charles.md) (`edward-child-charles`) · **reported**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Charles Houghton](../people/charles-houghton-son-of-edward.md) (`edward-child-charles`) · **reported**
 
 Child named in the family compilation.
 
@@ -1188,7 +1188,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C092.md)
 
-[Edward Houghton](../people/edward.md) (`edward`) is a parent of [James Houghton](../people/edward-child-james.md) (`edward-child-james`) · **reported**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [James Houghton](../people/james-houghton.md) (`edward-child-james`) · **reported**
 
 Child named in the family compilation.
 
@@ -1200,7 +1200,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C093.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [James Houghton](../people/edward-child-james.md) (`edward-child-james`) · **reported**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [James Houghton](../people/james-houghton.md) (`edward-child-james`) · **reported**
 
 Child named in the family compilation.
 
@@ -1212,7 +1212,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C094.md)
 
-[Edward Houghton](../people/edward.md) (`edward`) is a parent of [Edward Francis Houghton](../people/edward-child-edward-francis.md) (`edward-child-edward-francis`) · **reported**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Edward Francis Houghton](../people/edward-francis-houghton.md) (`edward-child-edward-francis`) · **reported**
 
 Child named in the family compilation.
 
@@ -1224,7 +1224,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C095.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Edward Francis Houghton](../people/edward-child-edward-francis.md) (`edward-child-edward-francis`) · **reported**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Edward Francis Houghton](../people/edward-francis-houghton.md) (`edward-child-edward-francis`) · **reported**
 
 Child named in the family compilation.
 
@@ -1236,7 +1236,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C096.md)
 
-[Edward Houghton](../people/edward.md) (`edward`) is a parent of [Mary Elizabeth Houghton](../people/edward-child-mary-elizabeth.md) (`edward-child-mary-elizabeth`) · **reported**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Mary Elizabeth Houghton](../people/mary-elizabeth-houghton.md) (`edward-child-mary-elizabeth`) · **reported**
 
 Child named in the family compilation.
 
@@ -1248,7 +1248,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C097.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Mary Elizabeth Houghton](../people/edward-child-mary-elizabeth.md) (`edward-child-mary-elizabeth`) · **reported**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Mary Elizabeth Houghton](../people/mary-elizabeth-houghton.md) (`edward-child-mary-elizabeth`) · **reported**
 
 Child named in the family compilation.
 
@@ -1260,7 +1260,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C098.md)
 
-[Edward Houghton](../people/edward.md) (`edward`) is a parent of [Florence Houghton](../people/edward-child-florence.md) (`edward-child-florence`) · **reported**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Florence Houghton](../people/florence-houghton.md) (`edward-child-florence`) · **reported**
 
 Child named in the family compilation.
 
@@ -1272,7 +1272,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C099.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Florence Houghton](../people/edward-child-florence.md) (`edward-child-florence`) · **reported**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Florence Houghton](../people/florence-houghton.md) (`edward-child-florence`) · **reported**
 
 Child named in the family compilation.
 
@@ -1284,7 +1284,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C100.md)
 
-[Edward Houghton](../people/edward.md) (`edward`) is a parent of [Lizzie Jane Houghton](../people/edward-child-lizzie-jane.md) (`edward-child-lizzie-jane`) · **reported**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Lizzie Jane Houghton](../people/lizzie-jane-houghton.md) (`edward-child-lizzie-jane`) · **reported**
 
 Child named in the family compilation.
 
@@ -1296,7 +1296,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C101.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Lizzie Jane Houghton](../people/edward-child-lizzie-jane.md) (`edward-child-lizzie-jane`) · **reported**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Lizzie Jane Houghton](../people/lizzie-jane-houghton.md) (`edward-child-lizzie-jane`) · **reported**
 
 Child named in the family compilation.
 
@@ -1308,7 +1308,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C102.md)
 
-[Edward Houghton](../people/edward.md) (`edward`) is a parent of [Fred Houghton](../people/edward-child-fred.md) (`edward-child-fred`) · **reported**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Fred Houghton](../people/fred-houghton.md) (`edward-child-fred`) · **reported**
 
 Child named in the family compilation.
 
@@ -1320,7 +1320,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C103.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Fred Houghton](../people/edward-child-fred.md) (`edward-child-fred`) · **reported**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Fred Houghton](../people/fred-houghton.md) (`edward-child-fred`) · **reported**
 
 Child named in the family compilation.
 
@@ -1332,7 +1332,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C104.md)
 
-[Edward Houghton](../people/edward.md) (`edward`) is a parent of [Harry Houghton](../people/edward-child-harry.md) (`edward-child-harry`) · **reported**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [Harry Houghton](../people/harry-houghton-son-of-edward.md) (`edward-child-harry`) · **reported**
 
 Child named in the family compilation.
 
@@ -1344,7 +1344,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C105.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Harry Houghton](../people/edward-child-harry.md) (`edward-child-harry`) · **reported**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [Harry Houghton](../people/harry-houghton-son-of-edward.md) (`edward-child-harry`) · **reported**
 
 Child named in the family compilation.
 
@@ -1356,7 +1356,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C106.md)
 
-[Edward Houghton](../people/edward.md) (`edward`) is a parent of [George Edward Houghton](../people/edward-child-george-edward.md) (`edward-child-george-edward`) · **reported**
+[Edward Houghton](../people/edward-houghton-1839.md) (`edward`) is a parent of [George Edward Houghton](../people/george-edward-houghton.md) (`edward-child-george-edward`) · **reported**
 
 Child named in the family compilation.
 
@@ -1368,7 +1368,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C107.md)
 
-[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [George Edward Houghton](../people/edward-child-george-edward.md) (`edward-child-george-edward`) · **reported**
+[Elizabeth Monk](../people/elizabeth-monk.md) (`elizabeth-monk`) is a parent of [George Edward Houghton](../people/george-edward-houghton.md) (`edward-child-george-edward`) · **reported**
 
 Child named in the family compilation.
 
@@ -1380,7 +1380,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C108.md)
 
-[Charles Houghton](../people/charles.md) (`charles`) is a parent of [Mary Ann Houghton](../people/charles-child-mary-ann.md) (`charles-child-mary-ann`) · **reported**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Mary Ann Houghton](../people/mary-ann-houghton.md) (`charles-child-mary-ann`) · **reported**
 
 Child named in the family compilation.
 
@@ -1392,7 +1392,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C109.md)
 
-[Elizabeth Maling](../people/elizabeth-malin.md) (`elizabeth-malin`) is a parent of [Mary Ann Houghton](../people/charles-child-mary-ann.md) (`charles-child-mary-ann`) · **reported**
+[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Mary Ann Houghton](../people/mary-ann-houghton.md) (`charles-child-mary-ann`) · **reported**
 
 Child named in the family compilation.
 
@@ -1404,7 +1404,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C110.md)
 
-[Charles Houghton](../people/charles.md) (`charles`) is a parent of [Emma Houghton](../people/charles-child-emma.md) (`charles-child-emma`) · **reported**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Emma Houghton](../people/emma-houghton.md) (`charles-child-emma`) · **reported**
 
 Child named in the family compilation.
 
@@ -1416,7 +1416,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C111.md)
 
-[Elizabeth Maling](../people/elizabeth-malin.md) (`elizabeth-malin`) is a parent of [Emma Houghton](../people/charles-child-emma.md) (`charles-child-emma`) · **reported**
+[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Emma Houghton](../people/emma-houghton.md) (`charles-child-emma`) · **reported**
 
 Child named in the family compilation.
 
@@ -1428,7 +1428,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C112.md)
 
-[Charles Houghton](../people/charles.md) (`charles`) is a parent of [Martha Houghton](../people/charles-child-martha.md) (`charles-child-martha`) · **reported**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Martha Houghton](../people/martha-houghton.md) (`charles-child-martha`) · **reported**
 
 Child named in the family compilation.
 
@@ -1440,7 +1440,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C113.md)
 
-[Elizabeth Maling](../people/elizabeth-malin.md) (`elizabeth-malin`) is a parent of [Martha Houghton](../people/charles-child-martha.md) (`charles-child-martha`) · **reported**
+[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Martha Houghton](../people/martha-houghton.md) (`charles-child-martha`) · **reported**
 
 Child named in the family compilation.
 
@@ -1452,7 +1452,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C114.md)
 
-[Charles Houghton](../people/charles.md) (`charles`) is a parent of [Robert Malin Houghton](../people/charles-child-robert-malin.md) (`charles-child-robert-malin`) · **reported**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Robert Malin Houghton](../people/robert-malin-houghton.md) (`charles-child-robert-malin`) · **reported**
 
 Child named in the family compilation.
 
@@ -1464,7 +1464,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C115.md)
 
-[Elizabeth Maling](../people/elizabeth-malin.md) (`elizabeth-malin`) is a parent of [Robert Malin Houghton](../people/charles-child-robert-malin.md) (`charles-child-robert-malin`) · **reported**
+[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Robert Malin Houghton](../people/robert-malin-houghton.md) (`charles-child-robert-malin`) · **reported**
 
 Child named in the family compilation.
 
@@ -1476,7 +1476,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C116.md)
 
-[Charles Houghton](../people/charles.md) (`charles`) is a parent of [Elizabeth Houghton](../people/charles-child-elizabeth.md) (`charles-child-elizabeth`) · **reported**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Elizabeth Houghton](../people/elizabeth-houghton-daughter-of-charles.md) (`charles-child-elizabeth`) · **reported**
 
 Child named in the family compilation.
 
@@ -1488,7 +1488,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C117.md)
 
-[Elizabeth Maling](../people/elizabeth-malin.md) (`elizabeth-malin`) is a parent of [Elizabeth Houghton](../people/charles-child-elizabeth.md) (`charles-child-elizabeth`) · **reported**
+[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Elizabeth Houghton](../people/elizabeth-houghton-daughter-of-charles.md) (`charles-child-elizabeth`) · **reported**
 
 Child named in the family compilation.
 
@@ -1500,7 +1500,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C118.md)
 
-[Charles Houghton](../people/charles.md) (`charles`) is a parent of [Charles Houghton](../people/charles-child-charles.md) (`charles-child-charles`) · **reported**
+[Charles Houghton](../people/charles-houghton-1799.md) (`charles`) is a parent of [Charles Houghton](../people/charles-houghton-son-of-charles.md) (`charles-child-charles`) · **reported**
 
 Child named in the family compilation.
 
@@ -1512,7 +1512,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C119.md)
 
-[Elizabeth Maling](../people/elizabeth-malin.md) (`elizabeth-malin`) is a parent of [Charles Houghton](../people/charles-child-charles.md) (`charles-child-charles`) · **reported**
+[Elizabeth Maling](../people/elizabeth-maling.md) (`elizabeth-malin`) is a parent of [Charles Houghton](../people/charles-houghton-son-of-charles.md) (`charles-child-charles`) · **reported**
 
 Child named in the family compilation.
 
@@ -1524,7 +1524,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C120.md)
 
-[Thomas Houghton](../people/thomas-bidford.md) (`thomas-bidford`) is a parent of [John Houghton](../people/thomas-bidford-child-john.md) (`thomas-bidford-child-john`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [John Houghton](../people/john-houghton-bidford-1788.md) (`thomas-bidford-child-john`) · **reported**
 
 Child named in the family compilation.
 
@@ -1536,7 +1536,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C121.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [John Houghton](../people/thomas-bidford-child-john.md) (`thomas-bidford-child-john`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [John Houghton](../people/john-houghton-bidford-1788.md) (`thomas-bidford-child-john`) · **reported**
 
 Child named in the family compilation.
 
@@ -1548,7 +1548,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C122.md)
 
-[Thomas Houghton](../people/thomas-bidford.md) (`thomas-bidford`) is a parent of [Edward Houghton](../people/thomas-bidford-child-edward.md) (`thomas-bidford-child-edward`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Edward Houghton](../people/edward-houghton-bidford-family.md) (`thomas-bidford-child-edward`) · **reported**
 
 Child named in the family compilation.
 
@@ -1560,7 +1560,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C123.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Edward Houghton](../people/thomas-bidford-child-edward.md) (`thomas-bidford-child-edward`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Edward Houghton](../people/edward-houghton-bidford-family.md) (`thomas-bidford-child-edward`) · **reported**
 
 Child named in the family compilation.
 
@@ -1572,7 +1572,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C124.md)
 
-[Thomas Houghton](../people/thomas-bidford.md) (`thomas-bidford`) is a parent of [Job Houghton](../people/thomas-bidford-child-job.md) (`thomas-bidford-child-job`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Job Houghton](../people/job-houghton.md) (`thomas-bidford-child-job`) · **reported**
 
 Child named in the family compilation.
 
@@ -1584,7 +1584,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C125.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Job Houghton](../people/thomas-bidford-child-job.md) (`thomas-bidford-child-job`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Job Houghton](../people/job-houghton.md) (`thomas-bidford-child-job`) · **reported**
 
 Child named in the family compilation.
 
@@ -1596,7 +1596,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C126.md)
 
-[Thomas Houghton](../people/thomas-bidford.md) (`thomas-bidford`) is a parent of [William Houghton](../people/thomas-bidford-child-william.md) (`thomas-bidford-child-william`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [William Houghton](../people/william-houghton-bidford-family.md) (`thomas-bidford-child-william`) · **reported**
 
 Child named in the family compilation.
 
@@ -1608,7 +1608,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C127.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [William Houghton](../people/thomas-bidford-child-william.md) (`thomas-bidford-child-william`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [William Houghton](../people/william-houghton-bidford-family.md) (`thomas-bidford-child-william`) · **reported**
 
 Child named in the family compilation.
 
@@ -1620,7 +1620,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C128.md)
 
-[Thomas Houghton](../people/thomas-bidford.md) (`thomas-bidford`) is a parent of [Robert Houghton](../people/thomas-bidford-child-robert.md) (`thomas-bidford-child-robert`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Robert Houghton](../people/robert-houghton.md) (`thomas-bidford-child-robert`) · **reported**
 
 Child named in the family compilation.
 
@@ -1632,7 +1632,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C129.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Robert Houghton](../people/thomas-bidford-child-robert.md) (`thomas-bidford-child-robert`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Robert Houghton](../people/robert-houghton.md) (`thomas-bidford-child-robert`) · **reported**
 
 Child named in the family compilation.
 
@@ -1644,7 +1644,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C130.md)
 
-[Thomas Houghton](../people/thomas-bidford.md) (`thomas-bidford`) is a parent of [Joseph Houghton](../people/thomas-bidford-child-joseph.md) (`thomas-bidford-child-joseph`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Joseph Houghton](../people/joseph-houghton.md) (`thomas-bidford-child-joseph`) · **reported**
 
 Child named in the family compilation.
 
@@ -1656,7 +1656,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C131.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Joseph Houghton](../people/thomas-bidford-child-joseph.md) (`thomas-bidford-child-joseph`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Joseph Houghton](../people/joseph-houghton.md) (`thomas-bidford-child-joseph`) · **reported**
 
 Child named in the family compilation.
 
@@ -1668,7 +1668,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C132.md)
 
-[Thomas Houghton](../people/thomas-bidford.md) (`thomas-bidford`) is a parent of [Richard Houghton](../people/thomas-bidford-child-richard.md) (`thomas-bidford-child-richard`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Richard Houghton](../people/richard-houghton.md) (`thomas-bidford-child-richard`) · **reported**
 
 Child named in the family compilation.
 
@@ -1680,7 +1680,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C133.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Richard Houghton](../people/thomas-bidford-child-richard.md) (`thomas-bidford-child-richard`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Richard Houghton](../people/richard-houghton.md) (`thomas-bidford-child-richard`) · **reported**
 
 Child named in the family compilation.
 
@@ -1692,7 +1692,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C134.md)
 
-[Thomas Houghton](../people/thomas-bidford.md) (`thomas-bidford`) is a parent of [Mary Houghton](../people/thomas-bidford-child-mary.md) (`thomas-bidford-child-mary`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Mary Houghton](../people/mary-houghton-bidford-family.md) (`thomas-bidford-child-mary`) · **reported**
 
 Child named in the family compilation.
 
@@ -1704,7 +1704,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C135.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Mary Houghton](../people/thomas-bidford-child-mary.md) (`thomas-bidford-child-mary`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Mary Houghton](../people/mary-houghton-bidford-family.md) (`thomas-bidford-child-mary`) · **reported**
 
 Child named in the family compilation.
 
@@ -1716,7 +1716,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C136.md)
 
-[Thomas Houghton](../people/thomas-bidford.md) (`thomas-bidford`) is a parent of [Nanny Houghton](../people/thomas-bidford-child-nanny.md) (`thomas-bidford-child-nanny`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Nanny Houghton](../people/nanny-houghton.md) (`thomas-bidford-child-nanny`) · **reported**
 
 Child named in the family compilation.
 
@@ -1728,7 +1728,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C137.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Nanny Houghton](../people/thomas-bidford-child-nanny.md) (`thomas-bidford-child-nanny`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Nanny Houghton](../people/nanny-houghton.md) (`thomas-bidford-child-nanny`) · **reported**
 
 Child named in the family compilation.
 
@@ -1740,7 +1740,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C138.md)
 
-[Thomas Houghton](../people/thomas-bidford.md) (`thomas-bidford`) is a parent of [Thomas Houghton](../people/thomas-bidford-child-thomas.md) (`thomas-bidford-child-thomas`) · **reported**
+[Thomas Houghton](../people/thomas-houghton-bidford-father-1799.md) (`thomas-bidford`) is a parent of [Thomas Houghton](../people/thomas-houghton-bidford-son.md) (`thomas-bidford-child-thomas`) · **reported**
 
 Child named in the family compilation.
 
@@ -1752,7 +1752,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C139.md)
 
-[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Thomas Houghton](../people/thomas-bidford-child-thomas.md) (`thomas-bidford-child-thomas`) · **reported**
+[Mary Spragg](../people/mary-spragg.md) (`mary-spragg`) is a parent of [Thomas Houghton](../people/thomas-houghton-bidford-son.md) (`thomas-bidford-child-thomas`) · **reported**
 
 Child named in the family compilation.
 
@@ -1764,7 +1764,7 @@ Reported grouping only. Check the individual entry.
 
 [Relationship file](investigations/claims/C140.md)
 
-[Thomas Houghton](../people/thomas-bayton.md) (`thomas-bayton`) is a parent of [William Houghton](../people/thomas-bayton-child-william.md) (`thomas-bayton-child-william`) · **recorded**
+[Thomas Houghton](../people/thomas-houghton-bayton-father-1726-1732.md) (`thomas-bayton`) is a parent of [William Houghton](../people/william-houghton-bayton-1726.md) (`thomas-bayton-child-william`) · **recorded**
 
 Bayton baptism names the parents.
 
@@ -1774,7 +1774,7 @@ Bayton baptism names the parents.
 
 [Relationship file](investigations/claims/C141.md)
 
-[Jane Houghton](../people/jane-bayton.md) (`jane-bayton`) is a parent of [William Houghton](../people/thomas-bayton-child-william.md) (`thomas-bayton-child-william`) · **recorded**
+[Jane Houghton](../people/jane-houghton.md) (`jane-bayton`) is a parent of [William Houghton](../people/william-houghton-bayton-1726.md) (`thomas-bayton-child-william`) · **recorded**
 
 Bayton baptism names the parents.
 
@@ -1784,7 +1784,7 @@ Bayton baptism names the parents.
 
 [Relationship file](investigations/claims/C142.md)
 
-[Thomas Houghton](../people/thomas-bayton.md) (`thomas-bayton`) is a parent of [John Houghton](../people/thomas-bayton-child-john.md) (`thomas-bayton-child-john`) · **recorded**
+[Thomas Houghton](../people/thomas-houghton-bayton-father-1726-1732.md) (`thomas-bayton`) is a parent of [John Houghton](../people/john-houghton-bayton-1727.md) (`thomas-bayton-child-john`) · **recorded**
 
 Bayton baptism names the parents.
 
@@ -1794,7 +1794,7 @@ Bayton baptism names the parents.
 
 [Relationship file](investigations/claims/C143.md)
 
-[Jane Houghton](../people/jane-bayton.md) (`jane-bayton`) is a parent of [John Houghton](../people/thomas-bayton-child-john.md) (`thomas-bayton-child-john`) · **recorded**
+[Jane Houghton](../people/jane-houghton.md) (`jane-bayton`) is a parent of [John Houghton](../people/john-houghton-bayton-1727.md) (`thomas-bayton-child-john`) · **recorded**
 
 Bayton baptism names the parents.
 
@@ -1804,7 +1804,7 @@ Bayton baptism names the parents.
 
 [Relationship file](investigations/claims/C144.md)
 
-[Thomas Houghton](../people/thomas-bayton.md) (`thomas-bayton`) is a parent of [Elizabeth Houghton](../people/thomas-bayton-child-elizabeth.md) (`thomas-bayton-child-elizabeth`) · **recorded**
+[Thomas Houghton](../people/thomas-houghton-bayton-father-1726-1732.md) (`thomas-bayton`) is a parent of [Elizabeth Houghton](../people/elizabeth-houghton-bayton-1732.md) (`thomas-bayton-child-elizabeth`) · **recorded**
 
 Bayton baptism names the parents.
 
@@ -1814,7 +1814,7 @@ Bayton baptism names the parents.
 
 [Relationship file](investigations/claims/C145.md)
 
-[Jane Houghton](../people/jane-bayton.md) (`jane-bayton`) is a parent of [Elizabeth Houghton](../people/thomas-bayton-child-elizabeth.md) (`thomas-bayton-child-elizabeth`) · **recorded**
+[Jane Houghton](../people/jane-houghton.md) (`jane-bayton`) is a parent of [Elizabeth Houghton](../people/elizabeth-houghton-bayton-1732.md) (`thomas-bayton-child-elizabeth`) · **recorded**
 
 Bayton baptism names the parents.
 
@@ -1824,7 +1824,7 @@ Bayton baptism names the parents.
 
 [Relationship file](investigations/claims/C146.md)
 
-[John Houghton](../people/thomas-bidford-child-john.md) (`thomas-bidford-child-john`) is a parent of [William Houghton](../people/jesse-father.md) (`jesse-father`) · **reported**
+[John Houghton](../people/john-houghton-bidford-1788.md) (`thomas-bidford-child-john`) is a parent of [William Houghton](../people/william-houghton-husband-of-eliza-edkins.md) (`jesse-father`) · **reported**
 
 Family history traces William to John and Esther.
 
@@ -1834,7 +1834,7 @@ Family history traces William to John and Esther.
 
 [Relationship file](investigations/claims/C147.md)
 
-[William Houghton](../people/jesse-father.md) (`jesse-father`) is a parent of [Jesse Houghton](../people/jesse.md) (`jesse`) · **reported**
+[William Houghton](../people/william-houghton-husband-of-eliza-edkins.md) (`jesse-father`) is a parent of [Jesse Houghton](../people/jesse-houghton.md) (`jesse`) · **reported**
 
 The book calls Jesse the second son of William and Eliza.
 
@@ -1844,7 +1844,7 @@ The book calls Jesse the second son of William and Eliza.
 
 [Relationship file](investigations/claims/C148.md)
 
-[Jesse Houghton](../people/jesse.md) (`jesse`) married [Emily Hendly](../people/emily.md) (`emily`) · **reported**
+[Jesse Houghton](../people/jesse-houghton.md) (`jesse`) married [Emily Hendly](../people/emily-hendly.md) (`emily`) · **reported**
 
 Reported 1886 marriage.
 
@@ -1854,7 +1854,7 @@ Reported 1886 marriage.
 
 [Relationship file](investigations/claims/C149.md)
 
-[Richard Houghton](../people/thomas-bidford-child-richard.md) (`thomas-bidford-child-richard`) is a parent of [Stephen Houghton](../people/stephen.md) (`stephen`) · **reported**
+[Richard Houghton](../people/richard-houghton.md) (`thomas-bidford-child-richard`) is a parent of [Stephen Houghton](../people/stephen-houghton.md) (`stephen`) · **reported**
 
 The book places Stephen in Richard’s family.
 

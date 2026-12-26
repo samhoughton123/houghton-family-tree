@@ -7,7 +7,7 @@ This is a reconstruction of the order of work from the retained conversation and
 | Phase | Work and result | Where to resume |
 |---|---|---|
 | 1 · Birmingham and Derby | Started with [Sam’s recollections](../sources/family/testimony.md), including his father’s twin and his grandfather’s brother Burt. Compared [FreeBMD returns](../sources/civil/README.md) for Dowell and Willmoth variants. The name order still needs a certificate. | [Early research update](../reports/earlier/houghton-research-update.md) · [Q3](questions.md#q3) |
-| 2 · Connecting the supplied profiles | Compared [Edward](../sources/family/edward-profile.md) with the [family history](../sources/family/family-history.md). Separated Bert’s 1906 birth lead from Thomas in 1914 and Florence from Ellen. Reviewed [probate calendars](../sources/probate/calendars/README.md). A matching name alone was insufficient. | [Revised tree](../reports/earlier/sam-houghton-revised-tree.md) · [Bert](../people/bert.md) |
+| 2 · Connecting the supplied profiles | Compared [Edward](../sources/family/edward-profile.md) with the [family history](../sources/family/family-history.md). Separated Bert’s 1906 birth lead from Thomas in 1914 and Florence from Ellen. Reviewed [probate calendars](../sources/probate/calendars/README.md). A matching name alone was insufficient. | [Revised tree](../reports/earlier/sam-houghton-revised-tree.md) · [Bert](../people/bert-houghton.md) |
 | 3 · Bidford to Bayton | Worked from the Bidford baptism through the [Thomas profile](../sources/family/thomas-profile.md). Checked 1697 against the Mamble surname and tested Jane Pitt against Henginton. The proposed 1760 death competes with an earlier Bayton burial and probate. | [Thomas and Jane](../reports/earlier/thomas-houghton-and-jane-pitt.md) · [Q4](questions.md#q4) |
 | 4 · William and Margaret | Compared [Hereford probate indexes](../sources/archives/probate/README.md) to baptisms and burials. Three wills became priorities. The words “the elder” do not specify a father-son relationship. | [William the elder](../reports/earlier/william-the-elder.md) · [Q5](questions.md#q5) |
 | 5 · Richard and Kinlet | Searched Houghton, Haughton, Howton and Horton and compared [printed parish texts](../sources/printed/parishes/README.md) and the [Kinlet scan](../sources/kinlet/leaves/leaf-036.md). Reassessed Richard’s position when the mother readings conflicted and alternative William burials emerged. | [Richard report](../reports/earlier/richard-of-kinlet.md) · [Follow-up](../reports/earlier/houghton-new-evidence.md) · [Q7](questions.md#q7) |
@@ -41,3 +41,9 @@ Checked the saved 1755–1764 given-name search and the incomplete 1786 marriage
 [Handover](../sessions/2026-12-26-03.md) · [Story collection](../INTERESTING_FACTS.md)
 
 Collected six stories including the Bell Inn, the family’s brewing and innkeeping connections, Edward’s journey and Birmingham trades. Check Stephen’s age and identity against the original returns. No confidence grades changed.
+
+## 26 December 2026 · Profile navigation
+
+[Handover](../sessions/2026-12-26-04.md) · [People](../people/README.md)
+
+Renamed 92 profiles to use known names and distinguishing context. Kept existing graph IDs and grades. The [Ann Harbourne profile](../people/ann-harbourne.md) retains the Harbone transcription as a variant.
