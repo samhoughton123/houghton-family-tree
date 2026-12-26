@@ -152,3 +152,13 @@ The [1842 Welford comparison](../investigations/welford-george.md) leaves two po
 - [Oughton and other variants](../investigations/oughton-crosschecks.md) yielded no additional local Thomas in 1759. [Ludlow](../investigations/ludlow-richard-gap.md) has a marriage gap around the relevant years. Neither absence identifies an ancestor.
 - [Alcester district](../investigations/alcester-west-burials.md) produced no further Mary identifiable with the target registrations. [John Robbins](../investigations/joshua-robbins.md) was named but not uniquely identified in the probate searches.
 - The memorial index V987D, SurnamesR, yielded no John under Robins or Robbins in the selected Bidford, Temple Grafton and Exhall rows. Coverage and survival are incomplete. No death has been excluded.
+
+### 26 December 2026 · Thomas Houghton and the youngest boy
+
+The [1813 and 1815 listings](studley-marriage-indexes.md) do not name a wife for Thomas Houghton. [William Haughton/Gibbs in 1864](../investigations/three-williams.md) remains ambiguous. The [1887 probate](../investigations/maria-houghton-studley.md) supplies a niece but no link to the 1850 wedding. Park later Rainbow households until a Houghton record connects them. No such household in the graph.
+
+[The 1851 search gap and the Norton household](../investigations/thomas-coverage.md) · The saved FreeCEN county table has no 1851 Warwickshire coverage. The Norton man was born in Harvington. The Bidford-born bailiff remains a candidate.
+
+## Thomas Houghton in 1790–1812
+
+26 December 2026 · The [Bidford and Studley baptism review](../investigations/thomas-baptism-window.md) covered 4,051 index rows from 1790 to 1841. No Thomas Houghton appeared in 1790–1812. Check the 1835 entry for age and parents before considering a delayed baptism. Each year has indexed entries. Missing pages or transcription errors remain possible.

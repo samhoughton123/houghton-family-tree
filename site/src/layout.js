@@ -114,6 +114,13 @@ function wholeTree() {
   place('charles-child-charles', 1.6, 10)
   row(10, 3.6, 'charles-child-robert-malin', 'robert-bidford-1852', 'ann-elizabeth-drinkwater-1852', 'ann-elizabeth-houghton-1871', 'thomas-drinkwater-1871')
 
+  for (const pos of Object.values(positions)) {
+    if (pos.y >= 9 * ROW && pos.x >= 10.9 * STEP) pos.x += 1.18 * STEP
+  }
+  place('hester-bidford-1821', 11.08, 10)
+  place('esther-studley-1839', 11.08, 11)
+  row(12, 11.08, 'william-studley-1839', 'william-studley-1841')
+
   // Keep future additions reachable until their lanes are curated.
   Object.keys(people)
     .filter((id) => !positions[id])
@@ -171,10 +178,18 @@ function family(focus) {
   if (focus === 'thomas-bidford-child-joseph') {
     row(['joseph-bidford-1825', 'ann-pool-1825'], 174, 1, 348)
   }
+  if (['hester-bidford-1821', 'esther-studley-1839', 'william-studley-1839', 'william-studley-1841'].includes(focus)) {
+    row(['thomas-bidford-child-thomas'], -348, -1)
+    row(['hester-bidford-1821', 'esther-studley-1839'], -174, 0, 348)
+    row(['william-studley-1839', 'william-studley-1841'], 174, 1, 348)
+  }
   if (focus === 'thomas-bidford-child-thomas') {
     row(['thomas-bidford', 'mary-spragg'], 0, -1, 350)
     row([focus, 'thomas-studley-1869'], 175, 0, 350)
     row(['george-bidford-1827', 'george-1841', 'george-studley-1850', 'ann-hemming-1850', 'jane-bidford-1830'], -80, 1, 320)
+    row(['hester-bidford-1821'], -1040, 1)
+    row(['esther-studley-1839'], -1040, 2)
+    row(['william-studley-1839', 'william-studley-1841'], -880, 3, 320)
     row(['james-summers-1853', 'jane-salford-1853'], 400, 2, 320)
   } else if (focus === 'anne-harburn-1734') {
     // One baptism, three identity tests. Each proposed bride remains next to

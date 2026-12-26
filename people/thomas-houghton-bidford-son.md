@@ -60,6 +60,18 @@ The 1830 baptism names Thomas, labourer, and Mary. The 1841 Studley group has ma
 
 [Investigation Q2](../research/questions.md#q2)
 
+### [Hester Houghton](hester-houghton-bidford-1821.md) · weak · [C222](../research/investigations/claims/C222.md)
+
+Hester’s baptism names Thomas, a labourer, and Mary. Those names and his trade match the younger Studley pair. George’s Bidford baptism and Helen’s Studley baptism have the same parent names and occupation.
+
+[fr-685a335986557483f7a2294f · Entry 352, 21 October 1821, Bidford](../sources/freereg/entries/fr-685a335986557483f7a2294f.md) · [wap-1124 · Book 10, folio 5, pp. 2–3, Tomms Town](../sources/census/wap-1124.md) · [fr-685a336686557483f7a22f10 · George, Bidford 1827](../sources/freereg/entries/fr-685a336686557483f7a22f10.md) · [fr-685adf9b86557483f7e5bd1d · Helen, Studley 1832](../sources/freereg/entries/fr-685adf9b86557483f7e5bd1d.md)
+
+**Compare** [wap-1126-comparison · Other Bidford households in 1841](../sources/census/wap-1126-comparison.md)
+
+**Open point**  No maiden name, address linking the parishes or record distinguishing the two Thomases. William’s possible presence with a grandfather is not independent proof.
+
+[Investigation Q2](../research/questions.md#q2)
+
 ## Possible identity matches
 
 ### [Thomas Houghton](thomas-studley-1869.md) · unproven · [C209](../research/investigations/claims/C209.md)

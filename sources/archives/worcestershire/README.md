@@ -33,6 +33,7 @@
 | [North Piddle · Houghton, Huband and Harburne](phillimore-north-piddle.md) | [`phillimore-north-piddle`](phillimore-north-piddle.pdf) | Context |
 | [Rushock settlement examination • James Dolphin](rushock-dolphin-1803.md) | [`rushock-dolphin-1803`](rushock-dolphin-1803.txt) | Context |
 | [1749 Jas Darling · checking a second marriage index](v990d-jas-darling.md) | [`v990d-jas-darling`](v990d-jas-darling.txt) | Context |
+| [Thos Houghton · Worcestershire marriage pointers for 1815 and 1822](v990d-thos-houghton-1815.md) | [`v990d-thos-houghton-1815`](v990d-thos-houghton-1815.txt) | Context |
 | [Cleeve Prior • the parish books and Marlcliff](vch-cleeve.md) | [`vch-cleeve`](vch-cleeve.txt) | Context |
 | [Worcestershire Archives • photograph of the Bayton petition](waas-1666-image.md) | [`waas-1666-image`](waas-1666-image.txt) | Context |
 | [Worcestershire Apprentices index · Salford and Bidford checks](waas-apprentices-salford.md) | [`waas-apprentices-salford`](waas-apprentices-salford.txt) | Context |

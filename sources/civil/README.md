@@ -22,11 +22,15 @@
 | [FreeBMD · Death index · Alcester 1850 59](bmd-alcester-1850-59.md) | [`bmd-alcester-1850-59`](bmd-alcester-1850-59.txt) | Context |
 | [FreeBMD · Death index · Alcester 1873 86](bmd-alcester-1873-86.md) | [`bmd-alcester-1873-86`](bmd-alcester-1873-86.txt) | Context |
 | [FreeBMD · Alcester · Charles deaths · 1838](bmd-alcester-charles-deaths-1838.md) | [`bmd-alcester-charles-deaths-1838`](bmd-alcester-charles-deaths-1838.txt) | Context |
-| [FreeBMD • type=Deaths · surname=Houghton · start=1837 · end=1855 · sq=1 · eq=4 · districtid=396](bmd-alcester-deaths.md) | [`bmd-alcester-deaths`](bmd-alcester-deaths.txt) | [C158](../../research/claims.md#c158), [E075](../../research/events.md#e075), [E077](../../research/events.md#e077) |
+| [FreeBMD • type=Deaths · surname=Houghton · start=1837 · end=1855 · sq=1 · eq=4 · districtid=396](bmd-alcester-deaths.md) | [`bmd-alcester-deaths`](bmd-alcester-deaths.txt) | [C158](../../research/claims.md#c158), [C221](../../research/claims.md#c221), [E075](../../research/events.md#e075), [E077](../../research/events.md#e077) |
 | [FreeBMD · Birth index · Alcester George 1853](bmd-alcester-george-1853.md) | [`bmd-alcester-george-1853`](bmd-alcester-george-1853.txt) | Context |
 | [FreeBMD · Death index · Alcester George 1865 66](bmd-alcester-george-1865-66.md) | [`bmd-alcester-george-1865-66`](bmd-alcester-george-1865-66.txt) | [E128](../../research/events.md#e128) |
 | [FreeBMD · Death index · Alcester George 1874](bmd-alcester-george-1874.md) | [`bmd-alcester-george-1874`](bmd-alcester-george-1874.txt) | Context |
+| [Harriett Houghton · Alcester death index, June quarter 1872](bmd-alcester-harriett-1872.md) | [`bmd-alcester-harriett-1872`](bmd-alcester-harriett-1872.txt) | Context |
 | [FreeBMD • Mary Houghton, Alcester deaths 1858](bmd-alcester-mary-1858.md) | [`bmd-alcester-mary-1858`](bmd-alcester-mary-1858.txt) | [C108](../../research/claims.md#c108), [C109](../../research/claims.md#c109) |
+| [Alcester death comparisons · 1850–59](bmd-alcester-review-1850-59.md) | [`bmd-alcester-review-1850-59`](bmd-alcester-review-1850-59.txt) | Context |
+| [Alcester death comparisons · 1860–72](bmd-alcester-review-1860-72.md) | [`bmd-alcester-review-1860-72`](bmd-alcester-review-1860-72.txt) | Context |
+| [Alcester death comparisons · 1873–86](bmd-alcester-review-1873-86.md) | [`bmd-alcester-review-1873-86`](bmd-alcester-review-1873-86.txt) | Context |
 | [FreeBMD · Thomas B\*r\* · Alcester · 1838–40](bmd-alcester-thomas-b-1838.md) | [`bmd-alcester-thomas-b-1838`](bmd-alcester-thomas-b-1838.txt) | Context |
 | [FreeBMD • type=Births · surname=Houghton · eq=4 · sq=1 · start=1906 · districtid=428 · districtid=872 · districtid=743 · end=1906](bmd-allb.md) | [`bmd-allb`](bmd-allb.html.txt) | Context |
 | [FreeBMD · Ann Deason · Alcester · 1837](bmd-ann-deason-1837.md) | [`bmd-ann-deason-1837`](bmd-ann-deason-1837.txt) | Context |
@@ -144,7 +148,7 @@
 | [FreeBMD • pgno=1474 · eq=4 · sq=4 · vol=6b · type=Marriages · end=1910 · start=1910](bmd-west10.md) | [`bmd-west10`](bmd-west10.html.txt) | Context |
 | [FreeBMD • eq=4 · sq=1 · surname=Dowell · start=1930 · s_surname=Houghton · end=1930 · type=Marriages](bmd-wife.md) | [`bmd-wife`](bmd-wife.html.txt) | Context |
 | [FreeBMD • eq=4 · type=Births · surname=Houghton · end=1975 · sq=1 · s_surname=Wil\*moth · start=1964](bmd-wil.md) | [`bmd-wil`](bmd-wil.html.txt) | [C002](../../research/claims.md#c002), [C003](../../research/claims.md#c003), [C060](../../research/claims.md#c060), [C061](../../research/claims.md#c061), [E061](../../research/events.md#e061) |
-| [FreeBMD · Birth index · William Alcester 1838](bmd-william-alcester-1838.md) | [`bmd-william-alcester-1838`](bmd-william-alcester-1838.txt) | Context |
+| [FreeBMD · Birth index · William Alcester 1838](bmd-william-alcester-1838.md) | [`bmd-william-alcester-1838`](bmd-william-alcester-1838.txt) | [C220](../../research/claims.md#c220) |
 | [FreeBMD • sq=1 · eq=4 · surname=Willmoth · start=1964 · end=1964 · s_surname=Houghton · type=Marriages](bmd-wm.md) | [`bmd-wm`](bmd-wm.html.txt) | [C004](../../research/claims.md#c004), [E060](../../research/events.md#e060) |
 | [Registrar-General · diphtheria and scarlet fever across the Alcester district in 1878](gro-alcester-annual-1878.md) | [`gro-alcester-annual-1878`](gro-alcester-annual-1878.pdf) | Context |
 | [Registrar-General · ten diphtheria deaths in Arrow, October–December 1878](gro-arrow-diphtheria-1878.md) | [`gro-arrow-diphtheria-1878`](gro-arrow-diphtheria-1878.pdf) | Context |

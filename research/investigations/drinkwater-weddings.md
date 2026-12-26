@@ -1,5 +1,7 @@
 # Was Ann Elizabeth the bride twice?
 
+[The other Thomas Houghton at Bidford in 1871](bidford-groom-1871.md)
+
 **Two recorded marriages, one likely identification.** The more uncertain step connects Robert at the first wedding to Charles and Elizabeth’s son. Each link can be checked separately.
 
 | Link | Why it is on the diagram | What to check |

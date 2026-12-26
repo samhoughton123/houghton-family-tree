@@ -1,0 +1,3 @@
+Surname	Forename	Relationship	Condition	Age	Occupation	Birthplace
+Houghton	Thomas	Head	Married	74	Former Labourer (Now Infirm)	Harvington, Worcestershire
+Houghton	Sarah	Wife	Married	74	Agricultural Labourer	Norton, Worcestershire

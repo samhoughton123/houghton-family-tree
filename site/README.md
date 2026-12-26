@@ -36,7 +36,7 @@ Choose **Salford 1759** in the header, or **1759** on small screens. The direct 
 
 The legend highlights groups of [evidence grades](../research/grading.md). Direct covers recorded and first-hand statements. Weak includes very weak and unproven claims. Disputed includes rejected claims. Each assessment applies to one link. Illustrative silhouettes are decorative. Positions, colours and proximity do not establish ancestry.
 
-- Open the page with `#joseph` for the comparison of the baptism and the 1825 wedding. Use `#person/charles-child-robert-malin` to see the 1852 and 1871 weddings. Substitute any exact person ID from the graph and reload. An unknown ID opens the default family.
+- Use `#william` for the boy in Tomms Town and Esther’s son. Open the page with `#joseph` for the comparison of the baptism and the 1825 wedding. Use `#person/charles-child-robert-malin` to see the 1852 and 1871 weddings. Substitute any exact person ID from the graph and reload. An unknown ID opens the default family.
 
 ## Maintain the viewer
 

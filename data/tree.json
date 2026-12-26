@@ -1288,6 +1288,44 @@
       "note": "Married Ann Elizabeth Houghton in 1871. A separate Thomas Houghton appears in the same parish index that year.",
       "aliases": [],
       "report_page": null
+    },
+    {
+      "id": "hester-bidford-1821",
+      "name": "Hester Houghton",
+      "profile": "hester-houghton-bidford-1821.md",
+      "note": "Baptised at Bidford in 1821 to Thomas, labourer, and Mary. Which Thomas is uncertain.",
+      "aliases": [
+        "Esther Houghton"
+      ],
+      "report_page": null
+    },
+    {
+      "id": "esther-studley-1839",
+      "name": "Esther Houghton",
+      "profile": "esther-houghton-studley-1839.md",
+      "note": "Single woman of Littlewood Green in 1839. Her son’s baptism does not name her parents.",
+      "aliases": [
+        "Hester Houghton"
+      ],
+      "report_page": null
+    },
+    {
+      "id": "william-studley-1839",
+      "name": "William Houghton",
+      "profile": "william-houghton-studley-1839.md",
+      "note": "Baptised at Studley to Esther Houghton on 13 January 1839. No father is named in the transcription.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "william-studley-1841",
+      "name": "William Haughton",
+      "profile": "william-haughton-studley-1841.md",
+      "note": "Two years old in Tomms Town with George and two Thomas and Mary pairs. His relationship to each is unknown.",
+      "aliases": [
+        "William Houghton"
+      ],
+      "report_page": null
     }
   ],
   "claims": [
@@ -6982,6 +7020,125 @@
         }
       ],
       "question": ""
+    },
+    {
+      "id": "C219",
+      "subject": "esther-studley-1839",
+      "relation": "parent_of",
+      "object": "william-studley-1839",
+      "status": "recorded",
+      "reason": "The Studley baptism names Esther Houghton, single woman of Littlewood Green, as William’s mother.",
+      "gap": "Check the original and the 1838 registration. No father is named in this reading.",
+      "evidence": [
+        {
+          "source": "fr-5eaebdc0f493fd32a8ad8c28",
+          "locator": "Entry 433, 13 January 1839, Studley"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q2"
+    },
+    {
+      "id": "C220",
+      "subject": "william-studley-1839",
+      "relation": "possibly_same_as",
+      "object": "william-studley-1841",
+      "status": "likely",
+      "reason": "William Haughton, two in Studley, fits the January 1839 baptism and a late 1838 registration. The other two nearby boys in the comparison were three and had separate baptism candidates.",
+      "gap": "The census gives no relationship. Compare the birth entry with Esther at Littlewood Green and the 1864 groom’s details. A different birthplace or mother could overturn this identification.",
+      "evidence": [
+        {
+          "source": "wap-1124",
+          "locator": "Book 10, folio 5, pp. 2–3, Tomms Town"
+        },
+        {
+          "source": "fr-5eaebdc0f493fd32a8ad8c28",
+          "locator": "Entry 433, 13 January 1839, Studley"
+        },
+        {
+          "source": "bmd-william-alcester-1838",
+          "locator": "Alcester, December quarter 1838, 16/140. Registration only."
+        },
+        {
+          "source": "wap-studley-three-williams",
+          "locator": "Book 10, folios 5, 13 and 60"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "wcro-three-williams",
+          "locator": "William Horton, Gibbs and Houghton baptisms, and the 1864 Haughton/Gibbs entry"
+        }
+      ],
+      "question": "Q2"
+    },
+    {
+      "id": "C221",
+      "subject": "hester-bidford-1821",
+      "relation": "possibly_same_as",
+      "object": "esther-studley-1839",
+      "status": "weak",
+      "reason": "Hester of Bidford would have been at least seventeen at William’s baptism. The Tomms Town household gives a possible connection between William and a Thomas and Mary.",
+      "gap": "The mother’s parents and age are missing. The proposed household links depend on one another. Compare the 1839 death, the 1841 servant and the other baptisms before joining the women.",
+      "evidence": [
+        {
+          "source": "fr-685a335986557483f7a2294f",
+          "locator": "Entry 352, 21 October 1821, Bidford"
+        },
+        {
+          "source": "fr-5eaebdc0f493fd32a8ad8c28",
+          "locator": "Entry 433, 13 January 1839, Studley"
+        },
+        {
+          "source": "wap-1124",
+          "locator": "Book 10, folio 5, pp. 2–3, Tomms Town"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "wcro-ester-tanworth",
+          "locator": "Other Esther and Ester entries including Binton and Tanworth"
+        },
+        {
+          "source": "bmd-alcester-deaths",
+          "locator": "Esther Houghton, Q4 1839, 16/101, age unavailable"
+        }
+      ],
+      "question": "Q2"
+    },
+    {
+      "id": "C222",
+      "subject": "thomas-bidford-child-thomas",
+      "relation": "parent_of",
+      "object": "hester-bidford-1821",
+      "status": "weak",
+      "reason": "Hester’s baptism names Thomas, a labourer, and Mary. Those names and his trade match the younger Studley pair. George’s Bidford baptism and Helen’s Studley baptism have the same parent names and occupation.",
+      "gap": "No maiden name, address linking the parishes or record distinguishing the two Thomases. William’s possible presence with a grandfather is not independent proof.",
+      "evidence": [
+        {
+          "source": "fr-685a335986557483f7a2294f",
+          "locator": "Entry 352, 21 October 1821, Bidford"
+        },
+        {
+          "source": "wap-1124",
+          "locator": "Book 10, folio 5, pp. 2–3, Tomms Town"
+        },
+        {
+          "source": "fr-685a336686557483f7a22f10",
+          "locator": "George, Bidford 1827"
+        },
+        {
+          "source": "fr-685adf9b86557483f7e5bd1d",
+          "locator": "Helen, Studley 1832"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "wap-1126-comparison",
+          "locator": "Other Bidford households in 1841"
+        }
+      ],
+      "question": "Q2"
     }
   ],
   "events": [
@@ -8471,7 +8628,8 @@
         "thomas-bidford",
         "mary-spragg",
         "thomas-bidford-child-thomas",
-        "george-1841"
+        "george-1841",
+        "william-studley-1841"
       ],
       "description": "Probable group, Haughton spelling. Thomas 45, Mary 45, George 13, William 2, Thomas 80 and Mary 70. No stated relationships. HO107/1124, book 10, folio 5, pp. 2–3.",
       "sources": [
@@ -9532,6 +9690,39 @@
         {
           "source": "wcro-bidford-surnames-1871",
           "locator": "Marriage H 12199 and D 4165. Banns H 12161 and D 4165."
+        }
+      ]
+    },
+    {
+      "id": "E135",
+      "when": "1821-10-21",
+      "kind": "baptism",
+      "where": "St Laurence, Bidford",
+      "participants": [
+        "hester-bidford-1821"
+      ],
+      "description": "Hester, daughter of Thomas, labourer, and Mary Houghton. The father’s later identity remains uncertain.",
+      "sources": [
+        {
+          "source": "fr-685a335986557483f7a2294f",
+          "locator": "Entry 352, 21 October 1821, Bidford"
+        }
+      ]
+    },
+    {
+      "id": "E136",
+      "when": "1839-01-13",
+      "kind": "baptism",
+      "where": "Studley",
+      "participants": [
+        "william-studley-1839",
+        "esther-studley-1839"
+      ],
+      "description": "William, son of Esther Houghton, single woman, Littlewood Green.",
+      "sources": [
+        {
+          "source": "fr-5eaebdc0f493fd32a8ad8c28",
+          "locator": "Entry 433, 13 January 1839, Studley"
         }
       ]
     }

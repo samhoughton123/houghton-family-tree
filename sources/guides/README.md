@@ -129,6 +129,7 @@
 | [Map references for Fladbury and Ipsley](waas-fladbury-maps.md) | [`waas-fladbury-maps`](waas-fladbury-maps.txt) | Context |
 | [Fladbury district • early land tax returns](waas-fladbury-tax.md) | [`waas-fladbury-tax`](waas-fladbury-tax.txt) | Context |
 | [Worcestershire Archives · Marriage Licences index 1853–1916](waas-marriage-1853-1916.md) | [`waas-marriage-1853-1916`](waas-marriage-1853-1916.txt) | Context |
+| [Maps for the Thomas Houghton search · Bidford, Studley borders and Eckington](waas-thomas-map-locators.md) | [`waas-thomas-map-locators`](waas-thomas-map-locators.txt) | Context |
 | [Worcestershire • wills on microfilm](wills.md) | [`wills`](wills.pdf) | Context |
 | [Greenbank wills guide](willscollectedbygreenbank.md) | [`willscollectedbygreenbank`](willscollectedbygreenbank.pdf) | Context |
 | [Wills from peculiar parishes](willsfrompeculiarparishes.md) | [`willsfrompeculiarparishes`](willsfrompeculiarparishes.pdf) | Context |

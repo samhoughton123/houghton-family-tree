@@ -1,0 +1,5 @@
+Year	Pieces online	Total pieces	Records online
+1841	33	33	398709
+1851	0	53	0
+1861	81	128	376356
+1871	29	138	123109

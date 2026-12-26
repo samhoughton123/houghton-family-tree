@@ -1,0 +1,9 @@
+# Was the Maria Houghton who witnessed George’s wedding still in Studley in 1887?
+
+**Unresolved.** [George Houghton’s 1850 marriage](../../sources/freereg/entries/fr-616a911cf493fd642f90ec23.md) identifies Maria Houghton as a witness. The new [1887 probate entry](../../sources/probate/calendars/probate-houghton-1887-3105.md) identifies a Studley spinster of that name, formerly of Watts Lane and later of the Foredrift. She died on 21 July. The calendar gives no age, father, brother or reference to George. [Studley has a burial under that name in 1887](../../sources/archives/warwickshire/wcro-bmb-george-studley.md).
+
+The **will and codicil**, proved at Birmingham on 16 August 1887, could name siblings or the children of a deceased sibling. The summary calls Maria Rainbow her niece and sole executrix without naming the niece’s parents. No later household has been attached to the tree. [See the entry on the calendar page](../../sources/probate/calendars/probate-houghton-1887-3105.pdf).
+
+[Maria, baptised at Bidford in 1816](../../sources/freereg/entries/fr-685a334f86557483f7a223e3.md), would have been at least 70 in July 1887. Request the age and abode in the Studley burial before proposing a match. A younger [Studley-born Maria, wife of Charles Acocks in 1861](../../sources/census/cen-1861-snitterfield-maria.md), is a different candidate for the 1850 witness. The [Temple Grafton banns](../../sources/archives/warwickshire/wcro-grafton-haycocks.md) give Charles **Haycocks**, while the marriage index gives **Acocks**. Maria Houghton appears in both sets. [Milverton](../../sources/archives/warwickshire/wcro-bmb-studley-comparison.md) also has the two names. Verify the pairing and her father in the marriage register.
+
+[Back to George’s marriage](george-hemming.md) · [The proposed children of Thomas](studley-younger.md)

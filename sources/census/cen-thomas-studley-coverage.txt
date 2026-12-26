@@ -1,0 +1,7 @@
+Year	Records online	Pieces online	Total pieces under Studley
+1841	0	0	0
+1851	0	0	1
+1861	0	0	2
+1871	0	0	2
+1881	0	0	2
+1891	3242	1	2

@@ -1,0 +1,3 @@
+Surname	Forename	Birthplace	Indexed year	1861 place
+Houghton	Thomas	Harvington, Worcestershire	1787	Norton
+Houghton	Thomas	Bidford, Warwickshire	1793	Eckington

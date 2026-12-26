@@ -2915,3 +2915,65 @@ Both weddings take place at Bidford. The 1852 bride’s two forenames recur in 1
 **Compare** [family-history · 52](../sources/family/family-history.md#printed-page-52)
 
 The second groom is himself a Drinkwater. The slash could reflect indexing practice. Compare age, father, occupation and widowhood in both originals. Check the 1871 census image for the reported married status.
+
+## C219
+
+[Relationship file](investigations/claims/C219.md)
+
+[Esther Houghton](../people/esther-houghton-studley-1839.md) (`esther-studley-1839`) is a parent of [William Houghton](../people/william-houghton-studley-1839.md) (`william-studley-1839`) · **recorded**
+
+The Studley baptism names Esther Houghton, single woman of Littlewood Green, as William’s mother.
+
+[fr-5eaebdc0f493fd32a8ad8c28 · Entry 433, 13 January 1839, Studley](../sources/freereg/entries/fr-5eaebdc0f493fd32a8ad8c28.md)
+
+Check the original and the 1838 registration. No father is named in this reading.
+
+[Investigation Q2](questions.md#q2)
+
+## C220
+
+[Relationship file](investigations/claims/C220.md)
+
+[William Houghton](../people/william-houghton-studley-1839.md) (`william-studley-1839`) may be the same person as [William Haughton](../people/william-haughton-studley-1841.md) (`william-studley-1841`) · **likely**
+
+William Haughton, two in Studley, fits the January 1839 baptism and a late 1838 registration. The other two nearby boys in the comparison were three and had separate baptism candidates.
+
+[wap-1124 · Book 10, folio 5, pp. 2–3, Tomms Town](../sources/census/wap-1124.md) · [fr-5eaebdc0f493fd32a8ad8c28 · Entry 433, 13 January 1839, Studley](../sources/freereg/entries/fr-5eaebdc0f493fd32a8ad8c28.md) · [bmd-william-alcester-1838 · Alcester, December quarter 1838, 16/140. Registration only.](../sources/civil/bmd-william-alcester-1838.md) · [wap-studley-three-williams · Book 10, folios 5, 13 and 60](../sources/census/wap-studley-three-williams.md)
+
+**Compare** [wcro-three-williams · William Horton, Gibbs and Houghton baptisms, and the 1864 Haughton/Gibbs entry](../sources/archives/warwickshire/wcro-three-williams.md)
+
+The census gives no relationship. Compare the birth entry with Esther at Littlewood Green and the 1864 groom’s details. A different birthplace or mother could overturn this identification.
+
+[Investigation Q2](questions.md#q2)
+
+## C221
+
+[Relationship file](investigations/claims/C221.md)
+
+[Hester Houghton](../people/hester-houghton-bidford-1821.md) (`hester-bidford-1821`) may be the same person as [Esther Houghton](../people/esther-houghton-studley-1839.md) (`esther-studley-1839`) · **weak**
+
+Hester of Bidford would have been at least seventeen at William’s baptism. The Tomms Town household gives a possible connection between William and a Thomas and Mary.
+
+[fr-685a335986557483f7a2294f · Entry 352, 21 October 1821, Bidford](../sources/freereg/entries/fr-685a335986557483f7a2294f.md) · [fr-5eaebdc0f493fd32a8ad8c28 · Entry 433, 13 January 1839, Studley](../sources/freereg/entries/fr-5eaebdc0f493fd32a8ad8c28.md) · [wap-1124 · Book 10, folio 5, pp. 2–3, Tomms Town](../sources/census/wap-1124.md)
+
+**Compare** [wcro-ester-tanworth · Other Esther and Ester entries including Binton and Tanworth](../sources/archives/warwickshire/wcro-ester-tanworth.md) · [bmd-alcester-deaths · Esther Houghton, Q4 1839, 16/101, age unavailable](../sources/civil/bmd-alcester-deaths.md)
+
+The mother’s parents and age are missing. The proposed household links depend on one another. Compare the 1839 death, the 1841 servant and the other baptisms before joining the women.
+
+[Investigation Q2](questions.md#q2)
+
+## C222
+
+[Relationship file](investigations/claims/C222.md)
+
+[Thomas Houghton](../people/thomas-houghton-bidford-son.md) (`thomas-bidford-child-thomas`) is a parent of [Hester Houghton](../people/hester-houghton-bidford-1821.md) (`hester-bidford-1821`) · **weak**
+
+Hester’s baptism names Thomas, a labourer, and Mary. Those names and his trade match the younger Studley pair. George’s Bidford baptism and Helen’s Studley baptism have the same parent names and occupation.
+
+[fr-685a335986557483f7a2294f · Entry 352, 21 October 1821, Bidford](../sources/freereg/entries/fr-685a335986557483f7a2294f.md) · [wap-1124 · Book 10, folio 5, pp. 2–3, Tomms Town](../sources/census/wap-1124.md) · [fr-685a336686557483f7a22f10 · George, Bidford 1827](../sources/freereg/entries/fr-685a336686557483f7a22f10.md) · [fr-685adf9b86557483f7e5bd1d · Helen, Studley 1832](../sources/freereg/entries/fr-685adf9b86557483f7e5bd1d.md)
+
+**Compare** [wap-1126-comparison · Other Bidford households in 1841](../sources/census/wap-1126-comparison.md)
+
+No maiden name, address linking the parishes or record distinguishing the two Thomases. William’s possible presence with a grandfather is not independent proof.
+
+[Investigation Q2](questions.md#q2)

@@ -159,3 +159,7 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Ann Elizabeth Drinkwater](ann-elizabeth-drinkwater-1852.md) | `ann-elizabeth-drinkwater-1852` | Bride in 1852. Check her father and his occupation against the John Drinkwater household in Bidford in 1841. |
 | [Ann Elizabeth Houghton](ann-elizabeth-houghton-1871.md) | `ann-elizabeth-houghton-1871` | Bride in 1871. The marriage index uses both Houghton and Drinkwater. Was she the bride of 1852? |
 | [Thomas Drinkwater](thomas-drinkwater-1871.md) | `thomas-drinkwater-1871` | Married Ann Elizabeth Houghton in 1871. A separate Thomas Houghton appears in the same parish index that year. |
+| [Hester Houghton](hester-houghton-bidford-1821.md) | `hester-bidford-1821` | Baptised at Bidford in 1821 to Thomas, labourer, and Mary. Which Thomas is uncertain. |
+| [Esther Houghton](esther-houghton-studley-1839.md) | `esther-studley-1839` | Single woman of Littlewood Green in 1839. Her son’s baptism does not name her parents. |
+| [William Houghton](william-houghton-studley-1839.md) | `william-studley-1839` | Baptised at Studley to Esther Houghton on 13 January 1839. No father is named in the transcription. |
+| [William Haughton](william-haughton-studley-1841.md) | `william-studley-1841` | Two years old in Tomms Town with George and two Thomas and Mary pairs. His relationship to each is unknown. |

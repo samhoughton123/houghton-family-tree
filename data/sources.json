@@ -1449,6 +1449,20 @@
     "transcription_quality": "Selected readings checked against the page images. No manuscript seen.",
     "rights": "Historical printed directory. Selected pages from University of Leicester Special Collections for research. See provider for scan reuse."
   },
+  "billing-pinvin-thomas-1855": {
+    "id": "billing-pinvin-thomas-1855",
+    "title": "Thomas Houghton · Pinvin chapel in 1855",
+    "file": "sources/printed/catalogues/billing-pinvin-thomas-1855.pdf",
+    "markdown": "sources/printed/catalogues/billing-pinvin-thomas-1855.md",
+    "sha256": "5aa34864d7e15ad4b9fc0c07f780c27a8a94b8b47119780836f52d4886e7932e",
+    "url": "https://leicester.contentdm.oclc.org/digital/collection/p16445coll4/id/278543",
+    "original_url": "https://leicester.contentdm.oclc.org/digital/api/collection/p16445coll4/id/278543/download",
+    "status": "Selected full pages from the printed directory. Trade listings can help locate a household but give no general census of residents.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "c11d76f2d1409312d9765ebf618665bea4cb79ab99aa08990c1075676dc8965a",
+    "transcription_quality": "Selected entries and title visually verified against the scan.",
+    "rights": "Public-domain printed edition. University of Leicester, Historical Directories of England and Wales."
+  },
   "bitterley-corbet": {
     "id": "bitterley-corbet",
     "title": "Bitterley · Margaret Houghton and William Corbet",
@@ -1650,6 +1664,19 @@
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "lookup_url": "https://www.freebmd.org.uk/cgi/search.pl?type=Deaths&surname=Houghton&given=George&start=1872&end=1876&sq=1&eq=4&districtid=396"
   },
+  "bmd-alcester-harriett-1872": {
+    "id": "bmd-alcester-harriett-1872",
+    "title": "Harriett Houghton · Alcester death index, June quarter 1872",
+    "file": "sources/civil/bmd-alcester-harriett-1872.txt",
+    "markdown": "sources/civil/bmd-alcester-harriett-1872.md",
+    "sha256": "22aec8fa2c3b2818790237803909754f71dc462767f5a09cac11799303e9a32f",
+    "status": "FreeBMD civil death index. Age 0 means less than one year. A registration district includes multiple parishes. No parent, precise date or address is given.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "2a877b395c6f01d9f2f26341663409b31ad3e4b2dc851e10d0ea6d6ab6b5d634",
+    "transcription_quality": "Selected entry from saved Alcester death results, with repeated fields expanded. The lookup omits session and database parameters.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "lookup_url": "https://www.freebmd.org.uk/cgi/search.pl?type=Deaths&surname=Houghton&districtid=396&start=1860&end=1872&sq=1&eq=4"
+  },
   "bmd-alcester-mary-1858": {
     "id": "bmd-alcester-mary-1858",
     "title": "FreeBMD • Mary Houghton, Alcester deaths 1858",
@@ -1662,6 +1689,45 @@
     "transcription_quality": "Index result only. Verify the death certificate.",
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "lookup_url": "https://www.freebmd.org.uk/cgi/search.pl"
+  },
+  "bmd-alcester-review-1850-59": {
+    "id": "bmd-alcester-review-1850-59",
+    "title": "Alcester death comparisons · 1850–59",
+    "file": "sources/civil/bmd-alcester-review-1850-59.txt",
+    "markdown": "sources/civil/bmd-alcester-review-1850-59.md",
+    "sha256": "63f6a2cd3552363aa605288385976530c0209dc3d772f9ef40323faf6891f355",
+    "status": "Selected comparisons from 28 death rows examined in the existing FreeBMD search for Houghton. Earlier extracts of the same search are a single source. A blank age means none shown. The district gives no parish or relationship.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "9d91abd47da081a6de4bd1a4918b2d73ca91b10d264afef7f2766c6ce80e4bc0",
+    "transcription_quality": "Quarter headings and repeated fields expanded from the saved search. No certificate inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "lookup_url": "https://www.freebmd.org.uk/cgi/search.pl?type=Deaths&surname=Houghton&start=1850&end=1859&sq=1&eq=4&districtid=396"
+  },
+  "bmd-alcester-review-1860-72": {
+    "id": "bmd-alcester-review-1860-72",
+    "title": "Alcester death comparisons · 1860–72",
+    "file": "sources/civil/bmd-alcester-review-1860-72.txt",
+    "markdown": "sources/civil/bmd-alcester-review-1860-72.md",
+    "sha256": "3bfd69a1009e8c11a71494bb79b5dda57a82ea7289d77fe1108d76ec5d9b2c02",
+    "status": "Selected comparisons from 47 death rows examined in the existing FreeBMD search for Houghton. Earlier extracts of the same search are a single source. A blank age means none shown. The district gives no parish or relationship.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "2a877b395c6f01d9f2f26341663409b31ad3e4b2dc851e10d0ea6d6ab6b5d634",
+    "transcription_quality": "Quarter headings and repeated fields expanded from the saved search. No certificate inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "lookup_url": "https://www.freebmd.org.uk/cgi/search.pl?type=Deaths&surname=Houghton&start=1860&end=1872&sq=1&eq=4&districtid=396"
+  },
+  "bmd-alcester-review-1873-86": {
+    "id": "bmd-alcester-review-1873-86",
+    "title": "Alcester death comparisons · 1873–86",
+    "file": "sources/civil/bmd-alcester-review-1873-86.txt",
+    "markdown": "sources/civil/bmd-alcester-review-1873-86.md",
+    "sha256": "d0955498077647726b927b2b8197d39b31e2811f3d85ac00c7cea5fa03a54759",
+    "status": "Selected comparisons from 58 death rows examined in the existing FreeBMD search for Houghton. Earlier extracts of the same search are a single source. A blank age means none shown. The district gives no parish or relationship.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "730fca536b02e694124726191dc74f4bf214711d8698973718fd08a6907e8218",
+    "transcription_quality": "Quarter headings and repeated fields expanded from the saved search. No certificate inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "lookup_url": "https://www.freebmd.org.uk/cgi/search.pl?type=Deaths&surname=Houghton&start=1873&end=1886&sq=1&eq=4&districtid=396"
   },
   "bmd-alcester-thomas-b-1838": {
     "id": "bmd-alcester-thomas-b-1838",
@@ -4111,6 +4177,20 @@
     "url": "https://www.freecen.org.uk/search_records/68fc98f4b18f7cb0904a2005/thomas-houghton-1861-worcestershire-eckington-1793-",
     "original_url": "https://www.freecen.org.uk/search_records/68fc98f4b18f7cb0904a2005/thomas-houghton-1861-worcestershire-eckington-1793-"
   },
+  "cen-norton-thomas-sarah": {
+    "id": "cen-norton-thomas-sarah",
+    "title": "Norton · Thomas and Sarah Houghton, 1861",
+    "file": "sources/census/cen-norton-thomas-sarah.txt",
+    "markdown": "sources/census/cen-norton-thomas-sarah.md",
+    "sha256": "4a1c397b58db1c03be9e56124e48ead9e55580d9a49f44bf0c07494600785588",
+    "status": "FreeCEN, Worcestershire, Evesham district. RG9/2101, enumeration district 10, page 4, dwelling 410, schedule 22, house number 15, Norton. The place in the URL differs from the civil parish heading. Use the Evesham district and piece to distinguish places named Norton. No manuscript inspected.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "4b4410796219c9f0882647cbb82407d8a675edab96bb1cd86dde1fb8b38c75da",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.freecen.org.uk/search_records/68a494e2b18f7cfc98d323b7/thomas-houghton-1861-worcestershire-norton-by-kimpsey-1787-",
+    "original_url": "https://www.freecen.org.uk/search_records/68a494e2b18f7cfc98d323b7/thomas-houghton-1861-worcestershire-norton-by-kimpsey-1787-"
+  },
   "cen-summers-1861-war-james": {
     "id": "cen-summers-1861-war-james",
     "title": "FreeCEN · James Summers, 1861 WAR",
@@ -4173,6 +4253,45 @@
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "15b9c19d4b05b516b71f074f5d673b3caa0c51f10be65d7df44853c7c6cc1cb4",
     "transcription_quality": "Selected result text from a previously saved search. Live query ID omitted.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "lookup_url": "https://www.freecen.org.uk/search_queries/new"
+  },
+  "cen-thomas-studley-coverage": {
+    "id": "cen-thomas-studley-coverage",
+    "title": "Thomas at Studley · local census gaps",
+    "file": "sources/census/cen-thomas-studley-coverage.txt",
+    "markdown": "sources/census/cen-thomas-studley-coverage.md",
+    "sha256": "53f94a75431e5dbad59903ed27dcac852cbf48923896e4b5f9edb5e1d32ecbff",
+    "status": "FreeCEN, Database Records for Studley in Warwickshire, 26 December 2026. The Studley label omits the known 1841 records grouped with Alcester. Read with the [county table](cen-thomas-warwickshire-coverage.md). These totals measure online availability on one site. The link is the search route.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "d58903356e2038f5d12bffb597fdb4f91c02ed9f0763fc5f7383037fcf6b4660",
+    "transcription_quality": "Selected facts from a previously saved search or coverage table. No new database requests.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "lookup_url": "https://www.freecen.org.uk/freecen2_county_contents/place_index"
+  },
+  "cen-thomas-warwickshire-coverage": {
+    "id": "cen-thomas-warwickshire-coverage",
+    "title": "Thomas in Warwickshire · which censuses did the index cover?",
+    "file": "sources/census/cen-thomas-warwickshire-coverage.txt",
+    "markdown": "sources/census/cen-thomas-warwickshire-coverage.md",
+    "sha256": "e230e3120e2b494e513959f9a226de2fb74ea57fdeb5168fc12c5535c52a813b",
+    "status": "FreeCEN, Warwickshire county totals, 26 December 2026. Online years shown in brackets were 1841 and 1891 for Alcester, 1891 for Bidford On Avon and 1891 for Studley. The place headings group census pieces. Do not assume that every record in a civil parish is filed under the same place label each year. The link is the search route.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "c28e452d1f6c299bbdcd7b3c7dfddcb383200a2783e0894b10c9c420fd64c6d4",
+    "transcription_quality": "Selected facts from a previously saved search or coverage table. No new database requests.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "lookup_url": "https://www.freecen.org.uk/freecen2_county_contents/county_index"
+  },
+  "cen-thomas-wor-1861-comparison": {
+    "id": "cen-thomas-wor-1861-comparison",
+    "title": "Two Worcestershire results for Thomas Houghton in 1861",
+    "file": "sources/census/cen-thomas-wor-1861-comparison.txt",
+    "markdown": "sources/census/cen-thomas-wor-1861-comparison.md",
+    "sha256": "37c0470717bc5578144aa6870c88bcf5d206e98fd71519650256555efe780a27",
+    "status": "FreeCEN. Saved 1861 search, Worcestershire, Thomas Houghton, birth years 1785–1800, exact match No. [Norton household](cen-norton-thomas-sarah.md) and [Eckington household](cen-eckington-godfree.md) are the corresponding records. Results are limited to indexed households. The years are estimates.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "3738a799b13746a4dabd7ec16b0e1cc3735754703768fe45dd155e8b6a6129bd",
+    "transcription_quality": "Selected facts from a previously saved search or coverage table. No new database requests.",
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "lookup_url": "https://www.freecen.org.uk/search_queries/new"
   },
@@ -18617,6 +18736,48 @@
     "url": "https://hunimex.com/warwick/mi/mi_bidford_o_a.html",
     "original_url": "https://hunimex.com/warwick/mi/mi_bidford_o_a.html"
   },
+  "hunimex-bidford-stiles": {
+    "id": "hunimex-bidford-stiles",
+    "title": "Bidford · Barnabas (Barnaby) Stiles on I033 page 46",
+    "file": "sources/archives/warwickshire/hunimex-bidford-stiles.txt",
+    "markdown": "sources/archives/warwickshire/hunimex-bidford-stiles.md",
+    "sha256": "9953b8a4366df38283bc42a288bdcf86aac04593a5d968708bcb336ef2a1dc32",
+    "status": "Alva King’s index to BMSGH fiche I033 for Bidford, St Lawrence. The one name line gives both forms. It supplies no year, inscription, age, wife or residence. Page numbers refer to the fiche. [Compare the two 1777 index rows](mi-stiles-1777.md).",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "f866db3b9e3abd602beaea03f49b8acfb6aee8980fd6eecc23d5c1f8779035b1",
+    "transcription_quality": "Checked name line on the public index.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://hunimex.com/warwick/mi/mi_bidford_o_a.html",
+    "original_url": "https://hunimex.com/warwick/mi/mi_bidford_o_a.html"
+  },
+  "hunimex-bidford-thomas-laughton": {
+    "id": "hunimex-bidford-thomas-laughton",
+    "title": "Bidford · Thomas Laughton on 27 March 1808",
+    "file": "sources/archives/warwickshire/hunimex-bidford-thomas-laughton.txt",
+    "markdown": "sources/archives/warwickshire/hunimex-bidford-thomas-laughton.md",
+    "sha256": "746c31b275d9c78f713851a8debf6ff23bcf86189e69b1f89e2f470801845105",
+    "status": "Pickard Trepess, St Laurence 1800–12, Hunimex. Compare the two successive rows on 9 October 1803 for the two sets of parents. The blank notes column gives no age for Thomas.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "bb5e236b9316794afc93a19fb414c5b381d258e2cb2cbc7b1dcb302518937809",
+    "transcription_quality": "Selected child and parent entries. Rechecked individual lines in the archived public transcript.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://hunimex.com/warwick/bmd/Bidford-on-Avon%20Baptisms%201880%20-%201812.html",
+    "original_url": "https://hunimex.com/warwick/bmd/Bidford-on-Avon%20Baptisms%201880%20-%201812.html"
+  },
+  "hunimex-clarson-coughton": {
+    "id": "hunimex-clarson-coughton",
+    "title": "Coughton · a Clarson witness on 22 January 1781",
+    "file": "sources/archives/warwickshire/hunimex-clarson-coughton.txt",
+    "markdown": "sources/archives/warwickshire/hunimex-clarson-coughton.md",
+    "sha256": "db851961840ccc3b13dcde0fafc7efc43d3bcd96e2f3d9e3850ec6035f3f9034",
+    "status": "Deb Chenoweth’s selection from Coughton, St Peter, citing FHL film 1067408. The page calls this a partial extract of burials in its preamble. The heading, spouses, methods and witnesses describe marriages. The rows are selected for particular surnames.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "05e56e0902d93e09936a03aa5727144b63e4d09e02017a625aa9dccc0141e5e5",
+    "transcription_quality": "Checked dated rows against the public transcription.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://hunimex.com/warwick/bmd/Coughton_marriages_1742-1900.html",
+    "original_url": "https://hunimex.com/warwick/bmd/Coughton_marriages_1742-1900.html"
+  },
   "hunimex-exhall-baptisms": {
     "id": "hunimex-exhall-baptisms",
     "title": "Exhall and Wixford · Richard Horton and the James children",
@@ -18673,6 +18834,20 @@
     "url": "https://hunimex.com/warwick/bmd/Exhall_wixford_bapt_1813-76.html",
     "original_url": "https://hunimex.com/warwick/bmd/Exhall_wixford_bapt_1813-76.html"
   },
+  "hunimex-henley-thomas": {
+    "id": "hunimex-henley-thomas",
+    "title": "Henley-in-Arden Baptist Meeting House · Thomas search, 1791–1830",
+    "file": "sources/archives/warwickshire/hunimex-henley-thomas.txt",
+    "markdown": "sources/archives/warwickshire/hunimex-henley-thomas.md",
+    "sha256": "feae081eddc8d5f9a68598a9a63e516b521d158f06d07def9581ad01867ec37a",
+    "status": "Carole Eales, extracted from LDS film 825430. In the 44 displayed records the three children named Thomas have dates in the Birth Date field. No Houghton, Haughton, Howton, Houton, Horton, Hutton or Oughton child located. These selected records cannot establish that all families were included.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "705e2516cf22b98c72557a5e107f97940c8ec9d80f3741fd9e7e042b54a22ef7",
+    "transcription_quality": "Reviewed table entries by child surname and forename, keeping the asterisk in the baptism date field.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://hunimex.com/warwick/bmd/Henley_Arden_Bapt_MH_baptisms%201791-1830.html",
+    "original_url": "https://hunimex.com/warwick/bmd/Henley_Arden_Bapt_MH_baptisms%201791-1830.html"
+  },
   "hunimex-houghton-masons": {
     "id": "hunimex-houghton-masons",
     "title": "St Matthew’s, Salford Priors • two uses of Houghton in the inscription list",
@@ -18714,6 +18889,20 @@
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://www.hunimex.com/warwick/mi/mi_studley_b_lng.html",
     "original_url": "https://www.hunimex.com/warwick/mi/mi_studley_b_lng.html"
+  },
+  "hunimex-thomas-stretton": {
+    "id": "hunimex-thomas-stretton",
+    "title": "Stretton-on-Fosse · the 1787 baptism indexed as Thos Haughtin",
+    "file": "sources/archives/warwickshire/hunimex-thomas-stretton.txt",
+    "markdown": "sources/archives/warwickshire/hunimex-thomas-stretton.md",
+    "sha256": "57301eb5187ee0f0ea7b7e521f9138ec606aa3878bb0bcaebb1876e1b67093f6",
+    "status": "S. D. Holdsworth, baptism transcript from DR55A-3, Warwick Record Office, supplied by Donald Holdsworth. The first row reads “Thomas illegitimate s. Sarah LANGSTON ?”. The p is left as printed. [Compare all eight county rows](wcro-bmb-two-thomases.md). The county index gives Haughtin, and also Gilbard where the second entry has Gibbard. The two lists may derive from one book.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "1e2bb2f975b54beeb49186dc315818f86f53098d5efbb7845a8037561fa04176",
+    "transcription_quality": "Selected year, with parents and children in separate columns. No manuscript inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://hunimex.com/warwick/bmd/Stretton-on-Fosse_Baptisms_1734-1813.html",
+    "original_url": "https://hunimex.com/warwick/bmd/Stretton-on-Fosse_Baptisms_1734-1813.html"
   },
   "hunimex-welford-monuments": {
     "id": "hunimex-welford-monuments",
@@ -18929,6 +19118,20 @@
     "url": "https://livesofthefirstworldwar.iwm.org.uk/lifestory/4316530",
     "original_url": "https://livesofthefirstworldwar.iwm.org.uk/lifestory/4316530"
   },
+  "jones-studley-craner-1865": {
+    "id": "jones-studley-craner-1865",
+    "title": "Jones · William Craner of Studley in 1865",
+    "file": "sources/printed/catalogues/jones-studley-craner-1865.pdf",
+    "markdown": "sources/printed/catalogues/jones-studley-craner-1865.md",
+    "sha256": "16bdadc1353857ae9976c43175b2cac13708a39bc47539081570492be3947c67",
+    "url": "https://leicester.contentdm.oclc.org/digital/collection/p16445coll4/id/112361",
+    "original_url": "https://leicester.contentdm.oclc.org/digital/api/collection/p16445coll4/id/112361/download",
+    "status": "Selected full pages from the printed directory. Trade listings can help locate a household but give no general census of residents.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "b3c53601fef8e40775a3d33bc624d5b584ee563f027d5dba29ce0c3d101c8b73",
+    "transcription_quality": "Selected entries and title visually verified against the scan.",
+    "rights": "Public-domain printed edition. University of Leicester, Historical Directories of England and Wales."
+  },
   "kelly-arrow-1896": {
     "id": "kelly-arrow-1896",
     "title": "Arrow · William Houghton, gamekeeper at Coldcomfort",
@@ -18984,6 +19187,20 @@
     "status": "Post Office Directory of Worcestershire, 1876. Historical Directories of England & Wales, University of Leicester. The trade lists describe occupations at the time of compilation. They do not give ages or relationships.",
     "transcription_quality": "Selected readings checked against the page images. No manuscript seen.",
     "rights": "Historical printed directory. Selected pages from University of Leicester Special Collections for research. See provider for scan reuse."
+  },
+  "kelly-pinvin-thomas-1876": {
+    "id": "kelly-pinvin-thomas-1876",
+    "title": "Thomas Houghton · the Pinvin and Besford listings in 1876",
+    "file": "sources/printed/catalogues/kelly-pinvin-thomas-1876.pdf",
+    "markdown": "sources/printed/catalogues/kelly-pinvin-thomas-1876.md",
+    "sha256": "31c878ce734b7e2d88573ee16933b03f44b9f877d08c2b84aecdc4ebc28fb9ab",
+    "url": "https://leicester.contentdm.oclc.org/digital/collection/p16445coll4/id/112384",
+    "original_url": "https://leicester.contentdm.oclc.org/digital/api/collection/p16445coll4/id/112384/download",
+    "status": "Selected full pages from the printed directory. Trade listings can help locate a household but give no general census of residents.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "e508f1df36f03d7d59343e6e543796035205aaf58042a96bc1d167a583c37565",
+    "transcription_quality": "Selected entries and title visually verified against the scan.",
+    "rights": "Public-domain printed edition. University of Leicester, Historical Directories of England and Wales."
   },
   "kelly-turner-1896": {
     "id": "kelly-turner-1896",
@@ -19506,6 +19723,20 @@
     "url": "https://midland-ancestors.shop/pdf/indexes/V982D-WARBMB.zip",
     "original_url": "https://midland-ancestors.shop/pdf/indexes/V982D-WARBMB.zip"
   },
+  "ma-thomas-hutton": {
+    "id": "ma-thomas-hutton",
+    "title": "Tanworth Thomas baptisms · Hutton twice in 1795–96",
+    "file": "sources/archives/warwickshire/ma-thomas-hutton.txt",
+    "markdown": "sources/archives/warwickshire/ma-thomas-hutton.md",
+    "sha256": "e6097d51227680616444292c9f3931c05f79172a1a453bcacfe2cecd5b495dc8",
+    "status": "Midland Ancestors V982D. Read with [the county surname index](wcro-bmb-two-thomases.md). Separate indexes can use different readings of the same entry.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "949d2092778a6d008276675b3ebba21502acdd8d0f0d740859d8b474d45a21e2",
+    "transcription_quality": "Count PDF leaves from one. Listed first name Thomas including Thomas Hall followed by 1795 or 1796 and Baptism WAR Tanworth in arden (M046D).",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/V982D-WARBMB.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/V982D-WARBMB.zip"
+  },
   "ma-war-bmb-dunchurch": {
     "id": "ma-war-bmb-dunchurch",
     "title": "Midland Ancestors · St Peter, Dunchurch · Houton, Houghton and Wing",
@@ -19796,6 +20027,20 @@
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "c311e532f84e5da537f1e12e98d4a5a119c4eadea3c4f5bff54a2f9177eff368",
     "transcription_quality": "Selected index entries, PDF leaves counted from one.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/V987D-MI_Index.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/V987D-MI_Index.zip"
+  },
+  "mi-stiles-1777": {
+    "id": "mi-stiles-1777",
+    "title": "Bidford · Stiles monumental inscription index lines in 1777",
+    "file": "sources/archives/warwickshire/mi-stiles-1777.txt",
+    "markdown": "sources/archives/warwickshire/mi-stiles-1777.md",
+    "sha256": "9f618db155954b21d7b0a26d7cabd7209cc4b813ceff03c2ba0d391e7107581c",
+    "status": "Midland Ancestors V987D, St Lawrence Church and Cemetery. Compare [I033 page 46](hunimex-bidford-stiles.md) before counting any people. The year could be a date mentioned in a memorial. The index has no inscription text.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "c311e532f84e5da537f1e12e98d4a5a119c4eadea3c4f5bff54a2f9177eff368",
+    "transcription_quality": "Two lines from the surname index, counting PDF leaves from one.",
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://midland-ancestors.shop/pdf/indexes/V987D-MI_Index.zip",
     "original_url": "https://midland-ancestors.shop/pdf/indexes/V987D-MI_Index.zip"
@@ -20928,6 +21173,20 @@
     "transcription_quality": "Selected facts from page images of the printed poll.",
     "url": "https://archive.org/details/bim_eighteenth-century_the-poll-of-the-freehold_warwickshire-england_1775"
   },
+  "poll-alcester-1774": {
+    "id": "poll-alcester-1774",
+    "title": "Warwickshire freeholders’ poll · Alcester in October 1774",
+    "file": "sources/printed/parishes/poll-alcester-1774.pdf",
+    "markdown": "sources/printed/parishes/poll-alcester-1774.md",
+    "sha256": "82a946e600818f1aff911c7b8aa4c1bad45eeda41488245cb911ebae4395af11",
+    "url": "https://archive.org/details/bim_eighteenth-century_the-poll-of-the-freehold_warwickshire-england_1775",
+    "original_url": "https://archive.org/details/bim_eighteenth-century_the-poll-of-the-freehold_warwickshire-england_1775",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "faeb684e5c2b7f16a6e02e78fd041aa2b3aadea2077ce94b40fa5132522f6eda",
+    "status": "Warwickshire poll held in October 1774, printed in 1775. Selected Alcester names from Barlichway Hundred, pp. 1–2. A place in the left-hand parish list identifies the qualifying property. Read the separate abode column. The word “ditto” repeats the preceding place. Voters are listed alphabetically. This is the same book used for [Salford and Bidford](../../archives/warwickshire/poll-1774-warwickshire.md).",
+    "transcription_quality": "Selected readings checked against the page images. No manuscript seen.",
+    "rights": "Public domain printed edition. Internet Archive digitisation."
+  },
   "post-carriers-arms-1867": {
     "id": "post-carriers-arms-1867",
     "title": "Birmingham Post Office directory · the Carriers’ Arms at 89 Moor Street",
@@ -21211,6 +21470,32 @@
     "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/33c9be2d-e7f2-4240-b011-568223e4aeac/file:content/001021_houblon_1914.pdf",
     "verified": "2026-12-26"
   },
+  "probate-edkins-1931-1077": {
+    "id": "probate-edkins-1931-1077",
+    "title": "Edkins search • 1931 probate calendar, sheet 1077",
+    "file": "sources/probate/calendars/probate-edkins-1931-1077.pdf",
+    "markdown": "sources/probate/calendars/probate-edkins-1931-1077.md",
+    "sha256": "0f76da5af391cab19124a32300fe482fac5d82e3b23814a3bc36d6aaf9e4f50a",
+    "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/d1986f74-b4eb-470a-a66e-40751b3a5110/file:content/001077_edgeworth_1931.pdf",
+    "original_url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/d1986f74-b4eb-470a-a66e-40751b3a5110/file:content/001077_edgeworth_1931.pdf",
+    "acquired": "2026-12-26",
+    "status": "Complete calendar page. No underlying will or grant obtained.",
+    "transcription_quality": "Selected entry checked against the scan. OCR below is uncorrected and can interleave columns.",
+    "rights": "HMCTS public historical probate calendar. Retained for historical research."
+  },
+  "probate-edkins-1933-1123": {
+    "id": "probate-edkins-1933-1123",
+    "title": "Edkins search • 1933 probate calendar, sheet 1123",
+    "file": "sources/probate/calendars/probate-edkins-1933-1123.pdf",
+    "markdown": "sources/probate/calendars/probate-edkins-1933-1123.md",
+    "sha256": "3a0e16c963c4f67fcba2a3c2ffd4e24e744278fef767f20144f539630b51dfe5",
+    "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/6c3d85f0-2178-4313-ba70-baa0a5d0d2b0/file:content/001123_edginton_1933.pdf",
+    "original_url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/6c3d85f0-2178-4313-ba70-baa0a5d0d2b0/file:content/001123_edginton_1933.pdf",
+    "acquired": "2026-12-26",
+    "status": "Complete calendar page. No underlying will or grant obtained.",
+    "transcription_quality": "Selected entry checked against the scan. OCR below is uncorrected and can interleave columns.",
+    "rights": "HMCTS public historical probate calendar. Retained for historical research."
+  },
   "probate-godfree-1858-2192": {
     "id": "probate-godfree-1858-2192",
     "title": "Godfree search • 1858 probate calendar, sheet 2192",
@@ -21379,6 +21664,19 @@
     "status": "Complete calendar page. No underlying will or grant obtained.",
     "transcription_quality": "OCR below is uncorrected and can interleave columns.",
     "rights": "HMCTS public historical probate calendar. Retained for historical research."
+  },
+  "probate-heming-1862-2559": {
+    "id": "probate-heming-1862-2559",
+    "title": "Thomas Heming · Studley fishing tackle manufacturer, 1861",
+    "file": "sources/probate/calendars/probate-heming-1862-2559.pdf",
+    "markdown": "sources/probate/calendars/probate-heming-1862-2559.md",
+    "sha256": "f3ba8d580b554dcb7c85f4ea0a4ff1a02e3f73611b383d5735ae2ac6b6007851",
+    "acquired": "2026-12-26",
+    "status": "HMCTS, Wills 1862, sheet 2559, printed page 174. Second entry, surname HEMING.",
+    "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/35c27f5e-3d4b-4a34-8d3f-31709c260ba5/file:content/002559_heming_1862.pdf",
+    "original_url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/35c27f5e-3d4b-4a34-8d3f-31709c260ba5/file:content/002559_heming_1862.pdf",
+    "transcription_quality": "Selected entries read visually and summarised. Grant papers unseen.",
+    "rights": "Historical English and Welsh probate calendar. Public HMCTS scan. Check provider terms for reuse."
   },
   "probate-hopkins-1883-2769": {
     "id": "probate-hopkins-1883-2769",
@@ -22082,6 +22380,19 @@
     "transcription_quality": "Selected entries read visually and summarised. Grant papers unseen.",
     "rights": "Historical English and Welsh probate calendar. Public HMCTS scan. Check provider terms for reuse."
   },
+  "probate-houghton-1887-3105": {
+    "id": "probate-houghton-1887-3105",
+    "title": "Houghton search • 1887 probate calendar, sheet 3105",
+    "file": "sources/probate/calendars/probate-houghton-1887-3105.pdf",
+    "markdown": "sources/probate/calendars/probate-houghton-1887-3105.md",
+    "sha256": "1249c819a4e7ccb67fba9637766f52176dc1904b41ff419686d7feb04ad76053",
+    "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/456a831f-46a9-4654-9bc1-13dbb5870845/file:content/003105_houghton_1887.pdf",
+    "original_url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/456a831f-46a9-4654-9bc1-13dbb5870845/file:content/003105_houghton_1887.pdf",
+    "acquired": "2026-12-26",
+    "status": "Complete calendar page. No underlying will or grant obtained.",
+    "transcription_quality": "Selected entry checked against the scan. OCR below is uncorrected and can interleave columns.",
+    "rights": "HMCTS public historical probate calendar. Retained for historical research."
+  },
   "probate-houghton-1904-1270": {
     "id": "probate-houghton-1904-1270",
     "title": "Houghton search • 1904 probate calendar, sheet 1270",
@@ -22158,6 +22469,19 @@
     "acquired": "2026-12-26",
     "status": "Complete calendar page. No underlying will or grant obtained.",
     "transcription_quality": "OCR below is uncorrected and can interleave columns.",
+    "rights": "HMCTS public historical probate calendar. Retained for historical research."
+  },
+  "probate-houghton-1921-1335": {
+    "id": "probate-houghton-1921-1335",
+    "title": "Houghton search • 1921 probate calendar, sheet 1335",
+    "file": "sources/probate/calendars/probate-houghton-1921-1335.pdf",
+    "markdown": "sources/probate/calendars/probate-houghton-1921-1335.md",
+    "sha256": "9414e6a275f5ca43f6f964e6f23832c833a7c2ec69a6e5c5f9d28a88ea7546f6",
+    "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/1f8713a7-1921-414b-9d74-ad3eb0a1231f/file:content/001335_houghton_1921.pdf",
+    "original_url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/1f8713a7-1921-414b-9d74-ad3eb0a1231f/file:content/001335_houghton_1921.pdf",
+    "acquired": "2026-12-26",
+    "status": "Complete calendar page. No underlying will or grant obtained.",
+    "transcription_quality": "Selected entry checked against the scan. OCR below is uncorrected and can interleave columns.",
     "rights": "HMCTS public historical probate calendar. Retained for historical research."
   },
   "probate-houghton-1928-1599": {
@@ -30049,6 +30373,20 @@
     "transcription_quality": "Comparison of published index name locators. No underlying marriage inspected.",
     "url": "https://midland-ancestors.shop/pdf/indexes/V990D-Marriages.zip"
   },
+  "v990d-thos-houghton-1815": {
+    "id": "v990d-thos-houghton-1815",
+    "title": "Thos Houghton · Worcestershire marriage pointers for 1815 and 1822",
+    "file": "sources/archives/worcestershire/v990d-thos-houghton-1815.txt",
+    "markdown": "sources/archives/worcestershire/v990d-thos-houghton-1815.md",
+    "sha256": "1c91341bec64af6b1e9ffb7aada6f5f211c3f1e4c8157c0e7010d1a9712dc944",
+    "status": "Midland Ancestors V990D. The name, year and collection match the entries in the B409D finding aid. Neither entry identifies the partner or parish.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "28a0ce109eb578b564c54c2eafe084324afd71f1c599c167d65224e4916f6082",
+    "transcription_quality": "Selected rows from the marriage name index. The year belongs to the index entry and no register image has been checked.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/V990D-Marriages.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/V990D-Marriages.zip"
+  },
   "vch-alcester-baptists": {
     "id": "vch-alcester-baptists",
     "title": "Alcester Baptist membership outside town",
@@ -31065,6 +31403,20 @@
     "transcription_quality": "Short factual extract of published index or guide. No manuscript examined.",
     "url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=8580"
   },
+  "waas-thomas-map-locators": {
+    "id": "waas-thomas-map-locators",
+    "title": "Maps for the Thomas Houghton search · Bidford, Studley borders and Eckington",
+    "file": "sources/guides/waas-thomas-map-locators.txt",
+    "markdown": "sources/guides/waas-thomas-map-locators.md",
+    "sha256": "edd7b1276332febb9538c3148101dec4a08edf2bbb203bc2d52f925e26288f3a",
+    "status": "Worcestershire Archive and Archaeology Service, Index to the Inventory, Maps to 1849. Numbers in the BA and parcel columns are catalogue pointers. The index does not give Thomas as owner, occupier or relative. Check accompanying awards and schedules before using a map to identify a household.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "95987cf1a96721c02045af119a971fe60c857be120ba2f9d76de0cd02b2e7062",
+    "transcription_quality": "Selected factual summary checked against the linked page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.explorethepast.co.uk/wp-content/uploads/2021/06/Index-to-Inventory-Maps-to-1849.pdf",
+    "original_url": "https://www.explorethepast.co.uk/wp-content/uploads/2021/06/Index-to-Inventory-Maps-to-1849.pdf"
+  },
   "waas-walford-1735": {
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "ece12c40aeb8310adc9c2112abb389bf6b3cf2a2102825bdbe0a5672556fa0aa",
@@ -31202,6 +31554,20 @@
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "6721d009f1522ecf0c26bdfbb1e4780a78d2e8c88b4db21b41cc9094fb438e78",
     "transcription_quality": "Previously saved 41124.html, HTML page breaks removed. No image inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.hunimex.com/warwick/freecens/1841/1124_html.zip",
+    "original_url": "https://www.hunimex.com/warwick/freecens/1841/1124_html.zip"
+  },
+  "wap-1124-hemming-crow": {
+    "id": "wap-1124-hemming-crow",
+    "title": "Studley · Ann Hemming with the Crows and the second Thomas aged 30",
+    "file": "sources/census/wap-1124-hemming-crow.txt",
+    "markdown": "sources/census/wap-1124-hemming-crow.md",
+    "sha256": "37529bdc20951dbfdf2702eb10030a3bcd97c2d4ea21649903702e36ddc0fadf",
+    "status": "Warwickshire Ancestors Project, 1841 census, HO107/1124, book 10, Studley, selected lines. Address, household marker, name, male and female ages, occupation and birthplace indicator. Some households shown in part. Relationships unstated. Read across page breaks.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "6721d009f1522ecf0c26bdfbb1e4780a78d2e8c88b4db21b41cc9094fb438e78",
+    "transcription_quality": "Text transcribed from the saved Warwickshire Ancestors Project file 41124.html. Check original census returns.",
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://www.hunimex.com/warwick/freecens/1841/1124_html.zip",
     "original_url": "https://www.hunimex.com/warwick/freecens/1841/1124_html.zip"
@@ -31600,6 +31966,20 @@
     "url": "https://hunimex.com/warwick/freecens/1861/index_1861.html",
     "original_url": "https://hunimex.com/warwick/freecens/1861/index_1861.html"
   },
+  "wap-studley-three-williams": {
+    "id": "wap-studley-three-williams",
+    "title": "Three young Williams in Studley, 1841",
+    "file": "sources/census/wap-studley-three-williams.txt",
+    "markdown": "sources/census/wap-studley-three-williams.md",
+    "sha256": "956663d9932ba324e50f477314a937f4c3bf6776357546a00599d7a222540825",
+    "status": "Warwickshire Ancestors Project, HO107/1124, book 10, 41124.html. First table rows are the William, Will… or Wm names with numeric male ages 1 to 4 and surnames Houghton, Haughton, Howton, Hawton, Houton, Horton or Gibbs in Studley. Final six rows show the Horton group in context. The repetition of William Horton is intentional. See [Haughton](wap-1124.md) and [Gibbs](wap-1124-gibbs.md) for the other groups.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "f69a93f0e2d9cbeaae0200f74ec51d00d2f4f8bd474a813890315da6f6dbe978",
+    "transcription_quality": "Selected rows checked against the digital transcription. No household relationship or date of birth stated.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://www.hunimex.com/warwick/freecens/1841/1124_html.zip",
+    "original_url": "https://www.hunimex.com/warwick/freecens/1841/1124_html.zip"
+  },
   "wap-welford-1861": {
     "id": "wap-welford-1861",
     "title": "Welford and Binton in the 1861 census location index",
@@ -31782,6 +32162,20 @@
     "url": "https://midland-ancestors.shop/pdf/indexes/WART-Tithe-names.zip",
     "original_url": "https://midland-ancestors.shop/pdf/indexes/WART-Tithe-names.zip"
   },
+  "wart-thomas-occupiers": {
+    "id": "wart-thomas-occupiers",
+    "title": "Thomas Houghton in the Warwickshire tithe index · county and local tests",
+    "file": "sources/archives/warwickshire/wart-thomas-occupiers.txt",
+    "markdown": "sources/archives/warwickshire/wart-thomas-occupiers.md",
+    "sha256": "ac670a35a8de16b0e57fe285a012a2107da0f1dbfacdcb5687d8b96da089bd5b",
+    "status": "Midland Ancestors, WART-Tithe-names.pdf. Checked 213,732 extracted lines containing CR, digits, slash and digits without requiring spaces around the reference. Counted whole surname words case-insensitively and searched each matching line for an adjacent Thomas, Thos, Tho or T, with optional full stop and optional jnr. Both landowner and occupier positions included. Lines can repeat. Places, other words, line wrapping, unexpected initials or a middle name can distort counts. The alternate names are checks only. [Earlier parish sample](wart-tithe-salford.md) for comparison.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "5bb05dcddfe2806adf7c9935e451aae4d3ac876308434a69fe3fd0eae81fb9ad",
+    "transcription_quality": "Studley CR0569/235 returned 2,895 lines and 243 distinct text strings after normalising spaces. Bidford /32 returned 27 and two respectively, Arrow /9 returned 690 and 53 and Salford Priors /199 returned 87 and nine. These are line counts, not numbers of households. Checks include William Houghton with Thomas Blackmoor at Stoke on PDF leaf 132 and Mary Haughton with John Smith at Hillmorton on leaf 1110. Original maps and schedules unseen.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WART-Tithe-names.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WART-Tithe-names.zip"
+  },
   "wart-tithe-salford": {
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "5bb05dcddfe2806adf7c9935e451aae4d3ac876308434a69fe3fd0eae81fb9ad",
@@ -31951,6 +32345,20 @@
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
     "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
+  "wcro-ann-remarriage-check": {
+    "id": "wcro-ann-remarriage-check",
+    "title": "Ann Houghton · two possible marriage checks and burial comparisons",
+    "file": "sources/archives/warwickshire/wcro-ann-remarriage-check.txt",
+    "markdown": "sources/archives/warwickshire/wcro-ann-remarriage-check.md",
+    "sha256": "2df830d49f15690e4bf871f2b49cc3887713b2ca94f5e7b39d2e9320c3890f8d",
+    "status": "Check whether either bride was a widow. These lines do not provide marital condition. Other entries are selected to compare against the district registration index.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Selected Midland Ancestors index facts. PDF leaf from 1. Personal names only, no couple or parent assignments.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
   "wcro-arrow-name-check": {
     "id": "wcro-arrow-name-check",
     "title": "Arrow, Bidford, Coughton and Salford Priors • namesake checks",
@@ -32105,6 +32513,34 @@
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
     "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
+  "wcro-bidford-gayley-1871": {
+    "id": "wcro-bidford-gayley-1871",
+    "title": "Bidford · Harriet Gayley in the banns, Harriett Gayby in the marriages",
+    "file": "sources/archives/warwickshire/wcro-bidford-gayley-1871.txt",
+    "markdown": "sources/archives/warwickshire/wcro-bidford-gayley-1871.md",
+    "sha256": "6311a31a0b2dbb2551f5477730dbd4eeceebc42f9e86f51a72494068abcd7805",
+    "status": "Warwickshire County Record Office parish index, distributed by Midland Ancestors. The spellings differ between banns and marriage. The Snitterfield and Arrow rows are comparisons only. No event date beyond year in these lines.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Selected names and events from WCROWAR/Surnames[letter].pdf. Numbering from first PDF leaf. No pairings or parents in these rows.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
+  "wcro-bidford-groom-children": {
+    "id": "wcro-bidford-groom-children",
+    "title": "Registers to test the proposed children of Thomas and Harriet",
+    "file": "sources/archives/warwickshire/wcro-bidford-groom-children.txt",
+    "markdown": "sources/archives/warwickshire/wcro-bidford-groom-children.md",
+    "sha256": "879fd9d7bf1efa592f27c948b3e8157c5b7077a1ab4c624ef32ea6bde7ce379c",
+    "status": "Warwickshire County Record Office parish index, distributed by Midland Ancestors. A matching pair of names in the same parish and year does not establish a marriage. The two 1882 baptism rows need separate checks. The 1889 baptism reverses the order of the given names in the family account.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Selected names and events from WCROWAR/Surnames[letter].pdf. Numbering from first PDF leaf. No pairings or parents in these rows.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
   "wcro-bidford-surnames-1871": {
     "id": "wcro-bidford-surnames-1871",
     "title": "Two surnames in the Bidford marriage index",
@@ -32171,6 +32607,20 @@
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "c9ca20cbb2e0fff0d84909f2cdb913472a079259224a537ac31d171697ceaca7",
     "transcription_quality": "Selected indexed facts only. No register images examined.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
+  "wcro-bmb-alcester-hiam": {
+    "id": "wcro-bmb-alcester-hiam",
+    "title": "Warwickshire parish index · checking the witnesses at Alcester",
+    "file": "sources/archives/warwickshire/wcro-bmb-alcester-hiam.txt",
+    "markdown": "sources/archives/warwickshire/wcro-bmb-alcester-hiam.md",
+    "sha256": "45362217d8accd477e447a3cd64bb6b29764ffff46cead892e5487a2953f8c4f",
+    "status": "Selected facts from the Midland Ancestors WCRO BMB Index. Page numbers count PDF leaves from 1. This person index provides no family or couple links. The original ZIP and register images are not redistributed.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
     "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
@@ -32354,6 +32804,20 @@
     "before_cleaning_sha256": "c9ca20cbb2e0fff0d84909f2cdb913472a079259224a537ac31d171697ceaca7",
     "transcription_quality": "Selected index rows, extracted from PDF text. Thomas Houghton 1759, Nancey Houten 1786 and both 1787 leads checked visually in the H and S files. Original volume still needed.",
     "rights": "BMSGH / Midland Ancestors. Selected genealogical facts and references. Obtain the index from the publisher.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
+  "wcro-bmb-harbourn-stiles": {
+    "id": "wcro-bmb-harbourn-stiles",
+    "title": "Warwickshire parish index · John, two Margarets and the Stiles and Terrill names",
+    "file": "sources/archives/warwickshire/wcro-bmb-harbourn-stiles.txt",
+    "markdown": "sources/archives/warwickshire/wcro-bmb-harbourn-stiles.md",
+    "sha256": "930e9393bca12b931bb288d96d0c91bdc03f38af0ef89588007c512d0d1cfbb2",
+    "status": "Selected facts from the Midland Ancestors WCRO BMB Index. Page numbers count PDF leaves from 1. This person index provides no family or couple links. The original ZIP and register images are not redistributed.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
     "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
@@ -32623,12 +33087,40 @@
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
     "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
+  "wcro-bmb-studley-hutton-1813": {
+    "id": "wcro-bmb-studley-hutton-1813",
+    "title": "Warwickshire parish index · Studley marriage names for 1813 and Thomas Hutton entries",
+    "file": "sources/archives/warwickshire/wcro-bmb-studley-hutton-1813.txt",
+    "markdown": "sources/archives/warwickshire/wcro-bmb-studley-hutton-1813.md",
+    "sha256": "a18f771e74fe34596acd1516febff7a6b3de40dbfbf47621dc96e34274953c90",
+    "status": "Selected facts from the Midland Ancestors WCRO BMB Index. Page numbers count PDF leaves from 1. This person index provides no family or couple links. The original ZIP and register images are not redistributed.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
   "wcro-bmb-treadgold-rose": {
     "id": "wcro-bmb-treadgold-rose",
     "title": "Warwickshire parish index · Judith and the four Tredgolds at Binton",
     "file": "sources/archives/warwickshire/wcro-bmb-treadgold-rose.txt",
     "markdown": "sources/archives/warwickshire/wcro-bmb-treadgold-rose.md",
     "sha256": "13b57707cef333475e4ab4e07abbd23a6650c2f79adb3c5616542f5bdf705192",
+    "status": "Selected facts from the Midland Ancestors WCRO BMB Index. Page numbers count PDF leaves from 1. This person index provides no family or couple links. The original ZIP and register images are not redistributed.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
+  "wcro-bmb-two-thomases": {
+    "id": "wcro-bmb-two-thomases",
+    "title": "Warwickshire parish index · Thomas at Studley and Bidford and selected variant baptisms",
+    "file": "sources/archives/warwickshire/wcro-bmb-two-thomases.txt",
+    "markdown": "sources/archives/warwickshire/wcro-bmb-two-thomases.md",
+    "sha256": "68ff6e15e6bdfe6887d359c9a61228d4da024827935fab0af0c28497eb49de37",
     "status": "Selected facts from the Midland Ancestors WCRO BMB Index. Page numbers count PDF leaves from 1. This person index provides no family or couple links. The original ZIP and register images are not redistributed.",
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
@@ -32664,6 +33156,20 @@
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
     "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
+  "wcro-clarson-walford": {
+    "id": "wcro-clarson-walford",
+    "title": "Thomas Clarson, dyer of Alcester, in a Dunnington tanner’s purchase",
+    "file": "sources/archives/warwickshire/wcro-clarson-walford.txt",
+    "markdown": "sources/archives/warwickshire/wcro-clarson-walford.md",
+    "sha256": "3522ed9253326a4a0b8fd7ad75fa267d894994506e7b4f2d4fb4cdff510754c1",
+    "status": "Catalogue description only. This names a Thomas Clarson over fifty years before the 1763 witness.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "22bfaf0132b23963c5033df1bf988f37e5326491068fd6388dacb95bbebfb546",
+    "transcription_quality": "Summarised from the local copy of the public catalogue page.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=00390%2FD17%2F1%2F2%2F1%2F1",
+    "original_url": "https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=00390%2FD17%2F1%2F2%2F1%2F1"
   },
   "wcro-colclough-1754": {
     "acquired": "2026-12-26",
@@ -34735,6 +35241,20 @@
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
     "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
+  "wcro-grafton-haycocks": {
+    "id": "wcro-grafton-haycocks",
+    "title": "Charles Haycocks or Acocks • the complete Temple Grafton comparison for 1853",
+    "file": "sources/archives/warwickshire/wcro-grafton-haycocks.txt",
+    "markdown": "sources/archives/warwickshire/wcro-grafton-haycocks.md",
+    "sha256": "5d036ac995d5a1316c802b43a11193356f07a99da938c0f4bd9c0baf728b227c",
+    "status": "Warwickshire County Record Office parish index, distributed by Midland Ancestors. Four banns and four marriage names recovered. The two lists differ. No pairs are given. Check the Milverton entries for Charles and Maria, then compare Oliver and Sarah separately.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Selected rows from the text of the Warwickshire surname PDFs. Each leaf is counted from one. No original register inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
   "wcro-grafton-peters": {
     "id": "wcro-grafton-peters",
     "title": "Temple Grafton · Peters and Joyce in the county index",
@@ -34889,6 +35409,20 @@
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "url": "https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=01510%2F1%2F4%2F2%2F4%2F2",
     "original_url": "https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=01510%2F1%2F4%2F2%2F4%2F2"
+  },
+  "wcro-hemming-craner": {
+    "id": "wcro-hemming-craner",
+    "title": "Studley and Coughton · Hemming, Heming and Craner",
+    "file": "sources/archives/warwickshire/wcro-hemming-craner.txt",
+    "markdown": "sources/archives/warwickshire/wcro-hemming-craner.md",
+    "sha256": "1b919bc467621666367da46f67babd76da07eaa0f352798981b4c503c664d7fe",
+    "status": "Compare the 1831 and 1838 baptisms with the census lines spanning folios 22 and 23. The Coughton bride in 1849 needs distinguishing from the 1850 witness. Repeated rows may reflect more than one child or duplicate indexing.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Selected Midland Ancestors index facts. PDF leaf from 1. Personal names only, no couple or parent assignments.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
   "wcro-henley-houghton": {
     "id": "wcro-henley-houghton",
@@ -36309,6 +36843,20 @@
     "transcription_quality": "Year, event and surname check of locally cached index text. No manuscript examined.",
     "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
+  "wcro-thomas-delay": {
+    "id": "wcro-thomas-delay",
+    "title": "Thomas baptism search · Bidford and Studley from 1790 to 1841",
+    "file": "sources/archives/warwickshire/wcro-thomas-delay.txt",
+    "markdown": "sources/archives/warwickshire/wcro-thomas-delay.md",
+    "sha256": "c64c220d1cc911c86b3a5232c24e96bba1d3763fc0adeb1a711957c7085dfc12",
+    "status": "Midland Ancestors WCROWAR, surname PDFs A–Z and ZZ. Each line under a surname counts once where the event says Baptism and the parish matches the displayed place exactly. Counts refer to indexed lines. There may be variant readings of the same event and omitted or unreadable entries. Zero matches for Thomas Houghton in both places in 1790–1812. A baptism year alone gives no age.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Search whole given-name tokens ignoring case with \\b(?:Thom[aou][sz]?|Thos?|Tom|Thom|Th?)\\b. Check surname tokens with \\bH?[AOUE][AEGIHORUWY?]{0,6}[TD]+[AEIOU]?N[ES?]*\\b and Watton, Laughton or Loughton. Includes middle names and initials. PDF text can omit entries.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
+  },
   "wcro-thorp-a70": {
     "acquired": "2026-12-26",
     "before_cleaning_sha256": "44f5e3428bd19cebc199c244028af5df35f1b4915226096113ffcd1d52003663",
@@ -36420,6 +36968,20 @@
     "title": "Coughton · Thorp plan",
     "transcription_quality": "Reference and selected facts checked against the catalogue entry.",
     "url": "https://archivesunlocked.warwickshire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=00306%2F2%2F1%2F1%2F29"
+  },
+  "wcro-three-williams": {
+    "id": "wcro-three-williams",
+    "title": "Three boys in Studley • parish names to compare with 1841",
+    "file": "sources/archives/warwickshire/wcro-three-williams.txt",
+    "markdown": "sources/archives/warwickshire/wcro-three-williams.md",
+    "sha256": "2f50d931ae62ac916de9ffa2995c78b72b511a90bbf2341bfa1a64fcac1a26d2",
+    "status": "Warwickshire County Record Office parish index, distributed by Midland Ancestors. The index contains one entry each for William Horton, Gibbs and Houghton baptised in consecutive years, plus William Haughton/Gibbs at marriage in 1864. It gives no parent or age.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "0dedb9dc406211ed605ae944b0116c2e499803faa17369c9cbc3c8490eb163ef",
+    "transcription_quality": "Selected rows from the text of the Warwickshire surname PDFs. Each leaf is counted from one. No original register inspected.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip"
   },
   "wcro-walford-1729": {
     "acquired": "2026-12-26",
@@ -37337,6 +37899,20 @@
     "transcription_quality": "Selected entries and title visually verified against the scan.",
     "rights": "Public-domain printed edition. University of Leicester, Historical Directories of England and Wales."
   },
+  "white-studley-hemming-1850": {
+    "id": "white-studley-hemming-1850",
+    "title": "White · Thomas Hemming at Studley Mill in 1850",
+    "file": "sources/printed/catalogues/white-studley-hemming-1850.pdf",
+    "markdown": "sources/printed/catalogues/white-studley-hemming-1850.md",
+    "sha256": "60ab86988648a9371e0aa03d510dac1acb186ecc9ba119fb1f9e608bc147d81a",
+    "url": "https://leicester.contentdm.oclc.org/digital/collection/p16445coll4/id/167093",
+    "original_url": "https://leicester.contentdm.oclc.org/digital/api/collection/p16445coll4/id/167093/download",
+    "status": "Selected full pages from the printed directory. Trade listings can help locate a household but give no general census of residents.",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "6140e80c362493ce1118beea3ea5e5f2fdf5ceb28a70cb1aab19ff4e88efd484",
+    "transcription_quality": "Selected entries and title visually verified against the scan.",
+    "rights": "Public-domain printed edition. University of Leicester, Historical Directories of England and Wales."
+  },
   "white-weethley-1850": {
     "id": "white-weethley-1850",
     "title": "Weethley · local farms in 1850",
@@ -38028,6 +38604,20 @@
     "status": "Worcestershire archive finding aid. Availability is not proof of kinship.",
     "import_name": "WillsfromPeculiarParishes.pdf",
     "url": "https://www.explorethepast.co.uk/wp-content/uploads/2019/03/WillsfromPeculiarParishes.pdf"
+  },
+  "witton-harvey-1904": {
+    "id": "witton-harvey-1904",
+    "title": "Harvey Houghton · Witton Cemetery, 1904",
+    "file": "sources/archives/warwickshire/witton-harvey-1904.txt",
+    "markdown": "sources/archives/warwickshire/witton-harvey-1904.md",
+    "sha256": "5faebbe86addd1509f50488648db22923b179e38d4f06080cb59aed6d32b2671",
+    "status": "Midland Ancestors V991D. The register number is a locator. Compare with the [district index, age 39](../../civil/bmd-cdeath.md).",
+    "acquired": "2026-12-26",
+    "before_cleaning_sha256": "2edcfdf5bb1e0d70b4bcb8c6b72d0dced0c526ea3bf5e725b1c2e8d9d765892b",
+    "transcription_quality": "Selected index row. No age or family given here.",
+    "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
+    "url": "https://midland-ancestors.shop/pdf/indexes/V991D-Burials.zip",
+    "original_url": "https://midland-ancestors.shop/pdf/indexes/V991D-Burials.zip"
   },
   "witton-lisemore-1865": {
     "id": "witton-lisemore-1865",

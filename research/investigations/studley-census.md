@@ -1,5 +1,7 @@
 # Which George could be Thomas’s son?
 
+[Why the 1851 search could not find Thomas, and the 1861 alternative at Norton](thomas-coverage.md)
+
 [The Weethley baptism and burial, and two misleading grant years](george-probate.md) · [Eliza’s will](sambourne-eliza.md)
 
 [New Welford lead · the 1842 groom and Harriet Treadgold](welford-george.md)

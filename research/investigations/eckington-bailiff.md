@@ -1,5 +1,7 @@
 # Which Thomas could have worked at Eckington?
 
+[Why the 1851 search could not find Thomas, and the 1861 alternative at Norton](thomas-coverage.md)
+
 [Which Mary could have been the bailiff’s wife?](tomms-town-marys.md)
 
 [Caroline’s grant names her son John, farmer at Eckington](calendar-gaps.md) · [Eliza Godfree in 1822](marston-1822.md)

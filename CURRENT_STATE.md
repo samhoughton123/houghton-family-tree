@@ -1,8 +1,14 @@
 # Where the Houghton research stands
 
+**Studley, 1841** · [William, two](research/investigations/three-williams.md), is a likely match for the child baptised to Esther Houghton, single woman. His possible descent from Thomas through Esther depends on two weak links. [George’s father](research/investigations/claims/C205.md) is better supported. Neither child establishes who the younger Thomas’s father was. See [the family group](sessions/2026-12-26-25.md).
+
 **What matters now** · [The 1759 mother](research/investigations/q1.md) still requires the original baptism. Compare [two Joseph baptisms in 1768](research/investigations/oughton-crosschecks.md). [George’s 1850 wedding](research/investigations/studley-census.md) names Thomas, labourer. The identity of that father with the younger Thomas is likely. The younger man’s own parentage remains open. [The three Bayton wills](research/investigations/q5.md) are still needed. [Richard](research/investigations/ludlow-richard-gap.md) remains speculative.
 
-**New evidence** · [Two marriages for a possible Ann Elizabeth](research/investigations/drinkwater-weddings.md) · [Joshua’s estate](research/investigations/joshua-robbins.md) · [The Mary deaths](research/investigations/alcester-west-burials.md) · [Two Ann Starys](research/investigations/neen-stary-households.md)
+**Thomas Junior** · [The baptism search](research/investigations/thomas-baptism-window.md) found no Thomas Houghton in the Bidford or Studley indexes for 1790–1812. [The gap in 1851](research/investigations/thomas-coverage.md) reflects FreeCEN coverage. Look for the household in the original returns before drawing conclusions about a move.
+
+## Other investigations
+
+**Recent evidence** · [Two marriages for a possible Ann Elizabeth](research/investigations/drinkwater-weddings.md) · [Joshua’s estate](research/investigations/joshua-robbins.md) · [The Mary deaths](research/investigations/alcester-west-burials.md) · [Two Ann Starys](research/investigations/neen-stary-households.md)
 
 **Joseph at Bidford** · [Joseph Houghton married Ann Pool in 1825](research/investigations/claims/C213.md). His [identity with the 1801 child](research/investigations/claims/C214.md) is weak. [The two trades and the two women in 1841](research/investigations/cookhill-smith.md) separate the likely households. [Oversley](research/investigations/oversley-children.md) was counted separately from Arrow, where ten diphtheria deaths were reported. [Susannah Starey’s marriage](research/investigations/church-preen-kite.md) provides a new test of the Neen family.
 

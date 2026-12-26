@@ -215,3 +215,18 @@ test('Bidford weddings have separate spouse and identity claims', () => {
   for (const id of ['C215', 'C216', 'C217', 'C218']) assert.ok(ids.includes(id))
   assert.deepEqual(['C215', 'C216','C217','C218'].map(id => claims[id].status), ['recorded','recorded','weak','likely'])
 })
+
+test('Studley records Esther as mother without inventing William’s father or grandparents', () => {
+  for (const id of ['thomas-bidford-child-thomas', 'william-studley-1841']) {
+    const view = layout('family', id)
+    checkDiagram(view)
+    const shown = view.edges.flatMap(e => e.data.records.map(r => r.id))
+    for (const key of ['C219','C220','C221','C222']) assert.ok(shown.includes(key))
+  }
+  assert.equal(claims.C219.status, 'recorded')
+  assert.equal(claims.C220.status, 'likely')
+  assert.equal(claims.C221.status, 'weak')
+  assert.equal(claims.C222.status, 'weak')
+  const williamParents = graph.claims.filter(c => c.relation === 'parent_of' && c.object.startsWith('william-studley-'))
+  assert.deepEqual(williamParents.map(c => c.subject), ['esther-studley-1839'])
+})

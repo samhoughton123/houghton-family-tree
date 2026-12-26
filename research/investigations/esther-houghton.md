@@ -1,5 +1,7 @@
 # Is William’s mother the daughter of Thomas and Mary?
 
+[The three Williams and the 137-day age test](three-williams.md)
+
 26 December 2026 · [Possible children](studley-younger.md) · [William and George](george-hemming.md) · [Jane](jane-summers.md)
 
 **The Bidford baptism remains a possibility for William’s mother. The Tanworth bride has a different recorded father.** Neither woman is securely linked to William, aged two, at [Tomms Town](../../sources/census/wap-1124.md).

@@ -103,3 +103,7 @@ If [the Weethley burial](../investigations/george-probate.md) was an infant, its
 ### Who used both Houghton and Drinkwater?
 
 [Ann Elizabeth](../investigations/drinkwater-weddings.md) may have married twice. The names and parish fit, while the groom’s surname in 1871 creates another explanation for the index. Check both fathers and whether the later bride was widowed. [John Robbins](../investigations/joshua-robbins.md) could be a nephew, brother-in-law or another administrator. No kinship was printed in the calendar.
+
+### William in Tomms Town
+
+[Four claims separate the boy from his proposed grandparents](../investigations/three-williams.md). Esther’s son may have been living with relatives after her death or while she worked elsewhere. An unrelated placement, another William, or a different Esther remain possible. Look for the mother’s address and the death informant before inferring kinship.

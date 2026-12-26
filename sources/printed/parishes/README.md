@@ -56,6 +56,7 @@
 | [Salop](parish-salop.md) | [`parish-salop`](parish-salop.html.txt) | Context |
 | [Temple Grafton · Sarah Peters of Exhall and James Joyce](phil-grafton-peters.md) | [`phil-grafton-peters`](phil-grafton-peters.pdf) | Context |
 | [Whitchurch · Oughton and Molt in 1755](phil-whitchurch-oughton.md) | [`phil-whitchurch-oughton`](phil-whitchurch-oughton.pdf) | Context |
+| [Warwickshire freeholders’ poll · Alcester in October 1774](poll-alcester-1774.md) | [`poll-alcester-1774`](poll-alcester-1774.pdf) | Context |
 | [David Houghton at the George](post-inkberrow-1850.md) | [`post-inkberrow-1850`](post-inkberrow-1850.pdf) | Context |
 | [White’s Warwickshire • Coughton and Sambourne](white-coughton-1850.md) | [`white-coughton-1850`](white-coughton-1850.pdf) | Context |
 | [William Wright at Middletown, Sambourne](white-middletown-1875.md) | [`white-middletown-1875`](white-middletown-1875.pdf) | Context |

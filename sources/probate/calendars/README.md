@@ -28,6 +28,8 @@
 | [Probate calendar • 1977-4](probate-1977-4.md) | [`probate-1977-4`](probate-1977-4.pdf) | Context |
 | [Probate calendar • 1977-5](probate-1977-5.md) | [`probate-1977-5`](probate-1977-5.pdf) | Context |
 | [Probate calendar • 1914, sheet 1021, Houblon to Houghton](probate-additional-sheet.md) | [`probate-additional-sheet`](probate-additional-sheet.pdf) | Context |
+| [Edkins search • 1931 probate calendar, sheet 1077](probate-edkins-1931-1077.md) | [`probate-edkins-1931-1077`](probate-edkins-1931-1077.pdf) | Context |
+| [Edkins search • 1933 probate calendar, sheet 1123](probate-edkins-1933-1123.md) | [`probate-edkins-1933-1123`](probate-edkins-1933-1123.pdf) | Context |
 | [Godfree search • 1858 probate calendar, sheet 2192](probate-godfree-1858-2192.md) | [`probate-godfree-1858-2192`](probate-godfree-1858-2192.pdf) | Context |
 | [Godfree search • 1859 probate calendar, sheet 2187](probate-godfree-1859-2187.md) | [`probate-godfree-1859-2187`](probate-godfree-1859-2187.pdf) | Context |
 | [Godfree search • 1859 probate calendar, sheet 2188](probate-godfree-1859-2188.md) | [`probate-godfree-1859-2188`](probate-godfree-1859-2188.pdf) | Context |
@@ -41,6 +43,7 @@
 | [Godfree search • 1869 probate calendar, sheet 2743](probate-godfree-1869-2743.md) | [`probate-godfree-1869-2743`](probate-godfree-1869-2743.pdf) | Context |
 | [Godfree search • 1870 probate calendar, sheet 2863](probate-godfree-1870-2863.md) | [`probate-godfree-1870-2863`](probate-godfree-1870-2863.pdf) | Context |
 | [Godfree search • 1870 probate calendar, sheet 2864](probate-godfree-1870-2864.md) | [`probate-godfree-1870-2864`](probate-godfree-1870-2864.pdf) | Context |
+| [Thomas Heming · Studley fishing tackle manufacturer, 1861](probate-heming-1862-2559.md) | [`probate-heming-1862-2559`](probate-heming-1862-2559.pdf) | Context |
 | [Hopkins search • 1883 probate calendar, sheet 2769](probate-hopkins-1883-2769.md) | [`probate-hopkins-1883-2769`](probate-hopkins-1883-2769.pdf) | Context |
 | [Hopkins search • 1885 probate calendar, sheet 2925](probate-hopkins-1885-2925.md) | [`probate-hopkins-1885-2925`](probate-hopkins-1885-2925.pdf) | Context |
 | [Hopkins search • 1908 probate calendar, sheet 964](probate-hopkins-1908-964.md) | [`probate-hopkins-1908-964`](probate-hopkins-1908-964.pdf) | Context |
@@ -95,12 +98,14 @@
 | [Houghton search • 1871 probate calendar, sheet 2957](probate-houghton-1871-2957.md) | [`probate-houghton-1871-2957`](probate-houghton-1871-2957.pdf) | Context |
 | [Houghton search • 1871 probate calendar, sheet 2958](probate-houghton-1871-2958.md) | [`probate-houghton-1871-2958`](probate-houghton-1871-2958.pdf) | Context |
 | [Mary and Thomas Houghton · Hempshill](probate-houghton-1877-2609-mary.md) | [`probate-houghton-1877-2609-mary`](probate-houghton-1877-2609-mary.pdf) | Context |
+| [Houghton search • 1887 probate calendar, sheet 3105](probate-houghton-1887-3105.md) | [`probate-houghton-1887-3105`](probate-houghton-1887-3105.pdf) | Context |
 | [Houghton search • 1904 probate calendar, sheet 1270](probate-houghton-1904-1270.md) | [`probate-houghton-1904-1270`](probate-houghton-1904-1270.pdf) | Context |
 | [Houghton search • 1904 probate calendar, sheet 1272](probate-houghton-1904-1272.md) | [`probate-houghton-1904-1272`](probate-houghton-1904-1272.pdf) | Context |
 | [Houghton search • 1908 probate calendar, sheet 968](probate-houghton-1908-968.md) | [`probate-houghton-1908-968`](probate-houghton-1908-968.pdf) | Context |
 | [Houghton search • 1908 probate calendar, sheet 974](probate-houghton-1908-974.md) | [`probate-houghton-1908-974`](probate-houghton-1908-974.pdf) | Context |
 | [Houghton search • 1916 probate calendar, sheet 1201](probate-houghton-1916-1201.md) | [`probate-houghton-1916-1201`](probate-houghton-1916-1201.pdf) | Context |
 | [Houghton search • 1917 probate calendar, sheet 1339](probate-houghton-1917-1339.md) | [`probate-houghton-1917-1339`](probate-houghton-1917-1339.pdf) | Context |
+| [Houghton search • 1921 probate calendar, sheet 1335](probate-houghton-1921-1335.md) | [`probate-houghton-1921-1335`](probate-houghton-1921-1335.pdf) | Context |
 | [Houghton search • 1928 probate calendar, sheet 1599](probate-houghton-1928-1599.md) | [`probate-houghton-1928-1599`](probate-houghton-1928-1599.pdf) | Context |
 | [Houghton search • 1929 probate calendar, sheet 1753](probate-houghton-1929-1753.md) | [`probate-houghton-1929-1753`](probate-houghton-1929-1753.pdf) | Context |
 | [Houghton search • 1951 probate calendar, sheet 3607](probate-houghton-1951-3607.md) | [`probate-houghton-1951-3607`](probate-houghton-1951-3607.pdf) | Context |

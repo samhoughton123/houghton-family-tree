@@ -118,6 +118,15 @@ function PersonSummary({ p, open, showEdge }) {
       <h3>Overview</h3>
       <p>{p.note || 'Known from the relationships below. Further biographical details are still needed.'}</p>
       {!!p.aliases.length && <p className="note">Also recorded as {p.aliases.join(' · ')}</p>}
+      {['thomas-bidford-child-thomas', 'thomas-studley-1869', 'george-1841'].includes(p.id) && <Out className="text-link" href={readable('research/investigations/thomas-coverage.md')}>Where was Thomas after 1841?</Out>}
+      {['thomas-bidford-child-thomas', 'thomas-studley-1869', 'george-1841'].includes(p.id) && <Out className="text-link" href={readable('research/investigations/thomas-baptism-window.md')}>Did Thomas have a late baptism?</Out>}
+      {['thomas-bidford-child-thomas', 'hester-bidford-1821', 'esther-studley-1839', 'william-studley-1839', 'william-studley-1841'].includes(p.id) && <Out className="text-link" href={readable('research/investigations/three-williams.md')}>Which William lived with Thomas and George?</Out>}
+      {['george-1841','george-studley-1850','ann-hemming-1850'].includes(p.id) && <>
+        <Out className="text-link" href={readable('research/investigations/hemming-craner.md')}>George’s wedding and the two fathers</Out>
+        <Out className="text-link" href={readable('research/investigations/maria-houghton-studley.md')}>Maria Houghton’s will and the witness question</Out>
+      </>}
+      {['thomas-bidford-child-thomas','joseph-bidford-1825','thomas-bidford-child-joseph','mary-1844'].includes(p.id) && <Out className="text-link" href={readable('research/investigations/alcester-district-comparisons.md')}>Alcester deaths · another Mary in 1859 and Joseph in 1882</Out>}
+      {['thomas-1759','ann','mary-derling'].includes(p.id) && <Out className="text-link" href={readable('research/investigations/alcester-kin.md')}>Can the witnesses distinguish Ann from Mary?</Out>}
       {['thomas-bidford-child-joseph', 'joseph-bidford-1825', 'ann-pool-1825', 'thomas-bidford-child-richard'].includes(p.id) && (
         <>
           <Out className="text-link" href={readable('research/investigations/pool-exhall.md')}>The 1825 marriage and the Grafton family</Out>

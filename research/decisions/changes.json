@@ -1684,5 +1684,73 @@
     "subject": "ann-elizabeth-drinkwater-1852",
     "relation": "possibly_same_as",
     "object": "ann-elizabeth-houghton-1871"
+  },
+  {
+    "claim": "C219",
+    "date": "2026-12-26",
+    "session": "2026-12-26-25.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "fr-5eaebdc0f493fd32a8ad8c28"
+    ],
+    "reason": "The Studley baptism names Esther Houghton, single woman of Littlewood Green, as William’s mother. Check the original and the 1838 registration. No father is named in this reading.",
+    "subject": "esther-studley-1839",
+    "relation": "parent_of",
+    "object": "william-studley-1839"
+  },
+  {
+    "claim": "C220",
+    "date": "2026-12-26",
+    "session": "2026-12-26-25.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "wap-1124",
+      "fr-5eaebdc0f493fd32a8ad8c28",
+      "bmd-william-alcester-1838",
+      "wap-studley-three-williams",
+      "wcro-three-williams"
+    ],
+    "reason": "William Haughton, two in Studley, fits the January 1839 baptism and a late 1838 registration. The other two nearby boys in the comparison were three and had separate baptism candidates. The census gives no relationship. Compare the birth entry with Esther at Littlewood Green and the 1864 groom’s details. A different birthplace or mother could overturn this identification.",
+    "subject": "william-studley-1839",
+    "relation": "possibly_same_as",
+    "object": "william-studley-1841"
+  },
+  {
+    "claim": "C221",
+    "date": "2026-12-26",
+    "session": "2026-12-26-25.md",
+    "from": null,
+    "to": "weak",
+    "sources": [
+      "fr-685a335986557483f7a2294f",
+      "fr-5eaebdc0f493fd32a8ad8c28",
+      "wap-1124",
+      "wcro-ester-tanworth",
+      "bmd-alcester-deaths"
+    ],
+    "reason": "Hester of Bidford would have been at least seventeen at William’s baptism. The Tomms Town household gives a possible connection between William and a Thomas and Mary. The mother’s parents and age are missing. The proposed household links depend on one another. Compare the 1839 death, the 1841 servant and the other baptisms before joining the women.",
+    "subject": "hester-bidford-1821",
+    "relation": "possibly_same_as",
+    "object": "esther-studley-1839"
+  },
+  {
+    "claim": "C222",
+    "date": "2026-12-26",
+    "session": "2026-12-26-25.md",
+    "from": null,
+    "to": "weak",
+    "sources": [
+      "fr-685a335986557483f7a2294f",
+      "wap-1124",
+      "fr-685a336686557483f7a22f10",
+      "fr-685adf9b86557483f7e5bd1d",
+      "wap-1126-comparison"
+    ],
+    "reason": "Hester’s baptism names Thomas, a labourer, and Mary. Those names and his trade match the younger Studley pair. George’s Bidford baptism and Helen’s Studley baptism have the same parent names and occupation. No maiden name, address linking the parishes or record distinguishing the two Thomases. William’s possible presence with a grandfather is not independent proof.",
+    "subject": "thomas-bidford-child-thomas",
+    "relation": "parent_of",
+    "object": "hester-bidford-1821"
   }
 ]

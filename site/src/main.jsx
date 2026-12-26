@@ -173,6 +173,7 @@ function Dialog({ close }) {
 const familyShortcuts = new Map([
   ['#studley', 'thomas-bidford-child-thomas'],
   ['#three-anns', 'anne-harburn-1734'],
+  ['#william', 'william-studley-1841'],
   ['#joseph', 'thomas-bidford-child-joseph'],
 ])
 const requestedId = location.hash.startsWith('#person/') ? location.hash.slice(8) : ''

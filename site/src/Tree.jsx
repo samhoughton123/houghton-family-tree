@@ -55,7 +55,7 @@ export function Oak() {
 
 // Decorative silhouettes only. These are not photographs of the family.
 const female =
-  /^(Alice|Anne|Anna|Ann|Esther|Eliza|Ethel|Emily|Ellen|Elizabeth|Eliz\.|Elsie|Florence|Diane|Jane|Lizzie|Margaret|Martha|Mary|Nanny|Amy|Minnie|Hannah|Emma|Caroline)\b/
+  /^(Alice|Anne|Anna|Ann|Esther|Hester|Eliza|Ethel|Emily|Ellen|Elizabeth|Eliz\.|Elsie|Florence|Diane|Jane|Lizzie|Margaret|Martha|Mary|Nanny|Amy|Minnie|Hannah|Emma|Caroline)\b/
 export function Cameo({ id, size = 56 }) {
   const woman = female.test(people[id].name)
   return (

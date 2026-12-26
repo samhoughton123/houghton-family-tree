@@ -1,5 +1,7 @@
 # Who was Mary, the proposed mother of the younger Studley family?
 
+[The 1813 Hutton groom and the duplicate county list](../negative-results/studley-marriage-indexes.md)
+
 26 December 2026 · [The children](studley-younger.md) · [The two Thomas and Elizabeth marriages](wilkes-hill.md) · [The 1841 household](tomms-town.md)
 
 **Mary’s maiden name remains unknown.** An Exhall transcript now pairs Thomas Horton with Mary James. The strongest new lead under the exact surname is a **Thos Houghton marriage indexed in 1815**, a year before [Maria’s Bidford baptism](../../sources/freereg/entries/fr-685a334f86557483f7a223e3.md). The index gives neither wife nor parish. Neither result warrants attaching a wife to the Studley man.

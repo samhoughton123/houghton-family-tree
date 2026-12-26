@@ -1,5 +1,7 @@
 # George Houghton, Ann Hemming and the younger Thomas at Studley
 
+[Ann and her father](hemming-craner.md) · [Maria Houghton, the witness](maria-houghton-studley.md)
+
 [The Weethley baptism and burial, and two misleading grant years](george-probate.md) · [Eliza’s will](sambourne-eliza.md)
 
 [The 1842 Welford groom and the bachelor of 1850](welford-george.md)

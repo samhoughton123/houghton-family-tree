@@ -1,5 +1,7 @@
 # Is the Bidford-born man aged 82 the child baptised in 1801?
 
+[Joseph’s age at death and a further Mary registration](alcester-district-comparisons.md)
+
 26 December 2026 · [Joseph and Ann Pool](pool-exhall.md) · [The Cookhill blacksmith](cookhill-smith.md) · [Thomas and Mary](bidford-studley.md)
 
 **Possible, with an age conflict.** [Joseph’s baptism](../../sources/freereg/entries/fr-685a333386557483f7a213a5.md) names Thomas and Mary on 18 October 1801. Neither that entry nor the [neighbouring transcription rows](../../sources/printed/parishes/hunimex-bidford-birth-delays.md) give a birth date. Treat the two transcriptions as readings of one event.

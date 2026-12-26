@@ -1,0 +1,9 @@
+Day	Child	Parent or parents	Last column
+14 Jan 1787	Thomas	Sarah LANGSTON ? (illegitimate)	p
+6 Feb 1787	John	Susan GIBBARD (illegitimate)	
+6 Feb 1787	Elizabeth	William & Mary JOHNSON	
+17 Jun 1787	John	William & Mary LONG	
+2 Jul 1787	John Lardner	Richard & Letitia FRANKLIN	
+29 Jul 1787	Mary	Thomas & Mary LONG	
+9 Sep 1787	Betty	Isaac & Ann WHITE	
+30 Dec 1787	Judith	Thomas & Ann KEEN	p

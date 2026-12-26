@@ -4,6 +4,38 @@
 
 The baseline records the assessments in revision c7c570d. The original tree and investigation log preserve the context for judgments that predate this ledger.
 
+## 2026-12-26 · [C222](../investigations/claims/C222.md)
+
+**new → weak** · [Handover](../../sessions/2026-12-26-25.md)
+
+Hester’s baptism names Thomas, a labourer, and Mary. Those names and his trade match the younger Studley pair. George’s Bidford baptism and Helen’s Studley baptism have the same parent names and occupation. No maiden name, address linking the parishes or record distinguishing the two Thomases. William’s possible presence with a grandfather is not independent proof.
+
+[fr-685a335986557483f7a2294f](../../sources/freereg/entries/fr-685a335986557483f7a2294f.md) · [wap-1124](../../sources/census/wap-1124.md) · [fr-685a336686557483f7a22f10](../../sources/freereg/entries/fr-685a336686557483f7a22f10.md) · [fr-685adf9b86557483f7e5bd1d](../../sources/freereg/entries/fr-685adf9b86557483f7e5bd1d.md) · [wap-1126-comparison](../../sources/census/wap-1126-comparison.md)
+
+## 2026-12-26 · [C221](../investigations/claims/C221.md)
+
+**new → weak** · [Handover](../../sessions/2026-12-26-25.md)
+
+Hester of Bidford would have been at least seventeen at William’s baptism. The Tomms Town household gives a possible connection between William and a Thomas and Mary. The mother’s parents and age are missing. The proposed household links depend on one another. Compare the 1839 death, the 1841 servant and the other baptisms before joining the women.
+
+[fr-685a335986557483f7a2294f](../../sources/freereg/entries/fr-685a335986557483f7a2294f.md) · [fr-5eaebdc0f493fd32a8ad8c28](../../sources/freereg/entries/fr-5eaebdc0f493fd32a8ad8c28.md) · [wap-1124](../../sources/census/wap-1124.md) · [wcro-ester-tanworth](../../sources/archives/warwickshire/wcro-ester-tanworth.md) · [bmd-alcester-deaths](../../sources/civil/bmd-alcester-deaths.md)
+
+## 2026-12-26 · [C220](../investigations/claims/C220.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-25.md)
+
+William Haughton, two in Studley, fits the January 1839 baptism and a late 1838 registration. The other two nearby boys in the comparison were three and had separate baptism candidates. The census gives no relationship. Compare the birth entry with Esther at Littlewood Green and the 1864 groom’s details. A different birthplace or mother could overturn this identification.
+
+[wap-1124](../../sources/census/wap-1124.md) · [fr-5eaebdc0f493fd32a8ad8c28](../../sources/freereg/entries/fr-5eaebdc0f493fd32a8ad8c28.md) · [bmd-william-alcester-1838](../../sources/civil/bmd-william-alcester-1838.md) · [wap-studley-three-williams](../../sources/census/wap-studley-three-williams.md) · [wcro-three-williams](../../sources/archives/warwickshire/wcro-three-williams.md)
+
+## 2026-12-26 · [C219](../investigations/claims/C219.md)
+
+**new → recorded** · [Handover](../../sessions/2026-12-26-25.md)
+
+The Studley baptism names Esther Houghton, single woman of Littlewood Green, as William’s mother. Check the original and the 1838 registration. No father is named in this reading.
+
+[fr-5eaebdc0f493fd32a8ad8c28](../../sources/freereg/entries/fr-5eaebdc0f493fd32a8ad8c28.md)
+
 ## 2026-12-26 · [C218](../investigations/claims/C218.md)
 
 **new → likely** · [Handover](../../sessions/2026-12-26-24.md)

@@ -1,5 +1,11 @@
 # Was the younger Thomas in Tomms Town a son of the older Thomas?
 
+[The search for Thomas’s baptism in Bidford and Studley](thomas-baptism-window.md)
+
+[Why the 1851 search could not find Thomas, and the 1861 alternative at Norton](thomas-coverage.md)
+
+[Was William the son of Esther?](three-williams.md) · [Another Mary death in 1859](alcester-district-comparisons.md)
+
 [The two Marys, a third Studley namesake and the 1862 burial](tomms-town-marys.md)
 
 [The Eckington bailiff and how each district recorded ages](eckington-bailiff.md)
@@ -36,7 +42,7 @@ The following baptisms all name **Thomas and Mary** at Bidford. A repeated pair 
 
 The interval from William to Robert is **four years and nineteen days**. [Counting the county index](../../sources/archives/warwickshire/wcro-bidford-gap.md) gave 42 baptism rows in 1794, 24 in 1795 and 25 in 1796. The five Thomas entries are Edkins, Gee, Pooley, Smith and Taplin. No matching Thomas emerged. The register could still omit an entry, or a child could have been baptised elsewhere or later. In 1789 a [Thomas actually baptised in Bidford](../../sources/freereg/entries/fr-60585a2af493fd3b402c6906.md) had parents **George and Eleanor**. He would have been at least 51 in June 1841.
 
-## Three independent tests of age
+## How well do the ages fit if the records describe the same man?
 
 | If this record belongs to him | Birth dates the age would allow |
 |---|---|

@@ -1,0 +1,8 @@
+Surname test	Matching lines	Lines pairing that surname with Thomas or abbreviation
+Houghton	384	0
+Haughton	3	0
+Oughton	63	0
+Houton, Howton, Hooton, Hawton, Hauton, Outon, Owton, Hawten, Houten, Haughtin, Houghdon, Houghten, Haughten	0	0
+Horton	264	12 across Berkswell and Solihull
+Hutton	27	21 at Tanworth
+Orton	639	150 across Baxterley, Bulkington, Shilton, Nuneaton and Coventry

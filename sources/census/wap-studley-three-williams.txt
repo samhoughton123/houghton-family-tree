@@ -1,0 +1,10 @@
+Folio | Page | Name | Age | Occupation | County
+5 | 3 | William Haughton | 2 |  | WAR
+13 | 19 | William Horton | 3 |  | WAR
+60 | 14 | William Gibbs | 3 |  | WAR
+13 | 19 | Joseph Horton | 30 | Needle Maker | WAR
+13 | 19 | Elizabeth Horton | 30 |  | WAR
+13 | 19 | John Horton | 10 |  | WAR
+13 | 19 | Harriot Horton | 5 |  | WAR
+13 | 19 | William Horton | 3 |  | WAR
+13 | 19 | Ann Horton | 1 |  | WAR

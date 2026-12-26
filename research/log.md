@@ -169,3 +169,13 @@ Recorded the 1825 marriage separately from the 1801 identification. Tested censu
 [Handover](../sessions/2026-12-26-24.md) · [Robert and Ann Elizabeth](investigations/drinkwater-weddings.md) · [John Robbins](investigations/joshua-robbins.md) · [Thomas and Mary](investigations/alcester-west-burials.md) · [Oughton](investigations/oughton-crosschecks.md) · [Neen](investigations/neen-stary-households.md) · [Ludlow](investigations/ludlow-richard-gap.md)
 
 Corrected the 1852 wedding and later baptism references. WARP1125D is Coughton and WARP1076D is Bidford. The earlier extract remains labelled with its correction. C215–C218 separate each wedding from the proposed identities.
+
+## 26 December 2026 · William, George and the two Thomases
+
+[Handover](../sessions/2026-12-26-25.md) · [Three Williams](investigations/three-williams.md) · [Thomas marriage comparisons](negative-results/studley-marriage-indexes.md) · [The 1850 witnesses](investigations/hemming-craner.md) · [Maria Houghton](investigations/maria-houghton-studley.md) · [Further district deaths](investigations/alcester-district-comparisons.md) · [The other 1871 groom](investigations/bidford-groom-1871.md) · [Harbon witnesses](investigations/alcester-kin.md)
+
+Added the documented mother and son and three separately graded identity and parentage tests. E083 includes the two-year-old. The 1887 spinster and her relatives are not identified with George’s family.
+
+[The 1851 search gap and the Norton household](investigations/thomas-coverage.md) · The saved FreeCEN county table has no 1851 Warwickshire coverage. The Norton man was born in Harvington. The Bidford-born bailiff remains a candidate.
+
+26 December 2026 · The [Bidford and Studley baptism review](investigations/thomas-baptism-window.md) covered 4,051 index rows from 1790 to 1841. No Thomas Houghton appeared in 1790–1812. Check the 1835 entry for age and parents before considering a delayed baptism.

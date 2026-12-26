@@ -1,5 +1,7 @@
 # Which Thomas and Mary lived at Studley?
 
+[Compare the three Williams in 1841](three-williams.md) · [Maria Houghton’s 1887 will](maria-houghton-studley.md)
+
 [Thomas at Eckington](eckington-bailiff.md) · [The three possible brides at Marston](marston-1822.md)
 
 [Compare George’s ages and trade](studley-census.md) · [Jane and James Summers](jane-summers.md) · [Esther and William](esther-houghton.md) · [Thomas and Mary’s wedding](studley-marriage.md) · [Job and Henry](job-houghton.md)
