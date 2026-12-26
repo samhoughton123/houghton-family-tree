@@ -1,0 +1,254 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name TH* Exact Match? Yes Start Year 1748 End Year 1785 Record Type Baptism County Warwickshire Place Salford Priors Include Family Members Yes We found 8 Exact Results and 1 Uncertain Result</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685ac36886557483f7d9ee55/wm-asson-baptism-warwickshire-salford-priors-1748-06-22">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm ASSON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Jun 1748
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36886557483f7d9ee5c/thos-asson-baptism-warwickshire-salford-priors-1749-10-02">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos ASSON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Oct 1749
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9ee62/thos-allington-baptism-warwickshire-salford-priors-1749-12-17">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos ALLINGTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Dec 1749
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9ee6f/mary-asson-baptism-warwickshire-salford-priors-1750-05-02">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary ASSON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 May 1750
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9ee98/john-assan-baptism-warwickshire-salford-priors-1753-07-15">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John ASSAN
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            15 Jul 1753
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9eec7/thos-dikes-baptism-warwickshire-salford-priors-1757-03-12">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos DIKES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            12 Mar 1757
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36a86557483f7d9eedf/thos-angel-baptism-warwickshire-salford-priors-1766-09-14">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos ANGEL
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Sep 1766
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36a86557483f7d9ef06/wm-walford-baptism-warwickshire-salford-priors-1777-06-22">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm WALFORD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Jun 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36a86557483f7d9eef8/-dykes-baptism-warwickshire-salford-priors-1773-03-02">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                ? DYKES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Mar 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

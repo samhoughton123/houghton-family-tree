@@ -2,7 +2,7 @@
 
 [All people](README.md) · [Family tree](../README.md) · `thomas-bidford`
 
-Father of Charles in 1799. Compare the 1842 Bidford burial of a Studley resident aged 85. His identification with the child reported at Salford Priors in 1759 is weak.
+Father of Charles in 1799. Compare the 1842 Bidford burial of a Studley resident aged 85. Test the Thomas Harton marriage indexed at Salford Priors in 1787. His identity and the link to the 1759 child remain open.
 
 Other readings or spellings include Thomas Haughton.
 
@@ -16,13 +16,13 @@ No claim entered in this graph.
 
 ### [Mary Spragg](mary-spragg.md) · reported · [C019](../research/investigations/claims/C019.md)
 
-The family book dates a Sprage or Spragg wedding to 1787. The baptisms establish a couple named Thomas and Mary but give no maiden name. The 1787 Bidford groom was George.
+The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary Sprage and Thomas Harton separately for marriages at Salford Priors that year. It does not pair them or identify the Bidford parents. George was the groom in the separate Bidford wedding.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md)
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-056](../sources/freereg/entries/fr-056.md)
 
-**Open point**  Look before April 1786 as well as in 1787. Nancey could belong to a different couple.
+**Open point**  Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -164,8 +164,8 @@ A Thomas of Studley was buried at Bidford in February 1842. The family book poin
 
 ## Events
 
-**1787 · Parish unknown**  Book only. George’s Bidford wedding is a different marriage.  
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-056](../sources/freereg/entries/fr-056.md)
+**1787 · Parish unconfirmed. Check Salford Priors**  The book reports a 1787 marriage. Mary Sprage and Thomas Harton have separate Salford Priors marriage listings in 1787. No spouse is shown. George’s Bidford wedding is separate.  
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-056](../sources/freereg/entries/fr-056.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md) · [wcro-dr0399-4 · volume to inspect](../sources/archives/warwickshire/wcro-dr0399-4.md)
 
 **1799-08-11 · Bidford**  Charles. Parents Thomas and Mary. No maiden name in entry.  
 [fr-000](../sources/freereg/entries/fr-000.md)

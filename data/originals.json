@@ -24,7 +24,7 @@
   {
     "id": "SP1759",
     "question": "Q1",
-    "record": "St Matthew, Salford Priors baptism around 19 November 1759, whole opening",
+    "record": "St Matthew, Salford Priors DR0399/2. Whole opening around 19 November 1759 plus Houghton baptisms and burials either side. The year is indexed.",
     "available_in": [
       "family-history",
       "thomas-profile",
@@ -32,7 +32,11 @@
       "search-regnewthomas17551764bdbai",
       "salford-archive-checks",
       "search-sp-th-wild-17481762bdbai",
-      "search-sp-ho-wild-17481762bdi"
+      "search-sp-ho-wild-17481762bdi",
+      "wcro-bmb-h",
+      "wcro-dr0399-2",
+      "midland-salford",
+      "stm-lines-159-200"
     ],
     "claims": [
       "C021",
@@ -82,11 +86,15 @@
   {
     "id": "BI1787",
     "question": "Q2",
-    "record": "Reported Thomas Houghton and Mary Spragg or Sprage marriage around 1787",
+    "record": "Check DR0399/4, Salford Priors marriages in 1787. Mary Sprage and Thomas Harton appear separately in the index. Check pairing and identities before linking to Bidford.",
     "available_in": [
       "family-history",
       "fr-000",
-      "fr-051"
+      "fr-051",
+      "wcro-bmb-h",
+      "wcro-bmb-s",
+      "wcro-dr0399-4",
+      "midland-salford"
     ],
     "claims": [
       "C019",

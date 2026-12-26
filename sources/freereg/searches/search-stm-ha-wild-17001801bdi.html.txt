@@ -1,0 +1,564 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HA* Exact Match? Yes Start Year 1700 End Year 1801 Record Type All County Warwickshire Place Salford Priors Include Family Members Yes We found 20 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685ac37586557483f7d9f341/wm-partinton-mary-hanson-marriage-warwickshire-salford-priors-1703-09-28">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm PARTINTON
+                <br/>
+                Mary HANSON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 Sep 1703
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37686557483f7d9f380/saml-halford-elizb-tayler-marriage-warwickshire-salford-priors-1720-02-25">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Saml HALFORD
+                <br/>
+                Elizb TAYLER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Feb 1719/20
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37786557483f7d9f3b0/rob-fairly-frances-harvey-marriage-warwickshire-salford-priors-1726-01-27">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Rob FAIRLY
+                <br/>
+                Frances HARVEY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            27 Jan 1725/26
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37086557483f7d9f134/richd-halford-burial-warwickshire-salford-priors-1728-07-11">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richd HALFORD
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            11 Jul 1728
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37986557483f7d9f421/john-hawkins-susaine-buomane-marriage-warwickshire-salford-priors-1747-10-10">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HAWKINS
+                <br/>
+                Susaine BUOMANE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Oct 1747
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37986557483f7d9f42a/otg-hanes-elizb-shildon-marriage-warwickshire-salford-priors-1748-10-15">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Otg HANES
+                <br/>
+                Elizb SHILDON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Oct 1748
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37986557483f7d9f42f/edwd-sheaf-elizb-harris-marriage-warwickshire-salford-priors-1748-10-15">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edwd SHEAF
+                <br/>
+                Elizb HARRIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            15 Oct 1748
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37986557483f7d9f437/thos-harrod-elizb-emmes-marriage-warwickshire-salford-priors-1750-01-29">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos HARROD
+                <br/>
+                Elizb EMMES
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Jan 1749/50
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37a86557483f7d9f456/john-morris-mary-harris-marriage-warwickshire-salford-priors-1756-03-01">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John MORRIS
+                <br/>
+                Mary HARRIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            01 Mar 1756
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37a86557483f7d9f480/-ann-harris-marriage-warwickshire-salford-priors-1761-">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                * *
+                <br/>
+                Ann HARRIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37a86557483f7d9f47b/wm-marshall-mary-harris-marriage-warwickshire-salford-priors-1761-06-02">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm MARSHALL
+                <br/>
+                Mary HARRIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Jun 1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37a86557483f7d9f485/hy-hawkins-mary-poole-marriage-warwickshire-salford-priors-1761-09-03">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hy HAWKINS
+                <br/>
+                Mary POOLE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            03 Sep 1761
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37a86557483f7d9f496/henry-roberts-elizb-handy-marriage-warwickshire-salford-priors-1763-02-24">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henry ROBERTS
+                <br/>
+                Elizb HANDY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Feb 1763
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37a86557483f7d9f4a6/john-hasman-ann-herning-marriage-warwickshire-salford-priors-1765-10-19">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HASMAN
+                <br/>
+                Ann HERNING
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            19 Oct 1765
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37a86557483f7d9f4b1/edwd-harvey-elizb-wall-marriage-warwickshire-salford-priors-1766-08-04">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edwd HARVEY
+                <br/>
+                Elizb WALL
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            04 Aug 1766
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37b86557483f7d9f4cd/thos-harbone-mary-cope-marriage-warwickshire-salford-priors-1770-05-02">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos HARBONE
+                <br/>
+                Mary COPE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 May 1770
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37c86557483f7d9f50b/wm-hains-allis-harris-marriage-warwickshire-salford-priors-1778-06-">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm HAINS
+                <br/>
+                Allis HARRIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            Jun 1778
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37c86557483f7d9f52d/jas-hatton-anne-baylis-marriage-warwickshire-salford-priors-1782-03-21">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jas HATTON
+                <br/>
+                Anne BAYLIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            21 Mar 1782
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37d86557483f7d9f565/john-hale-mar_-white-marriage-warwickshire-salford-priors-1792-05-31">View 19</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HALE
+                <br/>
+                Mar_ WHITE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            31 May 1792
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37d86557483f7d9f575/john-harris-mary-savage-marriage-warwickshire-salford-priors-1798-11-26">View 20</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HARRIS
+                <br/>
+                Mary SAVAGE
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            26 Nov 1798
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -13,8 +13,8 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Robert Monk Houghton](robert-monk-houghton.md) | `robert` | Iron moulder, 1872–1936. The 1891 transcript calls Robert a son but marks him married before the 1892 index entry. Check both originals. |
 | [Edward Houghton](edward-houghton-1839.md) | `edward` | Bidford stonemason, 1839-1914. |
 | [Charles Houghton](charles-houghton-1799.md) | `charles` | Bidford labourer, 1799-1872. |
-| [Thomas Houghton](thomas-houghton-bidford-father-1799.md) | `thomas-bidford` | Father of Charles in 1799. Compare the 1842 Bidford burial of a Studley resident aged 85. His identification with the child reported at Salford Priors in 1759 is weak. |
-| [Thomas Houghton](thomas-houghton-salford-priors-child-1759.md) | `thomas-1759` | The family book reports a baptism at St Matthew’s, Salford Priors on 19 November 1759. The original entry is missing. If Salford means Salford Priors, the 1748 wedding connects both places in the family story. The child’s identification with the later Bidford father remains weak. |
+| [Thomas Houghton](thomas-houghton-bidford-father-1799.md) | `thomas-bidford` | Father of Charles in 1799. Compare the 1842 Bidford burial of a Studley resident aged 85. Test the Thomas Harton marriage indexed at Salford Priors in 1787. His identity and the link to the 1759 child remain open. |
+| [Thomas Houghton](thomas-houghton-salford-priors-child-1759.md) | `thomas-1759` | The Warwickshire index lists a Thomas Houghton baptism at Salford Priors in 1759. The day, 19 November, and parents Thomas and Mary come from the family book. Check DR0399/2. The link to the later Bidford father remains weak. |
 | [Thomas Houghton](thomas-houghton-arrow-groom-1756.md) | `thomas-arrow` | Married Ann Harbone at Arrow in 1756. Compare the Salford groom of 1748. A different groom would require a fresh check of the proposed line back to Bayton. |
 | [Thomas Houghton](thomas-houghton-bayton-father-1726-1732.md) | `thomas-bayton` | Father in Bayton baptisms, 1726-32. Profile dates 1697-1760 unverified. |
 | [William Houghton](william-houghton-mamble-father-1694.md) | `william-mamble` | Father in Mamble, 1694. |
@@ -25,7 +25,7 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Florence Anna Maria Booden](florence-anna-maria-booden.md) | `florence` | Wife of Robert in the family history. |
 | [Elizabeth Monk](elizabeth-monk.md) | `elizabeth-monk` | Aged 20 at marriage, 1861. |
 | [Elizabeth Maling](elizabeth-maling.md) | `elizabeth-malin` | Mother of Edward. Maiden name from book. |
-| [Mary Spragg](mary-spragg.md) | `mary-spragg` | Bidford mother of Charles. First name in baptism, surname from family history. |
+| [Mary Spragg](mary-spragg.md) | `mary-spragg` | Mary is named in the Bidford baptisms. The book supplies Sprage or Spragg. A Mary Sprage marriage is indexed at Salford Priors in 1787. Check DR0399/4 for her spouse before identifying her with the Bidford mother. |
 | [Mary Houghton](mary-houghton-salford-priors-1759.md) | `mary-salford` | Mother named in the family book’s account of 1759. Her surname before marriage is unknown. Compare Mary Derling of Bidford and the competing Ann Harbourne account. |
 | [Ann Harbourne](ann-harbourne.md) | `ann` | The 1756 Arrow bride appears as Ann Harbone in the transcription. Harbourne is the family spelling. Her identification as the mother of Thomas is disputed. |
 | [Jane Pitt](jane-pitt.md) | `jane-pitt` | Bride at Mamble, 1723. |

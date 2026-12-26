@@ -47,6 +47,8 @@ The [1780–1812 search](../../sources/freereg/searches/search-ho-wild-ton178018
 - [Job and Mary Falknor](../../sources/freereg/entries/fr-60197ea0f493fde760cb99b9.md) married in 1819. [Job who married Charlotte Mealing](../../sources/freereg/entries/fr-60269329f493fd4287591039.md) in 1840 was 26 with father John. These are different men.
 - [Richard and Elizabeth Ward](../../sources/freereg/entries/fr-60197ea5f493fde760cb9a72.md) married in 1824. [Stephen’s 1837 baptism](../../sources/freereg/entries/fr-685a337e86557483f7a23d3d.md) fits the reported [1851 household](../../sources/family/pages/printed-69.md). The groom at the Bell Inn still needs a separate identification.
 
+**New lead.** Read [the separate Harton and Sprage marriage entries](st-matthew.md#the-marriage-to-find) before repeating broad searches. Include Houten when checking Nancey.
+
 ## Best next checks
 
 1. Check the original at Tomms Town against [both pages of the transcript](../../sources/census/wap-1124.md) and [the census comparison](census-households.md). Record ages as written, jobs and whether born in the county. The 1841 return does not normally state relationships or precise birth parishes. Trace the younger couple in 1851.

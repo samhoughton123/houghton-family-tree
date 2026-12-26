@@ -1,0 +1,179 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name GE* Exact Match? Yes Start Year 1748 End Year 1785 Record Type Baptism County Warwickshire Place Salford Priors Include Family Members Yes We found 5 Exact Results and 1 Uncertain Result</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685ac36886557483f7d9ee47/catherine-milward-baptism-warwickshire-salford-priors-1748-03-10">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Catherine MILWARD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Mar 1747/48
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9ee69/edwd-millard-baptism-warwickshire-salford-priors-1750-02-08">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edwd MILLARD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            08 Feb 1749/50
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9ee86/wm-millard-baptism-warwickshire-salford-priors-1752-06-16">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm MILLARD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Jun 1752
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9eea5/catherine-millard-baptism-warwickshire-salford-priors-1754-02-12">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Catherine MILLARD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            12 Feb 1754
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9eebd/geo-millard-baptism-warwickshire-salford-priors-1756-01-26">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Geo MILLARD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            26 Jan 1756
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36a86557483f7d9eef8/-dykes-baptism-warwickshire-salford-priors-1773-03-02">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                ? DYKES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Mar 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

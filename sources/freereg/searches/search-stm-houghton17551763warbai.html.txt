@@ -1,0 +1,76 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOUGHTON Exact Match? Yes Start Year 1755 End Year 1763 Record Type Baptism County Warwickshire Include Family Members Yes We found 2 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/69a67012b18f7ceb35764395/ann-houghton-baptism-warwickshire-hillmorton-1760-10-19">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 Oct 1760
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/69a67015b18f7ceb357644cd/charles-houghton-baptism-warwickshire-hillmorton-1763-04-01">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Charles HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 Apr 1763
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

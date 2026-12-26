@@ -1,0 +1,126 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOUGHTON Exact Match? Yes Start Year 1784 End Year 1786 Record Type Baptism County Warwickshire Include Family Members Yes We found 4 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/6a4fa8bcafae5903a48f6ce7/john-houghton-john-houghton-baptism-warwickshire-hillmorton-1784-08-22">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Aug 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae71e86557483f7e8bce9/john-houghton-john-houghton-baptism-warwickshire-tanworth-in-arden-1784-12-28">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            28 Dec 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ae72186557483f7e8be50/james-houghton-james-houghton-baptism-warwickshire-tanworth-in-arden-1785-12-27">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                James HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            27 Dec 1785
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/6a4fa8beafae5903a48f6dc1/jane-houghton-jane-houghton-baptism-warwickshire-hillmorton-1786-06-11">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jane HOUGHTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Jun 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

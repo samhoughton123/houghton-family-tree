@@ -1,0 +1,154 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name RO* Exact Match? Yes Start Year 1748 End Year 1785 Record Type Baptism County Warwickshire Place Salford Priors Include Family Members Yes We found 4 Exact Results and 1 Uncertain Result</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685ac36a86557483f7d9ef0d/wm-parker-baptism-warwickshire-salford-priors-1777-07-16">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm PARKER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            16 Jul 1777
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36a86557483f7d9ef14/henneretta-parker-baptism-warwickshire-salford-priors-1779-05-14">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Henneretta PARKER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 May 1779
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36a86557483f7d9ef26/eleanor-parker-baptism-warwickshire-salford-priors-1781-09-09">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Eleanor PARKER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Sep 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36b86557483f7d9ef38/martyn-fredk-parker-baptism-warwickshire-salford-priors-1782-06-06">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Martyn Fredk PARKER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            06 Jun 1782
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36a86557483f7d9eef8/-dykes-baptism-warwickshire-salford-priors-1773-03-02">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                ? DYKES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Mar 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

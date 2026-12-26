@@ -1,0 +1,3 @@
+<html><head><meta charset="utf-8"><title>Salford Priors · DR0399/65 · Rate book</title></head><body>
+<table><tr><td>DocRefNo</td><td>DR0399/65</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Rate book</a></td></tr><tr><td>Date</td><td>Feb. 1838</td></tr></table>
+</body></html>

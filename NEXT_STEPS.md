@@ -4,18 +4,18 @@
 
 **Highest priority awaiting access · [Salford Priors parents and the Coughton licence](research/investigations/q1.md)**
 
-First seek the 1748 Howton and Derling allegation and bond for Coughton, 26 October. In parallel seek the St Matthew’s register opening for 19 November 1759 and the Worcester place index for Salford Priors. Check siblings, burials and remarriages from 1748 to 1762.
+Obtain the St Matthew’s baptism opening in Salford Priors DR0399/2 for November 1759. Compare households in 1754–71 and DR0399/3 to 1782. Seek the 1748 Howton and Derling licence papers in parallel.
 
-The 1748 bond and allegation and 1759 register image remain missing. Resume with access to the diocesan collection or parish register, or the bound place index for a surviving bishop’s transcript.
+The index gives the year only. The original entry and 1748 bond and allegation are outstanding. Resume with DR0399/2 microfilm, authorised WARP1264D images or a surviving bishop’s transcript.
 
 **Available while waiting · Q2 · Bidford family identity**
 
-Verify the Tomms Town group in HO107/1124 book 10 folio 5, pp. 2–3. Follow the younger couple to 1851, compare the Alcester death informants (1842 16/137 and 1844 16/105) and seek the marriage before 1786 as well as in 1787.
+Read Salford Priors DR0399/4 marriages for 1787 under Sprage and Harton. Then check Bidford before Nancey’s April 1786 baptism, including Houten, and compare Exhall with Wixford in 1785. Verify the Tomms Town census return and Alcester death informants.
 
 | Rank | Investigation | Impact | Why it matters | Next action |
 |---|---|---|---|---|
-| 1 | [Q1 · Salford Priors parents and the Coughton licence](research/investigations/q1.md) · blocked | Critical | The two highest priorities are the 1748 licence papers and the original 1759 baptism. The wrong groom would affect the proposed route to Bayton. | The 1748 bond and allegation and 1759 register image remain missing. Resume with access to the diocesan collection or parish register, or the bound place index for a surviving bishop’s transcript. |
-| 2 | [Q2 · Bidford family identity](research/investigations/q2.md) · open | Critical | The Studley burial age suggests 1756–57, so the Salford baptism cannot be assumed. Other Houghton households used the same forenames. | Verify the Tomms Town group in HO107/1124 book 10 folio 5, pp. 2–3. Follow the younger couple to 1851, compare the Alcester death informants (1842 16/137 and 1844 16/105) and seek the marriage before 1786 as well as in 1787. |
+| 1 | [Q1 · Salford Priors parents and the Coughton licence](research/investigations/q1.md) · blocked | Critical | The two highest priorities are the 1748 licence papers and the original 1759 baptism. The wrong groom would affect the proposed route to Bayton. | The index gives the year only. The original entry and 1748 bond and allegation are outstanding. Resume with DR0399/2 microfilm, authorised WARP1264D images or a surviving bishop’s transcript. |
+| 2 | [Q2 · Bidford family identity](research/investigations/q2.md) · open | Critical | The Studley burial age suggests 1756–57, so the Salford baptism cannot be assumed. Other Houghton households used the same forenames. | Read Salford Priors DR0399/4 marriages for 1787 under Sprage and Harton. Then check Bidford before Nancey’s April 1786 baptism, including Houten, and compare Exhall with Wixford in 1785. Verify the Tomms Town census return and Alcester death informants. |
 | 3 | [Q5 · Three Bayton estates](research/investigations/q5.md) · open | High | One will could connect several generations or rule out an entire household. | Obtain the three Bayton wills in order of probate year 1732, 1725, 1703. Transcribe named relatives, land, dates and witnesses. |
 | 4 | [Q3 · Civil registrations](research/investigations/q3.md) · open | High | A wrong household here would disconnect the recent family from the working line. | Look first for family-held copies of the Derby birth, Birmingham South marriage and Solihull birth. |
 | 5 | [Q4 · Bayton to Arrow](research/investigations/q4.md) · open | High | The 1729/30 child and 1756 groom remain separate identities. | Inspect Mamble handwriting and search for a record naming both Bayton and Arrow. |

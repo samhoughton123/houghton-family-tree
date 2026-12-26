@@ -68,7 +68,7 @@
     {
       "id": "thomas-bidford",
       "name": "Thomas Houghton",
-      "note": "Father of Charles in 1799. Compare the 1842 Bidford burial of a Studley resident aged 85. His identification with the child reported at Salford Priors in 1759 is weak.",
+      "note": "Father of Charles in 1799. Compare the 1842 Bidford burial of a Studley resident aged 85. Test the Thomas Harton marriage indexed at Salford Priors in 1787. His identity and the link to the 1759 child remain open.",
       "report_page": 9,
       "aliases": [
         "Thomas Haughton"
@@ -78,7 +78,7 @@
     {
       "id": "thomas-1759",
       "name": "Thomas Houghton",
-      "note": "The family book reports a baptism at St Matthew’s, Salford Priors on 19 November 1759. The original entry is missing. If Salford means Salford Priors, the 1748 wedding connects both places in the family story. The child’s identification with the later Bidford father remains weak.",
+      "note": "The Warwickshire index lists a Thomas Houghton baptism at Salford Priors in 1759. The day, 19 November, and parents Thomas and Mary come from the family book. Check DR0399/2. The link to the later Bidford father remains weak.",
       "report_page": 9,
       "aliases": [],
       "profile": "thomas-houghton-salford-priors-child-1759.md"
@@ -176,7 +176,7 @@
     {
       "id": "mary-spragg",
       "name": "Mary Spragg",
-      "note": "Bidford mother of Charles. First name in baptism, surname from family history.",
+      "note": "Mary is named in the Bidford baptisms. The book supplies Sprage or Spragg. A Mary Sprage marriage is indexed at Salford Priors in 1787. Check DR0399/4 for her spouse before identifying her with the Bidford mother.",
       "report_page": 20,
       "aliases": [
         "Mary Sprage",
@@ -1428,7 +1428,7 @@
       "relation": "married_to",
       "object": "mary-spragg",
       "status": "reported",
-      "reason": "The family book dates a Sprage or Spragg wedding to 1787. The baptisms establish a couple named Thomas and Mary but give no maiden name. The 1787 Bidford groom was George.",
+      "reason": "The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary Sprage and Thomas Harton separately for marriages at Salford Priors that year. It does not pair them or identify the Bidford parents. George was the groom in the separate Bidford wedding.",
       "evidence": [
         {
           "source": "family-history",
@@ -1449,6 +1449,14 @@
         {
           "source": "search-spraggmary17701787war-wor-glsmaf",
           "locator": ""
+        },
+        {
+          "source": "wcro-bmb-h",
+          "locator": "SurnamesH.pdf, p. 4198, Thomas HARTON"
+        },
+        {
+          "source": "wcro-bmb-s",
+          "locator": "SurnamesS.pdf, p. 9011, Mary SPRAGE"
         }
       ],
       "counterevidence": [
@@ -1461,7 +1469,7 @@
           "locator": ""
         }
       ],
-      "gap": "Look before April 1786 as well as in 1787. Nancey could belong to a different couple.",
+      "gap": "Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple.",
       "question": "Q2"
     },
     {
@@ -5285,6 +5293,10 @@
         {
           "source": "testimony",
           "locator": "Ann Harbourne"
+        },
+        {
+          "source": "wcro-bmb-h",
+          "locator": "SurnamesH.pdf, pp. 2614 and 12192"
         }
       ]
     },
@@ -5310,7 +5322,7 @@
       "participants": [
         "thomas-1759"
       ],
-      "description": "Book names Thomas and Mary. Profile instead assigns Ann and an approximate year.",
+      "description": "Index confirms a Thomas Houghton baptism in this parish and year. The day and parents Thomas and Mary come from the family book. The profile assigns Ann and gives an approximate year.",
       "sources": [
         {
           "source": "family-history",
@@ -5331,6 +5343,18 @@
         {
           "source": "search-regnewthomas17551764bdbai",
           "locator": "1755–1764, limited coverage"
+        },
+        {
+          "source": "wcro-bmb-h",
+          "locator": "SurnamesH.pdf, p. 12192"
+        },
+        {
+          "source": "wcro-dr0399-2",
+          "locator": "volume to inspect"
+        },
+        {
+          "source": "stm-lines-159-200",
+          "locator": "FreeREG gap"
         }
       ]
     },
@@ -5409,7 +5433,7 @@
       "kind": "baptism",
       "where": "Bidford",
       "participants": [],
-      "description": "Nancey Houton, parents Thos and Mary. Adjacent Elizth entry has father John.",
+      "description": "St Laurence, Bidford-on-Avon. Nancey Houton, parents Thos and Mary. The county index reads Houten. Compare the same-day Elizth entry, father John.",
       "sources": [
         {
           "source": "fr-051",
@@ -5418,6 +5442,10 @@
         {
           "source": "fr-052",
           "locator": ""
+        },
+        {
+          "source": "wcro-bmb-h",
+          "locator": "SurnamesH.pdf, p. 12279, HOUTEN"
         }
       ]
     },
@@ -5425,12 +5453,12 @@
       "id": "E040",
       "when": "1787",
       "kind": "reported marriage",
-      "where": "Parish unknown",
+      "where": "Parish unconfirmed. Check Salford Priors",
       "participants": [
         "thomas-bidford",
         "mary-spragg"
       ],
-      "description": "Book only. George’s Bidford wedding is a different marriage.",
+      "description": "The book reports a 1787 marriage. Mary Sprage and Thomas Harton have separate Salford Priors marriage listings in 1787. No spouse is shown. George’s Bidford wedding is separate.",
       "sources": [
         {
           "source": "family-history",
@@ -5439,6 +5467,18 @@
         {
           "source": "fr-056",
           "locator": ""
+        },
+        {
+          "source": "wcro-bmb-h",
+          "locator": "SurnamesH.pdf, p. 4198, Thomas HARTON"
+        },
+        {
+          "source": "wcro-bmb-s",
+          "locator": "SurnamesS.pdf, p. 9011, Mary SPRAGE"
+        },
+        {
+          "source": "wcro-dr0399-4",
+          "locator": "volume to inspect"
         }
       ]
     },
@@ -6387,6 +6427,14 @@
         {
           "source": "fr-6426909bf493fd6e93a953a0",
           "locator": ""
+        },
+        {
+          "source": "wcro-bmb-h",
+          "locator": "SurnamesH.pdf, p. 12594"
+        },
+        {
+          "source": "wcro-bmb-d",
+          "locator": "SurnamesD.pdf, p. 2167"
         }
       ]
     }

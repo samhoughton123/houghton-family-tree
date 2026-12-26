@@ -87,6 +87,16 @@ Her brother [Robert Monk Houghton](people/robert-monk-houghton.md) worked as an 
 
 **Read the evidence** · [1891 household](sources/census/cen-1891-turner-street.md) · [Marriage question](research/investigations/claims/C010.md) · [Florence and Robert, p. 62](sources/family/pages/printed-62.md) · [Bert and Ethel, p. 65](sources/family/pages/printed-65.md) · [1930 marriage index](sources/civil/bmd-mp.md)
 
+## What did Thomas pay the church?
+
+**Date and place unknown · Family tradition · F007**
+
+Sam’s grandad remembered a Thomas who rented his holding and paid dues to the church. The family has several men called Thomas. A payment might identify a particular property or household if it appears alongside a landlord or neighbouring occupiers.
+
+**Worth checking.** Look for the heading above each payment. Rent, a church rate and a poor rate mean different things.
+
+**Read the evidence** · [Sam’s account](sources/family/testimony.md#tenancy-and-payments-to-the-church) · [Search plan](research/investigations/st-matthew.md#tenancy-and-church-dues)
+
 ## Add a story
 
 Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
@@ -94,7 +104,7 @@ Give each new story the next unused F-number and a short heading. Insert it abov
 ~~~~text
 ## A short title
 
-**Year or period · Place · Source type · F007**
+**Year or period · Place · Source type · F008**
 
 Tell the story in a few sentences. Link each person to their profile if one exists.
 

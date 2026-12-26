@@ -1,0 +1,105 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name DA* Exact Match? Yes Start Year 1700 End Year 1801 Record Type All County Warwickshire Place Salford Priors Include Family Members Yes We found 3 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685ac37886557483f7d9f407/john-savage-anne-day-marriage-warwickshire-salford-priors-1741-01-25">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SAVAGE
+                <br/>
+                Anne DAY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            25 Jan 1740/41
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37186557483f7d9f1d8/hannah-dark-burial-warwickshire-salford-priors-1749-01-14">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Hannah DARK
+
+          </td>
+<td>
+            Burial
+          </td>
+<td>
+            14 Jan 1748/49
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37c86557483f7d9f506/jonathan-herning-mary-day-marriage-warwickshire-salford-priors-1778-06-09">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Jonathan HERNING
+                <br/>
+                Mary DAY
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Jun 1778
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

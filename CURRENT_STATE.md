@@ -2,6 +2,8 @@
 
 **26 December 2026** · [Family line](README.md) · [Next steps](NEXT_STEPS.md) · [Document audit](research/document-audit.md)
 
+**St Matthew’s update** · [Baptism and marriage index findings](research/investigations/st-matthew.md). A Thomas Houghton baptism is indexed at Salford Priors in 1759. The parents and precise day still require DR0399/2. The first new marriage check is DR0399/4 for 1787, where Thomas Harton and Mary Sprage have separate index entries. [Church dues](research/investigations/st-matthew.md#tenancy-and-church-dues) are a family recollection.
+
 **Top priorities** · [The 1748 licence papers and original 1759 baptism](research/investigations/q1.md) are both outstanding. [View the illustrated comparison](reports/salford/parents-1759.pdf).
 
 **Fallback while waiting for access** · [Q2, Bidford and Studley](research/investigations/bidford-studley.md). [Q1, the 1759 Salford Priors baptism](research/investigations/q1.md) remains critical and awaits the register or parish index. [The Bayton wills](research/investigations/q5.md) of 1732, 1725 and 1703 are the strongest targets for the earlier generations. [Richard’s proposed connection](research/investigations/claims/C046.md) remains speculative.

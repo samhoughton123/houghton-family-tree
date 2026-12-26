@@ -178,8 +178,12 @@
 | [FreeREG • an houghton an houghton baptism · Arrow · 1727-10-21](fr-685a218b86557483f797a1e7.md) | [`fr-685a218b86557483f797a1e7`](fr-685a218b86557483f797a1e7.html.txt) | Context |
 | [FreeREG • an houghton an houghton baptism · Arrow · 1736-02-28](fr-685a218e86557483f797a2e0.md) | [`fr-685a218e86557483f797a2e0`](fr-685a218e86557483f797a2e0.html.txt) | Context |
 | [FreeREG • richard houghton richard houghton baptism · Arrow · 1737-06-24](fr-685a218f86557483f797a34a.md) | [`fr-685a218f86557483f797a34a`](fr-685a218f86557483f797a34a.html.txt) | Context |
+| [FreeREG • mary houton mary houton baptism warwickshire arrow 1762 02 04](fr-685a219686557483f797a8f7.md) | [`fr-685a219686557483f797a8f7`](fr-685a219686557483f797a8f7.html.txt) | Context |
+| [FreeREG • william houton william houton baptism warwickshire arrow 1765 07 03](fr-685a219686557483f797a997.md) | [`fr-685a219686557483f797a997`](fr-685a219686557483f797a997.html.txt) | Context |
 | [FreeREG • ann houghton baptism · Arrow · 1736-02-25](fr-685a21e986557483f797cc8f.md) | [`fr-685a21e986557483f797cc8f`](fr-685a21e986557483f797cc8f.html.txt) | Context |
 | [FreeREG • richard houghton baptism · Arrow · 1737-06-24](fr-685a21e986557483f797cd01.md) | [`fr-685a21e986557483f797cd01`](fr-685a21e986557483f797cd01.html.txt) | Context |
+| [FreeREG • mary houton baptism warwickshire arrow 1762 02 04](fr-685a21ef86557483f797d2ce.md) | [`fr-685a21ef86557483f797d2ce`](fr-685a21ef86557483f797d2ce.html.txt) | Context |
+| [FreeREG • william houton baptism warwickshire arrow 1765 07 03](fr-685a21f086557483f797d37b.md) | [`fr-685a21f086557483f797d37b`](fr-685a21f086557483f797d37b.html.txt) | Context |
 | [FreeREG • john houghton burial · Arrow · 1729-04-16](fr-685a22b086557483f7983082.md) | [`fr-685a22b086557483f7983082`](fr-685a22b086557483f7983082.html.txt) | Context |
 | [FreeREG • thomas houghton burial · Arrow · 1734-09-08](fr-685a22b486557483f798316a.md) | [`fr-685a22b486557483f798316a`](fr-685a22b486557483f798316a.html.txt) | Context |
 | [FreeREG • thomas houghton burial · Arrow · 1736-08-13](fr-685a22b486557483f79831a0.md) | [`fr-685a22b486557483f79831a0`](fr-685a22b486557483f79831a0.html.txt) | Context |
@@ -201,7 +205,51 @@
 | [FreeREG • john houghton john houghton baptism · Bidford on Avon · 1778-08-09](fr-685a33bd86557483f7a26fc5.md) | [`fr-685a33bd86557483f7a26fc5`](fr-685a33bd86557483f7a26fc5.html.txt) | Context |
 | [FreeREG • thos howton mary derling marriage · Coughton · 1748-10-26](fr-685a592086557483f7af30fe.md) | [`fr-685a592086557483f7af30fe`](fr-685a592086557483f7af30fe.html.txt) | [C163](../../../research/claims.md#c163), [C164](../../../research/claims.md#c164), [C165](../../../research/claims.md#c165), [E092](../../../research/events.md#e092) |
 | [FreeREG • isaac spragg burial warwickshire maxstoke 1783 06 10](fr-685aa9c286557483f7cef121.md) | [`fr-685aa9c286557483f7cef121`](fr-685aa9c286557483f7cef121.html.txt) | Context |
+| [FreeREG • mary holbeck baptism warwickshire salford priors 1747 02 25](fr-685ac36886557483f7d9ee40.md) | [`fr-685ac36886557483f7d9ee40`](fr-685ac36886557483f7d9ee40.html.txt) | Context |
+| [FreeREG • catherine milward baptism warwickshire salford priors 1748 03 10](fr-685ac36886557483f7d9ee47.md) | [`fr-685ac36886557483f7d9ee47`](fr-685ac36886557483f7d9ee47.html.txt) | Context |
+| [FreeREG • ann allington baptism warwickshire salford priors 1748 04 10](fr-685ac36886557483f7d9ee4e.md) | [`fr-685ac36886557483f7d9ee4e`](fr-685ac36886557483f7d9ee4e.html.txt) | Context |
+| [FreeREG • wm asson baptism warwickshire salford priors 1748 06 22](fr-685ac36886557483f7d9ee55.md) | [`fr-685ac36886557483f7d9ee55`](fr-685ac36886557483f7d9ee55.html.txt) | Context |
+| [FreeREG • thos asson baptism warwickshire salford priors 1749 10 02](fr-685ac36886557483f7d9ee5c.md) | [`fr-685ac36886557483f7d9ee5c`](fr-685ac36886557483f7d9ee5c.html.txt) | Context |
+| [FreeREG • thos allington baptism warwickshire salford priors 1749 12 17](fr-685ac36986557483f7d9ee62.md) | [`fr-685ac36986557483f7d9ee62`](fr-685ac36986557483f7d9ee62.html.txt) | Context |
+| [FreeREG • edwd millard baptism warwickshire salford priors 1750 02 08](fr-685ac36986557483f7d9ee69.md) | [`fr-685ac36986557483f7d9ee69`](fr-685ac36986557483f7d9ee69.html.txt) | Context |
+| [FreeREG • mary asson baptism warwickshire salford priors 1750 05 02](fr-685ac36986557483f7d9ee6f.md) | [`fr-685ac36986557483f7d9ee6f`](fr-685ac36986557483f7d9ee6f.html.txt) | Context |
+| [FreeREG • sarah allington baptism warwickshire salford priors 1751 12 01](fr-685ac36986557483f7d9ee74.md) | [`fr-685ac36986557483f7d9ee74`](fr-685ac36986557483f7d9ee74.html.txt) | Context |
+| [FreeREG • wm roberts wm fisher baptism warwickshire salford priors 1752 02 02](fr-685ac36986557483f7d9ee7b.md) | [`fr-685ac36986557483f7d9ee7b`](fr-685ac36986557483f7d9ee7b.html.txt) | Context |
+| [FreeREG • john dyke baptism warwickshire salford priors 1752 05 14](fr-685ac36986557483f7d9ee80.md) | [`fr-685ac36986557483f7d9ee80`](fr-685ac36986557483f7d9ee80.html.txt) | Context |
+| [FreeREG • wm millard baptism warwickshire salford priors 1752 06 16](fr-685ac36986557483f7d9ee86.md) | [`fr-685ac36986557483f7d9ee86`](fr-685ac36986557483f7d9ee86.html.txt) | Context |
+| [FreeREG • wm rawlins baptism warwickshire salford priors 1752 08 07](fr-685ac36986557483f7d9ee8d.md) | [`fr-685ac36986557483f7d9ee8d`](fr-685ac36986557483f7d9ee8d.html.txt) | Context |
+| [FreeREG • edward allington baptism warwickshire salford priors 1753 06 30](fr-685ac36986557483f7d9ee92.md) | [`fr-685ac36986557483f7d9ee92`](fr-685ac36986557483f7d9ee92.html.txt) | Context |
+| [FreeREG • john assan baptism warwickshire salford priors 1753 07 15](fr-685ac36986557483f7d9ee98.md) | [`fr-685ac36986557483f7d9ee98`](fr-685ac36986557483f7d9ee98.html.txt) | Context |
+| [FreeREG • edmund rawlins baptism warwickshire salford priors 1753 11 29](fr-685ac36986557483f7d9ee9e.md) | [`fr-685ac36986557483f7d9ee9e`](fr-685ac36986557483f7d9ee9e.html.txt) | Context |
+| [FreeREG • catherine millard baptism warwickshire salford priors 1754 02 12](fr-685ac36986557483f7d9eea5.md) | [`fr-685ac36986557483f7d9eea5`](fr-685ac36986557483f7d9eea5.html.txt) | Context |
+| [FreeREG • eliz millard baptism warwickshire salford priors 1754 03 31](fr-685ac36986557483f7d9eeaa.md) | [`fr-685ac36986557483f7d9eeaa`](fr-685ac36986557483f7d9eeaa.html.txt) | Context |
+| [FreeREG • wm dikes baptism warwickshire salford priors 1754 06 15](fr-685ac36986557483f7d9eeb0.md) | [`fr-685ac36986557483f7d9eeb0`](fr-685ac36986557483f7d9eeb0.html.txt) | Context |
+| [FreeREG • eliz rawlins baptism warwickshire salford priors 1755 10 11](fr-685ac36986557483f7d9eeb7.md) | [`fr-685ac36986557483f7d9eeb7`](fr-685ac36986557483f7d9eeb7.html.txt) | Context |
+| [FreeREG • geo millard baptism warwickshire salford priors 1756 01 26](fr-685ac36986557483f7d9eebd.md) | [`fr-685ac36986557483f7d9eebd`](fr-685ac36986557483f7d9eebd.html.txt) | Context |
+| [FreeREG • john stickly baptism warwickshire salford priors 1756 06 08](fr-685ac36986557483f7d9eec1.md) | [`fr-685ac36986557483f7d9eec1`](fr-685ac36986557483f7d9eec1.html.txt) | Context |
+| [FreeREG • thos dikes baptism warwickshire salford priors 1757 03 12](fr-685ac36986557483f7d9eec7.md) | [`fr-685ac36986557483f7d9eec7`](fr-685ac36986557483f7d9eec7.html.txt) | Context |
+| [FreeREG • jacob stickly baptism warwickshire salford priors 1759 06 05](fr-685ac36986557483f7d9eecb.md) | [`fr-685ac36986557483f7d9eecb`](fr-685ac36986557483f7d9eecb.html.txt) | Context |
+| [FreeREG • joseph dykes baptism warwickshire salford priors 1762 08 04](fr-685ac36986557483f7d9eed0.md) | [`fr-685ac36986557483f7d9eed0`](fr-685ac36986557483f7d9eed0.html.txt) | Context |
+| [FreeREG • jacob dykes baptism warwickshire salford priors 1765 03 31](fr-685ac36a86557483f7d9eed5.md) | [`fr-685ac36a86557483f7d9eed5`](fr-685ac36a86557483f7d9eed5.html.txt) | Context |
+| [FreeREG • eliz angel baptism warwickshire salford priors 1765 02 24](fr-685ac36a86557483f7d9eeda.md) | [`fr-685ac36a86557483f7d9eeda`](fr-685ac36a86557483f7d9eeda.html.txt) | Context |
+| [FreeREG • thos angel baptism warwickshire salford priors 1766 09 14](fr-685ac36a86557483f7d9eedf.md) | [`fr-685ac36a86557483f7d9eedf`](fr-685ac36a86557483f7d9eedf.html.txt) | Context |
+| [FreeREG • mary dykes baptism warwickshire salford priors 1767 10 18](fr-685ac36a86557483f7d9eee5.md) | [`fr-685ac36a86557483f7d9eee5`](fr-685ac36a86557483f7d9eee5.html.txt) | Context |
+| [FreeREG • john angel baptism warwickshire salford priors 1768 02 21](fr-685ac36a86557483f7d9eee9.md) | [`fr-685ac36a86557483f7d9eee9`](fr-685ac36a86557483f7d9eee9.html.txt) | Context |
+| [FreeREG • elizb dykes baptism warwickshire salford priors 1770 03 05](fr-685ac36a86557483f7d9eeef.md) | [`fr-685ac36a86557483f7d9eeef`](fr-685ac36a86557483f7d9eeef.html.txt) | Context |
+| [FreeREG • hannah angel baptism warwickshire salford priors 1771 03 29](fr-685ac36a86557483f7d9eef3.md) | [`fr-685ac36a86557483f7d9eef3`](fr-685ac36a86557483f7d9eef3.html.txt) | Context |
+| [FreeREG •  dykes baptism warwickshire salford priors 1773 03 02](fr-685ac36a86557483f7d9eef8.md) | [`fr-685ac36a86557483f7d9eef8`](fr-685ac36a86557483f7d9eef8.html.txt) | Context |
+| [FreeREG • saml fleetwood baptism warwickshire salford priors 1777 05 14](fr-685ac36a86557483f7d9eeff.md) | [`fr-685ac36a86557483f7d9eeff`](fr-685ac36a86557483f7d9eeff.html.txt) | Context |
+| [FreeREG • wm walford baptism warwickshire salford priors 1777 06 22](fr-685ac36a86557483f7d9ef06.md) | [`fr-685ac36a86557483f7d9ef06`](fr-685ac36a86557483f7d9ef06.html.txt) | Context |
+| [FreeREG • wm parker baptism warwickshire salford priors 1777 07 16](fr-685ac36a86557483f7d9ef0d.md) | [`fr-685ac36a86557483f7d9ef0d`](fr-685ac36a86557483f7d9ef0d.html.txt) | Context |
+| [FreeREG • henneretta parker baptism warwickshire salford priors 1779 05 14](fr-685ac36a86557483f7d9ef14.md) | [`fr-685ac36a86557483f7d9ef14`](fr-685ac36a86557483f7d9ef14.html.txt) | Context |
+| [FreeREG • wm dyke baptism warwickshire salford priors 1779 11 01](fr-685ac36a86557483f7d9ef1c.md) | [`fr-685ac36a86557483f7d9ef1c`](fr-685ac36a86557483f7d9ef1c.html.txt) | Context |
+| [FreeREG • ester dike baptism warwickshire salford priors 1781 07 09](fr-685ac36a86557483f7d9ef22.md) | [`fr-685ac36a86557483f7d9ef22`](fr-685ac36a86557483f7d9ef22.html.txt) | Context |
+| [FreeREG • eleanor parker baptism warwickshire salford priors 1781 09 09](fr-685ac36a86557483f7d9ef26.md) | [`fr-685ac36a86557483f7d9ef26`](fr-685ac36a86557483f7d9ef26.html.txt) | Context |
+| [FreeREG • joseph dych baptism warwickshire salford priors 1781 05 05](fr-685ac36b86557483f7d9ef2d.md) | [`fr-685ac36b86557483f7d9ef2d`](fr-685ac36b86557483f7d9ef2d.html.txt) | Context |
+| [FreeREG • martyn fredk parker baptism warwickshire salford priors 1782 06 06](fr-685ac36b86557483f7d9ef38.md) | [`fr-685ac36b86557483f7d9ef38`](fr-685ac36b86557483f7d9ef38.html.txt) | Context |
 | [FreeREG • john sheldon mary dofin marriage · Salford Priors · 1724-10-26](fr-685ac37786557483f7d9f39b.md) | [`fr-685ac37786557483f7d9f39b`](fr-685ac37786557483f7d9f39b.html.txt) | Context |
+| [FreeREG • thos angel hannah houghton marriage warwickshire salford priors 1736 09 23](fr-685ac37886557483f7d9f3fe.md) | [`fr-685ac37886557483f7d9f3fe`](fr-685ac37886557483f7d9f3fe.html.txt) | Context |
+| [FreeREG • thos harbone mary cope marriage warwickshire salford priors 1770 05 02](fr-685ac37b86557483f7d9f4cd.md) | [`fr-685ac37b86557483f7d9f4cd`](fr-685ac37b86557483f7d9f4cd.html.txt) | Context |
 | [FreeREG • thos marriage warwickshire salford priors 1786 09 18](fr-685ac37d86557483f7d9f54f.md) | [`fr-685ac37d86557483f7d9f54f`](fr-685ac37d86557483f7d9f54f.html.txt) | Context |
 | [FreeREG • mary howton baptism · Studley · 1738-12-27](fr-685adf8d86557483f7e5b667.md) | [`fr-685adf8d86557483f7e5b667`](fr-685adf8d86557483f7e5b667.html.txt) | Context |
 | [FreeREG • harry howton baptism · Studley · 1741-08-05](fr-685adf9186557483f7e5b7d1.md) | [`fr-685adf9186557483f7e5b7d1`](fr-685adf9186557483f7e5b7d1.html.txt) | Context |

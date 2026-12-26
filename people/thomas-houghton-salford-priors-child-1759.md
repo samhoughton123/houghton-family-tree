@@ -2,7 +2,7 @@
 
 [All people](README.md) · [Family tree](../README.md) · `thomas-1759`
 
-The family book reports a baptism at St Matthew’s, Salford Priors on 19 November 1759. The original entry is missing. If Salford means Salford Priors, the 1748 wedding connects both places in the family story. The child’s identification with the later Bidford father remains weak.
+The Warwickshire index lists a Thomas Houghton baptism at Salford Priors in 1759. The day, 19 November, and parents Thomas and Mary come from the family book. Check DR0399/2. The link to the later Bidford father remains weak.
 
 [Illustrated evidence, printed p. 9](../reports/current/houghton-tree-and-bonds.pdf#page=10)
 
@@ -80,5 +80,5 @@ The book joins the Bidford father to Salford Priors. A Studley resident buried b
 
 ## Events
 
-**1759-11-19 · Salford Priors**  Book names Thomas and Mary. Profile instead assigns Ann and an approximate year.  
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) · [search-salfreg](../sources/freereg/searches/search-salfreg.md) · [search-reg53cbf616eca9eb03a600a364houghton1700 · 1700–1810](../sources/freereg/searches/search-reg53cbf616eca9eb03a600a364houghton1700.md) · [search-regnewthomas17551764bdbai · 1755–1764, limited coverage](../sources/freereg/searches/search-regnewthomas17551764bdbai.md)
+**1759-11-19 · Salford Priors**  Index confirms a Thomas Houghton baptism in this parish and year. The day and parents Thomas and Mary come from the family book. The profile assigns Ann and gives an approximate year.  
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) · [search-salfreg](../sources/freereg/searches/search-salfreg.md) · [search-reg53cbf616eca9eb03a600a364houghton1700 · 1700–1810](../sources/freereg/searches/search-reg53cbf616eca9eb03a600a364houghton1700.md) · [search-regnewthomas17551764bdbai · 1755–1764, limited coverage](../sources/freereg/searches/search-regnewthomas17551764bdbai.md) · [wcro-bmb-h · SurnamesH.pdf, p. 12192](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-dr0399-2 · volume to inspect](../sources/archives/warwickshire/wcro-dr0399-2.md) · [stm-lines-159-200 · FreeREG gap](../sources/freereg/searches/stm-lines-159-200.md)

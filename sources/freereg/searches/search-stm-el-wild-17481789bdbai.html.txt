@@ -1,0 +1,354 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name EL* Exact Match? Yes Start Year 1748 End Year 1789 Record Type Baptism County Warwickshire Place Salford Priors Include Family Members Yes We found 12 Exact Results and 1 Uncertain Result</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685ac36886557483f7d9ee4e/ann-allington-baptism-warwickshire-salford-priors-1748-04-10">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ann ALLINGTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            10 Apr 1748
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9ee62/thos-allington-baptism-warwickshire-salford-priors-1749-12-17">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos ALLINGTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Dec 1749
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9ee74/sarah-allington-baptism-warwickshire-salford-priors-1751-12-01">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Sarah ALLINGTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            01 Dec 1751
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9ee8d/wm-rawlins-baptism-warwickshire-salford-priors-1752-08-07">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Wm RAWLINS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            07 Aug 1752
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9ee92/edward-allington-baptism-warwickshire-salford-priors-1753-06-30">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward ALLINGTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            30 Jun 1753
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9ee9e/edmund-rawlins-baptism-warwickshire-salford-priors-1753-11-29">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edmund RAWLINS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Nov 1753
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9eeaa/eliz-millard-baptism-warwickshire-salford-priors-1754-03-31">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Eliz MILLARD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            31 Mar 1754
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36986557483f7d9eeb7/eliz-rawlins-baptism-warwickshire-salford-priors-1755-10-11">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Eliz RAWLINS
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            11 Oct 1755
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36a86557483f7d9eeda/eliz-angel-baptism-warwickshire-salford-priors-1765-02-24">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Eliz ANGEL
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            24 Feb 1765
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36a86557483f7d9eeef/elizb-dykes-baptism-warwickshire-salford-priors-1770-03-05">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizb DYKES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Mar 1770
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36a86557483f7d9ef22/ester-dike-baptism-warwickshire-salford-priors-1781-07-09">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Ester DIKE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Jul 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36a86557483f7d9ef26/eleanor-parker-baptism-warwickshire-salford-priors-1781-09-09">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Eleanor PARKER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Sep 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td> Additional possible matches with records containing Uncertain Character Formatting </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36a86557483f7d9eef8/-dykes-baptism-warwickshire-salford-priors-1773-03-02">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                ? DYKES
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Mar 1773
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

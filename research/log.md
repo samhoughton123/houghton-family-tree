@@ -77,3 +77,9 @@ Added both wedding records to the child’s family view and compared the 1748 li
 [Handover](../sessions/2026-12-26-09.md) · [Land and families](investigations/dunnington-heath.md) · [Search log](../sources/archives/warwickshire/dunnington-searches.md)
 
 Located the 1783 award, two plans of different dates and tax and rental records. The catalogue descriptions do not identify a target household. No family links changed.
+
+## 26 December 2026 · St Matthew’s registers and tenants
+
+[Handover](../sessions/2026-12-26-10.md) · [Indexed names, books and tests](investigations/st-matthew.md)
+
+Located Thomas Houghton’s name in the 1759 baptism index and separate 1787 marriage entries for Thomas Harton and Mary Sprage. Added the new family recollection about rent and dues. No relationship upgraded.

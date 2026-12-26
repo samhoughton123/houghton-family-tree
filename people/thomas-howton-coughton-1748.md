@@ -43,4 +43,4 @@ The wedding names Thomas Howton of Salford and Mary Derling of Bidford. If Salfo
 ## Events
 
 **1748-10-26 · St Peter, Coughton**  Thomas Howton of Salford and Mary Derling of Bidford married by licence. One event with three index entries.  
-[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md)
+[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md) · [wcro-bmb-h · SurnamesH.pdf, p. 12594](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-d · SurnamesD.pdf, p. 2167](../sources/archives/warwickshire/wcro-bmb-d.md)

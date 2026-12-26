@@ -1,0 +1,161 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HOUGHTON Exact Match? Yes Start Year 1780 End Year 1789 Record Type Marriage County Warwickshire Include Family Members Yes We found 5 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/624c4cdaf493fd0c4f61b89e/edward-houghton-elizabeth-manton-marriage-warwickshire-tanworth-in-arden-1781-10-29">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Edward HOUGHTON
+                <br/>
+                Elizabeth MANTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            29 Oct 1781
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Tanworth in Arden : St Mary Magdalene :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3bba86557483f7a54a89/william-houghton-sarah-weaver-marriage-warwickshire-birmingham-1784-03-02">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HOUGHTON
+                <br/>
+                Sarah WEAVER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Mar 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a3d3186557483f7a5be9b/william-houghton-sarah-weaver-marriage-warwickshire-birmingham-1784-03-02">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                William HOUGHTON
+                <br/>
+                Sarah WEAVER
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            02 Mar 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Birmingham : St Philip :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/695a8fe3b18f7c10d2257f9f/judith-flavel-samuel-houghton-marriage-warwickshire-hillmorton-1784-05-28">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Judith FLAVEL
+                <br/>
+                Samuel HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            28 May 1784
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Hillmorton : St John the Baptist :  Parish Register
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685a1b4186557483f79541bc/samuel-richards-rachael-houghton-marriage-warwickshire-alcester-1786-04-18">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Samuel RICHARDS
+                <br/>
+                Rachael HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            18 Apr 1786
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Alcester : St Nicholas :  Parish Register
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

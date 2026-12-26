@@ -1,0 +1,68 @@
+<html><head><meta charset="utf-8"><title>FreeREG • hannah angel baptism warwickshire salford priors 1771 03 29</title></head><body>
+<table>
+<caption>Baptism entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Salford Priors</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>St Matthew</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Other Transcript</a></td>
+</tr>
+<tr>
+<td>Baptism date</td>
+<td>29 Mar 1771</td>
+</tr>
+<tr>
+<td>Person forename</td>
+<td>Hannah</td>
+</tr>
+<tr>
+<td>Person sex</td>
+<td>F</td>
+</tr>
+<tr>
+<td>Father forename</td>
+<td>John</td>
+</tr>
+<tr>
+<td>Mother forename</td>
+<td>Sarah</td>
+</tr>
+<tr>
+<td>Father surname</td>
+<td>ANGEL</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>Daniel Benedict</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>190</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

@@ -26,6 +26,10 @@ These are alternatives to test. The graph stores assessments on individual claim
 
 If only the father appears in 1759, leave the proposed mothers disputed. Record the outcome for each claim independently.
 
+## The 1787 marriage
+
+[County index entries](../investigations/st-matthew.md#the-marriage-to-find) could reflect a single wedding, separate weddings or a different couple. First read both names on one entry. Then test the groom against the Bidford father by residence, witnesses, occupation and subsequent records. A married couple called Harton and Sprage would still need that second check. Do not add Harton as a settled alias.
+
 ## Testing the 1840s household
 
 [Compare the two burials](../investigations/bidford-studley.md) with these possibilities.
