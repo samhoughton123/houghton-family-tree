@@ -1,5 +1,7 @@
 # Does the Weethley burial belong to George the needlemaker?
 
+[The five deaths at Arrow](weethley-arrow.md) · [Undated George at Coughton](executor-trades.md)
+
 26 December 2026 · [The two George deaths](george-hemming.md) · [The ages](studley-census.md) · [Father](claims/C205.md) · [Thomas in 1869](claims/C209.md)
 
 **There may be a child among the two deaths.** The [county index, H 12172](../../sources/archives/warwickshire/wcro-weethley-george.md) has a **George Houghton baptism and a George Houghton burial at Weethley in 1865**. Our previous comparison highlighted only the burial. The two entries might belong to one infant, two people, or an older person baptised late. Neither gives an age.

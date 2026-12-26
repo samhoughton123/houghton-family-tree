@@ -1,0 +1,4 @@
+Reference	Register	Coverage
+DR0009/10	Baptisms	1813–1872
+DR0361/01	Baptisms	1872–1915
+DR0009/09	Burials	1813–1894

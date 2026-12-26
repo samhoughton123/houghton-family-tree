@@ -1,0 +1,12 @@
+First person marked 1	Occupation as given	Birth county field
+James Ainge	Ag Lab	Not in county
+William Croft	Ag Lab	Not in county
+Chas Field	Farmer	WAR
+Henry Yerrow	Ag Lab	WAR
+Elizbeth Paxton		WAR
+Thomas Freer	Farmer	WAR
+Mary Reeve		WAR
+Thomas Paine	Ag Lab	Not in county
+William Dunn	Ag Lab	Not in county
+Thomas Fandey	Ag Lab	Not in county
+James Woods	Ag Lab	Not in county

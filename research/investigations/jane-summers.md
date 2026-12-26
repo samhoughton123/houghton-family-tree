@@ -1,5 +1,7 @@
 # Who married Jane Houghton at Salford Priors?
 
+[Testing the next generation at Littlewood Green](oliver-summers.md)
+
 [Test the bride against the Studley burial in 1890 and both James burials](summers-studley.md)
 
 26 December 2026 · [Marriage](claims/C210.md) · [Identity](claims/C211.md) · [Possible father](claims/C212.md) · [Settlement](slatter-settlement.md)

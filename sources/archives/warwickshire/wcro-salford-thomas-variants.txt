@@ -1,0 +1,8 @@
+Year	Place	Type	Name	PDF leaf
+1756	Hillmorton	Baptism	Thomas HOUTON	H 12282
+1756	Wellesbourne	Baptism	Thos HAUTEN	H 5033
+1757	Foleshill, St Laurence Part 1	Baptism	Thomas ORTON	O 970
+1759	Salford Priors	Baptism	Thomas HOUGHTON	H 12192
+1760	Corley	Baptism	Thomas OUGHTON	O 1241
+1761	Fillongley	Baptism	Thomas OUGHTON	O 1241
+1765	Coughton	Baptism	Thomas HORTON	H 11995

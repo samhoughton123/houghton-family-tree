@@ -10,6 +10,7 @@
 | [Genea-Musings · release notice for Ancestry collection 63053](ancestry-63053-locator.md) | [`ancestry-63053-locator`](ancestry-63053-locator.txt) | Context |
 | [Warwickshire • Ancestry collection numbers](ancestry-warwick-collections.md) | [`ancestry-warwick-collections`](ancestry-warwick-collections.txt) | Context |
 | [Worcestershire • collection numbers and titles](ancestry-worcester-collections.md) | [`ancestry-worcester-collections`](ancestry-worcester-collections.txt) | Context |
+| [Arrow · register images covering the 1878 burials](arrow-child-registers.md) | [`arrow-child-registers`](arrow-child-registers.txt) | Context |
 | [B409D · places relevant to the 1749 Jas Darling search](b409d-badsey-bidford.md) | [`b409d-badsey-bidford`](b409d-badsey-bidford.txt) | Context |
 | [County Asylums · Barnsley Hall Hospital in Bromsgrove](barnsley-opening.md) | [`barnsley-opening`](barnsley-opening.txt) | Context |
 | [Worcester BMSGH · Alderminster, St Mary and Holy Cross](bmsgh-alderminster.md) | [`bmsgh-alderminster`](bmsgh-alderminster.txt) | Context |
@@ -42,14 +43,18 @@
 | [Midland Ancestors · WARP666D · Kinwarton image set](ma-kinwarton-666.md) | [`ma-kinwarton-666`](ma-kinwarton-666.txt) | Context |
 | [Mary at Salford Priors · V987D monumental inscriptions check](mary-salford-v987d.md) | [`mary-salford-v987d`](mary-salford-v987d.txt) | Context |
 | [Mary at Salford Priors · V991D burials check](mary-salford-v991d.md) | [`mary-salford-v991d`](mary-salford-v991d.txt) | Context |
+| [Arrow · where to check the memorial wording](mi-arrow-i007d.md) | [`mi-arrow-i007d`](mi-arrow-i007d.txt) | Context |
 | [Midland Ancestors · Coventry apprentice index dates](midland-ancestors-apprentices.md) | [`midland-ancestors-apprentices`](midland-ancestors-apprentices.txt) | Context |
 | [Midland Ancestors · Worcestershire wills index dates](midland-ancestors-wills-dates.md) | [`midland-ancestors-wills-dates`](midland-ancestors-wills-dates.txt) | Context |
+| [Aston Cantlow · volume covering 1759](midland-aston-507.md) | [`midland-aston-507`](midland-aston-507.txt) | Context |
 | [Midland Ancestors • B409D location list](midland-b409d-coverage.md) | [`midland-b409d-coverage`](midland-b409d-coverage.txt) | [C031](../../research/claims.md#c031), [C032](../../research/claims.md#c032) |
 | [Worcestershire Marriage Index 1660–1837 · route to the unresolved 1693/94 entry](midland-b409d-finding.md) | [`midland-b409d-finding`](midland-b409d-finding.txt) | Context |
 | [Worcestershire Marriage Index • Salford and nearby parishes](midland-b409d-salford.md) | [`midland-b409d-salford`](midland-b409d-salford.txt) | Context |
 | [Midland Ancestors · B409D · Stratford, Alcester, Bidford and Yardley coverage](midland-b409d-stratford.md) | [`midland-b409d-stratford`](midland-b409d-stratford.txt) | Context |
 | [Worcestershire marriage index · Warwickshire places and the Alcester Quaker meeting](midland-b409d-studley.md) | [`midland-b409d-studley`](midland-b409d-studley.txt) | Context |
 | [Beaudesert · overlapping volumes around 1778](midland-beaudesert-650.md) | [`midland-beaudesert-650`](midland-beaudesert-650.txt) | Context |
+| [Coughton · Harold, Edgar and Dulcie register volumes](midland-coughton-1915.md) | [`midland-coughton-1915`](midland-coughton-1915.txt) | Context |
+| [Temple Grafton · two unindexed register volumes](midland-grafton-1266.md) | [`midland-grafton-1266`](midland-grafton-1266.txt) | Context |
 | [Midland Ancestors • Hartlebury St James, 1724–54](midland-hartlebury-1724-1754.md) | [`midland-hartlebury-1724-1754`](midland-hartlebury-1724-1754.txt) | [C027](../../research/claims.md#c027), [C169](../../research/claims.md#c169) |
 | [Midland Ancestors • Hartlebury St James transcript listing](midland-hartlebury-m182d.md) | [`midland-hartlebury-m182d`](midland-hartlebury-m182d.txt) | Context |
 | [Henley-in-Arden · volumes before 1813](midland-henley-1174.md) | [`midland-henley-1174`](midland-henley-1174.txt) | Context |
@@ -61,6 +66,9 @@
 | [Midland Ancestors · Mamble monument names for Nott, Blount and Throckmorton](midland-mamble-monuments-nott.md) | [`midland-mamble-monuments-nott`](midland-mamble-monuments-nott.txt) | Context |
 | [Phillips · Alcester and comparison of monumental inscriptions](midland-mi-phillips.md) | [`midland-mi-phillips`](midland-mi-phillips.txt) | Context |
 | [Salford Priors · WARP1264D parish register images](midland-salford.md) | [`midland-salford`](midland-salford.txt) | Context |
+| [Snitterfield · registers on either side of 1740](midland-snitterfield-1217.md) | [`midland-snitterfield-1217`](midland-snitterfield-1217.txt) | Context |
+| [Snitterfield · a separate transcription](midland-snitterfield-920.md) | [`midland-snitterfield-920`](midland-snitterfield-920.txt) | Context |
+| [Snitterfield · what the alternative index actually covers](midland-snitterfield-v989d.md) | [`midland-snitterfield-v989d`](midland-snitterfield-v989d.txt) | Context |
 | [Salford Priors · Stephens and Stevens monument locators](midland-stephens-salford.md) | [`midland-stephens-salford`](midland-stephens-salford.txt) | Context |
 | [Studley · parish registers to check for Jane and James](midland-studley-19c.md) | [`midland-studley-19c`](midland-studley-19c.txt) | Context |
 | [Midland Ancestors • Thos in Worcestershire marriages, 1751–73](midland-thos-1751-1773.md) | [`midland-thos-1751-1773`](midland-thos-1751-1773.txt) | Context |
@@ -77,12 +85,14 @@
 | [Midland Ancestors • Worcestershire marriage names in 1723](midland-worbmb-1723.md) | [`midland-worbmb-1723`](midland-worbmb-1723.txt) | [C031](../../research/claims.md#c031), [C032](../../research/claims.md#c032), [E021](../../research/events.md#e021) |
 | [Worcestershire • parish register guide](parishlists.md) | [`parishlists`](parishlists.pdf) | Context |
 | [Salford and Coughton • catalogue checks](salford-archive-checks.md) | [`salford-archive-checks`](salford-archive-checks.txt) | Context |
+| [Richard Seymour · a caution on gaps in his journals](seymour-journal-coverage.md) | [`seymour-journal-coverage`](seymour-journal-coverage.txt) | Context |
 | [Alcester registration district • what is included?](ukbmd-alcester-district.md) | [`ukbmd-alcester-district`](ukbmd-alcester-district.txt) | [C211](../../research/claims.md#c211) |
 | [Where to look for Welford civil entries in 1842](ukbmd-stratford-welford.md) | [`ukbmd-stratford-welford`](ukbmd-stratford-welford.txt) | Context |
 | [Alcester Baptist membership outside town](vch-alcester-baptists.md) | [`vch-alcester-baptists`](vch-alcester-baptists.txt) | Context |
 | [Victoria County History • Bayton and the 1669 union](vch-bayton-registers.md) | [`vch-bayton-registers`](vch-bayton-registers.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
 | [Victoria County History · the 1683 inscription at Bayton](vch-bayton-tayler-bell.md) | [`vch-bayton-tayler-bell`](vch-bayton-tayler-bell.txt) | Context |
 | [The earlier spelling of Dunnington in Salford Priors](vch-donington-field.md) | [`vch-donington-field`](vch-donington-field.txt) | Context |
+| [Temple Grafton · condition of the early registers](vch-grafton-early.md) | [`vch-grafton-early`](vch-grafton-early.txt) | Context |
 | [Henley-in-Arden · chapel and missing marriage years](vch-henley-registers.md) | [`vch-henley-registers`](vch-henley-registers.txt) | Context |
 | [Victoria County History · Kidderminster St Mary and All Saints](vch-kidderminster-book-v.md) | [`vch-kidderminster-book-v`](vch-kidderminster-book-v.txt) | Context |
 | [Victoria County History • Mamble registers](vch-mamble-registers.md) | [`vch-mamble-registers`](vch-mamble-registers.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |

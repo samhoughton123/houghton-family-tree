@@ -1,0 +1,6 @@
+Year	Surname	Given name	Place	SurnamesH.pdf leaf
+1878	HOUGHTON	Alice	Arrow, Holy Trinity MIs	2757
+1878	HOUGHTON	Fanny	Arrow, Holy Trinity MIs	2759
+1878	HOUGHTON	George	Arrow, Holy Trinity MIs	2759
+1878	HOUGHTON	Kate	Arrow, Holy Trinity MIs	2761
+1878	HOUGHTON	Sarah	Arrow, Holy Trinity MIs	2762

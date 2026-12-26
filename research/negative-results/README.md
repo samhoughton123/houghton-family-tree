@@ -134,3 +134,7 @@ The [1842 Welford comparison](../investigations/welford-george.md) leaves two po
 [Thirty Houghton sheets, 1865–71](../investigations/george-probate.md) were screened with OCR. George’s 1866 grant and Thomas’s 1869 administration each identify a different man. No local grant established for either target. Try variant surnames, later grant years and manual review at section boundaries. [Sambourne in 1858–66](../investigations/sambourne-eliza.md) produced no selected Houghton range. Check Sambourn and other abodes.
 
 [Studley baptisms, 1853–81, and thirteen Summers calendar sheets](../investigations/summers-studley.md) leave the proposed children unproved. Check other parishes, denominations, Sumner variants and the actual 1880–86 marriage fathers. [The Welford portion of HO107/1126](../investigations/amelia-sanford.md) covers only part of the parish. Search the Gloucestershire side before excluding candidates.
+
+### 26 December 2026 · Register copies and calendar limits
+
+[None of 14 exact name pairs reappeared elsewhere in the same year](../investigations/salford-copies.md). Temple Grafton coverage is missing. [Weaver OCR in six sheets](../investigations/executor-trades.md) and [Coldcomfort and Arrow searches](../investigations/arrow-soldiers.md) do not identify a grant. See the case files for year ranges. Search other records or spellings before repeating.

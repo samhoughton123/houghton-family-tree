@@ -1,0 +1,4 @@
+Reference	Record type	Range or description
+DR0063/02	Baptisms and burials	1757–1812, explicitly unindexed
+DR0201/01	Baptisms, marriages and burials	17th and 18th centuries, explicitly unindexed
+DR0063/01	Marriages	1754–1812

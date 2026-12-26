@@ -217,6 +217,16 @@ Houghton appears in the St Matthew’s inscription list twice over, among the su
 
 **Read the evidence** · [Masons at St Matthew’s](sources/archives/warwickshire/hunimex-houghton-masons.md) · [Henry in 1841](sources/census/wap-1126-wilkes.md) · [Henry and Job](research/investigations/job-houghton.md)
 
+## Two shopkeepers with the same name
+
+**1855–1886 · Hunt End and Sambourne · Printed directories and probate calendars · F020**
+
+When Eliza Houghton died in 1867, one of her executors was John Weaver, a grocer at Hunt End. Twelve years earlier a directory listed two John Weavers there as shopkeepers. The compiler called them senior and junior. Eliza’s other executor was a grocer named William Wright. In 1886 a grocer of that name left a will proved by his son, also William, who worked as an engine driver at Hunt End.
+
+**Worth checking.** Eliza’s beneficiaries might reveal how she knew these men. The grant itself gives no kinship.
+
+**Read the evidence** · [Billing, p. 364](sources/printed/parishes/billing-hunt-end-1855.md) · [Eliza’s grant](sources/probate/calendars/probate-houghton-1867-3163.md) · [William’s grant](sources/probate/calendars/probate-wright-1886-7149.md) · [Comparison](research/investigations/executor-trades.md)
+
 ## Add a story
 
 Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
@@ -224,7 +234,7 @@ Give each new story the next unused F-number and a short heading. Insert it abov
 ~~~~text
 ## A short title
 
-**Year or period · Place · Source type · F020**
+**Year or period · Place · Source type · F021**
 
 Tell the story in a few sentences. Link each person to their profile if one exists.
 

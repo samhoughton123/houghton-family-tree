@@ -1,5 +1,7 @@
 # Where the Houghton research stands
 
+[All 14 Salford baptisms checked](research/investigations/salford-copies.md) · No same-year full-name duplicate in the county index. [Five Arrow burials in 1878](research/investigations/weethley-arrow.md) give a way to test the Weethley household. [Oliver Summers’s parents](research/investigations/oliver-summers.md) are named, but his link to Jane is open. [Two men named John Weaver](research/investigations/executor-trades.md) complicate Eliza’s will.
+
 **New tests** · [Weethley has a George baptism as well as a burial in 1865](research/investigations/george-probate.md). The 1866 probate grant belongs to a man who died in 1863. [Jane Summers’s Studley burial in 1890](research/investigations/summers-studley.md) could distinguish two Janes. [Henley may supply Sarah’s name in 1773](research/investigations/henley-wootton.md). No identity has been merged on these results.
 
 **George and Jane** · [George’s trade and age](research/investigations/studley-census.md) favour the Studley groom. His 1841 age conflicts with both the baptism and the possible death. [Jane likely married James Summers](research/investigations/jane-summers.md) in 1853. Her identity as the Bidford child and her link to Thomas, 45, are weak. [A marriage in 1815](research/investigations/studley-marriage.md) needs a bride and parish.

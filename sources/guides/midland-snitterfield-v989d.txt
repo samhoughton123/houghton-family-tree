@@ -1,0 +1,10 @@
+PDF and leaf	Name or location	Year	Place or observation
+V989DBaptisms 5	Snitterfield, WAR	1561–1812	Coverage guide
+H 1134	John HANCORN	1759	Snitterfield
+H 4258	John HEWENS	1759	Snitterfield
+H 7109	Frances HORTON	1736	Snitterfield
+H 7133	Mary HORTON	1737	Snitterfield
+H 7122	John HORTON	1738	Snitterfield
+H 7106	Elizabeth HORTON	1810	Snitterfield
+H 7144	Sarah HORTON	1809	Snitterfield
+H 2917	Tho[ma]s HAUTEN	1756	Wellesbourne and Wellsbourne, WAR

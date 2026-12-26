@@ -71,3 +71,11 @@
 | [Summers · 1891 probate calendar, printed page 518](probate-summers-1891-6958.md) | [`probate-summers-1891-6958`](probate-summers-1891-6958.pdf) | Context |
 | [Summers · 1892 probate calendar, printed page 226](probate-summers-1892-2338.md) | [`probate-summers-1892-2338`](probate-summers-1892-2338.pdf) | Context |
 | [Summers · 1893 probate calendar, printed page 206](probate-summers-1893-2131.md) | [`probate-summers-1893-2131`](probate-summers-1893-2131.pdf) | Context |
+| [Oliver Summers · Studley, probate calendar 1937, printed page 642](probate-summers-1937-4054.md) | [`probate-summers-1937-4054`](probate-summers-1937-4054.pdf) | Context |
+| [Weaver • 1888 probate calendar, sheet 6702](probate-weaver-1888-6702.md) | [`probate-weaver-1888-6702`](probate-weaver-1888-6702.pdf) | Context |
+| [Weaver • 1888 probate calendar, sheet 6703](probate-weaver-1888-6703.md) | [`probate-weaver-1888-6703`](probate-weaver-1888-6703.pdf) | Context |
+| [Weaver • 1888 probate calendar, sheet 6704](probate-weaver-1888-6704.md) | [`probate-weaver-1888-6704`](probate-weaver-1888-6704.pdf) | Context |
+| [Weaver • 1889 probate calendar, sheet 6387](probate-weaver-1889-6387.md) | [`probate-weaver-1889-6387`](probate-weaver-1889-6387.pdf) | Context |
+| [Weaver • 1889 probate calendar, sheet 6388](probate-weaver-1889-6388.md) | [`probate-weaver-1889-6388`](probate-weaver-1889-6388.pdf) | Context |
+| [Weaver • 1889 probate calendar, sheet 6389](probate-weaver-1889-6389.md) | [`probate-weaver-1889-6389`](probate-weaver-1889-6389.pdf) | Context |
+| [Wright • 1886 probate calendar, sheet 7149](probate-wright-1886-7149.md) | [`probate-wright-1886-7149`](probate-wright-1886-7149.pdf) | Context |

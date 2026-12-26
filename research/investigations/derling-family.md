@@ -1,5 +1,7 @@
 # Was Mary Darling, baptised in 1720, the bride at Coughton?
 
+[Why the two Mary entries could represent one baptism](salford-copies.md) · 80 of 85 Great Alne entries in the later comparison period also occur at Kinwarton.
+
 **26 December follow-up.** The [Badsey sequence](../../sources/archives/worcestershire/badsey-derling-1750.md) places Edward’s January entry in **1750/51**. The [surviving marriage list](../../sources/archives/worcestershire/badsey-marriage-gap.md) jumps from 1748 to 1751. [See the comparison](fladbury-ipsley.md).
 
 26 December 2026 · [The 1748 licence](coughton-licence-1748.md) · [The 1759 baptism](st-matthew.md) · [Identity question C165](claims/C165.md)

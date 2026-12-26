@@ -2,7 +2,8 @@
 
 [Next steps](../NEXT_STEPS.md) · [Template](TEMPLATE.md) · [Log](../research/log.md)
 
-- **Latest** · [26 December 2026 · The two George deaths, Jane and the Henley register](2026-12-26-20.md)
+- **Latest** · [26 December 2026 · Parish copies, Arrow children and Eliza’s executors](2026-12-26-21.md)
+- [26 December 2026 · The two George deaths, Jane and the Henley register](2026-12-26-20.md)
 - [26 December 2026 · George, Jane and the other possible children](2026-12-26-19.md)
 - [26 December 2026 · Tomms Town, the two Georges and the Arrow banns](2026-12-26-18.md)
 - [26 December 2026 · Anne Harburn, the competing brides and surviving households](2026-12-26-17.md)

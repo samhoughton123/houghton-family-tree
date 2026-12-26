@@ -1,5 +1,7 @@
 # Could the Jane Summers buried at Studley be the 1853 bride?
 
+[The two Olivers of Littlewood Green](oliver-summers.md)
+
 26 December 2026 · [The proposed marriage](jane-summers.md) · [Bride’s identity](claims/C211.md) · [Possible father](claims/C212.md)
 
 **Studley has a Jane Summers burial in 1890 and two James Summers burials, in 1887 and 1892.** All three belong on the same register request. The [county index](../../sources/archives/warwickshire/wcro-summers-studley.md) gives neither ages nor relationships. A matching burial age, address and family informant could distinguish the two Janes in 1841. Nothing here establishes either burial as a spouse or a daughter of Thomas.

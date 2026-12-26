@@ -12,12 +12,14 @@
 | [Exhall and Wixford · Richard Horton and the James children](hunimex-exhall-baptisms.md) | [`hunimex-exhall-baptisms`](hunimex-exhall-baptisms.txt) | Context |
 | [Exhall and Wixford · Thomas Horton and other marriages involving a Hunt witness](hunimex-exhall-marriages.md) | [`hunimex-exhall-marriages`](hunimex-exhall-marriages.txt) | Context |
 | [St Matthew’s, Salford Priors • two uses of Houghton in the inscription list](hunimex-houghton-masons.md) | [`hunimex-houghton-masons`](hunimex-houghton-masons.txt) | Context |
+| [Studley · initials and pages of Summers memorials](hunimex-studley-summers.md) | [`hunimex-studley-summers`](hunimex-studley-summers.txt) | Context |
 | [Warwickshire monumental inscription list · Alcester](hunt-mi-alcester.md) | [`hunt-mi-alcester`](hunt-mi-alcester.txt) | Context |
 | [Warwickshire monumental inscription list · Great Alne, Haselor and Kinwarton](hunt-mi-alne.md) | [`hunt-mi-alne`](hunt-mi-alne.txt) | Context |
 | [Warwickshire monumental inscription list · Bidford-on-Avon](hunt-mi-bidford.md) | [`hunt-mi-bidford`](hunt-mi-bidford.txt) | Context |
 | [Bidford · Houghton names on I033 pages 10 and 40](hunt-mi-bidford-houghton.md) | [`hunt-mi-bidford-houghton`](hunt-mi-bidford-houghton.txt) | Context |
 | [Warwickshire monumental inscription list · Exhall near Alcester, Wixford and Temple Grafton](hunt-mi-exhall.md) | [`hunt-mi-exhall`](hunt-mi-exhall.txt) | Context |
 | [Warwickshire monumental inscription list · Salford Priors](hunt-mi-salford.md) | [`hunt-mi-salford`](hunt-mi-salford.txt) | Context |
+| [IWM · Oliver Summers of Studley, soldier 1678](iwm-oliver-summers.md) | [`iwm-oliver-summers`](iwm-oliver-summers.txt) | Context |
 | [Midland Ancestors · Dunchurch · Transcription · CM082D](ma-cm082d.md) | [`ma-cm082d`](ma-cm082d.txt) | Context |
 | [Midland Ancestors · Aston Cantlow · Transcription · D016D](ma-d016d.md) | [`ma-d016d`](ma-d016d.txt) | Context |
 | [Midland Ancestors · Bidford monumental inscriptions · I033D](ma-i033d.md) | [`ma-i033d`](ma-i033d.txt) | Context |
@@ -26,7 +28,11 @@
 | [Midland Ancestors · Alcester · Parish register images · WARP1251-2D](ma-warp1251-2d.md) | [`ma-warp1251-2d`](ma-warp1251-2d.txt) | Context |
 | [Midland Ancestors · Dunchurch · Images · WARP1254D](ma-warp1254d.md) | [`ma-warp1254d`](ma-warp1254d.txt) | Context |
 | [Midland Ancestors · Aston Cantlow · Images · WARP507D](ma-warp507d.md) | [`ma-warp507d`](ma-warp507d.txt) | Context |
+| [Five Houghtons · Arrow Holy Trinity in the 1878 memorial index](mi-arrow-five-1878.md) | [`mi-arrow-five-1878`](mi-arrow-five-1878.txt) | Context |
+| [Arrow Holy Trinity • two Houghton names in the war listings](mi-arrow-war.md) | [`mi-arrow-war`](mi-arrow-war.txt) | Context |
 | [Midland Ancestors · Bidford memorial index · Charles, Elizabeth, William, Eleanor and Louisa](mi-bidford-charles.md) | [`mi-bidford-charles`](mi-bidford-charles.txt) | Context |
+| [Coughton • names on pages 14 and 24](mi-coughton-pages.md) | [`mi-coughton-pages`](mi-coughton-pages.txt) | Context |
+| [Coughton • Wright and Houghton memorials](mi-coughton-wright.md) | [`mi-coughton-wright`](mi-coughton-wright.txt) | Context |
 | [Salford Priors · Haywood memorial leads](mi-haywood-salford.md) | [`mi-haywood-salford`](mi-haywood-salford.txt) | Context |
 | [Monumental inscription index · Salford Priors and Bidford](mi-salford-bidford.md) | [`mi-salford-bidford`](mi-salford-bidford.txt) | Context |
 | [Salford Priors · Slatter memorial index entries](mi-slatter-salford.md) | [`mi-slatter-salford`](mi-slatter-salford.txt) | Context |
@@ -34,6 +40,8 @@
 | [Midland Ancestors burial index · Alveston 1803](midland-alveston-1803.md) | [`midland-alveston-1803`](midland-alveston-1803.txt) | Context |
 | [Midland Ancestors · Thomas burial checks around the disputed dates](midland-thomas-burials-1772.md) | [`midland-thomas-burials-1772`](midland-thomas-burials-1772.txt) | Context |
 | [Warwickshire freeholders’ poll · October 1774 · printed 1775](poll-1774-warwickshire.md) | [`poll-1774-warwickshire`](poll-1774-warwickshire.txt) | Context |
+| [Remember The Fallen · Sergeant Oliver Summers](rtf-oliver-summers.md) | [`rtf-oliver-summers`](rtf-oliver-summers.txt) | Context |
+| [Redditch Secondary School · First World War memorial](rtf-redditch-school.md) | [`rtf-redditch-school`](rtf-redditch-school.txt) | Context |
 | [Shakespeare Birthplace Trust · Stratford Borough Workhouse · 1819–34 surname checks](sbt-borough-workhouse.md) | [`sbt-borough-workhouse`](sbt-borough-workhouse.txt) | Context |
 | [Stratford · 1765 household list surname checks](sbt-derling-1765.md) | [`sbt-derling-1765`](sbt-derling-1765.txt) | Context |
 | [Arrow in the Victoria County History](vch-arrow.md) | [`vch-arrow`](vch-arrow.txt) | Context |
@@ -72,6 +80,7 @@
 | [Warwickshire parish index · Round and Stephens · Arrow and namesakes](wcro-arrow-round-stephens.md) | [`wcro-arrow-round-stephens`](wcro-arrow-round-stephens.txt) | Context |
 | [Arrow • 1756 and comparisons in 1754, 1755 and 1761](wcro-arrow-salford-banns.md) | [`wcro-arrow-salford-banns`](wcro-arrow-salford-banns.txt) | [C025](../../../research/claims.md#c025) |
 | [Arrow • Stephens, Stevens and the Huband marriage](wcro-arrow-stevens.md) | [`wcro-arrow-stevens`](wcro-arrow-stevens.txt) | Context |
+| [Arrow • Frank and Oliver in the baptism index](wcro-arrow-war.md) | [`wcro-arrow-war`](wcro-arrow-war.txt) | Context |
 | [Banns and marriage index coverage around Salford Priors, 1786–88](wcro-banns-1787.md) | [`wcro-banns-1787`](wcro-banns-1787.txt) | [C019](../../../research/claims.md#c019) |
 | [Ann Harban and Ann Harbourn • Barston](wcro-barston-harban.md) | [`wcro-barston-harban`](wcro-barston-harban.txt) | Context |
 | [WCRO · CR2028/box 47/3/3a-d · Settlement of the Barton estate at Bidford](wcro-barton-1789.md) | [`wcro-barton-1789`](wcro-barton-1789.txt) | Context |
@@ -80,6 +89,8 @@
 | [Warwickshire · receipts for the wife’s portion](wcro-blount-receipts-1723.md) | [`wcro-blount-receipts-1723`](wcro-blount-receipts-1723.txt) | Context |
 | [Warwickshire · Blount and Throckmorton marriage settlement](wcro-blount-settlement-1722.md) | [`wcro-blount-settlement-1722`](wcro-blount-settlement-1722.txt) | Context |
 | [Warwickshire parish index · two Thomas baptisms and two Nancy marriages](wcro-bmb-adult-thomas.md) | [`wcro-bmb-adult-thomas`](wcro-bmb-adult-thomas.txt) | Context |
+| [Warwickshire parish index · Arrow · 19 burial entries found in the 1878 index](wcro-bmb-arrow-burials-1878.md) | [`wcro-bmb-arrow-burials-1878`](wcro-bmb-arrow-burials-1878.txt) | Context |
+| [Warwickshire parish index · Arrow · Houghton and Horton, 1855–82, with Sarah and Job comparisons](wcro-bmb-arrow-weethley.md) | [`wcro-bmb-arrow-weethley`](wcro-bmb-arrow-weethley.txt) | Context |
 | [Warwickshire parish index · Aston Cantlow marriages and local Horton entries](wcro-bmb-aston-horton.md) | [`wcro-bmb-aston-horton`](wcro-bmb-aston-horton.txt) | Context |
 | [Midland Ancestors · Bidford banns and marriages · 1819–36](wcro-bmb-bidford-banns.md) | [`wcro-bmb-bidford-banns`](wcro-bmb-bidford-banns.txt) | Context |
 | [Warwickshire parish index · Two other surname variants](wcro-bmb-brailes-ufton.md) | [`wcro-bmb-brailes-ufton`](wcro-bmb-brailes-ufton.txt) | Context |
@@ -104,6 +115,7 @@
 | [Warwickshire parish index · Studley and neighbouring families](wcro-bmb-studley-comparison.md) | [`wcro-bmb-studley-comparison`](wcro-bmb-studley-comparison.txt) | [C209](../../../research/claims.md#c209), [E129](../../../research/events.md#e129) |
 | [Warwickshire parish index · Selected Thomas marriage and banns alternatives](wcro-bmb-studley-grooms.md) | [`wcro-bmb-studley-grooms`](wcro-bmb-studley-grooms.txt) | Context |
 | [Warwickshire parish index · Judith and the four Tredgolds at Binton](wcro-bmb-treadgold-rose.md) | [`wcro-bmb-treadgold-rose`](wcro-bmb-treadgold-rose.txt) | Context |
+| [Warwickshire parish index · Weethley · all entries located from 1860 to 1870](wcro-bmb-weethley-1860s.md) | [`wcro-bmb-weethley-1860s`](wcro-bmb-weethley-1860s.txt) | Context |
 | [Warwickshire parish index · William Houghton in the 1760s and 1770s](wcro-bmb-william-1773.md) | [`wcro-bmb-william-1773`](wcro-bmb-william-1773.txt) | Context |
 | [Tenants on Throckmorton lands · comparing 1746 and 1754](wcro-colclough-1754.md) | [`wcro-colclough-1754`](wcro-colclough-1754.txt) | Context |
 | [James Cope • two possible baptisms and nearby households](wcro-cope-salford.md) | [`wcro-cope-salford`](wcro-cope-salford.txt) | Context |
@@ -241,11 +253,13 @@
 | [Dunchurch · DR0423/8 · Register of burials · 1813-1884](wcro-dr0423-8.md) | [`wcro-dr0423-8`](wcro-dr0423-8.html.txt) | Context |
 | [Bidford · DR0602/13 · Register of banns · 1824-1853](wcro-dr0602-13.md) | [`wcro-dr0602-13`](wcro-dr0602-13.html.txt) | Context |
 | [Bidford · DR0602/3 · Register of marriages · 1837-1895](wcro-dr0602-3.md) | [`wcro-dr0602-3`](wcro-dr0602-3.html.txt) | Context |
+| [From Studley to Coughton? Harold, Edgar and Dulcie](wcro-dulcie-coughton.md) | [`wcro-dulcie-coughton`](wcro-dulcie-coughton.txt) | Context |
 | [Dunnington • John Huband alias Hibbett](wcro-dunnington-hibbett.md) | [`wcro-dunnington-hibbett`](wcro-dunnington-hibbett.txt) | Context |
 | [Warwickshire parish index · Elisha and Leonard from Arrow to Quinton](wcro-elisha-comparison.md) | [`wcro-elisha-comparison`](wcro-elisha-comparison.txt) | Context |
 | [Three Esther or Hester baptisms and a second district](wcro-ester-tanworth.md) | [`wcro-ester-tanworth`](wcro-ester-tanworth.txt) | Context |
 | [Midland Ancestors · Mary Falknor and the witnesses at Bidford](wcro-falkner-jeremiah.md) | [`wcro-falkner-jeremiah`](wcro-falkner-jeremiah.txt) | Context |
 | [Warwickshire parish index · Ferdinando in Alcester, Salford Priors and Arrow](wcro-ferdinando-stephens.md) | [`wcro-ferdinando-stephens`](wcro-ferdinando-stephens.txt) | Context |
+| [Weethley and Bidford · Freer and Farr correspondence](wcro-freer-letters.md) | [`wcro-freer-letters`](wcro-freer-letters.txt) | Context |
 | [George • comparing the Salford baptisms with other Warwickshire name lines](wcro-george-marriages.md) | [`wcro-george-marriages`](wcro-george-marriages.txt) | Context |
 | [Harbon variants • baptism alternatives for Anne and Richard](wcro-harbon-baptisms.md) | [`wcro-harbon-baptisms`](wcro-harbon-baptisms.txt) | [C202](../../../research/claims.md#c202) |
 | [Richard Harborn and Thomas Harbone • St Matthew’s, Salford](wcro-harborn-salford.md) | [`wcro-harborn-salford`](wcro-harborn-salford.txt) | [C202](../../../research/claims.md#c202) |
@@ -284,6 +298,7 @@
 | [North Littleton · Roger Partridge to Thomas Johns](wcro-littleton-partridge.md) | [`wcro-littleton-partridge`](wcro-littleton-partridge.txt) | Context |
 | [Warwickshire parish index · Mary and the Salford Priors burials](wcro-mary-burials.md) | [`wcro-mary-burials`](wcro-mary-burials.txt) | Context |
 | [St Matthew’s • Milward, Millward and the 1835 marriage names](wcro-milward-household.md) | [`wcro-milward-household`](wcro-milward-household.txt) | Context |
+| [Studley · who married Oliver and Emilia?](wcro-oliver-brides.md) | [`wcro-oliver-brides`](wcro-oliver-brides.txt) | Context |
 | [Wootton Wawen, Coughton, Spernall and neighbouring parishes](wcro-oversley-check.md) | [`wcro-oversley-check`](wcro-oversley-check.txt) | [C027](../../../research/claims.md#c027), [C169](../../../research/claims.md#c169), [C173](../../../research/claims.md#c173), [E104](../../../research/events.md#e104) |
 | [Warwickshire parish index · The Phillips names around Studley and Coughton](wcro-phillips-studley.md) | [`wcro-phillips-studley`](wcro-phillips-studley.txt) | Context |
 | [WCRO · probate and deeds catalogue search audit](wcro-probate-search.md) | [`wcro-probate-search`](wcro-probate-search.txt) | Context |
@@ -313,27 +328,35 @@
 | [WCRO catalogue search • Rachel Houghton](wcro-query-rachelhoughton.md) | [`wcro-query-rachelhoughton`](wcro-query-rachelhoughton.txt) | Context |
 | [Warwickshire parish index · Quinton and Alveston · Harbeurn and other spellings](wcro-quinton-harbeurn.md) | [`wcro-quinton-harbeurn`](wcro-quinton-harbeurn.txt) | Context |
 | [St Matthew’s • Houghton names around the 1759 baptism](wcro-salford-1748-72.md) | [`wcro-salford-1748-72`](wcro-salford-1748-72.txt) | Context |
+| [The 14 baptisms at Salford in 1759 · search for parallel entries](wcro-salford-1759-other-places.md) | [`wcro-salford-1759-other-places`](wcro-salford-1759-other-places.txt) | Context |
 | [St Matthew’s • the six indexed baptisms in 1761–62](wcro-salford-1761-62.md) | [`wcro-salford-1761-62`](wcro-salford-1761-62.txt) | Context |
 | [St Matthew’s • all 1853 marriage and banns names](wcro-salford-1853.md) | [`wcro-salford-1853`](wcro-salford-1853.txt) | [C210](../../../research/claims.md#c210), [C211](../../../research/claims.md#c211), [E131](../../../research/events.md#e131) |
 | [Warwickshire name index · Salford Priors · the Angel household](wcro-salford-angel.md) | [`wcro-salford-angel`](wcro-salford-angel.txt) | [C059](../../../research/claims.md#c059), [C174](../../../research/claims.md#c174), [C175](../../../research/claims.md#c175) |
+| [Ann or Anne Houghton in three parishes · 1735–36](wcro-salford-anne-control.md) | [`wcro-salford-anne-control`](wcro-salford-anne-control.txt) | Context |
 | [Salford Priors • following the 1754–61 banns names](wcro-salford-banns-follow.md) | [`wcro-salford-banns-follow`](wcro-salford-banns-follow.txt) | Context |
 | [Warwickshire name index · Salford Priors · Adams, Bee, Baker and Houton](wcro-salford-bee.md) | [`wcro-salford-bee`](wcro-salford-bee.txt) | Context |
 | [St Matthew’s • baptism name counts](wcro-salford-counts.md) | [`wcro-salford-counts`](wcro-salford-counts.txt) | Context |
+| [Searching for a second parish copy of Salford baptisms](wcro-salford-cross-parish.md) | [`wcro-salford-cross-parish`](wcro-salford-cross-parish.txt) | Context |
 | [St Matthew’s • Houton and other early Salford Priors entries](wcro-salford-early.md) | [`wcro-salford-early`](wcro-salford-early.txt) | [C027](../../../research/claims.md#c027), [C166](../../../research/claims.md#c166), [C167](../../../research/claims.md#c167), [C168](../../../research/claims.md#c168), [C169](../../../research/claims.md#c169), [E099](../../../research/events.md#e099), [E100](../../../research/events.md#e100), [E101](../../../research/events.md#e101) |
 | [St Matthew’s • Howghton and Howton before 1693](wcro-salford-early-variants.md) | [`wcro-salford-early-variants`](wcro-salford-early-variants.txt) | Context |
 | [St Matthew’s • all George and Georg baptism lines in both windows](wcro-salford-george.md) | [`wcro-salford-george`](wcro-salford-george.txt) | Context |
 | [St Matthew’s • the Hibit and Hibbis name lines](wcro-salford-hibbit.md) | [`wcro-salford-hibbit`](wcro-salford-hibbit.txt) | Context |
+| [All Salford Houghton and Houton baptisms from 1728 to 1786 and the single exact forename comparison](wcro-salford-houghton-overlap.md) | [`wcro-salford-houghton-overlap`](wcro-salford-houghton-overlap.txt) | Context |
 | [St Matthew’s • household comparison from individual baptisms](wcro-salford-households.md) | [`wcro-salford-households`](wcro-salford-households.txt) | [C167](../../../research/claims.md#c167), [C168](../../../research/claims.md#c168) |
 | [Salford Priors • Hubran, Huborne, Hubourn, Huburn and Habourn](wcro-salford-hubourn.md) | [`wcro-salford-hubourn`](wcro-salford-hubourn.txt) | Context |
 | [Warwickshire parish index · Salford Priors marriage names, 1667, 1668 and 1670](wcro-salford-john-marriages.md) | [`wcro-salford-john-marriages`](wcro-salford-john-marriages.txt) | Context |
 | [Salford Priors • 1787 marriage name comparison](wcro-salford-marriage-check.md) | [`wcro-salford-marriage-check`](wcro-salford-marriage-check.txt) | [C019](../../../research/claims.md#c019), [E040](../../../research/events.md#e040) |
+| [Salford · full-name matches at nearby churches 1748–73](wcro-salford-nearby-names.md) | [`wcro-salford-nearby-names`](wcro-salford-nearby-names.txt) | Context |
+| [Corley, Fillongley and Foleshill · local Oughton and Orton comparisons](wcro-salford-oughton-control.md) | [`wcro-salford-oughton-control`](wcro-salford-oughton-control.txt) | Context |
 | [Salford Priors · Parish collection · PARISH OF ST MATTTHEW, SALFORD PRIORS](wcro-salford-parish.md) | [`wcro-salford-parish`](wcro-salford-parish.html.txt) | Context |
 | [St Matthew’s • two register checks, 1759 and 1858](wcro-salford-register-check.md) | [`wcro-salford-register-check`](wcro-salford-register-check.txt) | [C108](../../../research/claims.md#c108), [C109](../../../research/claims.md#c109), [E034](../../../research/events.md#e034) |
 | [Warwickshire parish index · Salford Priors and neighbouring parishes · Russell and Dolphin](wcro-salford-russell-dolphin.md) | [`wcro-salford-russell-dolphin`](wcro-salford-russell-dolphin.txt) | Context |
 | [Warwickshire parish index · Salford and Bidford comparisons](wcro-salford-stephens.md) | [`wcro-salford-stephens`](wcro-salford-stephens.txt) | Context |
+| [Thomas around 1759 · spelling and near matches](wcro-salford-thomas-variants.md) | [`wcro-salford-thomas-variants`](wcro-salford-thomas-variants.txt) | Context |
 | [St Matthew’s • how many lines are in the name index?](wcro-salford-years.md) | [`wcro-salford-years`](wcro-salford-years.txt) | Context |
 | [WCRO · CR1998/J/Box 39 · Coughton, Sambourn and Oversley deeds](wcro-sambourn-1727.md) | [`wcro-sambourn-1727`](wcro-sambourn-1727.txt) | Context |
 | [Sambourne · later poor expenditure](wcro-sambourne-overseers.md) | [`wcro-sambourne-overseers`](wcro-sambourne-overseers.txt) | Context |
+| [Richard Seymour · journals for the period of the Weethley baptisms](wcro-seymour-journals.md) | [`wcro-seymour-journals`](wcro-seymour-journals.txt) | Context |
 | [Warwickshire County Record Office · Collection guide · Papers relating to Dunnington, Salford Priors](wcro-slatter-dunnington.md) | [`wcro-slatter-dunnington`](wcro-slatter-dunnington.html.txt) | Context |
 | [Jonathan Slatter and Sarah Slatter · marriage settlement · 1 June 1853](wcro-slatter-settlement-1853.md) | [`wcro-slatter-settlement-1853`](wcro-slatter-settlement-1853.txt) | [C210](../../../research/claims.md#c210), [E131](../../../research/events.md#e131) |
 | [John Slatter · marriage settlements of 1810 and 1823](wcro-slatter-settlements-context.md) | [`wcro-slatter-settlements-context`](wcro-slatter-settlements-context.txt) | Context |
@@ -375,4 +398,5 @@
 | [Wootton Harborn candidates and a Beaudesert burial](wcro-wootton-harborn.md) | [`wcro-wootton-harborn`](wcro-wootton-harborn.txt) | Context |
 | [Warwickshire County Record Office · Z1114/60(SM) · Salford Priors (Dunnington Heath)](wcro-z1114-60-sm.md) | [`wcro-z1114-60-sm`](wcro-z1114-60-sm.html.txt) | Context |
 | [Warwickshire County Record Office · Z1114(SM & L) · WARWICKSHIRE: RECONSTRUCTED INCLOSURE AWARDS](wcro-z1114-reconstructions.md) | [`wcro-z1114-reconstructions`](wcro-z1114-reconstructions.html.txt) | Context |
+| [Studley Cross · O. and A. E. Summers](wmo-studley-cross.md) | [`wmo-studley-cross`](wmo-studley-cross.txt) | Context |
 | [Charlotte Treadgold · an 1846 marriage in Offenham](worbmb-charlotte-treadgold.md) | [`worbmb-charlotte-treadgold`](worbmb-charlotte-treadgold.txt) | Context |

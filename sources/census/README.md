@@ -67,6 +67,7 @@
 | [Warwickshire Ancestors Project · 1841 · Eliza Such and the Studley Haughtons](wap-1124-such.md) | [`wap-1124-such`](wap-1124-such.txt) | Context |
 | [1841 • Jane, James and the other needle makers](wap-1124-summers.md) | [`wap-1124-summers`](wap-1124-summers.txt) | [C211](../../research/claims.md#c211), [C212](../../research/claims.md#c212) |
 | [Studley • children aged ten to fourteen by occupation in 1841](wap-1124-trades.md) | [`wap-1124-trades`](wap-1124-trades.txt) | [C207](../../research/claims.md#c207) |
+| [Weethley in the 1841 census transcript](wap-1124-weethley.md) | [`wap-1124-weethley`](wap-1124-weethley.txt) | Context |
 | [Warwickshire Ancestors Project · HO107/1126 · 1841](wap-1126.md) | [`wap-1126`](wap-1126.txt) | [C014](../../research/claims.md#c014), [C015](../../research/claims.md#c015), [C016](../../research/claims.md#c016), [C112](../../research/claims.md#c112), [C113](../../research/claims.md#c113), [C116](../../research/claims.md#c116), [C117](../../research/claims.md#c117), [C118](../../research/claims.md#c118), [C119](../../research/claims.md#c119), [E084](../../research/events.md#e084) |
 | [Little Dorsington and Binton, 1841 · Sanford, Rose and Tredgold](wap-1126-amelia-judy.md) | [`wap-1126-amelia-judy`](wap-1126-amelia-judy.txt) | Context |
 | [Warwickshire Ancestors Project · 1841 · Arrow and Old Stratford · Cooper, Trowton and Houghton](wap-1126-arrow-waterside.md) | [`wap-1126-arrow-waterside`](wap-1126-arrow-waterside.txt) | Context |

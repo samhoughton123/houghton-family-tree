@@ -25,6 +25,7 @@
 | [Probate calendar search • Sambourne 1864](hmcts-sambourne-1864.md) | [`hmcts-sambourne-1864`](hmcts-sambourne-1864.txt) | Context |
 | [Probate calendar search • Sambourne 1865](hmcts-sambourne-1865.md) | [`hmcts-sambourne-1865`](hmcts-sambourne-1865.txt) | Context |
 | [Probate calendar search • Sambourne 1866](hmcts-sambourne-1866.md) | [`hmcts-sambourne-1866`](hmcts-sambourne-1866.txt) | Context |
+| [Oliver and Kathleen Summers · probate comparisons](hmcts-summers-comparison.md) | [`hmcts-summers-comparison`](hmcts-summers-comparison.txt) | Context |
 | [Probate search • cal1913](probate-search-cal1913.md) | [`probate-search-cal1913`](probate-search-cal1913.json) | Context |
 | [Probate search • cal1914](probate-search-cal1914.md) | [`probate-search-cal1914`](probate-search-cal1914.json) | Context |
 | [Probate search • cal1915](probate-search-cal1915.md) | [`probate-search-cal1915`](probate-search-cal1915.json) | Context |

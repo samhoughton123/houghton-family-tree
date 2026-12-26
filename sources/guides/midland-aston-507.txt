@@ -1,0 +1,3 @@
+Reference	Record type	Range or description
+DR0259/03	Baptisms, marriages and burials	1708–1812
+DR0259/05	Banns and marriages	1754–1812, listed as unindexed

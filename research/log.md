@@ -145,3 +145,9 @@ Compared the ages and work of 219 children with two census pieces and tested a p
 [Handover](../sessions/2026-12-26-20.md) · [George](investigations/george-probate.md) · [Eliza](investigations/sambourne-eliza.md) · [Jane](investigations/summers-studley.md) · [Welford](investigations/amelia-sanford.md) · [Henley](investigations/henley-wootton.md)
 
 Found a Weethley baptism in the burial year and checked two misleading probate dates. Preserved 43 complete calendar sheets across the Houghton and Summers searches. Added three burial targets in one Studley volume. Compared two baptism lists in the same ecclesiastical parish.
+
+## 26 December 2026 · Register copies, five burials and the two grocers
+
+[Handover](../sessions/2026-12-26-21.md) · [Salford](investigations/salford-copies.md) · [Arrow](investigations/weethley-arrow.md) · [Oliver Houghton](investigations/arrow-soldiers.md) · [Oliver Summers](investigations/oliver-summers.md) · [Eliza’s executors](investigations/executor-trades.md)
+
+Compared register overlap and index gaps, the 1878 child deaths, two military identities and namesakes in local shops. No ancestry changes.

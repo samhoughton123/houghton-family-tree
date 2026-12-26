@@ -1,0 +1,9 @@
+Surname	Name	Page
+SUMMERS	A.E.	42
+SUMMERS	A.G.	3
+SUMMERS	Alfred	31
+SUMMERS	Ellen (Nell)	73
+SUMMERS	Evelyn	65
+SUMMERS	Howard	73
+SUMMERS	Kathleen	65
+SUMMERS	O.	3

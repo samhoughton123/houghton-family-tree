@@ -1,0 +1,5 @@
+Reference	Record type	Range or description
+V920D	Baptisms	1561–1812
+V920D	Banns	1754–1797
+V920D	Marriages	1561–1812
+V920D	Burials	1562–1812

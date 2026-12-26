@@ -1,5 +1,7 @@
 # Could Henley’s register identify the unnamed Houghton at Wootton?
 
+[Exact Henley dates and a comparison with paired registers](salford-copies.md)
+
 26 December 2026 · [Salford Priors](q1.md) · [The Arrow groom](sambourn-arrow.md) · [William in 1773](fladbury-ipsley.md) · [Possible mothers](mary-or-ann.md)
 
 **Search for Sarah.** In 1773 the Wootton Wawen index lists two baptisms, **? Houghton** and **Wm Houghton**. The Henley-in-Arden index has **Sarah Houghton** that year. These places shared an ecclesiastical parish. The unread entry could be a second record of Sarah. A different household remains possible. Leave the question mark in place until the dates, parents and neighbouring rows can be compared.

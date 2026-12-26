@@ -1,5 +1,7 @@
 # Eliza Houghton of Sambourne and two grocers
 
+[Two John Weavers and an 1886 grant naming two William Wrights](executor-trades.md)
+
 26 December 2026 · [How this surfaced](george-probate.md) · [The Studley household](tomms-town.md) · [Earlier Sambourn families](sambourn-arrow.md)
 
 **Eliza was a widow. The calendar does not name her husband.** The [original calendar scan, Wills 1867 p. 99](../../sources/probate/calendars/probate-houghton-1867-3163.md) places her at the hamlet of Sambourne in Coughton parish at death on **16 March 1867**. Her will was proved at Birmingham on **12 June**, effects under £600. The [Alcester registration for Eliza, 60, 6d/374](../../sources/civil/bmd-eliza-george-1865-67.md) in the same quarter is a close candidate. If it is hers, birth would fall between 17 March 1806 and 16 March 1807 with an accurate age.

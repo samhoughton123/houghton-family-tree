@@ -42,7 +42,7 @@ add('research/questions.md')
 add('reports/salford/parents-1759.pdf')
 add('reports/salford/st-matthew-visit.pdf')
 add('reports/salford/st-matthew-visit.md')
-for (const name of ['george-probate', 'sambourne-eliza', 'henley-wootton', 'amelia-sanford', 'summers-studley',
+for (const name of ['executor-trades', 'weethley-arrow', 'arrow-soldiers', 'salford-copies', 'oliver-summers', 'george-probate', 'sambourne-eliza', 'henley-wootton', 'amelia-sanford', 'summers-studley',
   'welford-george', 'studley-census', 'jane-summers', 'slatter-settlement', 'job-houghton', 'studley-marriage',
   'esther-houghton', 'mary-burials', 'derling-probate', 'mamble-william', 'tomms-town', 'mary-or-ann', 'arrow-salford', 'round-stephens', 'wilkes-hill', 'george-hemming',
   'monk-jennings', 'woodchester', 'fladbury-ipsley', 'three-anns', 'cleeve-daniels', 'ann-phillips', 'edkins', 'rachel-dofin', 'monk-evidence',
@@ -64,7 +64,7 @@ for (const key of ['cleeve-prior-marriages', 'peck-grice-1896', 'worcester-dioce
   add(catalog[key].markdown)
 }
 // Keep the primary Studley and Arrow comparisons available without a connection.
-for (const name of ['george-probate', 'sambourne-eliza', 'henley-wootton', 'amelia-sanford', 'summers-studley',
+for (const name of ['executor-trades', 'weethley-arrow', 'arrow-soldiers', 'salford-copies', 'oliver-summers', 'george-probate', 'sambourne-eliza', 'henley-wootton', 'amelia-sanford', 'summers-studley',
   'welford-george', 'studley-census', 'jane-summers', 'slatter-settlement', 'job-houghton', 'studley-marriage',
   'esther-houghton', 'mary-burials', 'derling-probate', 'mamble-william', 'tomms-town', 'george-hemming', 'wilkes-hill', 'mary-or-ann', 'arrow-salford',
   'round-stephens', 'studley-younger', 'woodchester', 'fladbury-ipsley', 'monk-jennings']) {

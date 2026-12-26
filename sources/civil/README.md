@@ -28,6 +28,7 @@
 | [FreeBMD · Thomas B\*r\* · Alcester · 1838–40](bmd-alcester-thomas-b-1838.md) | [`bmd-alcester-thomas-b-1838`](bmd-alcester-thomas-b-1838.txt) | Context |
 | [FreeBMD • type=Births · surname=Houghton · eq=4 · sq=1 · start=1906 · districtid=428 · districtid=872 · districtid=743 · end=1906](bmd-allb.md) | [`bmd-allb`](bmd-allb.html.txt) | Context |
 | [FreeBMD · Ann Deason · Alcester · 1837](bmd-ann-deason-1837.md) | [`bmd-ann-deason-1837`](bmd-ann-deason-1837.txt) | Context |
+| [Alcester district · Houghton deaths in the last quarter of 1878 and two comparisons](bmd-arrow-1878.md) | [`bmd-arrow-1878`](bmd-arrow-1878.txt) | Context |
 | [FreeBMD · Aston · 1841 Q3 · volume 16, page 294](bmd-aston-1841-294.md) | [`bmd-aston-1841-294`](bmd-aston-1841-294.txt) | Context |
 | [FreeBMD · Births · George Houghton · 1860–1861 · Aston](bmd-aston-george.md) | [`bmd-aston-george`](bmd-aston-george.txt) | Context |
 | [FreeBMD · Births · Selina Houghton · 1849–1855](bmd-aston-selina.md) | [`bmd-aston-selina`](bmd-aston-selina.txt) | Context |

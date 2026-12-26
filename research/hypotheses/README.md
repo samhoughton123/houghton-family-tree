@@ -87,3 +87,7 @@ Test [Anne Harburn of Bidford](../investigations/arrow-witnesses.md) against thr
 ## A child in Weethley and an unnamed baptism in Wootton
 
 If [the Weethley burial](../investigations/george-probate.md) was an infant, its age could distinguish the 1865 death from the registration aged 39. An adult burial would require an address and occupation test. [Henley and Wootton](../investigations/henley-wootton.md) may record one child twice. Compare dates, parents and nearby entries before counting a second child or filling in a question mark.
+
+### One household or several at Arrow?
+
+[Five child deaths](../investigations/weethley-arrow.md) in one quarter have matching burial names. Shared surname and civil pages could reflect siblings, cousins or different families. The Weethley and Tanworth baptisms of Sarah compete. Compare ages, parents and homes, then check the inscription. [Later Arrow Houghtons](../investigations/arrow-soldiers.md) offer household tests without establishing continuity.
