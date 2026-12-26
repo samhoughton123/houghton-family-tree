@@ -142,3 +142,7 @@ The [1842 Welford comparison](../investigations/welford-george.md) leaves two po
 ### 26 December 2026 · Outside surname ranges
 
 [The 1858 grant and 32 additional pages](../investigations/calendar-gaps.md) demonstrate why HMCTS surname limits miss relevant headings. Local place and surname pairings within a page can also be false. No named George from Studley identified. [Marston](../investigations/marston-1822.md) coverage is sparse. [Daniel](../investigations/daniel-1763.md) lacks a secure replacement wedding. [Arrow’s report](../investigations/arrow-diphtheria.md) gives parish totals only.
+
+### 26 December 2026 · Birth dates, workhouse books and probate names
+
+[Joseph’s baptism](../investigations/joseph-age.md) gives no birth date. The five later examples cannot establish a typical delay for 1801. [The workhouse](../investigations/oversley-children.md) has a gap between the listed birth and admission books. [The additional calendar pages](../investigations/tomms-town-marys.md) identify Joseph of Cookhill but do not locate a local Mary grant. [The Stary search](../investigations/church-preen-kite.md) has no secure 1746 bride to pair with John.

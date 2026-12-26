@@ -95,3 +95,7 @@ If [the Weethley burial](../investigations/george-probate.md) was an infant, its
 ### Ann Daniel and the Eckington bailiff
 
 [Ann in 1763](../investigations/daniel-1763.md) might be a child, another adult or the bride of 1760. Only the last interpretation conflicts directly with C196 and C198. The [bailiff’s reported age](../investigations/eckington-bailiff.md) favours the man recorded as 45 in Studley under ordinary rounding. An age error lets the Bidford man back in. A third man remains possible. Check the wife independently of [the employer’s family](../investigations/calendar-gaps.md).
+
+### Joseph, two trades and a delayed baptism
+
+[The Bidford labourer](../investigations/pool-exhall.md) fits the Grafton family better than [the smith at Aston Cantlow](../investigations/cookhill-smith.md). To identify the 1801 child with the 1881 resident, test the original age and delayed baptism against [the local chronology](../investigations/joseph-age.md). For the children born at Oversley, preserve [two possible Fannys](../investigations/oversley-children.md) until the addresses and ages can be read.

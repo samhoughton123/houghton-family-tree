@@ -1,0 +1,16 @@
+PDF file	Page	Surname	Given names	Year	Event	Parish
+SurnamesP.pdf	5526	POOL	Ann	1796	Baptism	Bidford-on-Avon
+SurnamesH.pdf	12181	HOUGHTON	Joseph	1825	Banns	Bidford-on-Avon
+SurnamesH.pdf	12181	HOUGHTON	Joseph	1825	Banns	Bidford-on-Avon
+SurnamesP.pdf	5527	POOL	Ann	1825	Banns	Bidford-on-Avon
+SurnamesP.pdf	5527	POOL	Ann	1825	Banns	Bidford-on-Avon
+SurnamesH.pdf	12181	HOUGHTON	Joseph	1825	Marriage	Bidford-on-Avon
+SurnamesP.pdf	5527	POOL	Ann	1825	Marriage	Bidford-on-Avon
+SurnamesH.pdf	12161	HOUGHTON	Ann	1850	Burial	Exhall with Wixford (Alcester)
+SurnamesH.pdf	12182	HOUGHTON	Joshua	1863	Banns	Bidford-on-Avon
+SurnamesR.pdf	5319	RUSSEL	Sarah Ann	1863	Banns	Bidford-on-Avon
+SurnamesH.pdf	12182	HOUGHTON	Joshua	1863	Marriage	Bidford-on-Avon
+SurnamesR.pdf	5319	RUSSEL	Sarah Ann	1863	Marriage	Bidford-on-Avon
+SurnamesH.pdf	12181	HOUGHTON	Joseph	1882	Burial	Bidford-on-Avon
+SurnamesH.pdf	12191	HOUGHTON	Sarah Ann	1905	Burial	Bidford-on-Avon
+SurnamesH.pdf	12182	HOUGHTON	Joshua	1908	Burial	Bidford-on-Avon

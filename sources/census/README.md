@@ -33,6 +33,7 @@
 | [1851 • Thomas Houghton • Warwickshire](cen-1851-search-war-thomas.md) | [`cen-1851-search-war-thomas`](cen-1851-search-war-thomas.txt) | Context |
 | [1851 • George Houghton • Worcestershire](cen-1851-search-wor-george.md) | [`cen-1851-search-wor-george`](cen-1851-search-wor-george.txt) | Context |
 | [1851 • Thomas Houghton • Worcestershire](cen-1851-search-wor-thomas.md) | [`cen-1851-search-wor-thomas`](cen-1851-search-wor-thomas.txt) | Context |
+| [1851 · Mary Houghton · Worcestershire](cen-1851-wor-mary-studley.md) | [`cen-1851-wor-mary-studley`](cen-1851-wor-mary-studley.txt) | Context |
 | [FreeCEN · 1861 · Aston · Deritend William](cen-1861-deritend-william.md) | [`cen-1861-deritend-william`](cen-1861-deritend-william.txt) | Context |
 | [FreeCEN · 1861 · Eckington Thomas](cen-1861-eckington-thomas.md) | [`cen-1861-eckington-thomas`](cen-1861-eckington-thomas.txt) | Context |
 | [FreeCEN • Warwickshire 1861 • George Houghton variants](cen-1861-george-war-search.md) | [`cen-1861-george-war-search`](cen-1861-george-war-search.txt) | Context |
@@ -42,6 +43,8 @@
 | [FreeCEN · 1861 · Birmingham · Monk Lodger](cen-1861-monk-lodger.md) | [`cen-1861-monk-lodger`](cen-1861-monk-lodger.txt) | [C013](../../research/claims.md#c013), [C049](../../research/claims.md#c049), [C050](../../research/claims.md#c050), [C159](../../research/claims.md#c159), [C160](../../research/claims.md#c160), [C161](../../research/claims.md#c161), [C162](../../research/claims.md#c162), [E088](../../research/events.md#e088) |
 | [FreeCEN · 1861 · Snitterfield Maria](cen-1861-snitterfield-maria.md) | [`cen-1861-snitterfield-maria`](cen-1861-snitterfield-maria.txt) | Context |
 | [FreeCEN · 1861 · Stratford George](cen-1861-stratford-george.md) | [`cen-1861-stratford-george`](cen-1861-stratford-george.txt) | Context |
+| [1861 · Mary Houghton · Warwickshire](cen-1861-war-mary-studley.md) | [`cen-1861-war-mary-studley`](cen-1861-war-mary-studley.txt) | Context |
+| [1861 · Mary Houghton · Worcestershire](cen-1861-wor-mary-studley.md) | [`cen-1861-wor-mary-studley`](cen-1861-wor-mary-studley.txt) | Context |
 | [FreeCEN • Warwickshire 1871 • George Houghton variants](cen-1871-george-war-search.md) | [`cen-1871-george-war-search`](cen-1871-george-war-search.txt) | Context |
 | [FreeCEN · 1891 · Salford · Bell Inn](cen-1891-bell-inn.md) | [`cen-1891-bell-inn`](cen-1891-bell-inn.txt) | [C148](../../research/claims.md#c148), [E091](../../research/events.md#e091) |
 | [FreeCEN · 1891 · Birmingham · Other Robert](cen-1891-other-robert.md) | [`cen-1891-other-robert`](cen-1891-other-robert.txt) | [C011](../../research/claims.md#c011), [C012](../../research/claims.md#c012) |
@@ -65,6 +68,7 @@
 | [Studley • servants, the Craner household and the Hemming alternatives](wap-1124-hemming.md) | [`wap-1124-hemming`](wap-1124-hemming.txt) | Context |
 | [Ipsley · three groups of Summers names in 1841](wap-1124-ipsley-summers.md) | [`wap-1124-ipsley-summers`](wap-1124-ipsley-summers.txt) | Context |
 | [Studley • the households between Jane and Henry](wap-1124-jane-henry.md) | [`wap-1124-jane-henry`](wap-1124-jane-henry.txt) | Context |
+| [1841 · Marys in and around Studley](wap-1124-marys.md) | [`wap-1124-marys`](wap-1124-marys.txt) | Context |
 | [Studley • George and other young needle workers](wap-1124-needle-names.md) | [`wap-1124-needle-names`](wap-1124-needle-names.txt) | [C207](../../research/claims.md#c207) |
 | [Sambourn • two 1841 households to compare with the executors](wap-1124-sambourn-grocers.md) | [`wap-1124-sambourn-grocers`](wap-1124-sambourn-grocers.txt) | Context |
 | [Warwickshire Ancestors Project · 1841 · Eliza Such and the Studley Haughtons](wap-1124-such.md) | [`wap-1124-such`](wap-1124-such.txt) | Context |
@@ -83,9 +87,12 @@
 | [Warwickshire Ancestors Project · HO107/1126 · 1841 · Aston and Exhall](wap-1126-horton.md) | [`wap-1126-horton`](wap-1126-horton.txt) | Context |
 | [Warwickshire Ancestors Project · two miller households in 1841](wap-1126-millers.md) | [`wap-1126-millers`](wap-1126-millers.txt) | Context |
 | [Warwickshire Ancestors Project · 1841 · Aston Cantlow and Arrow comparisons](wap-1126-nancey.md) | [`wap-1126-nancey`](wap-1126-nancey.txt) | Context |
+| [1841 · Emma and Harriet in two Houghton groups](wap-1126-pool.md) | [`wap-1126-pool`](wap-1126-pool.txt) | [C214](../../research/claims.md#c214) |
 | [1841 • two farmers named John Slatter](wap-1126-slatters.md) | [`wap-1126-slatters`](wap-1126-slatters.txt) | Context |
 | [Warwickshire Ancestors Project · Bidford and Exhall, 1841](wap-1126-wilkes.md) | [`wap-1126-wilkes`](wap-1126-wilkes.txt) | Context |
 | [1841 • Hockly and Lady Lane, Tanworth](wap-1134-hockly.md) | [`wap-1134-hockly`](wap-1134-hockly.txt) | Context |
 | [1861 • the Alcester pieces](wap-1861-alcester-pieces.md) | [`wap-1861-alcester-pieces`](wap-1861-alcester-pieces.txt) | Context |
 | [Warwickshire • 1861 index status](wap-1861-check.md) | [`wap-1861-check`](wap-1861-check.txt) | Context |
 | [Welford and Binton in the 1861 census location index](wap-welford-1861.md) | [`wap-welford-1861`](wap-welford-1861.txt) | Context |
+| [1881 · Houghtons in Alcester Union Workhouse at Oversley](workhouse-alcester-1881.md) | [`workhouse-alcester-1881`](workhouse-alcester-1881.txt) | [C214](../../research/claims.md#c214), [E067](../../research/events.md#e067) |
+| [1861 · limited return of long-term workhouse residents](workhouse-alcester-long-1861.md) | [`workhouse-alcester-long-1861`](workhouse-alcester-long-1861.txt) | Context |

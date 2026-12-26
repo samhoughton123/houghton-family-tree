@@ -1,5 +1,7 @@
 # Did the Bidford parents move to Studley?
 
+[Joseph’s census age](joseph-age.md) · [The 1825 bride and Grafton children](pool-exhall.md)
+
 [1831 Bidford census locator and age comparisons](adult-thomas.md) · [Another couple at Bidford](george-eleanor.md)
 
 **26 December 2026** · [Thomas and Mary](q2.md) · [Salford Priors](q1.md) · [Decision history](../decisions/history.md)

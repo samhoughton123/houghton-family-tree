@@ -1,0 +1,7 @@
+PDF file	Page	Surname	Given names	Year	Event	Parish
+SurnamesO.pdf	1290	OUTON	James	1771	Baptism	Bidford-on-Avon
+SurnamesO.pdf	1232	OUGHTON	John	1775	Marriage	Bidford-on-Avon
+SurnamesO.pdf	1290	OUTON	Mary	1780	Baptism	Bidford-on-Avon
+SurnamesO.pdf	1291	OUTON	Stepn	1780	Baptism	Bidford-on-Avon
+SurnamesO.pdf	1291	OUTON	Thomas	1783	Baptism	Bidford-on-Avon
+SurnamesO.pdf	1242	OUGHTON	Thomas Elton	1784	Baptism	Bidford-on-Avon

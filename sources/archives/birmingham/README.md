@@ -21,6 +21,7 @@
 | [Library of Birmingham · St Mary, Handsworth baptisms 1830–42](bham-handsworth-bap-1830.md) | [`bham-handsworth-bap-1830`](bham-handsworth-bap-1830.txt) | Context |
 | [Library of Birmingham · St Mary, Handsworth marriages 1860–62](bham-handsworth-mar.md) | [`bham-handsworth-mar`](bham-handsworth-mar.txt) | Context |
 | [Library of Birmingham · St Mary, Handsworth marriages 1834–36](bham-handsworth-mar-1836.md) | [`bham-handsworth-mar-1836`](bham-handsworth-mar-1836.txt) | Context |
+| [Library of Birmingham · St Martin · baptisms including 1869](bham-houghton-1869.md) | [`bham-houghton-1869`](bham-houghton-1869.txt) | Context |
 | [Library of Birmingham · Birmingham Journal in 1867](bham-journal1867.md) | [`bham-journal1867`](bham-journal1867.txt) | Context |
 | [Library of Birmingham · St Nicolas, Kings Norton marriages 1871–97](bham-kings-norton-mar.md) | [`bham-kings-norton-mar`](bham-kings-norton-mar.txt) | Context |
 | [Library of Birmingham · St John, Ladywood baptisms 1873–80](bham-ladywood-bap.md) | [`bham-ladywood-bap`](bham-ladywood-bap.txt) | Context |
@@ -31,6 +32,9 @@
 | [Library of Birmingham · Christ Church, Sparkbrook baptisms 1867–81](bham-sparkbrook-bap1.md) | [`bham-sparkbrook-bap1`](bham-sparkbrook-bap1.txt) | Context |
 | [Library of Birmingham · Christ Church, Sparkbrook baptisms 1881–96](bham-sparkbrook-bap2.md) | [`bham-sparkbrook-bap2`](bham-sparkbrook-bap2.txt) | Context |
 | [Library of Birmingham · Christ Church, Sparkbrook marriages 1896–98](bham-sparkbrook-mar.md) | [`bham-sparkbrook-mar`](bham-sparkbrook-mar.txt) | Context |
+| [Library of Birmingham · St Martin · baptisms including 1847](bham-wheelock-1847.md) | [`bham-wheelock-1847`](bham-wheelock-1847.txt) | Context |
+| [Library of Birmingham · St Philip · marriages in 1854–55](bham-wheelock-1854.md) | [`bham-wheelock-1854`](bham-wheelock-1854.txt) | Context |
+| [Library of Birmingham · St Philip · marriages in 1855–56](bham-wheelock-1855.md) | [`bham-wheelock-1855`](bham-wheelock-1855.txt) | Context |
 | [Dunnington · October 1747 survey index](brl-311064.md) | [`brl-311064`](brl-311064.txt) | Context |
 | [Salford Priors · the vicar’s claim to tithes](brl-3192-2-227.md) | [`brl-3192-2-227`](brl-3192-2-227.txt) | Context |
 | [Manor of Salford Priors · 1787 title abstract](brl-3197-1-852.md) | [`brl-3197-1-852`](brl-3197-1-852.txt) | Context |

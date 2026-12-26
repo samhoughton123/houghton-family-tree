@@ -2,7 +2,8 @@
 
 [Next steps](../NEXT_STEPS.md) · [Template](TEMPLATE.md) · [Log](../research/log.md)
 
-- **Latest** · [26 December 2026 · The bailiff, the Ann Daniel burial and the Arrow outbreak](2026-12-26-22.md)
+- **Latest** · [26 December 2026 · Joseph’s marriage and the working households](2026-12-26-23.md)
+- [26 December 2026 · The bailiff, the Ann Daniel burial and the Arrow outbreak](2026-12-26-22.md)
 - [26 December 2026 · Parish copies, Arrow children and Eliza’s executors](2026-12-26-21.md)
 - [26 December 2026 · The two George deaths, Jane and the Henley register](2026-12-26-20.md)
 - [26 December 2026 · George, Jane and the other possible children](2026-12-26-19.md)

@@ -1234,6 +1234,24 @@
         "James Somers"
       ],
       "report_page": null
+    },
+    {
+      "id": "joseph-bidford-1825",
+      "name": "Joseph Houghton",
+      "profile": "joseph-houghton-bidford-1825.md",
+      "note": "Married Ann Pool at Bidford on 28 November 1825. A Grafton labourer is a candidate for the groom. His connection to the child baptised in 1801 remains weak.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "ann-pool-1825",
+      "name": "Ann Pool",
+      "profile": "ann-pool-bidford-1825.md",
+      "note": "Bride at St Laurence, Bidford, in 1825. The possible baptism of 1796 and the Grafton census household need to be checked separately.",
+      "aliases": [
+        "Ann Houghton"
+      ],
+      "report_page": null
     }
   ],
   "claims": [
@@ -6772,6 +6790,65 @@
         }
       ],
       "question": "Q2"
+    },
+    {
+      "id": "C213",
+      "subject": "joseph-bidford-1825",
+      "relation": "married_to",
+      "object": "ann-pool-1825",
+      "status": "recorded",
+      "reason": "The parish transcription pairs Joseph Houghton and Ann Pool on 28 November 1825 at St Laurence, Bidford. The county listings are another reading of the event.",
+      "gap": "Inspect the original for residences, marital status and witnesses. This marriage alone does not identify their parents.",
+      "evidence": [
+        {
+          "source": "search-houghton18101855bdmai",
+          "locator": "View 7, Bidford, 28 November 1825, couple together"
+        },
+        {
+          "source": "wcro-bmb-pool-bidford",
+          "locator": "Individual marriage and banns entries, H 12181 and P 5527"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q2"
+    },
+    {
+      "id": "C214",
+      "subject": "thomas-bidford-child-joseph",
+      "relation": "possibly_same_as",
+      "object": "joseph-bidford-1825",
+      "status": "weak",
+      "reason": "The name and parish agree and the child would have been at least 24 at the wedding. A Joseph Houghton also witnessed Richard’s Bidford marriage in 1824. Joseph, 40, with Ann in 1841 is compatible with the 1825 couple.",
+      "gap": "No record here links the groom explicitly to Thomas and Mary. The witness made a cross. If the 1881 man is the groom, his age implies birth in 1798–99. Check for age error, delayed baptism and namesakes before identifying him.",
+      "evidence": [
+        {
+          "source": "fr-685a333386557483f7a213a5",
+          "locator": "18 October 1801, file line 37"
+        },
+        {
+          "source": "search-houghton18101855bdmai",
+          "locator": "View 7, Bidford, 28 November 1825, couple together"
+        },
+        {
+          "source": "fr-60197ea5f493fde760cb9a72",
+          "locator": "Joseph witnessed by mark, 1824"
+        },
+        {
+          "source": "wap-1126-pool",
+          "locator": "Book 7, folio 7, p. 13, Grafton, Exhall"
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "workhouse-alcester-1881",
+          "locator": "Possible later widower, aged 82, born Bidford"
+        },
+        {
+          "source": "wcro-joseph-1795-1804",
+          "locator": "Competing county baptisms and the limits of the search"
+        }
+      ],
+      "question": "Q2"
     }
   ],
   "events": [
@@ -7971,11 +8048,19 @@
         "thomas-bidford",
         "mary-spragg"
       ],
-      "description": "Joseph · Thomas and Mary Houghton. No maiden name supplied.",
+      "description": "Joseph, son of Thomas and Mary Houghton. No birth date or maternal maiden name is given. The 1881 workhouse man’s age would require a delay of at least 928 days if accurate.",
       "sources": [
         {
           "source": "fr-685a333386557483f7a213a5",
           "locator": ""
+        },
+        {
+          "source": "hunimex-bidford-birth-delays",
+          "locator": "Joseph, 18 October 1801, between Charles Sheaf and Sarah Hemming"
+        },
+        {
+          "source": "workhouse-alcester-1881",
+          "locator": "Age comparison only, Joseph, 82"
         }
       ]
     },
@@ -9251,6 +9336,27 @@
         {
           "source": "wcro-slatter-settlement-1853",
           "locator": "CR3451/9/9/23a-c, 1 June 1853"
+        }
+      ]
+    },
+    {
+      "id": "E132",
+      "when": "1825-11-28",
+      "kind": "marriage",
+      "where": "St Laurence, Bidford on Avon",
+      "participants": [
+        "joseph-bidford-1825",
+        "ann-pool-1825"
+      ],
+      "description": "Joseph Houghton married Ann Pool. The identification with the child baptised in 1801 is a separate claim.",
+      "sources": [
+        {
+          "source": "search-houghton18101855bdmai",
+          "locator": "View 7, Bidford, 28 November 1825, couple together"
+        },
+        {
+          "source": "wcro-bmb-pool-bidford",
+          "locator": "Individual marriage and banns entries, H 12181 and P 5527"
         }
       ]
     }

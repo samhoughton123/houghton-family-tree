@@ -1,5 +1,7 @@
 # Which Charles and Elizabeth were Edward’s parents?
 
+[Two Robert Houghtons buried at Key Hill, 1862 and 1863](key-hill-roberts.md)
+
 [Charles and Hannah, consecutive baptisms and the competing household](tibbs-family.md)
 
 [The Easter 1819 court reference](alcester-session.md) places a Charles Houghton and Hannah Tibbs together before their June wedding. It does not identify Charles’s parents.

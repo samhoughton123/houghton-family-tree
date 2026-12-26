@@ -9,6 +9,8 @@
 | [Birmingham City Council · George Houghton at Witton Cemetery in 1903](bcc-george-houghton-1903.md) | [`bcc-george-houghton-1903`](bcc-george-houghton-1903.txt) | [E123](../../research/events.md#e123) |
 | [Birmingham City Council · Houghton burials and cremations in 1914](bcc-houghton-1914.md) | [`bcc-houghton-1914`](bcc-houghton-1914.txt) | Context |
 | [Birmingham City Council · James Monk at Witton Cemetery in 1884](bcc-james-monk-1884.md) | [`bcc-james-monk-1884`](bcc-james-monk-1884.txt) | Context |
+| [Key Hill · Robert Houghton · November 1862](bcc-key-hill-robert-1862.md) | [`bcc-key-hill-robert-1862`](bcc-key-hill-robert-1862.txt) | Context |
+| [Key Hill · Robert Houghton · December 1863](bcc-key-hill-robert-1863.md) | [`bcc-key-hill-robert-1863`](bcc-key-hill-robert-1863.txt) | Context |
 | [Birmingham City Council · Mary Houghton at Witton Cemetery in 1872](bcc-mary-houghton-1872.md) | [`bcc-mary-houghton-1872`](bcc-mary-houghton-1872.txt) | Context |
 | [Birmingham City Council · Robert Houghton at Brandwood End Cemetery in 1936](bcc-robert-houghton-1936.md) | [`bcc-robert-houghton-1936`](bcc-robert-houghton-1936.txt) | [E124](../../research/events.md#e124) |
 | [FreeBMD · Thomas Milward · 1841 Q4](bmd-1841-milward.md) | [`bmd-1841-milward`](bmd-1841-milward.txt) | Context |

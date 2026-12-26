@@ -237,6 +237,16 @@ The Registrar-General added a footnote to the figures for Alcester. Ten of the s
 
 **Read the evidence** · [Page 43, footnote 398, second row](sources/civil/gro-arrow-diphtheria-1878.pdf#page=1) · [Five children](research/investigations/weethley-arrow.md) · [Outbreak and population](research/investigations/arrow-diphtheria.md)
 
+## The brewer chose his neighbour
+
+**1858–1867 · Birmingham · Street directories and probate · F022**
+
+Robert Houghton sold beer at 89 Moor Street. A few doors along the listing, after 89½, the directory places William Redding, currier, at 90. When Robert died at the Carriers Arms in 1863, one of the men who proved his will was William Redding, currier. A later directory names the pub at number 89.
+
+**Worth checking.** The brewer is a useful namesake to distinguish from [Robert Malin Houghton](people/robert-malin-houghton.md), the reported stonemason. No kinship with the brewer has been established.
+
+**Read the evidence** · [Dix’s directory](sources/printed/catalogues/dix-carriers-arms-1858.md) · [The brewer’s grant](sources/probate/calendars/probate-houghton-1864-3002-mary.md) · [Street comparison](research/investigations/robert-moor-street.md) · [Two Key Hill burials](research/investigations/key-hill-roberts.md)
+
 ## Add a story
 
 Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
@@ -244,7 +254,7 @@ Give each new story the next unused F-number and a short heading. Insert it abov
 ~~~~text
 ## A short title
 
-**Year or period · Place · Source type · F022**
+**Year or period · Place · Source type · F023**
 
 Tell the story in a few sentences. Link each person to their profile if one exists.
 

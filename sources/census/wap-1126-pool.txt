@@ -1,0 +1,14 @@
+HO107/1126 book / folio / page	Civil parish	Place on row	Marker	Name	Male age	Female age	Occupation	Birth county
+4 / 30 / 15	Bidford		1	John Houghton	50		Ag Lab	WAR
+4 / 30 / 15	Bidford			Esther Houghton		45		Not in county
+4 / 30 / 15	Bidford			William Houghton	15			WAR
+4 / 30 / 15	Bidford			Anne Houghton		20		WAR
+4 / 30 / 15	Bidford			Emma Houghton		10		WAR
+4 / 30 / 15	Bidford			Harriett Houghton		4		WAR
+4 / 30 / 15	Bidford			George Mealing	18		Ag Lab	WAR
+7 / 7 / 13	Exhall	Grafton	1	Joseph Houghton	40		Ag Lab	WAR
+7 / 7 / 13	Exhall			Ann Houghton		40		WAR
+7 / 7 / 13	Exhall			Emmah Houghton		10		WAR
+7 / 7 / 13	Exhall			Sarah Houghton		5		WAR
+7 / 7 / 13	Exhall			Hariett Houghton		2		WAR
+7 / 7 / 13	Exhall			Joshua Houghton	1m			WAR

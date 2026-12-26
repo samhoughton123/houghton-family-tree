@@ -1,5 +1,7 @@
 # What happened at Arrow in late 1878?
 
+**Boundary check.** [Oversley and Arrow were counted separately](oversley-children.md). An Arrow church record is insufficient to establish a death in the civil parish.
+
 **Ten people died of diphtheria in the civil parish of Arrow in October–December 1878.** The Registrar-General recorded this in the very quarter in which five children named Houghton appear in the Alcester death index. Diphtheria is a strong possibility for the group. The evidence does not establish a cause for any one of them or say whether they were siblings.
 
 ## Read the footnote first

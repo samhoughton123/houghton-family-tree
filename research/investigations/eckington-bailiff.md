@@ -1,5 +1,7 @@
 # Which Thomas could have worked at Eckington?
 
+[Which Mary could have been the bailiff’s wife?](tomms-town-marys.md)
+
 [Caroline’s grant names her son John, farmer at Eckington](calendar-gaps.md) · [Eliza Godfree in 1822](marston-1822.md)
 
 26 December 2026 · [Tomms Town](tomms-town.md) · [The Bidford rival](wilkes-hill.md) · [1869 identity claim C209](claims/C209.md)

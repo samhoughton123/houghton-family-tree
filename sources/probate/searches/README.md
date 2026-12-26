@@ -16,6 +16,7 @@
 | [Probate calendar search • Houghton 1869](hmcts-houghton-1869.md) | [`hmcts-houghton-1869`](hmcts-houghton-1869.txt) | Context |
 | [Probate calendar search • Houghton 1870](hmcts-houghton-1870.md) | [`hmcts-houghton-1870`](hmcts-houghton-1870.txt) | Context |
 | [Probate calendar search • Houghton 1871](hmcts-houghton-1871.md) | [`hmcts-houghton-1871`](hmcts-houghton-1871.txt) | Context |
+| [Mary Houghton · calendar comparisons 1858–78](hmcts-marys-studley.md) | [`hmcts-marys-studley`](hmcts-marys-studley.txt) | Context |
 | [Probate calendar search • Sambourne 1858](hmcts-sambourne-1858.md) | [`hmcts-sambourne-1858`](hmcts-sambourne-1858.txt) | Context |
 | [Probate calendar search • Sambourne 1859](hmcts-sambourne-1859.md) | [`hmcts-sambourne-1859`](hmcts-sambourne-1859.txt) | Context |
 | [Probate calendar search • Sambourne 1860](hmcts-sambourne-1860.md) | [`hmcts-sambourne-1860`](hmcts-sambourne-1860.txt) | Context |

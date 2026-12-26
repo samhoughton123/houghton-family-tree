@@ -7,6 +7,7 @@
 | [Alcester Baptist Church • surviving church book](alcester-baptist-history.md) | [`alcester-baptist-history`](alcester-baptist-history.txt) | Context |
 | [Alcester Baptist Church • copy of minutes](alcester-baptist-minutes.md) | [`alcester-baptist-minutes`](alcester-baptist-minutes.txt) | Context |
 | [Alcester Old Chapel Presbyterian baptisms, 1774–1836](alcester-old-chapel-daffen.md) | [`alcester-old-chapel-daffen`](alcester-old-chapel-daffen.txt) | Context |
+| [Alcester Union · minute books and later admissions](alcester-workhouse-records.md) | [`alcester-workhouse-records`](alcester-workhouse-records.txt) | Context |
 | [Genea-Musings · release notice for Ancestry collection 63053](ancestry-63053-locator.md) | [`ancestry-63053-locator`](ancestry-63053-locator.txt) | Context |
 | [Warwickshire • Ancestry collection numbers](ancestry-warwick-collections.md) | [`ancestry-warwick-collections`](ancestry-warwick-collections.txt) | Context |
 | [Worcestershire • collection numbers and titles](ancestry-worcester-collections.md) | [`ancestry-worcester-collections`](ancestry-worcester-collections.txt) | Context |
@@ -56,6 +57,7 @@
 | [Midland Ancestors · B409D · Stratford, Alcester, Bidford and Yardley coverage](midland-b409d-stratford.md) | [`midland-b409d-stratford`](midland-b409d-stratford.txt) | Context |
 | [Worcestershire marriage index · Warwickshire places and the Alcester Quaker meeting](midland-b409d-studley.md) | [`midland-b409d-studley`](midland-b409d-studley.txt) | Context |
 | [Beaudesert · overlapping volumes around 1778](midland-beaudesert-650.md) | [`midland-beaudesert-650`](midland-beaudesert-650.txt) | Context |
+| [Bidford · checking the two marriages and children](midland-bidford-drinkwater.md) | [`midland-bidford-drinkwater`](midland-bidford-drinkwater.txt) | Context |
 | [Coughton · Harold, Edgar and Dulcie register volumes](midland-coughton-1915.md) | [`midland-coughton-1915`](midland-coughton-1915.txt) | Context |
 | [Temple Grafton · two unindexed register volumes](midland-grafton-1266.md) | [`midland-grafton-1266`](midland-grafton-1266.txt) | Context |
 | [Midland Ancestors • Hartlebury St James, 1724–54](midland-hartlebury-1724-1754.md) | [`midland-hartlebury-1724-1754`](midland-hartlebury-1724-1754.txt) | [C027](../../research/claims.md#c027), [C169](../../research/claims.md#c169) |
@@ -72,6 +74,7 @@
 | [Snitterfield · registers on either side of 1740](midland-snitterfield-1217.md) | [`midland-snitterfield-1217`](midland-snitterfield-1217.txt) | Context |
 | [Snitterfield · a separate transcription](midland-snitterfield-920.md) | [`midland-snitterfield-920`](midland-snitterfield-920.txt) | Context |
 | [Snitterfield · what the alternative index actually covers](midland-snitterfield-v989d.md) | [`midland-snitterfield-v989d`](midland-snitterfield-v989d.txt) | Context |
+| [A check on the possible 1746 John Houghton marriage](midland-stary-1746.md) | [`midland-stary-1746`](midland-stary-1746.txt) | Context |
 | [Salford Priors · Stephens and Stevens monument locators](midland-stephens-salford.md) | [`midland-stephens-salford`](midland-stephens-salford.txt) | Context |
 | [Studley · parish registers to check for Jane and James](midland-studley-19c.md) | [`midland-studley-19c`](midland-studley-19c.txt) | Context |
 | [Midland Ancestors • Thos in Worcestershire marriages, 1751–73](midland-thos-1751-1773.md) | [`midland-thos-1751-1773`](midland-thos-1751-1773.txt) | Context |
@@ -90,6 +93,11 @@
 | [Salford and Coughton • catalogue checks](salford-archive-checks.md) | [`salford-archive-checks`](salford-archive-checks.txt) | Context |
 | [Richard Seymour · a caution on gaps in his journals](seymour-journal-coverage.md) | [`seymour-journal-coverage`](seymour-journal-coverage.txt) | Context |
 | [Alcester registration district • what is included?](ukbmd-alcester-district.md) | [`ukbmd-alcester-district`](ukbmd-alcester-district.txt) | [C211](../../research/claims.md#c211) |
+| [Alcester registration district · parish coverage](ukbmd-marys-coughton.md) | [`ukbmd-marys-coughton`](ukbmd-marys-coughton.txt) | Context |
+| [Bromsgrove registration district · parish coverage](ukbmd-marys-redditch.md) | [`ukbmd-marys-redditch`](ukbmd-marys-redditch.txt) | Context |
+| [Stratford on Avon registration district · parish coverage](ukbmd-marys-wootton.md) | [`ukbmd-marys-wootton`](ukbmd-marys-wootton.txt) | Context |
+| [Exhall · civil registration district](ukbmd-pool-exhall.md) | [`ukbmd-pool-exhall`](ukbmd-pool-exhall.txt) | Context |
+| [Temple Grafton · civil registration district](ukbmd-pool-grafton.md) | [`ukbmd-pool-grafton`](ukbmd-pool-grafton.txt) | Context |
 | [Where to look for Welford civil entries in 1842](ukbmd-stratford-welford.md) | [`ukbmd-stratford-welford`](ukbmd-stratford-welford.txt) | Context |
 | [Marston Sicca and Long Marston in the gazetteer](ukga-long-marston.md) | [`ukga-long-marston`](ukga-long-marston.txt) | Context |
 | [Alcester Baptist membership outside town](vch-alcester-baptists.md) | [`vch-alcester-baptists`](vch-alcester-baptists.txt) | Context |
@@ -100,6 +108,8 @@
 | [Henley-in-Arden · chapel and missing marriage years](vch-henley-registers.md) | [`vch-henley-registers`](vch-henley-registers.txt) | Context |
 | [Victoria County History · Kidderminster St Mary and All Saints](vch-kidderminster-book-v.md) | [`vch-kidderminster-book-v`](vch-kidderminster-book-v.txt) | Context |
 | [Victoria County History • Mamble registers](vch-mamble-registers.md) | [`vch-mamble-registers`](vch-mamble-registers.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
+| [Ardens Grafton · Exhall parish boundary](vch-pool-exhall.md) | [`vch-pool-exhall`](vch-pool-exhall.txt) | Context |
+| [Ardens Grafton · Temple Grafton parish boundary](vch-pool-grafton.md) | [`vch-pool-grafton`](vch-pool-grafton.txt) | Context |
 | [Dunnington Heath · Victoria County History of Warwickshire, vol. 3 (1945), pp. 155–165](vch-salford-heath.md) | [`vch-salford-heath`](vch-salford-heath.txt) | Context |
 | [Victoria County History · the Blounts of Sodington and Coughton](vch-sodington-blount-1746.md) | [`vch-sodington-blount-1746`](vch-sodington-blount-1746.txt) | Context |
 | [Wootton Wawen · parish and townships](vch-wootton-township.md) | [`vch-wootton-township`](vch-wootton-township.txt) | Context |

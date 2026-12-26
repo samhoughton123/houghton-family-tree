@@ -88,6 +88,8 @@ const labels = {
   'thomas-bidford-child-thomas': ['Labourer · 45 in 1841', 'Tomms Town, Studley'],
   'george-bidford-1827': ['Baptism · 1827', 'Bidford'],
   'jane-bidford-1830': ['Baptism · 1830', 'Bidford'],
+  'joseph-bidford-1825': ['Groom · 1825', 'Bidford on Avon'],
+  'ann-pool-1825': ['Bride · 1825', 'Bidford on Avon'],
   'jane-salford-1853': ['Bride · 1853', 'Salford Priors'],
   'james-summers-1853': ['Likely husband · 1853', 'Salford Priors'],
   'george-1841': ['Needle maker · 13', 'Studley · 1841'],

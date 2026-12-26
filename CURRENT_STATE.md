@@ -1,5 +1,7 @@
 # Where the Houghton research stands
 
+**Joseph at Bidford** · [Joseph Houghton married Ann Pool in 1825](research/investigations/claims/C213.md). His [identity with the 1801 child](research/investigations/claims/C214.md) is weak. [The two trades and the two women in 1841](research/investigations/cookhill-smith.md) separate the likely households. [Oversley](research/investigations/oversley-children.md) was counted separately from Arrow, where ten diphtheria deaths were reported. [Susannah Starey’s marriage](research/investigations/church-preen-kite.md) provides a new test of the Neen family.
+
 **Evidence to check first** · [Ann Daniel’s burial in 1763](research/investigations/daniel-1763.md) could change the Bidford family if she was the 1760 bride. [The Eckington bailiff’s age](research/investigations/eckington-bailiff.md) fits Studley better than Bidford. [His employer’s mother](research/investigations/calendar-gaps.md) is named. [Arrow recorded ten diphtheria deaths](research/investigations/arrow-diphtheria.md) in the quarter of five Houghton child deaths. No individual cause assigned.
 
 [All 14 Salford baptisms checked](research/investigations/salford-copies.md) · No same-year full-name duplicate in the county index. [Five Arrow burials in 1878](research/investigations/weethley-arrow.md) give a way to test the Weethley household. [Oliver Summers’s parents](research/investigations/oliver-summers.md) are named, but his link to Jane is open. [Two men named John Weaver](research/investigations/executor-trades.md) complicate Eliza’s will.

@@ -1,0 +1,3 @@
+Page if given	Entry	Baptism	Child	Parents	Occupation	Abode	Notes
+53	417	12 Aug 1860	William Ileff son of	John and Sarah Robbins	Labourer	Exhall	
+	501	22 Jun 1869	Henry Iliff s. of	Henry Iliff and Emma Robbins	Labourer	Exhall

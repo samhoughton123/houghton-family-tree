@@ -1,5 +1,7 @@
 # Did the same William and Elizabeth have all three children?
 
+[Susannah Starey married John Kite in 1743](church-preen-kite.md)
+
 26 December 2026 · [C034](claims/C034.md) · [Mamble surname problem](mamble-1696.md) · [Bayton households](bayton-households.md) · [Estates](q5.md)
 
 **Keep the 1696 child separate from the Bayton father.** The [family profile](../../sources/family/thomas-profile.md) gives the father’s lifespan as 1697–1760. It supplies no baptism date for him. It also places his death in 1760, which conflicts with the proposed [1731 Bayton burial](../../sources/freereg/entries/fr-007.md) and [1732 probate](../../sources/archives/probate/wills-hwbayton.md) if those concern this father. The date 23 February 1729 belongs to his son. [30 May 1696](../../sources/freereg/entries/fr-062.md) falls after the old 25 March start of the year. Changing the year convention cannot turn this baptism into one in 1697.

@@ -41,6 +41,10 @@
 | [Godfree search • 1869 probate calendar, sheet 2743](probate-godfree-1869-2743.md) | [`probate-godfree-1869-2743`](probate-godfree-1869-2743.pdf) | Context |
 | [Godfree search • 1870 probate calendar, sheet 2863](probate-godfree-1870-2863.md) | [`probate-godfree-1870-2863`](probate-godfree-1870-2863.pdf) | Context |
 | [Godfree search • 1870 probate calendar, sheet 2864](probate-godfree-1870-2864.md) | [`probate-godfree-1870-2864`](probate-godfree-1870-2864.pdf) | Context |
+| [Roberth otherwise Robert Houghton · Thurnham, 1862](probate-houghton-1862-2718.md) | [`probate-houghton-1862-2718`](probate-houghton-1862-2718.pdf) | Context |
+| [Thomas Houghton of Daventry · death in 1841, grant in 1862](probate-houghton-1862-2947.md) | [`probate-houghton-1862-2947`](probate-houghton-1862-2947.pdf) | Context |
+| [Joseph Houghton · Cookhill blacksmith, 1863](probate-houghton-1863-3033.md) | [`probate-houghton-1863-3033`](probate-houghton-1863-3033.pdf) | Context |
+| [Robert Houghton · Carriers Arms, Birmingham](probate-houghton-1864-3002-mary.md) | [`probate-houghton-1864-3002-mary`](probate-houghton-1864-3002-mary.pdf) | Context |
 | [Houghton search • 1865 probate calendar, sheet 3034](probate-houghton-1865-3034.md) | [`probate-houghton-1865-3034`](probate-houghton-1865-3034.pdf) | Context |
 | [Houghton • 1865 probate calendar, sheet 3043](probate-houghton-1865-3043.md) | [`probate-houghton-1865-3043`](probate-houghton-1865-3043.pdf) | Context |
 | [Houghton • 1865 probate calendar, sheet 3044](probate-houghton-1865-3044.md) | [`probate-houghton-1865-3044`](probate-houghton-1865-3044.pdf) | Context |
@@ -87,11 +91,15 @@
 | [Houghton • 1871 probate calendar, sheet 2933](probate-houghton-1871-2933.md) | [`probate-houghton-1871-2933`](probate-houghton-1871-2933.pdf) | Context |
 | [Houghton search • 1871 probate calendar, sheet 2957](probate-houghton-1871-2957.md) | [`probate-houghton-1871-2957`](probate-houghton-1871-2957.pdf) | Context |
 | [Houghton search • 1871 probate calendar, sheet 2958](probate-houghton-1871-2958.md) | [`probate-houghton-1871-2958`](probate-houghton-1871-2958.pdf) | Context |
+| [Mary and Thomas Houghton · Hempshill](probate-houghton-1877-2609-mary.md) | [`probate-houghton-1877-2609-mary`](probate-houghton-1877-2609-mary.pdf) | Context |
 | [Houghton search • 1904 probate calendar, sheet 1270](probate-houghton-1904-1270.md) | [`probate-houghton-1904-1270`](probate-houghton-1904-1270.pdf) | Context |
 | [Houghton search • 1904 probate calendar, sheet 1272](probate-houghton-1904-1272.md) | [`probate-houghton-1904-1272`](probate-houghton-1904-1272.pdf) | Context |
 | [Houghton search • 1908 probate calendar, sheet 968](probate-houghton-1908-968.md) | [`probate-houghton-1908-968`](probate-houghton-1908-968.pdf) | Context |
 | [Houghton search • 1916 probate calendar, sheet 1201](probate-houghton-1916-1201.md) | [`probate-houghton-1916-1201`](probate-houghton-1916-1201.pdf) | Context |
 | [Houghton search • 1917 probate calendar, sheet 1339](probate-houghton-1917-1339.md) | [`probate-houghton-1917-1339`](probate-houghton-1917-1339.pdf) | Context |
+| [Houghton search • 1928 probate calendar, sheet 1599](probate-houghton-1928-1599.md) | [`probate-houghton-1928-1599`](probate-houghton-1928-1599.pdf) | Context |
+| [Houghton search • 1929 probate calendar, sheet 1753](probate-houghton-1929-1753.md) | [`probate-houghton-1929-1753`](probate-houghton-1929-1753.pdf) | Context |
+| [Houghton search • 1951 probate calendar, sheet 3607](probate-houghton-1951-3607.md) | [`probate-houghton-1951-3607`](probate-houghton-1951-3607.pdf) | Context |
 | [Summers · 1887 probate calendar, printed page 453](probate-summers-1887-5954.md) | [`probate-summers-1887-5954`](probate-summers-1887-5954.pdf) | Context |
 | [Summers · 1887 probate calendar, printed page 454](probate-summers-1887-5955.md) | [`probate-summers-1887-5955`](probate-summers-1887-5955.pdf) | Context |
 | [Summers · 1888 probate calendar, printed page 443](probate-summers-1888-6114.md) | [`probate-summers-1888-6114`](probate-summers-1888-6114.pdf) | Context |

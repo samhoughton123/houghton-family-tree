@@ -1,5 +1,7 @@
 # Four Jobs in Bidford and the missing brother
 
+[Henry, an unmarried Bidford mason in the workhouse in 1881](pool-exhall.md)
+
 [Job’s profile](../../people/job-houghton.md) · [1819 marriage](claims/C151.md) · [Thomas and Mary of Studley](studley-younger.md) · [Thomas and Elizabeth](wilkes-hill.md) · 26 December 2026
 
 **The 1819 groom still fits the Job baptised to Thomas and Mary in 1792. The groom in 1840 named John as his father.** Nothing found here identifies the younger Thomas of Studley as Job’s brother. The best new test concerns a man called Joseph described as an uncle in 1871. The family book gives conflicting accounts of that household.

@@ -76,6 +76,7 @@
 | [Worcestershire · The Littletons parish records](waas-the-littletons.md) | [`waas-the-littletons`](waas-the-littletons.txt) | Context |
 | [WAAS · 795.02 BA2336/21/55 · Inventory citation concerning Richard Walford of Salford](waas-walford-1735.md) | [`waas-walford-1735`](waas-walford-1735.txt) | Context |
 | [Worcestershire · Cleeve, Littleton and Harbon catalogue searches](waas-weethley-queries.md) | [`waas-weethley-queries`](waas-weethley-queries.txt) | Context |
+| [Joseph and David • other marriage years and local memorials](wor-cookhill-names.md) | [`wor-cookhill-names`](wor-cookhill-names.txt) | Context |
 | [Ann and John Daniel • St Andrew’s, Cleeve Prior](worbmb-daniel-cleeve.md) | [`worbmb-daniel-cleeve`](worbmb-daniel-cleeve.txt) | [C199](../../../research/claims.md#c199) |
 | [Worcestershire Marriage Index • Thos Dophin, Dolphin and Jane Harman](worbmb-dophin-harman.md) | [`worbmb-dophin-harman`](worbmb-dophin-harman.txt) | Context |
 | [Worcestershire marriage and licence finding aids · Harborne and comparison names](worbmb-harborne.md) | [`worbmb-harborne`](worbmb-harborne.txt) | Context |

@@ -1,5 +1,7 @@
 # Was the George buried at Weethley in 1865 a child?
 
+[Fanny was also the name of a child alive at Oversley in 1881](oversley-children.md) · Do not allocate both baptisms to one child.
+
 [The Registrar-General counted ten diphtheria deaths at Arrow that quarter](arrow-diphtheria.md). The individual causes are unknown.
 
 [Follow Frank and Oliver through the Arrow war memorials](arrow-soldiers.md)

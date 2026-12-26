@@ -184,8 +184,8 @@ A Thomas of Studley was buried at Bidford in February 1842. The family book poin
 **1797-10-29 · Bidford on Avon**  Robert · Thomas and Mary Houghton. No maiden name supplied.  
 [fr-009](../sources/freereg/entries/fr-009.md)
 
-**1801-10-18 · Bidford on Avon**  Joseph · Thomas and Mary Houghton. No maiden name supplied.  
-[fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md)
+**1801-10-18 · Bidford on Avon**  Joseph, son of Thomas and Mary Houghton. No birth date or maternal maiden name is given. The 1881 workhouse man’s age would require a delay of at least 928 days if accurate.  
+[fr-685a333386557483f7a213a5](../sources/freereg/entries/fr-685a333386557483f7a213a5.md) · [hunimex-bidford-birth-delays · Joseph, 18 October 1801, between Charles Sheaf and Sarah Hemming](../sources/printed/parishes/hunimex-bidford-birth-delays.md) · [workhouse-alcester-1881 · Age comparison only, Joseph, 82](../sources/census/workhouse-alcester-1881.md)
 
 **1803-10-09 · Bidford on Avon**  Richard · Thomas and Mary Houghton. No maiden name supplied.  
 [fr-685a333586557483f7a214f9](../sources/freereg/entries/fr-685a333586557483f7a214f9.md)

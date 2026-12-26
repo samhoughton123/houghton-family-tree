@@ -2835,3 +2835,33 @@ The 1830 baptism names Thomas, labourer, and Mary. The 1841 Studley group has ma
 Other couples could share the names. No move has been demonstrated. The servant Jane in 1841 is at least a year too young. Find the 1853 bride’s father and the couple’s 1851 household.
 
 [Investigation Q2](questions.md#q2)
+
+## C213
+
+[Relationship file](investigations/claims/C213.md)
+
+[Joseph Houghton](../people/joseph-houghton-bidford-1825.md) (`joseph-bidford-1825`) married [Ann Pool](../people/ann-pool-bidford-1825.md) (`ann-pool-1825`) · **recorded**
+
+The parish transcription pairs Joseph Houghton and Ann Pool on 28 November 1825 at St Laurence, Bidford. The county listings are another reading of the event.
+
+[search-houghton18101855bdmai · View 7, Bidford, 28 November 1825, couple together](../sources/freereg/searches/search-houghton18101855bdmai.md) · [wcro-bmb-pool-bidford · Individual marriage and banns entries, H 12181 and P 5527](../sources/archives/warwickshire/wcro-bmb-pool-bidford.md)
+
+Inspect the original for residences, marital status and witnesses. This marriage alone does not identify their parents.
+
+[Investigation Q2](questions.md#q2)
+
+## C214
+
+[Relationship file](investigations/claims/C214.md)
+
+[Joseph Houghton](../people/joseph-houghton.md) (`thomas-bidford-child-joseph`) may be the same person as [Joseph Houghton](../people/joseph-houghton-bidford-1825.md) (`joseph-bidford-1825`) · **weak**
+
+The name and parish agree and the child would have been at least 24 at the wedding. A Joseph Houghton also witnessed Richard’s Bidford marriage in 1824. Joseph, 40, with Ann in 1841 is compatible with the 1825 couple.
+
+[fr-685a333386557483f7a213a5 · 18 October 1801, file line 37](../sources/freereg/entries/fr-685a333386557483f7a213a5.md) · [search-houghton18101855bdmai · View 7, Bidford, 28 November 1825, couple together](../sources/freereg/searches/search-houghton18101855bdmai.md) · [fr-60197ea5f493fde760cb9a72 · Joseph witnessed by mark, 1824](../sources/freereg/entries/fr-60197ea5f493fde760cb9a72.md) · [wap-1126-pool · Book 7, folio 7, p. 13, Grafton, Exhall](../sources/census/wap-1126-pool.md)
+
+**Compare** [workhouse-alcester-1881 · Possible later widower, aged 82, born Bidford](../sources/census/workhouse-alcester-1881.md) · [wcro-joseph-1795-1804 · Competing county baptisms and the limits of the search](../sources/archives/warwickshire/wcro-joseph-1795-1804.md)
+
+No record here links the groom explicitly to Thomas and Mary. The witness made a cross. If the 1881 man is the groom, his age implies birth in 1798–99. Check for age error, delayed baptism and namesakes before identifying him.
+
+[Investigation Q2](questions.md#q2)

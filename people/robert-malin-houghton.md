@@ -38,3 +38,7 @@ No claim entered in this graph.
 
 **1830-11-21 · St Laurence, Bidford-on-Avon**  Robert Melen baptised to Charles and Elizabeth Houghton. Household identification likely. The book spells his middle name Malin. Check the original and 1852 marriage.  
 [fr-685a337186557483f7a2348f](../sources/freereg/entries/fr-685a337186557483f7a2348f.md) · [family-history · 52](../sources/family/family-history.md#printed-page-52)
+
+## Family stories
+
+- [The brewer chose his neighbour](../INTERESTING_FACTS.md#the-brewer-chose-his-neighbour) · F022

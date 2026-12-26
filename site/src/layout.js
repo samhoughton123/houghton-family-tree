@@ -77,6 +77,7 @@ function wholeTree() {
   // Reserve space in the Bidford sibling row for the three documented spouses.
   row(9, -8.86, 'esther-marshall', 'thomas-bidford-child-john', 'thomas-bidford-child-edward',
     'thomas-bidford-child-job', 'mary-falknor', 'thomas-bidford-child-william', 'thomas-bidford-child-robert')
+  row(8, 3.25, 'joseph-bidford-1825', 'ann-pool-1825')
   row(9, 1.64, 'thomas-bidford-child-joseph', 'thomas-bidford-child-richard', 'elizabeth-ward',
     'thomas-bidford-child-mary', 'thomas-bidford-child-nanny', 'thomas-bidford-child-thomas')
   row(9, 8.72, 'thomas-studley-1869', 'james', 'mrs-monk')
@@ -155,6 +156,9 @@ function family(focus) {
     matches.forEach((id, i) => {
       map[id] = { x: Math.max(...center.map((p) => map[p].x)) + 350 * (1 + i), y: 0 }
     })
+  if (focus === 'thomas-bidford-child-joseph') {
+    row(['joseph-bidford-1825', 'ann-pool-1825'], 174, 1, 348)
+  }
   if (focus === 'thomas-bidford-child-thomas') {
     row(['thomas-bidford', 'mary-spragg'], 0, -1, 350)
     row([focus, 'thomas-studley-1869'], 175, 0, 350)

@@ -197,3 +197,13 @@ test('Studley keeps the baptism, census, wedding and unassigned burial distinct'
   assert.equal(claims.C212.status, 'weak')
   assert.notEqual(people['jane-salford-1853'].profile, people['jane-bidford-1830'].profile)
 })
+
+test('Joseph’s wedding and baptism remain distinct claims', () => {
+  const view = layout('family', 'thomas-bidford-child-joseph')
+  checkDiagram(view)
+  const ids = view.edges.flatMap((e) => e.data.records.map((r) => r.id))
+  assert.ok(ids.includes('C213') && ids.includes('C214'))
+  assert.equal(claims.C213.status, 'recorded')
+  assert.equal(claims.C214.status, 'weak')
+  assert.notEqual(claims.C214.subject, claims.C214.object)
+})

@@ -157,3 +157,9 @@ Compared register overlap and index gaps, the 1878 child deaths, two military id
 [Handover](../sessions/2026-12-26-22.md) · [Thomas](investigations/eckington-bailiff.md) · [Probate](investigations/calendar-gaps.md) · [Three brides](investigations/marston-1822.md) · [Ann](investigations/daniel-1763.md) · [Arrow](investigations/arrow-diphtheria.md)
 
 Recovered the grant naming Caroline’s son. Compared two enumeration districts and found a possible conflict before Richard Daniel’s baptism. Preserved the printed footnote giving ten deaths within Arrow.
+
+## 26 December 2026 · Two Josephs, three Marys, Arrow and the Kite marriage
+
+[Handover](../sessions/2026-12-26-23.md) · [Joseph](investigations/pool-exhall.md) · [Oversley](investigations/oversley-children.md) · [Mary](investigations/tomms-town-marys.md) · [Robert](investigations/robert-moor-street.md) · [Neen](investigations/church-preen-kite.md)
+
+Recorded the 1825 marriage separately from the 1801 identification. Tested census ages and put the institutional birthplace in its historical parish. Distinguished two burials at Key Hill and located the brewer’s executor on the same street.

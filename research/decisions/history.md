@@ -4,6 +4,22 @@
 
 The baseline records the assessments in revision c7c570d. The original tree and investigation log preserve the context for judgments that predate this ledger.
 
+## 2026-12-26 · [C214](../investigations/claims/C214.md)
+
+**new → weak** · [Handover](../../sessions/2026-12-26-23.md)
+
+The name and parish agree and the child would have been at least 24 at the wedding. A Joseph Houghton also witnessed Richard’s Bidford marriage in 1824. Joseph, 40, with Ann in 1841 is compatible with the 1825 couple. No record here links the groom explicitly to Thomas and Mary. The witness made a cross. If the 1881 man is the groom, his age implies birth in 1798–99. Check for age error, delayed baptism and namesakes before identifying him.
+
+[fr-685a333386557483f7a213a5](../../sources/freereg/entries/fr-685a333386557483f7a213a5.md) · [search-houghton18101855bdmai](../../sources/freereg/searches/search-houghton18101855bdmai.md) · [fr-60197ea5f493fde760cb9a72](../../sources/freereg/entries/fr-60197ea5f493fde760cb9a72.md) · [wap-1126-pool](../../sources/census/wap-1126-pool.md) · [workhouse-alcester-1881](../../sources/census/workhouse-alcester-1881.md) · [wcro-joseph-1795-1804](../../sources/archives/warwickshire/wcro-joseph-1795-1804.md)
+
+## 2026-12-26 · [C213](../investigations/claims/C213.md)
+
+**new → recorded** · [Handover](../../sessions/2026-12-26-23.md)
+
+The parish transcription pairs Joseph Houghton and Ann Pool on 28 November 1825 at St Laurence, Bidford. The county listings are another reading of the event. Inspect the original for residences, marital status and witnesses. This marriage alone does not identify their parents.
+
+[search-houghton18101855bdmai](../../sources/freereg/searches/search-houghton18101855bdmai.md) · [wcro-bmb-pool-bidford](../../sources/archives/warwickshire/wcro-bmb-pool-bidford.md)
+
 ## 2026-12-26 · [C212](../investigations/claims/C212.md)
 
 **new → weak** · [Handover](../../sessions/2026-12-26-19.md)

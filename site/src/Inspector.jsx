@@ -118,6 +118,20 @@ function PersonSummary({ p, open, showEdge }) {
       <h3>Overview</h3>
       <p>{p.note || 'Known from the relationships below. Further biographical details are still needed.'}</p>
       {!!p.aliases.length && <p className="note">Also recorded as {p.aliases.join(' · ')}</p>}
+      {['thomas-bidford-child-joseph', 'joseph-bidford-1825', 'ann-pool-1825', 'thomas-bidford-child-richard'].includes(p.id) && (
+        <>
+          <Out className="text-link" href={readable('research/investigations/pool-exhall.md')}>The 1825 marriage and the Grafton family</Out>
+          <Out className="text-link" href={readable('research/investigations/joseph-age.md')}>The age conflict in the 1881 workhouse</Out>
+          <Out className="text-link" href={readable('research/investigations/cookhill-smith.md')}>Joseph the smith and Joseph the labourer</Out>
+        </>
+      )}
+      {['charles', 'elizabeth-malin', 'charles-child-robert-malin'].includes(p.id) && (
+        <>
+          <Out className="text-link" href={readable('research/investigations/key-hill-roberts.md')}>Which Robert was buried in 1862?</Out>
+          <Out className="text-link" href={readable('research/investigations/robert-moor-street.md')}>The brewer and his neighbour at 89 and 90 Moor Street</Out>
+        </>
+      )}
+      {['mary-spragg', 'mary-1844', 'thomas-bidford-child-thomas', 'thomas-studley-1869'].includes(p.id) && <Out className="text-link" href={readable('research/investigations/tomms-town-marys.md')}>Three Marys at Studley and the two 1862 registrations</Out>}
       {['ann', 'ann-harbon-1760', 'john-daniel-1760', 'richard-daniel-1764', 'ann-daniel-1767', 'thomas-1759'].includes(p.id) && (
         <>
           <Out className="text-link" href={readable('research/investigations/grafton-cantlow.md')}>Could the 1763 burial change the Daniel family?</Out>
@@ -135,6 +149,7 @@ function PersonSummary({ p, open, showEdge }) {
         <>
           <Out className="text-link" href={readable('research/investigations/weethley-arrow.md')}>Five children buried at Arrow</Out>
           <Out className="text-link" href={readable('research/investigations/arrow-diphtheria.md')}>What the Registrar-General recorded in Arrow</Out>
+          <Out className="text-link" href={readable('research/investigations/oversley-children.md')}>Fanny, the workhouse and the parish boundary</Out>
           <Out className="text-link" href={readable('research/investigations/executor-trades.md')}>Eliza’s executors and the undated George</Out>
         </>
       )}

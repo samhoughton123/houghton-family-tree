@@ -1,0 +1,50 @@
+Parish label	1843	1844	1853	1858	1862	1872
+Studley	49	58	40	34	25	34
+Coughton	24	25	31	17	8	12
+Sambourne	0	0	0	0	0	0
+Ipsley	0	0	0	0	0	0
+Feckenham	0	0	0	0	0	0
+Redditch	0	0	0	0	0	0
+Bidford-on-Avon	32	34	29	32	27	23
+Salford Priors	18	10	27	17	9	11
+Wootton Wawen	26	33	14	21	17	19
+
+Year	Parish	Surname	Forenames	File	Leaf
+1862	Studley	BATE	John	B	3553
+1862	Studley	BENNETT	Ann	B	5828
+1862	Studley	CARTWRIGHT	Henry	C	1400
+1862	Studley	DAVIS	Ann	D	1069
+1862	Studley	DYER	John	D	5097
+1862	Studley	GALE	Elizabeth	G	202
+1862	Studley	GEE	Arthur	G	1516
+1862	Studley	HEMMING	Thomas	H	6759
+1862	Studley	HODGKINS	Samuel	H	9989
+1844	Wootton Wawen	HORTON	Catherine	H	11944
+1853	Coughton	HORTON	Hannah	H	11962
+1853	Coughton	HORTON	William Charles	H	12004
+1872	Bidford-on-Avon	HOUGHTON	Charles	H	12164
+1853	Bidford-on-Avon	HOUGHTON	Elizabeth	H	12167
+1872	Bidford-on-Avon	HOUGHTON	Harriet	H	12175
+1872	Salford Priors	HOUGHTON	Lucy	H	12183
+1843	Bidford-on-Avon	HOUGHTON	Martha	H	12184
+1843	Wootton Wawen	HOUGHTON	Mary	H	12185
+1844	Studley	HOUGHTON	Mary	H	12185
+1858	Salford Priors	HOUGHTON	Mary	H	12185
+1862	Studley	HOUGHTON	Mary	H	12185
+1872	Bidford-on-Avon	HOUGHTON	Mary	H	12185
+1858	Bidford-on-Avon	HOUGHTON	William	H	12195
+1862	Studley	HUNT	Emily	H	13565
+1862	Studley	KERBY	Sarah	K	1006
+1862	Studley	LONDON	John	L	4145
+1862	Studley	MARTIN	Ann	M	2331
+1862	Studley	MURRELL	William	M	8290
+1862	Studley	PALMER	Frederic Thomas	P	694
+1862	Studley	RICHMOND	William	R	2729
+1862	Studley	ROGERS	Joshua	R	4044
+1862	Studley	ROGERS	Richard	R	4063
+1862	Studley	STRAIN	Jane	S	10885
+1862	Studley	TAYLOR	Ann	T	1019
+1862	Studley	WALL	Susannah	W	1036
+1862	Studley	WEBB	Francis John	W	3490
+1862	Studley	WEBB	Laura	W	3547
+1862	Studley	YATES	Mary Ann	Y	132

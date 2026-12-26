@@ -153,3 +153,5 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Jane Houghton](jane-houghton-bidford-1830.md) | `jane-bidford-1830` | Baptised at Bidford to Thomas, labourer, and Mary. No certain identification with the Studley servant or the Salford bride. |
 | [Jane Houghton](jane-houghton-salford-1853.md) | `jane-salford-1853` | Salford Priors marriage index, 1853. Likely wife of James Summers. Her age and father remain unknown. |
 | [James Summers](james-summers-1853.md) | `james-summers-1853` | In both the 1853 banns and marriages at Salford Priors. Check whether the groom was a widower before linking to the 1850 Studley marriage. |
+| [Joseph Houghton](joseph-houghton-bidford-1825.md) | `joseph-bidford-1825` | Married Ann Pool at Bidford on 28 November 1825. A Grafton labourer is a candidate for the groom. His connection to the child baptised in 1801 remains weak. |
+| [Ann Pool](ann-pool-bidford-1825.md) | `ann-pool-1825` | Bride at St Laurence, Bidford, in 1825. The possible baptism of 1796 and the Grafton census household need to be checked separately. |

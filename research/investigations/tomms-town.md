@@ -1,5 +1,7 @@
 # Was the younger Thomas in Tomms Town a son of the older Thomas?
 
+[The two Marys, a third Studley namesake and the 1862 burial](tomms-town-marys.md)
+
 [The Eckington bailiff and how each district recorded ages](eckington-bailiff.md)
 
 [The Weethley baptism and burial, and two misleading grant years](george-probate.md) · [Eliza’s will](sambourne-eliza.md)

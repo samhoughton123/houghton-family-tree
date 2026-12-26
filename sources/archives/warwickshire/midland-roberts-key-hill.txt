@@ -1,0 +1,4 @@
+File and leaf	Surname	Given	Burial index	Place
+H 8349	HOUGHTON	Robert	1857	St Peter, Binton
+H 8349	HOUGHTON	Robert Malin	1862, register 17681	Key Hill Cemetery, Birmingham
+H 8349	HOUGHTON	Robert	1863, register 18429	Key Hill Cemetery, Birmingham
