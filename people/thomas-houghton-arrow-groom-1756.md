@@ -2,7 +2,7 @@
 
 [All people](README.md) · [Family tree](../README.md) · `thomas-arrow`
 
-Groom at Arrow in 1756. Possible father of the 1759 child.
+Married Ann Harbone at Arrow in 1756. Compare the Salford groom of 1748. A different groom would require a fresh check of the proposed line back to Bayton.
 
 [Illustrated evidence, printed p. 10](../reports/current/houghton-tree-and-bonds.pdf#page=11)
 
@@ -58,7 +58,7 @@ Age fits the 1756 wedding.
 
 **Compare** [thomas-profile · 2](../sources/family/thomas-profile.md#page-2)
 
-**Open point**  No move from Bayton established. Profile mixes burials in 1772 and 1785.
+**Open point**  No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment.
 
 [Investigation Q4](../research/questions.md#q4)
 

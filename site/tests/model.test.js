@@ -103,3 +103,11 @@ test('Monk sibling lines with different grades can be selected separately', () =
     assert.equal(new Set(lanes.map((e) => e.data.lane)).size, 4)
   }
 })
+
+test('Thomas’s family view keeps both weddings separate from the disputed parents', () => {
+  const family = layout('family', 'thomas-1759')
+  const visible = family.edges.flatMap((e) => e.data.records.map((r) => r.id))
+  for (const id of ['C021','C022','C023','C024','C025','C163','C164','C165']) assert.ok(visible.includes(id), id)
+  assert.equal(claims.C163.relation, 'married_to')
+  for (const id of ['C164','C165']) assert.equal(claims[id].relation, 'possibly_same_as')
+})

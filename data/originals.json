@@ -1,5 +1,27 @@
 [
   {
+    "id": "CO1748",
+    "question": "Q1",
+    "record": "Coughton, 26 October 1748. Howton and Derling parish entry and any surviving marriage allegation, bond or licence. Verify Salford, residence, condition and sureties.",
+    "claims": [
+      "C163",
+      "C164",
+      "C165",
+      "C021",
+      "C022",
+      "C026"
+    ],
+    "available_in": [
+      "fr-64d9d7dcf493fd1c4c799bd7",
+      "fr-685a592086557483f7af30fe",
+      "fr-6426909bf493fd6e93a953a0",
+      "worcester-marriage-licences",
+      "salford-archive-checks"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
     "id": "SP1759",
     "question": "Q1",
     "record": "St Matthew, Salford Priors baptism around 19 November 1759, whole opening",
@@ -7,14 +29,19 @@
       "family-history",
       "thomas-profile",
       "search-salfreg",
-      "search-regnewthomas17551764bdbai"
+      "search-regnewthomas17551764bdbai",
+      "salford-archive-checks",
+      "search-sp-th-wild-17481762bdbai",
+      "search-sp-ho-wild-17481762bdi"
     ],
     "claims": [
       "C021",
       "C022",
       "C023",
       "C024",
-      "C026"
+      "C026",
+      "C164",
+      "C165"
     ],
     "status": "missing",
     "obtained_as": []
@@ -375,23 +402,6 @@
     "available_in": [
       "cen-1891-turner-street",
       "bmd-r1892"
-    ],
-    "status": "missing",
-    "obtained_as": []
-  },
-  {
-    "id": "CO1748",
-    "question": "Q1",
-    "record": "Coughton, 26 October 1748. Howton and Derling parish entry and any surviving marriage allegation, bond or licence. Verify Salford, residence, condition and sureties.",
-    "claims": [
-      "C163",
-      "C164",
-      "C165"
-    ],
-    "available_in": [
-      "fr-64d9d7dcf493fd1c4c799bd7",
-      "fr-685a592086557483f7af30fe",
-      "fr-6426909bf493fd6e93a953a0"
     ],
     "status": "missing",
     "obtained_as": []

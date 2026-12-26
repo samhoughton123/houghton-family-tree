@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Research log](log.md) · [Events](events.md) · [Bonds](bonds.md)
 
-Start with Q2 while Q1 awaits access to test the line back from Bidford. Q3 can be investigated independently. For the earlier generations, prioritise the three wills in Q5 before building any pedigree around Richard. All seven questions are open.
+Start with [the 1748 allegation and bond and the 1759 baptism](investigations/q1.md). Both require archive access. Continue Q2 while those records are unavailable. Q3 can be investigated independently. For the earlier generations, prioritise the three wills in Q5 before building any pedigree around Richard. All seven questions are open.
 
 ## Q1
 

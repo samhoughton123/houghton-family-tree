@@ -7,6 +7,7 @@ Each group has an index of Markdown, preserved files and claim/event IDs. A sear
 - [reports/current](../reports/current/README.md) · 2 sources
 - [reports/drafts](../reports/drafts/README.md) · 7 sources
 - [reports/earlier](../reports/earlier/README.md) · 21 sources
+- [reports/salford](../reports/salford/README.md) · 2 sources
 - [sources/archives/herefordshire](archives/herefordshire/README.md) · 35 sources
 - [sources/archives/probate](archives/probate/README.md) · 53 sources
 - [sources/archives/warwickshire](archives/warwickshire/README.md) · 18 sources
@@ -14,8 +15,8 @@ Each group has an index of Markdown, preserved files and claim/event IDs. A sear
 - [sources/civil](civil/README.md) · 84 sources
 - [sources/family](family/README.md) · 4 sources
 - [sources/freereg/entries](freereg/entries/README.md) · 246 sources
-- [sources/freereg/searches](freereg/searches/README.md) · 251 sources
-- [sources/guides](guides/README.md) · 5 sources
+- [sources/freereg/searches](freereg/searches/README.md) · 258 sources
+- [sources/guides](guides/README.md) · 7 sources
 - [sources/kinlet](kinlet/README.md) · 1 source
 - [sources/other/catalogues](other/catalogues/README.md) · 2 sources
 - [sources/other/web](other/web/README.md) · 53 sources

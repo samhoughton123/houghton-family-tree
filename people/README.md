@@ -14,8 +14,8 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Edward Houghton](edward-houghton-1839.md) | `edward` | Bidford stonemason, 1839-1914. |
 | [Charles Houghton](charles-houghton-1799.md) | `charles` | Bidford labourer, 1799-1872. |
 | [Thomas Houghton](thomas-houghton-bidford-father-1799.md) | `thomas-bidford` | Father of Charles in 1799. Compare the 1842 Bidford burial of a Studley resident aged 85. His identification with the child reported at Salford Priors in 1759 is weak. |
-| [Thomas Houghton](thomas-houghton-salford-priors-child-1759.md) | `thomas-1759` | Reported baptism at Salford Priors, 19 November 1759. Separate from the adult until traced forward. The Peters lead concerns an earlier family. See Q1 for the 1748 and 1756 couples. |
-| [Thomas Houghton](thomas-houghton-arrow-groom-1756.md) | `thomas-arrow` | Groom at Arrow in 1756. Possible father of the 1759 child. |
+| [Thomas Houghton](thomas-houghton-salford-priors-child-1759.md) | `thomas-1759` | The family book reports a baptism at St Matthew’s, Salford Priors on 19 November 1759. The original entry is missing. If Salford means Salford Priors, the 1748 wedding connects both places in the family story. The child’s identification with the later Bidford father remains weak. |
+| [Thomas Houghton](thomas-houghton-arrow-groom-1756.md) | `thomas-arrow` | Married Ann Harbone at Arrow in 1756. Compare the Salford groom of 1748. A different groom would require a fresh check of the proposed line back to Bayton. |
 | [Thomas Houghton](thomas-houghton-bayton-father-1726-1732.md) | `thomas-bayton` | Father in Bayton baptisms, 1726-32. Profile dates 1697-1760 unverified. |
 | [William Houghton](william-houghton-mamble-father-1694.md) | `william-mamble` | Father in Mamble, 1694. |
 | [William Howton](william-howton-bayton-elder-1703.md) | `william-elder` | Bayton burial of William the elder, 1703. |
@@ -26,11 +26,11 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Elizabeth Monk](elizabeth-monk.md) | `elizabeth-monk` | Aged 20 at marriage, 1861. |
 | [Elizabeth Maling](elizabeth-maling.md) | `elizabeth-malin` | Mother of Edward. Maiden name from book. |
 | [Mary Spragg](mary-spragg.md) | `mary-spragg` | Bidford mother of Charles. First name in baptism, surname from family history. |
-| [Mary Houghton](mary-houghton-salford-priors-1759.md) | `mary-salford` | Mother named by the book for 1759. Maiden name unknown. |
-| [Ann Harbourne](ann-harbourne.md) | `ann` | Arrow bride. Sam’s spelling retained. |
+| [Mary Houghton](mary-houghton-salford-priors-1759.md) | `mary-salford` | Mother named in the family book’s account of 1759. Her surname before marriage is unknown. Compare Mary Derling of Bidford and the competing Ann Harbourne account. |
+| [Ann Harbourne](ann-harbourne.md) | `ann` | The 1756 Arrow bride appears as Ann Harbone in the transcription. Harbourne is the family spelling. Her identification as the mother of Thomas is disputed. |
 | [Jane Pitt](jane-pitt.md) | `jane-pitt` | Bride at Mamble, 1723. |
 | [Margaret Houghton](margaret-houghton-bayton-1703.md) | `margaret-bayton` | Executor at Bayton, 1703. |
-| [Thomas Houghton](thomas-houghton-salford-priors-father-1759.md) | `thomas-salford` | Father in the family book’s report of the 1759 baptism. |
+| [Thomas Houghton](thomas-houghton-salford-priors-father-1759.md) | `thomas-salford` | Father in the family book’s account of the 1759 baptism. Compare Thomas Howton of Salford in 1748 and Thomas Houghton at Arrow in 1756. |
 | [Thomas Houghton](thomas-houghton-bayton-child-1730.md) | `thomas-1730` | Son baptised 23 February 1729/30 at Bayton. |
 | [Jane Houghton](jane-houghton.md) | `jane-bayton` | Mother in Bayton baptisms. Maiden name unknown. |
 | [Thomas [TL]OUG*N](thomas-uncertain-surname-mamble-1696.md) | `thomas-1696` | Uncertain surname at Mamble, 1696. |
@@ -111,5 +111,5 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Eliza Edkins](eliza-edkins.md) | `eliza-edkins` | Bride at Bidford, 1846. The marriage transcript names her father as William Edkins, mason. |
 | [Robert Monk](robert-monk-pocket-book-maker.md) | `robert-monk` | Pocket book maker, 23, son of James in 1861. Distinct from his sister Elizabeth’s later son Robert Monk Houghton. |
 | [Elizabeth Jennings](elizabeth-jennings-handsworth-1836.md) | `elizabeth-jennings` | Bride of James Monk at Handsworth in 1836. Her identity with the coachman’s wife is unconfirmed. |
-| [Thomas Howton](thomas-howton-coughton-1748.md) | `thomas-howton-1748` | Groom of Salford in the 1748 Coughton marriage. Parish recorded as Salford. No age or parents given. |
-| [Mary Derling](mary-derling.md) | `mary-derling` | Bride from Bidford at Coughton in 1748. Her possible link to the 1759 baptism remains weak. |
+| [Thomas Howton](thomas-howton-coughton-1748.md) | `thomas-howton-1748` | Married Mary Derling at Coughton in 1748 by licence. His parish is written Salford. Howton is a plausible spelling of Houghton. The spelling and place alone cannot identify him as the father in 1759. |
+| [Mary Derling](mary-derling.md) | `mary-derling` | The 1748 bride was from Bidford. The family book names a mother Mary in 1759 but gives no maiden name. Mary Spragg is a candidate in the following generation. |

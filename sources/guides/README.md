@@ -6,6 +6,8 @@
 |---|---|---|
 | [Worcestershire • bishops’ transcripts on microfilm](bt.md) | [`bt`](bt.pdf) | Context |
 | [Worcestershire • parish register guide](parishlists.md) | [`parishlists`](parishlists.pdf) | Context |
+| [Salford and Coughton • catalogue checks](salford-archive-checks.md) | [`salford-archive-checks`](salford-archive-checks.txt) | Context |
 | [Worcestershire • wills on microfilm](wills.md) | [`wills`](wills.pdf) | Context |
 | [Greenbank wills guide](willscollectedbygreenbank.md) | [`willscollectedbygreenbank`](willscollectedbygreenbank.pdf) | Context |
 | [Wills from peculiar parishes](willsfrompeculiarparishes.md) | [`willsfrompeculiarparishes`](willsfrompeculiarparishes.pdf) | Context |
+| [Worcestershire Archive and Archaeology Service • Did Your Ancestors Skip the Banns?](worcester-marriage-licences.md) | [`worcester-marriage-licences`](worcester-marriage-licences.txt) | Context |

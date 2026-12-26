@@ -1084,3 +1084,80 @@ dialog::backdrop {
 .react-flow__node .person-body {
   pointer-events: auto;
 }
+
+/* Keep the same evidence diagram on screen and on the printed sheet. */
+.salford-launch, .salford-summary button, .case-child button {
+  background: #215949; color: #fff; border-radius: 8px; font-weight: 600;
+  padding: 10px 13px; white-space: nowrap;
+}
+.salford-launch {gap: 4px}
+.salford-launch:hover, .salford-summary button:hover {background: #143e32}
+.salford-summary {
+  padding: 15px; border: 1px solid #ccddd5; border-radius: 12px; background: #f0f6f1; margin-bottom: 21px;
+}
+.salford-summary strong { font: 600 18px/1.3 var(--serif); color: #174634 }
+.salford-summary button {font-size: 13px}
+.salford {width: min(950px,96vw); max-height: 94dvh; overscroll-behavior: contain}
+.salford article {font-size: 15px; line-height: 1.5; color: #233d35}
+.case-tools, .case-foot, .case-links {display:flex; align-items:center; flex-wrap: wrap; gap: 8px 20px}
+.case-tools {
+  position:sticky;top:0;z-index:2;padding: 12px 32px;background: #204e40; color:white;
+  font-size: 14px; font-weight:600
+}
+.case-tools span {margin-right:auto}
+.case-tools button {min-height:32px}
+.case-body {padding: 28px 38px}
+.case-label {text-transform:uppercase; font: 700 12px/1.4 'DM Sans Variable',sans-serif; letter-spacing: 1.25px; color:#386858}
+.case-body h2 {font: 600 clamp(25px,3.7vw,36px)/1.15 var(--serif); letter-spacing:-1px; margin:6px 0 10px}
+.case-body h3 {margin:0 0 8px; font-size:21px}
+.case-intro {color:#54675e; margin-bottom:21px}
+.case-pair, .case-context, .case-tasks {display:grid; grid-template-columns: 1fr 1fr; gap:22px}
+.case-pair section {background:#f0f6f1; border: 1px solid #c7ded1; border-radius:14px; padding:17px 19px; display:flex; flex-direction:column}
+.case-pair h3 {margin:6px 0 10px}
+.case-body p+p {margin-top:9px}
+.case-body a svg {display:none}
+.case-body a {display:inline; text-decoration:underline; text-decoration-color:#85a99a; text-underline-offset:3px}
+.case-links {padding-top:14px;margin-top:auto;font-size:13px;gap:8px 15px}
+.case-links a {font-weight:650}
+.case-links span {font-weight:450}
+.case-join {width:51%; margin:auto; height:24px; border:2px dashed #ac6354; border-top:0;position:relative}
+.case-join span {position:absolute; bottom:-14px;left:50%; transform:translateX(-50%);color:#984735;background:#fffefa;border-radius:50%;width:28px;line-height:26px;text-align:center;font-weight:700;border:1px solid #ac6354}
+.case-child {background:#faeee7; padding:15px; border-radius:13px; margin:14px auto 22px; text-align:center;width: fit-content;min-width:70%}
+.case-child .case-label {color:#92422e}
+.case-child h3 {margin:3px 0;font-size:25px}
+.case-child button {margin-top:10px;padding:7px 12px;font-size:13px}
+.case-impact {margin:18px 0;padding:12px 16px;border-left:4px solid #bf9044;background:#fcf6e8}
+.case-tasks b {display:block;margin-bottom:3px;color:#245b49}
+.case-tasks p+p {margin:0}
+.case-foot {font-size:12px;margin-top:18px;padding-top:13px;border-top:1px solid var(--line)}
+.case-foot span {margin-left:auto}
+@media (max-width: 1250px) {.people-count {display:none}}
+@media (max-width: 740px) {
+  .salford-launch span,.case-join {display:none}
+  .salford-launch {padding:9px;font-size:13px}
+  .case-tools {padding:8px 15px;font-size:12px;gap:12px}
+  .case-body {padding: 20px 16px}
+  .case-pair, .case-context, .case-tasks {grid-template-columns:1fr;gap:14px}
+  .case-foot span {margin:0}
+  .salford article {font-size:14px}
+}
+@media print {
+  @page {size:A4; margin:10mm 12mm}
+  html:has(.salford), body:has(.salford) {background:white; print-color-adjust:exact; -webkit-print-color-adjust:exact}
+  body:has(.salford) #root, .case-tools, .salford button, .salford .case-local, .salford::backdrop {display:none}
+  dialog.salford {display:block;position:static;inset:auto;margin:0;width:100%;max-width:none;max-height:none;overflow:visible;border-radius:0;background:white}
+  .salford article {font-size:13.5px;line-height:1.44}
+  .case-body {padding:0}
+  .case-label {font-size:10.5px}
+  .case-body h2 {font-size:29px}
+  .case-body h3 {font-size:17px}
+  .case-child h3 {font-size:21px}
+  .case-pair section {padding:13px}
+  .case-links {font-size:11.5px; gap:4px 12px}
+  .case-intro {margin-bottom:14px}
+  .case-pair,.case-context,.case-tasks {grid-template-columns:1fr 1fr;gap:17px}
+  .case-join {display:block;height:18px}
+  .case-child {padding:11px 15px;margin-bottom:17px}
+  .case-impact {margin:15px 0}
+  .case-foot {font-size:11px}
+}

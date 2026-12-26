@@ -9,6 +9,8 @@ export const claims = Object.fromEntries(graph.claims.map((c) => [c.id, c]))
 export const links = (id) => graph.claims.filter((c) => c.subject === id || c.object === id)
 export const events = (id) =>
   graph.events.filter((e) => e.participants.includes(id)).sort((a, b) => a.when.localeCompare(b.when))
+export const salfordLinks = ['C020', 'C021', 'C022', 'C023', 'C024', 'C025', 'C026', 'C027', 'C163', 'C164', 'C165']
+export const salfordPeople = new Set(salfordLinks.flatMap((id) => [claims[id].subject, claims[id].object]))
 export const other = (c, id) => (c.subject === id ? c.object : c.subject)
 export const spouses = (id) =>
   links(id)

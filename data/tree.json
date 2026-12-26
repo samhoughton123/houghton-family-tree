@@ -78,7 +78,7 @@
     {
       "id": "thomas-1759",
       "name": "Thomas Houghton",
-      "note": "Reported baptism at Salford Priors, 19 November 1759. Separate from the adult until traced forward. The Peters lead concerns an earlier family. See Q1 for the 1748 and 1756 couples.",
+      "note": "The family book reports a baptism at St Matthew’s, Salford Priors on 19 November 1759. The original entry is missing. If Salford means Salford Priors, the 1748 wedding connects both places in the family story. The child’s identification with the later Bidford father remains weak.",
       "report_page": 9,
       "aliases": [],
       "profile": "thomas-houghton-salford-priors-child-1759.md"
@@ -86,7 +86,7 @@
     {
       "id": "thomas-arrow",
       "name": "Thomas Houghton",
-      "note": "Groom at Arrow in 1756. Possible father of the 1759 child.",
+      "note": "Married Ann Harbone at Arrow in 1756. Compare the Salford groom of 1748. A different groom would require a fresh check of the proposed line back to Bayton.",
       "report_page": 10,
       "aliases": [],
       "profile": "thomas-houghton-arrow-groom-1756.md"
@@ -187,7 +187,7 @@
     {
       "id": "mary-salford",
       "name": "Mary Houghton",
-      "note": "Mother named by the book for 1759. Maiden name unknown.",
+      "note": "Mother named in the family book’s account of 1759. Her surname before marriage is unknown. Compare Mary Derling of Bidford and the competing Ann Harbourne account.",
       "report_page": 21,
       "aliases": [],
       "profile": "mary-houghton-salford-priors-1759.md"
@@ -195,7 +195,7 @@
     {
       "id": "ann",
       "name": "Ann Harbourne",
-      "note": "Arrow bride. Sam’s spelling retained.",
+      "note": "The 1756 Arrow bride appears as Ann Harbone in the transcription. Harbourne is the family spelling. Her identification as the mother of Thomas is disputed.",
       "report_page": 22,
       "aliases": [
         "Ann Harbone"
@@ -221,7 +221,7 @@
     {
       "id": "thomas-salford",
       "name": "Thomas Houghton",
-      "note": "Father in the family book’s report of the 1759 baptism.",
+      "note": "Father in the family book’s account of the 1759 baptism. Compare Thomas Howton of Salford in 1748 and Thomas Houghton at Arrow in 1756.",
       "report_page": 9,
       "aliases": [],
       "profile": "thomas-houghton-salford-priors-father-1759.md"
@@ -875,7 +875,7 @@
     {
       "id": "thomas-howton-1748",
       "name": "Thomas Howton",
-      "note": "Groom of Salford in the 1748 Coughton marriage. Parish recorded as Salford. No age or parents given.",
+      "note": "Married Mary Derling at Coughton in 1748 by licence. His parish is written Salford. Howton is a plausible spelling of Houghton. The spelling and place alone cannot identify him as the father in 1759.",
       "report_page": null,
       "aliases": [
         "Thos Howton"
@@ -885,7 +885,7 @@
     {
       "id": "mary-derling",
       "name": "Mary Derling",
-      "note": "Bride from Bidford at Coughton in 1748. Her possible link to the 1759 baptism remains weak.",
+      "note": "The 1748 bride was from Bidford. The family book names a mother Mary in 1759 but gives no maiden name. Mary Spragg is a candidate in the following generation.",
       "report_page": null,
       "aliases": [],
       "profile": "mary-derling.md"
@@ -1521,7 +1521,7 @@
           "locator": "1"
         }
       ],
-      "gap": "Original entry unseen.",
+      "gap": "Read the full 1759 entry. Compare Mary Derling, who married a Thomas Howton of Salford in 1748. The family book gives no maiden name.",
       "question": "Q1"
     },
     {
@@ -1543,7 +1543,7 @@
           "locator": "1"
         }
       ],
-      "gap": "Original entry unseen.",
+      "gap": "The original entry is missing. The 1748 Salford groom and the 1756 Arrow groom could be different men. Look for evidence of remarriage.",
       "question": "Q1"
     },
     {
@@ -1668,7 +1668,7 @@
           "locator": "2"
         }
       ],
-      "gap": "No move from Bayton established. Profile mixes burials in 1772 and 1785.",
+      "gap": "No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment.",
       "question": "Q4"
     },
     {
@@ -4678,7 +4678,7 @@
         }
       ],
       "counterevidence": [],
-      "gap": "Obtain the register and any surviving licence papers for ages, conditions, bondsmen and signatures.",
+      "gap": "A licence allowed the couple to marry without public banns. The registry may have kept the allegation and financial bond. Check for ages, occupations, residences, bachelor or widower and spinster or widow status, and named guarantors. A guarantor could be a friend or relative.",
       "question": "Q1"
     },
     {
@@ -4687,7 +4687,7 @@
       "relation": "possibly_same_as",
       "object": "thomas-salford",
       "status": "weak",
-      "reason": "The groom’s name, Salford residence and date fit a possible father of the 1759 child. His bride was Mary, as in the family account.",
+      "reason": "The wedding names Thomas Howton of Salford and Mary Derling of Bidford. If Salford means Salford Priors, these places fit the reported baptism parish and the later family’s home. Bidford uses Houton in 1788 and Houghton in 1799. Howton is a plausible variant, but spelling and geography alone cannot identify the groom as this father.",
       "evidence": [
         {
           "source": "fr-64d9d7dcf493fd1c4c799bd7",
@@ -4704,6 +4704,14 @@
         {
           "source": "family-history",
           "locator": "1"
+        },
+        {
+          "source": "fr-054",
+          "locator": ""
+        },
+        {
+          "source": "fr-000",
+          "locator": ""
         }
       ],
       "counterevidence": [
@@ -4754,7 +4762,7 @@
           "locator": "1"
         }
       ],
-      "gap": "No maiden name is supplied for the reported mother. Confirm the baptism, look for intervening births and rule out a burial or remarriage. The alternative account points to Ann.",
+      "gap": "The original 1759 entry is missing. Even a reading of Mary would leave her maiden name unknown. Test residence, intervening births, burials and remarriage. If the 1748 groom was a different man, recheck the proposed connection through Bayton to William, Margaret and Richard.",
       "question": "Q1"
     }
   ],

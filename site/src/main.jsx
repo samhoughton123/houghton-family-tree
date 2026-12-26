@@ -9,6 +9,7 @@ import { people, graph, searchPeople, subtitle, claims, explanation, groups, rea
 import { layout } from './layout'
 import Tree, { Cameo, Oak } from './Tree'
 import Inspector, { Grade } from './Inspector'
+import Salford from './Salford'
 import './style.css'
 
 function PersonSearch({ choose }) {
@@ -172,6 +173,7 @@ function Dialog({ close }) {
 const start = { mode: 'family', subject: 'bert', selection: null }
 function App() {
   const [history, setHistory] = useState({ stack: [start], at: 0 })
+  const [compare, setCompare] = useState(location.hash === '#salford')
   const [modal, setModal] = useState(false)
   const view = history.stack[history.at]
   const { mode, subject, selection } = view
@@ -207,12 +209,13 @@ function App() {
   }
   useEffect(() => {
     function escape(e) {
-      if (e.key === 'Escape' && !modal) close()
+      if (e.key === 'Escape' && !modal && !compare) close()
     }
     window.addEventListener('keydown', escape)
     return () => window.removeEventListener('keydown', escape)
   })
   const props = {
+    compare: () => setCompare(true),
     open,
     showEdge,
     move,
@@ -237,6 +240,9 @@ function App() {
         </button>
         <PersonSearch choose={(id) => visit({ subject: id, selection: { type: 'person', id } })} />
         <div className="header-end">
+          <button className="salford-launch" onClick={props.compare} aria-label="Compare Salford 1759">
+            <span>Salford </span>1759
+          </button>
           <span className="people-count">
             <Users size={17} />
             {graph.people.length} people
@@ -262,6 +268,16 @@ function App() {
         </ReactFlowProvider>
         {selection && <Inspector key={selection.id} {...props} back={() => historyNav(-1)} />}
       </div>
+      {compare && <Salford
+        close={() => setCompare(false)}
+        child={() => { setCompare(false); move('thomas-1759', true) }}
+        inspect={(id) => {
+          setCompare(false)
+          const c = claims[id]
+          visit({mode: 'family', subject: ['C020','C027'].includes(id) ? c.object : 'thomas-1759',
+            selection: {type:'edge', id, records:[c]}})
+        }}
+      />}
       {modal && <Dialog close={() => setModal(false)} />}
     </div>
   )

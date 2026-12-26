@@ -46,7 +46,7 @@ Age fits the 1756 wedding.
 
 **Compare** [thomas-profile · 2](../sources/family/thomas-profile.md#page-2)
 
-**Open point**  No move from Bayton established. Profile mixes burials in 1772 and 1785.
+**Open point**  No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment.
 
 [Investigation Q4](../research/questions.md#q4)
 

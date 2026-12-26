@@ -62,6 +62,10 @@ def brief():
     queue = load('data/queue.json')
     row = next_open(queue)
     print('Latest handover: sessions/' + handovers()[0])
+    for item in queue:
+        if item['status'] == 'blocked' and item['impact'] == 'Critical':
+            print(item['id'], item['title'], '· awaiting access')
+            print(item['blocker'])
     if not row:
         print('No open work. Review blockers in NEXT_STEPS.md.')
         return
@@ -239,8 +243,12 @@ def emit(claims, people, catalog, refs, cite):
 
     lines = ['# Next steps', '', '[Current state](CURRENT_STATE.md) · [Handover](sessions/README.md) · [Search limits](research/negative-results/README.md) · [Originals](sources/originals.md)', '']
     selected = next_open(queue)
+    waiting = [item for item in queue if item['status'] == 'blocked' and item['impact'] == 'Critical']
+    for item in waiting:
+        lines += [f"**Highest priority awaiting access · [{item['title']}](research/investigations/{item['id'].lower()}.md)**", '', item['action'], '', item['blocker'], '']
     if selected:
-        lines += [f"**Start with {selected['id']} · {selected['title']}**", '', selected['action'], '']
+        label = "Available while waiting" if waiting else "Start with"
+        lines += [f"**{label} · {selected['id']} · {selected['title']}**", '', selected['action'], '']
     else:
         lines += ['No case is open. Review the blocked cases before selecting further work.', '']
     lines += ['| Rank | Investigation | Impact | Why it matters | Next action |','|---|---|---|---|---|']

@@ -290,7 +290,7 @@ Reported by the family history for St Matthew’s on 19 November 1759.
 
 **Compare** [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
-Original entry unseen.
+Read the full 1759 entry. Compare Mary Derling, who married a Thomas Howton of Salford in 1748. The family book gives no maiden name.
 
 [Investigation Q1](questions.md#q1)
 
@@ -306,7 +306,7 @@ Reported by the family history for St Matthew’s on 19 November 1759.
 
 **Compare** [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
-Original entry unseen.
+The original entry is missing. The 1748 Salford groom and the 1756 Arrow groom could be different men. Look for evidence of remarriage.
 
 [Investigation Q1](questions.md#q1)
 
@@ -384,7 +384,7 @@ Age fits the 1756 wedding.
 
 **Compare** [thomas-profile · 2](../sources/family/thomas-profile.md#page-2)
 
-No move from Bayton established. Profile mixes burials in 1772 and 1785.
+No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment.
 
 [Investigation Q4](questions.md#q4)
 
@@ -2108,7 +2108,7 @@ St Peter, Coughton, 26 October 1748. Thomas Howton of Salford married Mary Derli
 
 [fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md)
 
-Obtain the register and any surviving licence papers for ages, conditions, bondsmen and signatures.
+A licence allowed the couple to marry without public banns. The registry may have kept the allegation and financial bond. Check for ages, occupations, residences, bachelor or widower and spinster or widow status, and named guarantors. A guarantor could be a friend or relative.
 
 [Investigation Q1](questions.md#q1)
 
@@ -2118,9 +2118,9 @@ Obtain the register and any surviving licence papers for ages, conditions, bonds
 
 [Thomas Howton](../people/thomas-howton-coughton-1748.md) (`thomas-howton-1748`) may be the same person as [Thomas Houghton](../people/thomas-houghton-salford-priors-father-1759.md) (`thomas-salford`) · **weak**
 
-The groom’s name, Salford residence and date fit a possible father of the 1759 child. His bride was Mary, as in the family account.
+The wedding names Thomas Howton of Salford and Mary Derling of Bidford. If Salford means Salford Priors, these places fit the reported baptism parish and the later family’s home. Bidford uses Houton in 1788 and Houghton in 1799. Howton is a plausible variant, but spelling and geography alone cannot identify the groom as this father.
 
-[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1)
+[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md)
 
 **Compare** [fr-001](../sources/freereg/entries/fr-001.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
@@ -2140,6 +2140,6 @@ The 1748 bride married a Thomas Howton of Salford. The family book gives the 175
 
 **Compare** [fr-001](../sources/freereg/entries/fr-001.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
-No maiden name is supplied for the reported mother. Confirm the baptism, look for intervening births and rule out a burial or remarriage. The alternative account points to Ann.
+The original 1759 entry is missing. Even a reading of Mary would leave her maiden name unknown. Test residence, intervening births, burials and remarriage. If the 1748 groom was a different man, recheck the proposed connection through Bayton to William, Margaret and Richard.
 
 [Investigation Q1](questions.md#q1)

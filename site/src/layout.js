@@ -130,6 +130,11 @@ function family(focus) {
     matches.forEach((id, i) => {
       map[id] = { x: Math.max(...center.map((p) => map[p].x)) + 350 * (1 + i), y: 0 }
     })
+  if (focus === 'thomas-1759') {
+    // Show both weddings without drawing an unsupported parental link.
+    row(['mary-salford', 'thomas-salford', 'thomas-arrow', 'ann'], 0, -1, 315)
+    row(['mary-derling', 'thomas-howton-1748'], -315, -2, 315)
+  }
   return map
 }
 

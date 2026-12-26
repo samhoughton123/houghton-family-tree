@@ -24,6 +24,8 @@ import {
   archiveURL,
   readable,
 } from './model'
+import { SalfordSummary } from './Salford'
+import { salfordLinks, salfordPeople, claims } from './model'
 import { Cameo } from './Tree'
 
 function Out({ href, children, className }) {
@@ -124,7 +126,7 @@ function PersonSummary({ p, open, showEdge }) {
             <h3>
               {
                 {
-                  Parent: 'Parents',
+                  Parent: p.id === 'thomas-1759' ? 'Proposed parents' : 'Parents',
                   Spouse: 'Marriage',
                   Child: 'Children',
                   'Possible match': 'Possible matches',
@@ -275,14 +277,20 @@ function Details({ p, c }) {
     </>
   )
 }
-export default function Inspector({ selection, open, move, showEdge, back, close, canBack }) {
+export default function Inspector({ selection, open, move, showEdge, back, close, canBack, compare }) {
   const [tab, setTab] = useState('Evidence')
   const scroll = useRef(null)
   const p = selection.type === 'person' ? people[selection.id] : null
   const c = p ? null : selection.records.find((r) => r.id === selection.id)
-  const docs = documents(
-    p ? [...links(p.id).flatMap(sourceRows), ...events(p.id).flatMap((e) => e.sources)] : sourceRows(c),
-  )
+  const related = p ? salfordPeople.has(p.id) : salfordLinks.includes(c.id)
+  const context = p?.id === 'thomas-1759'
+    ? ['C025', 'C163', 'C164', 'C165'].flatMap((id) => sourceRows(claims[id])) : []
+  const guides = related ? ['worcester-marriage-licences', 'salford-archive-checks', 'bt']
+    .map((source) => ({ source, locator: '' })) : []
+  const docs = documents([
+    ...(p ? [...links(p.id).flatMap(sourceRows), ...events(p.id).flatMap((e) => e.sources)] : sourceRows(c)),
+    ...context, ...guides,
+  ])
   useEffect(() => {
     scroll.current.scrollTop = 0
   }, [tab, selection.id])
@@ -383,13 +391,15 @@ export default function Inspector({ selection, open, move, showEdge, back, close
         ))}
       </div>
       <div className="panel-body" ref={scroll}>
+        {tab === 'Evidence' && related && <SalfordSummary compare={compare} />}
         {tab === 'Evidence' && (p ? <PersonSummary {...{ p, open, showEdge }} /> : <EdgeSummary c={c} />)}
         {tab === 'Documents' && (
           <>
             <p className="note">
               Sources for {p ? 'this person’s events and relationships' : 'this specific link'}, including
-              conflicting readings.
+              conflicting readings. {context.length > 0 && "Includes both candidate weddings for comparison."}
             </p>
+            {related && <p className="note">The archive guides and search log explain where to look. They carry no weight for parentage.</p>}
             {docs.map((d) => (
               <Document key={d.id} doc={d} />
             ))}

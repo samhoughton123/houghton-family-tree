@@ -2,7 +2,9 @@
 
 **26 December 2026** · [Family line](README.md) · [Next steps](NEXT_STEPS.md) · [Document audit](research/document-audit.md)
 
-**First actionable priority** · [Q2, Bidford and Studley](research/investigations/bidford-studley.md). [Q1, the 1759 Salford Priors baptism](research/investigations/q1.md) remains critical and awaits the register or parish index. [The Bayton wills](research/investigations/q5.md) of 1732, 1725 and 1703 are the strongest targets for the earlier generations. [Richard’s proposed connection](research/investigations/claims/C046.md) remains speculative.
+**Top priorities** · [The 1748 licence papers and original 1759 baptism](research/investigations/q1.md) are both outstanding. [View the illustrated comparison](reports/salford/parents-1759.pdf).
+
+**Fallback while waiting for access** · [Q2, Bidford and Studley](research/investigations/bidford-studley.md). [Q1, the 1759 Salford Priors baptism](research/investigations/q1.md) remains critical and awaits the register or parish index. [The Bayton wills](research/investigations/q5.md) of 1732, 1725 and 1703 are the strongest targets for the earlier generations. [Richard’s proposed connection](research/investigations/claims/C046.md) remains speculative.
 
 **New 1748 lead.** [Thomas Howton of Salford and Mary Derling of Bidford](research/investigations/peters-dofin.md) married by licence at Coughton. Their possible link to 1759 is weak. Ann Peters belongs to a separate hypothesis about John around 1700. No earlier generation has been established.
 

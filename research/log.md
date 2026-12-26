@@ -65,3 +65,9 @@ Linked the 1842 burial to the civil index as a candidate, traced a separate 1844
 [Handover](../sessions/2026-12-26-07.md) · [Evidence and alternatives](investigations/peters-dofin.md)
 
 Separated the proposed early family from the 1759 child. Traced Richard Howton’s Samborne household and found a 1748 marriage by licence relevant to the disputed 1759 parents. Added C163–C165 without promoting either parentage theory.
+
+## 26 December 2026 · Salford evidence diagram
+
+[Handover](../sessions/2026-12-26-08.md) · [Comparison](../reports/salford/parents-1759.md) · [Case](investigations/q1.md)
+
+Added both wedding records to the child’s family view and compared the 1748 licence with the reported 1759 baptism. Preserved the archive guidance and search results. No grade changed.

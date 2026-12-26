@@ -2,7 +2,7 @@
 
 [All people](README.md) · [Family tree](../README.md) · `thomas-1759`
 
-Reported baptism at Salford Priors, 19 November 1759. Separate from the adult until traced forward. The Peters lead concerns an earlier family. See Q1 for the 1748 and 1756 couples.
+The family book reports a baptism at St Matthew’s, Salford Priors on 19 November 1759. The original entry is missing. If Salford means Salford Priors, the 1748 wedding connects both places in the family story. The child’s identification with the later Bidford father remains weak.
 
 [Illustrated evidence, printed p. 9](../reports/current/houghton-tree-and-bonds.pdf#page=10)
 
@@ -16,7 +16,7 @@ Reported by the family history for St Matthew’s on 19 November 1759.
 
 **Compare** [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
-**Open point**  Original entry unseen.
+**Open point**  Read the full 1759 entry. Compare Mary Derling, who married a Thomas Howton of Salford in 1748. The family book gives no maiden name.
 
 [Investigation Q1](../research/questions.md#q1)
 
@@ -28,7 +28,7 @@ Reported by the family history for St Matthew’s on 19 November 1759.
 
 **Compare** [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
-**Open point**  Original entry unseen.
+**Open point**  The original entry is missing. The 1748 Salford groom and the 1756 Arrow groom could be different men. Look for evidence of remarriage.
 
 [Investigation Q1](../research/questions.md#q1)
 

@@ -39,8 +39,15 @@ for (const [page] of readFileSync(resolve(root, 'INTERESTING_FACTS.md'), 'utf8')
 for (const c of graph.claims)
   if (c.question) add('research/investigations/' + c.question.toLowerCase() + '.md')
 add('research/questions.md')
+add('reports/salford/parents-1759.pdf')
 add('research/grading.md')
 add('research/investigations/peters-dofin.md')
+for (const source of Object.values(catalog)) {
+  if (/^(worcester-marriage-licences|salford-archive-checks|search-sp-)/.test(source.id) || source.id === 'bt') {
+    add(source.file)
+    add(source.markdown)
+  }
+}
 add('research/investigations/bidford-studley.md')
 add('research/investigations/census-households.md')
 add('research/decisions/history.md')

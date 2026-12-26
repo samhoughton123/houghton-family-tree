@@ -1,0 +1,101 @@
+import React, { useRef, useEffect } from 'react'
+import { createPortal } from 'react-dom'
+import { ArrowUpRight, GitFork, Printer, X } from 'lucide-react'
+import { claims, readable, statusLabel } from './model'
+
+const git = 'https://github.com/samhoughton123/houghton-family-tree/blob/main/'
+function Source({ path, children }) {
+  return <a href={git + path} target="_blank" rel="noreferrer">{children} <ArrowUpRight size={12} /></a>
+}
+function Link({ id, inspect, children }) {
+  return (
+    <a href={git + 'research/investigations/claims/' + id + '.md'}
+      onClick={(e) => {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return
+        e.preventDefault()
+        inspect(id)
+      }}>
+      {children}{!['C020','C027'].includes(id) && <span> · {statusLabel(claims[id].status)}</span>}
+    </a>
+  )
+}
+
+export function SalfordSummary({ compare }) {
+  return <section className="salford-summary">
+    <strong>Who were Thomas’s parents?</strong>
+    <p>The book names Thomas and Mary. The family profile points to Thomas and Ann.
+      A 1748 marriage links a Salford groom with a Bidford bride. Both parentage claims remain disputed.</p>
+    <button onClick={compare}><GitFork size={16} />Compare the two marriages</button>
+  </section>
+}
+
+export default function Salford({ close, inspect, child }) {
+  const ref = useRef(null)
+  useEffect(() => {
+    const el = ref.current
+    el.showModal()
+    return () => el.close()
+  }, [])
+  return createPortal(
+    <dialog className="salford" ref={ref} aria-labelledby="salford-title" onCancel={close}
+      onClick={(e) => { if (e.target === ref.current) close() }}>
+      <article>
+        <div className="case-tools">
+          <span>Houghton family archive</span>
+          <button onClick={() => window.print()}><Printer size={16} />Print</button>
+          <button aria-label="Close comparison" onClick={close}><X size={20} /></button>
+        </div>
+        <div className="case-body">
+          <div className="case-label">Salford Priors &nbsp; / &nbsp; Parentage under review</div>
+          <h2 id="salford-title">Who were Thomas Houghton’s parents?</h2>
+          <p className="case-intro">Two weddings are documented. The family book reports a baptism in 1759, but we still need the original entry to check the parents’ names.</p>
+          <div className="case-pair">
+            <section>
+              <div className="case-label">26 October 1748 &nbsp; · &nbsp; Coughton</div>
+              <h3>Thomas Howton &amp; Mary Derling</h3>
+              <p>Thomas gave his parish as <b>Salford</b> and Mary’s was <b>Bidford</b>. They <a href="https://www.freereg.org.uk/search_records/64d9d7dcf493fd1c4c799bd7/thomas-howton-mary-derling-marriage-warwickshire-coughton-1748-10-26" target="_blank" rel="noreferrer">married by licence</a> at St Peter’s. Three index entries describe one wedding.</p>
+              <p>The <Source path="sources/family/pages/printed-01.md">family book, p. 1</Source> names Thomas and Mary. It gives no surname for the mother. The eleven years between the wedding and baptism are untraced.</p>
+              <div className="case-links"><Link id="C163" inspect={inspect}>Marriage</Link><Link id="C165" inspect={inspect}>Mary’s identity</Link></div>
+            </section>
+            <section>
+              <div className="case-label">27 June 1756 &nbsp; · &nbsp; Arrow</div>
+              <h3>Thomas Houghton &amp; Ann Harbourne</h3>
+              <p>The <a href="https://www.freereg.org.uk/search_records/5ed233dff493fdb0aab10317/thomas-houghton-ann-harbone-marriage-warwickshire-arrow-1756-06-27" target="_blank" rel="noreferrer">Holy Trinity transcription</a> spells her name <b>Ann Harbone</b>. The date fits a child born three years later. The entry gives no link to Salford Priors.</p>
+              <p>The <Source path="sources/family/thomas-profile.md#page-1">family profile</Source> assigns a son Thomas to this couple. The <Source path="sources/family/testimony.md#ann-harbourne">family recollection</Source> supports the marriage. The book names Mary as mother.</p>
+              <div className="case-links"><Link id="C025" inspect={inspect}>Marriage</Link><Link id="C023" inspect={inspect}>Motherhood</Link></div>
+            </section>
+          </div>
+          <div className="case-join" aria-hidden="true"><span>?</span></div>
+          <section className="case-child">
+            <div className="case-label">Disputed parentage</div>
+            <h3>Thomas Houghton</h3>
+            <p>Reported baptism · 19 November 1759 · St Matthew’s, Salford Priors</p>
+            <button onClick={child}>View Thomas in the tree <GitFork size={15} /></button>
+          </section>
+          <div className="case-context">
+            <section>
+              <h3>Why the spelling and places matter</h3>
+              <p>Bidford transcriptions use <Source path="sources/freereg/entries/fr-054.md">Houton in 1788</Source> and <Source path="sources/freereg/entries/fr-000.md">Houghton in 1799</Source>. Howton is a plausible variant. Spelling alone cannot identify a family.</p>
+              <p>If “Salford” meant Salford Priors, the 1748 couple connects the reported baptism parish with the later family’s home. The <Link id="C020" inspect={inspect}>child-to-adult link</Link> is weak. A possible 1842 burial at 85 suggests birth around <span style={{whiteSpace:"nowrap"}}>1756–57</span>.</p>
+            </section>
+            <section>
+              <h3>What “by licence” means</h3>
+              <p>A licence allowed the wedding without the usual public announcements in church, called banns. The <b>allegation</b> was a declaration that the couple could legally marry. The <b>bond</b> provided a financial guarantee.</p>
+              <p>Look for ages, occupations, addresses, previous marriages and the person who guaranteed the bond. A guarantor could be a friend or relative. The <Source path="sources/guides/worcester-marriage-licences.md">archive guide</Source> explains why these papers often outlast the licence.</p>
+            </section>
+          </div>
+          <div className="case-impact"><b>What could change?</b> If Mary Derling was the mother, we must check whether the 1748 and 1756 grooms were different men or one man who remarried. Reassess the <Link id="C027" inspect={inspect}>Bayton link</Link> before tracing back through William, Margaret or Richard. Ann Peters belongs to a separate, earlier hypothesis.</div>
+          <h3 className="case-next">The two records we need most</h3>
+          <div className="case-tasks">
+            <p><b>01 &nbsp; The 1748 allegation and bond</b>Check the weeks before 26 October for both names and the parish of Salford. Verify the groom and any sureties. <a href="https://www.explorethepast.co.uk/2026/03/marriagelicences/" target="_blank" rel="noreferrer">Archive guide</a></p>
+            <p><b>02 &nbsp; The original 1759 baptism</b>Read the full register opening for 19 November and compare nearby entries. Even “Mary” alone would leave her surname open. <Source path="sources/guides/bt.md#page-7">Transcript guide</Source></p>
+          </div>
+          <div className="case-foot">
+            <Source path="research/investigations/q1.md">Research notes &amp; references</Source>
+            <a className="case-local" href={readable('research/investigations/q1.md')} target="_blank" rel="noreferrer">Saved evidence ↗</a>
+            <span>Reviewed 26 December 2026</span>
+          </div>
+        </div>
+      </article>
+    </dialog>, document.body)
+}

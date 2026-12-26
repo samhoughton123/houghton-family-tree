@@ -2668,6 +2668,7 @@
         "C018",
         "C019",
         "C020",
+        "C164",
         "E043"
       ],
       "missing_originals": [
@@ -3291,6 +3292,7 @@
         "C019",
         "C120",
         "C121",
+        "C164",
         "E041"
       ],
       "missing_originals": []
@@ -8148,6 +8150,57 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "salford-1759-pdf": {
+      "title": "Salford Priors • 1759 parentage comparison · PDF",
+      "file": "reports/salford/parents-1759.pdf",
+      "markdown": "reports/salford/parents-1759.md",
+      "sha256": "c7ec818ffa34ef082f84e59ad23f1ba24713c3139eeb24df2aa9f8ca8a526450",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": null,
+      "lookup_url": null,
+      "transcription_quality": "Generated research summary from the interactive tree.",
+      "original_status": "Working copy retained",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "salford-1759-png": {
+      "title": "Salford Priors • 1759 parentage comparison · PNG",
+      "file": "reports/salford/parents-1759.png",
+      "markdown": "reports/salford/parents-1759.md",
+      "sha256": "2734f92c023e314e5707f90fcb0ae7e0557a9eb11a343cb5b6cefd9772a045fe",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": null,
+      "lookup_url": null,
+      "transcription_quality": "Generated research summary from the interactive tree.",
+      "original_status": "Working copy retained",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "salford-archive-checks": {
+      "title": "Salford and Coughton • catalogue checks",
+      "file": "sources/guides/salford-archive-checks.txt",
+      "markdown": "sources/guides/salford-archive-checks.md",
+      "sha256": "11ca43564e38ae923c8904d7aa8009f04c7b86affd6593e810613b30865f88ec",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": null,
+      "lookup_url": "https://e-services.worcestershire.gov.uk/CalmView/default.aspx",
+      "transcription_quality": "Search terms and count lines from catalogue results. No manuscripts.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": [
+        "CO1748",
+        "SP1759"
+      ]
+    },
     "salford-priors-family-extracts": {
       "title": "Salford Priors family extracts",
       "file": "reports/earlier/salford-priors-family-extracts.pdf",
@@ -12165,6 +12218,122 @@
         "SP1759-BT"
       ]
     },
+    "search-sp-da-wild-ling17001770bdin": {
+      "title": "FreeREG • Last Name DA*LING Exact Match? Yes Start Year 1700 End Year 1770 Record Type All County Warwickshire Place Salford Priors (including 100 additional places within 11.9 miles ) Include Family Members Yes We found 1 Result",
+      "file": "sources/freereg/searches/search-sp-da-wild-ling17001770bdin.html.txt",
+      "markdown": "sources/freereg/searches/search-sp-da-wild-ling17001770bdin.md",
+      "sha256": "1d56ed29c6f11766c560665d0241b56cf833a0d3d95a2dafeb873979adc53068",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.freereg.org.uk/search_queries/6b2fd657132a0d8110b89439",
+      "lookup_url": null,
+      "transcription_quality": "Transcribed search results, no image.",
+      "original_status": "Discovery aid",
+      "preservation": "cleaned HTML",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "search-sp-de-wild-ling17001770bdin": {
+      "title": "FreeREG • Last Name DE*LING Exact Match? Yes Start Year 1700 End Year 1770 Record Type All County Warwickshire Place Salford Priors (including 100 additional places within 11.9 miles ) Include Family Members Yes We found 5 Results",
+      "file": "sources/freereg/searches/search-sp-de-wild-ling17001770bdin.html.txt",
+      "markdown": "sources/freereg/searches/search-sp-de-wild-ling17001770bdin.md",
+      "sha256": "19784b3f3b80a854555daac70129be734fa7db948f714d548ec8ebf2d204cd66",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.freereg.org.uk/search_queries/6b2fd6527b8b41f810ab56b8",
+      "lookup_url": null,
+      "transcription_quality": "Transcribed search results, no image.",
+      "original_status": "Discovery aid",
+      "preservation": "cleaned HTML",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "search-sp-ha-wild-17481762bdi": {
+      "title": "FreeREG • Last Name HA* Exact Match? Yes Start Year 1748 End Year 1762 Record Type All County Warwickshire Place Salford Priors Include Family Members Yes We found 7 Results",
+      "file": "sources/freereg/searches/search-sp-ha-wild-17481762bdi.html.txt",
+      "markdown": "sources/freereg/searches/search-sp-ha-wild-17481762bdi.md",
+      "sha256": "bab3f932e23d035d839d23658e5e42dd9096e7bbc12d98e7f58bd94b7fab862e",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.freereg.org.uk/search_queries/6b2fd64ed31151d0a12b90e5",
+      "lookup_url": null,
+      "transcription_quality": "Transcribed search results, no image.",
+      "original_status": "Discovery aid",
+      "preservation": "cleaned HTML",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "search-sp-ho-wild-17481762bdi": {
+      "title": "FreeREG • Last Name HO* Exact Match? Yes Start Year 1748 End Year 1762 Record Type All County Warwickshire Place Salford Priors Include Family Members Yes We found 0 Results",
+      "file": "sources/freereg/searches/search-sp-ho-wild-17481762bdi.txt",
+      "markdown": "sources/freereg/searches/search-sp-ho-wild-17481762bdi.md",
+      "sha256": "663b8990d0ccd411670a566edf25ea5bce7345fac0f99383f30ad0530bbc1381",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.freereg.org.uk/search_queries/6b2fd65f3c32d606800fc364",
+      "lookup_url": null,
+      "transcription_quality": "Transcribed search results, no image.",
+      "original_status": "Discovery aid",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": [
+        "SP1759"
+      ]
+    },
+    "search-sp-howtonthomas17401770war-wor-glsi": {
+      "title": "FreeREG • First Name THOMAS Last Name HOWTON Exact Match? Yes Start Year 1740 End Year 1770 Record Type All Counties Warwickshire or Worcestershire or Gloucestershire Include Family Members Yes We found 2 Results",
+      "file": "sources/freereg/searches/search-sp-howtonthomas17401770war-wor-glsi.html.txt",
+      "markdown": "sources/freereg/searches/search-sp-howtonthomas17401770war-wor-glsi.md",
+      "sha256": "cf53289124e7bbed804a0567edb1fbac1e07fb8d24093d63df79ab382c48c98e",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.freereg.org.uk/search_queries/6b2fd63d34bb768c2a2bdda4",
+      "lookup_url": null,
+      "transcription_quality": "Transcribed search results, no image.",
+      "original_status": "Discovery aid",
+      "preservation": "cleaned HTML",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "search-sp-ma-wild-17481762bdbai": {
+      "title": "FreeREG • First Name MA* Exact Match? Yes Start Year 1748 End Year 1762 Record Type Baptism County Warwickshire Place Salford Priors Include Family Members Yes We found 8 Results",
+      "file": "sources/freereg/searches/search-sp-ma-wild-17481762bdbai.html.txt",
+      "markdown": "sources/freereg/searches/search-sp-ma-wild-17481762bdbai.md",
+      "sha256": "960c2ba5c5d59f70a51b5f491b21e71c66aad083230a973ded1b633ab5c2b647",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.freereg.org.uk/search_queries/6b2fd661ae3359407883ac0b",
+      "lookup_url": null,
+      "transcription_quality": "Transcribed search results, no image.",
+      "original_status": "Discovery aid",
+      "preservation": "cleaned HTML",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "search-sp-th-wild-17481762bdbai": {
+      "title": "FreeREG • First Name TH* Exact Match? Yes Start Year 1748 End Year 1762 Record Type Baptism County Warwickshire Place Salford Priors Include Family Members Yes We found 6 Results",
+      "file": "sources/freereg/searches/search-sp-th-wild-17481762bdbai.html.txt",
+      "markdown": "sources/freereg/searches/search-sp-th-wild-17481762bdbai.md",
+      "sha256": "bc504bc1c9c455757268a04a58eb00213d0bb3ed742ab55aad7cb852a9de0ddf",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.freereg.org.uk/search_queries/6b2fd64a132a0d8110b8937e",
+      "lookup_url": null,
+      "transcription_quality": "Transcribed search results, no image.",
+      "original_status": "Discovery aid",
+      "preservation": "cleaned HTML",
+      "cited_by": [],
+      "missing_originals": [
+        "SP1759"
+      ]
+    },
     "search-sprage17701787war-wor-glsma": {
       "title": "FreeREG • Last Name SPRAGE Exact Match? Yes Start Year 1770 End Year 1787 Record Type Marriage Counties Warwickshire or Worcestershire or Gloucestershire We found 0 Results",
       "file": "sources/freereg/searches/search-sprage17701787war-wor-glsma.html.txt",
@@ -14429,9 +14598,49 @@
       "preservation": "local file",
       "cited_by": [],
       "missing_originals": []
+    },
+    "worcester-marriage-licences": {
+      "title": "Worcestershire Archive and Archaeology Service • Did Your Ancestors Skip the Banns?",
+      "file": "sources/guides/worcester-marriage-licences.txt",
+      "markdown": "sources/guides/worcester-marriage-licences.md",
+      "sha256": "e230cd9810f1f429f32eebe4879340310dd25b9150c3d4b6e98fe9ac47679d4e",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.explorethepast.co.uk/2026/03/marriagelicences/",
+      "lookup_url": null,
+      "transcription_quality": "Short factual extract and source-linked summary of guidance.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": [
+        "CO1748"
+      ]
     }
   },
   "original_requests": [
+    {
+      "id": "CO1748",
+      "question": "Q1",
+      "record": "Coughton, 26 October 1748. Howton and Derling parish entry and any surviving marriage allegation, bond or licence. Verify Salford, residence, condition and sureties.",
+      "claims": [
+        "C163",
+        "C164",
+        "C165",
+        "C021",
+        "C022",
+        "C026"
+      ],
+      "available_in": [
+        "fr-64d9d7dcf493fd1c4c799bd7",
+        "fr-685a592086557483f7af30fe",
+        "fr-6426909bf493fd6e93a953a0",
+        "worcester-marriage-licences",
+        "salford-archive-checks"
+      ],
+      "status": "missing",
+      "obtained_as": []
+    },
     {
       "id": "SP1759",
       "question": "Q1",
@@ -14440,14 +14649,19 @@
         "family-history",
         "thomas-profile",
         "search-salfreg",
-        "search-regnewthomas17551764bdbai"
+        "search-regnewthomas17551764bdbai",
+        "salford-archive-checks",
+        "search-sp-th-wild-17481762bdbai",
+        "search-sp-ho-wild-17481762bdi"
       ],
       "claims": [
         "C021",
         "C022",
         "C023",
         "C024",
-        "C026"
+        "C026",
+        "C164",
+        "C165"
       ],
       "status": "missing",
       "obtained_as": []
@@ -14808,23 +15022,6 @@
       "available_in": [
         "cen-1891-turner-street",
         "bmd-r1892"
-      ],
-      "status": "missing",
-      "obtained_as": []
-    },
-    {
-      "id": "CO1748",
-      "question": "Q1",
-      "record": "Coughton, 26 October 1748. Howton and Derling parish entry and any surviving marriage allegation, bond or licence. Verify Salford, residence, condition and sureties.",
-      "claims": [
-        "C163",
-        "C164",
-        "C165"
-      ],
-      "available_in": [
-        "fr-64d9d7dcf493fd1c4c799bd7",
-        "fr-685a592086557483f7af30fe",
-        "fr-6426909bf493fd6e93a953a0"
       ],
       "status": "missing",
       "obtained_as": []

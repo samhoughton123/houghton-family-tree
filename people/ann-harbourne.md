@@ -2,7 +2,7 @@
 
 [All people](README.md) · [Family tree](../README.md) · `ann`
 
-Arrow bride. Sam’s spelling retained.
+The 1756 Arrow bride appears as Ann Harbone in the transcription. Harbourne is the family spelling. Her identification as the mother of Thomas is disputed.
 
 Other readings or spellings include Ann Harbone.
 
