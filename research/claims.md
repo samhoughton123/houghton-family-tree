@@ -324,7 +324,7 @@ Thomas profile assigns a son born about 1759 to this couple.
 
 **Compare** [family-history · 1](../sources/family/family-history.md#printed-page-1)
 
-Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test.
+Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test. Compare Ann Hubourn and Elizabeth Habourn, also baptised in the parish in 1759. The name lines supply no parents.
 
 [Investigation Q1](questions.md#q1)
 
@@ -354,7 +354,7 @@ Transcript gives Ann Harbone. Sam reports his grandfather named Ann Harbourne as
 
 [fr-001](../sources/freereg/entries/fr-001.md) · [testimony · Ann Harbourne](../sources/family/testimony.md#ann-harbourne) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) · [wcro-arrow-name-check · H pp. 2614 and 12192, banns and marriage](../sources/archives/warwickshire/wcro-arrow-name-check.md) · [wcro-dr0009-4 · 1754–61, manuscript locator](../sources/archives/warwickshire/wcro-dr0009-4.md) · [arrow-witness-comparison · File lines 13 and 32–33, context only](../sources/freereg/searches/arrow-witness-comparison.md) · [fr-5ed233e8f493fdb0aab103ae · Witness comparison, 13 February 1760](../sources/freereg/entries/fr-5ed233e8f493fdb0aab103ae.md)
 
-Neither source establishes the mother at Salford Priors. The witness names recur together as a couple in 1760. Check both entries in DR0009/4. The 1733/34 Bidford baptism could also fit the 1751 Coughton or 1760 Bidford bride.
+Neither source establishes the mother at Salford Priors. The witness names recur together as a couple in 1760. Check both entries in DR0009/4. The 1733/34 Bidford baptism could also fit the 1751 Coughton or 1760 Bidford bride. The 1701/02 Cleeve Prior entry and 1724 Cropthorne burial make Elisha’s identity uncertain. Neither identifies the Arrow bride.
 
 [Investigation Q1](questions.md#q1)
 
@@ -484,9 +484,9 @@ The index gives no executor kinship. Compare the 1760 profile burial.
 
 Nearby place and approximate age only.
 
-[fr-062](../sources/freereg/entries/fr-062.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
+[fr-062](../sources/freereg/entries/fr-062.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) · [vch-bayton-registers · Church and Advowson](../sources/guides/vch-bayton-registers.md) · [vch-mamble-registers · Church](../sources/guides/vch-mamble-registers.md) · [bmsgh-bayton-bt · Film guide](../sources/guides/bmsgh-bayton-bt.md) · [bmsgh-mamble-bayton · Register cross-reference](../sources/guides/bmsgh-mamble-bayton.md)
 
-Check the uncertain surname and reconcile 1696 against 1697.
+Check the uncertain surname and reconcile 1696 against 1697. The 1669 union explains why both parishes matter. Check both register sequences and look for the 1696 diocesan return. The transcript offers T or L as the initial.
 
 [Investigation Q5](questions.md#q5)
 
@@ -508,11 +508,11 @@ Named at the Mamble baptism.
 
 Same parental first names at Mamble two years apart.
 
-[fr-061](../sources/freereg/entries/fr-061.md) · [fr-062](../sources/freereg/entries/fr-062.md)
+[fr-061](../sources/freereg/entries/fr-061.md) · [fr-062](../sources/freereg/entries/fr-062.md) · [vch-bayton-registers · Church and Advowson](../sources/guides/vch-bayton-registers.md) · [vch-mamble-registers · Church](../sources/guides/vch-mamble-registers.md) · [bmsgh-bayton-bt · Film guide](../sources/guides/bmsgh-bayton-bt.md) · [bmsgh-mamble-bayton · Register cross-reference](../sources/guides/bmsgh-mamble-bayton.md)
 
 **Compare** [fr-062](../sources/freereg/entries/fr-062.md)
 
-[TL]OUG*N is unclear.
+[TL]OUG*N is unclear. The 1669 union explains why both parishes matter. Check both register sequences and look for the 1696 diocesan return. The transcript offers T or L as the initial.
 
 [Investigation Q5](questions.md#q5)
 
@@ -534,11 +534,11 @@ Named at the Mamble baptism.
 
 Same parental first names at Mamble two years apart.
 
-[fr-061](../sources/freereg/entries/fr-061.md) · [fr-062](../sources/freereg/entries/fr-062.md)
+[fr-061](../sources/freereg/entries/fr-061.md) · [fr-062](../sources/freereg/entries/fr-062.md) · [vch-bayton-registers · Church and Advowson](../sources/guides/vch-bayton-registers.md) · [vch-mamble-registers · Church](../sources/guides/vch-mamble-registers.md) · [bmsgh-bayton-bt · Film guide](../sources/guides/bmsgh-bayton-bt.md) · [bmsgh-mamble-bayton · Register cross-reference](../sources/guides/bmsgh-mamble-bayton.md)
 
 **Compare** [fr-062](../sources/freereg/entries/fr-062.md)
 
-[TL]OUG*N is unclear.
+The mother’s surname is transcribed [TL]OUG*IN. The 1669 union explains why both parishes matter. Check both register sequences and look for the 1696 diocesan return. The transcript offers T or L as the initial.
 
 [Investigation Q5](questions.md#q5)
 
@@ -804,9 +804,11 @@ The baptism cannot confirm the mother’s maiden name.
 
 [Hannah Houghton](../people/hannah-houghton.md) (`hannah-1736`) married [Thos Angel](../people/thos-angel.md) (`angel`) · **recorded**
 
-Local surname presence only.
+The parish transcription names Hannah Houghton and Thos Angel as the couple marrying on 23 September 1736 at Salford Priors.
 
-[fr-hannah-1736](../sources/freereg/entries/fr-hannah-1736.md)
+[fr-hannah-1736](../sources/freereg/entries/fr-hannah-1736.md) · [wcro-salford-angel · A 2415 and H 12174](../sources/archives/warwickshire/wcro-salford-angel.md) · [wcro-angel-1742 · CR2028/box 22/4/1a-b, part b](../sources/archives/warwickshire/wcro-angel-1742.md)
+
+The 1742 grant names a married couple with a daughter but gives no maiden name. Their link to the 1759 Thomas is unknown.
 
 ## C060
 
@@ -2259,3 +2261,31 @@ The 1787 Bidford marriage names George Houton and Elenor ? Dutton. The county in
 The identities of the similarly named parents and the elderly 1841 couple remain to be verified. No relationship to Thomas has been assumed.
 
 [Investigation Q2](questions.md#q2)
+
+## C174
+
+[Relationship file](investigations/claims/C174.md)
+
+[Hannah Houghton](../people/hannah-houghton.md) (`hannah-1736`) is a parent of [Anne Angel](../people/anne-angel-salford-1742.md) (`anne-angel-1742`) · **likely**
+
+Part (b) explicitly names Anne as daughter of Thomas and Hannah Angel at Salford Priors. The same names and parish occur at the 1736 marriage. Anne was baptised there in 1737 with father Thos.
+
+[wcro-angel-1742 · CR2028/box 22/4/1a-b, part b](../sources/archives/warwickshire/wcro-angel-1742.md) · [fr-hannah-1736 · 23 September 1736](../sources/freereg/entries/fr-hannah-1736.md) · [fr-685ac36886557483f7d9ee10 · Anne, 12 October 1737](../sources/freereg/entries/fr-685ac36886557483f7d9ee10.md) · [wcro-salford-angel · A 2415 and H 12174](../sources/archives/warwickshire/wcro-salford-angel.md)
+
+The catalogue gives no maiden name or age. The baptism omits the mother. Verify the marriage couple against the court copy and later transfer before treating the households as identical.
+
+[Investigation Q1](questions.md#q1)
+
+## C175
+
+[Relationship file](investigations/claims/C175.md)
+
+[Thos Angel](../people/thos-angel.md) (`angel`) is a parent of [Anne Angel](../people/anne-angel-salford-1742.md) (`anne-angel-1742`) · **likely**
+
+Part (b) explicitly names Anne as daughter of Thomas and Hannah Angel at Salford Priors. The same names and parish occur at the 1736 marriage. Anne was baptised there in 1737 with father Thos.
+
+[wcro-angel-1742 · CR2028/box 22/4/1a-b, part b](../sources/archives/warwickshire/wcro-angel-1742.md) · [fr-hannah-1736 · 23 September 1736](../sources/freereg/entries/fr-hannah-1736.md) · [fr-685ac36886557483f7d9ee10 · Anne, 12 October 1737](../sources/freereg/entries/fr-685ac36886557483f7d9ee10.md) · [wcro-salford-angel · A 2415 and H 12174](../sources/archives/warwickshire/wcro-salford-angel.md)
+
+The catalogue gives no maiden name or age. The baptism omits the mother. Verify the marriage couple against the court copy and later transfer before treating the households as identical.
+
+[Investigation Q1](questions.md#q1)

@@ -1,0 +1,88 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Hannah Howton Hannah Howton Baptism Worcestershire Church Lench 1703 03 23</title></head><body>
+<table>
+<caption>Baptism entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Worcestershire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Church Lench</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>All Saints</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Birth date</td>
+<td>15 Mar 1702/3</td>
+</tr>
+<tr>
+<td>Baptism date</td>
+<td>23 Mar 1702/3</td>
+</tr>
+<tr>
+<td>Person forename</td>
+<td>Hannah</td>
+</tr>
+<tr>
+<td>Person sex</td>
+<td>F</td>
+</tr>
+<tr>
+<td>Father forename</td>
+<td>Henry</td>
+</tr>
+<tr>
+<td>Mother forename</td>
+<td>Hannah</td>
+</tr>
+<tr>
+<td>Father surname</td>
+<td>HOWTON</td>
+</tr>
+<tr>
+<td>Mother surname</td>
+<td>HOWTON</td>
+</tr>
+<tr>
+<td>Person abode</td>
+<td>Church Lench</td>
+</tr>
+<tr>
+<td>Father occupation</td>
+<td>Husbandman</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Brenda Harrison</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>Brenda Harrison</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>24</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

@@ -91,7 +91,7 @@ export default function Salford({ close, inspect, child }) {
           <h3 className="case-next">The two records we need most</h3>
           <div className="case-tasks">
             <p><b>01 &nbsp; The 1748 allegation and bond</b>Check the weeks before 26 October for both names and the parish of Salford. Verify the groom and any sureties. <a href="https://www.explorethepast.co.uk/2026/03/marriagelicences/" target="_blank" rel="noreferrer">Archive guide</a></p>
-            <p><b>02 &nbsp; The original 1759 baptism</b>Read the full register opening for 19 November and compare nearby entries. Even “Mary” alone would leave her surname open. <Source path="sources/guides/bt.md#page-7">Transcript guide</Source></p>
+            <p><b>02 &nbsp; The original 1759 baptism</b>Read the full register opening for 19 November and compare nearby entries. Even “Mary” alone would leave her surname open. <Source path="research/investigations/salford-neighbours.md">Compare Elizabeth Habourn and Ann Hubourn</Source>, also indexed as children that year. <Source path="sources/guides/bt.md#page-7">Transcript guide</Source></p>
           </div>
           <div className="case-foot">
             <Source path="research/investigations/q1.md">Research notes &amp; references</Source>

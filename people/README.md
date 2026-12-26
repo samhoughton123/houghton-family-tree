@@ -54,8 +54,8 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Charles William Dowell](charles-william-dowell.md) | `dowell` |  |
 | [Ellen](ellen-mother-of-ethel-dowell.md) | `ellen` | Mother of Ethel in the book. |
 | [Thos. Henginton](thos-henginton.md) | `henginton` | Groom as transcribed in 1723. |
-| [Hannah Houghton](hannah-houghton.md) | `hannah-1736` | No established connection to the 1759 family. |
-| [Thos Angel](thos-angel.md) | `angel` |  |
+| [Hannah Houghton](hannah-houghton.md) | `hannah-1736` | Married at Salford Priors in 1736. A couple with the same names appears with daughter Anne in the 1742 manor catalogue. No established connection to the 1759 Houghton child. |
+| [Thos Angel](thos-angel.md) | `angel` | Married at Salford Priors in 1736. A couple with the same names appears with daughter Anne in the 1742 manor catalogue. No established connection to the 1759 Houghton child. |
 | [Michael Houghton](michael-houghton.md) | `sidney-child-michael` | Collateral branch of Sidney Houghton (sidney). |
 | [Lee Houghton](lee-houghton.md) | `sidney-child-lee` | Collateral branch of Sidney Houghton (sidney). |
 | [Margaret Houghton](margaret-houghton-daughter-of-bert.md) | `bert-child-margaret` | Collateral branch of Bert Houghton (bert). |
@@ -122,3 +122,4 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Eliz Perkins](elizabeth-perkins-arrow-1735.md) | `elizabeth-perkins` | Of Arrow at marriage on 16 April 1735. The transcript omits marital status. Keep separate from Elizabeth buried in 1734. |
 | [George Houton](george-houton-bidford-1787.md) | `george-houton-1787` | Bidford groom. Possible older man at Bidford in 1841. No proof he was Thomas’s brother. |
 | [Eleanor Dutton](eleanor-dutton-bidford-1787.md) | `eleanor-dutton` | The county index gives Eleanor. FreeREG reads Elenor ? at the Bidford marriage. Do not confuse the wife of William Houghton. |
+| [Anne Angel](anne-angel-salford-1742.md) | `anne-angel-1742` | Daughter in the 1742 Salford Priors court roll description. The 1737 baptism fits. The identity of the 1759 bride needs a separate check. |

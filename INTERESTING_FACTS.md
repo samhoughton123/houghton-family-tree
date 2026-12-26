@@ -127,6 +127,26 @@ The Studley burial register gives [Richard Howton](people/richard-howton-samborn
 
 **Read the evidence** · [Elizabeth, 1734](sources/freereg/entries/fr-685ae06086557483f7e5fae0.md) · [Her son](sources/freereg/entries/fr-685ae06186557483f7e5fb1e.md) · [Marriage, 1735](sources/freereg/entries/fr-685c0021865574d145dcd5b7.md) · [Compare the two men](research/investigations/sambourn-arrow.md)
 
+## A contested licence to sell ale
+
+**1666 · Bayton · Manuscript photograph and edited petition · F011**
+
+William Pennell joined neighbours asking the justices to stop Daniell Roberts selling ale and beer. The petitioners accused him of obtaining a licence with a forged certificate and cited his side in the Civil War. The edited record ends “Suppressed by order of cort”.
+
+**Worth checking.** In 1708 Joyce Pennell married John Howton in Bayton. Which, if any, of the Pennell wills names the couple? William’s relationship to Joyce is unknown.
+
+**Read the evidence** · [Archive photograph](sources/archives/worcestershire/waas-1666-image.md) · [Petition](sources/archives/worcestershire/bayton-petition-1666.md) · [Wedding](sources/freereg/entries/fr-5df443def493fde515794aa4.md) · [The Mill and the wills](research/investigations/mamble-1696.md)
+
+## A future interest in an orchard
+
+**1742 · Salford Priors · Manor court catalogue · F012**
+
+The manor granted Thomas Angel, his wife Hannah and [Anne](people/anne-angel-salford-1742.md), their daughter, a future interest in a house and orchard. Recording the daughter alongside her parents gives us information missing from the baptism transcript, which names only her father.
+
+**Worth checking.** [Hannah Houghton](people/hannah-houghton.md) married [Thos Angel](people/thos-angel.md) in 1736. The couple fit the later grant. The original might identify the prior holder and when the family could take possession. A separate £11 transaction in the same file describes a house and garden occupied by a widow.
+
+**Read the evidence** · [Manor catalogue, part b](sources/archives/warwickshire/wcro-angel-1742.md) · [1736 marriage](sources/freereg/entries/fr-hannah-1736.md) · [1737 baptism](sources/freereg/entries/fr-685ac36886557483f7d9ee10.md) · [Compare the records](research/investigations/lench-salford.md)
+
 ## Add a story
 
 Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
@@ -134,7 +154,7 @@ Give each new story the next unused F-number and a short heading. Insert it abov
 ~~~~text
 ## A short title
 
-**Year or period · Place · Source type · F011**
+**Year or period · Place · Source type · F013**
 
 Tell the story in a few sentences. Link each person to their profile if one exists.
 

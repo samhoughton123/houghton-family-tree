@@ -5,6 +5,12 @@
 | Text | Preserved file | Cited by |
 |---|---|---|
 | [Genea-Musings · release notice for Ancestry collection 63053](ancestry-63053-locator.md) | [`ancestry-63053-locator`](ancestry-63053-locator.txt) | Context |
+| [Worcester BMSGH · Alderminster, St Mary and Holy Cross](bmsgh-alderminster.md) | [`bmsgh-alderminster`](bmsgh-alderminster.txt) | Context |
+| [Worcester BMSGH • Bayton transcript films](bmsgh-bayton-bt.md) | [`bmsgh-bayton-bt`](bmsgh-bayton-bt.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
+| [Worcester BMSGH · Church Lench, All Saints](bmsgh-church-lench.md) | [`bmsgh-church-lench`](bmsgh-church-lench.txt) | Context |
+| [Worcester BMSGH • Mamble with Bayton](bmsgh-mamble-bayton.md) | [`bmsgh-mamble-bayton`](bmsgh-mamble-bayton.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
+| [Worcester BMSGH • Mamble, diocesan licences and monuments](bmsgh-mamble-bt.md) | [`bmsgh-mamble-bt`](bmsgh-mamble-bt.txt) | Context |
+| [Worcester BMSGH · Rous Lench, St Peter](bmsgh-rous-lench.md) | [`bmsgh-rous-lench`](bmsgh-rous-lench.txt) | Context |
 | [Worcestershire • bishops’ transcripts on microfilm](bt.md) | [`bt`](bt.pdf) | Context |
 | [Worcester BMSGH • Bayton manorial records](guide-bayton-manor.md) | [`guide-bayton-manor`](guide-bayton-manor.txt) | Context |
 | [Worcester BMSGH • Mamble manorial records](guide-mamble-manor.md) | [`guide-mamble-manor`](guide-mamble-manor.txt) | Context |
@@ -18,10 +24,12 @@
 | [Midland Ancestors · Coventry apprentice index dates](midland-ancestors-apprentices.md) | [`midland-ancestors-apprentices`](midland-ancestors-apprentices.txt) | Context |
 | [Midland Ancestors · Worcestershire wills index dates](midland-ancestors-wills-dates.md) | [`midland-ancestors-wills-dates`](midland-ancestors-wills-dates.txt) | Context |
 | [Midland Ancestors • B409D location list](midland-b409d-coverage.md) | [`midland-b409d-coverage`](midland-b409d-coverage.txt) | [C031](../../research/claims.md#c031), [C032](../../research/claims.md#c032) |
+| [Worcestershire Marriage Index 1660–1837 · route to the unresolved 1693/94 entry](midland-b409d-finding.md) | [`midland-b409d-finding`](midland-b409d-finding.txt) | Context |
 | [Midland Ancestors • Hartlebury St James, 1724–54](midland-hartlebury-1724-1754.md) | [`midland-hartlebury-1724-1754`](midland-hartlebury-1724-1754.txt) | [C027](../../research/claims.md#c027), [C169](../../research/claims.md#c169) |
 | [Midland Ancestors • Hartlebury St James transcript listing](midland-hartlebury-m182d.md) | [`midland-hartlebury-m182d`](midland-hartlebury-m182d.txt) | Context |
 | [Midland Ancestors • William Houton and the Hartlebury names](midland-houton-1693.md) | [`midland-houton-1693`](midland-houton-1693.txt) | [C027](../../research/claims.md#c027), [C169](../../research/claims.md#c169) |
 | [Midland Ancestors · Margaret Houghton and related Worcestershire index leads](midland-kinlet-licences.md) | [`midland-kinlet-licences`](midland-kinlet-licences.txt) | Context |
+| [Worcestershire • checking L and T surnames around 1696](midland-lt-1696.md) | [`midland-lt-1696`](midland-lt-1696.txt) | Context |
 | [Salford Priors · WARP1264D parish register images](midland-salford.md) | [`midland-salford`](midland-salford.txt) | Context |
 | [Midland Ancestors • Thos in Worcestershire marriages, 1751–73](midland-thos-1751-1773.md) | [`midland-thos-1751-1773`](midland-thos-1751-1773.txt) | Context |
 | [Coughton register volumes including DR0034/01](midland-warp1125d.md) | [`midland-warp1125d`](midland-warp1125d.txt) | Context |
@@ -31,6 +39,8 @@
 | [Midland Ancestors • Worcestershire marriage names in 1723](midland-worbmb-1723.md) | [`midland-worbmb-1723`](midland-worbmb-1723.txt) | [C031](../../research/claims.md#c031), [C032](../../research/claims.md#c032), [E021](../../research/events.md#e021) |
 | [Worcestershire • parish register guide](parishlists.md) | [`parishlists`](parishlists.pdf) | Context |
 | [Salford and Coughton • catalogue checks](salford-archive-checks.md) | [`salford-archive-checks`](salford-archive-checks.txt) | Context |
+| [Victoria County History • Bayton and the 1669 union](vch-bayton-registers.md) | [`vch-bayton-registers`](vch-bayton-registers.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
+| [Victoria County History • Mamble registers](vch-mamble-registers.md) | [`vch-mamble-registers`](vch-mamble-registers.txt) | [C034](../../research/claims.md#c034), [C036](../../research/claims.md#c036), [C038](../../research/claims.md#c038) |
 | [Dunnington Heath · Victoria County History of Warwickshire, vol. 3 (1945), pp. 155–165](vch-salford-heath.md) | [`vch-salford-heath`](vch-salford-heath.txt) | Context |
 | [Worcestershire Archives · Marriage Licences index 1853–1916](waas-marriage-1853-1916.md) | [`waas-marriage-1853-1916`](waas-marriage-1853-1916.txt) | Context |
 | [Worcestershire • wills on microfilm](wills.md) | [`wills`](wills.pdf) | Context |

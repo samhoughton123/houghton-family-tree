@@ -1,0 +1,5 @@
+Index and leaf | Name | Year | Series
+L 2257 | Elizabeth LOUGH | 1680 | B408D
+L 2265 | John LOUGHTON | 1690 | B408D
+L 2402 | Jane LOWTON | 1680 | B408D, repeated line
+T 1869 | William TONGE | 1682 | B409D

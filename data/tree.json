@@ -417,7 +417,7 @@
     {
       "id": "hannah-1736",
       "name": "Hannah Houghton",
-      "note": "No established connection to the 1759 family.",
+      "note": "Married at Salford Priors in 1736. A couple with the same names appears with daughter Anne in the 1742 manor catalogue. No established connection to the 1759 Houghton child.",
       "report_page": null,
       "aliases": [],
       "profile": "hannah-houghton.md"
@@ -425,7 +425,7 @@
     {
       "id": "angel",
       "name": "Thos Angel",
-      "note": "",
+      "note": "Married at Salford Priors in 1736. A couple with the same names appears with daughter Anne in the 1742 manor catalogue. No established connection to the 1759 Houghton child.",
       "report_page": null,
       "aliases": [],
       "profile": "thos-angel.md"
@@ -959,6 +959,14 @@
       "name": "Eleanor Dutton",
       "profile": "eleanor-dutton-bidford-1787.md",
       "note": "The county index gives Eleanor. FreeREG reads Elenor ? at the Bidford marriage. Do not confuse the wife of William Houghton.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "anne-angel-1742",
+      "name": "Anne Angel",
+      "profile": "anne-angel-salford-1742.md",
+      "note": "Daughter in the 1742 Salford Priors court roll description. The 1737 baptism fits. The identity of the 1759 bride needs a separate check.",
       "aliases": [],
       "report_page": null
     }
@@ -1698,7 +1706,7 @@
           "locator": "1"
         }
       ],
-      "gap": "Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test.",
+      "gap": "Arrow establishes a wedding only. The Bidford child Anne Harburn also fits a 1760 bride witnessed by Richard Harbon. Identifying the Arrow bride would still leave the mother in 1759 to test. Compare Ann Hubourn and Elizabeth Habourn, also baptised in the parish in 1759. The name lines supply no parents.",
       "question": "Q1"
     },
     {
@@ -1761,7 +1769,7 @@
         }
       ],
       "counterevidence": [],
-      "gap": "Neither source establishes the mother at Salford Priors. The witness names recur together as a couple in 1760. Check both entries in DR0009/4. The 1733/34 Bidford baptism could also fit the 1751 Coughton or 1760 Bidford bride.",
+      "gap": "Neither source establishes the mother at Salford Priors. The witness names recur together as a couple in 1760. Check both entries in DR0009/4. The 1733/34 Bidford baptism could also fit the 1751 Coughton or 1760 Bidford bride. The 1701/02 Cleeve Prior entry and 1724 Cropthorne burial make Elisha’s identity uncertain. Neither identifies the Arrow bride.",
       "question": "Q1"
     },
     {
@@ -2024,10 +2032,26 @@
         {
           "source": "thomas-profile",
           "locator": "1"
+        },
+        {
+          "source": "vch-bayton-registers",
+          "locator": "Church and Advowson"
+        },
+        {
+          "source": "vch-mamble-registers",
+          "locator": "Church"
+        },
+        {
+          "source": "bmsgh-bayton-bt",
+          "locator": "Film guide"
+        },
+        {
+          "source": "bmsgh-mamble-bayton",
+          "locator": "Register cross-reference"
         }
       ],
       "counterevidence": [],
-      "gap": "Check the uncertain surname and reconcile 1696 against 1697.",
+      "gap": "Check the uncertain surname and reconcile 1696 against 1697. The 1669 union explains why both parishes matter. Check both register sequences and look for the 1696 diocesan return. The transcript offers T or L as the initial.",
       "question": "Q5"
     },
     {
@@ -2062,6 +2086,22 @@
         {
           "source": "fr-062",
           "locator": ""
+        },
+        {
+          "source": "vch-bayton-registers",
+          "locator": "Church and Advowson"
+        },
+        {
+          "source": "vch-mamble-registers",
+          "locator": "Church"
+        },
+        {
+          "source": "bmsgh-bayton-bt",
+          "locator": "Film guide"
+        },
+        {
+          "source": "bmsgh-mamble-bayton",
+          "locator": "Register cross-reference"
         }
       ],
       "counterevidence": [
@@ -2070,7 +2110,7 @@
           "locator": ""
         }
       ],
-      "gap": "[TL]OUG*N is unclear.",
+      "gap": "[TL]OUG*N is unclear. The 1669 union explains why both parishes matter. Check both register sequences and look for the 1696 diocesan return. The transcript offers T or L as the initial.",
       "question": "Q5"
     },
     {
@@ -2105,6 +2145,22 @@
         {
           "source": "fr-062",
           "locator": ""
+        },
+        {
+          "source": "vch-bayton-registers",
+          "locator": "Church and Advowson"
+        },
+        {
+          "source": "vch-mamble-registers",
+          "locator": "Church"
+        },
+        {
+          "source": "bmsgh-bayton-bt",
+          "locator": "Film guide"
+        },
+        {
+          "source": "bmsgh-mamble-bayton",
+          "locator": "Register cross-reference"
         }
       ],
       "counterevidence": [
@@ -2113,7 +2169,7 @@
           "locator": ""
         }
       ],
-      "gap": "[TL]OUG*N is unclear.",
+      "gap": "The mother’s surname is transcribed [TL]OUG*IN. The 1669 union explains why both parishes matter. Check both register sequences and look for the 1696 diocesan return. The transcript offers T or L as the initial.",
       "question": "Q5"
     },
     {
@@ -2622,15 +2678,23 @@
       "relation": "married_to",
       "object": "angel",
       "status": "recorded",
-      "reason": "Local surname presence only.",
+      "reason": "The parish transcription names Hannah Houghton and Thos Angel as the couple marrying on 23 September 1736 at Salford Priors.",
       "evidence": [
         {
           "source": "fr-hannah-1736",
           "locator": ""
+        },
+        {
+          "source": "wcro-salford-angel",
+          "locator": "A 2415 and H 12174"
+        },
+        {
+          "source": "wcro-angel-1742",
+          "locator": "CR2028/box 22/4/1a-b, part b"
         }
       ],
       "counterevidence": [],
-      "gap": "",
+      "gap": "The 1742 grant names a married couple with a daughter but gives no maiden name. Their link to the 1759 Thomas is unknown.",
       "question": ""
     },
     {
@@ -5350,6 +5414,64 @@
       ],
       "counterevidence": [],
       "question": "Q2"
+    },
+    {
+      "id": "C174",
+      "subject": "hannah-1736",
+      "relation": "parent_of",
+      "object": "anne-angel-1742",
+      "status": "likely",
+      "reason": "Part (b) explicitly names Anne as daughter of Thomas and Hannah Angel at Salford Priors. The same names and parish occur at the 1736 marriage. Anne was baptised there in 1737 with father Thos.",
+      "gap": "The catalogue gives no maiden name or age. The baptism omits the mother. Verify the marriage couple against the court copy and later transfer before treating the households as identical.",
+      "evidence": [
+        {
+          "source": "wcro-angel-1742",
+          "locator": "CR2028/box 22/4/1a-b, part b"
+        },
+        {
+          "source": "fr-hannah-1736",
+          "locator": "23 September 1736"
+        },
+        {
+          "source": "fr-685ac36886557483f7d9ee10",
+          "locator": "Anne, 12 October 1737"
+        },
+        {
+          "source": "wcro-salford-angel",
+          "locator": "A 2415 and H 12174"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q1"
+    },
+    {
+      "id": "C175",
+      "subject": "angel",
+      "relation": "parent_of",
+      "object": "anne-angel-1742",
+      "status": "likely",
+      "reason": "Part (b) explicitly names Anne as daughter of Thomas and Hannah Angel at Salford Priors. The same names and parish occur at the 1736 marriage. Anne was baptised there in 1737 with father Thos.",
+      "gap": "The catalogue gives no maiden name or age. The baptism omits the mother. Verify the marriage couple against the court copy and later transfer before treating the households as identical.",
+      "evidence": [
+        {
+          "source": "wcro-angel-1742",
+          "locator": "CR2028/box 22/4/1a-b, part b"
+        },
+        {
+          "source": "fr-hannah-1736",
+          "locator": "23 September 1736"
+        },
+        {
+          "source": "fr-685ac36886557483f7d9ee10",
+          "locator": "Anne, 12 October 1737"
+        },
+        {
+          "source": "wcro-salford-angel",
+          "locator": "A 2415 and H 12174"
+        }
+      ],
+      "counterevidence": [],
+      "question": "Q1"
     }
   ],
   "events": [
@@ -7280,6 +7402,24 @@
         {
           "source": "wcro-oversley-check",
           "locator": "D p. 4972, Eleanor Dutton"
+        }
+      ]
+    },
+    {
+      "id": "E105",
+      "when": "1742-12-01",
+      "kind": "property",
+      "where": "Manor of Salford Priors, Warwickshire",
+      "participants": [
+        "angel",
+        "hannah-1736",
+        "anne-angel-1742"
+      ],
+      "description": "The catalogue identifies Thomas Angel, Hannah his wife and Anne their daughter in a grant of the reversion of a house and orchard. Identification with the 1736 couple is likely. This does not establish occupation.",
+      "sources": [
+        {
+          "source": "wcro-angel-1742",
+          "locator": "CR2028/box 22/4/1a-b, part b"
         }
       ]
     }

@@ -1,0 +1,42 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Rugby",
+    "Civil Parish": "Bilton",
+    "Piece": "1137",
+    "Enumeration District": "10",
+    "Folio": "8",
+    "Page": "9",
+    "House or Street Name": "-"
+  },
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ],
+  "rows": [
+    [
+      "FRANKTON",
+      "George",
+      "M",
+      "50",
+      "Ag Lab",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "FRANKTON",
+      "George",
+      "M",
+      "13",
+      "",
+      "Warwickshire",
+      ""
+    ]
+  ]
+}

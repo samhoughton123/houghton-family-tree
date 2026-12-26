@@ -1,0 +1,13 @@
+PDF leaf	Name	Year	Event
+H 5359	Richard Hawten	1699/1700	Burial
+H 5359	Richard Hawten	1713	Marriage
+M 5122	Eizabeth Miles	1713	Marriage
+H 2451	Elizabeth Hanten	1714/15	Baptism
+H 2451	Grace Hanten	1714/15	Baptism
+H 5357	Elizabeth Hawten	1714/15	Burial
+H 5357	Grace Hawten	1714/15	Burial
+H 5357	Elizabeth Hawten	1717/18	Burial
+H 4969	Richard Haughtin	1720/1	Marriage
+S 7012	Margarett Smith	1720/1	Marriage
+H 4969	William Haughtin	1729/30	Burial
+H 5038	Richard Hautin	1742/3	Burial

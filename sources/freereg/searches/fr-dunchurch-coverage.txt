@@ -1,0 +1,4 @@
+Decade	Baptisms	Marriages	Burials	Total
+1810–1819	95		200	295
+1820–1829			229	229
+1830–1839			257	257

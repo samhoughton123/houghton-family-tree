@@ -37,7 +37,7 @@ A [FreeREG burial search](../../sources/freereg/searches/search-mary-hot-burial.
 | --- | --- |
 | [Mary Holton and Thomas Tomblins, 1761](../../sources/freereg/entries/fr-685add5286557483f7e5024c.md) | Stratford residence and a different surname reading. No link to Bidford established. |
 | [Mary Horton and Thomas Harris, 1766](../../sources/freereg/entries/fr-685add5f86557483f7e50635.md) | Stratford again. Check the handwriting before treating Horton as Houghton. |
-| [Mary Houghton and William Abell, Bradley, 15 October 1767](../../sources/freereg/entries/fr-651ccb61f493fd6db4a55094.md) | Both are given as of Stock and Bradley. A [second transcription](../../sources/freereg/entries/fr-685b4f6c865574d145940572.md) calls her a **spinster**, evidence against identifying her as the widow of the 1748 groom. Check the original because the first transcription gives no condition. |
+| [Mary Houghton and William Abell, Bradley, 15 October 1767](../../sources/freereg/entries/fr-651ccb61f493fd6db4a55094.md) | Both are given as of Stock and Bradley. A [second transcription](../../sources/freereg/entries/fr-685b4f6c865574d145940572.md) calls her a **spinster**. This would weigh against her being the widow of the 1748 groom if the manuscript confirms it. The first transcript and the [printed entry, p. 58](../../sources/archives/worcestershire/phillimore-bradley-1767.md) give no condition. The print says “both of B.” Check the original before excluding a widow. |
 
 ## Other nearby names and search limits
 

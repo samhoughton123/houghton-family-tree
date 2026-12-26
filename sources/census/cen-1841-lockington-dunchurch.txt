@@ -1,0 +1,51 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Rugby",
+    "Civil Parish": "Dunchurch",
+    "Piece": "1137",
+    "Enumeration District": "2",
+    "Folio": "25",
+    "Page": "8",
+    "House or Street Name": "Village"
+  },
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ],
+  "rows": [
+    [
+      "LOCKINGTON",
+      "Charles",
+      "M",
+      "30",
+      "Millwright",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "LOCKINGTON",
+      "Sarah",
+      "F",
+      "35",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "LOCKINGTON",
+      "Sarah",
+      "F",
+      "10",
+      "",
+      "Warwickshire",
+      ""
+    ]
+  ]
+}

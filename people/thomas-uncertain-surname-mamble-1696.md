@@ -12,11 +12,11 @@ Uncertain surname at Mamble, 1696.
 
 Same parental first names at Mamble two years apart.
 
-[fr-061](../sources/freereg/entries/fr-061.md) · [fr-062](../sources/freereg/entries/fr-062.md)
+[fr-061](../sources/freereg/entries/fr-061.md) · [fr-062](../sources/freereg/entries/fr-062.md) · [vch-bayton-registers · Church and Advowson](../sources/guides/vch-bayton-registers.md) · [vch-mamble-registers · Church](../sources/guides/vch-mamble-registers.md) · [bmsgh-bayton-bt · Film guide](../sources/guides/bmsgh-bayton-bt.md) · [bmsgh-mamble-bayton · Register cross-reference](../sources/guides/bmsgh-mamble-bayton.md)
 
 **Compare** [fr-062](../sources/freereg/entries/fr-062.md)
 
-**Open point**  [TL]OUG*N is unclear.
+**Open point**  [TL]OUG*N is unclear. The 1669 union explains why both parishes matter. Check both register sequences and look for the 1696 diocesan return. The transcript offers T or L as the initial.
 
 [Investigation Q5](../research/questions.md#q5)
 
@@ -24,11 +24,11 @@ Same parental first names at Mamble two years apart.
 
 Same parental first names at Mamble two years apart.
 
-[fr-061](../sources/freereg/entries/fr-061.md) · [fr-062](../sources/freereg/entries/fr-062.md)
+[fr-061](../sources/freereg/entries/fr-061.md) · [fr-062](../sources/freereg/entries/fr-062.md) · [vch-bayton-registers · Church and Advowson](../sources/guides/vch-bayton-registers.md) · [vch-mamble-registers · Church](../sources/guides/vch-mamble-registers.md) · [bmsgh-bayton-bt · Film guide](../sources/guides/bmsgh-bayton-bt.md) · [bmsgh-mamble-bayton · Register cross-reference](../sources/guides/bmsgh-mamble-bayton.md)
 
 **Compare** [fr-062](../sources/freereg/entries/fr-062.md)
 
-**Open point**  [TL]OUG*N is unclear.
+**Open point**  The mother’s surname is transcribed [TL]OUG*IN. The 1669 union explains why both parishes matter. Check both register sequences and look for the 1696 diocesan return. The transcript offers T or L as the initial.
 
 [Investigation Q5](../research/questions.md#q5)
 
@@ -46,9 +46,9 @@ No claim entered in this graph.
 
 Nearby place and approximate age only.
 
-[fr-062](../sources/freereg/entries/fr-062.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
+[fr-062](../sources/freereg/entries/fr-062.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) · [vch-bayton-registers · Church and Advowson](../sources/guides/vch-bayton-registers.md) · [vch-mamble-registers · Church](../sources/guides/vch-mamble-registers.md) · [bmsgh-bayton-bt · Film guide](../sources/guides/bmsgh-bayton-bt.md) · [bmsgh-mamble-bayton · Register cross-reference](../sources/guides/bmsgh-mamble-bayton.md)
 
-**Open point**  Check the uncertain surname and reconcile 1696 against 1697.
+**Open point**  Check the uncertain surname and reconcile 1696 against 1697. The 1669 union explains why both parishes matter. Check both register sequences and look for the 1696 diocesan return. The transcript offers T or L as the initial.
 
 [Investigation Q5](../research/questions.md#q5)
 

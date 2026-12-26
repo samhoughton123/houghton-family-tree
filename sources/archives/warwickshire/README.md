@@ -10,12 +10,20 @@
 | [Warwickshire monumental inscription list · Bidford-on-Avon](hunt-mi-bidford.md) | [`hunt-mi-bidford`](hunt-mi-bidford.txt) | Context |
 | [Warwickshire monumental inscription list · Exhall near Alcester, Wixford and Temple Grafton](hunt-mi-exhall.md) | [`hunt-mi-exhall`](hunt-mi-exhall.txt) | Context |
 | [Warwickshire monumental inscription list · Salford Priors](hunt-mi-salford.md) | [`hunt-mi-salford`](hunt-mi-salford.txt) | Context |
+| [Midland Ancestors · Dunchurch · Transcription · CM082D](ma-cm082d.md) | [`ma-cm082d`](ma-cm082d.txt) | Context |
+| [Midland Ancestors · Aston Cantlow · Transcription · D016D](ma-d016d.md) | [`ma-d016d`](ma-d016d.txt) | Context |
+| [Midland Ancestors · St Peter, Dunchurch · Houton, Houghton and Wing](ma-war-bmb-dunchurch.md) | [`ma-war-bmb-dunchurch`](ma-war-bmb-dunchurch.txt) | Context |
+| [Midland Ancestors · Dunchurch · Images · WARP1254D](ma-warp1254d.md) | [`ma-warp1254d`](ma-warp1254d.txt) | Context |
+| [Midland Ancestors · Aston Cantlow · Images · WARP507D](ma-warp507d.md) | [`ma-warp507d`](ma-warp507d.txt) | Context |
+| [Salford Priors · Haywood memorial leads](mi-haywood-salford.md) | [`mi-haywood-salford`](mi-haywood-salford.txt) | Context |
 | [Monumental inscription index · Salford Priors and Bidford](mi-salford-bidford.md) | [`mi-salford-bidford`](mi-salford-bidford.txt) | Context |
+| [Midland Ancestors burial index · Alveston 1803](midland-alveston-1803.md) | [`midland-alveston-1803`](midland-alveston-1803.txt) | Context |
 | [Warwickshire freeholders’ poll · October 1774 · printed 1775](poll-1774-warwickshire.md) | [`poll-1774-warwickshire`](poll-1774-warwickshire.txt) | Context |
 | [Arrow in the Victoria County History](vch-arrow.md) | [`vch-arrow`](vch-arrow.txt) | Context |
 | [Victoria County History · Great Alne](vch-great-alne.md) | [`vch-great-alne`](vch-great-alne.txt) | Context |
 | [Victoria County History · Kinwarton](vch-kinwarton.md) | [`vch-kinwarton`](vch-kinwarton.txt) | Context |
 | [Sambourne in the Victoria County History](vch-sambourne.md) | [`vch-sambourne`](vch-sambourne.txt) | Context |
+| [Weethley · geography and church connections](vch-weethley.md) | [`vch-weethley`](vch-weethley.txt) | Context |
 | [Warwickshire Stray Marriages • Houghton](war-stray-houghton.md) | [`war-stray-houghton`](war-stray-houghton.txt) | Context |
 | [Warwickshire apprentices and masters · 1710–1760](warks-apprentices-1710.md) | [`warks-apprentices-1710`](warks-apprentices-1710.txt) | Context |
 | [Coventry apprentices · 1781–1882](warks-coventry-apprentices.md) | [`warks-coventry-apprentices`](warks-coventry-apprentices.txt) | Context |
@@ -24,12 +32,17 @@
 | [Warwickshire Probates Index · Houghton check](warks-probate-volunteers.md) | [`warks-probate-volunteers`](warks-probate-volunteers.txt) | Context |
 | [Warwickshire Quarter Sessions · Alcester · Hannah Tibbs and Charles Houghton, Easter 1819](warks-tibbs-order-1819.md) | [`warks-tibbs-order-1819`](warks-tibbs-order-1819.txt) | Context |
 | [Wills in Warwickshire and surrounds · surname check](warks-will-index.md) | [`warks-will-index`](warks-will-index.txt) | Context |
+| [Alveston · parish register image references](warp1106d-registers.md) | [`warp1106d-registers`](warp1106d-registers.txt) | Context |
+| [Quinton · parish register image references](warp1177d-registers.md) | [`warp1177d-registers`](warp1177d-registers.txt) | Context |
+| [Weethley · parish register image references](warp1199d-registers.md) | [`warp1199d-registers`](warp1199d-registers.txt) | Context |
 | [WCRO tithe map names · Salford Priors, Bidford and Studley](wart-tithe-salford.md) | [`wart-tithe-salford`](wart-tithe-salford.txt) | Context |
 | [Warwickshire parish index · Tibbs and Houghton at Alcester and Bidford](wcro-alcester-tibbs.md) | [`wcro-alcester-tibbs`](wcro-alcester-tibbs.txt) | Context |
 | [Alcester Union, Alcester district · Alcester District](wcro-alcester-union-alcester-district.md) | [`wcro-alcester-union-alcester-district`](wcro-alcester-union-alcester-district.html.txt) | Context |
 | [Alcester Union, Studley district · Studley District](wcro-alcester-union-studley-district.md) | [`wcro-alcester-union-studley-district`](wcro-alcester-union-studley-district.html.txt) | Context |
+| [Warwickshire name index · Alderminster · Richard and Elizabeth name variants](wcro-alderminster-hawten.md) | [`wcro-alderminster-hawten`](wcro-alderminster-hawten.txt) | Context |
 | [Warwickshire parish index · 1720 baptism comparison](wcro-alne-1720.md) | [`wcro-alne-1720`](wcro-alne-1720.txt) | [C165](../../../research/claims.md#c165) |
 | [Great Alne • other Mary Spragg marriage lead](wcro-alne-spragg.md) | [`wcro-alne-spragg`](wcro-alne-spragg.txt) | Context |
+| [Salford Priors · CR2028/box 22/4/1a-b · Thomas, Hannah and Anne Angel](wcro-angel-1742.md) | [`wcro-angel-1742`](wcro-angel-1742.html.txt) | [C059](../../../research/claims.md#c059), [C174](../../../research/claims.md#c174), [C175](../../../research/claims.md#c175), [E105](../../../research/events.md#e105) |
 | [Arrow, Bidford, Coughton and Salford Priors • namesake checks](wcro-arrow-name-check.md) | [`wcro-arrow-name-check`](wcro-arrow-name-check.txt) | [C025](../../../research/claims.md#c025) |
 | [Banns and marriage index coverage around Salford Priors, 1786–88](wcro-banns-1787.md) | [`wcro-banns-1787`](wcro-banns-1787.txt) | [C019](../../../research/claims.md#c019) |
 | [WCRO · CR2028/box 47/3/3a-d · Settlement of the Barton estate at Bidford](wcro-barton-1789.md) | [`wcro-barton-1789`](wcro-barton-1789.txt) | Context |
@@ -37,6 +50,8 @@
 | [Warwickshire parish index · surnames D · selected Salford Priors and nearby entries](wcro-bmb-d.md) | [`wcro-bmb-d`](wcro-bmb-d.txt) | [E092](../../../research/events.md#e092) |
 | [Salford Priors · parish index checks for the 1841 households](wcro-bmb-dunnington.md) | [`wcro-bmb-dunnington`](wcro-bmb-dunnington.txt) | Context |
 | [Warwickshire parish index · surnames H · selected Salford Priors and nearby entries](wcro-bmb-h.md) | [`wcro-bmb-h`](wcro-bmb-h.txt) | [C019](../../../research/claims.md#c019), [C165](../../../research/claims.md#c165), [E032](../../../research/events.md#e032), [E034](../../../research/events.md#e034), [E039](../../../research/events.md#e039), [E040](../../../research/events.md#e040), [E092](../../../research/events.md#e092) |
+| [Warwickshire parish index · Burborough, Dayson and other comparisons](wcro-bmb-nancey-alternatives.md) | [`wcro-bmb-nancey-alternatives`](wcro-bmb-nancey-alternatives.txt) | Context |
+| [Warwickshire parish index · Aston Cantlow, Dunchurch and Bilton, 1823 and 1826](wcro-bmb-nancy-grooms.md) | [`wcro-bmb-nancy-grooms`](wcro-bmb-nancy-grooms.txt) | Context |
 | [Warwickshire parish index · surnames S · selected Salford Priors and nearby entries](wcro-bmb-s.md) | [`wcro-bmb-s`](wcro-bmb-s.txt) | [C019](../../../research/claims.md#c019), [E040](../../../research/events.md#e040) |
 | [Warwickshire parish index · Studley and neighbouring families](wcro-bmb-studley-comparison.md) | [`wcro-bmb-studley-comparison`](wcro-bmb-studley-comparison.txt) | Context |
 | [Warwickshire County Record Office · CR0114A/130 · 20 deeds and attested copies relating to lands at Bevington and Dunnington Heath in Salf…](wcro-cr0114a-130.md) | [`wcro-cr0114a-130`](wcro-cr0114a-130.html.txt) | Context |
@@ -101,9 +116,14 @@
 | [Bidford · DR0045/4 · Register of baptisms and burials](wcro-dr0045-4.md) | [`wcro-dr0045-4`](wcro-dr0045-4.html.txt) | Context |
 | [Bidford · DR0045/5 · Register of marriages 1755-1791, Banns of marriage 1755-1782](wcro-dr0045-5.md) | [`wcro-dr0045-5`](wcro-dr0045-5.html.txt) | [C019](../../../research/claims.md#c019) |
 | [Bidford · DR0045/6 · Register of marriages 1783-1802, Baptisms 1783-1800, Burials 1783-1801](wcro-dr0045-6.md) | [`wcro-dr0045-6`](wcro-dr0045-6.html.txt) | [C019](../../../research/claims.md#c019) |
+| [Dunchurch · DR0073A/6-7 · Marriage Licences · 1816-1835](wcro-dr0073a-6-7.md) | [`wcro-dr0073a-6-7`](wcro-dr0073a-6-7.html.txt) | Context |
 | [Exhall with Wixford · DR0200/3 · Register of banns](wcro-dr0200-3.md) | [`wcro-dr0200-3`](wcro-dr0200-3.html.txt) | Context |
+| [Aston Cantlow · DR0259/4 · Register of baptisms · 1813-1838](wcro-dr0259-4.md) | [`wcro-dr0259-4`](wcro-dr0259-4.html.txt) | Context |
+| [Aston Cantlow · DR0259/6 · Register of marriages, 1813-1837 · 1813-1926](wcro-dr0259-6.md) | [`wcro-dr0259-6`](wcro-dr0259-6.html.txt) | Context |
+| [Aston Cantlow · DR0259/8 · Register of banns of marriage · 1823-1895](wcro-dr0259-8.md) | [`wcro-dr0259-8`](wcro-dr0259-8.html.txt) | Context |
 | [WCRO · DR0278/1 · St Peter, Coughton](wcro-dr0278-1.md) | [`wcro-dr0278-1`](wcro-dr0278-1.txt) | [C163](../../../research/claims.md#c163) |
 | [WCRO · DR0360 · PARISH OF ST NICHOLAS', ALCESTER](wcro-dr0360-alcester.md) | [`wcro-dr0360-alcester`](wcro-dr0360-alcester.txt) | Context |
+| [Bidford · DR0379/2 · Register of baptisms · 1813-1850](wcro-dr0379-2.md) | [`wcro-dr0379-2`](wcro-dr0379-2.html.txt) | Context |
 | [Salford Priors · DR0399/1 · Register of baptisms, marriages and burials](wcro-dr0399-1.md) | [`wcro-dr0399-1`](wcro-dr0399-1.html.txt) | Context |
 | [Warwickshire County Record Office · DR0399/11 · Salford Priors · Register of marriages](wcro-dr0399-11.md) | [`wcro-dr0399-11`](wcro-dr0399-11.txt) | Context |
 | [Warwickshire County Record Office · DR0399/14 · Salford Priors · Register of burials](wcro-dr0399-14.md) | [`wcro-dr0399-14`](wcro-dr0399-14.txt) | Context |
@@ -148,6 +168,14 @@
 | [Salford Priors · DR0399/65 · Rate book](wcro-dr0399-65.md) | [`wcro-dr0399-65`](wcro-dr0399-65.html.txt) | Context |
 | [Salford Priors · DR0399/66 · Rate book](wcro-dr0399-66.md) | [`wcro-dr0399-66`](wcro-dr0399-66.html.txt) | Context |
 | [Salford Priors · DR0399/9 · Register of marriages with banns](wcro-dr0399-9.md) | [`wcro-dr0399-9`](wcro-dr0399-9.html.txt) | Context |
+| [Dunchurch · DR0423/2 · Register of baptisms · 1813-1855](wcro-dr0423-2.md) | [`wcro-dr0423-2`](wcro-dr0423-2.html.txt) | Context |
+| [Dunchurch · DR0423/5 · Register of marriages, 1810-1812, banns of marriage, 1810-(1840) · 1810-(1840)](wcro-dr0423-5.md) | [`wcro-dr0423-5`](wcro-dr0423-5.html.txt) | Context |
+| [Dunchurch · DR0423/6 · Register of marriages · 1813-1838](wcro-dr0423-6.md) | [`wcro-dr0423-6`](wcro-dr0423-6.html.txt) | Context |
+| [Dunchurch · DR0423/8 · Register of burials · 1813-1884](wcro-dr0423-8.md) | [`wcro-dr0423-8`](wcro-dr0423-8.html.txt) | Context |
+| [Bidford · DR0602/13 · Register of banns · 1824-1853](wcro-dr0602-13.md) | [`wcro-dr0602-13`](wcro-dr0602-13.html.txt) | Context |
+| [Bidford · DR0602/3 · Register of marriages · 1837-1895](wcro-dr0602-3.md) | [`wcro-dr0602-3`](wcro-dr0602-3.html.txt) | Context |
+| [Warwickshire parish index · Elisha and Leonard from Arrow to Quinton](wcro-elisha-comparison.md) | [`wcro-elisha-comparison`](wcro-elisha-comparison.txt) | Context |
+| [Salford Priors · CR2028/box 49/2/2/4 · John Haywood’s lease](wcro-haywood-1743.md) | [`wcro-haywood-1743`](wcro-haywood-1743.html.txt) | Context |
 | [Bidford · HR071/13 · Account Book · 1815-1830](wcro-hr071-13.md) | [`wcro-hr071-13`](wcro-hr071-13.html.txt) | Context |
 | [Bidford · HR071/18 · Workhouse accounts (first gathering torn out) · 1818-1829](wcro-hr071-18.md) | [`wcro-hr071-18`](wcro-hr071-18.html.txt) | Context |
 | [Bidford · HR071/2 · Poor Rate levy book · 1786-1788](wcro-hr071-2.md) | [`wcro-hr071-2`](wcro-hr071-2.html.txt) | Context |
@@ -158,6 +186,9 @@
 | [Bidford · HR071/5 · Poor Rate levy book · 1800-1808](wcro-hr071-5.md) | [`wcro-hr071-5`](wcro-hr071-5.html.txt) | Context |
 | [Bidford · HR071/8 · Poor Rate Levy Book · 1827-1829](wcro-hr071-8.md) | [`wcro-hr071-8`](wcro-hr071-8.html.txt) | Context |
 | [Bidford · HR071/9 · Poor Rate Levy Book · 1829-1837](wcro-hr071-9.md) | [`wcro-hr071-9`](wcro-hr071-9.html.txt) | Context |
+| [North Littleton · deed immediately preceding the Harborne entry](wcro-littleton-aldington.md) | [`wcro-littleton-aldington`](wcro-littleton-aldington.txt) | Context |
+| [North Littleton · William Horne to Thomas Johns](wcro-littleton-horne.md) | [`wcro-littleton-horne`](wcro-littleton-horne.txt) | Context |
+| [North Littleton · Roger Partridge to Thomas Johns](wcro-littleton-partridge.md) | [`wcro-littleton-partridge`](wcro-littleton-partridge.txt) | Context |
 | [Wootton Wawen, Coughton, Spernall and neighbouring parishes](wcro-oversley-check.md) | [`wcro-oversley-check`](wcro-oversley-check.txt) | [C027](../../../research/claims.md#c027), [C169](../../../research/claims.md#c169), [C173](../../../research/claims.md#c173), [E104](../../../research/events.md#e104) |
 | [WCRO · probate and deeds catalogue search audit](wcro-probate-search.md) | [`wcro-probate-search`](wcro-probate-search.txt) | Context |
 | [Warwickshire County Record Office · Collection guide · Land Tax Assessments](wcro-qs-land-tax.md) | [`wcro-qs-land-tax`](wcro-qs-land-tax.html.txt) | Context |
@@ -177,8 +208,12 @@
 | [WCRO catalogue search • Peters Bidford](wcro-query-petersbidford.md) | [`wcro-query-petersbidford`](wcro-query-petersbidford.txt) | Context |
 | [WCRO catalogue search • Peters Salford](wcro-query-peterssalford.md) | [`wcro-query-peterssalford`](wcro-query-peterssalford.txt) | Context |
 | [WCRO catalogue search • Rachel Houghton](wcro-query-rachelhoughton.md) | [`wcro-query-rachelhoughton`](wcro-query-rachelhoughton.txt) | Context |
+| [Warwickshire parish index · Quinton and Alveston · Harbeurn and other spellings](wcro-quinton-harbeurn.md) | [`wcro-quinton-harbeurn`](wcro-quinton-harbeurn.txt) | Context |
+| [Warwickshire name index · Salford Priors · the Angel household](wcro-salford-angel.md) | [`wcro-salford-angel`](wcro-salford-angel.txt) | [C059](../../../research/claims.md#c059), [C174](../../../research/claims.md#c174), [C175](../../../research/claims.md#c175) |
+| [Warwickshire name index · Salford Priors · Adams, Bee, Baker and Houton](wcro-salford-bee.md) | [`wcro-salford-bee`](wcro-salford-bee.txt) | Context |
 | [St Matthew’s • Houton and other early Salford Priors entries](wcro-salford-early.md) | [`wcro-salford-early`](wcro-salford-early.txt) | [C027](../../../research/claims.md#c027), [C166](../../../research/claims.md#c166), [C167](../../../research/claims.md#c167), [C168](../../../research/claims.md#c168), [C169](../../../research/claims.md#c169), [E099](../../../research/events.md#e099), [E100](../../../research/events.md#e100), [E101](../../../research/events.md#e101) |
 | [St Matthew’s • household comparison from individual baptisms](wcro-salford-households.md) | [`wcro-salford-households`](wcro-salford-households.txt) | [C167](../../../research/claims.md#c167), [C168](../../../research/claims.md#c168) |
+| [Salford Priors • Hubran, Huborne, Hubourn, Huburn and Habourn](wcro-salford-hubourn.md) | [`wcro-salford-hubourn`](wcro-salford-hubourn.txt) | Context |
 | [Salford Priors • 1787 marriage name comparison](wcro-salford-marriage-check.md) | [`wcro-salford-marriage-check`](wcro-salford-marriage-check.txt) | [C019](../../../research/claims.md#c019), [E040](../../../research/events.md#e040) |
 | [Salford Priors · Parish collection · PARISH OF ST MATTTHEW, SALFORD PRIORS](wcro-salford-parish.md) | [`wcro-salford-parish`](wcro-salford-parish.html.txt) | Context |
 | [St Matthew’s • two register checks, 1759 and 1858](wcro-salford-register-check.md) | [`wcro-salford-register-check`](wcro-salford-register-check.txt) | [C108](../../../research/claims.md#c108), [C109](../../../research/claims.md#c109), [E034](../../../research/events.md#e034) |
@@ -187,5 +222,17 @@
 | [Warwickshire County Record Office · Collection guide · Papers relating to Dunnington, Salford Priors](wcro-slatter-dunnington.md) | [`wcro-slatter-dunnington`](wcro-slatter-dunnington.html.txt) | Context |
 | [WCRO · CR2445/1/41 · Will of Richard Walford of Dunnington](wcro-walford-1729.md) | [`wcro-walford-1729`](wcro-walford-1729.txt) | Context |
 | [Warwickshire County Record Office · WCC0018/23/AR667 · Plans of development, Dunnington Heath Farm, Dunnington](wcro-wcc0018-23-ar667.md) | [`wcro-wcc0018-23-ar667`](wcro-wcc0018-23-ar667.html.txt) | Context |
+| [Arrow and Weathley · spelling in a modern title](wcro-weathley-spelling.md) | [`wcro-weathley-spelling`](wcro-weathley-spelling.txt) | Context |
+| [Weethley · St James register coverage](wcro-weethley-church.md) | [`wcro-weethley-church`](wcro-weethley-church.txt) | Context |
+| [Weethley · land tax assessments](wcro-weethley-land-tax.md) | [`wcro-weethley-land-tax`](wcro-weethley-land-tax.txt) | Context |
+| [Warwickshire · Cleeve, Littleton and Harbon catalogue searches](wcro-weethley-queries.md) | [`wcro-weethley-queries`](wcro-weethley-queries.txt) | Context |
+| [Warwickshire parish index · Weethley · sparse run and possible spelling comparisons](wcro-weethley-sample.md) | [`wcro-weethley-sample`](wcro-weethley-sample.txt) | Context |
+| [Kinwarton with Alne and Weethley · terriers](wcro-weethley-terrier.md) | [`wcro-weethley-terrier`](wcro-weethley-terrier.txt) | Context |
+| [Great Alne, Weethley and Kinwarton · tithe account book](wcro-weethley-tithes.md) | [`wcro-weethley-tithes`](wcro-weethley-tithes.txt) | Context |
+| [Welford Green · early Jelfes marriage settlement](wcro-welford-1653.md) | [`wcro-welford-1653`](wcro-welford-1653.txt) | Context |
+| [Welford Green · assignment naming Thomas Dolphin and John Jelfes](wcro-welford-1733.md) | [`wcro-welford-1733`](wcro-welford-1733.txt) | Context |
+| [Welford · Jelfes assignment to Boyce in 1743](wcro-welford-1743.md) | [`wcro-welford-1743`](wcro-welford-1743.txt) | Context |
+| [Welford · Jelfes assignment to Boyce in 1748](wcro-welford-1748.md) | [`wcro-welford-1748`](wcro-welford-1748.txt) | Context |
+| [Weston-under-Wetherly · spelling in a settlement description](wcro-wetherly-spelling.md) | [`wcro-wetherly-spelling`](wcro-wetherly-spelling.txt) | Context |
 | [Warwickshire County Record Office · Z1114/60(SM) · Salford Priors (Dunnington Heath)](wcro-z1114-60-sm.md) | [`wcro-z1114-60-sm`](wcro-z1114-60-sm.html.txt) | Context |
 | [Warwickshire County Record Office · Z1114(SM & L) · WARWICKSHIRE: RECONSTRUCTED INCLOSURE AWARDS](wcro-z1114-reconstructions.md) | [`wcro-z1114-reconstructions`](wcro-z1114-reconstructions.html.txt) | Context |

@@ -1,0 +1,4 @@
+Field	Details
+DR0328/04	Baptisms, Burials (1754 – 1775)
+DR0328/05	Baptisms, Burials (1775 – 1812)
+DR0328/08	Marriages (1754 – 1801)

@@ -4,6 +4,22 @@
 
 The baseline records the assessments in revision c7c570d. The original tree and investigation log preserve the context for judgments that predate this ledger.
 
+## 2026-12-26 · [C175](../investigations/claims/C175.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-15.md)
+
+Part (b) explicitly names Anne as daughter of Thomas and Hannah Angel at Salford Priors. The same names and parish occur at the 1736 marriage. Anne was baptised there in 1737 with father Thos. The catalogue gives no maiden name or age. The baptism omits the mother. Verify the marriage couple against the court copy and later transfer before treating the households as identical.
+
+[wcro-angel-1742](../../sources/archives/warwickshire/wcro-angel-1742.md) · [fr-hannah-1736](../../sources/freereg/entries/fr-hannah-1736.md) · [fr-685ac36886557483f7d9ee10](../../sources/freereg/entries/fr-685ac36886557483f7d9ee10.md) · [wcro-salford-angel](../../sources/archives/warwickshire/wcro-salford-angel.md)
+
+## 2026-12-26 · [C174](../investigations/claims/C174.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-15.md)
+
+Part (b) explicitly names Anne as daughter of Thomas and Hannah Angel at Salford Priors. The same names and parish occur at the 1736 marriage. Anne was baptised there in 1737 with father Thos. The catalogue gives no maiden name or age. The baptism omits the mother. Verify the marriage couple against the court copy and later transfer before treating the households as identical.
+
+[wcro-angel-1742](../../sources/archives/warwickshire/wcro-angel-1742.md) · [fr-hannah-1736](../../sources/freereg/entries/fr-hannah-1736.md) · [fr-685ac36886557483f7d9ee10](../../sources/freereg/entries/fr-685ac36886557483f7d9ee10.md) · [wcro-salford-angel](../../sources/archives/warwickshire/wcro-salford-angel.md)
+
 ## 2026-12-26 · [C173](../investigations/claims/C173.md)
 
 **new → recorded** · [Handover](../../sessions/2026-12-26-14.md)

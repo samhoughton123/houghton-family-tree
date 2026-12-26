@@ -1,0 +1,78 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Rugby",
+    "Civil Parish": "Dunchurch",
+    "Piece": "1137",
+    "Enumeration District": "2",
+    "Folio": "27",
+    "Page": "13",
+    "House or Street Name": "London Rd"
+  },
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ],
+  "rows": [
+    [
+      "CHATER",
+      "William",
+      "M",
+      "40",
+      "Ag Lab",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "CHATER",
+      "Ann",
+      "F",
+      "40",
+      "",
+      "Out of County",
+      ""
+    ],
+    [
+      "CHATER",
+      "Sarah",
+      "F",
+      "13",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "CHATER",
+      "Elizabeth",
+      "F",
+      "11",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "CHATER",
+      "Mary",
+      "F",
+      "9",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "CHATER",
+      "Eleanor",
+      "F",
+      "7",
+      "",
+      "Warwickshire",
+      ""
+    ]
+  ]
+}

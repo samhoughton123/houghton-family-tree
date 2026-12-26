@@ -7,14 +7,19 @@
 | [FreeCEN · 1841 · Bidford · Bidford John](cen-1841-bidford-john.md) | [`cen-1841-bidford-john`](cen-1841-bidford-john.txt) | Context |
 | [FreeCEN · 1841 · Bidford · Bidford Thos](cen-1841-bidford-thos.md) | [`cen-1841-bidford-thos`](cen-1841-bidford-thos.txt) | Context |
 | [FreeCEN · 1841 · Bridget Spragg at Corley Moor](cen-1841-bridget-spragg.md) | [`cen-1841-bridget-spragg`](cen-1841-bridget-spragg.txt) | Context |
+| [FreeCEN · 1841 · Burborough · Bidford](cen-1841-burborough-bidford.md) | [`cen-1841-burborough-bidford`](cen-1841-burborough-bidford.txt) | Context |
+| [FreeCEN · 1841 · Chater · Dunchurch](cen-1841-chater-dunchurch.md) | [`cen-1841-chater-dunchurch`](cen-1841-chater-dunchurch.txt) | Context |
 | [FreeCEN · 1841 · Salford Priors · Dunnington](cen-1841-dunnington.md) | [`cen-1841-dunnington`](cen-1841-dunnington.txt) | Context |
+| [FreeCEN · 1841 · Frankton · Bilton](cen-1841-frankton-bilton.md) | [`cen-1841-frankton-bilton`](cen-1841-frankton-bilton.txt) | Context |
 | [FreeCEN · 1841 · Bidford · George](cen-1841-george.md) | [`cen-1841-george`](cen-1841-george.txt) | Context |
 | [FreeCEN · 1841 · Exhall · Grafton Joseph](cen-1841-grafton-joseph.md) | [`cen-1841-grafton-joseph`](cen-1841-grafton-joseph.txt) | Context |
 | [FreeCEN · 1841 · Bidford · Houton P1](cen-1841-houton-p1.md) | [`cen-1841-houton-p1`](cen-1841-houton-p1.txt) | [C014](../../research/claims.md#c014), [C015](../../research/claims.md#c015), [C016](../../research/claims.md#c016), [C112](../../research/claims.md#c112), [C113](../../research/claims.md#c113), [C116](../../research/claims.md#c116), [C117](../../research/claims.md#c117), [C118](../../research/claims.md#c118), [C119](../../research/claims.md#c119), [E084](../../research/events.md#e084) |
 | [FreeCEN · 1841 · Bidford · Houton P11](cen-1841-houton-p11.md) | [`cen-1841-houton-p11`](cen-1841-houton-p11.txt) | [C014](../../research/claims.md#c014), [C015](../../research/claims.md#c015), [C016](../../research/claims.md#c016), [E084](../../research/events.md#e084) |
 | [FreeCEN · 1841 · Bidford · Job](cen-1841-job.md) | [`cen-1841-job`](cen-1841-job.txt) | [C151](../../research/claims.md#c151), [E085](../../research/events.md#e085) |
 | [FreeCEN · 1841 · Lissamore · Birmingham](cen-1841-lissamore.md) | [`cen-1841-lissamore`](cen-1841-lissamore.txt) | Context |
+| [FreeCEN · 1841 · Lockington · Dunchurch](cen-1841-lockington-dunchurch.md) | [`cen-1841-lockington-dunchurch`](cen-1841-lockington-dunchurch.txt) | Context |
 | [FreeCEN · 1841 · Birmingham · Munk](cen-1841-munk.md) | [`cen-1841-munk`](cen-1841-munk.txt) | [C049](../../research/claims.md#c049), [C050](../../research/claims.md#c050), [C159](../../research/claims.md#c159), [C160](../../research/claims.md#c160), [C162](../../research/claims.md#c162), [E087](../../research/events.md#e087) |
+| [FreeCEN · 1841 · Olorenshaw · Bourton](cen-1841-olorenshaw-bourton.md) | [`cen-1841-olorenshaw-bourton`](cen-1841-olorenshaw-bourton.txt) | Context |
 | [FreeCEN · 1841 · Arrow · Oversley John](cen-1841-oversley-john.md) | [`cen-1841-oversley-john`](cen-1841-oversley-john.txt) | Context |
 | [FreeCEN · 1841 · Arrow · Oversley Thomas](cen-1841-oversley-thomas.md) | [`cen-1841-oversley-thomas`](cen-1841-oversley-thomas.txt) | Context |
 | [FreeCEN · 1841 · Bidford · Richard](cen-1841-richard.md) | [`cen-1841-richard`](cen-1841-richard.txt) | [C149](../../research/claims.md#c149), [C152](../../research/claims.md#c152), [C156](../../research/claims.md#c156), [E086](../../research/events.md#e086) |
@@ -38,6 +43,8 @@
 | [Warwickshire Ancestors Project · HO107/1124 · 1841](wap-1124.md) | [`wap-1124`](wap-1124.txt) | [C020](../../research/claims.md#c020), [C138](../../research/claims.md#c138), [C139](../../research/claims.md#c139), [C157](../../research/claims.md#c157), [C158](../../research/claims.md#c158), [E083](../../research/events.md#e083) |
 | [Warwickshire Ancestors Project · 1841 · Studley district 5 · ages 65 and above](wap-1124-ages.md) | [`wap-1124-ages`](wap-1124-ages.txt) | [C020](../../research/claims.md#c020), [C157](../../research/claims.md#c157) |
 | [Warwickshire Ancestors Project · HO107/1124 · 1841 · Studley servants](wap-1124-comparison.md) | [`wap-1124-comparison`](wap-1124-comparison.txt) | [C157](../../research/claims.md#c157) |
+| [Warwickshire Ancestors Project · 1841 · Eliza Such and the Studley Haughtons](wap-1124-such.md) | [`wap-1124-such`](wap-1124-such.txt) | Context |
 | [Warwickshire Ancestors Project · HO107/1126 · 1841](wap-1126.md) | [`wap-1126`](wap-1126.txt) | [C014](../../research/claims.md#c014), [C015](../../research/claims.md#c015), [C016](../../research/claims.md#c016), [C112](../../research/claims.md#c112), [C113](../../research/claims.md#c113), [C116](../../research/claims.md#c116), [C117](../../research/claims.md#c117), [C118](../../research/claims.md#c118), [C119](../../research/claims.md#c119), [E084](../../research/events.md#e084) |
 | [Warwickshire Ancestors Project · HO107/1126 · 1841 · Bidford namesakes](wap-1126-comparison.md) | [`wap-1126-comparison`](wap-1126-comparison.txt) | Context |
 | [Warwickshire Ancestors Project · HO107/1126 · Tower Hill, Salford and Dunnington · 1841](wap-1126-dunnington.md) | [`wap-1126-dunnington`](wap-1126-dunnington.txt) | Context |
+| [Warwickshire Ancestors Project · 1841 · Aston Cantlow and Arrow comparisons](wap-1126-nancey.md) | [`wap-1126-nancey`](wap-1126-nancey.txt) | Context |

@@ -48,6 +48,7 @@ function wholeTree() {
   row(6, -2.96, 'mary-salford', 'thomas-salford', 'thomas-arrow', 'ann')
   row(6, 2.5, 'isaac', 'ann-docker')
   row(6, -6, 'hannah-1736', 'angel')
+  place('anne-angel-1742', -5.41, 7)
   row(7, -0.6, 'thomas-1759')
   row(7, 2.5, 'mary-1771')
   row(8, -0.6, 'thomas-bidford', 'mary-spragg')

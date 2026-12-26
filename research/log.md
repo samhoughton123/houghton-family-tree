@@ -109,3 +109,9 @@ The 1756 witnesses’ names occur together in 1760. Bidford entries 39 and 40 sh
 [Handover](../sessions/2026-12-26-14.md) · [Sambourn](investigations/sambourn-arrow.md) · [George and Eleanor](investigations/george-eleanor.md) · [1831 and 1841](investigations/adult-thomas.md) · [Ludlow](investigations/kinlet-kin.md) · [Mary Darling](investigations/derling-family.md) · [Alcester](investigations/alcester-session.md)
 
 Recorded the tailor’s marriage relationship and the 1735 Cathedral wedding separately. The groom’s identity is weak. George and Eleanor’s marriage is a comparison for 1787. Four Bidford baptisms agree across two readings. The early Richard and Margaret proposals remain outside the established family line.
+
+## 26 December 2026 · A Salford orchard and two parish registers
+
+[Handover](../sessions/2026-12-26-15.md) · [Manor and Church Lench](investigations/lench-salford.md) · [St Matthew’s neighbours](investigations/salford-neighbours.md) · [Elisha](investigations/weethley.md) · [Nancey](investigations/nancey.md) · [Mamble and Pennell](investigations/mamble-1696.md)
+
+Added Anne Angel and two likely parental identities. The grant names both parents, but the catalogue does not specify Hannah’s maiden name. Disentangled two Elishas, a child buried at Church Lench and three Ann baptisms. Corrected the Bradley marriage caveat. Linked the 1669 parish union to the search for the 1696 entry. The three Houghton wills still take priority over the Pennell wills.

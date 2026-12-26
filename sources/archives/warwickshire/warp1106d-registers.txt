@@ -1,0 +1,3 @@
+Field	Details
+DR0065/02	Baptisms, Burials (1752 – 1812)
+DR0065/04	Marriages (1754 – 1790)

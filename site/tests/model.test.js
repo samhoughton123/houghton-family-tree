@@ -144,3 +144,19 @@ test('Sambourn spouses and the two 1787 weddings stay separate', () => {
     assert.ok(full.edges.some((e) => e.data.records.some((c) => c.id === id)))
   }
 })
+
+test('The Angel grant identifies a daughter without resolving the 1759 maternity dispute', () => {
+  const child = 'anne-angel-1742'
+  assert.deepEqual(
+    graph.claims.filter((c) => c.object === child && c.relation === 'parent_of').map((c) => c.subject).sort(),
+    ['angel', 'hannah-1736'],
+  )
+  for (const c of [claims.C174, claims.C175]) {
+    assert.equal(c.status, 'likely')
+    assert.ok(c.evidence.some((row) => row.source === 'wcro-angel-1742'))
+  }
+  for (const c of [claims.C021, claims.C023]) {
+    assert.equal(c.status, 'disputed')
+    assert.ok(!c.evidence.some((row) => row.source === 'wcro-salford-hubourn'))
+  }
+})

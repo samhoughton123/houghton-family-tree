@@ -953,5 +953,39 @@
     "subject": "george-houton-1787",
     "relation": "married_to",
     "object": "eleanor-dutton"
+  },
+  {
+    "claim": "C174",
+    "date": "2026-12-26",
+    "session": "2026-12-26-15.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "wcro-angel-1742",
+      "fr-hannah-1736",
+      "fr-685ac36886557483f7d9ee10",
+      "wcro-salford-angel"
+    ],
+    "reason": "Part (b) explicitly names Anne as daughter of Thomas and Hannah Angel at Salford Priors. The same names and parish occur at the 1736 marriage. Anne was baptised there in 1737 with father Thos. The catalogue gives no maiden name or age. The baptism omits the mother. Verify the marriage couple against the court copy and later transfer before treating the households as identical.",
+    "subject": "hannah-1736",
+    "relation": "parent_of",
+    "object": "anne-angel-1742"
+  },
+  {
+    "claim": "C175",
+    "date": "2026-12-26",
+    "session": "2026-12-26-15.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "wcro-angel-1742",
+      "fr-hannah-1736",
+      "fr-685ac36886557483f7d9ee10",
+      "wcro-salford-angel"
+    ],
+    "reason": "Part (b) explicitly names Anne as daughter of Thomas and Hannah Angel at Salford Priors. The same names and parish occur at the 1736 marriage. Anne was baptised there in 1737 with father Thos. The catalogue gives no maiden name or age. The baptism omits the mother. Verify the marriage couple against the court copy and later transfer before treating the households as identical.",
+    "subject": "angel",
+    "relation": "parent_of",
+    "object": "anne-angel-1742"
   }
 ]

@@ -36,11 +36,11 @@ Named at the Mamble baptism.
 
 Same parental first names at Mamble two years apart.
 
-[fr-061](../sources/freereg/entries/fr-061.md) · [fr-062](../sources/freereg/entries/fr-062.md)
+[fr-061](../sources/freereg/entries/fr-061.md) · [fr-062](../sources/freereg/entries/fr-062.md) · [vch-bayton-registers · Church and Advowson](../sources/guides/vch-bayton-registers.md) · [vch-mamble-registers · Church](../sources/guides/vch-mamble-registers.md) · [bmsgh-bayton-bt · Film guide](../sources/guides/bmsgh-bayton-bt.md) · [bmsgh-mamble-bayton · Register cross-reference](../sources/guides/bmsgh-mamble-bayton.md)
 
 **Compare** [fr-062](../sources/freereg/entries/fr-062.md)
 
-**Open point**  [TL]OUG*N is unclear.
+**Open point**  [TL]OUG*N is unclear. The 1669 union explains why both parishes matter. Check both register sequences and look for the 1696 diocesan return. The transcript offers T or L as the initial.
 
 [Investigation Q5](../research/questions.md#q5)
 

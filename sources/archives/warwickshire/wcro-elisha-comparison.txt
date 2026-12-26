@@ -1,0 +1,7 @@
+File	Leaf	Surname	Forename	Year	Event	Parish
+H	2609	HARBON	Leonard	1719	Marriage	Arrow
+H	2607	HARBON	Elisha	1727	Marriage	Bidford-on-Avon
+H	2507	HARBAN	Elisha	1757	Banns	Bidford-on-Avon
+H	2507	HARBAN	Elisha	1757	Marriage	Bidford-on-Avon
+H	2614	HARBONE	Elisha	1784	Marriage	Quinton
+H	2629	HARBORNE	Elisha	1792	Burial	Bidford-on-Avon

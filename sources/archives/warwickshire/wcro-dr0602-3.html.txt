@@ -1,0 +1,4 @@
+<html><head><meta charset="utf-8"><title>Bidford · DR0602/3 · Register of marriages · 1837-1895</title></head><body>
+<table><tr><td>DocRefNo</td><td>DR0602/3</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Register of marriages</a></td></tr><tr><td>Date</td><td>1837-1895</td></tr></table>
+<table><tr><td>Code</td><td>Set</td></tr><tr><td><a>NA477</a></td><td>/Bidford-on-Avon/Warwickshire/England</td></tr></table>
+</body></html>

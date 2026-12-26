@@ -238,10 +238,14 @@
   {
     "id": "MA1696",
     "question": "Q5",
-    "record": "Mamble baptism in Bayton register, 30 May 1696, unclear surname",
+    "record": "Mamble baptism of 30 May 1696. Check Bayton ii and Mamble iii as described in the county history. Seek the Hereford diocesan return under both parishes. Verify survival first.",
     "available_in": [
       "fr-062",
-      "parishlists"
+      "parishlists",
+      "vch-bayton-registers",
+      "vch-mamble-registers",
+      "bmsgh-bayton-bt",
+      "bmsgh-mamble-bayton"
     ],
     "claims": [
       "C034",
@@ -569,6 +573,40 @@
     "claims": [
       "C020",
       "C157"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "SP1742",
+    "question": "Q1",
+    "record": "Salford Priors court roll copies CR2028/box 22/4/1a–b. Separate the two properties. Read all marginal notes, descriptions of lives, abuttals and subsequent admissions.",
+    "available_in": [
+      "wcro-angel-1742",
+      "wcro-haywood-1743",
+      "wcro-salford-angel"
+    ],
+    "claims": [
+      "C059",
+      "C174",
+      "C175"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "SP1754",
+    "question": "Q1",
+    "record": "Salford Priors DR0399/9. Identify Thomas Hubran’s wife in 1754 and Ann Angel’s husband in 1759. Compare witnesses with DR0399/2 families.",
+    "available_in": [
+      "wcro-dr0399-9",
+      "wcro-salford-hubourn",
+      "wcro-salford-angel"
+    ],
+    "claims": [
+      "C023",
+      "C174",
+      "C175"
     ],
     "status": "missing",
     "obtained_as": []

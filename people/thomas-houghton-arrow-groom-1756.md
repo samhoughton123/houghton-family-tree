@@ -18,7 +18,7 @@ Transcript gives Ann Harbone. Sam reports his grandfather named Ann Harbourne as
 
 [fr-001](../sources/freereg/entries/fr-001.md) · [testimony · Ann Harbourne](../sources/family/testimony.md#ann-harbourne) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) · [wcro-arrow-name-check · H pp. 2614 and 12192, banns and marriage](../sources/archives/warwickshire/wcro-arrow-name-check.md) · [wcro-dr0009-4 · 1754–61, manuscript locator](../sources/archives/warwickshire/wcro-dr0009-4.md) · [arrow-witness-comparison · File lines 13 and 32–33, context only](../sources/freereg/searches/arrow-witness-comparison.md) · [fr-5ed233e8f493fdb0aab103ae · Witness comparison, 13 February 1760](../sources/freereg/entries/fr-5ed233e8f493fdb0aab103ae.md)
 
-**Open point**  Neither source establishes the mother at Salford Priors. The witness names recur together as a couple in 1760. Check both entries in DR0009/4. The 1733/34 Bidford baptism could also fit the 1751 Coughton or 1760 Bidford bride.
+**Open point**  Neither source establishes the mother at Salford Priors. The witness names recur together as a couple in 1760. Check both entries in DR0009/4. The 1733/34 Bidford baptism could also fit the 1751 Coughton or 1760 Bidford bride. The 1701/02 Cleeve Prior entry and 1724 Cropthorne burial make Elisha’s identity uncertain. Neither identifies the Arrow bride.
 
 [Investigation Q1](../research/questions.md#q1)
 

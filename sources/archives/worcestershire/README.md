@@ -4,6 +4,11 @@
 
 | Text | Preserved file | Cited by |
 |---|---|---|
+| [Bayton • the petition against Daniell Roberts](bayton-petition-1666.md) | [`bayton-petition-1666`](bayton-petition-1666.txt) | Context |
+| [Bradley · William Abell and Mary Houghton in print](phillimore-bradley-1767.md) | [`phillimore-bradley-1767`](phillimore-bradley-1767.pdf) | Context |
+| [North and Middle Littleton and Cleeve Prior · Harborne marriages in print](phillimore-harborn.md) | [`phillimore-harborn`](phillimore-harborn.pdf) | Context |
+| [North Piddle · Houghton, Huband and Harburne](phillimore-north-piddle.md) | [`phillimore-north-piddle`](phillimore-north-piddle.pdf) | Context |
+| [Worcestershire Archives • photograph of the Bayton petition](waas-1666-image.md) | [`waas-1666-image`](waas-1666-image.txt) | Context |
 | [Worcestershire Apprentices index · Salford and Bidford checks](waas-apprentices-salford.md) | [`waas-apprentices-salford`](waas-apprentices-salford.txt) | Context |
 | [Worcestershire Archives • Bayton Parish Register Indexes · 2008](waas-bayton-index-14509-5-1.md) | [`waas-bayton-index-14509-5-1`](waas-bayton-index-14509-5-1.html.txt) | Context |
 | [WAAS · Bouts in Inkberrow, 1751](waas-bouts-inkberrow.md) | [`waas-bouts-inkberrow`](waas-bouts-inkberrow.txt) | Context |
@@ -27,6 +32,9 @@
 | [WAAS · 008.7 BA3591/1-5 · Worcester Consistory Court lists and indexes](waas-probate-lists.md) | [`waas-probate-lists`](waas-probate-lists.txt) | Context |
 | [WAAS · probate and deeds catalogue search audit](waas-probate-search.md) | [`waas-probate-search`](waas-probate-search.txt) | Context |
 | [WAAS · 009:1 BA5369/12-14, 16-18 · Dean and Chapter estates, Salford Priors](waas-salford-estate.md) | [`waas-salford-estate`](waas-salford-estate.txt) | Context |
+| [Worcestershire · The Littletons parish records](waas-the-littletons.md) | [`waas-the-littletons`](waas-the-littletons.txt) | Context |
 | [WAAS · 795.02 BA2336/21/55 · Inventory citation concerning Richard Walford of Salford](waas-walford-1735.md) | [`waas-walford-1735`](waas-walford-1735.txt) | Context |
+| [Worcestershire · Cleeve, Littleton and Harbon catalogue searches](waas-weethley-queries.md) | [`waas-weethley-queries`](waas-weethley-queries.txt) | Context |
+| [Worcestershire marriage and licence finding aids · Harborne and comparison names](worbmb-harborne.md) | [`worbmb-harborne`](worbmb-harborne.txt) | Context |
 | [Worcestershire BMB index · Jas Darling, 1749](worbmb-jas-darling.md) | [`worbmb-jas-darling`](worbmb-jas-darling.txt) | Context |
 | [E. A. Fry · Worcester wills and administrations, 1601–1652 · selected entries](worcester-early-harborne.md) | [`worcester-early-harborne`](worcester-early-harborne.txt) | Context |

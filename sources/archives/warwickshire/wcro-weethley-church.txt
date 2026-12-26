@@ -1,0 +1,6 @@
+Field	Details
+Collection	DR0010, DR0735, DR0890
+Baptisms	1613–1979
+Marriages	1605–1979
+Burials	1572–1979
+Banns	1826–1928

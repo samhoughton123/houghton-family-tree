@@ -42,13 +42,15 @@ add('research/questions.md')
 add('reports/salford/parents-1759.pdf')
 add('reports/salford/st-matthew-visit.pdf')
 add('reports/salford/st-matthew-visit.md')
-for (const name of ['sambourn-arrow', 'adult-thomas', 'george-eleanor', 'kinlet-kin', 'derling-family', 'alcester-session',
+for (const name of ['salford-neighbours', 'lench-salford', 'mamble-1696', 'weethley', 'nancey',
+  'sambourn-arrow', 'adult-thomas', 'george-eleanor', 'kinlet-kin', 'derling-family', 'alcester-session',
   'arrow-witnesses', 'salford-probate', 'hartlebury', 'spragg-heirs',
   'salford-1730', 'st-matthew', 'coughton-licence-1748', 'sprage-harton',
   'bayton-households', 'bayton-kinlet', 'studley-younger', 'tenants-and-rates', 'charles-elizabeth']) {
   add('research/investigations/' + name + '.md')
 }
-for (const key of ['ludlow-richards-1584-1691', 'chelmarsh-wall-horton', 'lench-howton-marriages', 'neen-savage-haughtons',
+for (const key of ['mamble-monuments', 'phillimore-bradley-1767', 'wcro-salford-hubourn', 'wcro-angel-1742',
+  'ludlow-richards-1584-1691', 'chelmarsh-wall-horton', 'lench-howton-marriages', 'neen-savage-haughtons',
   'hartlebury-order-book', 'ludlow-pitt-1716', 'neen-howton-1733-1760', 'ancestry-63053-locator',
   'wcro-dr0399-38', 'wcro-dr0399-249', 'wcro-dr0399-253', 'wcro-dr0399-254', 'wcro-dr0399-63',
   'wcro-dr0399-1', 'wcro-dr0399-2', 'wcro-dr0399-4']) {

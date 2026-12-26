@@ -5,6 +5,11 @@
 | Text | Preserved file | Cited by |
 |---|---|---|
 | [Holy Trinity, Arrow • comparative wedding witnesses, 1754–60](arrow-witness-comparison.md) | [`arrow-witness-comparison`](arrow-witness-comparison.txt) | [C025](../../../research/claims.md#c025) |
+| [FreeREG · St Peter, Dunchurch · 1810–39 coverage](fr-dunchurch-coverage.md) | [`fr-dunchurch-coverage`](fr-dunchurch-coverage.txt) | Context |
+| [FreeREG · Alderminster, St Mary and Holy Cross](fr-lench-coverage-am-mary-cross.md) | [`fr-lench-coverage-am-mary-cross`](fr-lench-coverage-am-mary-cross.txt) | Context |
+| [FreeREG · Church Lench, All Saints](fr-lench-coverage-cl-all-saints.md) | [`fr-lench-coverage-cl-all-saints`](fr-lench-coverage-cl-all-saints.txt) | Context |
+| [FreeREG · Church Lench, All Saints, parish register only](fr-lench-coverage-cl-parish.md) | [`fr-lench-coverage-cl-parish`](fr-lench-coverage-cl-parish.txt) | Context |
+| [FreeREG · Rous Lench, St Peter](fr-lench-coverage-rl-peter.md) | [`fr-lench-coverage-rl-peter`](fr-lench-coverage-rl-peter.txt) | Context |
 | [FreeREG • Last Name JO\* Exact Match? Yes Start Year 1811 End Year 1816 Record Type All County Warwickshire Place Great Alne Include Family Members Yes We found 0 Results](search-alne-jo-wild-18111816bdi.md) | [`search-alne-jo-wild-18111816bdi`](search-alne-jo-wild-18111816bdi.txt) | Context |
 | [FreeREG • First Name EDWARD Last Name JOB Exact Match? Yes Start Year 1811 End Year 1813 Record Type Marriage County Warwickshire Include Family Members Yes We found 0 Results](search-alne-jobedward18111813warmai.md) | [`search-alne-jobedward18111813warmai`](search-alne-jobedward18111813warmai.txt) | Context |
 | [FreeREG • Last Name MA\* Exact Match? Yes Start Year 1811 End Year 1816 Record Type All County Warwickshire Place Great Alne Include Family Members Yes We found 0 Results](search-alne-ma-wild-18111816bdi.md) | [`search-alne-ma-wild-18111816bdi`](search-alne-ma-wild-18111816bdi.txt) | Context |

@@ -8,9 +8,12 @@
 | [FreeBMD · William Houghton and Harriet Milward · 1844 Q2](bmd-1844-milward.md) | [`bmd-1844-milward`](bmd-1844-milward.txt) | Context |
 | [FreeBMD · marriage alternatives · Bromsgrove 1846 Q3](bmd-1846-bromsgrove.md) | [`bmd-1846-bromsgrove`](bmd-1846-bromsgrove.txt) | Context |
 | [FreeBMD · marriage alternatives · Droitwich 1848 Q4](bmd-1848-droitwich.md) | [`bmd-1848-droitwich`](bmd-1848-droitwich.txt) | Context |
+| [FreeBMD · Alcester · 1838 Q2 · 16/217](bmd-alcester-1838-217.md) | [`bmd-alcester-1838-217`](bmd-alcester-1838-217.txt) | Context |
 | [FreeBMD • type=Deaths · surname=Houghton · start=1837 · end=1855 · sq=1 · eq=4 · districtid=396](bmd-alcester-deaths.md) | [`bmd-alcester-deaths`](bmd-alcester-deaths.txt) | [C158](../../research/claims.md#c158), [E075](../../research/events.md#e075), [E077](../../research/events.md#e077) |
 | [FreeBMD • Mary Houghton, Alcester deaths 1858](bmd-alcester-mary-1858.md) | [`bmd-alcester-mary-1858`](bmd-alcester-mary-1858.txt) | [C108](../../research/claims.md#c108), [C109](../../research/claims.md#c109) |
+| [FreeBMD · Thomas B\*r\* · Alcester · 1838–40](bmd-alcester-thomas-b-1838.md) | [`bmd-alcester-thomas-b-1838`](bmd-alcester-thomas-b-1838.txt) | Context |
 | [FreeBMD • type=Births · surname=Houghton · eq=4 · sq=1 · start=1906 · districtid=428 · districtid=872 · districtid=743 · end=1906](bmd-allb.md) | [`bmd-allb`](bmd-allb.html.txt) | Context |
+| [FreeBMD · Ann Deason · Alcester · 1837](bmd-ann-deason-1837.md) | [`bmd-ann-deason-1837`](bmd-ann-deason-1837.txt) | Context |
 | [FreeBMD · Aston · 1841 Q3 · volume 16, page 294](bmd-aston-1841-294.md) | [`bmd-aston-1841-294`](bmd-aston-1841-294.txt) | Context |
 | [FreeBMD · Births · George Houghton · 1860–1861 · Aston](bmd-aston-george.md) | [`bmd-aston-george`](bmd-aston-george.txt) | Context |
 | [FreeBMD · Births · Selina Houghton · 1849–1855](bmd-aston-selina.md) | [`bmd-aston-selina`](bmd-aston-selina.txt) | Context |
@@ -30,6 +33,7 @@
 | [FreeBMD • start=1911 · type=Births · end=1925 · sq=1 · s_surname=Booden · eq=4 · surname=Houghton](bmd-boo.md) | [`bmd-boo`](bmd-boo.html.txt) | [C008](../../research/claims.md#c008), [C009](../../research/claims.md#c009), [C088](../../research/claims.md#c088), [C089](../../research/claims.md#c089), [E054](../../research/events.md#e054) |
 | [FreeBMD • end=1906 · vol=6d · eq=2 · start=1906 · pgno=625 · sq=2 · type=Births](bmd-bp.md) | [`bmd-bp`](bmd-bp.html.txt) | Context |
 | [FreeBMD · Bridget Spragg · Meriden · 1852](bmd-bridget-meriden.md) | [`bmd-bridget-meriden`](bmd-bridget-meriden.txt) | Context |
+| [FreeBMD · Burb\* births · Alcester · 1838–55](bmd-burbury-births.md) | [`bmd-burbury-births`](bmd-burbury-births.txt) | Context |
 | [FreeBMD • type=Deaths · eq=4 · districtid=428 · districtid=743 · districtid=872 · districtid=241 · surname=Houghton · sq=1 · end=1906 · start=1863](bmd-cdeath.md) | [`bmd-cdeath`](bmd-cdeath.html.txt) | [C106](../../research/claims.md#c106), [C107](../../research/claims.md#c107) |
 | [FreeBMD • given=Michael · sq=1 · surname=Houghton · start=1969 · type=Deaths · eq=4 · end=1999](bmd-de.md) | [`bmd-de`](bmd-de.html.txt) | Context |
 | [FreeBMD • sq=1 · type=Deaths · given=Edward · surname=Houghton · start=1914 · end=1914 · eq=4](bmd-deathedward1914.md) | [`bmd-deathedward1914`](bmd-deathedward1914.html.txt) | [E055](../../research/events.md#e055) |

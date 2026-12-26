@@ -1,0 +1,8 @@
+Field	Product information
+Code	CM082D
+Type	Transcription
+Listed price	£6.50
+Coverage	Baptisms 1658-1837
+Coverage	Banns 1754-1836
+Coverage	Marriages 1658-1836
+Coverage	Burials 1658-1837

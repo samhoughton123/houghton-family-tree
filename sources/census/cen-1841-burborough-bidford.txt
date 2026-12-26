@@ -1,0 +1,51 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Stratford",
+    "Civil Parish": "Bidford",
+    "Piece": "1126",
+    "Enumeration District": "1",
+    "Folio": "13",
+    "Page": "18",
+    "House or Street Name": "Bidford"
+  },
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ],
+  "rows": [
+    [
+      "BURBOROUGH",
+      "George",
+      "M",
+      "20",
+      "Ag Lab",
+      "Out of County",
+      ""
+    ],
+    [
+      "BURBOROUGH",
+      "Ann",
+      "F",
+      "25",
+      "",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "BURBOROUGH",
+      "Thos",
+      "M",
+      "2",
+      "",
+      "Warwickshire",
+      ""
+    ]
+  ]
+}

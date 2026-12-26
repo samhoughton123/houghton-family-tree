@@ -9,6 +9,7 @@
 | [Worcestershire · Howton and related marriage searches, including a groom from Salford](lench-howton-marriages.md) | [`lench-howton-marriages`](lench-howton-marriages.pdf) | Context |
 | [Ludlow · two Pitt marriages on 12 April 1716](ludlow-pitt-1716.md) | [`ludlow-pitt-1716`](ludlow-pitt-1716.pdf) | Context |
 | [Ludlow · comparing Richards and a daughter of Mr Thomas Haughton](ludlow-richards-1584-1691.md) | [`ludlow-richards-1584-1691`](ludlow-richards-1584-1691.pdf) | [C046](../../../research/claims.md#c046), [C047](../../../research/claims.md#c047), [C048](../../../research/claims.md#c048) |
+| [Mamble • monumental inscriptions, printed pages 113–115](mamble-monuments.md) | [`mamble-monuments`](mamble-monuments.pdf) | Context |
 | [Neen Sollars · Howton households and churchwardens](neen-howton-1733-1760.md) | [`neen-howton-1733-1760`](neen-howton-1733-1760.pdf) | Context |
 | [Neen Savage · Haughton and Horton households and an account book described in 1915](neen-savage-haughtons.md) | [`neen-savage-haughtons`](neen-savage-haughtons.pdf) | Context |
 | [Kinlet](parish-kin.md) | [`parish-kin`](parish-kin.html.txt) | Context |

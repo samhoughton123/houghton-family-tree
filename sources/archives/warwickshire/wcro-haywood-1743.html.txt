@@ -1,0 +1,3 @@
+<html><head><meta charset="utf-8"><title>Salford Priors · CR2028/box 49/2/2/4 · John Haywood’s lease</title></head><body>
+<table><tr><td>DocRefNo</td><td>CR2028/box 49/2/2/4</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Lease of farm in Abbots <span>Salford</span> to <span>John </span><span>Haywood</span> </a></td></tr><tr><td>Date</td><td>25 Mar 1743</td></tr><tr><td>Description</td><td>Counterpart lease. By William Stanford to  <span>John </span><span>Haywood</span> of Church <span>Salford</span>, butcher. Surrender of lease of 25 Mar 1725. Of dwelling house, lands (specified), common pasture.  For lives of <span>John</span>, Humphrey and <span>John</span> his sons, rent £19.</td></tr></table>
+</body></html>

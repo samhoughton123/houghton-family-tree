@@ -1,0 +1,3 @@
+Leaf	Surname	Forename	Year	Place
+1725	HARBORNE	Elizabeth	1803	Alveston WAR
+1727	HARBORNE	Mary	1803	Alveston WAR

@@ -1,0 +1,80 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Moses Adams Mary Werroll Marriage Worcestershire Church Lench 1710 05 07</title></head><body>
+<table>
+<caption>Marriage entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Worcestershire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Church Lench</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>All Saints</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Phillimore's Transcript</a></td>
+</tr>
+<tr>
+<td>Marriage date</td>
+<td>7 May 1710</td>
+</tr>
+<tr>
+<td>Groom forename</td>
+<td>Moses</td>
+</tr>
+<tr>
+<td>Groom surname</td>
+<td>ADAMS</td>
+</tr>
+<tr>
+<td>Groom condition</td>
+<td>Bachelor</td>
+</tr>
+<tr>
+<td>Bride forename</td>
+<td>Mary</td>
+</tr>
+<tr>
+<td>Bride surname</td>
+<td>WERROLL</td>
+</tr>
+<tr>
+<td>Bride parish</td>
+<td>Evesham</td>
+</tr>
+<tr>
+<td>Bride condition</td>
+<td>Spinster</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Gerald Heath</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>Gerald Heath</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>28</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>
