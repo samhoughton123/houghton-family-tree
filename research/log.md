@@ -71,3 +71,9 @@ Separated the proposed early family from the 1759 child. Traced Richard Howton鈥
 [Handover](../sessions/2026-12-26-08.md) 路 [Comparison](../reports/salford/parents-1759.md) 路 [Case](investigations/q1.md)
 
 Added both wedding records to the child鈥檚 family view and compared the 1748 licence with the reported 1759 baptism. Preserved the archive guidance and search results. No grade changed.
+
+## 26 December 2026 路 Dunnington Heath
+
+[Handover](../sessions/2026-12-26-09.md) 路 [Land and families](investigations/dunnington-heath.md) 路 [Search log](../sources/archives/warwickshire/dunnington-searches.md)
+
+Located the 1783 award, two plans of different dates and tax and rental records. The catalogue descriptions do not identify a target household. No family links changed.

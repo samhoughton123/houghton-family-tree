@@ -2,7 +2,8 @@
 
 [Next steps](../NEXT_STEPS.md) · [Template](TEMPLATE.md) · [Log](../research/log.md)
 
-- **Latest** · [26 December 2026 · Salford Priors and the Coughton licence](2026-12-26-08.md)
+- **Latest** · [26 December 2026 · Dunnington Heath enclosure](2026-12-26-09.md)
+- [26 December 2026 · Salford Priors and the Coughton licence](2026-12-26-08.md)
 - [26 December 2026 · Peters and Dofin](2026-12-26-07.md)
 - [26 December 2026 · Bidford and Studley households](2026-12-26-06.md)
 - [26 December 2026 · Interactive family tree](2026-12-26-05.md)

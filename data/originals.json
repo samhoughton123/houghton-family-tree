@@ -420,5 +420,22 @@
     ],
     "status": "missing",
     "obtained_as": []
+  },
+  {
+    "id": "DH1783",
+    "question": "Q2",
+    "record": "Dunnington Heath, Salford Priors, 22 October 1783. Obtain QS0075/95 with any schedule. Compare CR1596/box 110/33 and plans CR0114A/189 and Z1114/60(SM).",
+    "available_in": [
+      "wcro-qs0075-95",
+      "wcro-cr1596-box-110-33",
+      "wcro-cr0114a-189",
+      "wcro-z1114-60-sm",
+      "dunnington-searches"
+    ],
+    "claims": [
+      "C020"
+    ],
+    "status": "missing",
+    "obtained_as": []
   }
 ]

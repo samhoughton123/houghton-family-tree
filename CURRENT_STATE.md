@@ -8,6 +8,8 @@
 
 **New 1748 lead.** [Thomas Howton of Salford and Mary Derling of Bidford](research/investigations/peters-dofin.md) married by licence at Coughton. Their possible link to 1759 is weak. Ann Peters belongs to a separate hypothesis about John around 1700. No earlier generation has been established.
 
+**Dunnington Heath, 1783.** The [award and plans](research/investigations/dunnington-heath.md) are catalogued. No target family was identified in the descriptions. The award text and the separate Beauchamp allotment plan still need inspection.
+
 **Bidford identity.** [C020](research/investigations/claims/C020.md) has moved from likely to weak. A [Thomas of Studley buried at Bidford in 1842](sources/freereg/entries/fr-5fea6e07f493fd3ce52b7c82.md) was aged 85. His residence supports the later household, but his age points to about 1756–57. A [Mary of Littlewood Green](sources/freereg/entries/fr-5e8a0164f493fd37500a7bd9.md) buried at Studley aged 83 in 1844 is a very weak match for Mary, aged 70 in the 1841 transcription. The [baptism comparison](research/investigations/bidford-studley.md) now covers all ten children listed on page 1. It establishes the name Mary without proving Spragg.
 
 **Census findings.** The [two couples in Studley](research/investigations/census-households.md) were indexed as Haughton. The census supports the family book’s account of where they lived. Kinship still needs checking. In 1861 [Edward was lodging with Elizabeth Monk’s family](sources/census/cen-1861-monk-lodger.md). In 1891 [Robert’s marital status](research/investigations/claims/C010.md) raises a question about the proposed wedding in 1892. [Jesse and Emily at the Bell](research/investigations/claims/C148.md) are now strongly supported as a couple.
