@@ -32,7 +32,13 @@ No claim entered in this graph.
 
 ## Possible identity matches
 
-No claim entered in this graph.
+### [Robert Houghton](robert-bidford-1852.md) · weak · [C217](../research/investigations/claims/C217.md)
+
+The 1830 Bidford child could have been 21 at this local marriage. The available list gives only Robert Houghton.
+
+[fr-685a337186557483f7a2348f · 21 November 1830, Robert Melen](../sources/freereg/entries/fr-685a337186557483f7a2348f.md) · [search-houghton18101855bdmai · View 18, 18 September 1852, St Laurence, Bidford](../sources/freereg/searches/search-houghton18101855bdmai.md)
+
+**Open point**  Check the father for Charles and the groom for work as a mason. Compare the 1862 Key Hill burial. Neither the middle name nor the parentage is established by the wedding list.
 
 ## Events
 

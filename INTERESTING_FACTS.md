@@ -247,6 +247,16 @@ Robert Houghton sold beer at 89 Moor Street. A few doors along the listing, afte
 
 **Read the evidence** · [Dix’s directory](sources/printed/catalogues/dix-carriers-arms-1858.md) · [The brewer’s grant](sources/probate/calendars/probate-houghton-1864-3002-mary.md) · [Street comparison](research/investigations/robert-moor-street.md) · [Two Key Hill burials](research/investigations/key-hill-roberts.md)
 
+## The gardener and the labourer
+
+**1908 · Bidford · Probate calendar · F023**
+
+Joshua Houghton, gardener of Bidford, died on 1 April 1908. On 25 June a labourer named John Robbins received authority to administer the estate of £108 3s. Two men called John Robbins had married at Exhall within fourteen years of one another. Both marriages offer ways to trace the administrator.
+
+**Worth checking.** What address or relationship did John give when applying for the grant? The calendar does not say who received the money.
+
+**Read the evidence** · [Calendar, right column](sources/probate/calendars/probate-houghton-1908-974.pdf) · [Exhall banns](sources/archives/warwickshire/hunimex-exhall-pool-banns.md) · [Possible relatives](research/investigations/joshua-robbins.md)
+
 ## Add a story
 
 Give each new story the next unused F-number and a short heading. Insert it above this section. Copy this pattern and replace the prompts.
@@ -254,7 +264,7 @@ Give each new story the next unused F-number and a short heading. Insert it abov
 ~~~~text
 ## A short title
 
-**Year or period · Place · Source type · F023**
+**Year or period · Place · Source type · F024**
 
 Tell the story in a few sentences. Link each person to their profile if one exists.
 

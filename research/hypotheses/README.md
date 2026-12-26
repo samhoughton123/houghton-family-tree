@@ -99,3 +99,7 @@ If [the Weethley burial](../investigations/george-probate.md) was an infant, its
 ### Joseph, two trades and a delayed baptism
 
 [The Bidford labourer](../investigations/pool-exhall.md) fits the Grafton family better than [the smith at Aston Cantlow](../investigations/cookhill-smith.md). To identify the 1801 child with the 1881 resident, test the original age and delayed baptism against [the local chronology](../investigations/joseph-age.md). For the children born at Oversley, preserve [two possible Fannys](../investigations/oversley-children.md) until the addresses and ages can be read.
+
+### Who used both Houghton and Drinkwater?
+
+[Ann Elizabeth](../investigations/drinkwater-weddings.md) may have married twice. The names and parish fit, while the groom’s surname in 1871 creates another explanation for the index. Check both fathers and whether the later bride was widowed. [John Robbins](../investigations/joshua-robbins.md) could be a nephew, brother-in-law or another administrator. No kinship was printed in the calendar.

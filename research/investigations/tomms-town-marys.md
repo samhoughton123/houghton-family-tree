@@ -1,5 +1,7 @@
 # Was either Mary still married in 1861?
 
+[Worcestershire coverage, the Baptist burial list and Mary Gibbs](alcester-west-burials.md)
+
 26 December 2026 · [Tomms Town](tomms-town.md) · [The Eckington bailiff](eckington-bailiff.md) · [Older Mary and the 1844 burial](claims/C158.md) · [Robert at Key Hill](key-hill-roberts.md)
 
 **Check the 1862 Studley burial first.** A woman aged about 65–70 whose death entry describes her as the wife of Thomas Houghton, bailiff, would give us a way to connect the [married farm bailiff in Worcestershire](../../sources/census/cen-eckington-godfree.md) to the younger Studley couple. No record found here identifies his wife. The burial index has one local Mary. The district death index has two.

@@ -81,6 +81,7 @@
 | [Warwickshire Ancestors Project · 1841 · Arrow and Old Stratford · Cooper, Trowton and Houghton](wap-1126-arrow-waterside.md) | [`wap-1126-arrow-waterside`](wap-1126-arrow-waterside.txt) | Context |
 | [Binton • Thomas and Hannah Edkins in 1841](wap-1126-binton-edkins.md) | [`wap-1126-binton-edkins`](wap-1126-binton-edkins.txt) | Context |
 | [Warwickshire Ancestors Project · HO107/1126 · 1841 · Bidford namesakes](wap-1126-comparison.md) | [`wap-1126-comparison`](wap-1126-comparison.txt) | [C209](../../research/claims.md#c209) |
+| [Three Bidford groups with the name Drinkwater in 1841](wap-1126-drinkwater.md) | [`wap-1126-drinkwater`](wap-1126-drinkwater.txt) | Context |
 | [Warwickshire Ancestors Project · HO107/1126 · Tower Hill, Salford and Dunnington · 1841](wap-1126-dunnington.md) | [`wap-1126-dunnington`](wap-1126-dunnington.txt) | Context |
 | [George candidates • HO107/1126 in 1841](wap-1126-georges.md) | [`wap-1126-georges`](wap-1126-georges.txt) | Context |
 | [Salford · Godfree, Fosbroke and Hobbs in 1841](wap-1126-godfree.md) | [`wap-1126-godfree`](wap-1126-godfree.txt) | Context |

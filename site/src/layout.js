@@ -107,6 +107,13 @@ function wholeTree() {
   row(7, 10.9, 'ann-phillips-1756', 'william-phillips-1755')
   row(8, 6.18, 'richard-daniel-1790', 'ann-horton-1790')
 
+  // Keep the two marriages beside the child they could help identify.
+  for (const pos of Object.values(positions)) {
+    if (pos.y >= 9 * ROW && pos.x >= 4.95 * STEP) pos.x += 4.72 * STEP
+  }
+  place('charles-child-charles', 1.6, 10)
+  row(10, 3.6, 'charles-child-robert-malin', 'robert-bidford-1852', 'ann-elizabeth-drinkwater-1852', 'ann-elizabeth-houghton-1871', 'thomas-drinkwater-1871')
+
   // Keep future additions reachable until their lanes are curated.
   Object.keys(people)
     .filter((id) => !positions[id])
@@ -156,6 +163,11 @@ function family(focus) {
     matches.forEach((id, i) => {
       map[id] = { x: Math.max(...center.map((p) => map[p].x)) + 350 * (1 + i), y: 0 }
     })
+  if (['charles-child-robert-malin', 'robert-bidford-1852', 'ann-elizabeth-drinkwater-1852', 'ann-elizabeth-houghton-1871', 'thomas-drinkwater-1871'].includes(focus)) {
+    row(['charles', 'elizabeth-malin'], -320, -1, 348)
+    row(['charles-child-robert-malin', 'robert-bidford-1852', 'ann-elizabeth-drinkwater-1852'], 0, 0, 348)
+    row(['ann-elizabeth-houghton-1871', 'thomas-drinkwater-1871'], 174, 1, -348)
+  }
   if (focus === 'thomas-bidford-child-joseph') {
     row(['joseph-bidford-1825', 'ann-pool-1825'], 174, 1, 348)
   }

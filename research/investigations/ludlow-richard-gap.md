@@ -1,0 +1,37 @@
+# What can Ludlow settle about Richard and William?
+
+**26 December 2026. The Ludlow register has a gap exactly where a marriage might identify one of the two Richards.** It also records an earlier William and Elizabeth and an Elizabeth described as a spinster shortly before a 1716 probate. None gives a birth surname for the Elizabeth at Mamble in 1694. Keep the grades in [Q5](q5.md), [Q6](q6.md) and [Q7](q7.md).
+
+## The two Richards
+
+[Richard, son of Richard and Elizabeth](../../sources/printed/parishes/ludlow-richards-1584-1691.pdf#page=8), was baptised on 9 February 1633/34. [Richard, son of Richard and Anne](../../sources/printed/parishes/ludlow-richards-1584-1691.pdf#page=9), followed on 15 February 1634/35. Both could have been in their mid-twenties by the [Kinlet baptism on 16 January 1659/60](../../sources/kinlet/leaves/leaf-036.md). No marriage or burial in the following gap can be ruled out by silence in this edition.
+
+| Evidence in the Ludlow register | What it means |
+|---|---|
+| [Marriages, page 390](../../sources/printed/parishes/ludlow-richard-register-breaks.pdf#page=1) | The sequence jumps straight from 18 May 1646 to 15 November 1661. Assuming infant baptism, the two boys were about 12 and 11 at the start and 27 and 26 at the end. We cannot use an unsuccessful Ludlow marriage search to infer that one moved to Kinlet. |
+| [Burials, page 429](../../sources/printed/parishes/ludlow-richard-register-breaks.pdf#page=2) | The jump is from 9 May 1646 to 5 July 1661. Either child or either father could have died locally in this interval. |
+| [Introduction and exceptions, pages vi, 405, 414–415](../../sources/printed/parishes/ludlow-richard-register-breaks.md) | The introduction says there are no entries between 1646 and 1661. The christenings actually include a memorandum dated 25 November 1659 and entries for 1652–53 inserted among later years. These exceptions supply no missing Richard marriage. |
+| [Printed surname index, page xcv](../../sources/printed/parishes/ludlow-sheffield-index.pdf#page=2) | Haughton includes Howton, Hawtin and Howson. This is a finding aid. Confirm spellings on the entry before treating two surnames as interchangeable. |
+
+**Priority for Richard.** Check for surviving civil marriage records, parish registers kept by civil registrars, settlement deeds or guardianships under the two fathers’ households, especially 1653–59. The [1634 covenant](../bonds.md) may distinguish an adult in the preceding generation by occupation or land. Look for the recital of the original agreement and any guardian. The two boys are poor candidates for an adult contracting in 1634.
+
+## William and Elizabeth across three generations
+
+* [William Howton married Elizabeth Treswell on 12 August 1639](../../sources/printed/parishes/ludlow-william-treswell.pdf#page=1). [Anne, daughter of William Howton and Elizabeth, was baptised on 23 August 1640](../../sources/printed/parishes/ludlow-william-treswell.pdf#page=2). This is a plausible local pair. The later [Mamble baptism in October 1694](../../sources/freereg/entries/fr-061.md) falls 55 years after the wedding. The names alone cannot transfer Treswell to the Mamble mother.
+* [William, son of Thomas, baptised in March 1616/17](../../sources/printed/parishes/ludlow-william-treswell.pdf#page=3), could have been about 22 at the 1639 wedding. [William, son of Rowland, baptised on 8 April 1619](../../sources/printed/parishes/ludlow-william-treswell.pdf#page=4), appears to have been [buried the next day](../../sources/printed/parishes/ludlow-richards-1584-1691.pdf#page=11). A [wife Dorothy buried in 1634/35 and a mother Mary named in 1637](../../sources/printed/parishes/ludlow-william-treswell.md) provide two additional comparisons for men named William. The print gives 13 February for Dorothy, whereas the [web text](../../sources/printed/parishes/parish-lud.md) reads 23.
+* [William, son of William Howton, was buried on 11 January 1681/82](../../sources/printed/parishes/ludlow-william-treswell.pdf#page=7). The entry gives no age, address or mother. Do not attach him to the Kinlet child whose father was Richard.
+* [At Bedwardine St Michael in 1685](../../sources/guides/midland-bedwardine-elizabeth.md), the same parish marriage series that lists William Haughton contains at least four women indexed as Elizabeth. Fisher, Gough, Granger and Kings all occur. No spouse pairings are supplied. Check the full William entry before proposing any of them. The [1693 Houton](../../sources/guides/midland-houton-1693.md) and [1702 Houghton](../../sources/guides/midland-william-1702.md) marriages remain unresolved.
+
+## Can the Ludlow wills help?
+
+The [Hereford probate index](../../sources/archives/probate/wills-morewillhaughton.md) provides these leads. The dates below match the [printed Ludlow register](../../sources/printed/parishes/ludlow-castle-bedford.md) closely enough to warrant comparing the wills. Only the index was inspected.
+
+| Burial and probate | Test |
+|---|---|
+| Mr James Haughton buried 7 March 1689/90, will and inventory 16 April 1690, **107/01/17**. Mrs Catherine Haughton, widow, buried 23 April 1690, will and inventory 29 April, **107/01/33**. | The probate place is Ludlow Castle in both entries. Check whether the wills identify each other and children, including a daughter married to Bedford. A James Haughton married Katherine Vaughan in 1636. James and Katherine had a daughter Katherine baptised in 1644. These links remain circumstantial. |
+| Mr Joh. Haughton buried 27 November 1702. John Haughton probate 15 December 1702. | Compare the executor John Stead with John Stead appearing as churchwarden on printed page 452. A local office or a shared name is insufficient to prove kinship. |
+| [Mrs Elizabeth Haughton, **spinster**, buried 21 March 1715/16](../../sources/printed/parishes/ludlow-pitt-1716.pdf#page=1). Elizabeth Haughton probate 9 April 1716, naming William Bedford and Jane Haughton. | The dates are 19 days apart. If this was the testator, the marital status argues against the Mamble mother. [William Bedford married Catherine Houghton in Ludlow on 18 April 1682](../../sources/printed/parishes/ludlow-castle-bedford.pdf#page=3). Ask whether the will specifies Bedford’s relationship. |
+
+A separate [Elizabeth Haughton of Neen Savage married William Sheffield of Stoke Bliss on 17 June 1723](../../sources/printed/parishes/ludlow-sheffield-index.pdf#page=1). She could be [Edmund and Mary’s daughter baptised in 1688](../../sources/printed/parishes/neen-savage-haughtons.md). The bride’s parish is explicit, her parents are unknown.
+
+**Search scope.** A text search of the public Melocki transcriptions for [Bedstone](https://www.melocki.org.uk/salop/Bedstone.html), [Claverley](https://www.melocki.org.uk/salop/Claverley.html), [Clunbury](https://www.melocki.org.uk/salop/Clunbury.html), [Broseley](https://www.melocki.org.uk/salop/Broseley.html), [Willey](https://www.melocki.org.uk/salop/Willey.html), [Badger](https://www.melocki.org.uk/salop/Badger.html), [Easthope](https://www.melocki.org.uk/salop/Easthope.html) and [Eaton-under-Heywood](https://www.melocki.org.uk/salop/EatonUnderHeywood.html) did not identify a convincing marriage for either Richard before January 1660 or William and Elizabeth before October 1694. The check included Houghton, Haughton, Howton, Houton, Hawton and Horton. Coverage varies and text search misses damaged or differently transcribed names. The [Bayton wills](q5.md) are still the first priority for direct evidence.

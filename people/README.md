@@ -155,3 +155,7 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [James Summers](james-summers-1853.md) | `james-summers-1853` | In both the 1853 banns and marriages at Salford Priors. Check whether the groom was a widower before linking to the 1850 Studley marriage. |
 | [Joseph Houghton](joseph-houghton-bidford-1825.md) | `joseph-bidford-1825` | Married Ann Pool at Bidford on 28 November 1825. A Grafton labourer is a candidate for the groom. His connection to the child baptised in 1801 remains weak. |
 | [Ann Pool](ann-pool-bidford-1825.md) | `ann-pool-1825` | Bride at St Laurence, Bidford, in 1825. The possible baptism of 1796 and the Grafton census household need to be checked separately. |
+| [Robert Houghton](robert-bidford-1852.md) | `robert-bidford-1852` | Married Ann Elizabeth Drinkwater at Bidford in 1852. The transcription list does not supply his middle name or his father. |
+| [Ann Elizabeth Drinkwater](ann-elizabeth-drinkwater-1852.md) | `ann-elizabeth-drinkwater-1852` | Bride in 1852. Check her father and his occupation against the John Drinkwater household in Bidford in 1841. |
+| [Ann Elizabeth Houghton](ann-elizabeth-houghton-1871.md) | `ann-elizabeth-houghton-1871` | Bride in 1871. The marriage index uses both Houghton and Drinkwater. Was she the bride of 1852? |
+| [Thomas Drinkwater](thomas-drinkwater-1871.md) | `thomas-drinkwater-1871` | Married Ann Elizabeth Houghton in 1871. A separate Thomas Houghton appears in the same parish index that year. |

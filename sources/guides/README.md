@@ -12,6 +12,7 @@
 | [Warwickshire • Ancestry collection numbers](ancestry-warwick-collections.md) | [`ancestry-warwick-collections`](ancestry-warwick-collections.txt) | Context |
 | [Worcestershire • collection numbers and titles](ancestry-worcester-collections.md) | [`ancestry-worcester-collections`](ancestry-worcester-collections.txt) | Context |
 | [Arrow · register images covering the 1878 burials](arrow-child-registers.md) | [`arrow-child-registers`](arrow-child-registers.txt) | Context |
+| [Astwood Bank Baptist · burial list and grave plan](astwood-bank-baptist.md) | [`astwood-bank-baptist`](astwood-bank-baptist.txt) | Context |
 | [Long Marston in the Worcestershire marriage coverage list](b409-marston.md) | [`b409-marston`](b409-marston.txt) | Context |
 | [B409D · places relevant to the 1749 Jas Darling search](b409d-badsey-bidford.md) | [`b409d-badsey-bidford`](b409d-badsey-bidford.txt) | Context |
 | [Worcestershire marriage index · scope around Temple Grafton](b409d-daniel-coverage.md) | [`b409d-daniel-coverage`](b409d-daniel-coverage.txt) | Context |
@@ -27,6 +28,8 @@
 | [Worcester BMSGH · Rous Lench, St Peter](bmsgh-rous-lench.md) | [`bmsgh-rous-lench`](bmsgh-rous-lench.txt) | Context |
 | [Worcester BMSGH • what source 27 means](bmsgh-s27.md) | [`bmsgh-s27`](bmsgh-s27.txt) | Context |
 | [Worcestershire • bishops’ transcripts on microfilm](bt.md) | [`bt`](bt.pdf) | Context |
+| [Cookhill St Paul and Baptist burial grounds](cookhill-burial-copies.md) | [`cookhill-burial-copies`](cookhill-burial-copies.txt) | Context |
+| [Feckenham St John the Baptist · original registers and transcriptions](feckenham-burial-copies.md) | [`feckenham-burial-copies`](feckenham-burial-copies.txt) | Context |
 | [GENUKI · Weston-upon-Trent, Staffordshire](genuki-weston-trent.md) | [`genuki-weston-trent`](genuki-weston-trent.txt) | Context |
 | [Gloucestershire Registration Service · coverage check for Welford](grsi-welford-coverage.md) | [`grsi-welford-coverage`](grsi-welford-coverage.txt) | Context |
 | [Worcester BMSGH • Bayton manorial records](guide-bayton-manor.md) | [`guide-bayton-manor`](guide-bayton-manor.txt) | Context |
@@ -39,6 +42,7 @@
 | [1851 • what the household schedule asks](hunimex-1851-form.md) | [`hunimex-1851-form`](hunimex-1851-form.txt) | Context |
 | [Warwickshire • alternative census index](hunimex-1851-war.md) | [`hunimex-1851-war`](hunimex-1851-war.txt) | Context |
 | [Welford · surnames in the monumental inscription guide](hunimex-welford-monuments.md) | [`hunimex-welford-monuments`](hunimex-welford-monuments.txt) | Context |
+| [Inkberrow St Peter · the burial index stops early](inkberrow-burial-copies.md) | [`inkberrow-burial-copies`](inkberrow-burial-copies.txt) | Context |
 | [Lambeth Palace Library · Marriage Records](lpl-marriage-guide.md) | [`lpl-marriage-guide`](lpl-marriage-guide.txt) | Context |
 | [Aston Cantlow · alternative surname index and register transcripts](ma-aston-cantlow-d016d.md) | [`ma-aston-cantlow-d016d`](ma-aston-cantlow-d016d.txt) | Context |
 | [Midland Ancestors · B408D · Worcestershire Marriage Licences](ma-b408d.md) | [`ma-b408d`](ma-b408d.txt) | Context |
@@ -57,7 +61,9 @@
 | [Midland Ancestors · B409D · Stratford, Alcester, Bidford and Yardley coverage](midland-b409d-stratford.md) | [`midland-b409d-stratford`](midland-b409d-stratford.txt) | Context |
 | [Worcestershire marriage index · Warwickshire places and the Alcester Quaker meeting](midland-b409d-studley.md) | [`midland-b409d-studley`](midland-b409d-studley.txt) | Context |
 | [Beaudesert · overlapping volumes around 1778](midland-beaudesert-650.md) | [`midland-beaudesert-650`](midland-beaudesert-650.txt) | Context |
-| [Bidford · checking the two marriages and children](midland-bidford-drinkwater.md) | [`midland-bidford-drinkwater`](midland-bidford-drinkwater.txt) | Context |
+| [Bedwardine St Michael · which Elizabeth married in 1685?](midland-bedwardine-elizabeth.md) | [`midland-bedwardine-elizabeth`](midland-bedwardine-elizabeth.txt) | Context |
+| [Bidford-on-Avon · parish register image list](midland-bidford-1076.md) | [`midland-bidford-1076`](midland-bidford-1076.txt) | Context |
+| [Coughton · register coverage, previously mislabelled Bidford](midland-bidford-drinkwater.md) | [`midland-bidford-drinkwater`](midland-bidford-drinkwater.txt) | Context |
 | [Coughton · Harold, Edgar and Dulcie register volumes](midland-coughton-1915.md) | [`midland-coughton-1915`](midland-coughton-1915.txt) | Context |
 | [Temple Grafton · two unindexed register volumes](midland-grafton-1266.md) | [`midland-grafton-1266`](midland-grafton-1266.txt) | Context |
 | [Midland Ancestors • Hartlebury St James, 1724–54](midland-hartlebury-1724-1754.md) | [`midland-hartlebury-1724-1754`](midland-hartlebury-1724-1754.txt) | [C027](../../research/claims.md#c027), [C169](../../research/claims.md#c169) |
@@ -76,6 +82,7 @@
 | [Snitterfield · what the alternative index actually covers](midland-snitterfield-v989d.md) | [`midland-snitterfield-v989d`](midland-snitterfield-v989d.txt) | Context |
 | [A check on the possible 1746 John Houghton marriage](midland-stary-1746.md) | [`midland-stary-1746`](midland-stary-1746.txt) | Context |
 | [Salford Priors · Stephens and Stevens monument locators](midland-stephens-salford.md) | [`midland-stephens-salford`](midland-stephens-salford.txt) | Context |
+| [Story and Stary marriage variants in Worcestershire, 1730–1759](midland-story-variants.md) | [`midland-story-variants`](midland-story-variants.txt) | Context |
 | [Studley · parish registers to check for Jane and James](midland-studley-19c.md) | [`midland-studley-19c`](midland-studley-19c.txt) | Context |
 | [Midland Ancestors • Thos in Worcestershire marriages, 1751–73](midland-thos-1751-1773.md) | [`midland-thos-1751-1773`](midland-thos-1751-1773.txt) | Context |
 | [Coughton register volumes including DR0034/01](midland-warp1125d.md) | [`midland-warp1125d`](midland-warp1125d.txt) | Context |
@@ -89,10 +96,13 @@
 | [Midland Ancestors · other William and John marriage candidates](midland-william-1702.md) | [`midland-william-1702`](midland-william-1702.txt) | Context |
 | [Midland Ancestors · Witton register locators](midland-witton-monks.md) | [`midland-witton-monks`](midland-witton-monks.txt) | [E121](../../research/events.md#e121), [E122](../../research/events.md#e122), [E123](../../research/events.md#e123) |
 | [Midland Ancestors • Worcestershire marriage names in 1723](midland-worbmb-1723.md) | [`midland-worbmb-1723`](midland-worbmb-1723.txt) | [C031](../../research/claims.md#c031), [C032](../../research/claims.md#c032), [E021](../../research/events.md#e021) |
+| [Oldberrow St Mary · the registers are in Warwickshire](oldberrow-burial-copies.md) | [`oldberrow-burial-copies`](oldberrow-burial-copies.txt) | Context |
 | [Worcestershire • parish register guide](parishlists.md) | [`parishlists`](parishlists.pdf) | Context |
+| [Redditch · Plymouth Road cemetery and Evesham Street chapel](redditch-plymouth-road.md) | [`redditch-plymouth-road`](redditch-plymouth-road.txt) | Context |
 | [Salford and Coughton • catalogue checks](salford-archive-checks.md) | [`salford-archive-checks`](salford-archive-checks.txt) | Context |
 | [Richard Seymour · a caution on gaps in his journals](seymour-journal-coverage.md) | [`seymour-journal-coverage`](seymour-journal-coverage.txt) | Context |
 | [Alcester registration district • what is included?](ukbmd-alcester-district.md) | [`ukbmd-alcester-district`](ukbmd-alcester-district.txt) | [C211](../../research/claims.md#c211) |
+| [Alcester registration district · the original parishes](ukbmd-alcester-west.md) | [`ukbmd-alcester-west`](ukbmd-alcester-west.txt) | Context |
 | [Alcester registration district · parish coverage](ukbmd-marys-coughton.md) | [`ukbmd-marys-coughton`](ukbmd-marys-coughton.txt) | Context |
 | [Bromsgrove registration district · parish coverage](ukbmd-marys-redditch.md) | [`ukbmd-marys-redditch`](ukbmd-marys-redditch.txt) | Context |
 | [Stratford on Avon registration district · parish coverage](ukbmd-marys-wootton.md) | [`ukbmd-marys-wootton`](ukbmd-marys-wootton.txt) | Context |

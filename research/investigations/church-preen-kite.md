@@ -1,5 +1,7 @@
 # Could Susannah Kite identify Ann Houghton of Neen?
 
+[The Stary and Wall households](neen-stary-households.md)
+
 **26 December 2026. A marriage now connects the surnames directly.** On 11 May 1743 at Church Preen, John Kite of Millson married Susannah Starey of “Nyend [Neen] Solas” by licence. The printed entry makes her a credible candidate for the Susannah Kite who appears in Ann Houghton’s administration in 1761. Whether those two women were sisters remains open.
 
 [Read the marriage on the first saved page](../../sources/printed/parishes/church-preen-kite-starey.pdf#page=1) · [Four checked readings](../../sources/printed/parishes/church-preen-kite-starey.md) · [Why a search for Neen can miss the entry](../../sources/printed/parishes/melocki-church-preen-kite.md)

@@ -1,0 +1,9 @@
+Year	Event	Parish	Surname	Forenames	PDF letter	PDF leaf
+1865	Banns	Welford	GIBBS	George	G	2104
+1865	Marriage	Bidford-on-Avon	GIBBS	George	G	2104
+1865	Banns	Bidford-on-Avon	GIBBS	George	G	2104
+1865	Marriage	Bidford-on-Avon	HOUGHTON	Mary	H	12185
+1865	Banns	Bidford-on-Avon	HOUGHTON	Mary	H	12185
+1865	Banns	Welford	HOUGHTON	Mary	H	12185
+1865	Banns	Bidford-on-Avon	HOUGHTON	Sarah	H	12190
+1865	Marriage	Bidford-on-Avon	HOUGHTON	Sarah	H	12190

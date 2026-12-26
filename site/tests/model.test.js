@@ -207,3 +207,11 @@ test('Joseph’s wedding and baptism remain distinct claims', () => {
   assert.equal(claims.C214.status, 'weak')
   assert.notEqual(claims.C214.subject, claims.C214.object)
 })
+
+test('Bidford weddings have separate spouse and identity claims', () => {
+  const view = layout('family', 'charles-child-robert-malin')
+  checkDiagram(view)
+  const ids = view.edges.flatMap((e) => e.data.records.map((r) => r.id))
+  for (const id of ['C215', 'C216', 'C217', 'C218']) assert.ok(ids.includes(id))
+  assert.deepEqual(['C215', 'C216','C217','C218'].map(id => claims[id].status), ['recorded','recorded','weak','likely'])
+})

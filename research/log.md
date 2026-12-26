@@ -163,3 +163,9 @@ Recovered the grant naming Caroline’s son. Compared two enumeration districts 
 [Handover](../sessions/2026-12-26-23.md) · [Joseph](investigations/pool-exhall.md) · [Oversley](investigations/oversley-children.md) · [Mary](investigations/tomms-town-marys.md) · [Robert](investigations/robert-moor-street.md) · [Neen](investigations/church-preen-kite.md)
 
 Recorded the 1825 marriage separately from the 1801 identification. Tested census ages and put the institutional birthplace in its historical parish. Distinguished two burials at Key Hill and located the brewer’s executor on the same street.
+
+## 26 December 2026 · Bidford weddings, Joshua’s estate and county boundaries
+
+[Handover](../sessions/2026-12-26-24.md) · [Robert and Ann Elizabeth](investigations/drinkwater-weddings.md) · [John Robbins](investigations/joshua-robbins.md) · [Thomas and Mary](investigations/alcester-west-burials.md) · [Oughton](investigations/oughton-crosschecks.md) · [Neen](investigations/neen-stary-households.md) · [Ludlow](investigations/ludlow-richard-gap.md)
+
+Corrected the 1852 wedding and later baptism references. WARP1125D is Coughton and WARP1076D is Bidford. The earlier extract remains labelled with its correction. C215–C218 separate each wedding from the proposed identities.

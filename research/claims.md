@@ -2865,3 +2865,53 @@ The name and parish agree and the child would have been at least 24 at the weddi
 No record here links the groom explicitly to Thomas and Mary. The witness made a cross. If the 1881 man is the groom, his age implies birth in 1798–99. Check for age error, delayed baptism and namesakes before identifying him.
 
 [Investigation Q2](questions.md#q2)
+
+## C215
+
+[Relationship file](investigations/claims/C215.md)
+
+[Robert Houghton](../people/robert-bidford-1852.md) (`robert-bidford-1852`) married [Ann Elizabeth Drinkwater](../people/ann-elizabeth-drinkwater-1852.md) (`ann-elizabeth-drinkwater-1852`) · **recorded**
+
+The transcription pairs Robert Houghton and Ann Elizabeth Drinkwater at Bidford on 18 September 1852. Both occur in the county index.
+
+[search-houghton18101855bdmai · View 18, 18 September 1852, St Laurence, Bidford](../sources/freereg/searches/search-houghton18101855bdmai.md) · [wcro-robert-drinkwater · Marriage D 4156 and H 12188. Banns D 4157 and H 12188.](../sources/archives/warwickshire/wcro-robert-drinkwater.md)
+
+Read DR0602/3 for ages, fathers, trades and witnesses. The parish index and transcription describe one event.
+
+## C216
+
+[Relationship file](investigations/claims/C216.md)
+
+[Ann Elizabeth Houghton](../people/ann-elizabeth-houghton-1871.md) (`ann-elizabeth-houghton-1871`) married [Thomas Drinkwater](../people/thomas-drinkwater-1871.md) (`thomas-drinkwater-1871`) · **recorded**
+
+The transcription pairs Ann Elizabeth Houghton with Thomas Drinkwater at Bidford on 4 June 1871. The separate Thomas Houghton in the same annual list must not be substituted.
+
+[search-sweep-me-wild-lin18371880bdi · View 25, 4 June 1871, St Laurence, Bidford](../sources/freereg/searches/search-sweep-me-wild-lin18371880bdi.md) · [wcro-bidford-surnames-1871 · Marriage H 12199 and D 4165. Banns H 12161 and D 4165.](../sources/archives/warwickshire/wcro-bidford-surnames-1871.md)
+
+Verify marital status and fathers in DR0602/3. The entry as extracted does not identify any children.
+
+## C217
+
+[Relationship file](investigations/claims/C217.md)
+
+[Robert Malin Houghton](../people/robert-malin-houghton.md) (`charles-child-robert-malin`) may be the same person as [Robert Houghton](../people/robert-bidford-1852.md) (`robert-bidford-1852`) · **weak**
+
+The 1830 Bidford child could have been 21 at this local marriage. The available list gives only Robert Houghton.
+
+[fr-685a337186557483f7a2348f · 21 November 1830, Robert Melen](../sources/freereg/entries/fr-685a337186557483f7a2348f.md) · [search-houghton18101855bdmai · View 18, 18 September 1852, St Laurence, Bidford](../sources/freereg/searches/search-houghton18101855bdmai.md)
+
+Check the father for Charles and the groom for work as a mason. Compare the 1862 Key Hill burial. Neither the middle name nor the parentage is established by the wedding list.
+
+## C218
+
+[Relationship file](investigations/claims/C218.md)
+
+[Ann Elizabeth Drinkwater](../people/ann-elizabeth-drinkwater-1852.md) (`ann-elizabeth-drinkwater-1852`) may be the same person as [Ann Elizabeth Houghton](../people/ann-elizabeth-houghton-1871.md) (`ann-elizabeth-houghton-1871`) · **likely**
+
+Both weddings take place at Bidford. The 1852 bride’s two forenames recur in 1871 with the surname of the first groom. The later index gives HOUGHTON/DRINKWATER and its banns use Houghton.
+
+[search-houghton18101855bdmai · View 18, 18 September 1852, St Laurence, Bidford](../sources/freereg/searches/search-houghton18101855bdmai.md) · [wcro-robert-drinkwater · Marriage D 4156 and H 12188. Banns D 4157 and H 12188.](../sources/archives/warwickshire/wcro-robert-drinkwater.md) · [search-sweep-me-wild-lin18371880bdi · View 25, 4 June 1871, St Laurence, Bidford](../sources/freereg/searches/search-sweep-me-wild-lin18371880bdi.md) · [wcro-bidford-surnames-1871 · Marriage H 12199 and D 4165. Banns H 12161 and D 4165.](../sources/archives/warwickshire/wcro-bidford-surnames-1871.md)
+
+**Compare** [family-history · 52](../sources/family/family-history.md#printed-page-52)
+
+The second groom is himself a Drinkwater. The slash could reflect indexing practice. Compare age, father, occupation and widowhood in both originals. Check the 1871 census image for the reported married status.

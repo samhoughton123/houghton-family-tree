@@ -754,6 +754,22 @@
         "AR1756"
       ]
     },
+    "astwood-bank-baptist": {
+      "title": "Astwood Bank Baptist · burial list and grave plan",
+      "file": "sources/guides/astwood-bank-baptist.txt",
+      "markdown": "sources/guides/astwood-bank-baptist.md",
+      "sha256": "6cbb410c47e862faea5b61e3f630e3a13531c4626a26ed442a1e7a8fa4e9772f",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.worcesterbmsgh.co.uk/parish/astwood-bank.html",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "b409-marston": {
       "title": "Long Marston in the Worcestershire marriage coverage list",
       "file": "sources/guides/b409-marston.txt",
@@ -5558,6 +5574,38 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "cleobury-starey-hayley": {
+      "title": "Cleobury Mortimer · distinguishing Elizabeth Hayley and Anne of Stotesdon",
+      "file": "sources/printed/parishes/cleobury-starey-hayley.pdf",
+      "markdown": "sources/printed/parishes/cleobury-starey-hayley.md",
+      "sha256": "1a903e177618970e721b92367eeece8cad55763383cc6663b12d46407a10372d",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://archive.org/download/shropshireparish09shro/shropshireparish09shro.pdf",
+      "lookup_url": null,
+      "transcription_quality": "Selected entries visually checked against printed pages.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "cookhill-burial-copies": {
+      "title": "Cookhill St Paul and Baptist burial grounds",
+      "file": "sources/guides/cookhill-burial-copies.txt",
+      "markdown": "sources/guides/cookhill-burial-copies.md",
+      "sha256": "e341d69e93346ecff3ef5f37920f585e0dfa6bbb80a38f8e915a01aab52e078b",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.worcesterbmsgh.co.uk/parish/cookhill.html",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "dix-carriers-arms-1858": {
       "title": "Dix · Robert Houghton and the currier on Moor Street",
       "file": "sources/printed/catalogues/dix-carriers-arms-1858.pdf",
@@ -5703,6 +5751,22 @@
       "missing_originals": [
         "DH1783"
       ]
+    },
+    "eastham-margaret-houghton": {
+      "title": "Eastham · a possible later record for Margret Howton",
+      "file": "sources/printed/parishes/eastham-margaret-houghton.pdf",
+      "markdown": "sources/printed/parishes/eastham-margaret-houghton.md",
+      "sha256": "6b9f566b2a7d00810be5b7d62ddb655f71ab4a11011473ae12960916ddb61e35",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://archive.org/download/registersofeasth00east/registersofeasth00east.pdf",
+      "lookup_url": null,
+      "transcription_quality": "Selected entries visually checked against printed pages.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
     },
     "ecton-1723-warwick": {
       "title": "Ecton, 1723 · Warwick deanery and Worcester archdeaconry",
@@ -5896,6 +5960,7 @@
         "C158",
         "C164",
         "C165",
+        "C218",
         "E034",
         "E040",
         "E041",
@@ -5943,6 +6008,22 @@
       "missing_originals": [
         "SP1696"
       ]
+    },
+    "feckenham-burial-copies": {
+      "title": "Feckenham St John the Baptist · original registers and transcriptions",
+      "file": "sources/guides/feckenham-burial-copies.txt",
+      "markdown": "sources/guides/feckenham-burial-copies.md",
+      "sha256": "93967af77c0aa3d0971be4730aa98bc70381c8ac7cd7fefb08991e9335af3a72",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.worcesterbmsgh.co.uk/parish/feckenham.html",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
     },
     "fr-000": {
       "title": "FreeREG • charles houghton baptism warwickshire bidford on avon 1799 08 11",
@@ -18892,6 +18973,7 @@
         "C016",
         "C114",
         "C115",
+        "C217",
         "E096"
       ],
       "missing_originals": []
@@ -23204,6 +23286,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "hunimex-bedworth-1756": {
+      "title": "Bedworth · limit of the 1756 marriage index",
+      "file": "sources/archives/warwickshire/hunimex-bedworth-1756.txt",
+      "markdown": "sources/archives/warwickshire/hunimex-bedworth-1756.md",
+      "sha256": "a117425f9d5f9c2aadcc8c01f724fff541c550d8d880047bae62eae4f606aa05",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://hunimex.com/warwick/bmd/Bedworth_marriage_index%201756-1812.html",
+      "lookup_url": "https://hunimex.com/warwick/bmd/Bedworth_marriage_index%201756-1812.html",
+      "transcription_quality": "Checked published index page only.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "hunimex-bidford-1800-1812": {
       "title": "Bidford St Laurence · six Houghton baptisms, 1801–12",
       "file": "sources/printed/parishes/hunimex-bidford-1800-1812.txt",
@@ -23343,6 +23441,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "hunimex-monks-kirby-1756": {
+      "title": "Monks Kirby · checking the Orton marriage against banns",
+      "file": "sources/archives/warwickshire/hunimex-monks-kirby-1756.txt",
+      "markdown": "sources/archives/warwickshire/hunimex-monks-kirby-1756.md",
+      "sha256": "507ef28c391722181f785f5e1d1762311ea5a92d870b73fe3398bff4fe7ff941",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://hunimex.com/warwick/bmd/Monks_kirby_banns_1754-1760.html",
+      "lookup_url": "https://hunimex.com/warwick/bmd/Monks_kirby_banns_1754-1760.html",
+      "transcription_quality": "Year-limited search of public banns transcript.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "hunimex-studley-summers": {
       "title": "Studley · initials and pages of Summers memorials",
       "file": "sources/archives/warwickshire/hunimex-studley-summers.txt",
@@ -23371,6 +23485,22 @@
       "lookup_url": null,
       "transcription_quality": "Selected factual summary checked against the linked page.",
       "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "hunimex-whitchurch-oughton": {
+      "title": "Whitchurch · dated index for Timothy Oughton",
+      "file": "sources/archives/warwickshire/hunimex-whitchurch-oughton.txt",
+      "markdown": "sources/archives/warwickshire/hunimex-whitchurch-oughton.md",
+      "sha256": "14ba71fcfae9edc0c612331350ff97a27c87c6d86ebc9a2156c49df57ba6e9d8",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://hunimex.com/warwick/bmd/Whitchurch_Marriages_1562-1812.html",
+      "lookup_url": "https://hunimex.com/warwick/bmd/Whitchurch_Marriages_1562-1812.html",
+      "transcription_quality": "Selected details from transcribed marriages.",
+      "original_status": "Underlying document not in this capture",
       "preservation": "local file",
       "cited_by": [],
       "missing_originals": []
@@ -23569,6 +23699,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "inkberrow-burial-copies": {
+      "title": "Inkberrow St Peter · the burial index stops early",
+      "file": "sources/guides/inkberrow-burial-copies.txt",
+      "markdown": "sources/guides/inkberrow-burial-copies.md",
+      "sha256": "4a2cd174d8b9efe3c0deab2dff09df94d9759bfe62b9d5e261c99b3b9d6fdbe6",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.worcesterbmsgh.co.uk/parish/inkberrow.html",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "iwm-oliver-houghton": {
       "title": "Oliver Houghton • IWM life 1972786",
       "file": "sources/military/iwm-oliver-houghton.txt",
@@ -23628,6 +23774,22 @@
       "original_url": "https://leicester.contentdm.oclc.org/digital/api/collection/p16445coll4/id/64214/download",
       "lookup_url": null,
       "transcription_quality": "Selected readings of printed pages, with OCR used for navigation. Check against the saved scans.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "kelly-bidford-william-1896": {
+      "title": "William Houghton, market gardener at Bidford",
+      "file": "sources/printed/parishes/kelly-bidford-william-1896.pdf",
+      "markdown": "sources/printed/parishes/kelly-bidford-william-1896.md",
+      "sha256": "7f35c4f4008c74f705d4527c565b8bbf9561fa7479bb44e6781704233a25f132",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://leicester.contentdm.oclc.org/digital/api/collection/p16445coll4/id/218245/download",
+      "lookup_url": null,
+      "transcription_quality": "Selected readings checked against the page images. No manuscript seen.",
       "original_status": "Reference material only",
       "preservation": "local file",
       "cited_by": [],
@@ -23994,6 +24156,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "ludlow-castle-bedford": {
+      "title": "Ludlow · Haughton burials, the Bedford marriage and the probate index",
+      "file": "sources/printed/parishes/ludlow-castle-bedford.pdf",
+      "markdown": "sources/printed/parishes/ludlow-castle-bedford.md",
+      "sha256": "1fd64110388eb6de17b07ea9953bdceb3d5089584daeffb26aeb0bf2b906e48a",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://ia903109.us.archive.org/14/items/shropshireparish13shro/shropshireparish13shro.pdf",
+      "lookup_url": null,
+      "transcription_quality": "Selected entries visually checked against printed pages.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "ludlow-pitt-1716": {
       "title": "Ludlow · two Pitt marriages on 12 April 1716",
       "file": "sources/printed/parishes/ludlow-pitt-1716.pdf",
@@ -24042,6 +24220,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "ludlow-richard-register-breaks": {
+      "title": "Ludlow · missing years around the two Richards’ early adulthood",
+      "file": "sources/printed/parishes/ludlow-richard-register-breaks.pdf",
+      "markdown": "sources/printed/parishes/ludlow-richard-register-breaks.md",
+      "sha256": "0574befcf87542c1078827a7deeebf679cfe347e032b15ecdee6de108525615a",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://ia903109.us.archive.org/14/items/shropshireparish13shro/shropshireparish13shro.pdf",
+      "lookup_url": null,
+      "transcription_quality": "Selected entries visually checked against printed pages.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "ludlow-richards-1584-1691": {
       "title": "Ludlow · comparing Richards and a daughter of Mr Thomas Haughton",
       "file": "sources/printed/parishes/ludlow-richards-1584-1691.pdf",
@@ -24060,6 +24254,38 @@
         "C047",
         "C048"
       ],
+      "missing_originals": []
+    },
+    "ludlow-sheffield-index": {
+      "title": "Ludlow · Elizabeth of Neen Savage and the surname index",
+      "file": "sources/printed/parishes/ludlow-sheffield-index.pdf",
+      "markdown": "sources/printed/parishes/ludlow-sheffield-index.md",
+      "sha256": "86f5cef678838c99e9f081d6890b69b92293ebcd584ccf2df8f348ab9831fdb9",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://ia800809.us.archive.org/16/items/shropshireparish14shro/shropshireparish14shro.pdf",
+      "lookup_url": null,
+      "transcription_quality": "Selected entries visually checked against printed pages.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "ludlow-william-treswell": {
+      "title": "Ludlow · distinguishing William and Elizabeth from the Mamble couple",
+      "file": "sources/printed/parishes/ludlow-william-treswell.pdf",
+      "markdown": "sources/printed/parishes/ludlow-william-treswell.md",
+      "sha256": "05a19a41b9cf0cc3bd15bece5490d9618ba77334e40551531cb913c54407b22a",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://ia903109.us.archive.org/14/items/shropshireparish13shro/shropshireparish13shro.pdf",
+      "lookup_url": null,
+      "transcription_quality": "Selected entries visually checked against printed pages.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
       "missing_originals": []
     },
     "ma-aston-cantlow-d016d": {
@@ -24203,6 +24429,22 @@
       "original_url": "https://midland-ancestors.shop/pdf/indexes/V987D-MI_Index.zip",
       "lookup_url": "https://midland-ancestors.shop/pdf/indexes/V987D-MI_Index.zip",
       "transcription_quality": "PDF text index by surname. No inscription images seen.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "ma-tanworth-thomas-1762": {
+      "title": "Tanworth, Corley and Elmdon · alternative Thomas baptisms",
+      "file": "sources/archives/warwickshire/ma-tanworth-thomas-1762.txt",
+      "markdown": "sources/archives/warwickshire/ma-tanworth-thomas-1762.md",
+      "sha256": "828b4dca9dabb9ba01c950d80081567958b10a4af05f9cf759cf932eb14e7502",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/V982D-WARBMB.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/V982D-WARBMB.zip",
+      "transcription_quality": "Names, event years and guide references only.",
       "original_status": "Underlying document not in this capture",
       "preservation": "local file",
       "cited_by": [],
@@ -24725,8 +24967,40 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "midland-bedwardine-elizabeth": {
+      "title": "Bedwardine St Michael · which Elizabeth married in 1685?",
+      "file": "sources/guides/midland-bedwardine-elizabeth.txt",
+      "markdown": "sources/guides/midland-bedwardine-elizabeth.md",
+      "sha256": "acfb4a7ea5ea810c4858dd2df302570cc655176d9f95a5a2e19cf5625d345d15",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "lookup_url": null,
+      "transcription_quality": "WORBMB surname files. Filtered extracted marriage lines for 1685 and M179D by full given name Elizabeth and the two displayed H surnames with those forenames. Page numbers count PDF leaves from one. Layout, abbreviation and extraction errors can hide entries.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "midland-bidford-1076": {
+      "title": "Bidford-on-Avon · parish register image list",
+      "file": "sources/guides/midland-bidford-1076.txt",
+      "markdown": "sources/guides/midland-bidford-1076.md",
+      "sha256": "5e9c215d91ffb01fd134f0e284270ca1752527fd582bc93f7905b25767173b9e",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/WARP1076D",
+      "lookup_url": null,
+      "transcription_quality": "Selected catalogue details from the public listing. No register images examined.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "midland-bidford-drinkwater": {
-      "title": "Bidford · checking the two marriages and children",
+      "title": "Coughton · register coverage, previously mislabelled Bidford",
       "file": "sources/guides/midland-bidford-drinkwater.txt",
       "markdown": "sources/guides/midland-bidford-drinkwater.md",
       "sha256": "7074a1dbb7163ac190824aee74b577ce2367e6c1626b50dfc72520541cdcf9d3",
@@ -25074,6 +25348,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "midland-story-variants": {
+      "title": "Story and Stary marriage variants in Worcestershire, 1730–1759",
+      "file": "sources/guides/midland-story-variants.txt",
+      "markdown": "sources/guides/midland-story-variants.md",
+      "sha256": "fbf303c77b231c23d703ba5db7a0ce9e05eaf88920da9e1d3263622f34e3dae6",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "lookup_url": null,
+      "transcription_quality": "Selected index rows. PDF leaves counted from one. Text extraction may miss irregular columns or abbreviated names. No couples inferred.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "midland-studley-19c": {
       "title": "Studley · parish registers to check for Jane and James",
       "file": "sources/guides/midland-studley-19c.txt",
@@ -25344,6 +25634,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "neen-burford-wall": {
+      "title": "Burford and Neen Sollars · Ann Stary and the Wall family",
+      "file": "sources/printed/parishes/neen-burford-wall.pdf",
+      "markdown": "sources/printed/parishes/neen-burford-wall.md",
+      "sha256": "e1d7aff0385d3a8a7b117415da3d33e16f185b8cb1540dd092a57766fe860f8b",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://ia600107.us.archive.org/33/items/shropshireparish16shro/shropshireparish16shro.pdf",
+      "lookup_url": null,
+      "transcription_quality": "Selected entries visually checked against printed pages.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "neen-howton-1733-1760": {
       "title": "Neen Sollars · Howton households and churchwardens",
       "file": "sources/printed/parishes/neen-howton-1733-1760.pdf",
@@ -25483,6 +25789,22 @@
       "original_url": "https://newspapers.library.wales/view/4516203/4516210/69/Alcester%2BAND%2Bdiphtheria",
       "lookup_url": "https://newspapers.library.wales/view/4516203/4516210/69/Alcester%2BAND%2Bdiphtheria",
       "transcription_quality": "Factual summary of article OCR, page id 4516210.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "oldberrow-burial-copies": {
+      "title": "Oldberrow St Mary · the registers are in Warwickshire",
+      "file": "sources/guides/oldberrow-burial-copies.txt",
+      "markdown": "sources/guides/oldberrow-burial-copies.md",
+      "sha256": "66966e4f08375d6b43ff955f032109edd71eebfa6aa94e341ce4dd9e49e781ce",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.worcesterbmsgh.co.uk/parish/oldberrow.html",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
       "original_status": "Reference material only",
       "preservation": "local file",
       "cited_by": [],
@@ -25751,6 +26073,22 @@
       "file": "sources/printed/parishes/phil-grafton-peters.pdf",
       "markdown": "sources/printed/parishes/phil-grafton-peters.md",
       "sha256": "39ed1c4e1d4d48db0fdcef37f0cebe24e706913998541ac4f2659e38d68a8516",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://archive.org/download/warwickshirepar00willgoog/warwickshirepar00willgoog.pdf",
+      "lookup_url": null,
+      "transcription_quality": "Selected readings checked against the page images. No manuscript seen.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "phil-whitchurch-oughton": {
+      "title": "Whitchurch · Oughton and Molt in 1755",
+      "file": "sources/printed/parishes/phil-whitchurch-oughton.pdf",
+      "markdown": "sources/printed/parishes/phil-whitchurch-oughton.md",
+      "sha256": "c7f675d6026ce7f199414663e6981169b1d5112db0eebc9bb5d488ec638e2909",
       "acquisition_date": "2026-12-26",
       "date_basis": "recorded",
       "verified_date": null,
@@ -26459,6 +26797,54 @@
       "date_basis": "recorded",
       "verified_date": null,
       "original_url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/9964abc1-ea3f-45c1-9447-825183291b8c/file:content/002864_godfrey_1870.pdf",
+      "lookup_url": null,
+      "transcription_quality": "OCR below is uncorrected and can interleave columns.",
+      "original_status": "Calendar sheet retained. No full grant in this item",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "probate-hopkins-1883-2769": {
+      "title": "Hopkins search • 1883 probate calendar, sheet 2769",
+      "file": "sources/probate/calendars/probate-hopkins-1883-2769.pdf",
+      "markdown": "sources/probate/calendars/probate-hopkins-1883-2769.md",
+      "sha256": "e27218e6fd84d8bfafd8750084c8c4dcc31646d69a7912df1f679b954c43378c",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/8569933c-6e84-49fa-a3db-639e7e724cc4/file:content/002769_hopkins_1883.pdf",
+      "lookup_url": null,
+      "transcription_quality": "OCR below is uncorrected and can interleave columns.",
+      "original_status": "Calendar sheet retained. No full grant in this item",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "probate-hopkins-1885-2925": {
+      "title": "Hopkins search • 1885 probate calendar, sheet 2925",
+      "file": "sources/probate/calendars/probate-hopkins-1885-2925.pdf",
+      "markdown": "sources/probate/calendars/probate-hopkins-1885-2925.md",
+      "sha256": "7f52c70609c2e83d90a1d805e1af265c6d407997e218e12ec6cedc9c55e7f7c0",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/683bd4f6-5261-4d8d-8a9c-59ba1863b42f/file:content/002925_hopkins_1885.pdf",
+      "lookup_url": null,
+      "transcription_quality": "OCR below is uncorrected and can interleave columns.",
+      "original_status": "Calendar sheet retained. No full grant in this item",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "probate-hopkins-1908-964": {
+      "title": "Hopkins search • 1908 probate calendar, sheet 964",
+      "file": "sources/probate/calendars/probate-hopkins-1908-964.pdf",
+      "markdown": "sources/probate/calendars/probate-hopkins-1908-964.md",
+      "sha256": "840c74f99ef24eaa39647112b702dfe9d40e72f3c968ed6ebc03d4b81689950d",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/a5124567-4a3f-46c3-a5ff-1fd0fc447c5c/file:content/000964_hopkins_1908.pdf",
       "lookup_url": null,
       "transcription_quality": "OCR below is uncorrected and can interleave columns.",
       "original_status": "Calendar sheet retained. No full grant in this item",
@@ -27330,6 +27716,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "probate-houghton-1908-974": {
+      "title": "Houghton search • 1908 probate calendar, sheet 974",
+      "file": "sources/probate/calendars/probate-houghton-1908-974.pdf",
+      "markdown": "sources/probate/calendars/probate-houghton-1908-974.md",
+      "sha256": "8c5d72158d0e935f5c52b65c6db3c559381a5d0bac8170eb4ea45f76474633e3",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/dff06204-1be9-42ca-bd31-7119730c6ba7/file:content/000974_hough_1908.pdf",
+      "lookup_url": null,
+      "transcription_quality": "Selected entry checked against the scan. OCR below is uncorrected and can interleave columns.",
+      "original_status": "Calendar sheet retained. No full grant in this item",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "probate-houghton-1916-1201": {
       "title": "Houghton search • 1916 probate calendar, sheet 1201",
       "file": "sources/probate/calendars/probate-houghton-1916-1201.pdf",
@@ -27405,6 +27807,22 @@
       "original_url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/4c23e4d1-9c8b-4908-b35d-63db1d98deea/file:content/003607_hough_1951.pdf",
       "lookup_url": null,
       "transcription_quality": "Selected entry checked against the scan. OCR below is uncorrected and can interleave columns.",
+      "original_status": "Calendar sheet retained. No full grant in this item",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "probate-robinson-1928-2730": {
+      "title": "Robinson search • 1928 probate calendar, sheet 2730",
+      "file": "sources/probate/calendars/probate-robinson-1928-2730.pdf",
+      "markdown": "sources/probate/calendars/probate-robinson-1928-2730.md",
+      "sha256": "5181af18aae6139b8478dd883a54efe2c1e158a084a3cd8b37640b1a9f5af966",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/f6d277ca-651c-4e0e-ad82-55c4b667621a/file:content/002730_robinson_1928.pdf",
+      "lookup_url": null,
+      "transcription_quality": "OCR below is uncorrected and can interleave columns.",
       "original_status": "Calendar sheet retained. No full grant in this item",
       "preservation": "local file",
       "cited_by": [],
@@ -27918,6 +28336,22 @@
       "lookup_url": null,
       "transcription_quality": "Selected entry checked against the scan. OCR below is uncorrected and can interleave columns.",
       "original_status": "Calendar sheet retained. No full grant in this item",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "redditch-plymouth-road": {
+      "title": "Redditch · Plymouth Road cemetery and Evesham Street chapel",
+      "file": "sources/guides/redditch-plymouth-road.txt",
+      "markdown": "sources/guides/redditch-plymouth-road.md",
+      "sha256": "4cc1aed359ace58a2e5ee3a2c219c784de19eb0dddcca4be8ee6ed502ce61f66",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.worcesterbmsgh.co.uk/parish/redditch-nonconformists.html",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Reference material only",
       "preservation": "local file",
       "cited_by": [],
       "missing_originals": []
@@ -30142,7 +30576,11 @@
       "cited_by": [
         "C213",
         "C214",
-        "E132"
+        "C215",
+        "C217",
+        "C218",
+        "E132",
+        "E133"
       ],
       "missing_originals": []
     },
@@ -36402,7 +36840,11 @@
       "transcription_quality": "Transcribed search results, no image.",
       "original_status": "Discovery aid",
       "preservation": "cleaned HTML",
-      "cited_by": [],
+      "cited_by": [
+        "C216",
+        "C218",
+        "E134"
+      ],
       "missing_originals": []
     },
     "search-sweep-sp-wild-17601800bdi": {
@@ -36775,6 +37217,22 @@
       "cited_by": [
         "C211"
       ],
+      "missing_originals": []
+    },
+    "ukbmd-alcester-west": {
+      "title": "Alcester registration district · the original parishes",
+      "file": "sources/guides/ukbmd-alcester-west.txt",
+      "markdown": "sources/guides/ukbmd-alcester-west.md",
+      "sha256": "f398cf90908aa5f1a0354ba0b20b36e6e541061c40fa6ea1a25d82146ad09f7a",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.ukbmd.org.uk/reg/districts/alcester.html",
+      "lookup_url": null,
+      "transcription_quality": "Selected factual summary checked against the linked page.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
       "missing_originals": []
     },
     "ukbmd-marys-coughton": {
@@ -37346,6 +37804,22 @@
       "original_url": "https://www.explorethepast.co.uk/wp-content/uploads/2019/03/Apprentices.pdf",
       "lookup_url": "https://www.explorethepast.co.uk/wp-content/uploads/2019/03/Apprentices.pdf",
       "transcription_quality": "Short factual extract of published index or guide. No manuscript examined.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "waas-astwood-early-film": {
+      "title": "Alcester and Astwood · the earlier film ends in 1837",
+      "file": "sources/archives/worcestershire/waas-astwood-early-film.txt",
+      "markdown": "sources/archives/worcestershire/waas-astwood-early-film.md",
+      "sha256": "9d30542fec6ce102955df318745f99f816209863d595d16eceb458605f90dd6b",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=4708%2F2%2F1%2F1",
+      "lookup_url": "https://e-services.worcestershire.gov.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=4708%2F2%2F1%2F1",
+      "transcription_quality": "Selected factual summary checked against the linked page.",
       "original_status": "Underlying document not in this capture",
       "preservation": "local file",
       "cited_by": [],
@@ -38532,6 +39006,22 @@
         "ST1851"
       ]
     },
+    "wap-1126-drinkwater": {
+      "title": "Three Bidford groups with the name Drinkwater in 1841",
+      "file": "sources/census/wap-1126-drinkwater.txt",
+      "markdown": "sources/census/wap-1126-drinkwater.md",
+      "sha256": "0d0a777e6a90561ee423e86d5b01dc46f1c0d690040e6c3835336c06ffc1bcc3",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://www.hunimex.com/warwick/freecens/1841/1126_html.zip",
+      "lookup_url": null,
+      "transcription_quality": "Selected 41126.html rows, retaining names and ages as transcribed. Original census image unseen.",
+      "original_status": "Reference material only",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "wap-1126-dunnington": {
       "title": "Warwickshire Ancestors Project · HO107/1126 · Tower Hill, Salford and Dunnington · 1841",
       "file": "sources/census/wap-1126-dunnington.txt",
@@ -38970,6 +39460,38 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "wcro-alcester-death-coverage": {
+      "title": "Which parish burials can be tested against the Alcester deaths?",
+      "file": "sources/archives/warwickshire/wcro-alcester-death-coverage.txt",
+      "markdown": "sources/archives/warwickshire/wcro-alcester-death-coverage.md",
+      "sha256": "908f29981c629385b0310b6ead8399fa23a1c9f2f479f44f7924ed365f95d7c3",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Counts of lines only. Spellings, wrapped text or missing years can affect counts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "wcro-alcester-death-names": {
+      "title": "Indexed burials around Alcester · six surname spellings",
+      "file": "sources/archives/warwickshire/wcro-alcester-death-names.txt",
+      "markdown": "sources/archives/warwickshire/wcro-alcester-death-names.md",
+      "sha256": "6245a2aab0fc7d542d365c36f26c7e34fdbf07b5cc272b14fc8f061f0a49eade",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "PDF leaf from 1. No abode, age or family relationship in these index lines.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "wcro-alcester-tibbs": {
       "title": "Warwickshire parish index · Tibbs and Houghton at Alcester and Bidford",
       "file": "sources/archives/warwickshire/wcro-alcester-tibbs.txt",
@@ -39267,6 +39789,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "wcro-bidford-banker-1893": {
+      "title": "William Drinkwater Houghton and Emma Banker • Bidford in 1893",
+      "file": "sources/archives/warwickshire/wcro-bidford-banker-1893.txt",
+      "markdown": "sources/archives/warwickshire/wcro-bidford-banker-1893.md",
+      "sha256": "97b97932dad309d1e638a78f0b74de2b7856e3de1dd7d1e7e3e8593e323dc180",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Selected rows from the text of the Warwickshire surname PDFs. Each leaf is counted from one. No original register inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "wcro-bidford-gap": {
       "title": "Bidford-on-Avon • what survives in the four-year interval?",
       "file": "sources/archives/warwickshire/wcro-bidford-gap.txt",
@@ -39283,6 +39821,26 @@
       "cited_by": [
         "C138",
         "C139"
+      ],
+      "missing_originals": []
+    },
+    "wcro-bidford-surnames-1871": {
+      "title": "Two surnames in the Bidford marriage index",
+      "file": "sources/archives/warwickshire/wcro-bidford-surnames-1871.txt",
+      "markdown": "sources/archives/warwickshire/wcro-bidford-surnames-1871.md",
+      "sha256": "c0b2f746707ae39cd09276d02ec3281c972a6169b57e211ce51ecaf8162413ed",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Selected rows from the text of the Warwickshire surname PDFs. Each leaf is counted from one. No original register inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [
+        "C216",
+        "C218",
+        "E134"
       ],
       "missing_originals": []
     },
@@ -39656,6 +40214,38 @@
       "file": "sources/archives/warwickshire/wcro-bmb-nancy-grooms.txt",
       "markdown": "sources/archives/warwickshire/wcro-bmb-nancy-grooms.md",
       "sha256": "b2db0daad85095ab72f065d2b9bb686a9aa844c44e8cd7fbdbe71b7a975ef963",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "wcro-bmb-oughton-brides": {
+      "title": "Warwickshire parish index · Bidford marriage names in 1775, with the 1756 Oughton banns and alternative grooms",
+      "file": "sources/archives/warwickshire/wcro-bmb-oughton-brides.txt",
+      "markdown": "sources/archives/warwickshire/wcro-bmb-oughton-brides.md",
+      "sha256": "be043d84555aa7d0d9ee593a0fc034edb4dcf00371622e5c08be2b060986ca2a",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Index facts only. Check spellings against the manuscripts.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "wcro-bmb-oughton-salford": {
+      "title": "Warwickshire parish index · Salford, Bidford, Coughton and Wootton names with and without H",
+      "file": "sources/archives/warwickshire/wcro-bmb-oughton-salford.txt",
+      "markdown": "sources/archives/warwickshire/wcro-bmb-oughton-salford.md",
+      "sha256": "501ad40f9fa71258847535c3aea1de08eb26af586882d98d220feb1894b1fd69",
       "acquisition_date": "2026-12-26",
       "date_basis": "recorded",
       "verified_date": null,
@@ -42173,6 +42763,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "wcro-drinkwater-1841": {
+      "title": "Anne, Alfred and two Daniels • Bidford Drinkwaters",
+      "file": "sources/archives/warwickshire/wcro-drinkwater-1841.txt",
+      "markdown": "sources/archives/warwickshire/wcro-drinkwater-1841.md",
+      "sha256": "5a18df1043b768e95304ce2242a53eeaf478e0c60e92825da47651a9a0cb3d0e",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Selected rows from the text of the Warwickshire surname PDFs. Each leaf is counted from one. No original register inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "wcro-dulcie-coughton": {
       "title": "From Studley to Coughton? Harold, Edgar and Dulcie",
       "file": "sources/archives/warwickshire/wcro-dulcie-coughton.txt",
@@ -42983,6 +43589,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "wcro-mary-gibbs-1865": {
+      "title": "Mary Houghton and George Gibbs · the two sets of banns",
+      "file": "sources/archives/warwickshire/wcro-mary-gibbs-1865.txt",
+      "markdown": "sources/archives/warwickshire/wcro-mary-gibbs-1865.md",
+      "sha256": "80fc7b44c64abdeac37d8d92b26c6af41c4020b35c35576605fff78843d1a891",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Surnames A–Z, year 1865, single lines with Banns or Marriage and the displayed parish. Only matching names and the additional Houghton shown. PDF leaves numbered from 1. Variant spellings could hide another match.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "wcro-marys-coverage": {
       "title": "Studley · how many burials can the county index distinguish?",
       "file": "sources/archives/warwickshire/wcro-marys-coverage.txt",
@@ -43510,6 +44132,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "wcro-robbins-john": {
+      "title": "John Robins and Robbins • Grafton, Exhall and Bidford",
+      "file": "sources/archives/warwickshire/wcro-robbins-john.txt",
+      "markdown": "sources/archives/warwickshire/wcro-robbins-john.md",
+      "sha256": "37757f608980bda2a7c2a838af09d626c70c7aa6efe3583a34fb86410bc61248",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WCROWAR.zip",
+      "transcription_quality": "Selected rows from the text of the Warwickshire surname PDFs. Each leaf is counted from one. No original register inspected.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "wcro-robert-drinkwater": {
       "title": "Bidford · Ann Elizabeth, two marriages and possible children",
       "file": "sources/archives/warwickshire/wcro-robert-drinkwater.txt",
@@ -43523,7 +44161,11 @@
       "transcription_quality": "Selected facts only. Surname PDF letter and leaf counted from 1.",
       "original_status": "Underlying document not in this capture",
       "preservation": "local file",
-      "cited_by": [],
+      "cited_by": [
+        "C215",
+        "C218",
+        "E133"
+      ],
       "missing_originals": []
     },
     "wcro-salford-1748-72": {
@@ -46755,6 +47397,22 @@
       "cited_by": [],
       "missing_originals": []
     },
+    "wor-west-inscription-check": {
+      "title": "Worcestershire memorials · local coverage around the three Mary deaths",
+      "file": "sources/archives/worcestershire/wor-west-inscription-check.txt",
+      "markdown": "sources/archives/worcestershire/wor-west-inscription-check.md",
+      "sha256": "a8363b5ee9dca9472dfee583d86f6e91e27f79c2bcf0959d8f71d5745cd1e7c2",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "transcription_quality": "Line counts only. Monument survival, indexing, transcription and layout limit this search. The Cookhill Baptist entries include James Smith, 1850, sheet S leaf 3001. The next dated Cookhill row recovered was 1876.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "worbmb-charlotte-treadgold": {
       "title": "Charlotte Treadgold · an 1846 marriage in Offenham",
       "file": "sources/archives/warwickshire/worbmb-charlotte-treadgold.txt",
@@ -46946,6 +47604,22 @@
       "original_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
       "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
       "transcription_quality": "Selected index facts. ZIP and register images not redistributed.",
+      "original_status": "Underlying document not in this capture",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
+    "worbmb-orton-1763": {
+      "title": "Worcestershire · the three spellings in 1763",
+      "file": "sources/archives/worcestershire/worbmb-orton-1763.txt",
+      "markdown": "sources/archives/worcestershire/worbmb-orton-1763.md",
+      "sha256": "d61dead62712b60ff0a1f61072505c5a407b5e748fa6328faa16d32fa003e7cb",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "lookup_url": "https://midland-ancestors.shop/pdf/indexes/WORBMB.zip",
+      "transcription_quality": "Selected text-layer index entries, no original seen.",
       "original_status": "Underlying document not in this capture",
       "preservation": "local file",
       "cited_by": [],

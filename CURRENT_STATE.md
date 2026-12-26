@@ -1,5 +1,9 @@
 # Where the Houghton research stands
 
+**What matters now** · [The 1759 mother](research/investigations/q1.md) still requires the original baptism. Compare [two Joseph baptisms in 1768](research/investigations/oughton-crosschecks.md). [George’s 1850 wedding](research/investigations/studley-census.md) names Thomas, labourer. The identity of that father with the younger Thomas is likely. The younger man’s own parentage remains open. [The three Bayton wills](research/investigations/q5.md) are still needed. [Richard](research/investigations/ludlow-richard-gap.md) remains speculative.
+
+**New evidence** · [Two marriages for a possible Ann Elizabeth](research/investigations/drinkwater-weddings.md) · [Joshua’s estate](research/investigations/joshua-robbins.md) · [The Mary deaths](research/investigations/alcester-west-burials.md) · [Two Ann Starys](research/investigations/neen-stary-households.md)
+
 **Joseph at Bidford** · [Joseph Houghton married Ann Pool in 1825](research/investigations/claims/C213.md). His [identity with the 1801 child](research/investigations/claims/C214.md) is weak. [The two trades and the two women in 1841](research/investigations/cookhill-smith.md) separate the likely households. [Oversley](research/investigations/oversley-children.md) was counted separately from Arrow, where ten diphtheria deaths were reported. [Susannah Starey’s marriage](research/investigations/church-preen-kite.md) provides a new test of the Neen family.
 
 **Evidence to check first** · [Ann Daniel’s burial in 1763](research/investigations/daniel-1763.md) could change the Bidford family if she was the 1760 bride. [The Eckington bailiff’s age](research/investigations/eckington-bailiff.md) fits Studley better than Bidford. [His employer’s mother](research/investigations/calendar-gaps.md) is named. [Arrow recorded ten diphtheria deaths](research/investigations/arrow-diphtheria.md) in the quarter of five Houghton child deaths. No individual cause assigned.

@@ -125,6 +125,11 @@ function PersonSummary({ p, open, showEdge }) {
           <Out className="text-link" href={readable('research/investigations/cookhill-smith.md')}>Joseph the smith and Joseph the labourer</Out>
         </>
       )}
+      {['charles', 'elizabeth-malin', 'charles-child-robert-malin', 'robert-bidford-1852', 'ann-elizabeth-drinkwater-1852', 'ann-elizabeth-houghton-1871', 'thomas-drinkwater-1871'].includes(p.id) && <Out className="text-link" href={readable('research/investigations/drinkwater-weddings.md')}>Ann Elizabeth at two weddings · ages, fathers and children</Out>}
+      {['thomas-bidford-child-joseph', 'joseph-bidford-1825', 'ann-pool-1825'].includes(p.id) && <Out className="text-link" href={readable('research/investigations/joshua-robbins.md')}>Joshua’s estate and the two John Robbins marriages</Out>}
+      {['thomas-bidford-child-thomas', 'mary-1844', 'thomas-studley-1869'].includes(p.id) && <Out className="text-link" href={readable('research/investigations/alcester-west-burials.md')}>Mary and Thomas across the county boundary</Out>}
+      {['thomas-1759','thomas-bidford','ann','mary-derling'].includes(p.id) && <Out className="text-link" href={readable('research/investigations/oughton-crosschecks.md')}>Joseph Orton and Joseph Houghton in 1768</Out>}
+      {['richard-1634','richard-1635','richard-kinlet','william-1660'].includes(p.id) && <Out className="text-link" href={readable('research/investigations/ludlow-richard-gap.md')}>Missing years in Ludlow</Out>}
       {['charles', 'elizabeth-malin', 'charles-child-robert-malin'].includes(p.id) && (
         <>
           <Out className="text-link" href={readable('research/investigations/key-hill-roberts.md')}>Which Robert was buried in 1862?</Out>

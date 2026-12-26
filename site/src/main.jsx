@@ -170,7 +170,15 @@ function Dialog({ close }) {
   )
 }
 
-const start = { mode: 'family', subject: location.hash === '#studley' ? 'thomas-bidford-child-thomas' : location.hash === '#three-anns' ? 'anne-harburn-1734' : 'bert', selection: null }
+const familyShortcuts = new Map([
+  ['#studley', 'thomas-bidford-child-thomas'],
+  ['#three-anns', 'anne-harburn-1734'],
+  ['#joseph', 'thomas-bidford-child-joseph'],
+])
+const requestedId = location.hash.startsWith('#person/') ? location.hash.slice(8) : ''
+const initialSubject = familyShortcuts.get(location.hash) ??
+  (Object.hasOwn(people, requestedId) ? requestedId : 'bert')
+const start = { mode: 'family', subject: initialSubject, selection: null }
 function App() {
   const [history, setHistory] = useState({ stack: [start], at: 0 })
   const [compare, setCompare] = useState(location.hash === '#salford')

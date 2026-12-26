@@ -1621,5 +1621,68 @@
     "subject": "thomas-bidford-child-joseph",
     "relation": "possibly_same_as",
     "object": "joseph-bidford-1825"
+  },
+  {
+    "claim": "C215",
+    "date": "2026-12-26",
+    "session": "2026-12-26-24.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "search-houghton18101855bdmai",
+      "wcro-robert-drinkwater"
+    ],
+    "reason": "The transcription pairs Robert Houghton and Ann Elizabeth Drinkwater at Bidford on 18 September 1852. Both occur in the county index. Read DR0602/3 for ages, fathers, trades and witnesses. The parish index and transcription describe one event.",
+    "subject": "robert-bidford-1852",
+    "relation": "married_to",
+    "object": "ann-elizabeth-drinkwater-1852"
+  },
+  {
+    "claim": "C216",
+    "date": "2026-12-26",
+    "session": "2026-12-26-24.md",
+    "from": null,
+    "to": "recorded",
+    "sources": [
+      "search-sweep-me-wild-lin18371880bdi",
+      "wcro-bidford-surnames-1871"
+    ],
+    "reason": "The transcription pairs Ann Elizabeth Houghton with Thomas Drinkwater at Bidford on 4 June 1871. The separate Thomas Houghton in the same annual list must not be substituted. Verify marital status and fathers in DR0602/3. The entry as extracted does not identify any children.",
+    "subject": "ann-elizabeth-houghton-1871",
+    "relation": "married_to",
+    "object": "thomas-drinkwater-1871"
+  },
+  {
+    "claim": "C217",
+    "date": "2026-12-26",
+    "session": "2026-12-26-24.md",
+    "from": null,
+    "to": "weak",
+    "sources": [
+      "fr-685a337186557483f7a2348f",
+      "search-houghton18101855bdmai"
+    ],
+    "reason": "The 1830 Bidford child could have been 21 at this local marriage. The available list gives only Robert Houghton. Check the father for Charles and the groom for work as a mason. Compare the 1862 Key Hill burial. Neither the middle name nor the parentage is established by the wedding list.",
+    "subject": "charles-child-robert-malin",
+    "relation": "possibly_same_as",
+    "object": "robert-bidford-1852"
+  },
+  {
+    "claim": "C218",
+    "date": "2026-12-26",
+    "session": "2026-12-26-24.md",
+    "from": null,
+    "to": "likely",
+    "sources": [
+      "search-houghton18101855bdmai",
+      "wcro-robert-drinkwater",
+      "search-sweep-me-wild-lin18371880bdi",
+      "wcro-bidford-surnames-1871",
+      "family-history"
+    ],
+    "reason": "Both weddings take place at Bidford. The 1852 bride’s two forenames recur in 1871 with the surname of the first groom. The later index gives HOUGHTON/DRINKWATER and its banns use Houghton. The second groom is himself a Drinkwater. The slash could reflect indexing practice. Compare age, father, occupation and widowhood in both originals. Check the 1871 census image for the reported married status.",
+    "subject": "ann-elizabeth-drinkwater-1852",
+    "relation": "possibly_same_as",
+    "object": "ann-elizabeth-houghton-1871"
   }
 ]

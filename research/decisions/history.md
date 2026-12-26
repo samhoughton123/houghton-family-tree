@@ -4,6 +4,38 @@
 
 The baseline records the assessments in revision c7c570d. The original tree and investigation log preserve the context for judgments that predate this ledger.
 
+## 2026-12-26 · [C218](../investigations/claims/C218.md)
+
+**new → likely** · [Handover](../../sessions/2026-12-26-24.md)
+
+Both weddings take place at Bidford. The 1852 bride’s two forenames recur in 1871 with the surname of the first groom. The later index gives HOUGHTON/DRINKWATER and its banns use Houghton. The second groom is himself a Drinkwater. The slash could reflect indexing practice. Compare age, father, occupation and widowhood in both originals. Check the 1871 census image for the reported married status.
+
+[search-houghton18101855bdmai](../../sources/freereg/searches/search-houghton18101855bdmai.md) · [wcro-robert-drinkwater](../../sources/archives/warwickshire/wcro-robert-drinkwater.md) · [search-sweep-me-wild-lin18371880bdi](../../sources/freereg/searches/search-sweep-me-wild-lin18371880bdi.md) · [wcro-bidford-surnames-1871](../../sources/archives/warwickshire/wcro-bidford-surnames-1871.md) · [family-history](../../sources/family/family-history.md)
+
+## 2026-12-26 · [C217](../investigations/claims/C217.md)
+
+**new → weak** · [Handover](../../sessions/2026-12-26-24.md)
+
+The 1830 Bidford child could have been 21 at this local marriage. The available list gives only Robert Houghton. Check the father for Charles and the groom for work as a mason. Compare the 1862 Key Hill burial. Neither the middle name nor the parentage is established by the wedding list.
+
+[fr-685a337186557483f7a2348f](../../sources/freereg/entries/fr-685a337186557483f7a2348f.md) · [search-houghton18101855bdmai](../../sources/freereg/searches/search-houghton18101855bdmai.md)
+
+## 2026-12-26 · [C216](../investigations/claims/C216.md)
+
+**new → recorded** · [Handover](../../sessions/2026-12-26-24.md)
+
+The transcription pairs Ann Elizabeth Houghton with Thomas Drinkwater at Bidford on 4 June 1871. The separate Thomas Houghton in the same annual list must not be substituted. Verify marital status and fathers in DR0602/3. The entry as extracted does not identify any children.
+
+[search-sweep-me-wild-lin18371880bdi](../../sources/freereg/searches/search-sweep-me-wild-lin18371880bdi.md) · [wcro-bidford-surnames-1871](../../sources/archives/warwickshire/wcro-bidford-surnames-1871.md)
+
+## 2026-12-26 · [C215](../investigations/claims/C215.md)
+
+**new → recorded** · [Handover](../../sessions/2026-12-26-24.md)
+
+The transcription pairs Robert Houghton and Ann Elizabeth Drinkwater at Bidford on 18 September 1852. Both occur in the county index. Read DR0602/3 for ages, fathers, trades and witnesses. The parish index and transcription describe one event.
+
+[search-houghton18101855bdmai](../../sources/freereg/searches/search-houghton18101855bdmai.md) · [wcro-robert-drinkwater](../../sources/archives/warwickshire/wcro-robert-drinkwater.md)
+
 ## 2026-12-26 · [C214](../investigations/claims/C214.md)
 
 **new → weak** · [Handover](../../sessions/2026-12-26-23.md)

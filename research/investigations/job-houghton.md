@@ -1,5 +1,7 @@
 # Four Jobs in Bidford and the missing brother
 
+[William in Kelly’s directory](joshua-robbins.md) · [Mary and George Gibbs](alcester-west-burials.md)
+
 [Henry, an unmarried Bidford mason in the workhouse in 1881](pool-exhall.md)
 
 [Job’s profile](../../people/job-houghton.md) · [1819 marriage](claims/C151.md) · [Thomas and Mary of Studley](studley-younger.md) · [Thomas and Elizabeth](wilkes-hill.md) · 26 December 2026

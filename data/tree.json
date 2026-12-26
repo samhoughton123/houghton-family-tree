@@ -1252,6 +1252,42 @@
         "Ann Houghton"
       ],
       "report_page": null
+    },
+    {
+      "id": "robert-bidford-1852",
+      "name": "Robert Houghton",
+      "profile": "robert-bidford-1852.md",
+      "note": "Married Ann Elizabeth Drinkwater at Bidford in 1852. The transcription list does not supply his middle name or his father.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "ann-elizabeth-drinkwater-1852",
+      "name": "Ann Elizabeth Drinkwater",
+      "profile": "ann-elizabeth-drinkwater-1852.md",
+      "note": "Bride in 1852. Check her father and his occupation against the John Drinkwater household in Bidford in 1841.",
+      "aliases": [
+        "Ann Elizabeth Houghton"
+      ],
+      "report_page": null
+    },
+    {
+      "id": "ann-elizabeth-houghton-1871",
+      "name": "Ann Elizabeth Houghton",
+      "profile": "ann-elizabeth-houghton-1871.md",
+      "note": "Bride in 1871. The marriage index uses both Houghton and Drinkwater. Was she the bride of 1852?",
+      "aliases": [
+        "Ann Elizabeth Drinkwater"
+      ],
+      "report_page": null
+    },
+    {
+      "id": "thomas-drinkwater-1871",
+      "name": "Thomas Drinkwater",
+      "profile": "thomas-drinkwater-1871.md",
+      "note": "Married Ann Elizabeth Houghton in 1871. A separate Thomas Houghton appears in the same parish index that year.",
+      "aliases": [],
+      "report_page": null
     }
   ],
   "claims": [
@@ -6849,6 +6885,103 @@
         }
       ],
       "question": "Q2"
+    },
+    {
+      "id": "C215",
+      "subject": "robert-bidford-1852",
+      "relation": "married_to",
+      "object": "ann-elizabeth-drinkwater-1852",
+      "status": "recorded",
+      "reason": "The transcription pairs Robert Houghton and Ann Elizabeth Drinkwater at Bidford on 18 September 1852. Both occur in the county index.",
+      "gap": "Read DR0602/3 for ages, fathers, trades and witnesses. The parish index and transcription describe one event.",
+      "evidence": [
+        {
+          "source": "search-houghton18101855bdmai",
+          "locator": "View 18, 18 September 1852, St Laurence, Bidford"
+        },
+        {
+          "source": "wcro-robert-drinkwater",
+          "locator": "Marriage D 4156 and H 12188. Banns D 4157 and H 12188."
+        }
+      ],
+      "counterevidence": [],
+      "question": ""
+    },
+    {
+      "id": "C216",
+      "subject": "ann-elizabeth-houghton-1871",
+      "relation": "married_to",
+      "object": "thomas-drinkwater-1871",
+      "status": "recorded",
+      "reason": "The transcription pairs Ann Elizabeth Houghton with Thomas Drinkwater at Bidford on 4 June 1871. The separate Thomas Houghton in the same annual list must not be substituted.",
+      "gap": "Verify marital status and fathers in DR0602/3. The entry as extracted does not identify any children.",
+      "evidence": [
+        {
+          "source": "search-sweep-me-wild-lin18371880bdi",
+          "locator": "View 25, 4 June 1871, St Laurence, Bidford"
+        },
+        {
+          "source": "wcro-bidford-surnames-1871",
+          "locator": "Marriage H 12199 and D 4165. Banns H 12161 and D 4165."
+        }
+      ],
+      "counterevidence": [],
+      "question": ""
+    },
+    {
+      "id": "C217",
+      "subject": "charles-child-robert-malin",
+      "relation": "possibly_same_as",
+      "object": "robert-bidford-1852",
+      "status": "weak",
+      "reason": "The 1830 Bidford child could have been 21 at this local marriage. The available list gives only Robert Houghton.",
+      "gap": "Check the father for Charles and the groom for work as a mason. Compare the 1862 Key Hill burial. Neither the middle name nor the parentage is established by the wedding list.",
+      "evidence": [
+        {
+          "source": "fr-685a337186557483f7a2348f",
+          "locator": "21 November 1830, Robert Melen"
+        },
+        {
+          "source": "search-houghton18101855bdmai",
+          "locator": "View 18, 18 September 1852, St Laurence, Bidford"
+        }
+      ],
+      "counterevidence": [],
+      "question": ""
+    },
+    {
+      "id": "C218",
+      "subject": "ann-elizabeth-drinkwater-1852",
+      "relation": "possibly_same_as",
+      "object": "ann-elizabeth-houghton-1871",
+      "status": "likely",
+      "reason": "Both weddings take place at Bidford. The 1852 bride’s two forenames recur in 1871 with the surname of the first groom. The later index gives HOUGHTON/DRINKWATER and its banns use Houghton.",
+      "gap": "The second groom is himself a Drinkwater. The slash could reflect indexing practice. Compare age, father, occupation and widowhood in both originals. Check the 1871 census image for the reported married status.",
+      "evidence": [
+        {
+          "source": "search-houghton18101855bdmai",
+          "locator": "View 18, 18 September 1852, St Laurence, Bidford"
+        },
+        {
+          "source": "wcro-robert-drinkwater",
+          "locator": "Marriage D 4156 and H 12188. Banns D 4157 and H 12188."
+        },
+        {
+          "source": "search-sweep-me-wild-lin18371880bdi",
+          "locator": "View 25, 4 June 1871, St Laurence, Bidford"
+        },
+        {
+          "source": "wcro-bidford-surnames-1871",
+          "locator": "Marriage H 12199 and D 4165. Banns H 12161 and D 4165."
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "family-history",
+          "locator": "52"
+        }
+      ],
+      "question": ""
     }
   ],
   "events": [
@@ -9357,6 +9490,48 @@
         {
           "source": "wcro-bmb-pool-bidford",
           "locator": "Individual marriage and banns entries, H 12181 and P 5527"
+        }
+      ]
+    },
+    {
+      "id": "E133",
+      "when": "1852-09-18",
+      "kind": "marriage",
+      "where": "St Laurence, Bidford on Avon",
+      "participants": [
+        "robert-bidford-1852",
+        "ann-elizabeth-drinkwater-1852"
+      ],
+      "description": "Robert Houghton married Ann Elizabeth Drinkwater. The groom’s identity as the 1830 child remains open.",
+      "sources": [
+        {
+          "source": "search-houghton18101855bdmai",
+          "locator": "View 18, 18 September 1852, St Laurence, Bidford"
+        },
+        {
+          "source": "wcro-robert-drinkwater",
+          "locator": "Marriage D 4156 and H 12188. Banns D 4157 and H 12188."
+        }
+      ]
+    },
+    {
+      "id": "E134",
+      "when": "1871-06-04",
+      "kind": "marriage",
+      "where": "St Laurence, Bidford on Avon",
+      "participants": [
+        "ann-elizabeth-houghton-1871",
+        "thomas-drinkwater-1871"
+      ],
+      "description": "Ann Elizabeth Houghton married Thomas Drinkwater. Check the first husband independently.",
+      "sources": [
+        {
+          "source": "search-sweep-me-wild-lin18371880bdi",
+          "locator": "View 25, 4 June 1871, St Laurence, Bidford"
+        },
+        {
+          "source": "wcro-bidford-surnames-1871",
+          "locator": "Marriage H 12199 and D 4165. Banns H 12161 and D 4165."
         }
       ]
     }

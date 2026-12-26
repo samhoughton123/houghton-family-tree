@@ -1,8 +1,8 @@
-# Bidford · checking the two marriages and children
+# Coughton · register coverage, previously mislabelled Bidford
 
 `midland-bidford-drinkwater` · [Saved extract](midland-bidford-drinkwater.txt) · [Online record](https://midland-ancestors.shop/WARP1125D) · 26 December 2026
 
-Midland Ancestors WARP1125D. Cross-check the register references and original images. No purchase or image inspection.
+Correction, 26 December 2026. WARP1125D and DR0278 cover Coughton. The stable source identifier retains the original filing error. Use WARP1076D for Bidford. Catalogue only. [Bidford volumes](midland-bidford-1076.md) · [Coughton cross-check](ma-coughton-warp1125d.md).
 
 | Volume | Coverage |
 | --- | --- |

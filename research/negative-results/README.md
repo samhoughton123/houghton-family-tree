@@ -146,3 +146,9 @@ The [1842 Welford comparison](../investigations/welford-george.md) leaves two po
 ### 26 December 2026 · Birth dates, workhouse books and probate names
 
 [Joseph’s baptism](../investigations/joseph-age.md) gives no birth date. The five later examples cannot establish a typical delay for 1801. [The workhouse](../investigations/oversley-children.md) has a gap between the listed birth and admission books. [The additional calendar pages](../investigations/tomms-town-marys.md) identify Joseph of Cookhill but do not locate a local Mary grant. [The Stary search](../investigations/church-preen-kite.md) has no secure 1746 bride to pair with John.
+
+### 26 December 2026 · Missing names and missing years
+
+- [Oughton and other variants](../investigations/oughton-crosschecks.md) yielded no additional local Thomas in 1759. [Ludlow](../investigations/ludlow-richard-gap.md) has a marriage gap around the relevant years. Neither absence identifies an ancestor.
+- [Alcester district](../investigations/alcester-west-burials.md) produced no further Mary identifiable with the target registrations. [John Robbins](../investigations/joshua-robbins.md) was named but not uniquely identified in the probate searches.
+- The memorial index V987D, SurnamesR, yielded no John under Robins or Robbins in the selected Bidford, Temple Grafton and Exhall rows. Coverage and survival are incomplete. No death has been excluded.

@@ -36,6 +36,7 @@
 | [Cleeve Prior • the parish books and Marlcliff](vch-cleeve.md) | [`vch-cleeve`](vch-cleeve.txt) | Context |
 | [Worcestershire Archives • photograph of the Bayton petition](waas-1666-image.md) | [`waas-1666-image`](waas-1666-image.txt) | Context |
 | [Worcestershire Apprentices index · Salford and Bidford checks](waas-apprentices-salford.md) | [`waas-apprentices-salford`](waas-apprentices-salford.txt) | Context |
+| [Alcester and Astwood · the earlier film ends in 1837](waas-astwood-early-film.md) | [`waas-astwood-early-film`](waas-astwood-early-film.txt) | Context |
 | [Worcestershire Archives • Bayton Parish Register Indexes · 2008](waas-bayton-index-14509-5-1.md) | [`waas-bayton-index-14509-5-1`](waas-bayton-index-14509-5-1.html.txt) | Context |
 | [Worcestershire · Blount estate plan covering Mamble and Bayton](waas-blount-estate-1846.md) | [`waas-blount-estate-1846`](waas-blount-estate-1846.txt) | Context |
 | [Worcestershire · photograph of a Mamble Blount memorial](waas-blount-photo-mamble.md) | [`waas-blount-photo-mamble`](waas-blount-photo-mamble.txt) | Context |
@@ -77,6 +78,7 @@
 | [WAAS · 795.02 BA2336/21/55 · Inventory citation concerning Richard Walford of Salford](waas-walford-1735.md) | [`waas-walford-1735`](waas-walford-1735.txt) | Context |
 | [Worcestershire · Cleeve, Littleton and Harbon catalogue searches](waas-weethley-queries.md) | [`waas-weethley-queries`](waas-weethley-queries.txt) | Context |
 | [Joseph and David • other marriage years and local memorials](wor-cookhill-names.md) | [`wor-cookhill-names`](wor-cookhill-names.txt) | Context |
+| [Worcestershire memorials · local coverage around the three Mary deaths](wor-west-inscription-check.md) | [`wor-west-inscription-check`](wor-west-inscription-check.txt) | Context |
 | [Ann and John Daniel • St Andrew’s, Cleeve Prior](worbmb-daniel-cleeve.md) | [`worbmb-daniel-cleeve`](worbmb-daniel-cleeve.txt) | [C199](../../../research/claims.md#c199) |
 | [Worcestershire Marriage Index • Thos Dophin, Dolphin and Jane Harman](worbmb-dophin-harman.md) | [`worbmb-dophin-harman`](worbmb-dophin-harman.txt) | Context |
 | [Worcestershire marriage and licence finding aids · Harborne and comparison names](worbmb-harborne.md) | [`worbmb-harborne`](worbmb-harborne.txt) | Context |
@@ -87,6 +89,7 @@
 | [Worcestershire marriage finding aids · Daniel, Huband, Harbour and others](worbmb-lench-daniel.md) | [`worbmb-lench-daniel`](worbmb-lench-daniel.txt) | Context |
 | [Mary Houghton, Howton and Haughton · alternative marriage leads](worbmb-mary-marriages.md) | [`worbmb-mary-marriages`](worbmb-mary-marriages.txt) | Context |
 | [Worcestershire Marriage Index · Elizabeth Melen and Charles alternatives · 1825–31](worbmb-melen-1825.md) | [`worbmb-melen-1825`](worbmb-melen-1825.txt) | Context |
+| [Worcestershire · the three spellings in 1763](worbmb-orton-1763.md) | [`worbmb-orton-1763`](worbmb-orton-1763.txt) | Context |
 | [Worcestershire marriage index · Thos Houghton and Horton comparisons](worbmb-thos-1815.md) | [`worbmb-thos-1815`](worbmb-thos-1815.txt) | Context |
 | [1899 register survey · Alcester deanery](worcester-digest-alcester.md) | [`worcester-digest-alcester`](worcester-digest-alcester.pdf) | Context |
 | [Littleton parish registers · Worcester diocesan survey](worcester-digest-littleton.md) | [`worcester-digest-littleton`](worcester-digest-littleton.pdf) | Context |
