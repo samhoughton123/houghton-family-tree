@@ -1,0 +1,4 @@
+<html><head><meta charset="utf-8"><title>Exhall with Wixford · DR0017/4 · Register of baptisms, burials and marriages</title></head><body>
+<table><tr><td>DocRefNo</td><td>DR0017/4</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Register of baptisms, burials and marriages</a></td></tr><tr><td>Date</td><td>1746-1812</td></tr><tr><td>Description</td><td>Register of baptisms, 1746-1812; <br/>burials, 1746-1812; <br/>marriages, 1746-1753</td></tr><tr><td>AccessConditions</td><td>This volume should be viewed on microfilm</td></tr></table>
+<table><tr><td>Code</td><td>Set</td></tr><tr><td><a>NA527</a></td><td>/Exhall/Warwickshire/England</td></tr></table>
+</body></html>

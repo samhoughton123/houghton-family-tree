@@ -16,7 +16,10 @@
       "fr-685a592086557483f7af30fe",
       "fr-6426909bf493fd6e93a953a0",
       "worcester-marriage-licences",
-      "salford-archive-checks"
+      "salford-archive-checks",
+      "wcro-dr0278-1",
+      "ancestry-63053-locator",
+      "lpl-marriage-guide"
     ],
     "status": "missing",
     "obtained_as": []
@@ -78,7 +81,8 @@
     "claims": [
       "C025",
       "C026",
-      "C027"
+      "C027",
+      "C169"
     ],
     "status": "missing",
     "obtained_as": []
@@ -442,6 +446,72 @@
     ],
     "claims": [
       "C020"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "SP1729",
+    "question": "Q4",
+    "record": "St Matthew’s, Salford Priors DR0399/2. Read the 1728–29 marriages for John Houton and Rachel Dofin, Thomas’s 1729 burial, Tho. Houton’s 1730 baptism and Eliz. in 1731.",
+    "available_in": [
+      "wcro-salford-early",
+      "wcro-dr0399-2",
+      "wcro-salford-households"
+    ],
+    "claims": [
+      "C166",
+      "C167",
+      "C168",
+      "C169",
+      "C027"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "SP1696",
+    "question": "Q4",
+    "record": "St Matthew’s DR0399/1 and /2. Compare John in 1695 and 1704. Identify the 1696 Peters and 1693 Bates spouses, the 1697 burial and the earlier 1667–70 marriages.",
+    "available_in": [
+      "wcro-salford-early",
+      "wcro-dr0399-1",
+      "wcro-dr0399-2",
+      "fr-685ac30f86557483f7d973b9"
+    ],
+    "claims": [
+      "C166"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "BI1786REG",
+    "question": "Q2",
+    "record": "Bidford DR0045/5 and DR0045/6, complementary marriage entries. Search both 1783–91, including the period before Nancey.",
+    "available_in": [
+      "wcro-dr0045-5",
+      "wcro-dr0045-6",
+      "fr-051"
+    ],
+    "claims": [
+      "C019",
+      "C020"
+    ],
+    "status": "missing",
+    "obtained_as": []
+  },
+  {
+    "id": "SPRGHEIR",
+    "question": "Q2",
+    "record": "Bridget Spragg pedigree and certificate copies CR1694/33. Compare CR1694/29–34 before assigning relationships.",
+    "available_in": [
+      "wcro-cr1694-33",
+      "wcro-cr1694-29",
+      "wcro-cr1694-31"
+    ],
+    "claims": [
+      "C055"
     ],
     "status": "missing",
     "obtained_as": []

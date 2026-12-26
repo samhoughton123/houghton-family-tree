@@ -1,0 +1,68 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Mary Mapp baptism · Mamble · 1760</title></head><body>
+<table>
+<caption>Baptism entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Worcestershire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Mamble</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>St John the Baptist</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Baptism date</td>
+<td>26 May 1760</td>
+</tr>
+<tr>
+<td>Person forename</td>
+<td>Mary</td>
+</tr>
+<tr>
+<td>Person sex</td>
+<td>F</td>
+</tr>
+<tr>
+<td>Father forename</td>
+<td>George</td>
+</tr>
+<tr>
+<td>Mother forename</td>
+<td>Elizabeth</td>
+</tr>
+<tr>
+<td>Father surname</td>
+<td>MAPP</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Merion Anne Murphy</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>155</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

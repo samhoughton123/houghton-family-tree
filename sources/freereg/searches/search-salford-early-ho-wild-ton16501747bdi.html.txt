@@ -1,0 +1,107 @@
+<html><head><meta charset="utf-8"><title>FreeREG • Last Name HO*TON Exact Match? Yes Start Year 1650 End Year 1747 Record Type All County Warwickshire Place Salford Priors Include Family Members Yes We found 3 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685ac30f86557483f7d973b9/john-houston-jane-edkins-marriage-warwickshire-salford-priors-1668-11-17">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUSTON
+                <br/>
+                Jane EDKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Nov 1668
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37486557483f7d9f2fd/john-crips-elizb-horton-marriage-warwickshire-salford-priors-1687-07-24">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John CRIPS
+                <br/>
+                Elizb HORTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            24 Jul 1687
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac37886557483f7d9f3fe/thos-angel-hannah-houghton-marriage-warwickshire-salford-priors-1736-09-23">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos ANGEL
+                <br/>
+                Hannah HOUGHTON
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            23 Sep 1736
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

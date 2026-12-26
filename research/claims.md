@@ -256,11 +256,11 @@ Mary’s maiden name and Thomas’s birthplace are separate claims.
 
 The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary Sprage and Thomas Harton separately for marriages at Salford Priors that year. It does not pair them or identify the Bidford parents. George was the groom in the separate Bidford wedding. Other indexed names include Thomas Carr and several Marys. Harton also appears in Bidford in 1764.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md) · [wcro-salford-marriage-check](../sources/archives/warwickshire/wcro-salford-marriage-check.md) · [fr-5fea3412f493fd3ce52a60bb · Harton surname, Bidford](../sources/freereg/entries/fr-5fea3412f493fd3ce52a60bb.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md) · [wcro-salford-marriage-check](../sources/archives/warwickshire/wcro-salford-marriage-check.md) · [fr-5fea3412f493fd3ce52a60bb · Harton surname, Bidford](../sources/freereg/entries/fr-5fea3412f493fd3ce52a60bb.md) · [wcro-banns-1787 · Coverage, not evidence of a named wedding](../sources/archives/warwickshire/wcro-banns-1787.md) · [wcro-dr0045-5 · Coverage, not evidence of a named wedding](../sources/archives/warwickshire/wcro-dr0045-5.md) · [wcro-dr0045-6 · Coverage, not evidence of a named wedding](../sources/archives/warwickshire/wcro-dr0045-6.md)
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-056](../sources/freereg/entries/fr-056.md)
 
-Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple.
+Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple. Search both Bidford marriage registers because the overlapping years contain separate entries.
 
 [Investigation Q2](questions.md#q2)
 
@@ -384,9 +384,9 @@ Age fits the 1756 wedding.
 
 [fr-002](../sources/freereg/entries/fr-002.md) · [fr-001](../sources/freereg/entries/fr-001.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
-**Compare** [thomas-profile · 2](../sources/family/thomas-profile.md#page-2)
+**Compare** [thomas-profile · 2](../sources/family/thomas-profile.md#page-2) · [wcro-salford-early · H p. 12282, alternative Salford baptism](../sources/archives/warwickshire/wcro-salford-early.md) · [midland-houton-1693 · Additional age-compatible candidate at Hartlebury](../sources/guides/midland-houton-1693.md)
 
-No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment.
+No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment. Compare the 1730 Salford Priors baptism of Tho. Houton in C169. Neither baptism identifies the groom.
 
 [Investigation Q4](questions.md#q4)
 
@@ -756,11 +756,11 @@ Family history names this parent.
 
 The Maxstoke baptism supplies a Mary Sprag but no connection to Bidford. A possible Studley burial at age 83 in 1844 would imply birth around 1760–61. The 1841 age of 70 fits 1771 if rounded. It also fits several earlier years.
 
-[fr-058](../sources/freereg/entries/fr-058.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [cen-1841-studley](../sources/census/cen-1841-studley.md)
+[fr-058](../sources/freereg/entries/fr-058.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wcro-cr1694-29 · Collateral search lead only](../sources/archives/warwickshire/wcro-cr1694-29.md) · [wcro-cr1694-31 · Collateral search lead only](../sources/archives/warwickshire/wcro-cr1694-31.md) · [wcro-cr1694-33 · Collateral search lead only](../sources/archives/warwickshire/wcro-cr1694-33.md)
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-5e8a0164f493fd37500a7bd9](../sources/freereg/entries/fr-5e8a0164f493fd37500a7bd9.md)
 
-The 1844 woman is now a poor match for the census. The marriage and origin remain unknown. An infant baptised in June 1771 would still have been about 14 or 15 at Nancey’s baptism.
+The 1844 woman is now a poor match for the census. The marriage and origin remain unknown. An infant baptised in June 1771 would still have been about 14 or 15 at Nancey’s baptism. Inspect the family certificates supporting Bridget Spragg’s heir, CR1694/33, with CR1694/29. No sibling or heir link to Mary established.
 
 [Investigation Q2](questions.md#q2)
 
@@ -2108,7 +2108,7 @@ No direct statement identifying the mother. Check the birth or baptism.
 
 St Peter, Coughton, 26 October 1748. Thomas Howton of Salford married Mary Derling of Bidford by licence. Three database entries describe one wedding.
 
-[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md)
+[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md) · [wcro-dr0278-1 · Original register locator only](../sources/archives/warwickshire/wcro-dr0278-1.md)
 
 A licence allowed the couple to marry without public banns. The registry may have kept the allegation and financial bond. Check for ages, occupations, residences, bachelor or widower and spinster or widow status, and named guarantors. A guarantor could be a friend or relative.
 
@@ -2145,3 +2145,61 @@ The 1748 bride married a Thomas Howton of Salford. The family book gives the 175
 The original 1759 entry is missing. Even a reading of Mary would leave her maiden name unknown. Test residence, intervening births, burials and remarriage. If the 1748 groom was a different man, recheck the proposed connection through Bayton to William, Margaret and Richard.
 
 [Investigation Q1](questions.md#q1)
+
+## C166
+
+[Relationship file](investigations/claims/C166.md)
+
+[John Houton](../people/john-houton-salford-1729.md) (`john-houton-1729`) married [Rachel Dofin](../people/rachel-dofin-salford-1729.md) (`rachel-dofin-1729`) · **unproven**
+
+The earlier family proposal names this pair. Both names appear in the Salford Priors marriage index for 1729, a year later than reported.
+
+[wcro-salford-early · H p. 12281 and D p. 3242](../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../sources/archives/warwickshire/wcro-dr0399-2.md)
+
+These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them.
+
+[Investigation Q4](questions.md#q4)
+
+## C167
+
+[Relationship file](investigations/claims/C167.md)
+
+[John Houton](../people/john-houton-salford-1729.md) (`john-houton-1729`) is a parent of [Tho. Houton](../people/tho-houton-salford-1730.md) (`tho-houton-1730`) · **unproven**
+
+The family proposal names John and Rachel as possible parents of Thomas. A 1730 Houton baptism follows their separate marriage index lines at the same church.
+
+[wcro-salford-early · H p. 12281, H p. 12282 and D p. 3237](../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../sources/archives/warwickshire/wcro-dr0399-2.md) · [wcro-salford-households · Compare all eleven baptisms before assigning any children](../sources/archives/warwickshire/wcro-salford-households.md)
+
+No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism.
+
+[Investigation Q4](questions.md#q4)
+
+## C168
+
+[Relationship file](investigations/claims/C168.md)
+
+[Rachel Dofin](../people/rachel-dofin-salford-1729.md) (`rachel-dofin-1729`) is a parent of [Tho. Houton](../people/tho-houton-salford-1730.md) (`tho-houton-1730`) · **unproven**
+
+The family proposal names John and Rachel as possible parents of Thomas. A 1730 Houton baptism follows their separate marriage index lines at the same church.
+
+[wcro-salford-early · D p. 3242, H p. 12282 and D p. 3237](../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../sources/archives/warwickshire/wcro-dr0399-2.md) · [wcro-salford-households · Compare all eleven baptisms before assigning any children](../sources/archives/warwickshire/wcro-salford-households.md)
+
+No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism.
+
+[Investigation Q4](questions.md#q4)
+
+## C169
+
+[Relationship file](investigations/claims/C169.md)
+
+[Tho. Houton](../people/tho-houton-salford-1730.md) (`tho-houton-1730`) may be the same person as [Thomas Houghton](../people/thomas-houghton-arrow-groom-1756.md) (`thomas-arrow`) · **unproven**
+
+A Salford Priors baptism in 1730 gives a second plausible age for the 1756 Arrow groom. The local surname and timing make this worth testing.
+
+[wcro-salford-early · H p. 12282](../sources/archives/warwickshire/wcro-salford-early.md) · [fr-001](../sources/freereg/entries/fr-001.md)
+
+**Compare** [fr-002](../sources/freereg/entries/fr-002.md) · [midland-houton-1693 · Additional age-compatible candidate at Hartlebury](../sources/guides/midland-houton-1693.md)
+
+No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility.
+
+[Investigation Q4](questions.md#q4)

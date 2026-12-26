@@ -1,0 +1,3 @@
+<html><head><meta charset="utf-8"><title>John Lissimore, Berkswell land · CR1694/34 · Title deeds</title></head><body>
+<table><tr><td>DocRefNo</td><td>CR1694/34</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Title deeds</a></td></tr><tr><td>Date</td><td>1855</td></tr><tr><td>Description</td><td>Admission of Thomas Hammond to copyhold land in Balsall Heath, Berkswell, previously held by John Lissimore, late of Nechells Green, Aston, now of Moland Street, Birmingham, steel toy maker, 8 November 1855.  The consideration was £95. Hammond surrendered the land to Charles Woodcock (as in CR1694/33) to secure £60.</td></tr><tr><td>RelatedMaterial</td><td>See also CR1694/33</td></tr></table>
+</body></html>

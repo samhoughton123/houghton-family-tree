@@ -113,3 +113,6 @@ Filenames use the person’s known name, plus context for namesakes or missing s
 | [Elizabeth Jennings](elizabeth-jennings-handsworth-1836.md) | `elizabeth-jennings` | Bride of James Monk at Handsworth in 1836. Her identity with the coachman’s wife is unconfirmed. |
 | [Thomas Howton](thomas-howton-coughton-1748.md) | `thomas-howton-1748` | Married Mary Derling at Coughton in 1748 by licence. His parish is written Salford. Howton is a plausible spelling of Houghton. The spelling and place alone cannot identify him as the father in 1759. |
 | [Mary Derling](mary-derling.md) | `mary-derling` | The 1748 bride was from Bidford. The family book names a mother Mary in 1759 but gives no maiden name. Mary Spragg is a candidate in the following generation. |
+| [John Houton](john-houton-salford-1729.md) | `john-houton-1729` | Marriage index, 1729. Check spouse and date. The baptism of John in 1704 is a separate entry. |
+| [Rachel Dofin](rachel-dofin-salford-1729.md) | `rachel-dofin-1729` | Marriage index, 1729. A family account gives 1728. Check both years before identifying her husband. |
+| [Tho. Houton](tho-houton-salford-1730.md) | `tho-houton-1730` | Baptism index, 1730. Compare the 1729 burial. The Bayton baptism of Thomas has its own record. |

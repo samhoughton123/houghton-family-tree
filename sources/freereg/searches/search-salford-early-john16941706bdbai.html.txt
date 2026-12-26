@@ -1,0 +1,476 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name JOHN Exact Match? Yes Start Year 1694 End Year 1706 Record Type Baptism County Warwickshire Place Salford Priors Include Family Members Yes We found 18 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ec83/mary-bolton-baptism-warwickshire-salford-priors-1694-03-07">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Mary BOLTON
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            07 Mar 1693/94
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ec87/thos-ruther-baptism-warwickshire-salford-priors-1694-05-12">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos RUTHER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            12 May 1694
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ec8b/thos-yeate-baptism-warwickshire-salford-priors-1694-06-07">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos YEATE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            07 Jun 1694
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ec8f/john-savage-baptism-warwickshire-salford-priors-1695-11-19">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SAVAGE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 Nov 1695
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ec92/john-ruther-baptism-warwickshire-salford-priors-1697-03-02">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John RUTHER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            02 Mar 1696/97
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ec96/john-bradshaw-baptism-warwickshire-salford-priors-1697-10-22">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John BRADSHAW
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            22 Oct 1697
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9eca2/john-huband-baptism-warwickshire-salford-priors-1699-07-20">View 7</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HUBAND
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            20 Jul 1699
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9eca9/john-savage-baptism-warwickshire-salford-priors-1699-12-05">View 8</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SAVAGE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            05 Dec 1699
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ecae/anne-ruther-baptism-warwickshire-salford-priors-1700-09-29">View 9</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne RUTHER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Sep 1700
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ecb2/thos-yeate-baptism-warwickshire-salford-priors-1700-12-17">View 10</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Thos YEATE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            17 Dec 1700
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ecbb/john-clarke-baptism-warwickshire-salford-priors-1701-05-18">View 11</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John CLARKE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 May 1701
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ecbf/john-huband-baptism-warwickshire-salford-priors-1701-05-18">View 12</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HUBAND
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 May 1701
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ecc7/john-savage-baptism-warwickshire-salford-priors-1702-11-18">View 13</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SAVAGE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            18 Nov 1702
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ecca/john-walford-baptism-warwickshire-salford-priors-1703-04-29">View 14</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John WALFORD
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            29 Apr 1703
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ece0/richd-yeate-baptism-warwickshire-salford-priors-1704-12-19">View 15</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Richd YEATE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            19 Dec 1704
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ece4/elizb-rulter-baptism-warwickshire-salford-priors-1705-01-21">View 16</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Elizb RULTER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            21 Jan 1704/5
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9eceb/john-archer-baptism-warwickshire-salford-priors-1705-08-14">View 17</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John ARCHER
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            14 Aug 1705
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac36586557483f7d9ecf5/anne-savage-baptism-warwickshire-salford-priors-1705-12-09">View 18</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                Anne SAVAGE
+
+          </td>
+<td>
+            Baptism
+          </td>
+<td>
+            09 Dec 1705
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

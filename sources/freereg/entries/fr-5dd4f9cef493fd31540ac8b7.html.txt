@@ -1,0 +1,68 @@
+<html><head><meta charset="utf-8"><title>FreeREG · Bridget Spragg Burial · Allesley · 1814-04-13</title></head><body>
+<table>
+<caption>Burial entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Allesley</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>All Saints</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Register entry number</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Burial date</td>
+<td>13 Apr 1814</td>
+</tr>
+<tr>
+<td>Burial person forename</td>
+<td>Bridget</td>
+</tr>
+<tr>
+<td>Burial person surname</td>
+<td>SPRAGG</td>
+</tr>
+<tr>
+<td>Person age</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Burial person abode</td>
+<td>Berkswell</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>Barrie Robinson</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>30</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

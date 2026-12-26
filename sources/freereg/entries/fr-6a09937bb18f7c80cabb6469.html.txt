@@ -1,0 +1,104 @@
+<html><head><meta charset="utf-8"><title>FreeREG • joseph chambers mary sprigg marriage warwickshire solihull 1800 05 11</title></head><body>
+<table>
+<caption>Marriage entry
+          <span>While we have made all efforts to correctly record the information in the original document there may be different interpretations of the written words. <b>If you have access to the original document</b> and believe we have made a mistake you are encouraged to report this to us.
+            <a>Report an Error in this Data</a></span>
+</caption>
+<thead>
+<tr>
+<th>Field <br/>
+              (only fields with a value are shown)</th>
+<th>Value </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County</td>
+<td>Warwickshire</td>
+</tr>
+<tr>
+<td>Place</td>
+<td><a>Solihull</a></td>
+</tr>
+<tr>
+<td>Church name
+              <small> (Links to more information)</small></td>
+<td><a>St Alphege</a></td>
+</tr>
+<tr>
+<td>Register type
+              <small> (Links to more information)</small></td>
+<td><a>Parish Register</a></td>
+</tr>
+<tr>
+<td>Register entry number</td>
+<td>399</td>
+</tr>
+<tr>
+<td>Marriage date</td>
+<td>11 May 1800</td>
+</tr>
+<tr>
+<td>Marriage by licence</td>
+<td>FALSE</td>
+</tr>
+<tr>
+<td>Groom forename</td>
+<td>Joseph</td>
+</tr>
+<tr>
+<td>Groom surname</td>
+<td>CHAMBERS</td>
+</tr>
+<tr>
+<td>Groom parish</td>
+<td>this Parish</td>
+</tr>
+<tr>
+<td>Groom marked</td>
+<td>FALSE</td>
+</tr>
+<tr>
+<td>Bride forename</td>
+<td>Mary</td>
+</tr>
+<tr>
+<td>Bride surname</td>
+<td>SPRIGG</td>
+</tr>
+<tr>
+<td>Bride parish</td>
+<td>this Parish</td>
+</tr>
+<tr>
+<td>Bride marked</td>
+<td>FALSE</td>
+</tr>
+<tr>
+<td>Witness1</td>
+<td>Katharine SPRIGG</td>
+</tr>
+<tr>
+<td>Witness2</td>
+<td>Edwad CHAMBERS</td>
+</tr>
+<tr>
+<td>Image file name</td>
+<td>WAR-Solihull_StAlphege-MA-1773-1812_6216.JPG</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>John Prime</td>
+</tr>
+<tr>
+<td>Credit</td>
+<td>Pev</td>
+</tr>
+<tr>
+<td>File line number</td>
+<td>394</td>
+</tr>
+<td><a>Report an Error in this Data</a></td>
+</tbody>
+</table>
+</body></html>

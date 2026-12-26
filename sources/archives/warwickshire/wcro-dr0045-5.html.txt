@@ -1,0 +1,4 @@
+<html><head><meta charset="utf-8"><title>Bidford · DR0045/5 · Register of marriages 1755-1791, Banns of marriage 1755-1782</title></head><body>
+<table><tr><td>DocRefNo</td><td>DR0045/5</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Register of marriages 1755-1791; Banns of marriage 1755-1782</a></td></tr><tr><td>Date</td><td>1755-1791</td></tr></table>
+<table><tr><td>Code</td><td>Set</td></tr><tr><td><a>NA477</a></td><td>/Bidford-on-Avon/Warwickshire/England</td></tr></table>
+</body></html>

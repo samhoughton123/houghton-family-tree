@@ -1,0 +1,10 @@
+Parish	1786 banns	1786 marriages	1787 banns	1787 marriages	1788 banns	1788 marriages
+Salford Priors	0	20	0	21	0	22
+Bidford-on-Avon	0	14	0	16	0	8
+Exhall with Wixford (Alcester)	0	2	0	4	0	0
+Arrow	0	2	0	6	4	6
+Coughton	8	10	14	6	4	8
+Welford	6	2	0	6	0	6
+Alcester Part 1	0	20	0	30	0	28
+Temple Grafton	0	8	0	2	0	0
+Great Alne	0	6	0	0	0	4

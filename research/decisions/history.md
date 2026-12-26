@@ -4,6 +4,38 @@
 
 The baseline records the assessments in revision c7c570d. The original tree and investigation log preserve the context for judgments that predate this ledger.
 
+## 2026-12-26 · [C169](../investigations/claims/C169.md)
+
+**new → unproven** · [Handover](../../sessions/2026-12-26-12.md)
+
+A Salford Priors baptism in 1730 gives a second plausible age for the 1756 Arrow groom. The local surname and timing make this worth testing. No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility.
+
+[wcro-salford-early](../../sources/archives/warwickshire/wcro-salford-early.md) · [fr-001](../../sources/freereg/entries/fr-001.md) · [fr-002](../../sources/freereg/entries/fr-002.md)
+
+## 2026-12-26 · [C168](../investigations/claims/C168.md)
+
+**new → unproven** · [Handover](../../sessions/2026-12-26-12.md)
+
+The family proposal names John and Rachel as possible parents of Thomas. A 1730 Houton baptism follows their separate marriage index lines at the same church. No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism.
+
+[wcro-salford-early](../../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../../sources/archives/warwickshire/wcro-dr0399-2.md)
+
+## 2026-12-26 · [C167](../investigations/claims/C167.md)
+
+**new → unproven** · [Handover](../../sessions/2026-12-26-12.md)
+
+The family proposal names John and Rachel as possible parents of Thomas. A 1730 Houton baptism follows their separate marriage index lines at the same church. No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism.
+
+[wcro-salford-early](../../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../../sources/archives/warwickshire/wcro-dr0399-2.md)
+
+## 2026-12-26 · [C166](../investigations/claims/C166.md)
+
+**new → unproven** · [Handover](../../sessions/2026-12-26-12.md)
+
+The earlier family proposal names this pair. Both names appear in the Salford Priors marriage index for 1729, a year later than reported. These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them.
+
+[wcro-salford-early](../../sources/archives/warwickshire/wcro-salford-early.md) · [wcro-dr0399-2](../../sources/archives/warwickshire/wcro-dr0399-2.md)
+
 ## 2026-12-26 · [C115](../investigations/claims/C115.md)
 
 **reported → likely** · [Handover](../../sessions/2026-12-26-11.md)

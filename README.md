@@ -1,5 +1,7 @@
 # The Houghton family research archive
 
+[**Warwick visit pack** · St Matthew’s microfilm references and printable worksheets](reports/salford/st-matthew-visit.pdf) · [The 1730 Salford Priors baptism](research/investigations/salford-1730.md)
+
 [**Who were Thomas’s parents?** View the 1748 and 1756 marriages side by side (PDF)](reports/salford/parents-1759.pdf) · [Read the evidence](research/investigations/q1.md)
 
 [![Two candidate couples, the reported baptism and the missing documents](reports/salford/parents-1759.png)](reports/salford/parents-1759.pdf)
@@ -8,7 +10,7 @@
 
 Follow Sam Houghton’s paternal line from Birmingham back to Bidford-on-Avon. The most important open question is **who the parents of Thomas Houghton were at Salford Priors in 1759**. A marriage at Arrow, a baptism at Bayton and a seventeenth-century bond each document a different event. Connecting the people in those records is the work still to do.
 
-[Start with Sam](people/sam-houghton.md) · [Browse 107 people and record identities](people/README.md) · [Review 165 claims](research/claims.md) · [Open questions](research/questions.md) · [Both bonds](research/bonds.md) · [Source catalogue](sources/README.md) · [Agent handover](AGENTS.md)
+[Start with Sam](people/sam-houghton.md) · [Browse 110 people and record identities](people/README.md) · [Review 169 claims](research/claims.md) · [Open questions](research/questions.md) · [Both bonds](research/bonds.md) · [Source catalogue](sources/README.md) · [Agent handover](AGENTS.md)
 
 The diagram and PDFs are earlier snapshots. Use the interactive tree and individual claims for the revised evidence grades.
 

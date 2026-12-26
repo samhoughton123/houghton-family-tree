@@ -31,6 +31,9 @@ Years start in January. Quarters are registrations. Where a row says reported, c
 | 1725-05-11 | Bayton | <a id="e023"></a>**E023 · probate** · Elizabeth Howton executor. | [wills-hwbayton · 1725](../sources/archives/probate/wills-hwbayton.md) |
 | 1726-03-02 | Bayton | <a id="e024"></a>**E024 · baptism** · William. 1725/26. | [fr-003](../sources/freereg/entries/fr-003.md) |
 | 1727-10-28 | Bayton | <a id="e025"></a>**E025 · baptism** · John. | [fr-004](../sources/freereg/entries/fr-004.md) |
+| 1729 | St Matthew, Salford Priors | <a id="e099"></a>**E099 · marriage index** · Marriage index, 1729. Check spouse and date. The baptism of John in 1704 is a separate entry. | [wcro-salford-early · H p. 12281](../sources/archives/warwickshire/wcro-salford-early.md) |
+| 1729 | St Matthew, Salford Priors | <a id="e100"></a>**E100 · marriage index** · Marriage index, 1729. A family account gives 1728. Check both years before identifying her husband. | [wcro-salford-early · D p. 3242](../sources/archives/warwickshire/wcro-salford-early.md) |
+| 1730 | St Matthew, Salford Priors | <a id="e101"></a>**E101 · baptism index** · Baptism index, 1730. Compare the 1729 burial. The Bayton baptism of Thomas has its own record. | [wcro-salford-early · H p. 12282](../sources/archives/warwickshire/wcro-salford-early.md) |
 | 1730-02-23 | Bayton | <a id="e026"></a>**E026 · baptism** · Thomas. 1729/30. | [fr-002](../sources/freereg/entries/fr-002.md) |
 | 1731-09-21 | Bayton | <a id="e027"></a>**E027 · burial** · Thomas Houghton, husbandman. Compare the 1760 profile burial. | [fr-007](../sources/freereg/entries/fr-007.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1) |
 | 1732-04-11 | Bayton | <a id="e028"></a>**E028 · baptism** · Elizabeth, 203 days after the burial. | [fr-005](../sources/freereg/entries/fr-005.md) |

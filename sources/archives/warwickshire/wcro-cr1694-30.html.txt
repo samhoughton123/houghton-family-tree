@@ -1,0 +1,3 @@
+<html><head><meta charset="utf-8"><title>Docker mortgage, Berkswell · CR1694/30 · Title deeds</title></head><body>
+<table><tr><td>DocRefNo</td><td>CR1694/30</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Title deeds</a></td></tr><tr><td>Date</td><td>1796</td></tr><tr><td>Description</td><td>Copy surrender and release re copyhold land and a messuage in Cornets End, in the manor of Berkswell, 30 March 1796.  Transfer of mortgage on property held by Elizabeth Docker, widow, Samuel Docker, victualler, to John Lane of Hurley, farmer.</td></tr><tr><td>RelatedMaterial</td><td>See also CR1694/29</td></tr></table>
+</body></html>

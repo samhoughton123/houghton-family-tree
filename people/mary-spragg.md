@@ -18,11 +18,11 @@ No claim entered in this graph.
 
 The book reports a Sprage or Spragg wedding in 1787. The county index lists Mary Sprage and Thomas Harton separately for marriages at Salford Priors that year. It does not pair them or identify the Bidford parents. George was the groom in the separate Bidford wedding. Other indexed names include Thomas Carr and several Marys. Harton also appears in Bidford in 1764.
 
-[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md) · [wcro-salford-marriage-check](../sources/archives/warwickshire/wcro-salford-marriage-check.md) · [fr-5fea3412f493fd3ce52a60bb · Harton surname, Bidford](../sources/freereg/entries/fr-5fea3412f493fd3ce52a60bb.md)
+[family-history · 1](../sources/family/family-history.md#printed-page-1) · [fr-054](../sources/freereg/entries/fr-054.md) · [fr-000](../sources/freereg/entries/fr-000.md) · [search-houghton17751787war-wor-glsma](../sources/freereg/searches/search-houghton17751787war-wor-glsma.md) · [search-spraggmary17701787war-wor-glsmaf](../sources/freereg/searches/search-spraggmary17701787war-wor-glsmaf.md) · [wcro-bmb-h · SurnamesH.pdf, p. 4198, Thomas HARTON](../sources/archives/warwickshire/wcro-bmb-h.md) · [wcro-bmb-s · SurnamesS.pdf, p. 9011, Mary SPRAGE](../sources/archives/warwickshire/wcro-bmb-s.md) · [wcro-salford-marriage-check](../sources/archives/warwickshire/wcro-salford-marriage-check.md) · [fr-5fea3412f493fd3ce52a60bb · Harton surname, Bidford](../sources/freereg/entries/fr-5fea3412f493fd3ce52a60bb.md) · [wcro-banns-1787 · Coverage, not evidence of a named wedding](../sources/archives/warwickshire/wcro-banns-1787.md) · [wcro-dr0045-5 · Coverage, not evidence of a named wedding](../sources/archives/warwickshire/wcro-dr0045-5.md) · [wcro-dr0045-6 · Coverage, not evidence of a named wedding](../sources/archives/warwickshire/wcro-dr0045-6.md)
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-056](../sources/freereg/entries/fr-056.md)
 
-**Open point**  Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple.
+**Open point**  Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple. Search both Bidford marriage registers because the overlapping years contain separate entries.
 
 [Investigation Q2](../research/questions.md#q2)
 
@@ -144,11 +144,11 @@ Child named in the family compilation. Two Thomas and Mary pairs share a dwellin
 
 The Maxstoke baptism supplies a Mary Sprag but no connection to Bidford. A possible Studley burial at age 83 in 1844 would imply birth around 1760–61. The 1841 age of 70 fits 1771 if rounded. It also fits several earlier years.
 
-[fr-058](../sources/freereg/entries/fr-058.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [cen-1841-studley](../sources/census/cen-1841-studley.md)
+[fr-058](../sources/freereg/entries/fr-058.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wcro-cr1694-29 · Collateral search lead only](../sources/archives/warwickshire/wcro-cr1694-29.md) · [wcro-cr1694-31 · Collateral search lead only](../sources/archives/warwickshire/wcro-cr1694-31.md) · [wcro-cr1694-33 · Collateral search lead only](../sources/archives/warwickshire/wcro-cr1694-33.md)
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-5e8a0164f493fd37500a7bd9](../sources/freereg/entries/fr-5e8a0164f493fd37500a7bd9.md)
 
-**Open point**  The 1844 woman is now a poor match for the census. The marriage and origin remain unknown. An infant baptised in June 1771 would still have been about 14 or 15 at Nancey’s baptism.
+**Open point**  The 1844 woman is now a poor match for the census. The marriage and origin remain unknown. An infant baptised in June 1771 would still have been about 14 or 15 at Nancey’s baptism. Inspect the family certificates supporting Bridget Spragg’s heir, CR1694/33, with CR1694/29. No sibling or heir link to Mary established.
 
 [Investigation Q2](../research/questions.md#q2)
 

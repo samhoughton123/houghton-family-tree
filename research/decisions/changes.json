@@ -828,5 +828,66 @@
       "fr-685a337186557483f7a2348f"
     ],
     "reason": "The 1830-11-21 Bidford baptism of Robert Melen names Charles, a labourer, and Elizabeth Houghton. The names, year and place match the family account. The book spells his middle name Malin. Check the original and 1852 marriage. Another Charles had children with Hannah. The baptism gives Elizabeth’s forename but cannot prove her maiden name or the particular marriage."
+  },
+  {
+    "claim": "C166",
+    "date": "2026-12-26",
+    "session": "2026-12-26-12.md",
+    "from": null,
+    "to": "unproven",
+    "sources": [
+      "wcro-salford-early",
+      "wcro-dr0399-2"
+    ],
+    "reason": "The earlier family proposal names this pair. Both names appear in the Salford Priors marriage index for 1729, a year later than reported. These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them.",
+    "subject": "john-houton-1729",
+    "relation": "married_to",
+    "object": "rachel-dofin-1729"
+  },
+  {
+    "claim": "C167",
+    "date": "2026-12-26",
+    "session": "2026-12-26-12.md",
+    "from": null,
+    "to": "unproven",
+    "sources": [
+      "wcro-salford-early",
+      "wcro-dr0399-2"
+    ],
+    "reason": "The family proposal names John and Rachel as possible parents of Thomas. A 1730 Houton baptism follows their separate marriage index lines at the same church. No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism.",
+    "subject": "john-houton-1729",
+    "relation": "parent_of",
+    "object": "tho-houton-1730"
+  },
+  {
+    "claim": "C168",
+    "date": "2026-12-26",
+    "session": "2026-12-26-12.md",
+    "from": null,
+    "to": "unproven",
+    "sources": [
+      "wcro-salford-early",
+      "wcro-dr0399-2"
+    ],
+    "reason": "The family proposal names John and Rachel as possible parents of Thomas. A 1730 Houton baptism follows their separate marriage index lines at the same church. No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism.",
+    "subject": "rachel-dofin-1729",
+    "relation": "parent_of",
+    "object": "tho-houton-1730"
+  },
+  {
+    "claim": "C169",
+    "date": "2026-12-26",
+    "session": "2026-12-26-12.md",
+    "from": null,
+    "to": "unproven",
+    "sources": [
+      "wcro-salford-early",
+      "fr-001",
+      "fr-002"
+    ],
+    "reason": "A Salford Priors baptism in 1730 gives a second plausible age for the 1756 Arrow groom. The local surname and timing make this worth testing. No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility.",
+    "subject": "tho-houton-1730",
+    "relation": "possibly_same_as",
+    "object": "thomas-arrow"
   }
 ]

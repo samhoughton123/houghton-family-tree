@@ -1,0 +1,7 @@
+PDF leaf	Name	Year	Index description
+5802	William HOUTON	1693	Worcestershire Marriages, B409D
+5802	William HOUTON	1709	Worcestershire Marriage Licences, B408D
+2246	Joyce HAUGHTON	1726	Burial, Hartlebury St James, M182D
+5718	John HOUGHTON	1728	Marriage, Hartlebury St James, M182D
+5724	Thomas HOUGHTON	1729	Baptism, Hartlebury St James, M182D
+5718	John HOUGHTON	1731	Baptism, Hartlebury St James, M182D

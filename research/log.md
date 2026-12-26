@@ -89,3 +89,11 @@ Located Thomas Houghton’s name in the 1759 baptism index and separate 1787 mar
 [Handover](../sessions/2026-12-26-11.md) · [Visit sheet](../reports/salford/st-matthew-visit.pdf) · [Tenants](investigations/tenants-and-rates.md) · [Studley](investigations/studley-younger.md) · [Bidford](investigations/charles-elizabeth.md) · [Earlier links](investigations/bayton-kinlet.md)
 
 Ranked St Matthew’s books by the question they can answer. Recorded six changes from reported to likely for parental links to Maryann, Emma and Robert Melen. No change to the debated Salford, Arrow, Bayton or Kinlet identities.
+
+## 26 December 2026 · Salford Priors alternatives
+
+[Handover](../sessions/2026-12-26-12.md) · [Visit pack](../reports/salford/st-matthew-visit.pdf) · [Salford candidate](investigations/salford-1730.md)
+
+Moved the two register searches to Priority 1 for the Warwick visit. Added separate John Houton and Rachel Dofin marriage index entries and a 1730 baptism. C166–169 test the proposed links. The Bayton child in C027 remains distinct.
+
+The [Coughton court references](investigations/coughton-licence-1748.md), [Spragg pedigree lead](investigations/sprage-harton.md) and [Bayton collateral research](investigations/bayton-households.md) remain open. Page 4 of the pack compares all eleven indexed baptisms in the proposed 1730–46 group. No household is inferred from the forenames alone.

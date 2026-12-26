@@ -38,11 +38,11 @@ No claim entered in this graph.
 
 The Maxstoke baptism supplies a Mary Sprag but no connection to Bidford. A possible Studley burial at age 83 in 1844 would imply birth around 1760–61. The 1841 age of 70 fits 1771 if rounded. It also fits several earlier years.
 
-[fr-058](../sources/freereg/entries/fr-058.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [cen-1841-studley](../sources/census/cen-1841-studley.md)
+[fr-058](../sources/freereg/entries/fr-058.md) · [family-history · 1](../sources/family/family-history.md#printed-page-1) · [cen-1841-studley](../sources/census/cen-1841-studley.md) · [wcro-cr1694-29 · Collateral search lead only](../sources/archives/warwickshire/wcro-cr1694-29.md) · [wcro-cr1694-31 · Collateral search lead only](../sources/archives/warwickshire/wcro-cr1694-31.md) · [wcro-cr1694-33 · Collateral search lead only](../sources/archives/warwickshire/wcro-cr1694-33.md)
 
 **Compare** [fr-051](../sources/freereg/entries/fr-051.md) · [fr-5e8a0164f493fd37500a7bd9](../sources/freereg/entries/fr-5e8a0164f493fd37500a7bd9.md)
 
-**Open point**  The 1844 woman is now a poor match for the census. The marriage and origin remain unknown. An infant baptised in June 1771 would still have been about 14 or 15 at Nancey’s baptism.
+**Open point**  The 1844 woman is now a poor match for the census. The marriage and origin remain unknown. An infant baptised in June 1771 would still have been about 14 or 15 at Nancey’s baptism. Inspect the family certificates supporting Bridget Spragg’s heir, CR1694/33, with CR1694/29. No sibling or heir link to Mary established.
 
 [Investigation Q2](../research/questions.md#q2)
 

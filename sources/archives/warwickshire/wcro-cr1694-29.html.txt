@@ -1,0 +1,3 @@
+<html><head><meta charset="utf-8"><title>Spragg title, Berkswell · CR1694/29 · Title deeds</title></head><body>
+<table><tr><td>DocRefNo</td><td>CR1694/29</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Title deeds</a></td></tr><tr><td>Date</td><td>1751-1855</td></tr><tr><td>Description</td><td>Abstracts of title to copyhold land in Cornets End, Berkswell, 1751-1855.  Traces title of the descendant of Samuel Spragg, John Lissimore, and others as in CR1694/30</td></tr><tr><td>RelatedMaterial</td><td>See also CR1694/30</td></tr></table>
+</body></html>

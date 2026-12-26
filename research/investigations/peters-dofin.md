@@ -6,14 +6,14 @@
 
 ## 1. Who were the parents of John Houghton around 1700?
 
-An earlier family research hypothesis places John Houghton with Rachel Dofin in a reported 1728 marriage. The parish and documentary references are unknown. The two proposed birth years below refer to **John**. Neither is a verified baptism. Only the historical hypotheses are recorded here.
+An earlier family research hypothesis places John Houghton with Rachel Dofin in a reported 1728 marriage. [The county index](salford-1730.md) now places both names in Salford Priors marriage entries for 1729. Neither their pairing nor the reported year has been confirmed. The two proposed birth years below refer to **John**. Neither is a verified baptism. Only the historical hypotheses are recorded here.
 
 | Proposed parents | What made this plausible | What could settle it |
 |---|---|---|
 | Thomas Houghton and Ann Peters, John born about 1704 | The family researcher favoured this couple because names such as John, Mary, Sarah, George and Ann recur in both proposed families. | Find a baptism, then prove survival and a connection to the groom through residence, occupation, witnesses or an inheritance. Repeated names alone carry little weight. |
 | Richard Houghton and Elizabeth Bates, John born about 1698 | There is a documented **Richard and Elizabeth Howton** household with a son John at Samborne. | Their son was buried in 1728. Establish his age and whether his mother was Bates. Find the exact wedding date and trace the groom beyond October. |
 
-The earlier proposal also assigns Thomas to John Houghton and Elizabeth Horton, reportedly married in 1667. [No corresponding entry emerged in this limited search](../../sources/freereg/searches/search-pet-horton16661668war-wor-glsma.md). Keep this outside the pedigree. Neither the father of John nor his alleged son Thomas has been identified with a person on Sam’s direct line.
+The earlier proposal also assigns Thomas to John Houghton and Elizabeth Horton, reportedly married in 1667. The county index now lists both names separately in 1667 at Salford Priors. [No corresponding entry emerged in the earlier limited search](../../sources/freereg/searches/search-pet-horton16661668war-wor-glsma.md). Keep this outside the pedigree. Neither the father of John nor his alleged son Thomas has been identified with a person on Sam’s direct line.
 
 ### The tailor’s household
 

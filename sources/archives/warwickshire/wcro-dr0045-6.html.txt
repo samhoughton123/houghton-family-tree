@@ -1,0 +1,4 @@
+<html><head><meta charset="utf-8"><title>Bidford · DR0045/6 · Register of marriages 1783-1802, Baptisms 1783-1800, Burials 1783-1801</title></head><body>
+<table><tr><td>DocRefNo</td><td>DR0045/6</td></tr><tr><td>Level</td><td>Item</td></tr><tr><td>Title</td><td><a>Register of marriages 1783-1802; Baptisms 1783-1800; Burials 1783-1801</a></td></tr><tr><td>Date</td><td>1783-1802</td></tr><tr><td>Description</td><td>The entries 1783-91 do not repeat those in the preceding register (DR0045/5) but are additional.</td></tr></table>
+<table><tr><td>Code</td><td>Set</td></tr><tr><td><a>NA477</a></td><td>/Bidford-on-Avon/Warwickshire/England</td></tr></table>
+</body></html>

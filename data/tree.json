@@ -889,6 +889,30 @@
       "report_page": null,
       "aliases": [],
       "profile": "mary-derling.md"
+    },
+    {
+      "id": "john-houton-1729",
+      "name": "John Houton",
+      "profile": "john-houton-salford-1729.md",
+      "note": "Marriage index, 1729. Check spouse and date. The baptism of John in 1704 is a separate entry.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "rachel-dofin-1729",
+      "name": "Rachel Dofin",
+      "profile": "rachel-dofin-salford-1729.md",
+      "note": "Marriage index, 1729. A family account gives 1728. Check both years before identifying her husband.",
+      "aliases": [],
+      "report_page": null
+    },
+    {
+      "id": "tho-houton-1730",
+      "name": "Tho. Houton",
+      "profile": "tho-houton-salford-1730.md",
+      "note": "Baptism index, 1730. Compare the 1729 burial. The Bayton baptism of Thomas has its own record.",
+      "aliases": [],
+      "report_page": null
     }
   ],
   "claims": [
@@ -1490,6 +1514,18 @@
         {
           "source": "fr-5fea3412f493fd3ce52a60bb",
           "locator": "Harton surname, Bidford"
+        },
+        {
+          "source": "wcro-banns-1787",
+          "locator": "Coverage, not evidence of a named wedding"
+        },
+        {
+          "source": "wcro-dr0045-5",
+          "locator": "Coverage, not evidence of a named wedding"
+        },
+        {
+          "source": "wcro-dr0045-6",
+          "locator": "Coverage, not evidence of a named wedding"
         }
       ],
       "counterevidence": [
@@ -1502,7 +1538,7 @@
           "locator": ""
         }
       ],
-      "gap": "Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple.",
+      "gap": "Read the whole 1787 marriage section of DR0399/4. Verify both spouses, handwriting, residences and witnesses. Nancey predates 1787. Check for an earlier union or another couple. Search both Bidford marriage registers because the overlapping years contain separate entries.",
       "question": "Q2"
     },
     {
@@ -1707,9 +1743,17 @@
         {
           "source": "thomas-profile",
           "locator": "2"
+        },
+        {
+          "source": "wcro-salford-early",
+          "locator": "H p. 12282, alternative Salford baptism"
+        },
+        {
+          "source": "midland-houton-1693",
+          "locator": "Additional age-compatible candidate at Hartlebury"
         }
       ],
-      "gap": "No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment.",
+      "gap": "No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment. Compare the 1730 Salford Priors baptism of Tho. Houton in C169. Neither baptism identifies the groom.",
       "question": "Q4"
     },
     {
@@ -2370,6 +2414,18 @@
         {
           "source": "cen-1841-studley",
           "locator": ""
+        },
+        {
+          "source": "wcro-cr1694-29",
+          "locator": "Collateral search lead only"
+        },
+        {
+          "source": "wcro-cr1694-31",
+          "locator": "Collateral search lead only"
+        },
+        {
+          "source": "wcro-cr1694-33",
+          "locator": "Collateral search lead only"
         }
       ],
       "counterevidence": [
@@ -2382,7 +2438,7 @@
           "locator": ""
         }
       ],
-      "gap": "The 1844 woman is now a poor match for the census. The marriage and origin remain unknown. An infant baptised in June 1771 would still have been about 14 or 15 at Nancey’s baptism.",
+      "gap": "The 1844 woman is now a poor match for the census. The marriage and origin remain unknown. An infant baptised in June 1771 would still have been about 14 or 15 at Nancey’s baptism. Inspect the family certificates supporting Bridget Spragg’s heir, CR1694/33, with CR1694/29. No sibling or heir link to Mary established.",
       "question": "Q2"
     },
     {
@@ -4840,6 +4896,10 @@
         {
           "source": "fr-6426909bf493fd6e93a953a0",
           "locator": ""
+        },
+        {
+          "source": "wcro-dr0278-1",
+          "locator": "Original register locator only"
         }
       ],
       "counterevidence": [],
@@ -4929,6 +4989,107 @@
       ],
       "gap": "The original 1759 entry is missing. Even a reading of Mary would leave her maiden name unknown. Test residence, intervening births, burials and remarriage. If the 1748 groom was a different man, recheck the proposed connection through Bayton to William, Margaret and Richard.",
       "question": "Q1"
+    },
+    {
+      "id": "C166",
+      "subject": "john-houton-1729",
+      "relation": "married_to",
+      "object": "rachel-dofin-1729",
+      "status": "unproven",
+      "reason": "The earlier family proposal names this pair. Both names appear in the Salford Priors marriage index for 1729, a year later than reported.",
+      "evidence": [
+        {
+          "source": "wcro-salford-early",
+          "locator": "H p. 12281 and D p. 3242"
+        },
+        {
+          "source": "wcro-dr0399-2",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [],
+      "gap": "These are individual names with other possible partners. Check the marriage and original year heading in DR0399/2 before pairing them.",
+      "question": "Q4"
+    },
+    {
+      "id": "C167",
+      "subject": "john-houton-1729",
+      "relation": "parent_of",
+      "object": "tho-houton-1730",
+      "status": "unproven",
+      "reason": "The family proposal names John and Rachel as possible parents of Thomas. A 1730 Houton baptism follows their separate marriage index lines at the same church.",
+      "evidence": [
+        {
+          "source": "wcro-salford-early",
+          "locator": "H p. 12281, H p. 12282 and D p. 3237"
+        },
+        {
+          "source": "wcro-dr0399-2",
+          "locator": ""
+        },
+        {
+          "source": "wcro-salford-households",
+          "locator": "Compare all eleven baptisms before assigning any children"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism.",
+      "question": "Q4"
+    },
+    {
+      "id": "C168",
+      "subject": "rachel-dofin-1729",
+      "relation": "parent_of",
+      "object": "tho-houton-1730",
+      "status": "unproven",
+      "reason": "The family proposal names John and Rachel as possible parents of Thomas. A 1730 Houton baptism follows their separate marriage index lines at the same church.",
+      "evidence": [
+        {
+          "source": "wcro-salford-early",
+          "locator": "D p. 3242, H p. 12282 and D p. 3237"
+        },
+        {
+          "source": "wcro-dr0399-2",
+          "locator": ""
+        },
+        {
+          "source": "wcro-salford-households",
+          "locator": "Compare all eleven baptisms before assigning any children"
+        }
+      ],
+      "counterevidence": [],
+      "gap": "No parent is named in this index. Read the actual baptism and distinguish the 1729 Thomas Houton burial and the 1730 Tho. Doffin baptism.",
+      "question": "Q4"
+    },
+    {
+      "id": "C169",
+      "subject": "tho-houton-1730",
+      "relation": "possibly_same_as",
+      "object": "thomas-arrow",
+      "status": "unproven",
+      "reason": "A Salford Priors baptism in 1730 gives a second plausible age for the 1756 Arrow groom. The local surname and timing make this worth testing.",
+      "evidence": [
+        {
+          "source": "wcro-salford-early",
+          "locator": "H p. 12282"
+        },
+        {
+          "source": "fr-001",
+          "locator": ""
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "fr-002",
+          "locator": ""
+        },
+        {
+          "source": "midland-houton-1693",
+          "locator": "Additional age-compatible candidate at Hartlebury"
+        }
+      ],
+      "gap": "No identity link is established. Seek the groom’s parish in the banns, a settlement or kinship details. The Bayton child is a separate possibility.",
+      "question": "Q4"
     }
   ],
   "events": [
@@ -6744,6 +6905,54 @@
         {
           "source": "family-history",
           "locator": "52"
+        }
+      ]
+    },
+    {
+      "id": "E099",
+      "when": "1729",
+      "kind": "marriage index",
+      "where": "St Matthew, Salford Priors",
+      "participants": [
+        "john-houton-1729"
+      ],
+      "description": "Marriage index, 1729. Check spouse and date. The baptism of John in 1704 is a separate entry.",
+      "sources": [
+        {
+          "source": "wcro-salford-early",
+          "locator": "H p. 12281"
+        }
+      ]
+    },
+    {
+      "id": "E100",
+      "when": "1729",
+      "kind": "marriage index",
+      "where": "St Matthew, Salford Priors",
+      "participants": [
+        "rachel-dofin-1729"
+      ],
+      "description": "Marriage index, 1729. A family account gives 1728. Check both years before identifying her husband.",
+      "sources": [
+        {
+          "source": "wcro-salford-early",
+          "locator": "D p. 3242"
+        }
+      ]
+    },
+    {
+      "id": "E101",
+      "when": "1730",
+      "kind": "baptism index",
+      "where": "St Matthew, Salford Priors",
+      "participants": [
+        "tho-houton-1730"
+      ],
+      "description": "Baptism index, 1730. Compare the 1729 burial. The Bayton baptism of Thomas has its own record.",
+      "sources": [
+        {
+          "source": "wcro-salford-early",
+          "locator": "H p. 12282"
         }
       ]
     }

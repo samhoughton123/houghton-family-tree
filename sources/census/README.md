@@ -12,6 +12,7 @@
 | [FreeCEN · 1841 · Bidford · Houton P1](cen-1841-houton-p1.md) | [`cen-1841-houton-p1`](cen-1841-houton-p1.txt) | [C014](../../research/claims.md#c014), [C015](../../research/claims.md#c015), [C016](../../research/claims.md#c016), [C112](../../research/claims.md#c112), [C113](../../research/claims.md#c113), [C116](../../research/claims.md#c116), [C117](../../research/claims.md#c117), [C118](../../research/claims.md#c118), [C119](../../research/claims.md#c119), [E084](../../research/events.md#e084) |
 | [FreeCEN · 1841 · Bidford · Houton P11](cen-1841-houton-p11.md) | [`cen-1841-houton-p11`](cen-1841-houton-p11.txt) | [C014](../../research/claims.md#c014), [C015](../../research/claims.md#c015), [C016](../../research/claims.md#c016), [E084](../../research/events.md#e084) |
 | [FreeCEN · 1841 · Bidford · Job](cen-1841-job.md) | [`cen-1841-job`](cen-1841-job.txt) | [C151](../../research/claims.md#c151), [E085](../../research/events.md#e085) |
+| [FreeCEN · 1841 · Lissamore · Birmingham](cen-1841-lissamore.md) | [`cen-1841-lissamore`](cen-1841-lissamore.txt) | Context |
 | [FreeCEN · 1841 · Birmingham · Munk](cen-1841-munk.md) | [`cen-1841-munk`](cen-1841-munk.txt) | [C049](../../research/claims.md#c049), [C050](../../research/claims.md#c050), [C159](../../research/claims.md#c159), [C160](../../research/claims.md#c160), [C162](../../research/claims.md#c162), [E087](../../research/events.md#e087) |
 | [FreeCEN · 1841 · Arrow · Oversley John](cen-1841-oversley-john.md) | [`cen-1841-oversley-john`](cen-1841-oversley-john.txt) | Context |
 | [FreeCEN · 1841 · Arrow · Oversley Thomas](cen-1841-oversley-thomas.md) | [`cen-1841-oversley-thomas`](cen-1841-oversley-thomas.txt) | Context |
@@ -25,6 +26,7 @@
 | [FreeCEN · 1861 · Aston · Deritend William](cen-1861-deritend-william.md) | [`cen-1861-deritend-william`](cen-1861-deritend-william.txt) | Context |
 | [FreeCEN · 1861 · Eckington Thomas](cen-1861-eckington-thomas.md) | [`cen-1861-eckington-thomas`](cen-1861-eckington-thomas.txt) | Context |
 | [FreeCEN · 1861 · Harvington William](cen-1861-harvington-william.md) | [`cen-1861-harvington-william`](cen-1861-harvington-william.txt) | Context |
+| [FreeCEN · 1861 · Lissemore · Birmingham](cen-1861-lissemore.md) | [`cen-1861-lissemore`](cen-1861-lissemore.txt) | Context |
 | [FreeCEN · 1861 · Birmingham · Monk Lodger](cen-1861-monk-lodger.md) | [`cen-1861-monk-lodger`](cen-1861-monk-lodger.txt) | [C013](../../research/claims.md#c013), [C049](../../research/claims.md#c049), [C050](../../research/claims.md#c050), [C159](../../research/claims.md#c159), [C160](../../research/claims.md#c160), [C161](../../research/claims.md#c161), [C162](../../research/claims.md#c162), [E088](../../research/events.md#e088) |
 | [FreeCEN · 1861 · Snitterfield Maria](cen-1861-snitterfield-maria.md) | [`cen-1861-snitterfield-maria`](cen-1861-snitterfield-maria.txt) | Context |
 | [FreeCEN · 1861 · Stratford George](cen-1861-stratford-george.md) | [`cen-1861-stratford-george`](cen-1861-stratford-george.txt) | Context |

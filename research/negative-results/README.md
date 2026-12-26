@@ -73,3 +73,11 @@ The online entries located contain descriptions only. Do not record a negative s
 - [The 1787 surname-index comparison](../../sources/archives/warwickshire/wcro-salford-marriage-check.md) did not link the spouses. Neither variation in spelling nor the same year establishes a pairing. Read the whole section in /4.
 - [St Matthew’s account descriptions](../investigations/st-matthew.md) do not establish individual receipts. The 1853 church rate book starts too late to test payments around 1786. Inspect /38 and /253 first.
 - See the specific false matches and coverage limits for [Studley](../investigations/studley-younger.md), [Dunnington](../investigations/tenants-and-rates.md) and [the two 1723 Jane Pitt marriages](../investigations/bayton-kinlet.md). Searches cannot substitute for an image of the Mamble surname.
+
+## 26 December 2026 · Salford Priors before 1759
+
+[The search comparison](../investigations/salford-1730.md) shows names in the county index absent in FreeREG. Forename and surname searches for weddings around 1667, 1693, 1696 and 1729 and baptisms around 1695, 1704 and 1730 did not supply the proposed pairs or parents. Invalid searches without names and those with a single letter before a wildcard were discarded. Use the cited name-based searches and check DR0399/1 and /2. Do not turn missing transcript rows into exclusions.
+
+## 26 December 2026 · Related records
+
+The [Coughton checks](../investigations/coughton-licence-1748.md) exclude a travel licence and unrelated will. Access to the Ancestry images remains unverified. No 1787 Salford banns line was located across the county index. [The register coverage comparison](../investigations/sprage-harton.md) explains the gap and records the Great Alne search. Both Bidford volumes must be inspected because the overlapping years hold different entries. [Bayton comparisons](../investigations/bayton-households.md) leave the 1693 spouse and parish unknown.

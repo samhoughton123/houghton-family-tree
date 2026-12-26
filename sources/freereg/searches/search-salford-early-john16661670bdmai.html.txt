@@ -1,0 +1,188 @@
+<html><head><meta charset="utf-8"><title>FreeREG • First Name JOHN Exact Match? Yes Start Year 1666 End Year 1670 Record Type Marriage County Warwickshire Place Salford Priors Include Family Members Yes We found 6 Results</title></head><body>
+<table>
+<thead>
+<tr>
+<th>Details</th>
+<th>
+<a>Person or persons</a>
+</th>
+<th>
+<a>Record type</a>
+</th>
+<th>
+<a>Event date</a>
+</th>
+<th>
+<a>County</a>
+</th>
+<th>
+<a>Place : Church : Register type</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<a href="/search_records/685ac30f86557483f7d97395/john-alne-elizabeth-padget-marriage-warwickshire-salford-priors-1667-06-09">View 1</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John ALNE
+                <br/>
+                Elizabeth PADGET
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            09 Jun 1667
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac30f86557483f7d9739d/john-chapman-isabel-allen-marriage-warwickshire-salford-priors-1667-09-10">View 2</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John CHAPMAN
+                <br/>
+                Isabel ALLEN
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            10 Sep 1667
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac30f86557483f7d973b9/john-houston-jane-edkins-marriage-warwickshire-salford-priors-1668-11-17">View 3</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John HOUSTON
+                <br/>
+                Jane EDKINS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            17 Nov 1668
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac30f86557483f7d973c3/john-shilton-anne-harris-marriage-warwickshire-salford-priors-1669-">View 4</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John SHILTON
+                <br/>
+                Anne HARRIS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            1669
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac31086557483f7d973e3/john-fairfax-anne-jelphs-marriage-warwickshire-salford-priors-1670-04-30">View 5</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John FAIRFAX
+                <br/>
+                Anne JELPHS
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            30 Apr 1670
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+<tr>
+<td>
+<a href="/search_records/685ac31086557483f7d973de/john-freeman-mary-hubaud-marriage-warwickshire-salford-priors-1670-05-14">View 6</a>
+<i><br/>
+</i>
+</td>
+<td>
+
+
+                John FREEMAN
+                <br/>
+                Mary HUBAUD
+
+          </td>
+<td>
+            Marriage
+          </td>
+<td>
+            14 May 1670
+          </td>
+<td>
+            Warwickshire
+          </td>
+<td>
+            Salford Priors : St Matthew :  Other Transcript
+          </td>
+</tr>
+</tbody>
+</table>
+</body></html>

@@ -122,3 +122,13 @@ test('The two Salford record pairs line up for comparison', () => {
     }
   }
 })
+
+test('The Arrow groom has distinct Bayton and Salford baptism candidates', () => {
+  const visible = layout('family', 'thomas-arrow').edges.flatMap((e) => e.data.records)
+  for (const id of ['C027', 'C169']) {
+    assert.ok(visible.some((c) => c.id === id))
+    assert.equal(claims[id].relation, 'possibly_same_as')
+  }
+  assert.notEqual(claims.C027.subject, claims.C169.subject)
+  assert.ok(searchPeople('Dofin').some((p) => p.id === 'rachel-dofin-1729'))
+})

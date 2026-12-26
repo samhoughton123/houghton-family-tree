@@ -1,6 +1,6 @@
 # St Matthew’s, Salford Priors
 
-**[Print the one-page visit checklist](../../reports/salford/st-matthew-visit.pdf).** For the church payment, ask for DR0399/38 first, then /253 and /254 for the surrounding years. The [preceding book, /37](../../sources/archives/warwickshire/wcro-dr0399-37.md), ends in 1743. If the accounts only show totals, check whether a separate list was tucked into either cover. The book most explicitly labelled for individual rates in the early nineteenth century is [DR0399/63](../../sources/archives/warwickshire/wcro-dr0399-63.md), an overseers’ rate book for 1817–23. The churchwardens’ [1853 rate book](../../sources/archives/warwickshire/wcro-dr0399-34.md) belongs to a later generation.
+**[Print the visit pack and recording sheet](../../reports/salford/st-matthew-visit.pdf).** **Priority 1** covers the 1759 baptism and 1787 marriage. Page 3 has [earlier register checks](salford-1730.md). **Priority 2** covers parish accounts. For the church payment, ask for DR0399/38 first, then /253 and /254 for the surrounding years. The [preceding book, /37](../../sources/archives/warwickshire/wcro-dr0399-37.md), ends in 1743. If the accounts only show totals, check whether a separate list was tucked into either cover. The book most explicitly labelled for individual rates in the early nineteenth century is [DR0399/63](../../sources/archives/warwickshire/wcro-dr0399-63.md), an overseers’ rate book for 1817–23. The churchwardens’ [1853 rate book](../../sources/archives/warwickshire/wcro-dr0399-34.md) belongs to a later generation.
 
 **Two tests before leaving the microfilm reader.** The [county surname files](../../sources/archives/warwickshire/wcro-salford-register-check.md) give 14 baptism name lines for 1759 in this parish. For 1787 [21 marriage name lines](../../sources/archives/warwickshire/wcro-salford-marriage-check.md) include Thomas Carr as well as Harton, and several Marys. They are not 21 weddings. Read the full entry for Mary Sprage and check the groom independently. [William Harton’s 1764 marriage](../../sources/freereg/entries/fr-5fea3412f493fd3ce52a60bb.md) in nearby Bidford is a reason to test Harton as a distinct surname.
 
@@ -16,8 +16,8 @@ The [county archive](../../sources/archives/warwickshire/wcro-salford-parish.md)
 
 | Priority | Register | Check |
 |---|---|---|
-| 1 | [DR0399/4, 1783–1802](../../sources/archives/warwickshire/wcro-dr0399-4.md) | Read the **1787 marriage section** for both Sprage and Harton. |
-| 2 | [DR0399/2, 1698–1771](../../sources/archives/warwickshire/wcro-dr0399-2.md) | Read the whole opening around 19 November 1759. Copy each parent, any place or occupation, marginal notes, headings and neighbouring entries. |
+| 1A | [DR0399/2, 1698–1771](../../sources/archives/warwickshire/wcro-dr0399-2.md) | Read the whole opening around 19 November 1759. Copy each parent, any place or occupation, marginal notes, headings and neighbouring entries. |
+| 1B | [DR0399/4, 1783–1802](../../sources/archives/warwickshire/wcro-dr0399-4.md) | Read the **1787 marriage section** for both Sprage and Harton. |
 | 3 | [DR0399/3, 1771–1782](../../sources/archives/warwickshire/wcro-dr0399-3.md) | Compare the later baptisms and the 1772 and 1773 burials against DR0399/2. |
 
 ## The marriage to find

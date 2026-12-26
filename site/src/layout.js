@@ -38,6 +38,9 @@ function wholeTree() {
     'thomas-bayton-child-elizabeth',
     'thomas-bayton-child-william',
   )
+  // The Salford Priors baptism is an alternative to the Bayton child.
+  row(4, -5.32, 'john-houton-1729', 'rachel-dofin-1729')
+  place('tho-houton-1730', -4.14, 5)
   row(5.24, -2.96, 'mary-derling', 'thomas-howton-1748')
   row(6, -2.96, 'mary-salford', 'thomas-salford', 'thomas-arrow', 'ann')
   row(6, 2.5, 'isaac', 'ann-docker')

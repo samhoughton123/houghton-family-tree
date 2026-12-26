@@ -4,6 +4,8 @@
 
 | Text | Preserved file | Cited by |
 |---|---|---|
+| [Ludlow · two Pitt marriages on 12 April 1716](ludlow-pitt-1716.md) | [`ludlow-pitt-1716`](ludlow-pitt-1716.pdf) | Context |
+| [Neen Sollars · Howton households and churchwardens](neen-howton-1733-1760.md) | [`neen-howton-1733-1760`](neen-howton-1733-1760.pdf) | Context |
 | [Kinlet](parish-kin.md) | [`parish-kin`](parish-kin.html.txt) | Context |
 | [LudlowPart1](parish-lud.md) | [`parish-lud`](parish-lud.html.txt) | Context |
 | [Bitterley](parish-mrbitterley.md) | [`parish-mrbitterley`](parish-mrbitterley.html.txt) | Context |

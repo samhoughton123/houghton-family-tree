@@ -44,9 +44,9 @@ Age fits the 1756 wedding.
 
 [fr-002](../sources/freereg/entries/fr-002.md) · [fr-001](../sources/freereg/entries/fr-001.md) · [thomas-profile · 1](../sources/family/thomas-profile.md#page-1)
 
-**Compare** [thomas-profile · 2](../sources/family/thomas-profile.md#page-2)
+**Compare** [thomas-profile · 2](../sources/family/thomas-profile.md#page-2) · [wcro-salford-early · H p. 12282, alternative Salford baptism](../sources/archives/warwickshire/wcro-salford-early.md) · [midland-houton-1693 · Additional age-compatible candidate at Hartlebury](../sources/guides/midland-houton-1693.md)
 
-**Open point**  No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment.
+**Open point**  No move from Bayton established. Profile mixes burials in 1772 and 1785. If the 1759 child belonged to a different couple, the proposed route through the Arrow groom to Bayton and earlier generations would need reassessment. Compare the 1730 Salford Priors baptism of Tho. Houton in C169. Neither baptism identifies the groom.
 
 [Investigation Q4](../research/questions.md#q4)
 

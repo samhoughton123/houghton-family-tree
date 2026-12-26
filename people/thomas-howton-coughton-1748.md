@@ -16,7 +16,7 @@ No claim entered in this graph.
 
 St Peter, Coughton, 26 October 1748. Thomas Howton of Salford married Mary Derling of Bidford by licence. Three database entries describe one wedding.
 
-[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md)
+[fr-64d9d7dcf493fd1c4c799bd7](../sources/freereg/entries/fr-64d9d7dcf493fd1c4c799bd7.md) · [fr-685a592086557483f7af30fe](../sources/freereg/entries/fr-685a592086557483f7af30fe.md) · [fr-6426909bf493fd6e93a953a0](../sources/freereg/entries/fr-6426909bf493fd6e93a953a0.md) · [wcro-dr0278-1 · Original register locator only](../sources/archives/warwickshire/wcro-dr0278-1.md)
 
 **Open point**  A licence allowed the couple to marry without public banns. The registry may have kept the allegation and financial bond. Check for ages, occupations, residences, bachelor or widower and spinster or widow status, and named guarantors. A guarantor could be a friend or relative.
 

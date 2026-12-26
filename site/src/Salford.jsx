@@ -1,7 +1,7 @@
 import React, { useRef, useEffect } from 'react'
 import { createPortal } from 'react-dom'
 import { ArrowUpRight, GitFork, Printer, X } from 'lucide-react'
-import { claims, readable, statusLabel } from './model'
+import { archiveURL, claims, readable, statusLabel } from './model'
 
 const git = 'https://github.com/samhoughton123/houghton-family-tree/blob/main/'
 function Source({ path, children }) {
@@ -42,6 +42,7 @@ export default function Salford({ close, inspect, child }) {
       <article>
         <div className="case-tools">
           <span>Houghton family archive</span>
+          <a href={archiveURL('reports/salford/st-matthew-visit.pdf')} target="_blank" rel="noreferrer">Warwick visit pack (PDF)</a>
           <button onClick={() => window.print()}><Printer size={16} />Print</button>
           <button aria-label="Close comparison" onClick={close}><X size={20} /></button>
         </div>

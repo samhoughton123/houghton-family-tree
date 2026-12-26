@@ -40,7 +40,7 @@ If only the father appears in 1759, leave the proposed mothers disputed. Record 
 
 ## Earlier Peters and Dofin family
 
-[Compare the families](../investigations/peters-dofin.md). Test whether the John buried in 1728 was the alleged 1698 son. Try to trace Rachel’s husband after the burial. For 1759, compare the Salford groom of 1748 with the Arrow groom of 1756. Distinct couples and a remarriage are both possible. Seek a licence, burial or residence before linking them.
+[Compare the families](../investigations/peters-dofin.md) and [new Salford index results](../investigations/salford-1730.md). Check whether the 1697 burial excludes the Peters groom as a father in 1704. Both the Salford and Bayton baptisms could fit the Arrow groom’s age. Test whether the John buried in 1728 was the alleged 1698 son. Try to trace Rachel’s husband after the burial. For 1759, compare the Salford groom of 1748 with the Arrow groom of 1756. Distinct couples and a remarriage are both possible. Seek a licence, burial or residence before linking them.
 
 ## Other local households
 

@@ -1,0 +1,42 @@
+{
+  "location": {
+    "Census": "1841",
+    "County": "Warwickshire (WAR)",
+    "District": "Birmingham",
+    "Civil Parish": "Aston",
+    "Piece": "1148",
+    "Enumeration District": "24",
+    "Folio": "9",
+    "Page": "10",
+    "House or Street Name": "Green Lane Small Heath Bordsly"
+  },
+  "headings": [
+    "Surname",
+    "Forenames",
+    "Sex",
+    "Age",
+    "Occupation",
+    "Birth County",
+    "Notes"
+  ],
+  "rows": [
+    [
+      "LISSAMORE",
+      "Mary",
+      "F",
+      "70",
+      "Widow (Crossed Out)",
+      "Warwickshire",
+      ""
+    ],
+    [
+      "LISSAMORE",
+      "John",
+      "M",
+      "26",
+      "Steel Toy Maker",
+      "Warwickshire",
+      ""
+    ]
+  ]
+}

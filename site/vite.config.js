@@ -40,6 +40,18 @@ for (const c of graph.claims)
   if (c.question) add('research/investigations/' + c.question.toLowerCase() + '.md')
 add('research/questions.md')
 add('reports/salford/parents-1759.pdf')
+add('reports/salford/st-matthew-visit.pdf')
+add('reports/salford/st-matthew-visit.md')
+for (const name of ['salford-1730', 'st-matthew', 'coughton-licence-1748', 'sprage-harton',
+  'bayton-households', 'bayton-kinlet', 'studley-younger', 'tenants-and-rates', 'charles-elizabeth']) {
+  add('research/investigations/' + name + '.md')
+}
+for (const key of ['ludlow-pitt-1716', 'neen-howton-1733-1760', 'ancestry-63053-locator',
+  'wcro-dr0399-38', 'wcro-dr0399-249', 'wcro-dr0399-253', 'wcro-dr0399-254', 'wcro-dr0399-63',
+  'wcro-dr0399-1', 'wcro-dr0399-2', 'wcro-dr0399-4']) {
+  add(catalog[key].file)
+  add(catalog[key].markdown)
+}
 add('research/grading.md')
 add('research/investigations/peters-dofin.md')
 for (const source of Object.values(catalog)) {
