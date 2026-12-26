@@ -23,8 +23,8 @@ function Link({ id, inspect, children }) {
 export function SalfordSummary({ compare }) {
   return <section className="salford-summary">
     <strong>Who were Thomas’s parents?</strong>
-    <p>The book names Thomas and Mary. The family profile points to Thomas and Ann.
-      A 1748 marriage links a Salford groom with a Bidford bride. Both parentage claims remain disputed.</p>
+    <p>The 1748 couple may be the same Thomas and Mary named in the family book for 1759.
+      Each “Same person?” line compares two records within one generation. The other account names Thomas and Ann.</p>
     <button onClick={compare}><GitFork size={16} />Compare the two marriages</button>
   </section>
 }

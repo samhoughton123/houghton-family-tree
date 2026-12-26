@@ -195,6 +195,8 @@ function Line({ id, data }) {
   const faded = filter && group !== filter && !selected
   const { color, dash } = groups[group]
   const horizontal = src.y === dst.y
+  const matchLabel = !horizontal && kind === 'possibly_same_as' &&
+    (id === 'C164' || id === 'C165' || (id === 'C020' && src.x === dst.x))
   const marriage = kind === 'married_to'
   let path,
     x,
@@ -235,7 +237,9 @@ function Line({ id, data }) {
     y = (start + end) / 2 + data.lane
     path = elbow(a.x, start, xx, end, y)
     x = (a.x + xx) / 2
-    if (Math.abs(a.x - xx) < 56) {
+    if (matchLabel) {
+      y = (start + end) / 2
+    } else if (Math.abs(a.x - xx) < 56) {
       x = xx
       y = (end + y) / 2
     }
@@ -250,20 +254,31 @@ function Line({ id, data }) {
         </>
       )}
       <BaseEdge id={id} path={path} interactionWidth={28} style={{ stroke: color, strokeDasharray: dash }} />
+      {matchLabel && src.x === dst.x && (
+        <rect x={src.x - WIDTH / 2 + 12} y={Math.min(src.y,dst.y) + HEIGHT / 2}
+          width={WIDTH - 24} height={Math.abs(dst.y-src.y) - HEIGHT} fill={color} opacity="0.075"
+          pointerEvents="none" />
+      )}
       <g transform={'translate(' + x + ' ' + y + ')'} className="line-icon">
+        {matchLabel ? (
+          <>
+            <rect x="-71" y="-16" width="142" height="32" rx="16" fill="#fffaff" stroke={color} strokeWidth="1.6" />
+            <text textAnchor="middle" y="5" fill="#633f77" fontSize="15" fontWeight="650">Same person?</text>
+          </>
+        ) : (
         <circle
           r={marriage ? 15 : kind === 'possibly_same_as' ? 12 : 5.5}
           fill="#fffefa"
           stroke={color}
           strokeWidth="1.7"
-        />
+        />)}
         {marriage && (
           <g fill="none" stroke={color} strokeWidth="1.6">
             <circle cx="-3.2" r="5.1" />
             <circle cx="3.2" r="5.1" />
           </g>
         )}
-        {kind === 'possibly_same_as' && (
+        {!matchLabel && kind === 'possibly_same_as' && (
           <text y="5" fontSize="15" textAnchor="middle" fill={color} fontWeight="700">
             ?
           </text>

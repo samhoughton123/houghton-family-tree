@@ -32,13 +32,13 @@ function wholeTree() {
   row(4, -2.96, 'thomas-1732', 'henginton', 'thomas-bayton', 'jane-bayton', 'jane-pitt')
   row(
     5,
-    -1.78,
-    'thomas-bayton-child-william',
+    -0.6,
     'thomas-1730',
     'thomas-bayton-child-john',
     'thomas-bayton-child-elizabeth',
+    'thomas-bayton-child-william',
   )
-  row(5, -4.14, 'mary-derling', 'thomas-howton-1748')
+  row(5.24, -2.96, 'mary-derling', 'thomas-howton-1748')
   row(6, -2.96, 'mary-salford', 'thomas-salford', 'thomas-arrow', 'ann')
   row(6, 2.5, 'isaac', 'ann-docker')
   row(6, -6, 'hannah-1736', 'angel')
@@ -133,7 +133,9 @@ function family(focus) {
   if (focus === 'thomas-1759') {
     // Show both weddings without drawing an unsupported parental link.
     row(['mary-salford', 'thomas-salford', 'thomas-arrow', 'ann'], 0, -1, 315)
-    row(['mary-derling', 'thomas-howton-1748'], -315, -2, 315)
+    row(['mary-derling', 'thomas-howton-1748'], -315, -1.76, 315)
+  } else if (center.includes('thomas-howton-1748')) {
+    row(['thomas-salford', 'mary-salford'], 0, 0.76, 348)
   }
   return map
 }

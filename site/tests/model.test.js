@@ -111,3 +111,14 @@ test('Thomas’s family view keeps both weddings separate from the disputed pare
   assert.equal(claims.C163.relation, 'married_to')
   for (const id of ['C164','C165']) assert.equal(claims[id].relation, 'possibly_same_as')
 })
+
+test('The two Salford record pairs line up for comparison', () => {
+  for (const view of [full, layout('family','thomas-1759'),layout('family','mary-derling')]) {
+    for (const id of ['C164', 'C165']) {
+      const {src, dst, kind} = view.edges.find((e) => e.id === id).data
+      assert.equal(kind, 'possibly_same_as')
+      assert.equal(src.x, dst.x)
+      assert.ok(Math.abs(src.y - dst.y) > HEIGHT + 32)
+    }
+  }
+})

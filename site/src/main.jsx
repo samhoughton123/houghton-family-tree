@@ -143,7 +143,7 @@ function Dialog({ close }) {
           </p>
           <p>
             Click a line or its marker to inspect a relationship. Rings indicate marriage. A question mark
-            indicates a possible identity. A shared line to a child lets you choose either parent. The
+            compares records that may refer to the same person. One person can have several profiles while that question is open. A shared line to a child lets you choose either parent. The
             documents tab includes original files and searchable text.
           </p>
           <h3>Evidence key</h3>
@@ -245,7 +245,7 @@ function App() {
           </button>
           <span className="people-count">
             <Users size={17} />
-            {graph.people.length} people
+            {graph.people.length} profiles
           </span>
           <a
             className="stories"
