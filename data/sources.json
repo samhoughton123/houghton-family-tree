@@ -26818,6 +26818,17 @@
     "rights": "Provider retains applicable rights. Factual research extract only. Consult the linked source for reuse.",
     "lookup_url": "https://www.freereg.org.uk/freereg_contents/565ba0f6f493fdab24000002/register"
   },
+  "studley-george-jane-png": {
+    "id": "studley-george-jane-png",
+    "title": "Studley • Thomas, George and Jane · PNG",
+    "file": "reports/studley/george-and-jane.png",
+    "markdown": "reports/studley/george-and-jane.md",
+    "sha256": "b76d78ab01b74f334d3157fe8469860074410c44c8cb7b01d208a0e8db674479",
+    "status": "Diagram from the project graph at 4110e4d. A guide to the claims, with no independent evidential weight.",
+    "acquired": "2026-12-26",
+    "transcription_quality": "Full desktop view of the Studley family group, 26 December 2026.",
+    "rights": "Project research summary."
+  },
   "testimony": {
     "id": "testimony",
     "title": "Sam’s family account",

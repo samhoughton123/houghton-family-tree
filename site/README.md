@@ -30,6 +30,7 @@ Choose **Salford 1759** in the header, or **1759** on small screens. The direct 
 - Click a person to compare parents, marriages, children and possible matches. Choose **Inspect link** or click the line in the tree to see its exact grade, reasoning, conflicting sources and remaining questions.
 - Rings indicate a marriage. A question mark marks a possible identity. For a shared sibling line, select a child and then either parent. The neutral horizontal line groups the children. The coloured lines carry the grades.
 - **Documents** opens stored scans, PDF pages, text, raw captures and online sources where available. **Details** includes profiles, case files, recorded events and outstanding requests. An index, transcript or family account may be the only copy on file.
+- Add `#studley` to the address and reload to see [Thomas, George and Jane](../reports/studley/george-and-jane.png). Select a line for its evidence. The separate Georges and Janes distinguish records whose identities need checking.
 - Try searching for **Ann Harbone**. Compare the [1756 marriage](../research/investigations/claims/C025.md) with the [1759 maternity claim](../research/investigations/claims/C023.md).
 - Choose **Full tree** to follow the branches across generations. Drag to pan and scroll or pinch to zoom. **Fit tree** shows the entire layout. Use **Family group**, the arrows on cards or the branch icon in the sidebar to focus on close relatives. Use Escape to close the inspector.
 

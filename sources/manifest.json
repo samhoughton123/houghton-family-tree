@@ -33458,6 +33458,22 @@
         "SP1759"
       ]
     },
+    "studley-george-jane-png": {
+      "title": "Studley • Thomas, George and Jane · PNG",
+      "file": "reports/studley/george-and-jane.png",
+      "markdown": "reports/studley/george-and-jane.md",
+      "sha256": "b76d78ab01b74f334d3157fe8469860074410c44c8cb7b01d208a0e8db674479",
+      "acquisition_date": "2026-12-26",
+      "date_basis": "recorded",
+      "verified_date": null,
+      "original_url": null,
+      "lookup_url": null,
+      "transcription_quality": "Full desktop view of the Studley family group, 26 December 2026.",
+      "original_status": "Working copy retained",
+      "preservation": "local file",
+      "cited_by": [],
+      "missing_originals": []
+    },
     "testimony": {
       "title": "Sam’s family account",
       "file": "sources/family/testimony.md",

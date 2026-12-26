@@ -8,6 +8,7 @@ Each group has an index of Markdown, preserved files and claim/event IDs. A sear
 - [reports/drafts](../reports/drafts/README.md) · 7 sources
 - [reports/earlier](../reports/earlier/README.md) · 21 sources
 - [reports/salford](../reports/salford/README.md) · 3 sources
+- [reports/studley](../reports/studley/README.md) · 1 source
 - [sources/archives/birmingham](archives/birmingham/README.md) · 43 sources
 - [sources/archives/gloucestershire](archives/gloucestershire/README.md) · 5 sources
 - [sources/archives/herefordshire](archives/herefordshire/README.md) · 35 sources
